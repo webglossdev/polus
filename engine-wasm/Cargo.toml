@@ -1,0 +1,17 @@
+[package]
+name = "open-12axes-engine"
+version = "1.0.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+description = "Open 12 Axes WebAssembly & Rust High-Performance Psychometric Vector Engine"
+repository = "https://github.com/open-12axes/open-12axes"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,425 @@
+{
+  "axisId": "poder",
+  "items": {
+    "poder_01": {
+      "q": "A polícia deve poder usar câmeras com leitura facial nas ruas e praças para evitar crimes.",
+      "plain": "Câmeras nas áreas públicas identificariam o rosto de quem passa para achar foragidos e evitar assaltos.",
+      "analogy": "É como botar leitura de rosto na entrada de um condomínio grande para saber quem circula lá dentro.",
+      "agree": "Você acha que isso ajuda a achar pessoas sumidas, prender foragidos e dar mais segurança nas ruas.",
+      "disagree": "Você acha que isso vigia todo mundo o tempo todo e pode acusar inocentes por erro do sistema.",
+      "agreeEx": "Londres e várias grandes cidades usam câmeras com leitura facial em praças, metrôs e eventos.",
+      "disagreeEx": "A União Europeia proibiu quase todo uso de leitura facial em tempo real pela polícia nas ruas.",
+      "note": "Países divergem se essas câmeras podem rodar sempre ou só com ordem judicial em casos graves.",
+      "ctx": {
+        "brasil": "No Brasil, cidades e estádios instalam câmeras de rosto, gerando debates sobre erros e privacidade.",
+        "estados-unidos": "Nos Estados Unidos, cidades como São Francisco proibiram o uso policial dessas câmeras por falhas e risco.",
+        "portugal": "Em Portugal, leis europeias de dados proíbem leitura facial em massa pelas ruas.",
+        "reino-unido": "No Reino Unido, a polícia de Londres usa vans com leitura facial em áreas cheias para buscar procurados.",
+        "europa": "Na União Europeia, a lei de inteligência artificial barrou quase toda leitura facial ao vivo nas ruas.",
+        "america-latina": "Em Buenos Aires e São Paulo, câmeras inteligentes ajudam a prender foragidos, mas geram críticas.",
+        "global": "Câmeras de rosto acham procurados rápido. Mas também criam o medo de vigiar todo mundo nas ruas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_02": {
+      "q": "Mensagens e dados pessoais devem ter proteção digital forte, sem porta secreta aberta para a polícia.",
+      "plain": "Aplicativos trancariam conversas de ponta a ponta com código secreto, sem criar chave mestra para autoridades.",
+      "analogy": "É como ter fechadura inviolável em casa, mesmo que a polícia demore mais para entrar com ordem do juiz.",
+      "agree": "Você acha que sem proteção fechada, hackers, ladrões e governos abusivos invadem a vida de qualquer pessoa.",
+      "disagree": "Você acha que sigilo total cria esconderijos intocáveis para quadrilhas, traficantes e redes de abuso.",
+      "agreeEx": "Aplicativos com proteção ponta a ponta onde nem a empresa consegue ler as mensagens dos usuários.",
+      "disagreeEx": "Projetos de lei que exigem portas de entrada ou leitura automática de mensagens antes do envio.",
+      "note": "Técnicos de segurança avisam que toda chave mestra criada para a polícia pode ser roubada por invasores.",
+      "ctx": {
+        "brasil": "No Brasil, juízes já suspenderam aplicativos no passado por falta de acesso a mensagens, gerando forte reação.",
+        "estados-unidos": "Nos Estados Unidos, polícia e empresas de celular brigam há anos sobre destravar aparelhos em crimes.",
+        "portugal": "Em Portugal, o sigilo das comunicações é protegido na lei e só cai em casos graves com aval do juiz.",
+        "reino-unido": "No Reino Unido, novas leis permitem pedir que empresas chequem conteúdos ilegais mesmo em apps fechados.",
+        "europa": "Na União Europeia, países brigam entre manter sigilo total nos chats ou escanear imagens de abuso.",
+        "america-latina": "Na região, grupos digitais defendem mensagens trancadas. O foco é proteger jornalistas e cidadãos comuns.",
+        "global": "O dilema é claro: proteger a privacidade de todos ou abrir acesso para investigar crimes graves."
+      },
+      "scopeChange": "Usou 'proteção digital forte, sem porta secreta' em vez de 'criptografia' e 'backdoors'.",
+      "lowConfidence": []
+    },
+    "poder_03": {
+      "q": "Penas de prisão mais longas e rígidas reduzem o crime melhor do que programas mais leves.",
+      "plain": "A justiça deveria focar em cadeia dura e mais tempo preso, em vez de penas alternativas e saída cedo.",
+      "analogy": "É como dar suspensão longa no esporte para faltas graves, em vez de apenas conversar e orientar o jogador.",
+      "agree": "Você acha que manter criminosos longe das ruas protege vítimas e faz quem pensa em errar ter medo.",
+      "disagree": "Você acha que prisões cheias não resolvem as causas do crime e viram escolas para facções.",
+      "agreeEx": "Leis de pena mínima longa e cumprimento integral adotadas em políticas penais mais duras.",
+      "disagreeEx": "Países nórdicos como a Noruega focam em estudo, trabalho e penas curtas para evitar volta ao crime.",
+      "note": "Mostra a escolha entre punição pesada para conter o crime ou foco em recuperar quem errou.",
+      "ctx": {
+        "brasil": "No Brasil, há forte debate sobre endurecer penas, cortar saídas temporárias e reduzir lotação dos presídios.",
+        "estados-unidos": "Nos Estados Unidos, décadas de penas mínimas longas lotaram prisões, levando vários estados a rever regras.",
+        "portugal": "Em Portugal, a justiça aposta em penas alternativas e limites máximos de prisão para focar na volta social.",
+        "reino-unido": "No Reino Unido, o governo aumentou penas para crimes graves, mas enfrenta falta de vagas nos presídios.",
+        "europa": "Na Noruega e na Suécia, presídios focam em trabalho e educação, obtendo menos retorno ao crime.",
+        "america-latina": "Em El Salvador, prisões em massa derrubaram mortes violentas, sob duras críticas por falta de julgamentos.",
+        "global": "Sociedades escolhem entre trancar por muitos anos para proteger a rua ou investir na recuperação de presos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_04": {
+      "q": "Qualquer pessoa deve ser livre para criticar chefes, leis e órgãos públicos, mesmo com palavras duras.",
+      "plain": "Falar mal de autoridades e instituições seria sempre protegido, desde que sem ameaça real de violência.",
+      "analogy": "É como permitir vaias e críticas pesadas a um político ou restaurante, punindo só agressão ou ameaça.",
+      "agree": "Você acha vital poder incomodar quem manda. Assim o povo descobre erros e protege o voto livre.",
+      "disagree": "Você acha que ataques duros contra instituições minam a confiança social e podem incentivar bagunça.",
+      "agreeEx": "Nos Estados Unidos, a lei protege até críticas duras e ofensivas contra o governo e autoridades.",
+      "disagreeEx": "Países com leis de desacato que dão multa ou cadeia por xingar juízes, policiais ou presidentes.",
+      "note": "Trata do direito de criticar o poder público, diferente de mentir sobre um vizinho ou ameaçar alguém.",
+      "ctx": {
+        "brasil": "No Brasil, há debate sobre limites entre crítica dura nas redes sociais e crimes contra a honra ou autoridades.",
+        "estados-unidos": "Nos Estados Unidos, a corte protege falas duras contra o governo, punindo apenas ameaças diretas de violência.",
+        "portugal": "Em Portugal, a lei garante crítica política aberta, mas pune ofensas pessoais graves ou incitação ao ódio.",
+        "reino-unido": "No Reino Unido, leis contra falas ofensivas e protestos barulhentos geram atritos sobre liberdade de expressão.",
+        "europa": "Na Alemanha, redes sociais precisam apagar discurso de ódio rápido, mantendo liberdade para criticar o governo.",
+        "america-latina": "Em alguns países da região, leis de desacato já foram usadas para processar jornalistas críticos.",
+        "global": "Países livres deixam o povo criticar duro quem manda. Países fechados punem quem fala mal do chefe."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_05": {
+      "q": "A polícia deve poder revistar suspeitos em áreas de risco sem esperar autorização prévia de um juiz.",
+      "plain": "Policiais teriam mais liberdade para parar, revistar e agir rápido nas ruas, com menos exigências de papelada do juiz.",
+      "analogy": "É como o segurança do aeroporto abrir uma mala suspeita na hora, sem esperar papel assinado de um juiz.",
+      "agree": "Você acha que agir rápido apreende armas e impede crimes antes que alguém inocente se machuque.",
+      "disagree": "Você acha que revistar sem regra firme gera abusos contra pobres e jovens e fere direitos básicos.",
+      "agreeEx": "Operações policiais que permitem parar e revistar qualquer pessoa em bairros marcados como de risco.",
+      "disagreeEx": "Regras que exigem indício concreto ou ordem prévia de um juiz para revistar pessoas e casas.",
+      "note": "Opõe a rapidez policial na rua contra o freio de exigir provas antes da abordagem.",
+      "ctx": {
+        "brasil": "No Brasil, a polícia só pode entrar em casas sem ordem do juiz em flagrante ou socorro, mas aborda na rua.",
+        "estados-unidos": "Nos Estados Unidos, abordagens rápidas em bairros pobres geraram ações na justiça por viés racial.",
+        "portugal": "Em Portugal, a polícia precisa de suspeita concreta na rua e ordem do juiz para entrar em residências.",
+        "reino-unido": "No Reino Unido, a polícia pode revistar sem suspeita em zonas de alerta temporário, gerando muitas críticas.",
+        "europa": "Na França e na Alemanha, controles de identidade pela polícia são comuns, mas casas exigem ordem judicial.",
+        "america-latina": "Na América Latina, revistas sem ordem judicial são foco de queixas por abuso contra moradores de periferias.",
+        "global": "Dar mão livre à polícia ajuda a achar armas rápido, mas aumenta o risco de abuso contra inocentes."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_06": {
+      "q": "Governos só podem bloquear sites ou perfis após ordem de um juiz e direito de defesa.",
+      "plain": "Tirar sites ou perfis do ar exigiria ordem de juiz. A polícia e ministros ficariam barrados de agir sós.",
+      "analogy": "É como só poder fechar uma banca de jornal depois que um juiz ouvir os dois lados.",
+      "agree": "Você acha que isso protege a imprensa livre. Também barra censura política disfarçada de cuidado.",
+      "disagree": "Você acha que processos lentos custam caro. Golpes, ameaças e mentiras espalham danos antes da decisão.",
+      "agreeEx": "Regras digitais que proíbem governos de apagar sites sem processo justo e chance de defesa.",
+      "disagreeEx": "Leis que deixam órgãos do governo bloquear sites ou contas em poucas horas sem ir ao juiz.",
+      "note": "Aqui o foco é impedir o governo de calar sites por conta própria, não regras internas das empresas.",
+      "ctx": {
+        "brasil": "No Brasil, bloqueios de perfis e sites por decisões judiciais rápidas alimentam debate sobre direito de defesa.",
+        "estados-unidos": "Nos Estados Unidos, a lei proíbe quase totalmente o governo de bloquear sites ou obrigar redes a apagar falas.",
+        "portugal": "Em Portugal, a constituição barra censura prévia e exige decisão de juiz para bloquear conteúdos ilegais.",
+        "reino-unido": "No Reino Unido, uma lei nova permite multar redes que não apagam riscos a crianças e crimes graves.",
+        "europa": "Na União Europeia, regras digitais cobram ação rápida contra golpes e crimes, com direito de recurso.",
+        "america-latina": "Em governos autoritários da região, órgãos estatais tiram sites de notícias do ar sem ordem judicial.",
+        "global": "Bloquear rápido freia golpes e crimes online, mas pode virar censura se não houver juiz e defesa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_07": {
+      "q": "Em ondas graves de violência ou tumulto, o governo deve poder decretar toque de recolher temporário.",
+      "plain": "Durante crises sérias nas ruas, autoridades poderiam proibir as pessoas de circular à noite por alguns dias.",
+      "analogy": "É como fechar uma ponte por umas horas após um acidente grave para evitar novas batidas.",
+      "agree": "Você acha que fechar as ruas por um tempo acalma conflitos violentos e protege famílias trabalhadoras.",
+      "disagree": "Você acha que fechar as ruas pune gente inocente. Também vira desculpa para calar atos pacíficos.",
+      "agreeEx": "Cidades ou governos que decretam horário limite na rua durante saques e confrontos graves.",
+      "disagreeEx": "Leis que protegem o direito de ir e vir mesmo durante momentos de forte tensão nas ruas.",
+      "note": "Mede o peso da ordem imediata sobre a liberdade de sair de casa durante uma crise.",
+      "ctx": {
+        "brasil": "No Brasil, só medidas extremas aprovadas pelo congresso permitem restringir o ir e vir, salvo casos de saúde.",
+        "estados-unidos": "Nos Estados Unidos, prefeitos decretam toques de recolher por poucas noites em protestos com saques.",
+        "portugal": "Em Portugal, proibir sair à noite só é permitido em estado de emergência aprovado pelo parlamento.",
+        "reino-unido": "No Reino Unido, toques de recolher gerais são raríssimos fora de guerras ou crises extremas.",
+        "europa": "Na França, prefeitos usaram toques de recolher curtos para conter tumultos violentos em subúrbios.",
+        "america-latina": "No Chile e no Equador, governos já decretaram toques de recolher noturnos diante de crises de violência.",
+        "global": "Proibir circular à noite ajuda a conter caos nas ruas, mas limita muito a liberdade de cidadãos comuns."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_08": {
+      "q": "Carregar pouca droga para uso próprio deve ser caso de saúde, e não crime com prisão.",
+      "plain": "Quem usa ou leva uma pequena dose para si receberia orientação médica, em vez de responder na justiça penal.",
+      "analogy": "É como tratar o vício em álcool como problema médico e familiar, em vez de botar quem bebe na cadeia.",
+      "agree": "Você acha que isso evita mandar usuários para cadeias cheias de facções e foca a polícia no crime violento.",
+      "disagree": "Você acha que deixar de punir aumenta o consumo, prejudica a saúde e fortalece a venda ilegal.",
+      "agreeEx": "Em Portugal, desde 2001 quem porta pouca droga vai a um painel de saúde, e não para a cadeia.",
+      "disagreeEx": "Em países da Ásia como Singapura, qualquer posse de droga gera prisão dura e processo criminal.",
+      "note": "Fala só de quem usa pequena quantidade própria, e não de liberar quadrilhas armadas que vendem.",
+      "ctx": {
+        "brasil": "No Brasil, a lei já evita cadeia para usuário, e a corte suprema definiu limite para separar uso de tráfico.",
+        "estados-unidos": "Nos Estados Unidos, muitos estados liberaram a maconha e alguns testam tratar outras drogas como saúde.",
+        "portugal": "Em Portugal, desde 2001 o porte para uso próprio deixou de dar prisão e passou a encaminhar para saúde.",
+        "reino-unido": "No Reino Unido, a posse de drogas segue crime, embora jovens muitas vezes recebam só advertência.",
+        "europa": "Na Alemanha, o uso adulto de maconha foi liberado com regras. Outros países ainda punem qualquer posse.",
+        "america-latina": "No Uruguai, a venda de maconha é legal e controlada pelo país, enquanto outros vizinhos mantêm proibição.",
+        "global": "Tratar o usuário como caso de saúde esvazia prisões, mas críticos temem aumento do consumo."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_09": {
+      "q": "O governo deve controlar com rigor quem pode comprar ou carregar armas para reduzir mortes violentas.",
+      "plain": "Leis rígidas limitariam ou proibiriam armas de fogo com cidadãos comuns para tentar deixar as ruas mais seguras.",
+      "analogy": "É como proibir entrar com facas ou objetos perigosos num estádio lotado para evitar tragédias em brigas.",
+      "agree": "Você acha que menos armas em casa diminuem suicídios, acidentes com crianças e mortes em brigas bobas.",
+      "disagree": "Você acha que proibir só desarma quem segue a lei, deixando pessoas comuns sem defesa contra bandidos.",
+      "agreeEx": "Japão, Reino Unido e Austrália proibiram ou restringiram forte armas civis e têm poucas mortes por tiro.",
+      "disagreeEx": "Estados Unidos e República Tcheca garantem amplo direito de cidadãos comprarem e carregarem armas.",
+      "note": "Reflete a disputa entre deixar a força armada só com o governo ou dar ao cidadão o direito de defesa.",
+      "ctx": {
+        "brasil": "No Brasil, o controle de armas mudou várias vezes nos últimos anos entre facilitar ou restringir o acesso.",
+        "estados-unidos": "Nos Estados Unidos, a constituição protege o direito a armas, gerando forte briga política após tiroteios.",
+        "portugal": "Em Portugal, ter arma exige licença difícil, curso e prova de motivo real, com poucos tiros no país.",
+        "reino-unido": "No Reino Unido, armas de mão foram proibidas após massacres e nem a maioria dos policiais anda armada.",
+        "europa": "Na Europa, a maior parte dos países exige testes rígidos para armas. A Suíça permite fuzis em casa com regras.",
+        "america-latina": "Na América Latina, leis costumam ser rígidas no papel, mas armas ilegais circulam muito no crime.",
+        "global": "Limitar armas corta acidentes e mortes rápidas. Liberar a venda apoia quem quer se defender em casa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_10": {
+      "q": "Quem ainda espera o julgamento final deve ficar solto, salvo risco real de fuga ou violência.",
+      "plain": "Acusados responderiam em liberdade até o fim do processo, só indo para a cadeia antes se houver perigo claro.",
+      "analogy": "É como manter um funcionário no cargo até o fim da apuração, só afastando se ele tentar destruir provas.",
+      "agree": "Você acha que todo mundo é inocente até prova final e que prender antes destrói a vida de inocentes.",
+      "disagree": "Você acha que soltar acusados por anos até o último recurso gera sensação de impunidade e novos crimes.",
+      "agreeEx": "Regras que limitam a prisão antes da condenação só a casos graves com risco provado de fuga.",
+      "disagreeEx": "Sistemas que prendem logo após a primeira acusação ou após a primeira condenação sem esperar recursos.",
+      "note": "Equilibra o direito de ninguém ser preso por erro contra a pressa da população por punição.",
+      "ctx": {
+        "brasil": "No Brasil, cerca de um quarto dos presos ainda espera julgamento final, gerando debates sobre demora na justiça.",
+        "estados-unidos": "Nos Estados Unidos, muitos estados mudaram regras de fiança para evitar prender pobres antes do julgamento.",
+        "portugal": "Em Portugal, a prisão antes do julgamento é exceção usada só em crimes graves com risco de fuga.",
+        "reino-unido": "No Reino Unido, acusados ficam em liberdade sob regras até o júri, salvo risco claro ou crime muito grave.",
+        "europa": "Na Europa, a corte de direitos cobra limites curtos para manter alguém preso sem sentença final.",
+        "america-latina": "Na região, muitos presídios estão cheios de pessoas presas há anos ainda esperando o dia do julgamento.",
+        "global": "Prender cedo dá resposta rápida ao crime, mas pode trancar inocentes por meses ou anos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_11": {
+      "q": "A polícia deve poder desobstruir ruas ou estradas fechadas por protestos, mesmo sem haver violência.",
+      "plain": "Quando uma passeata trava rodovias ou avenidas vitais, o direito de passar venceria mesmo em atos pacíficos.",
+      "analogy": "É como deixar protestar na calçada, mas impedir que fechem a porta do pronto-socorro ou a avenida inteira.",
+      "agree": "Você acha que ambulâncias, trabalhadores e lojas precisam circular sem virar reféns de bloqueios na rua.",
+      "disagree": "Você acha que protestos só chamam atenção quando incomodam, e desfazer bloqueios à força sufoca o direito de protestar.",
+      "agreeEx": "Regras no Reino Unido e na Alemanha que exigem rota combinada e proíbem fechar estradas principais.",
+      "disagreeEx": "Países onde a justiça tolera ocupações e marchas pacíficas em avenidas como forma livre de protesto.",
+      "note": "Não trata de protestos com quebra-quebra, mas de onde acaba o protesto pacífico e começa o bloqueio.",
+      "ctx": {
+        "brasil": "No Brasil, a lei exige aviso prévio para passeatas, mas bloqueios de rodovias geram ações rápidas de remoção.",
+        "estados-unidos": "Nos Estados Unidos, marchas precisam de permissão para fechar vias e bloqueios sem aval levam a prisões.",
+        "portugal": "Em Portugal, manifestações pacíficas em praças são livres, mas fechar estradas vitais pode gerar multa.",
+        "reino-unido": "No Reino Unido, leis recentes punem com cadeia protestos pacíficos que travam rodovias e pontes.",
+        "europa": "Na França e na Alemanha, bloqueios de tratores ou ativistas testam quanto tempo a polícia tolera vias paradas.",
+        "america-latina": "Na Argentina e no Peru, piquetes em estradas são comuns, levando novos governos a endurecer regras.",
+        "global": "Cidades tentam equilibrar a livre manifestação nas ruas com o direito de todos irem e virem."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_12": {
+      "q": "O governo deve ser proibido de guardar o rastro de celular e internet de cidadãos comuns.",
+      "plain": "O governo só pegaria dados de celular e sites de alguém após suspeita clara. A coleta em massa seria proibida.",
+      "analogy": "É como proibir o correio de anotar todas as cartas que você manda antes de existir qualquer crime.",
+      "agree": "Você acha que guardar dados de milhões de inocentes fere a intimidade e cria alvo fácil para vazamentos.",
+      "disagree": "Você acha que sem guardar registros por alguns meses fica impossível rastrear crimes planejados antes.",
+      "agreeEx": "A corte da União Europeia derrubou leis que mandavam operadoras guardar dados de todo mundo.",
+      "disagreeEx": "Leis que obrigam empresas de telefone e internet a guardar registros de todos por meses para a polícia.",
+      "note": "Ainda permite guardar dados de um suspeito específico após ordem de um juiz, só proíbe a coleta geral.",
+      "ctx": {
+        "brasil": "No Brasil, o marco civil manda guardar registros de conexão por um ano, acessados pela polícia com juiz.",
+        "estados-unidos": "Nos Estados Unidos, após denúncias de espionagem em massa, leis limitaram a coleta geral de ligações.",
+        "portugal": "Em Portugal, o tribunal derrubou a lei que guardava dados de celulares de todos os cidadãos sem suspeita.",
+        "reino-unido": "No Reino Unido, leis obrigam operadoras a guardar histórico de acessos por um ano para investigações.",
+        "europa": "Na União Europeia, a justiça proibiu guardar dados de todos em massa, aceitando só em ameaça grave.",
+        "america-latina": "Na América Latina, vários países obrigam operadoras a guardar registros de conexão por meses ou anos.",
+        "global": "Guardar registros ajuda a investigar crimes antigos, mas transforma cada pessoa em vigiada o tempo todo."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_13": {
+      "q": "Jovens que cometem crimes violentos graves devem ser julgados como adultos para trazer mais segurança.",
+      "plain": "Adolescentes autores de crimes muito graves responderiam em tribunais comuns e cumpririam penas em prisões mais duras.",
+      "analogy": "É como cobrar a mesma responsabilidade de quem causou um estrago muito grave, sem aliviar pela idade.",
+      "agree": "Você acha que isso dá resposta justa às vítimas e impede que bandidos usem jovens como escudo no crime.",
+      "disagree": "Você acha que misturar adolescentes em cadeias comuns acaba com chances de recuperação e piora o crime.",
+      "agreeEx": "Nos Estados Unidos, muitos estados julgam jovens de 15 anos como adultos em crimes graves.",
+      "disagreeEx": "Muitos países mantêm justiça e centros separados para menores até os dezoito anos.",
+      "note": "Fala só de crimes violentos graves cometidos por jovens, não de infrações leves ou brigas escolares.",
+      "ctx": {
+        "brasil": "No Brasil, menores de 18 anos cumprem medidas educativas de até três anos, mas há propostas para baixar a idade.",
+        "estados-unidos": "Nos Estados Unidos, quase todos os estados permitem julgar jovens como adultos em crimes graves.",
+        "portugal": "Em Portugal, jovens respondem como adultos a partir dos 16 anos, com regras mais brandas até os 21.",
+        "reino-unido": "No Reino Unido, a responsabilidade penal começa aos 10 anos, com cortes especiais até os 18.",
+        "europa": "Na Alemanha e na Espanha, menores de 18 anos passam por tribunais juvenis focados em educação.",
+        "america-latina": "Na Argentina e no Uruguai, propostas para baixar a idade penal para 14 ou 16 anos dividem eleitores.",
+        "global": "Países divergem entre punir jovens como adultos em crimes graves ou focar em centros de reeducação."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_14": {
+      "q": "O governo deve deixar adultos livres em suas escolhas pessoais quando elas não fazem mal direto a outra pessoa.",
+      "plain": "O governo ficaria fora das escolhas íntimas e hábitos pessoais de adultos quando não há dano a terceiros.",
+      "analogy": "É como cada vizinho viver do seu jeito em casa. Ele só precisa respeitar o silêncio e o espaço dos outros.",
+      "agree": "Você acha que cada pessoa é dona da própria vida e o governo não deve mandar no que fazemos em casa.",
+      "disagree": "Você acha que hábitos ruins acabam sobrecarregando famílias, hospitais públicos e o trabalho pagos por todos.",
+      "agreeEx": "Leis liberais que tiram do código penal escolhas privadas entre adultos sem vítimas envolvidas.",
+      "disagreeEx": "Regras morais ou de saúde rígidas que proíbem hábitos considerados ruins mesmo feitos em casa.",
+      "note": "Vale para escolhas pessoais que não causam prejuízo físico ou financeiro direto a outra pessoa.",
+      "ctx": {
+        "brasil": "No Brasil, a lei garante vida privada e escolhas adultas livres, com debates sobre saúde e costumes.",
+        "estados-unidos": "Nos Estados Unidos, decisões históricas protegem a privacidade dentro de casa, mas disputas morais seguem fortes.",
+        "portugal": "Em Portugal, leis ampliaram a liberdade sobre vida privada, união e hábitos adultos sem prejudicar outros.",
+        "reino-unido": "No Reino Unido, a tradição liberal defende não punir condutas privadas que não firam outras pessoas.",
+        "europa": "Na Europa, a lei garante muita liberdade na vida privada. Só há limites claros para saúde e segurança.",
+        "america-latina": "Na região, países dividem-se entre avanços nas liberdades individuais e leis mais conservadoras.",
+        "global": "A linha chave é quando o governo pode mandar nas escolhas pessoais alegando proteger saúde ou moral."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_15": {
+      "q": "Policiais enfrentando suspeitos violentos precisam de mais apoio da lei para usar força letal em confronto.",
+      "plain": "Na rua, o policial teria mais apoio legal para atirar sob risco grave. Ele responderia menos por excesso.",
+      "analogy": "É como dar proteção legal ao socorrista numa manobra arriscada para ele não travar na hora de salvar alguém.",
+      "agree": "Você acha que o agente precisa agir rápido na hora H. Qualquer dúvida diante de armas custa a vida dele.",
+      "disagree": "Você acha que soltar demais a mão gera tiros em inocentes. Também reduz o controle sobre abusos.",
+      "agreeEx": "Regras que ampliam a proteção legal ao policial quando alega perigo imediato em confrontos.",
+      "disagreeEx": "Câmeras no uniforme e apuração séria por fora sempre que um agente dispara a arma.",
+      "note": "Não libera atirar sem motivo, e sim muda o quanto a lei protege o policial na dúvida de um confronto.",
+      "ctx": {
+        "brasil": "No Brasil, câmeras nos uniformes e propostas para ampliar a legítima defesa policial dividem a opinião.",
+        "estados-unidos": "Nos Estados Unidos, regras protegem policiais de processos fáceis, mas mortes em abordagens geram protestos.",
+        "portugal": "Em Portugal, policiais só podem usar arma de fogo em último caso e respondem a órgão independente.",
+        "reino-unido": "No Reino Unido, poucos policiais usam armas. Todo disparo policial abre uma apuração civil na hora.",
+        "europa": "Na Europa, leis exigem que a força letal policial seja sempre o último recurso estritamente necessário.",
+        "america-latina": "Na região, altos índices de violência levam governos a prometer mais proteção legal à polícia em ação.",
+        "global": "Proteger demais o policial pode gerar abusos. Cobrar demais pode fazê-lo hesitar diante de risco real."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_16": {
+      "q": "Mesmo em emergências, governos devem ser proibidos de tirar o ir e vir e o sigilo.",
+      "plain": "Direitos como ir e vir e ter sigilo ficariam intactos. Nem em crise grave o governo cortaria eles.",
+      "analogy": "É como manter os cintos e saídas do avião funcionando sempre. Até na pior chuva eles seguem ativos.",
+      "agree": "Você acha que um direito que desaparece na primeira crise não é um direito real, só um favor temporário.",
+      "disagree": "Você acha que em ataques ou pandemias graves, freios rápidos e excepcionais evitam mortes e caos.",
+      "agreeEx": "Cláusulas na lei que proíbem suspender direitos básicos e pedidos de liberdade mesmo em crises.",
+      "disagreeEx": "Leis de crise que deixam o governo barrar ruas, sigilo e atos por um tempo.",
+      "note": "Testa se existem direitos absolutos que nenhum governo pode apagar em momento nenhum.",
+      "ctx": {
+        "brasil": "No Brasil, apenas o estado de sítio aprovado pelo congresso permite suspender sigilo e circulação por tempo curto.",
+        "estados-unidos": "Nos Estados Unidos, a lei maior protege direitos o tempo todo. Só guerra ou revolta abrem brecha.",
+        "portugal": "Em Portugal, direitos à vida, defesa e liberdade de consciência não podem ser suspensos nem em guerra.",
+        "reino-unido": "No Reino Unido, leis de emergência dão poder amplo em crises graves, mas por prazos curtos sob o parlamento.",
+        "europa": "Na Europa, na pandemia de 2020, restrições de saída testaram até onde emergências podem limitar direitos.",
+        "america-latina": "Na região, golpes e crises passadas deixaram medo de estados de emergência que duram anos.",
+        "global": "O dilema opõe proteger o país numa emergência grave contra o risco de direitos nunca mais voltarem."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_17": {
+      "q": "O governo deve ter um banco único com digitais e rosto de todos para evitar fraudes.",
+      "plain": "Todos os moradores teriam digitais e foto facial num cadastro central do país para agilizar serviços e investigações.",
+      "analogy": "É como exigir um crachá único com leitura digital para entrar em qualquer banco ou prédio público.",
+      "agree": "Você acha que isso corta golpes com documentos falsos, facilita serviços e ajuda a polícia a achar suspeitos.",
+      "disagree": "Você acha que um vazamento ou mau uso desse banco dá ao governo controle total impossível de desfazer.",
+      "agreeEx": "Na Índia, o sistema Aadhaar cadastrou digitais e íris de mais de um bilhão de moradores.",
+      "disagreeEx": "Países como Estados Unidos e Reino Unido rejeitaram criar um cartão nacional único com biometria.",
+      "note": "Diferente de guardar digitais só de quem foi condenado, aqui o banco reúne toda a população.",
+      "ctx": {
+        "brasil": "No Brasil, a nova carteira de identidade e o cadastro eleitoral já juntam digitais e foto em base nacional.",
+        "estados-unidos": "Nos Estados Unidos, não existe carteira nacional única com digitais de todos por medo de controle central.",
+        "portugal": "Em Portugal, o cartão de cidadão guarda digitais no chip, mas leis barram acesso livre da polícia ao banco.",
+        "reino-unido": "No Reino Unido, a ideia de cartão único nacional foi cancelada em 2010 após fortes protestos civis.",
+        "europa": "Na Estônia, o documento digital único funciona bem com proteção rígida sobre quem olha cada dado.",
+        "america-latina": "Na Argentina e no Chile, documentos nacionais já ligam digitais de todos os moradores a bases oficiais.",
+        "global": "Bancos biométricos agilizam serviços e travam fraudes, mas criam risco gigante se vazarem ou houver abuso."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_18": {
+      "q": "Provas pegas pela polícia sem ordem de um juiz devem ser descartadas, mesmo em crime grave.",
+      "plain": "Se a polícia invadiu uma casa ou grampeou um celular de forma ilegal, o tribunal não pode usar essa prova.",
+      "analogy": "É como o juiz anular um gol bonito porque houve uma falta grave no início da jogada.",
+      "agree": "Você acha que sem jogar fora a prova ilegal, policiais vão ignorar a lei toda vez para pegar atalhos.",
+      "disagree": "Você acha absurdo soltar um culpado comprovado por causa de um erro de papelada na investigação.",
+      "agreeEx": "Regra rígida nos Estados Unidos e no Brasil que anula provas colhidas fora da lei.",
+      "disagreeEx": "Tribunais de alguns países aceitam provas reais mesmo com falha na coleta, punindo o policial à parte.",
+      "note": "A questão não é defender o crime, e sim forçar a polícia a seguir as regras ao investigar.",
+      "ctx": {
+        "brasil": "No Brasil, a constituição diz que provas obtidas por meios ilícitos não valem no processo.",
+        "estados-unidos": "Nos Estados Unidos, a corte barra no julgamento provas achadas sem ordem válida de juiz.",
+        "portugal": "Em Portugal, provas conseguidas com escuta ou entrada ilegal em casa são anuladas nos tribunais.",
+        "reino-unido": "No Reino Unido, juízes têm mais margem para aceitar uma prova real se acharem que o julgamento segue justo.",
+        "europa": "Na Alemanha, juízes pesam caso a caso a gravidade do erro policial contra a gravidade do crime.",
+        "america-latina": "Na América Latina, a maioria dos códigos anula provas ilegais, gerando debate quando anula casos grandes.",
+        "global": "Anular provas ilegais freia abusos policiais, mas frustra a população quando um culpado sai livre."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "poder_19": {
+      "q": "Presos por crime grave devem trabalhar na cadeia para ajudar a pagar seus custos.",
+      "plain": "Quem cumpre pena por crime grave teria obrigação de trabalhar na prisão para ajudar nas despesas da cadeia.",
+      "analogy": "É como quem causou prejuízo sério trabalhar para ajudar a pagar os custos enquanto cumpre a punição.",
+      "agree": "Você acha que isso alivia a conta para quem paga impostos, cria rotina útil e cobra responsabilidade pelo erro.",
+      "disagree": "Você acha que trabalho obrigatório vira mão de obra barata e que o trabalho na cadeia deve ser livre e pago.",
+      "agreeEx": "Regras em estados americanos que obrigam presos condenados a trabalhar sem salário comum.",
+      "disagreeEx": "Países europeus onde o trabalho na cadeia é voluntário e pago com salário justo.",
+      "note": "Trata de condenados após julgamento final, não de quem ainda espera decisão da justiça.",
+      "ctx": {
+        "brasil": "No Brasil, a lei prevê trabalho na prisão para reduzir a pena, com remuneração menor que o salário mínimo.",
+        "estados-unidos": "Nos EUA, vários estados exigem trabalho na prisão para quem cumpre pena, muitas vezes sem pagar nada.",
+        "portugal": "Em Portugal, trabalhar na cadeia é voluntário e pago, como forma de preparar a volta ao mercado.",
+        "reino-unido": "No Reino Unido, muitos presos trabalham em oficinas internas por valores baixos para aprender um ofício.",
+        "europa": "Na Alemanha e nos países nórdicos, presos recebem salário ou formação profissional quando trabalham na cadeia.",
+        "america-latina": "Na América Latina, países debatem exigir trabalho fixo ou abrir oficinas pagas nas cadeias.",
+        "global": "Países dividem-se entre ver o trabalho na cadeia como dever de pagar custos ou como preparo voluntário."
+      },
+      "scopeChange": "Focou apenas no trabalho obrigatório na cadeia para eliminar pergunta dupla.",
+      "lowConfidence": []
+    },
+    "poder_20": {
+      "q": "Qualquer pessoa deve poder usar a internet sem precisar ligar seu documento oficial às contas.",
+      "plain": "O direito de navegar e opinar online de forma anônima continuaria livre, sem exigir CPF ou identidade nas redes.",
+      "analogy": "É como poder entrar numa praça ou livraria sem precisar mostrar a carteira de identidade na porta.",
+      "agree": "Você acha que esconder o nome protege quem denuncia erros e crimes. Também evita perseguição a pessoas comuns.",
+      "disagree": "Você acha que esconder o nome facilita golpes, ofensas, assédio e contas falsas em eleições.",
+      "agreeEx": "Leis da internet aberta que permitem usar apelidos em sites e fóruns sem mostrar documento oficial.",
+      "disagreeEx": "Regras na China e em países fechados que exigem número de documento real para postar online.",
+      "note": "Com ordem de juiz em crime grave, a polícia ainda pode rastrear quem cometeu delitos sem acabar com apelidos.",
+      "ctx": {
+        "brasil": "No Brasil, a constituição proíbe o anonimato em tese, mas permite apelidos se o site guardar dados para a justiça.",
+        "estados-unidos": "Nos Estados Unidos, a corte reconhece o direito de publicar panfletos e textos anônimos como livre expressão.",
+        "portugal": "Em Portugal, cidadãos podem usar apelidos na rede, mas redes respondem a ordens judiciais em crimes graves.",
+        "reino-unido": "No Reino Unido, debates sobre checar idade e identidade real em redes buscam frear abusos online.",
+        "europa": "Na União Europeia, não há obrigação geral de documento em redes, mas empresas checam contas falsas.",
+        "america-latina": "Na região, ativistas temem que exigir documento real nas redes cale denúncias em governos duros.",
+        "global": "O anonimato protege quem denuncia abusos de poder, mas facilita ataques covardes e golpes virtuais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

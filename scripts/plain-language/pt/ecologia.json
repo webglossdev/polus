@@ -1,0 +1,425 @@
+{
+  "axisId": "ecologia",
+  "items": {
+    "ecologia_01": {
+      "q": "Matas nativas e rios devem ficar livres de minas e obras, mesmo se o crescimento cair.",
+      "plain": "Guardar a natureza intacta vale mais do que abrir novas minas, estradas ou áreas de lucro nesses lugares.",
+      "analogy": "É como deixar a nascente de água do sítio intacta em vez de aterrar tudo para fazer um estacionamento.",
+      "agree": "Você acha que matas e rios salvos garantem água limpa, chuvas certas e casa para muitos bichos.",
+      "disagree": "Você acha que fechar grandes áreas impede estradas, empregos locais e a retirada de minérios úteis.",
+      "agreeEx": "Parques nacionais fechados à exploração e leis duras contra derrubar matas nativas.",
+      "disagreeEx": "Liberar parte de reservas naturais para abrir rodovias e áreas de mineração.",
+      "note": "Não é sobre parar todas as obras do país, e sim proteger matas e rios naturais.",
+      "ctx": {
+        "brasil": "No Brasil, leis que protegem a Amazônia, o Cerrado e os rios disputam espaço com novas minas e estradas.",
+        "estados-unidos": "Nos Estados Unidos, parques naturais sofrem pressão para liberar minas, estradas e poços de óleo.",
+        "portugal": "Em Portugal, matas e rios protegidos sofrem pressão de grandes hotéis, obras e minas.",
+        "reino-unido": "No Reino Unido, leis de proteção a rios e áreas verdes disputam lugar com novas casas e estradas.",
+        "europa": "Na Europa, planos para restaurar matas e rios pedem mudanças fortes na obra civil e nas minas.",
+        "america-latina": "Na América Latina, povos locais e governos debatem contratos de minas frente à defesa de rios e matas.",
+        "global": "Muitos países escolhem entre guardar áreas naturais ou liberar obras e minas para crescer logo."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_02": {
+      "q": "Ter luz barata, empregos e menos pobreza hoje deve vir antes de metas duras do clima.",
+      "plain": "O país prioriza contas de luz baixas, fábricas ativas e renda agora, antes de cortar fumaça à força.",
+      "analogy": "É como garantir o gás para cozinhar e o salário do mês antes de trocar o fogão por um modelo caro.",
+      "agree": "Você acha que luz cara sobe o preço da comida e do frete, pesando mais nos pobres.",
+      "disagree": "Você acha que adiar cortes de poluição piora secas e enchentes, gerando uma conta maior depois.",
+      "agreeEx": "Países que usam gás ou carvão baratos para manter fábricas abertas e luz acessível.",
+      "disagreeEx": "Países que colocam prazos rígidos na lei para cortar gases que esquentam o planeta.",
+      "note": "Quem concorda não nega o clima. Só põe emprego e luz barata na frente agora.",
+      "ctx": {
+        "brasil": "No Brasil, o debate liga o corte de gases poluentes ao custo do frete, da luz e do emprego.",
+        "estados-unidos": "Nos Estados Unidos, metas do clima disputam espaço com gás barato e vagas na indústria pesada.",
+        "portugal": "Em Portugal, o preço da luz e a seca no sul pesam na hora de acelerar cortes de fumaça.",
+        "reino-unido": "No Reino Unido, contas de luz altas levam a debates sobre manter metas climáticas rígidas agora.",
+        "europa": "Na Europa, fábricas e donos de terra reclamam do custo alto para cumprir as metas verdes.",
+        "america-latina": "Na América Latina, governos tentam baixar a pobreza mantendo a renda de óleo, gás e minas.",
+        "global": "O mundo debate se cortar fumaça vem antes ou se luz barata para sair da pobreza tem prioridade."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_03": {
+      "q": "Fábricas que poluem o clima devem pagar taxas altas para acelerar a troca por energia limpa.",
+      "plain": "Quem solta muita fumaça paga caro por isso, ficando mais vantajoso mudar logo para fontes limpas.",
+      "analogy": "É como cobrar uma taxa alta de quem joga fumaça na rua até compensar instalar um filtro limpo.",
+      "agree": "Você acha que cobrar pelo dano no bolso faz as empresas mudarem mais rápido do que só pedir.",
+      "disagree": "Você acha que taxas sobre poluição encarecem luz, frete e produtos para todo mundo.",
+      "agreeEx": "Na Europa, empresas pagam taxa pelo carbono que soltam no ar.",
+      "disagreeEx": "Países que evitam cobrar imposto sobre carbono para não encarecer a indústria local.",
+      "note": "Não é proibir fábricas, e sim cobrar mais caro de quem polui o ar.",
+      "ctx": {
+        "brasil": "No Brasil, há planos de criar um mercado de carbono que cobre de quem polui acima do limite.",
+        "estados-unidos": "Nos Estados Unidos, o governo prefere dar descontos para energia limpa em vez de taxar o carbono.",
+        "portugal": "Em Portugal, usinas seguem as taxas da Europa sobre carbono, o que pesa na conta final.",
+        "reino-unido": "No Reino Unido, fábricas pagam taxa pelo carbono solto no ar, além de taxa sobre o lixo.",
+        "europa": "Na Europa, grandes fábricas compram cotas de carbono e produtos poluentes de fora pagam taxa extra.",
+        "america-latina": "Na América Latina, poucos países taxam o carbono. Eles temem subir o preço da comida e do frete.",
+        "global": "Países escolhem entre cobrar taxas altas de quem polui ou dar prêmios para facilitar a troca limpa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_04": {
+      "q": "Regras ambientais para aprovar casas, estradas e redes de luz devem ser mais rápidas e simples.",
+      "plain": "Obras úteis começam logo, em vez de ficar anos paradas esperando papéis e vistorias ambientais.",
+      "analogy": "É como evitar que o conserto de uma ponte essencial leve cinco anos preso em carimbos repetidos.",
+      "agree": "Você acha que muita demora encarece moradias, obras públicas e até linhas de energia limpa.",
+      "disagree": "Você acha que aprovar às pressas aumenta o risco de rios poluídos, desmatamento e barragens rompidas.",
+      "agreeEx": "Leis com prazo curto para aprovar obras de casas, estradas e redes de luz.",
+      "disagreeEx": "Exigir estudos longos e audiências com moradores antes de liberar qualquer grande obra.",
+      "note": "Não é acabar com as regras ambientais, e sim acelerar a aprovação das obras.",
+      "ctx": {
+        "brasil": "No Brasil, o Congresso debate mudar a lei para encurtar o tempo de aprovar obras grandes.",
+        "estados-unidos": "Nos Estados Unidos, há debates para aprovar mais rápido linhas de luz, minas e estradas.",
+        "portugal": "Em Portugal, o país busca aprovar rápido usinas solares e obras, mantendo controle ambiental.",
+        "reino-unido": "No Reino Unido, planos para fazer mais casas geram debate sobre aliviar regras da natureza.",
+        "europa": "Na Europa, leis pedem aprovação mais rápida para redes de energia limpa sem soltar a mão de rios.",
+        "america-latina": "Na América Latina, atrasos em obras públicas disputam com o direito de ouvir povos locais antes.",
+        "global": "Governos tentam unir a pressa por casas e luz com o tempo certo de estudos da natureza."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_05": {
+      "q": "O mundo deve parar novos projetos de petróleo e carvão já, mesmo custando caro para mudar.",
+      "plain": "Em vez de abrir novos poços de petróleo e minas de carvão, o país troca logo para energia limpa.",
+      "analogy": "É como fechar um cano que vaza logo e pagar o conserto agora, em vez de deixar vazar mais.",
+      "agree": "Você acha que novos poços prendem o planeta na poluição por décadas e agravam o clima.",
+      "disagree": "Você acha que cortar petróleo e carvão antes de ter troca barata causa apagões e inflação.",
+      "agreeEx": "Dinamarca e Costa Rica proibiram novas licenças para procurar petróleo e gás.",
+      "disagreeEx": "Países que abrem novos poços de petróleo e gás para gerar renda.",
+      "note": "Fala de parar novos projetos agora, não de desligar tudo de um dia para o outro.",
+      "ctx": {
+        "brasil": "No Brasil, há forte debate entre abrir novas áreas de óleo no mar e focar em energia limpa.",
+        "estados-unidos": "Nos Estados Unidos, a alta produção de óleo e gás divide quem quer frear poços novos agora.",
+        "portugal": "Em Portugal, usinas a carvão já fecharam, e o país aposta em vento, sol e água para gerar luz.",
+        "reino-unido": "No Reino Unido, partidos discutem se proíbem novas licenças de óleo e gás no Mar do Norte.",
+        "europa": "Na Europa, vários países fecham minas de carvão, mas outros ainda usam gás para não faltar luz.",
+        "america-latina": "Na América Latina, a Colômbia freia novos poços de óleo. Outros países ampliam a busca.",
+        "global": "O mundo se divide entre parar novos projetos de óleo e carvão ou usá-los como ponte de renda."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_06": {
+      "q": "Rios, terras e minérios devem ser explorados para gerar riqueza, em vez de ficarem intocados.",
+      "plain": "Em vez de deixar terras, rios e minérios intocados, a ideia é usá-los de forma organizada para viver melhor.",
+      "analogy": "É como cuidar de uma fazenda e usar sua madeira e água para construir casas e escolas na cidade.",
+      "agree": "Você acha que casas, escolas, luz e comida dependem de tirar bens da natureza.",
+      "disagree": "Você acha que ver a natureza só como estoque de coisas destrói o equilíbrio vivo do planeta.",
+      "agreeEx": "Políticas focadas em usar água, solo e minérios para gerar obras, empregos e conforto.",
+      "disagreeEx": "Leis que deixam parte das matas livre de uso humano pelo valor dela.",
+      "note": "Não defende destruir tudo, mas diz que a natureza serve às necessidades humanas.",
+      "ctx": {
+        "brasil": "No Brasil, grupos debatem até onde usar rios e solos para produzir sem perder florestas nativas.",
+        "estados-unidos": "Nos Estados Unidos, terras públicas alternam entre reservas intocadas e áreas de madeira e minério.",
+        "portugal": "Em Portugal, matas de eucalipto e pinho para venda dividem opiniões sobre cuidar do solo.",
+        "reino-unido": "No Reino Unido, o uso antigo do campo disputa com ideias de devolver áreas à vida selvagem.",
+        "europa": "Na Europa, leis tentam conciliar fazendas e fábricas com áreas de natureza recuperada e intocada.",
+        "america-latina": "Na América Latina, planos de usar minérios e terras para crescer chocam com a defesa da natureza.",
+        "global": "Duas visões se chocam: ver a natureza como fonte de uso humano ou como algo com limite próprio."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_07": {
+      "q": "O cuidado com bichos deve limitar fazendas de gado em massa e novos pastos.",
+      "plain": "Regras em defesa dos animais e da fauna limitariam criações apertadas em massa e novas áreas de pasto.",
+      "analogy": "É como proibir gaiolas apertadas e derrubada de mata para pasto, mesmo que a carne fique mais cara.",
+      "agree": "Você acha que isso evita maus-tratos, salva bichos do mato e corta o desmate.",
+      "disagree": "Você acha que limites duros encarecem carnes, leite e ovos e cortam a renda do campo.",
+      "agreeEx": "Na União Europeia, há regras rígidas de espaço para animais e freio ao desmatamento.",
+      "disagreeEx": "Criações em alta escala focadas em produzir carne, frango e leite bem mais baratos.",
+      "note": "Não é sobre proibir comer carne, e sim limitar como os animais são criados e a terra usada.",
+      "ctx": {
+        "brasil": "No Brasil, o peso da pecuária na economia convive com cobranças para evitar desmatamento e maus-tratos.",
+        "estados-unidos": "Nos Estados Unidos, grandes confinamentos barateiam a carne, mas sofrem pressão de leis estaduais.",
+        "portugal": "Em Portugal, regras europeias de cuidado com bichos convivem com a tradição da criação no campo.",
+        "reino-unido": "No Reino Unido, leis reconhecem a dor dos bichos e cobram mais espaço em granjas e fazendas.",
+        "europa": "Na Europa, regras duras restringem gaiolas apertadas e barram carne vinda de áreas desmatadas.",
+        "america-latina": "Na América Latina, criar gado gera vendas para fora, mas gera briga por terras e matas.",
+        "global": "O debate opõe o cuidado ético com bichos e matas à produção de carne farta e barata."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_08": {
+      "q": "Países pobres devem focar em fábricas e obras antes de aceitar metas duras do clima.",
+      "plain": "Países que ainda fazem esgoto, estradas e fábricas teriam direito de crescer antes de frear poluição.",
+      "analogy": "É como deixar quem ainda constrói o telhado da casa terminar a obra antes de trocar os aparelhos.",
+      "agree": "Você acha que países ricos já poluíram muito para crescer, e frear os pobres mantém a desigualdade.",
+      "disagree": "Você acha que secas e cheias fortes castigam os países pobres primeiro se tudo seguir igual.",
+      "agreeEx": "Países pobres pedindo espaço para crescer em fábricas nas cúpulas do clima.",
+      "disagreeEx": "Acordos que pedem cortes rápidos de poluição para todos os países ao mesmo tempo.",
+      "note": "Não nega o problema do clima, mas coloca sair da pobreza em primeiro lugar nesses países.",
+      "ctx": {
+        "brasil": "O Brasil cobra que países ricos paguem mais pela troca limpa, defendendo o direito de crescer.",
+        "estados-unidos": "Nos Estados Unidos, críticos reclamam de cortar fumaça enquanto países em alta poluem mais.",
+        "portugal": "Em Portugal, o debate foca em apoiar países de língua portuguesa a crescer com energia limpa.",
+        "reino-unido": "No Reino Unido, governos discutem quanto dinheiro enviar para ajudar países pobres a limpar sua luz.",
+        "europa": "Na Europa, taxas verdes sobre compras de fora geram atrito com países pobres que vendem bens.",
+        "america-latina": "Na América Latina, governos defendem usar seus próprios recursos para pagar escolas, saúde e obras.",
+        "global": "Nas cúpulas do clima, países ricos e pobres debatem quem deve cortar fumaça primeiro e pagar a conta."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_09": {
+      "q": "Leis devem exigir bens que durem mais e sejam reciclados, cortando coisas descartáveis.",
+      "plain": "Governos exigiriam que celulares, roupas e aparelhos durem mais e sejam reciclados, em vez de ir rápido para o lixo.",
+      "analogy": "É como obrigar marcas a fazer eletrodomésticos que durem quinze anos com peça de troca, em vez de quebrar logo.",
+      "agree": "Você acha que isso diminui o lixo nas ruas e economiza água, energia e minérios da natureza.",
+      "disagree": "Você acha que exigir produtos mais duráveis e reciclagem deixa as coisas mais caras para quem compra.",
+      "agreeEx": "Leis na Europa que dão direito ao conserto e exigem reciclar lixo.",
+      "disagreeEx": "Deixar empresas e clientes comprarem e trocarem produtos livremente, sem cotas na lei.",
+      "note": "Não proíbe comprar coisas novas, mas combate produtos feitos para quebrar rápido.",
+      "ctx": {
+        "brasil": "No Brasil, a lei pede a volta de embalagens para reciclar, mas a taxa de reuso ainda é baixa.",
+        "estados-unidos": "Nos Estados Unidos, vários estados aprovaram leis de direito ao conserto para celulares e máquinas.",
+        "portugal": "Em Portugal, metas europeias aumentam a cobrança sobre plástico descartável e exigem mais reciclagem.",
+        "reino-unido": "No Reino Unido, plásticos descartáveis foram banidos aos poucos e marcas pagam pelo lixo gerado.",
+        "europa": "Na Europa, leis novas obrigam celular com bateria fácil de trocar e dão direito de conserto.",
+        "america-latina": "Na América Latina, cresce a pressão para banir plásticos de uso único e apoiar catadores.",
+        "global": "Vários países trocam o modelo de usar e jogar fora por regras de conserto e reciclagem."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_10": {
+      "q": "Crescer a produção gera riqueza para limpar o ambiente depois, melhor do que frear o consumo.",
+      "plain": "Mais fábricas e renda trazem dinheiro para limpar o país depois, mantendo o consumo de hoje ativo.",
+      "analogy": "É como aumentar primeiro a renda da oficina para depois ter dinheiro de sobra para instalar filtros limpos.",
+      "agree": "Você acha que países mais ricos têm dinheiro sobrando para limpar rios, plantar matas e usar energia limpa.",
+      "disagree": "Você acha que crescer sem fim seca a água e esquenta a Terra antes de limpar.",
+      "agreeEx": "Países ricos que hoje têm rios mais limpos após décadas de forte crescimento industrial.",
+      "disagreeEx": "Visão dos limites da Terra, que pede freio no uso de bens naturais.",
+      "note": "Não é contra limpar o ambiente. Diz que a riqueza do crescimento paga essa conta depois.",
+      "ctx": {
+        "brasil": "No Brasil, defensores do crescimento dizem que só um país mais rico consegue limpar seus rios.",
+        "estados-unidos": "Nos Estados Unidos, é forte a ideia de que riqueza e técnica resolvem o lixo sem cortar consumo.",
+        "portugal": "Em Portugal, busca-se crescer no turismo e na indústria ao mesmo tempo em que se limpa a rede de luz.",
+        "reino-unido": "No Reino Unido, a economia cresceu nas últimas décadas enquanto o país cortava parte da fumaça local.",
+        "europa": "Na Europa, o bloco aposta no crescimento verde, mas estudos duvidam que dê para crescer sem fim.",
+        "america-latina": "Na América Latina, governos veem o crescimento rápido como saída urgente antes de frear a produção.",
+        "global": "Economistas se dividem: a riqueza ajuda a limpar a Terra ou crescer sem freio rompe seus limites?"
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_11": {
+      "q": "Cidades devem tirar faixas de carro para pôr mais árvores, parques e ônibus limpos.",
+      "plain": "Ruas e vagas de carros dariam lugar a áreas verdes, ciclovias e transporte coletivo que polui menos.",
+      "analogy": "É como trocar duas faixas de asfalto quente no bairro por árvores, um parque e uma linha de ônibus.",
+      "agree": "Você acha que mais verde e menos carros refrescam a cidade, limpam o ar e reduzem enchentes.",
+      "disagree": "Você acha que fechar ruas para carros atrapalha entregas, lojas e quem precisa dirigir para trabalhar.",
+      "agreeEx": "Paris e Barcelona fecharam ruas a carros para abrir áreas verdes e ciclovias.",
+      "disagreeEx": "Cidades que abrem mais pistas, viadutos e vagas para carros.",
+      "note": "Não proíbe ter carro, mas muda a prioridade do espaço nas ruas da cidade.",
+      "ctx": {
+        "brasil": "No Brasil, grandes cidades debatem trocar faixas de carros por faixas de ônibus, ciclovias e árvores.",
+        "estados-unidos": "Nos Estados Unidos, cidades feitas para carros tentam abrir espaço para trens e parques, com resistência.",
+        "portugal": "Em Portugal, Lisboa e Porto fecham ruas centrais a carros para ampliar calçadas, elétricos e parques.",
+        "reino-unido": "No Reino Unido, zonas de ar limpo cobram taxa de carros antigos, gerando debate forte.",
+        "europa": "Na Europa, capitais reduzem vagas na rua e trocam o asfalto por parques contra ondas de calor.",
+        "america-latina": "Na América Latina, cidades como Bogotá ampliam ciclovias e ônibus rápidos contra o trânsito.",
+        "global": "Cidades no mundo todo disputam cada metro de rua entre carros ou parques e ônibus."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_12": {
+      "q": "Grandes fazendas de alta colheita são vitais para ter comida farta e barata nas cidades.",
+      "plain": "Plantar em larga escala com adubos e defensivos rende mais por área e evita que os alimentos fiquem caros.",
+      "analogy": "É como escolher o jeito de plantar que colhe mais sacos no mesmo terreno para o arroz custar menos.",
+      "agree": "Você acha que colher muito por área evita falta de comida e segura os preços.",
+      "disagree": "Você acha que lavouras intensivas desgastam a terra, sujam a água e matam abelhas e outros bichos.",
+      "agreeEx": "Fazendas de grande escala que abastecem mercados locais e exportam grãos a preço baixo.",
+      "disagreeEx": "Apoios para trocar veneno pesado por cultivo orgânico e natural.",
+      "note": "Não é contra cuidar do solo, mas prioriza colher muito e barato para alimentar milhões.",
+      "ctx": {
+        "brasil": "No Brasil, grandes fazendas garantem comida e vendas externas, mas geram debates sobre venenos.",
+        "estados-unidos": "Nos Estados Unidos, grandes lavouras de milho e soja dão comida barata com uso forte de químicos.",
+        "portugal": "Em Portugal, pequenos sítios tradicionais dividem espaço com grandes campos de azeite e fruta.",
+        "reino-unido": "No Reino Unido, o governo paga fazendas que cuidam do solo, mas tenta manter a comida barata.",
+        "europa": "Na Europa, protestos do campo frearam planos de cortar pela metade o uso de venenos agrícolas.",
+        "america-latina": "Na América Latina, grandes lavouras de soja geram renda, mas preocupam comunidades rurais.",
+        "global": "O mundo tenta unir colheitas altas para baratear a comida com o cuidado do solo e das abelhas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_13": {
+      "q": "Precisamos produzir e gastar menos coisas, pois os bens da Terra têm limite.",
+      "plain": "Em vez de produzir e comprar sempre mais, o mundo teria de frear para poupar a natureza.",
+      "analogy": "É como viajar numa nave com água contada, onde é preciso gastar menos a cada semana.",
+      "agree": "Você acha que os bens da Terra acabam e crescer sem limite traz crises graves.",
+      "disagree": "Você acha que frear a economia trava salários, corta vagas e deixa gente sem o básico.",
+      "agreeEx": "Grupos de economia ecológica que defendem diminuir o consumo de energia e materiais.",
+      "disagreeEx": "Governos que medem o sucesso pela alta contínua da produção e do consumo.",
+      "note": "Não pede volta ao passado, mas propõe frear o volume total de coisas produzidas.",
+      "ctx": {
+        "brasil": "No Brasil, poucos defendem encolher a economia, pois milhões ainda buscam renda e moradia.",
+        "estados-unidos": "Nos Estados Unidos, a ideia de gastar e produzir menos tem pouco apoio fora de grupos de estudo.",
+        "portugal": "Em Portugal, grupos jovens debatem cortar excessos de compras diante de crises no clima e na água.",
+        "reino-unido": "No Reino Unido, alguns economistas sugerem focar em saúde e bem-estar em vez de crescer o PIB.",
+        "europa": "Na Europa, estudos discutem se é possível cortar emissões no prazo mantendo o mesmo consumo.",
+        "america-latina": "Na América Latina, ideias de bem viver dão valor a menos acúmulo de bens e respeito à natureza.",
+        "global": "Uma minoria propõe reduzir a produção global, enquanto a maioria busca crescer com técnicas limpas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_14": {
+      "q": "Fábricas vitais devem atuar livres de metas do clima e pagar só por danos diretos.",
+      "plain": "O governo deixa fábricas livres de metas do clima. A empresa só paga se alguém provar dano direto.",
+      "analogy": "É como a fábrica só pagar multa se sujar o quintal vizinho, livre de regras gerais para o ar.",
+      "agree": "Você acha que regras gerais travam empregos e fábricas, e danos diretos já vão à Justiça.",
+      "disagree": "Você acha que fumaça e calor afetam o mundo todo juntos e pedem regras gerais antes.",
+      "agreeEx": "Planos para tirar leis do clima e julgar só danos diretos na Justiça.",
+      "disagreeEx": "Leis nacionais que impõem tetos de poluição para todas as indústrias ao mesmo tempo.",
+      "note": "É contra leis gerais do clima. Foca só em punir quem causar dano direto.",
+      "ctx": {
+        "brasil": "No Brasil, leis ambientais amplas já existem, mas grupos pedem menos travas sobre áreas produtivas.",
+        "estados-unidos": "Nos Estados Unidos, juízes limitaram o poder de agências para criar metas gerais de clima.",
+        "portugal": "Em Portugal, leis da Europa impõem regras antes do dano. Pouca gente quer liberar fábricas.",
+        "reino-unido": "No Reino Unido, alguns grupos pedem cortar metas do clima e punir só poluição local.",
+        "europa": "Na Europa, vale a regra de evitar riscos antes, em vez de esperar danos diretos na Justiça.",
+        "america-latina": "Na América Latina, fiscalização fraca faz empresas pagarem só depois que o dano ocorre.",
+        "global": "Há um choque entre impor limites climáticos antes ou só cobrar após dano direto provado."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_15": {
+      "q": "Grandes rios e matas devem ter direitos na lei para barrar obras que os destruam.",
+      "plain": "A natureza deixa de ser só um bem para ter direitos na lei, acima de obras humanas.",
+      "analogy": "É como reconhecer que um rio tem o direito de seguir vivo e limpo antes de qualquer fábrica usá-lo.",
+      "agree": "Você acha que dar direitos à natureza protege rios e matas contra interesses de lucro rápido.",
+      "disagree": "Você acha que dar direitos legais a rios e matas cria confusão na Justiça e trava obras necessárias.",
+      "agreeEx": "No Equador e na Nova Zelândia, rios e florestas ganharam direitos próprios na lei.",
+      "disagreeEx": "Leis que tratam rios e terras como bens comuns geridos por donos.",
+      "note": "Não dá voto a árvores, mas permite defender rios e matas na Justiça em nome deles.",
+      "ctx": {
+        "brasil": "No Brasil, algumas cidades já aprovaram leis locais dando direitos próprios a rios e lagoas.",
+        "estados-unidos": "Nos Estados Unidos, poucas cidades tentaram dar direitos a lagos, mas juízes costumam barrar.",
+        "portugal": "Em Portugal, a lei maior protege o ambiente como direito humano, sem dar voz própria a rios.",
+        "reino-unido": "No Reino Unido, grupos locais pedem cartas de direitos para rios sujos por esgoto e fazendas.",
+        "europa": "Na Europa, a Espanha deu direitos próprios à lagoa Mar Menor para tentar salvá-la da poluição.",
+        "america-latina": "Na América Latina, Equador e Colômbia dão direitos próprios na lei a rios e matas.",
+        "global": "Cresce pelo mundo a ideia de dar direitos legais a rios e matas para barrar destruições."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_16": {
+      "q": "Devemos apoiar novas minas de lítio, cobre e ferro, mesmo mudando a paisagem da região.",
+      "plain": "A mineração de metais usados em fios, baterias e prédios deve avançar forte, mesmo mudando a paisagem onde fica a mina.",
+      "analogy": "É como abrir uma pedreira para construir casas e baterias na região e recuperar o terreno depois.",
+      "agree": "Você acha que cobre, ferro e lítio são base de celulares, hospitais, carros e redes de luz.",
+      "disagree": "Você acha que grandes minas sujam rios, tiram casas de moradores e criam risco de lama.",
+      "agreeEx": "Planos de acelerar minas de lítio e cobre para indústrias e baterias elétricas.",
+      "disagreeEx": "Proibições de mineração em regiões com nascentes de água ou matas sensíveis.",
+      "note": "Mostra que até placas solares e baterias limpas exigem muita mineração.",
+      "ctx": {
+        "brasil": "No Brasil, grandes minas de ferro e lítio geram bilhões, mas barragens quebradas cobram cuidado.",
+        "estados-unidos": "Nos Estados Unidos, o governo apoia minas locais de lítio e cobre para comprar menos de fora.",
+        "portugal": "Em Portugal, projetos de tirar lítio no norte enfrentam protestos de moradores de áreas rurais.",
+        "reino-unido": "No Reino Unido, há planos de reabrir minas de lítio e estanho para abastecer fábricas locais.",
+        "europa": "Na Europa, uma lei nova busca tirar mais metais no bloco para fazer baterias e energia limpa.",
+        "america-latina": "Na América Latina, Chile, Peru e Bolívia debatem como tirar cobre e lítio sem secar águas locais.",
+        "global": "A busca por baterias e redes limpas faz disparar a corrida global por lítio, cobre e metais raros."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_17": {
+      "q": "Ajudas e descontos públicos para petróleo e carvão devem acabar, indo para plantar matas e salvar rios.",
+      "plain": "O dinheiro público que hoje barateia óleo e carvão passa a pagar o plantio de matas.",
+      "analogy": "É como parar de dar desconto em cigarro e usar essa verba para cuidar do parque e da saúde do bairro.",
+      "agree": "Você acha errado usar verba pública para baratear petróleo e carvão, que esquentam o clima.",
+      "disagree": "Você acha que cortar ajudas ao diesel faz o frete e a comida subirem logo.",
+      "agreeEx": "Metas do G20 para tirar aos poucos os descontos dados a óleo e carvão.",
+      "disagreeEx": "Governos que dão desconto no diesel e no gás para segurar preços.",
+      "note": "Não pede novos impostos, e sim mudar para onde vai o dinheiro público já gasto.",
+      "ctx": {
+        "brasil": "No Brasil, há debates sobre tirar descontos de óleo e gás para usar a verba em matas.",
+        "estados-unidos": "Nos Estados Unidos, o setor de óleo ainda mantém apoios antigos, junto com novas verbas limpas.",
+        "portugal": "Em Portugal, o governo reduz descontos no diesel e direciona verba para matas e transporte.",
+        "reino-unido": "No Reino Unido, grupos ambientais cobram o fim de descontos de imposto para empresas de óleo no mar.",
+        "europa": "Na Europa, países tentam cortar ajudas a combustíveis sujos, mas recuam quando a luz sobe.",
+        "america-latina": "Na América Latina, manter gás e diesel baratos pesa nas contas e gera protestos se cair.",
+        "global": "Países ainda gastam bilhões por ano para baratear óleo e carvão no mundo todo."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_18": {
+      "q": "Grandes usinas de rio e gás valem a pena se derem luz barata e firme.",
+      "plain": "Evitar apagões e manter a luz barata vem antes dos impactos que grandes barragens e usinas a gás causam.",
+      "analogy": "É como construir uma grande barragem para evitar falta de luz em hospitais e fábricas, mesmo alagando parte do vale.",
+      "agree": "Você acha que falta de luz paralisa hospitais, escolas e fábricas e sobe todos os preços.",
+      "disagree": "Você acha que grandes barragens alagam matas e casas, e que o gás segue aquecendo o planeta.",
+      "agreeEx": "Países que constroem grandes hidrelétricas e térmicas a gás como base firme de energia.",
+      "disagreeEx": "Países que barram grandes represas e térmicas para apostar em placas solares e ventos.",
+      "note": "Foca no conflito entre energia firme e barata agora contra alagamentos e gases do clima.",
+      "ctx": {
+        "brasil": "No Brasil, grandes represas geram a maior parte da luz, com usinas a gás ligadas na seca.",
+        "estados-unidos": "Nos Estados Unidos, usinas a gás tomaram lugar do carvão para dar luz firme quando o vento cai.",
+        "portugal": "Em Portugal, barragens ajudam a guardar energia e segurar a rede junto com sol e vento.",
+        "reino-unido": "No Reino Unido, usinas a gás ainda dão firmeza à rede enquanto novas fontes limpas crescem.",
+        "europa": "Na Europa, o gás ajuda a evitar apagões, mas países buscam depender menos dele por clima e política.",
+        "america-latina": "Na América Latina, grandes represas geram atrito entre governos e povos das áreas alagadas.",
+        "global": "Redes de luz no mundo debatem como ter energia 24 horas sem depender de barragens e gás."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "ecologia_19": {
+      "q": "Economia e natureza devem andar juntas, com metas firmes por fases para matas e empregos.",
+      "plain": "O país cumpre metas ambientais na lei aos poucos. Isso protege matas sem cortar empregos de vez.",
+      "analogy": "É como reformar a fábrica ano a ano com metas verdes na lei, mantendo o time de pé.",
+      "agree": "Você acha que metas graduais e firmes protegem o clima e dão tempo para as pessoas se adaptarem.",
+      "disagree": "Quem quer ação urgente acha lento demais. Quem quer produzir livre rejeita metas na lei.",
+      "agreeEx": "Planos do clima com metas por fases e apoio para treinar trabalhadores.",
+      "disagreeEx": "Parar indústrias poluentes de uma vez só ou cancelar todas as metas ambientais.",
+      "note": "Este é um meio-termo com regras firmes: combina proteção da natureza com cuidado pelos empregos.",
+      "ctx": {
+        "brasil": "No Brasil, planos verdes tentam unir metas de desmate zero com novas vagas na indústria.",
+        "estados-unidos": "Nos Estados Unidos, planos graduais buscam trocar energia suja por limpa criando vagas em fábricas.",
+        "portugal": "Em Portugal, a lei do clima fixa metas por fases até 2050, com fundos para apoiar regiões.",
+        "reino-unido": "No Reino Unido, planos de carbono em etapas de cinco anos guiam a troca sem choques bruscos.",
+        "europa": "Na Europa, o Pacto Verde cria metas obrigatórias por fases junto com um fundo de transição justa.",
+        "america-latina": "Na América Latina, países buscam planos em fases que protejam matas e gerem renda local.",
+        "global": "Muitos governos buscam caminhos do meio com metas em fases que protejam matas e empregos."
+      },
+      "scopeChange": "Trocou 'vinculantes' por 'metas firmes' mantendo a ideia de obrigação gradual.",
+      "lowConfidence": []
+    },
+    "ecologia_20": {
+      "q": "Devemos crescer com fábricas limpas e regras leves, evitando cortes que subam muito os preços.",
+      "plain": "A meta é produzir mais e trocar máquinas aos poucos. Isso evita proibições duras que subam os preços.",
+      "analogy": "É como pôr filtro limpo na fábrica enquanto ela cresce, mantendo salário e comida barata.",
+      "agree": "Você acha que dá para cuidar do essencial no clima mantendo comida e luz acessíveis.",
+      "disagree": "Quem foca no clima acha regras leves fracas. Quem quer liberdade total rejeita qualquer regra.",
+      "agreeEx": "Apoios para fábricas trocarem máquinas velhas por modelos que gastam menos luz.",
+      "disagreeEx": "Proibições ambientais muito duras de imediato ou ausência total de regras para empresas.",
+      "note": "Este é um meio-termo voltado ao crescimento: aceita cuidados ambientais leves, desde que não pesem no bolso.",
+      "ctx": {
+        "brasil": "No Brasil, setores rurais e fabris querem modernizar sem travas que subam o preço da comida.",
+        "estados-unidos": "Nos Estados Unidos, empresas preferem trocar máquinas para gastar menos luz em vez de proibições.",
+        "portugal": "Em Portugal, governos buscam regras verdes moderadas para manter lojas, hotéis e fábricas fortes.",
+        "reino-unido": "No Reino Unido, medidas verdes são adiadas quando ameaçam pesar na conta mensal das famílias.",
+        "europa": "Na Europa, alguns governos pedem pausa em novas regras verdes para proteger preços e empregos.",
+        "america-latina": "Na América Latina, países limpam a produção aos poucos para não frear renda e empregos.",
+        "global": "Governos moderados apostam em produzir mais com técnica limpa, evitando cortes que pesem no bolso."
+      },
+      "scopeChange": "Trocou 'salvaguardas proporcionais' por 'regras leves' para manter linguagem simples.",
+      "lowConfidence": []
+    }
+  }
+}

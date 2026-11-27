@@ -1,0 +1,425 @@
+{
+  "axisId": "moral",
+  "items": {
+    "moral_01": {
+      "q": "Casais do mesmo sexo devem ter o mesmo direito de casar e adotar que qualquer casal.",
+      "plain": "A lei de família valeria igual para qualquer casal, permitindo casar no cartório e adotar filhos sem diferença.",
+      "analogy": "É como dois adultos que cuidam bem de uma casa terem direito ao mesmo contrato, seja quem forem.",
+      "agree": "Você acha que amor, cuidado e proteção legal dão segurança para as crianças e igualdade para todos.",
+      "disagree": "Você acha que o casamento tradicional entre homem e mulher tem papel único que a lei deve preservar.",
+      "agreeEx": "Mais de 35 países nas Américas e na Europa, como Brasil, Portugal e Estados Unidos.",
+      "disagreeEx": "Países do Leste Europeu e da Ásia onde a lei restringe o casamento a homem e mulher.",
+      "note": "Fala só de casamento civil no cartório, e não obriga igreja nenhuma a fazer festa.",
+      "ctx": {
+        "brasil": "No Brasil, casais do mesmo sexo podem casar no cartório e adotar desde decisões da Justiça entre 2011 e 2015.",
+        "estados-unidos": "Nos Estados Unidos, o casamento entre pessoas do mesmo sexo virou lei em todo o país em 2015.",
+        "portugal": "Em Portugal, o parlamento aprovou o casamento civil entre pessoas do mesmo sexo em 2010 e a adoção em 2016.",
+        "reino-unido": "No Reino Unido, casais do mesmo sexo têm direito ao casamento civil e à adoção em todas as regiões.",
+        "europa": "No oeste da Europa a lei garante o casamento igual, mas países do leste proíbem essa união.",
+        "america-latina": "Argentina, Uruguai, Brasil, Colômbia, Chile e México garantem o casamento civil e a adoção para todos os casais.",
+        "global": "Mais de trinta países dão direito igual ao casamento, enquanto muitos outros mantêm o limite antigo."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_02": {
+      "q": "A família tradicional e a firmeza dos pais são a base mais segura para criar filhos.",
+      "plain": "Manter o modelo clássico de família e a liderança dos pais ajuda mais no crescimento das crianças do que novos modelos.",
+      "analogy": "É como confiar na estrutura de uma casa feita com vigas antigas que resistiram por muitas gerações.",
+      "agree": "Você acha que lares estáveis com pais presentes reduzem problemas na escola, pobreza e insegurança emocional.",
+      "disagree": "Você acha que mães solo, avós e outros casais também criam filhos muito bem quando têm apoio.",
+      "agreeEx": "Políticas na Hungria e na Polônia que dão bônus e apoio especial a famílias tradicionais.",
+      "disagreeEx": "Leis que apoiam e reconhecem de forma igual todos os tipos de família.",
+      "note": "Fala de autoridade responsável para educar, não apoia violência nem maus-tratos dentro de casa.",
+      "ctx": {
+        "brasil": "No Brasil, há muitos lares chefiados por mães solo e avós, enquanto grupos políticos defendem o modelo tradicional.",
+        "estados-unidos": "Nos Estados Unidos, debates políticos dividem quem defende a família tradicional e quem apoia novos formatos.",
+        "portugal": "Em Portugal, a lei reconhece diversos formatos de família, mas a importância da família segue valorizada.",
+        "reino-unido": "No Reino Unido, pesquisas mostram apoio social a vários tipos de lar, junto a debates sobre o papel dos pais.",
+        "europa": "Países do Leste Europeu destacam a família tradicional nas leis. O Ocidente apoia igualmente diferentes formatos de lar.",
+        "america-latina": "Na região, famílias extensas com avós e tios são comuns, ao lado da defesa política do modelo clássico.",
+        "global": "O mundo debate se políticas devem focar na família tradicional ou apoiar qualquer formato de lar que cuide de crianças."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_03": {
+      "q": "Mulheres devem ter direito legal ao aborto seguro nas primeiras semanas de gravidez.",
+      "plain": "A mulher e seu médico decidiriam juntos sobre a gravidez inicial, fora do código penal.",
+      "analogy": "É como um adulto ter a palavra final sobre procedimentos no próprio corpo, sem a polícia decidir por ele.",
+      "agree": "Você acha que proibir não impede abortos e só empurra mulheres pobres para clínicas clandestinas perigosas.",
+      "disagree": "Você acha que a vida já existe desde o início da gravidez e merece proteção da lei contra o aborto.",
+      "agreeEx": "Canadá, Uruguai e maior parte da Europa permitem aborto legal e seguro no começo da gravidez.",
+      "disagreeEx": "Países como El Salvador e Polônia mantêm proibições ou regras muito rígidas contra o aborto.",
+      "note": "Fala só das primeiras semanas de gravidez, não de qualquer momento até o parto.",
+      "ctx": {
+        "brasil": "No Brasil, o aborto só é permitido por lei em caso de risco de morte, estupro ou feto sem cérebro.",
+        "estados-unidos": "Nos Estados Unidos, a Suprema Corte acabou com o direito nacional ao aborto em 2022, deixando cada estado decidir.",
+        "portugal": "Em Portugal, desde um referendo em 2007, a mulher pode interromper a gravidez até a décima semana.",
+        "reino-unido": "No Reino Unido, o aborto legal e seguro é garantido pelo sistema de saúde desde 1967 na maior parte do país.",
+        "europa": "França, Espanha e países nórdicos garantem o aborto nas primeiras semanas. Malta e Polônia têm leis bem restritas.",
+        "america-latina": "Uruguai, Argentina e México ampliaram o aborto na lei, mas países centrais proíbem tudo.",
+        "global": "Leis sobre aborto variam muito entre acesso livre no início da gravidez e proibição total."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_04": {
+      "q": "Mudar costumes antigos rápido demais traz mais confusão e perda de raízes do que ganhos.",
+      "plain": "É mais seguro mudar costumes e regras morais devagar do que quebrar tradições antigas de uma só vez.",
+      "analogy": "É como entender por que uma cerca foi posta no terreno antes de sair derrubando tudo às pressas.",
+      "agree": "Você acha que costumes levam séculos para funcionar bem e mantêm a convivência estável e previsível.",
+      "disagree": "Você acha que esperar demais manteve injustiças por séculos, como proibir o voto feminino e direitos civis.",
+      "agreeEx": "Grupos conservadores que defendem mudanças lentas para manter os costumes seguros.",
+      "disagreeEx": "Grupos progressistas que buscam mudanças rápidas para vencer preconceitos antigos.",
+      "note": "Não é contra qualquer mudança, só defende que ela aconteça aos poucos e com cuidado.",
+      "ctx": {
+        "brasil": "No Brasil, mudanças rápidas em costumes e comportamento dividem jovens das cidades grandes e regiões mais tradicionais.",
+        "estados-unidos": "Nos Estados Unidos, disputas culturais opõem quem pede mudanças sociais rápidas e quem defende costumes antigos.",
+        "portugal": "Em Portugal, mudanças legais em costumes conviveram com respeito forte às festas e tradições locais.",
+        "reino-unido": "No Reino Unido, a tradição de reformar leis aos poucos divide espaço com pressões por mudanças rápidas.",
+        "europa": "Países europeus vivem choque entre capitais muito progressistas e regiões do interior ligadas a costumes antigos.",
+        "america-latina": "Na região, novos direitos nos últimos anos causaram reação forte de grupos tradicionais.",
+        "global": "Sociedades debatem o ritmo ideal das mudanças culturais entre inovar rápido ou preservar costumes."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_05": {
+      "q": "O governo deve agir por salários iguais e mais mulheres na política e na chefia.",
+      "plain": "Apenas escrever na lei não basta. O governo criaria regras para cortar a diferença entre homens e mulheres.",
+      "analogy": "É como ajustar a altura dos degraus para que todo mundo consiga subir ao mesmo palco sem tropeçar.",
+      "agree": "Você acha que barreiras antigas ainda deixam mulheres com salários menores e menos cargos de chefia.",
+      "disagree": "Você acha que cotas e metas atrapalham escolhas livres de trabalho e passam por cima do mérito individual.",
+      "agreeEx": "Países nórdicos que dividem licença-maternidade entre pai e mãe e cobram paridade em empresas.",
+      "disagreeEx": "Países sem cotas nem metas de gênero, deixando empresas e eleitores escolherem livremente.",
+      "note": "Fala de abrir oportunidades iguais, não de proibir homens de trabalhar ou ocupar cargos.",
+      "ctx": {
+        "brasil": "No Brasil, há lei que exige salário igual para a mesma função e cota mínima de candidatas nas eleições.",
+        "estados-unidos": "Nos Estados Unidos, empresas adotam metas próprias de igualdade, mas há resistência política contra cotas oficiais.",
+        "portugal": "Em Portugal, a lei exige que grandes empresas e listas eleitorais tenham presença equilibrada de mulheres.",
+        "reino-unido": "No Reino Unido, empresas grandes precisam divulgar a diferença média de salários entre homens e mulheres.",
+        "europa": "A União Europeia aprovou regras para exigir mais mulheres em conselhos de empresas e transparência nos salários.",
+        "america-latina": "México, Argentina e Chile adotaram leis de paridade no parlamento para garantir metade das vagas a mulheres.",
+        "global": "Países escolhem entre criar cotas e leis de salário igual ou deixar o mercado e os eleitores decidirem."
+      },
+      "scopeChange": "Simplificou para igualdade salarial e de liderança para evitar pergunta dupla com tarefas domésticas.",
+      "lowConfidence": []
+    },
+    "moral_06": {
+      "q": "Escolas públicas devem focar nas matérias comuns e deixar moral e sexo para os pais.",
+      "plain": "Os pais, e não os professores da escola pública, devem conversar com os filhos sobre valores e sexualidade.",
+      "analogy": "É como pedir que a escola ensine bem matemática e leitura, enquanto a família ensina os valores dentro de casa.",
+      "agree": "Você acha que cada família tem valores próprios e a escola não deve impor uma visão moral aos filhos.",
+      "disagree": "Você acha que, fora da aula de ciências, muitos jovens ficam expostos a riscos de saúde e abuso.",
+      "agreeEx": "Regras em alguns estados americanos onde pais podem tirar filhos de aulas sobre sexualidade.",
+      "disagreeEx": "Escolas da Europa que dão aulas obrigatórias de saúde e cidadania para todos.",
+      "note": "Não impede aula de biologia básica sobre o corpo, foca em valores morais e sexualidade.",
+      "ctx": {
+        "brasil": "No Brasil, há disputa política sobre o que escolas podem ensinar a respeito de sexualidade, prevenção e família.",
+        "estados-unidos": "Nos Estados Unidos, leis locais dão aos pais o direito de vetar livros e aulas sobre gênero e sexualidade.",
+        "portugal": "Em Portugal, a escola tem aulas obrigatórias de cidadania e saúde sexual, mas alguns pais pedem dispensa.",
+        "reino-unido": "No Reino Unido, escolas ensinam relacionamentos e saúde, e os pais podem retirar filhos só da parte sexual.",
+        "europa": "Na Europa Ocidental, educação sexual é obrigatória como saúde pública. Na Hungria, leis restringem esses temas.",
+        "america-latina": "Na região, leis de educação sexual nas escolas enfrentam resistência de grupos que defendem controle dos pais.",
+        "global": "O debate decide se a escola deve prevenir riscos com aulas de saúde ou deixar esse tema só para os pais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_07": {
+      "q": "Cotas e vagas reservadas são certas para compensar perdas antigas de grupos excluídos.",
+      "plain": "Quem sofreu exclusão por gerações precisa de políticas específicas hoje para ter as mesmas chances dos outros.",
+      "analogy": "É como dar aulas extras e livros a alunos que ficaram anos sem escola para competirem de igual para igual.",
+      "agree": "Você acha que desvantagens acumuladas por séculos não somem sozinhas só com leis iguais no papel.",
+      "disagree": "Você acha que vagas por cor ou grupo dividem as pessoas e deixam de fora gente pobre de outros grupos.",
+      "agreeEx": "Cotas raciais em faculdades do Brasil e ações de inclusão nos Estados Unidos.",
+      "disagreeEx": "Países como a França, que proíbem critérios raciais e usam só a renda para dar bolsas.",
+      "note": "Não tira o valor do esforço pessoal, busca compensar pontos de partida muito desiguais.",
+      "ctx": {
+        "brasil": "No Brasil, universidades públicas e concursos reservam parte das vagas para pessoas negras, indígenas e de escola pública.",
+        "estados-unidos": "Nos Estados Unidos, a Suprema Corte proibiu usar raça como critério direto para entrar nas universidades em 2023.",
+        "portugal": "Em Portugal, a lei não usa cotas raciais em escolas, mas existem debates sobre racismo e falta de dados por cor.",
+        "reino-unido": "No Reino Unido, a lei proíbe cotas fixas, mas incentiva programas para ampliar oportunidades a minorias.",
+        "europa": "A França proíbe contar ou separar pessoas por raça na lei, focando auxílios apenas na renda da família.",
+        "america-latina": "Brasil e Colômbia adotam cotas e ações para povos indígenas e negros em universidades e órgãos públicos.",
+        "global": "Países escolhem entre cotas por raça e origem ou bolsas baseadas só na renda."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_08": {
+      "q": "Todos devem honrar as tradições, a história e os deveres do país antes dos desejos próprios.",
+      "plain": "Cuidar dos laços da comunidade e respeitar o passado do país importa mais do que cada um só pensar em si.",
+      "analogy": "É como cuidar bem da casa que os avós deixaram para a família antes de querer derrubar e refazer tudo.",
+      "agree": "Você acha que símbolos e deveres comuns dão senso de grupo e unem as pessoas contra o isolamento.",
+      "disagree": "Você acha que transformar o passado em obrigação moral abafa a chance de criticar erros da história.",
+      "agreeEx": "Escolas e festas cívicas no Japão e nos Estados Unidos que valorizam hinos, bandeiras e história local.",
+      "disagreeEx": "Debates na Europa e nas Américas que revisam estátuas e monumentos antigos sob olhar crítico.",
+      "note": "Pede respeito aos laços e deveres comuns, não proíbe ninguém de ter opinião própria.",
+      "ctx": {
+        "brasil": "No Brasil, há debates sobre hinos e desfiles cívicos nas escolas frente à revisão crítica do passado colonial.",
+        "estados-unidos": "Nos Estados Unidos, o juramento à bandeira nas escolas divide quem defende orgulho cívico e quem critica a história.",
+        "portugal": "Em Portugal, monumentos dos descobrimentos geram debate entre celebrar a história nacional e revisar o passado.",
+        "reino-unido": "No Reino Unido, museus e cidades discutem se devem manter ou explicar estátuas ligadas ao antigo império.",
+        "europa": "Países da Europa tentam juntar orgulho das tradições com crítica a guerras e erros antigos.",
+        "america-latina": "Na região, datas da independência seguem fortes, enquanto grupos indígenas e negros revisam heróis antigos.",
+        "global": "O mundo debate como honrar tradições nacionais sem esconder os erros cometidos no passado."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_09": {
+      "q": "Adultos lúcidos com doença sem cura devem ter o direito legal de escolher a morte assistida.",
+      "plain": "Quando não há chance de cura e a dor é extrema, o paciente adulto poderia pedir ajuda médica para morrer em paz.",
+      "analogy": "É como deixar um paciente lúcido recusar aparelhos dolorosos no fim da vida quando os médicos já tentaram tudo.",
+      "agree": "Você acha que isso evita meses de dor insuportável e respeita a escolha da pessoa até o fim.",
+      "disagree": "Você acha que liberar a morte assistida pode pressionar idosos sozinhos ou pobres a desistir da vida.",
+      "agreeEx": "Canadá, Países Baixos, Bélgica, Espanha e Portugal permitem morte assistida sob regras médicas rígidas.",
+      "disagreeEx": "Maioria dos países proíbe a eutanásia e oferece apenas remédios para aliviar a dor.",
+      "note": "Vale só para adultos conscientes com doença incurável, jamais sem pedido livre do paciente.",
+      "ctx": {
+        "brasil": "No Brasil, a morte assistida é proibida, mas o paciente pode recusar tratamentos que só prolongam o sofrimento.",
+        "estados-unidos": "Nos Estados Unidos, cerca de dez estados permitem que pacientes terminais recebam remédio médico para morrer em paz.",
+        "portugal": "Em Portugal, o parlamento aprovou a lei da morte medicamente assistida em 2023 para doentes graves incuráveis.",
+        "reino-unido": "No Reino Unido, a lei proíbe a morte assistida, mas o parlamento voltou a debater liberar para doentes terminais.",
+        "europa": "Países Baixos, Bélgica e Espanha permitem morte assistida. Outros países mantêm proibição e focam em alívio da dor.",
+        "america-latina": "A Colômbia e o Equador descriminalizaram a eutanásia por decisão judicial, enquanto o resto da região ainda proíbe.",
+        "global": "Pouco mais de dez países permitem morte assistida, com debates fortes sobre segurança de idosos e liberdade."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_10": {
+      "q": "Espaços separados para homens e mulheres em locais como vestiários e esportes têm valor real.",
+      "plain": "Manter áreas só de homens e só de mulheres, como vestiários e esportes, ajuda o convívio.",
+      "analogy": "É como manter provas só de homens e só de mulheres no esporte para ser justo.",
+      "agree": "Você acha que separar protege a privacidade, a calma e a justiça nos jogos de mulheres.",
+      "disagree": "Você acha que regras rígidas de sexo excluem pessoas trans de espaços comuns e do esporte.",
+      "agreeEx": "Regras de federações esportivas que usam o sexo biológico na categoria feminina.",
+      "disagreeEx": "Leis que permitem o acesso a espaços e categorias conforme a identidade de gênero declarada.",
+      "note": "Foca em vestiários, abrigos e esportes, não trata de separar homens e mulheres no trabalho.",
+      "ctx": {
+        "brasil": "No Brasil, banheiros, presídios e vagas no esporte geram debate entre regras por sexo biológico e identidade de gênero.",
+        "estados-unidos": "Nos Estados Unidos, vários estados criaram leis proibindo atletas trans em equipes escolares femininas.",
+        "portugal": "Em Portugal, escolas seguem leis de inclusão, enquanto clubes ajustam regras de jogos e provas.",
+        "reino-unido": "No Reino Unido, a lei protege espaços separados por sexo em abrigos e esportes em situações específicas.",
+        "europa": "Ligas da Europa cobram regras do corpo na prova feminina, mas protegem contra ofensas.",
+        "america-latina": "Na região, políticas de inclusão para pessoas trans em espaços públicos convivem com debates no esporte.",
+        "global": "Esportes e leis locais buscam regras para unir proteção à privacidade, justiça esportiva e respeito a pessoas trans."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_11": {
+      "q": "A venda legal de maconha para adultos sob regras corta o tráfico e respeita a escolha.",
+      "plain": "Adultos poderiam comprar maconha em lojas autorizadas, como já acontece com cerveja e cigarro, fora do tráfico.",
+      "analogy": "É como o governo fiscalizar a qualidade e a idade mínima na venda de bebida, em vez de deixar tudo ilegal.",
+      "agree": "Você acha que isso enfraquece facções criminosas, controla a qualidade do produto e gera impostos.",
+      "disagree": "Você acha que vender livremente aumenta o vício entre jovens e o risco de acidentes no trânsito.",
+      "agreeEx": "Canadá, Uruguai e Alemanha deixam adultos comprar maconha com regras e controle.",
+      "disagreeEx": "Países que mantêm a venda e o cultivo proibidos por lei para frear o consumo.",
+      "note": "Vale só para maiores de idade e com regras de venda, não libera para crianças nem no trânsito.",
+      "ctx": {
+        "brasil": "No Brasil, vender maconha segue crime, mas o Supremo definiu quantidade máxima que diferencia usuário de traficante.",
+        "estados-unidos": "Nos Estados Unidos, mais de vinte estados legalizaram a venda para adultos, embora siga proibida na lei federal.",
+        "portugal": "Em Portugal, o uso pessoal deixou de ser crime em 2001 com foco em saúde, mas a venda segue ilegal.",
+        "reino-unido": "No Reino Unido, o uso e a venda continuam proibidos por lei, com exceção de remédios médicos raros.",
+        "europa": "A Alemanha liberou o cultivo caseiro e clubes sem lucro para adultos. Outros países mantêm proibição total.",
+        "america-latina": "O Uruguai foi o primeiro país a legalizar e controlar a venda de maconha em farmácias, em 2013.",
+        "global": "Países testam liberar o mercado para adultos com regras de saúde ou manter a guerra contra as drogas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_12": {
+      "q": "O governo deve apoiar casamentos e famílias com filhos para frear a queda de nascimentos.",
+      "plain": "Dar apoio financeiro e descontos em impostos para quem casa e tem filhos ajudaria o país a não envelhecer rápido.",
+      "analogy": "É como ajudar casais jovens com um desconto na compra da casa maior para criarem filhos com calma.",
+      "agree": "Você acha que, com menos bebês, faltará gente jovem para pagar pensões e manter hospitais.",
+      "disagree": "Você acha que casar ou ter filhos é escolha pessoal, e o governo não deve premiar um jeito de viver.",
+      "agreeEx": "Hungria, França e Japão dão bônus, creches ou corte de imposto para quem tem filhos.",
+      "disagreeEx": "Países onde o imposto e os benefícios não mudam conforme o estado civil da pessoa.",
+      "note": "Fala de incentivos e ajuda financeira, não obriga ninguém a se casar ou ter filhos.",
+      "ctx": {
+        "brasil": "No Brasil, o número de filhos por mulher caiu muito, gerando debate sobre creches e futuro da aposentadoria.",
+        "estados-unidos": "Nos Estados Unidos, casais ganham descontos no imposto de renda, mas faltam creches baratas e licença paga.",
+        "portugal": "Em Portugal, a população envelhece rápido e o governo dá abonos por filho e creches gratuitas para tentar ajudar.",
+        "reino-unido": "No Reino Unido, o governo oferece horas gratuitas de creche e auxílio por criança para apoiar famílias jovens.",
+        "europa": "A Hungria dá empréstimos e corta impostos de mães com muitos filhos. A França foca em creches e apoio geral.",
+        "america-latina": "A queda de nascimentos na região já aproxima países como Chile e Uruguai do ritmo de envelhecimento europeu.",
+        "global": "Com menos bebês nascendo no mundo, governos testam dinheiro, creches e incentivos ao casamento."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_13": {
+      "q": "Quem já cumpriu toda a pena deve poder recomeçar a vida sem carregar essa marca.",
+      "plain": "Depois de pagar pelo crime, a ficha antiga não deveria fechar todas as portas de emprego e moradia para sempre.",
+      "analogy": "É como limpar o nome de quem pagou toda a dívida para que a pessoa possa alugar casa e trabalhar.",
+      "agree": "Você acha que, barrada de empregos após a prisão, a pessoa quase sempre volta ao crime.",
+      "disagree": "Você acha que empresas e vizinhos têm o direito de saber o histórico grave de quem vão contratar.",
+      "agreeEx": "Leis de ficha limpa na Europa, que escondem crimes antigos após anos sem novas infrações.",
+      "disagreeEx": "Registros criminais abertos ao público nos Estados Unidos, checados em empregos e aluguéis.",
+      "note": "Vale para quem já cumpriu toda a pena na Justiça, não libera ninguém antes da hora.",
+      "ctx": {
+        "brasil": "No Brasil, ex-presos enfrentam muita dificuldade para conseguir emprego formal, mesmo após limpar a ficha na Justiça.",
+        "estados-unidos": "Nos Estados Unidos, fichas criminais ficam visíveis na internet, embora vários estados aprovem leis de segunda chance.",
+        "portugal": "Em Portugal, o registro criminal limpa crimes antigos depois de alguns anos sem novas condenações.",
+        "reino-unido": "No Reino Unido, penas menores deixam de aparecer para empresas após um prazo, salvo em trabalhos com crianças.",
+        "europa": "Países europeus protegem o sigilo da ficha criminal passada para facilitar a volta do ex-preso ao trabalho.",
+        "america-latina": "Na região, exigir folha limpa de antecedentes dificulta que quem cumpriu pena consiga emprego legal.",
+        "global": "Sistemas de justiça escolhem entre apagar registros após a pena ou manter a ficha aberta por segurança."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_14": {
+      "q": "Filmes, arte e livros pagos com dinheiro público devem seguir limites básicos de respeito e idade.",
+      "plain": "Obras culturais pagas pelos impostos de todos, especialmente em escolas e TV pública, precisam seguir regras de bom senso.",
+      "analogy": "É como um clube escolher filmes livres para todas as idades na tela principal da festa de família.",
+      "agree": "Você acha que dinheiro público vem de todo mundo e precisa respeitar o limite da maioria das famílias.",
+      "disagree": "Você acha que criar regras oficiais de decência abre porta para censurar artistas e obras que criticam o poder.",
+      "agreeEx": "Editais culturais e canais públicos que exigem classificação de idade e limites de conteúdo.",
+      "disagreeEx": "Fundos culturais europeus que deixam a escolha das obras livre de filtros morais do governo.",
+      "note": "Fala só do que recebe dinheiro de impostos. Artistas com recurso próprio continuam livres.",
+      "ctx": {
+        "brasil": "No Brasil, mostras e filmes com verba pública geram brigas sobre idade certa e arte livre.",
+        "estados-unidos": "Nos Estados Unidos, fundos públicos de arte passaram a exigir regras após polêmicas sobre obras ofensivas nos anos 1990.",
+        "portugal": "Em Portugal, canais públicos seguem regras de horário para crianças, mas deixam a arte livre de censura moral.",
+        "reino-unido": "No Reino Unido, grupos técnicos dão verbas para arte sem políticos mandando nas obras.",
+        "europa": "A maior parte da Europa protege liberdade artística em editais, enquanto alguns governos pedem respeito a tradições.",
+        "america-latina": "Na região, dinheiro público para arte divide quem pede liberdade total e grupos mais rígidos.",
+        "global": "O dilema opõe liberdade total para artistas com dinheiro público contra regras de idade e respeito comunitário."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_15": {
+      "q": "O trabalho sexual livre entre adultos deve sair do código penal para dar saúde e proteção.",
+      "plain": "Adultos que fazem trabalho sexual por escolha própria teriam direito a médico, contrato e polícia contra agressores.",
+      "analogy": "É como tirar uma profissão das sombras para poder cobrar exames de saúde e punir quem agride o trabalhador.",
+      "agree": "Você acha que proibir impede as trabalhadoras de pedir ajuda à polícia e fortalece quadrilhas.",
+      "disagree": "Você acha que liberar esse mercado normaliza explorar o corpo humano e aumenta o tráfico de pessoas.",
+      "agreeEx": "A Nova Zelândia tirou o trabalho sexual adulto do código penal em 2003, dando direitos de saúde.",
+      "disagreeEx": "A Suécia e a França punem quem paga por sexo, e outros países proíbem toda a atividade.",
+      "note": "Vale só para adultos por livre escolha. Exploração, violência e menores seguem crimes graves.",
+      "ctx": {
+        "brasil": "No Brasil, vender sexo adulto não é crime, mas manter casas ou lucrar com o trabalho alheio é proibido.",
+        "estados-unidos": "Nos Estados Unidos, a atividade é crime em quase todo o país, com exceção de algumas áreas rurais de Nevada.",
+        "portugal": "Em Portugal, o trabalho sexual adulto não é crime, mas lucrar com o trabalho de outra pessoa é proibido.",
+        "reino-unido": "No Reino Unido, a atividade individual é permitida, mas abordar na rua e manter casas organizadas são crimes.",
+        "europa": "A Alemanha e os Países Baixos regulam como profissão legal. Suécia e França punem apenas quem paga pelo serviço.",
+        "america-latina": "Na região, a maioria dos países não prende quem trabalha por conta própria, mas pune a exploração por terceiros.",
+        "global": "Países testam entre legalizar com direitos, punir só os compradores ou proibir toda a atividade."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_16": {
+      "q": "A lei deve proteger a vida desde o início da gravidez, salvo risco para a mãe.",
+      "plain": "O bebê em formação já teria direito à vida garantido por lei, permitindo aborto só para salvar a gestante.",
+      "analogy": "É como estender a proteção da lei também para quem ainda vai nascer e não pode falar por si.",
+      "agree": "Você acha que existe ali uma vida humana nova que merece defesa desde o começo.",
+      "disagree": "Você acha que obrigar uma mulher a seguir uma gravidez indesejada ou de violência fere sua liberdade e saúde.",
+      "agreeEx": "Leis pró-vida na Polônia e em estados americanos que protegem a gestação desde o início.",
+      "disagreeEx": "Leis do Canadá e da maior parte da Europa que permitem o aborto legal nas primeiras semanas.",
+      "note": "Mantém a exceção quando a vida da mãe corre perigo, mas barra o aborto voluntário comum.",
+      "ctx": {
+        "brasil": "No Brasil, movimentos pró-vida tentam ampliar a proteção legal do feto e restringir exceções hoje previstas em lei.",
+        "estados-unidos": "Nos Estados Unidos, mais de dez estados proibiram o aborto quase desde o início após decisão da corte em 2022.",
+        "portugal": "Em Portugal, grupos contra o aborto pedem defesa da vida desde o começo e apoio às mães.",
+        "reino-unido": "No Reino Unido, partidos e igrejas mantêm o debate ético sobre o limite de semanas e a proteção ao feto.",
+        "europa": "Polônia e Malta mantêm forte proteção legal à vida antes do nascimento, diferente do restante da União Europeia.",
+        "america-latina": "El Salvador, Honduras e Nicarágua protegem a vida desde o início da gestação na Constituição ou código penal.",
+        "global": "Grupos morais e religiosos no mundo todo defendem que o direito à vida começa na fecundação."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_17": {
+      "q": "Qualquer adulto deve poder mudar nome e gênero no documento sem fazer cirurgia antes.",
+      "plain": "Para mudar o nome e o sexo no documento de identidade, bastaria o pedido da própria pessoa adulta no cartório.",
+      "analogy": "É como atualizar os dados do documento para mostrar como a pessoa vive todo dia, sem exigir laudos invasivos.",
+      "agree": "Você acha que isso evita constrangimentos diários ao procurar emprego, ir ao banco ou passar por consulta médica.",
+      "disagree": "Você acha que mudar o papel sem exame médico atrapalha leis que usam o sexo de nascença.",
+      "agreeEx": "Argentina, Espanha, Alemanha e Brasil permitem mudar nome e gênero direto no cartório.",
+      "disagreeEx": "Países que exigem laudo médico, cirurgia ou mantêm o sexo de nascença no documento.",
+      "note": "Vale só para pessoas adultas e trata apenas dos documentos civis.",
+      "ctx": {
+        "brasil": "No Brasil, desde 2018, adultos podem mudar nome e gênero direto no cartório sem cirurgia nem decisão de juiz.",
+        "estados-unidos": "Nos Estados Unidos, alguns estados facilitam a troca no documento, enquanto outros exigem cirurgia ou proíbem mudar.",
+        "portugal": "Em Portugal, maiores de 18 anos podem alterar nome e gênero no registro civil sem precisar de laudo médico.",
+        "reino-unido": "No Reino Unido, a troca do gênero no documento exige laudo médico e dois anos vivendo na identidade declarada.",
+        "europa": "Espanha e Alemanha aceitam só o pedido no cartório. Outros países exigem laudo ou cirurgia.",
+        "america-latina": "A Argentina foi pioneira em 2012 ao permitir mudar documentos sem cirurgia, seguida por Chile, Uruguai e Brasil.",
+        "global": "Países se dividem entre facilitar a mudança só pelo pedido do adulto ou exigir provas médicas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_18": {
+      "q": "A cultura de hoje foca em direitos demais e cobra pouco respeito e firmeza dos jovens.",
+      "plain": "Escolas e famílias deveriam cobrar mais deveres, boas maneiras e autocontrole dos jovens, junto com os direitos.",
+      "analogy": "É como ensinar o aluno não só a pedir o que quer, mas também a cumprir horários e respeitar o professor.",
+      "agree": "Você acha que responsabilidade, respeito aos mais velhos e firmeza formam adultos maduros e comunidades em paz.",
+      "disagree": "Você acha que cobrar obediência rígida ensina a calar a boca, em vez de formar jovens que pensam.",
+      "agreeEx": "Escolas tradicionais no Leste Asiático que colocam dever cívico e respeito no centro do ensino.",
+      "disagreeEx": "Escolas modernas focadas na liberdade de expressão do aluno e no debate aberto.",
+      "note": "Não é contra direitos dos jovens, pede que deveres e respeito tenham o mesmo peso.",
+      "ctx": {
+        "brasil": "No Brasil, escolas cívico-militares e debates sobre respeito em sala dividem quem pede firmeza e quem pede diálogo.",
+        "estados-unidos": "Nos Estados Unidos, pais e escolas debatem regras de ordem na sala e formação moral.",
+        "portugal": "Em Portugal, professores e pais debatem limites de uso de celular, respeito em sala e autoridade escolar.",
+        "reino-unido": "No Reino Unido, escolas tradicionais valorizam uniformes e regras rígidas de conduta como base do ensino.",
+        "europa": "Enquanto países nórdicos apostam em autonomia dos alunos, outros mantêm normas mais firmes de disciplina escolar.",
+        "america-latina": "Na região, muitas famílias pedem mais ordem e respeito aos professores diante da violência nas escolas.",
+        "global": "A educação oscila entre dar mais liberdade aos jovens ou cobrar respeito firme a regras e mais velhos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_19": {
+      "q": "Mudar costumes antigos e quebrar barreiras do passado deixa a vida mais justa para os jovens.",
+      "plain": "Em vez de manter regras só porque são antigas, vale atualizar os costumes para incluir mais pessoas com liberdade.",
+      "analogy": "É como reformar uma casa antiga para abrir janelas, botar rampa e deixá-la boa para quem mora hoje.",
+      "agree": "Você acha que cada geração aprende com os erros do passado e pode criar regras mais justas.",
+      "disagree": "Você acha que mudar tudo o tempo inteiro destrói referências seguras que ajudam as pessoas a se guiar.",
+      "agreeEx": "Reformas sociais recentes na Europa Ocidental e no Canadá que ampliaram direitos civis.",
+      "disagreeEx": "Grupos tradicionais que guardam regras antigas contra trocas rápidas nos costumes.",
+      "note": "Fala de mudar costumes injustos, não significa jogar fora toda a história de um país.",
+      "ctx": {
+        "brasil": "No Brasil, novas gerações pressionam por mais inclusão de raça e gênero diante da resistência de costumes antigos.",
+        "estados-unidos": "Nos Estados Unidos, jovens cobram reformas rápidas em direitos civis, gerando reação forte do campo conservador.",
+        "portugal": "Em Portugal, a democracia pós-1974 acelerou mudanças nos costumes e direitos que antes eram bem rígidos.",
+        "reino-unido": "No Reino Unido, novas leis de direitos iguais mudaram rápido vários costumes do passado.",
+        "europa": "Países nórdicos e o Canadá lideram valores de escolha pessoal, enquanto o Leste Europeu freia essas mudanças.",
+        "america-latina": "Na região, movimentos jovens e de mulheres mudaram leis antigas em poucos anos, gerando forte debate.",
+        "global": "Pesquisas globais mostram jovens em países ricos buscando mais liberdade pessoal frente a regras antigas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "moral_20": {
+      "q": "A vida em grupo perde força quando escolhas pessoais substituem laços e papéis tradicionais de família.",
+      "plain": "Quando cada pessoa segue só suas vontades, os laços e papéis antigos de família e bairro vão sumindo.",
+      "analogy": "É como sentir falta do tempo em que os vizinhos se conheciam pelo nome e cuidavam uns dos outros.",
+      "agree": "Você acha que laços antigos e estáveis dão apoio real e companhia que nenhum aplicativo substitui.",
+      "disagree": "Você acha que a saudade do passado esquece como mulheres e minorias tinham bem menos liberdade antes.",
+      "agreeEx": "Movimentos comunitários que defendem vida de bairro, igreja e família contra o isolamento moderno.",
+      "disagreeEx": "Ideias modernas que põem a escolha livre da pessoa acima dos papéis antigos.",
+      "note": "Valoriza laços e papéis tradicionais de família, não proíbe ninguém de morar sozinho ou mudar de cidade.",
+      "ctx": {
+        "brasil": "No Brasil, o crescimento das cidades grandes e da vida digital reduziu a antiga convivência nas calçadas e bairros.",
+        "estados-unidos": "Nos Estados Unidos, estudos apontam queda na participação em clubes de bairro e aumento da solidão moderna.",
+        "portugal": "Em Portugal, jovens saem de vilas pequenas para cidades grandes, deixando bairros antigos vazios.",
+        "reino-unido": "No Reino Unido, o governo criou até programas públicos para combater a solidão nas cidades grandes.",
+        "europa": "Em grandes cidades europeias, cresce o número de pessoas morando sozinhas, mudando a antiga vida comunitária.",
+        "america-latina": "Na região, laços familiares fortes ainda resistem, mas o ritmo das metrópoles e o consumo mudam a rotina.",
+        "global": "A urbanização e a internet conectam mais à distância, mas desafiam os antigos laços de vizinhança e família."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

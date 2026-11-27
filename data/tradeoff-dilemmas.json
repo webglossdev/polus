@@ -1,0 +1,188 @@
+[
+  {
+    "id": "tradeoff_fiscal_welfare",
+    "category": "Contas Públicas",
+    "prompt": "O governo gasta mais do que arrecada e precisa fechar essa conta nos próximos dez anos.",
+    "options": [
+      {
+        "id": "A",
+        "title": "Manter serviços grátis e cobrar mais dos ricos",
+        "benefit": "Garante saúde, escola e pensões de graça para todos e reduz a desigualdade.",
+        "cost": "Sobe os impostos sobre grandes lucros e fortunas, o que pode frear negócios privados.",
+        "pragmatismDelta": 0.45,
+        "effects": { "economia": 10, "controle": 6 }
+      },
+      {
+        "id": "B",
+        "title": "Cortar gastos do governo e vender empresas públicas",
+        "benefit": "Baixa a dívida do país, segura impostos gerais e abre espaço para firmas privadas.",
+        "cost": "Passa a cobrar por serviços hoje grátis e corta ajudas sociais para quem precisa.",
+        "pragmatismDelta": 0.45,
+        "effects": { "economia": -10, "controle": -6 }
+      },
+      {
+        "id": "C",
+        "title": "Misturar cortes de gastos com ajuda só aos mais pobres",
+        "benefit": "Mantém ajuda grátis para quem precisa e controla a dívida com metas claras.",
+        "cost": "Exige cadastro de renda, pode deixar gente de fora e demora para baixar impostos.",
+        "pragmatismDelta": 1.0,
+        "effects": { "economia": 0, "controle": -1 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_security_liberty",
+    "category": "Segurança & Direitos",
+    "prompt": "Em cidades com crime armado e golpes na rede, qual saída deve vir primeiro?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Ampliar câmeras, vigiar redes e prender antes do julgamento",
+        "benefit": "Deixa a polícia agir mais rápido nas ruas e barra crimes na hora.",
+        "cost": "Corta a privacidade de todos e dá mais poder ao governo sobre mensagens e suspeitos.",
+        "pragmatismDelta": 0.45,
+        "effects": { "poder": 10, "representacao": -4 }
+      },
+      {
+        "id": "B",
+        "title": "Proteger direitos, sigilo digital e ordem prévia do juiz",
+        "benefit": "Protege inocentes de abusos do governo, prisões erradas e espionagem em massa.",
+        "cost": "Deixa buscas mais lentas e limita ações rápidas para barrar suspeitos antes do crime.",
+        "pragmatismDelta": 0.45,
+        "effects": { "poder": -10, "representacao": 4 }
+      },
+      {
+        "id": "C",
+        "title": "Seguir dinheiro do crime com juiz rápido e câmeras",
+        "benefit": "Corta o caixa das gangues respeitando direitos e vigiando a ação dos policiais.",
+        "cost": "Custa caro juntar juízes e polícia, leva tempo para agir e reduz o sigilo total.",
+        "pragmatismDelta": 1.0,
+        "effects": { "poder": 1, "representacao": 3 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_climate_energy",
+    "category": "Clima & Energia",
+    "prompt": "Como cortar poluição até 2040 evitando apagões e mantendo a luz barata para casas e fábricas?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Frear logo petróleo e carvão e taxar quem polui",
+        "benefit": "Corta gases ruins bem rápido e protege matas, rios e bichos já.",
+        "cost": "Deixa a conta de luz, o frete e a comida mais caros durante a mudança.",
+        "pragmatismDelta": 0.45,
+        "effects": { "ecologia": 10, "controle": 4 }
+      },
+      {
+        "id": "B",
+        "title": "Usar energia fóssil barata hoje e adiar regras duras",
+        "benefit": "Mantém a luz barata, protege vagas em fábricas agora e baixa o custo de vida.",
+        "cost": "Aumenta o risco de secas, chuvas fortes e danos graves ao meio ambiente depois.",
+        "pragmatismDelta": 0.45,
+        "effects": { "ecologia": -10, "economia": -3 }
+      },
+      {
+        "id": "C",
+        "title": "Somar energia nuclear limpa, captar carbono e mudar aos poucos",
+        "benefit": "Reduz a poluição com luz firme o dia todo, preço estável e matas protegidas.",
+        "cost": "Custa caro erguer usinas, exige cuidar do lixo nuclear e corta menos poluição no início.",
+        "pragmatismDelta": 1.0,
+        "effects": { "ecologia": 4, "tecnociencia": 5 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_trade_sovereignty",
+    "category": "Comércio & Autonomia",
+    "prompt": "Poucos países fabricam chips, remédios e peças vitais. O que o país deve fazer?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Zerar taxas de fora e abrir o mercado ao mundo",
+        "benefit": "Deixa itens mais baratos para as famílias e traz logo a melhor ciência.",
+        "cost": "Pode fechar fábricas locais e deixa o país na mão de outros em crises.",
+        "pragmatismDelta": 0.45,
+        "effects": { "comercio": -10, "soberania": -7 }
+      },
+      {
+        "id": "B",
+        "title": "Cobrar taxas altas de fora e exigir produção local",
+        "benefit": "Protege vagas nas fábricas locais e reduz a compra de bens vindos de fora.",
+        "cost": "Deixa tudo mais caro nas lojas e pode gerar troco de taxas contra nossas vendas.",
+        "pragmatismDelta": 0.45,
+        "effects": { "comercio": 10, "soberania": 8 }
+      },
+      {
+        "id": "C",
+        "title": "Manter trocas livres e guardar estoque em saúde e defesa",
+        "benefit": "Mantém preços baixos nas lojas e garante estoque próprio nas áreas mais críticas.",
+        "cost": "Gera gasto fixo para manter estoques e expõe outras fábricas locais à briga de fora.",
+        "pragmatismDelta": 1.0,
+        "effects": { "comercio": -2, "soberania": 3 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_ai_work",
+    "category": "Tecnologia & Trabalho",
+    "prompt": "Com a IA fazendo tarefas de escritório, saúde e serviços, qual regra adotar?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Liberar o uso rápido da IA para crescer a economia",
+        "benefit": "Acelera ganhos na saúde e nas firmas e atrai dinheiro novo para a área.",
+        "cost": "Corta vagas de emprego bem rápido e expõe as pessoas a erros da máquina.",
+        "pragmatismDelta": 0.45,
+        "effects": { "tecnociencia": 10, "controle": -5 }
+      },
+      {
+        "id": "B",
+        "title": "Criar pausas obrigatórias e cobrar taxa sobre robôs",
+        "benefit": "Segura empregos antigos por um tempo e evita riscos graves de sistemas opacos.",
+        "cost": "Atrasa curas na saúde, freia o ganho de renda e perde espaço para rivais.",
+        "pragmatismDelta": 0.45,
+        "effects": { "tecnociencia": -10, "controle": 6 }
+      },
+      {
+        "id": "C",
+        "title": "Checar IA de alto risco e treinar trabalhadores",
+        "benefit": "Usa os ganhos da IA na saúde e economia mantendo gente de olho nos riscos.",
+        "cost": "Exige gasto público direto com cursos novos e revisão frequente das leis.",
+        "pragmatismDelta": 1.0,
+        "effects": { "tecnociencia": 3, "controle": 1 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_federalism_standards",
+    "category": "Poder Local & País",
+    "prompt": "Regiões do país pensam diferente sobre impostos, escola e polícia. Como dividir o poder?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Dar poder de leis e impostos a cidades e regiões",
+        "benefit": "Deixa as leis mais perto da vida local e permite testar boas ideias.",
+        "cost": "Aumenta a distância na qualidade de escolas e saúde entre áreas ricas e pobres.",
+        "pragmatismDelta": 0.45,
+        "effects": { "estrutura": 10 }
+      },
+      {
+        "id": "B",
+        "title": "Criar regras únicas no país e juntar impostos na capital",
+        "benefit": "Garante escolas, serviços e direitos iguais em todo lugar e reparte a verba.",
+        "cost": "Impõe uma regra só do centro para locais com realidades bem distintas.",
+        "pragmatismDelta": 0.45,
+        "effects": { "estrutura": -10 }
+      },
+      {
+        "id": "C",
+        "title": "Padrão básico igual no país e liberdade local",
+        "benefit": "Garante um mínimo digno a todos e deixa cada região inovar do seu jeito.",
+        "cost": "Cria brigas frequentes entre a capital e os governos locais sobre verba e regras.",
+        "pragmatismDelta": 1.0,
+        "effects": { "estrutura": 2 }
+      }
+    ]
+  }
+]

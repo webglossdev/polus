@@ -1,0 +1,80 @@
+[
+  {
+    "id": "estrutura",
+    "label": "Struktur",
+    "leftPole": "Föderal",
+    "rightPole": "Zentralistisch"
+  },
+  {
+    "id": "representacao",
+    "label": "Repräsentation",
+    "leftPole": "Demokratie",
+    "rightPole": "Autokratie"
+  },
+  {
+    "id": "poder",
+    "label": "Macht",
+    "leftPole": "Sicherheit",
+    "rightPole": "Freiheit"
+  },
+  {
+    "id": "imigracao",
+    "label": "Einwanderung",
+    "leftPole": "Assimilation",
+    "rightPole": "Multikulturalismus"
+  },
+  {
+    "id": "geopolitica",
+    "label": "Geopolitik",
+    "leftPole": "Militaristisch",
+    "rightPole": "Pazifistisch"
+  },
+  {
+    "id": "soberania",
+    "label": "Souveränität",
+    "leftPole": "Souveränistisch",
+    "rightPole": "Multilateralistisch"
+  },
+  {
+    "id": "economia",
+    "label": "Wirtschaft",
+    "leftPole": "Öffentlich",
+    "rightPole": "Privat"
+  },
+  {
+    "id": "controle",
+    "label": "Kontrolle",
+    "leftPole": "Planwirtschaft",
+    "rightPole": "Freier Markt"
+  },
+  {
+    "id": "comercio",
+    "label": "Handel",
+    "leftPole": "Protektionismus",
+    "rightPole": "Freihandel"
+  },
+  {
+    "id": "religiao",
+    "label": "Religion",
+    "leftPole": "Säkular",
+    "rightPole": "Konfessionell"
+  },
+  {
+    "id": "moral",
+    "label": "Moral",
+    "leftPole": "Progressiv",
+    "rightPole": "Traditionalistisch"
+  },
+  {
+    "id": "ecologia",
+    "label": "Ökologie",
+    "leftPole": "Naturschutz",
+    "rightPole": "Produktivismus"
+  },
+  {
+    "id": "tecnociencia",
+    "label": "Technowissenschaft",
+    "leftPole": "Beschleunigung",
+    "rightPole": "Vorsorge"
+  }
+]

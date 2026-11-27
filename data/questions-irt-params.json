@@ -1,0 +1,5722 @@
+[
+  {
+    "id": "estrutura_01",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_02",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_03",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_04",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_05",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_06",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_07",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_08",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_09",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_10",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_11",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_12",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_13",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_14",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_15",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_16",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_17",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_18",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "estrutura_19",
+    "axisId": "estrutura",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": 0.4,
+      "authority": -0.4,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.3,
+      "sdo": 0
+    }
+  },
+  {
+    "id": "estrutura_20",
+    "axisId": "estrutura",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.2,
+      "loyalty": -0.2,
+      "authority": 0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.3,
+      "sdo": 0.1
+    }
+  },
+  {
+    "id": "representacao_01",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_02",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_03",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_04",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_05",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_06",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_07",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_08",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_09",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_10",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_11",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_12",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_13",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_14",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_15",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_16",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_17",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_18",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "representacao_19",
+    "axisId": "representacao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.7,
+      "proportionality": 0.1,
+      "loyalty": 0,
+      "authority": -0.7,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.75,
+      "sdo": -0.6
+    }
+  },
+  {
+    "id": "representacao_20",
+    "axisId": "representacao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.7,
+      "proportionality": 0.1,
+      "loyalty": 0.3,
+      "authority": 0.85,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.7
+    }
+  },
+  {
+    "id": "poder_01",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_02",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_03",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_04",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_05",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_06",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_07",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_08",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_09",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_10",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_11",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_12",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_13",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_14",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_15",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_16",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_17",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_18",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "poder_19",
+    "axisId": "poder",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": 0.1,
+      "equality": -0.3,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.85,
+      "purity": 0.4
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "poder_20",
+    "axisId": "poder",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.75,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.3
+    }
+  },
+  {
+    "id": "imigracao_01",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_02",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_03",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_04",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_05",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_06",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_07",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_08",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_09",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_10",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_11",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_12",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_13",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_14",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_15",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_16",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_17",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_18",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "imigracao_19",
+    "axisId": "imigracao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": -0.2,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.8,
+      "authority": 0.6,
+      "purity": 0.5
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.45
+    }
+  },
+  {
+    "id": "imigracao_20",
+    "axisId": "imigracao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.5,
+      "proportionality": -0.1,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.4
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "geopolitica_01",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_02",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_03",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_04",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_05",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_06",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_07",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_08",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_09",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_10",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_11",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_12",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_13",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_14",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_15",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_16",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_17",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_18",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "geopolitica_19",
+    "axisId": "geopolitica",
+    "agreePole": "LEFT",
+    "type": "unfolding",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 50,
+    "mfq2": {
+      "care": -0.4,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.75,
+      "authority": 0.7,
+      "purity": 0.2
+    },
+    "dualProcess": {
+      "rwa": 0.65,
+      "sdo": 0.6
+    }
+  },
+  {
+    "id": "geopolitica_20",
+    "axisId": "geopolitica",
+    "agreePole": "RIGHT",
+    "type": "unfolding",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 50,
+    "mfq2": {
+      "care": 0.75,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.3,
+      "authority": -0.5,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.6,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "soberania_01",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_02",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_03",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_04",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_05",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_06",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_07",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_08",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_09",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_10",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_11",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_12",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_13",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_14",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_15",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_16",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_17",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_18",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "soberania_19",
+    "axisId": "soberania",
+    "agreePole": "LEFT",
+    "type": "unfolding",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 50,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.2,
+      "proportionality": 0.3,
+      "loyalty": 0.85,
+      "authority": 0.5,
+      "purity": 0.3
+    },
+    "dualProcess": {
+      "rwa": 0.55,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "soberania_20",
+    "axisId": "soberania",
+    "agreePole": "RIGHT",
+    "type": "unfolding",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 50,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.3,
+      "proportionality": 0,
+      "loyalty": -0.5,
+      "authority": -0.3,
+      "purity": -0.2
+    },
+    "dualProcess": {
+      "rwa": -0.5,
+      "sdo": -0.25
+    }
+  },
+  {
+    "id": "economia_01",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_02",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_03",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_04",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_05",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_06",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_07",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_08",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_09",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_10",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_11",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_12",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_13",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_14",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_15",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_16",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_17",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_18",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "economia_19",
+    "axisId": "economia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": 0.55,
+      "equality": 0.85,
+      "proportionality": -0.6,
+      "loyalty": 0.1,
+      "authority": 0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": -0.75
+    }
+  },
+  {
+    "id": "economia_20",
+    "axisId": "economia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": -0.1,
+      "equality": -0.65,
+      "proportionality": 0.85,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0,
+      "sdo": 0.8
+    }
+  },
+  {
+    "id": "controle_01",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_02",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_03",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_04",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_05",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_06",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_07",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_08",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_09",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_10",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_11",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_12",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_13",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_14",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_15",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_16",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_17",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_18",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "controle_19",
+    "axisId": "controle",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": 0.3,
+      "equality": 0.6,
+      "proportionality": -0.45,
+      "loyalty": 0.15,
+      "authority": 0.35,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": 0.15,
+      "sdo": -0.55
+    }
+  },
+  {
+    "id": "controle_20",
+    "axisId": "controle",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.45,
+      "proportionality": 0.8,
+      "loyalty": -0.1,
+      "authority": -0.25,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.1,
+      "sdo": 0.65
+    }
+  },
+  {
+    "id": "comercio_01",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_02",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_03",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_04",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_05",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_06",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_07",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_08",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_09",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_10",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_11",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_12",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_13",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_14",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_15",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_16",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_17",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_18",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "comercio_19",
+    "axisId": "comercio",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.2,
+      "proportionality": 0.1,
+      "loyalty": 0.65,
+      "authority": 0.3,
+      "purity": 0.1
+    },
+    "dualProcess": {
+      "rwa": 0.35,
+      "sdo": -0.1
+    }
+  },
+  {
+    "id": "comercio_20",
+    "axisId": "comercio",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.4,
+      "authority": -0.1,
+      "purity": 0
+    },
+    "dualProcess": {
+      "rwa": -0.25,
+      "sdo": 0.2
+    }
+  },
+  {
+    "id": "religiao_01",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_02",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_03",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_04",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_05",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_06",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_07",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_08",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_09",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_10",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_11",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_12",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_13",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_14",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_15",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_16",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_17",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_18",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "religiao_19",
+    "axisId": "religiao",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": 0.1,
+      "equality": 0.4,
+      "proportionality": 0.1,
+      "loyalty": -0.2,
+      "authority": -0.55,
+      "purity": -0.75
+    },
+    "dualProcess": {
+      "rwa": -0.7,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "religiao_20",
+    "axisId": "religiao",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": 0.2,
+      "equality": -0.3,
+      "proportionality": 0.1,
+      "loyalty": 0.55,
+      "authority": 0.75,
+      "purity": 0.85
+    },
+    "dualProcess": {
+      "rwa": 0.8,
+      "sdo": 0.3
+    }
+  },
+  {
+    "id": "moral_01",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_02",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_03",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_04",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_05",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_06",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_07",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_08",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_09",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_10",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_11",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_12",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_13",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_14",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_15",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_16",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_17",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_18",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "moral_19",
+    "axisId": "moral",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 68,
+    "mfq2": {
+      "care": 0.5,
+      "equality": 0.7,
+      "proportionality": -0.2,
+      "loyalty": -0.3,
+      "authority": -0.6,
+      "purity": -0.8
+    },
+    "dualProcess": {
+      "rwa": -0.8,
+      "sdo": -0.5
+    }
+  },
+  {
+    "id": "moral_20",
+    "axisId": "moral",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 32,
+    "mfq2": {
+      "care": 0,
+      "equality": -0.4,
+      "proportionality": 0.4,
+      "loyalty": 0.6,
+      "authority": 0.75,
+      "purity": 0.9
+    },
+    "dualProcess": {
+      "rwa": 0.85,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_01",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_02",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_03",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_04",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_05",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_06",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_07",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_08",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_09",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_10",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_11",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_12",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_13",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_14",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_15",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_16",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_17",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_18",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "ecologia_19",
+    "axisId": "ecologia",
+    "agreePole": "LEFT",
+    "type": "unfolding",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 50,
+    "mfq2": {
+      "care": 0.8,
+      "equality": 0.35,
+      "proportionality": -0.1,
+      "loyalty": 0,
+      "authority": 0,
+      "purity": 0.55
+    },
+    "dualProcess": {
+      "rwa": -0.2,
+      "sdo": -0.45
+    }
+  },
+  {
+    "id": "ecologia_20",
+    "axisId": "ecologia",
+    "agreePole": "RIGHT",
+    "type": "unfolding",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 50,
+    "mfq2": {
+      "care": -0.3,
+      "equality": -0.2,
+      "proportionality": 0.45,
+      "loyalty": 0.1,
+      "authority": 0,
+      "purity": -0.3
+    },
+    "dualProcess": {
+      "rwa": 0.25,
+      "sdo": 0.55
+    }
+  },
+  {
+    "id": "tecnociencia_01",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 56,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_02",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": true,
+    "level": 1,
+    "a": 1.65,
+    "b": 44,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_03",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 63,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_04",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.5,
+    "b": 37,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_05",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 66,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_06",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 2,
+    "a": 1.45,
+    "b": 34,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_07",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 72,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_08",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.55,
+    "b": 28,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_09",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 74,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_10",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.4,
+    "b": 26,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_11",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 70,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_12",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 3,
+    "a": 1.35,
+    "b": 30,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_13",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 80,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_14",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.6,
+    "b": 20,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_15",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 86,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_16",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 5,
+    "a": 1.7,
+    "b": 14,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_17",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 78,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_18",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "dominance",
+    "phase1Anchor": false,
+    "level": 4,
+    "a": 1.45,
+    "b": 22,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  },
+  {
+    "id": "tecnociencia_19",
+    "axisId": "tecnociencia",
+    "agreePole": "LEFT",
+    "type": "unfolding",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 50,
+    "mfq2": {
+      "care": 0.2,
+      "equality": 0,
+      "proportionality": 0.45,
+      "loyalty": -0.1,
+      "authority": -0.1,
+      "purity": -0.65
+    },
+    "dualProcess": {
+      "rwa": -0.35,
+      "sdo": 0.25
+    }
+  },
+  {
+    "id": "tecnociencia_20",
+    "axisId": "tecnociencia",
+    "agreePole": "RIGHT",
+    "type": "unfolding",
+    "phase1Anchor": false,
+    "level": 1,
+    "a": 1.55,
+    "b": 50,
+    "mfq2": {
+      "care": 0.4,
+      "equality": 0.1,
+      "proportionality": 0,
+      "loyalty": 0.2,
+      "authority": 0.25,
+      "purity": 0.7
+    },
+    "dualProcess": {
+      "rwa": 0.4,
+      "sdo": -0.2
+    }
+  }
+]

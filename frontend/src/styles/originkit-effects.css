@@ -1,0 +1,264 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Originkit Effects — VenomButton & InteractiveLines (Exact Integration Layer)
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Global native cursor hide ONLY while a single coordinated VenomButton owns the pointer */
+html.venom-hide-native-cursor,
+html.venom-hide-native-cursor * {
+  cursor: none !important;
+}
+
+/* Prevent wide VenomButton stage canvas overhang from creating horizontal scrollbars
+   without breaking position: sticky or clipping tendrils vertically */
+.app-shell,
+.ed {
+  overflow-x: clip;
+}
+
+.ed .e-hero {
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
+.ed .e-cal-matrix,
+.ed .e-why-matrix-panel,
+.ed .e-ex-foot,
+.e-how-cta-panel,
+.e-pred-foot,
+.e-obs-empty {
+  overflow: visible;
+}
+
+/* ── VenomButton Host, Stage Box & Z-Index Sandwich ──────────────────────── */
+.venom-btn-host {
+  --venom-pad: 240px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  overflow: visible;
+  vertical-align: middle;
+}
+
+.venom-btn-host.is-full-width {
+  display: flex;
+  width: 100%;
+}
+
+.venom-stage-box,
+.venom-gl-canvas,
+.venom-hand-canvas {
+  position: absolute;
+  top: calc(var(--venom-pad, 240px) * -1);
+  left: calc(var(--venom-pad, 240px) * -1);
+  width: calc(100% + var(--venom-pad, 240px) * 2);
+  height: calc(100% + var(--venom-pad, 240px) * 2);
+  pointer-events: none;
+  display: block;
+}
+
+.venom-gl-canvas {
+  z-index: 10;
+}
+
+/* ── VenomButton Core Pill ───────────────────────────────────────────────── */
+.venom-pill,
+.ed .venom-btn.venom-pill {
+  position: relative;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: var(--venom-size, 46px);
+  min-height: var(--venom-size, 46px);
+  padding: 0 24px;
+  margin: 0;
+  border: 0;
+  border-radius: 9999px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14.5px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  color: var(--venom-text, #FFFFFF);
+  transform-origin: 50% 50%;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+
+.venom-btn-host.is-full-width .venom-btn {
+  width: 100%;
+}
+
+.venom-btn-content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Active WebGL state: DOM shell stays purely transparent over the live morphing WebGL lacquer surface */
+.ed .venom-btn[data-venom-gl="active"],
+.venom-btn[data-venom-gl="active"] {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--venom-text, #FFFFFF) !important;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.75), 0 -0.5px 0 rgba(255, 255, 255, 0.25);
+}
+
+.ed .venom-btn[data-venom-gl="active"]:hover,
+.ed .venom-btn[data-venom-gl="active"]:active,
+.venom-btn[data-venom-gl="active"]:hover,
+.venom-btn[data-venom-gl="active"]:active {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--venom-text, #FFFFFF) !important;
+}
+
+/* Non-WebGL / static fallback pill */
+.ed .venom-btn[data-venom-gl="fallback"],
+.venom-btn[data-venom-gl="fallback"] {
+  color: var(--venom-text, #FFFFFF) !important;
+  border: 0 !important;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.75), 0 -0.5px 0 rgba(255, 255, 255, 0.25);
+}
+
+.venom-hand-canvas {
+  z-index: 30;
+}
+
+.venom-pill:focus-visible,
+.venom-btn:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.35);
+  outline-offset: 5px;
+}
+
+.venom-btn:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+
+/* Harmonize paired Hero/CTA buttons with VenomButton pill silhouette */
+.ed .e-hero-actions .e-btn,
+.ed .e-why-matrix-actions .e-btn,
+.e-how-hero-ctas .e-btn,
+.e-how-cta-actions .e-btn {
+  border-radius: 9999px;
+  height: 46px;
+  min-height: 46px;
+}
+
+.ed .e-cal-col:first-child {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.ed .e-cal-col:last-child {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+@media (max-width: 900px) {
+  .ed .e-cal-col:first-child {
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 10px;
+  }
+
+  .ed .e-cal-col:last-child {
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .venom-btn-host {
+    --venom-pad: 140px;
+  }
+}
+
+@media (max-width: 720px) {
+  .ed .e-hero-actions .venom-btn-host,
+  .ed .e-why-matrix-actions .venom-btn-host,
+  .e-how-hero-ctas .venom-btn-host,
+  .e-how-cta-actions .venom-btn-host {
+    width: 100%;
+    display: flex;
+  }
+
+  .ed .e-hero-actions .venom-btn-host .venom-btn,
+  .ed .e-why-matrix-actions .venom-btn-host .venom-btn,
+  .e-how-hero-ctas .venom-btn-host .venom-btn,
+  .e-how-cta-actions .venom-btn-host .venom-btn {
+    width: 100%;
+    height: 44px;
+    min-height: 44px;
+  }
+}
+
+/* ── Quiz Reactive Lines (variant-5 full opacity #000000 + #CFE600) ──────── */
+.quiz-reactive-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: #000000;
+}
+
+.quiz-reactive-bg canvas {
+  opacity: 1;
+}
+
+.app-shell[data-screen="quiz"] {
+  background: #000000;
+}
+
+.app-shell[data-screen="quiz"] .quiz-layout {
+  position: relative;
+  z-index: 2;
+}
+
+.app-shell[data-screen="quiz"] .quiz-progress-meta {
+  background: rgba(8, 11, 16, 0.88);
+  border: 1px solid rgba(207, 230, 0, 0.22);
+  border-radius: 8px;
+  padding: 8px 12px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.app-shell[data-screen="quiz"] .quiz-actions {
+  background: rgba(8, 11, 16, 0.88);
+  border: 1px solid rgba(207, 230, 0, 0.22);
+  border-radius: 10px;
+  padding: 10px 14px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (min-width: 640px) {
+  :is(html, html[data-quiz-theme="dark"]) .app-shell[data-screen="quiz"] .question-stage .question-card .answer-button:not(.answer-no-opinion) {
+    min-height: 82px;
+    gap: 8px;
+    padding: 11px 11px 10px;
+  }
+}
+
+.app-shell[data-screen="quiz"] .question-stage .question-card,
+.app-shell[data-screen="quiz"] .question-stage .e-tradeoff-card,
+.app-shell[data-screen="quiz"] .question-stage .e-prio-card,
+.app-shell[data-screen="quiz"] .question-stage .archetype-card {
+  background: rgba(8, 11, 16, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-color: rgba(207, 230, 0, 0.26);
+}

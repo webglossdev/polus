@@ -1,0 +1,52 @@
+{
+  "_comment": "Exemplos-modelo de tom e tamanho. NÃO copie as frases: copie o jeito (curto, direto, do dia a dia, neutro). Três itens de eixos diferentes.",
+  "estrutura_01": {
+    "agreePole": "LEFT",
+    "antes": "Regiões e cidades devem ter poder para aprovar leis próprias sobre problemas locais sem depender da autorização do governo nacional.",
+    "q": "Cada cidade ou região deve poder criar suas próprias leis, sem pedir licença ao governo do país.",
+    "plain": "A decisão fica com quem mora perto do problema, e não com um governo que está longe.",
+    "analogy": "É como cada sala de aula criar suas próprias regras, em vez de seguir só as regras da direção da escola.",
+    "agree": "Você acha que quem vive em cada lugar sabe melhor o que ele precisa.",
+    "disagree": "Você acha que leis diferentes em cada lugar causam confusão e tratam as pessoas de forma desigual.",
+    "agreeEx": "Na Suíça e nos Estados Unidos, as regiões criam muitas das suas próprias leis.",
+    "disagreeEx": "Na França e no Japão, as leis principais vêm do governo do país.",
+    "note": "Não é sobre acabar com o governo do país. É sobre quem decide o quê.",
+    "ctx": {
+      "brasil": "No Brasil, estados e cidades criam leis sobre assuntos locais, mas as leis mais importantes vêm do governo do país.",
+      "estados-unidos": "Nos Estados Unidos, cada estado cria muitas das suas próprias leis, como as de trânsito e de impostos.",
+      "portugal": "Em Portugal, só os Açores e a Madeira têm governo e leis próprias. O resto do país segue o governo central.",
+      "reino-unido": "No Reino Unido, a Escócia e o País de Gales têm parlamento próprio, que decide sobre saúde e escola.",
+      "europa": "Na Alemanha e na Suíça, estados e cantões criam muitas leis. Na França, quase tudo vem do governo central.",
+      "america-latina": "Na Argentina e no México, províncias e estados têm poder próprio. No Chile e no Uruguai, o governo central manda mais.",
+      "global": "Cada país escolhe quanto poder deixa com cidades e regiões e quanto fica com o governo do país."
+    },
+    "scopeChange": "",
+    "lowConfidence": []
+  },
+  "controle_13": {
+    "agreePole": "LEFT",
+    "antes": "O Estado deve manter estoques públicos reguladores e planejamento agrícola para estabilizar a oferta e os preços de alimentos básicos.",
+    "q": "O governo deve guardar estoques de comida básica e planejar o plantio para os preços não dispararem.",
+    "plain": "O governo ajudaria a manter o preço da comida estável, guardando alimentos e orientando o que se planta.",
+    "analogy": "É como uma família que guarda mantimentos na despensa para não sofrer quando tudo fica mais caro.",
+    "agree": "Você acha que preço estável protege famílias pobres e quem planta em pequena escala.",
+    "disagree": "Você acha que guardar comida custa caro e que o próprio mercado ajusta os preços.",
+    "agreeEx": "Países que guardam estoques públicos de alimentos e garantem um preço mínimo ao produtor.",
+    "disagreeEx": "Países em que o mercado decide os preços e o produtor se protege com contratos de venda antecipada.",
+    "note": "Não é sobre o governo comprar toda a comida, e sim sobre guardar uma reserva.",
+    "scopeChange": ""
+  },
+  "tecnociencia_16": {
+    "agreePole": "RIGHT",
+    "antes": "Novos compostos químicos industriais e nanomateriais só deveriam ser liberados após o fabricante comprovar inocuidade duradoura — nunca esperando aparecerem danos anos depois.",
+    "q": "Um produto químico novo só deve ser vendido depois que a empresa provar que ele é seguro a longo prazo.",
+    "plain": "A empresa teria de provar que o produto é seguro antes de vender, e não depois que alguém passar mal.",
+    "analogy": "É como um brinquedo novo: ele só vai para a loja depois de testado, ou só é testado se aparecerem reclamações?",
+    "agree": "Você acha melhor evitar um dano que só apareceria depois de muitos anos.",
+    "disagree": "Você acha que exigir tantos testes deixa tudo mais caro e atrasa produtos úteis.",
+    "agreeEx": "Na Europa, a regra REACH diz: sem dados de segurança, o produto não vai ao mercado.",
+    "disagreeEx": "Países que liberam o produto logo e só agem se aparecerem problemas comprovados.",
+    "note": "Não é contra a ciência. A dúvida é: provar antes ou corrigir depois?",
+    "scopeChange": "Tirou 'nanomateriais' (a ideia central é a prova de segurança antes da venda)."
+  }
+}

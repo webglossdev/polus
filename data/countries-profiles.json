@@ -1,0 +1,5762 @@
+[
+  {
+    "countryId": "brasil",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 73,
+      "poder": 56,
+      "imigracao": 38,
+      "geopolitica": 29,
+      "soberania": 58,
+      "economia": 58,
+      "controle": 64,
+      "comercio": 66,
+      "religiao": 38,
+      "moral": 44,
+      "ecologia": 58,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "countryId": "estados-unidos",
+    "vector": {
+      "estrutura": 74,
+      "representacao": 74,
+      "poder": 54,
+      "imigracao": 56,
+      "geopolitica": 86,
+      "soberania": 68,
+      "economia": 34,
+      "controle": 36,
+      "comercio": 54,
+      "religiao": 40,
+      "moral": 46,
+      "ecologia": 42,
+      "tecnociencia": 91
+    }
+  },
+  {
+    "countryId": "mexico",
+    "vector": {
+      "estrutura": 44,
+      "representacao": 60,
+      "poder": 62,
+      "imigracao": 44,
+      "geopolitica": 39.9,
+      "soberania": 33.6,
+      "economia": 52,
+      "controle": 56,
+      "comercio": 30,
+      "religiao": 44,
+      "moral": 52,
+      "ecologia": 47,
+      "tecnociencia": 52
+    }
+  },
+  {
+    "countryId": "chile",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 82,
+      "poder": 44,
+      "imigracao": 46,
+      "geopolitica": 36.8,
+      "soberania": 34,
+      "economia": 38,
+      "controle": 34,
+      "comercio": 22,
+      "religiao": 60,
+      "moral": 66,
+      "ecologia": 51.9,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "countryId": "bolivia",
+    "vector": {
+      "estrutura": 31.2,
+      "representacao": 63.7,
+      "poder": 53.8,
+      "imigracao": 32.5,
+      "geopolitica": 26,
+      "soberania": 46,
+      "economia": 60,
+      "controle": 77.5,
+      "comercio": 70,
+      "religiao": 47.5,
+      "moral": 41.2,
+      "ecologia": 56.7,
+      "tecnociencia": 32.5
+    }
+  },
+  {
+    "countryId": "venezuela",
+    "vector": {
+      "estrutura": 12,
+      "representacao": 12,
+      "poder": 90,
+      "imigracao": 44,
+      "geopolitica": 58.3,
+      "soberania": 56,
+      "economia": 78,
+      "controle": 84,
+      "comercio": 74,
+      "religiao": 48,
+      "moral": 50,
+      "ecologia": 42,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "cuba",
+    "vector": {
+      "estrutura": 15,
+      "representacao": 18.8,
+      "poder": 84,
+      "imigracao": 50,
+      "geopolitica": 63.1,
+      "soberania": 71.8,
+      "economia": 92,
+      "controle": 93,
+      "comercio": 82,
+      "religiao": 73.8,
+      "moral": 48,
+      "ecologia": 44.1,
+      "tecnociencia": 47.5
+    }
+  },
+  {
+    "countryId": "costa-rica",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 80,
+      "poder": 45,
+      "imigracao": 38.8,
+      "geopolitica": 8,
+      "soberania": 28,
+      "economia": 56.2,
+      "controle": 50,
+      "comercio": 31.2,
+      "religiao": 33,
+      "moral": 57.5,
+      "ecologia": 91,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "countryId": "suica",
+    "vector": {
+      "estrutura": 88,
+      "representacao": 90,
+      "poder": 30,
+      "imigracao": 60,
+      "geopolitica": 44,
+      "soberania": 62,
+      "economia": 34,
+      "controle": 26,
+      "comercio": 24,
+      "religiao": 58,
+      "moral": 58,
+      "ecologia": 79,
+      "tecnociencia": 78
+    }
+  },
+  {
+    "countryId": "suecia",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 88,
+      "poder": 38,
+      "imigracao": 52,
+      "geopolitica": 52.7,
+      "soberania": 40.4,
+      "economia": 56,
+      "controle": 32,
+      "comercio": 20,
+      "religiao": 84,
+      "moral": 80,
+      "ecologia": 55.5,
+      "tecnociencia": 58
+    }
+  },
+  {
+    "countryId": "alemanha",
+    "vector": {
+      "estrutura": 68,
+      "representacao": 86,
+      "poder": 42,
+      "imigracao": 44,
+      "geopolitica": 46,
+      "soberania": 20,
+      "economia": 54,
+      "controle": 38,
+      "comercio": 24,
+      "religiao": 58,
+      "moral": 70,
+      "ecologia": 78,
+      "tecnociencia": 52
+    }
+  },
+  {
+    "countryId": "franca",
+    "vector": {
+      "estrutura": 24,
+      "representacao": 82,
+      "poder": 54,
+      "imigracao": 56,
+      "geopolitica": 68,
+      "soberania": 24,
+      "economia": 66,
+      "controle": 56,
+      "comercio": 36,
+      "religiao": 78,
+      "moral": 68,
+      "ecologia": 74,
+      "tecnociencia": 80
+    }
+  },
+  {
+    "countryId": "uniao-europeia",
+    "vector": {
+      "estrutura": 71.2,
+      "representacao": 86.2,
+      "poder": 42.5,
+      "imigracao": 35,
+      "geopolitica": 40.7,
+      "soberania": 48.2,
+      "economia": 55,
+      "controle": 53.8,
+      "comercio": 43.8,
+      "religiao": 67.5,
+      "moral": 68.8,
+      "ecologia": 56.9,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "countryId": "reino-unido",
+    "vector": {
+      "estrutura": 44,
+      "representacao": 82,
+      "poder": 56,
+      "imigracao": 56,
+      "geopolitica": 68.3,
+      "soberania": 61.6,
+      "economia": 50,
+      "controle": 34,
+      "comercio": 34,
+      "religiao": 50,
+      "moral": 64,
+      "ecologia": 43.5,
+      "tecnociencia": 66
+    }
+  },
+  {
+    "countryId": "hungria",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 32,
+      "poder": 74,
+      "imigracao": 84,
+      "geopolitica": 48.5,
+      "soberania": 43.6,
+      "economia": 48,
+      "controle": 60,
+      "comercio": 46,
+      "religiao": 22,
+      "moral": 26,
+      "ecologia": 35.9,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "countryId": "russia",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 10,
+      "poder": 92,
+      "imigracao": 84,
+      "geopolitica": 92,
+      "soberania": 88,
+      "economia": 56,
+      "controle": 74,
+      "comercio": 82,
+      "religiao": 16,
+      "moral": 10,
+      "ecologia": 21.7,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "countryId": "japao",
+    "vector": {
+      "estrutura": 36,
+      "representacao": 82,
+      "poder": 62,
+      "imigracao": 74,
+      "geopolitica": 49.5,
+      "soberania": 46.4,
+      "economia": 44,
+      "controle": 48,
+      "comercio": 32,
+      "religiao": 64,
+      "moral": 44,
+      "ecologia": 32.9,
+      "tecnociencia": 74
+    }
+  },
+  {
+    "countryId": "coreia-do-sul",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 78,
+      "poder": 66,
+      "imigracao": 64,
+      "geopolitica": 64.5,
+      "soberania": 45.2,
+      "economia": 36,
+      "controle": 50,
+      "comercio": 26,
+      "religiao": 56,
+      "moral": 38,
+      "ecologia": 27.3,
+      "tecnociencia": 80
+    }
+  },
+  {
+    "countryId": "coreia-do-sul-de-park-chung-hee",
+    "vector": {
+      "estrutura": 3.8,
+      "representacao": 10,
+      "poder": 92.5,
+      "imigracao": 81.2,
+      "geopolitica": 79.9,
+      "soberania": 63,
+      "economia": 28,
+      "controle": 80,
+      "comercio": 45,
+      "religiao": 52.5,
+      "moral": 12.5,
+      "ecologia": 23.9,
+      "tecnociencia": 65
+    }
+  },
+  {
+    "countryId": "china",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 8,
+      "poder": 94,
+      "imigracao": 82,
+      "geopolitica": 76,
+      "soberania": 84,
+      "economia": 60,
+      "controle": 76,
+      "comercio": 44,
+      "religiao": 84,
+      "moral": 28,
+      "ecologia": 46,
+      "tecnociencia": 88
+    }
+  },
+  {
+    "countryId": "coreia-do-norte",
+    "vector": {
+      "estrutura": 1.2,
+      "representacao": 5,
+      "poder": 97.5,
+      "imigracao": 97.5,
+      "geopolitica": 82.3,
+      "soberania": 75.5,
+      "economia": 95,
+      "controle": 93.8,
+      "comercio": 95,
+      "religiao": 83.8,
+      "moral": 22.5,
+      "ecologia": 29.5,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "countryId": "singapura",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 36,
+      "poder": 84,
+      "imigracao": 52,
+      "geopolitica": 60,
+      "soberania": 54,
+      "economia": 24,
+      "controle": 20,
+      "comercio": 6,
+      "religiao": 56,
+      "moral": 32,
+      "ecologia": 62,
+      "tecnociencia": 94
+    }
+  },
+  {
+    "countryId": "vietna",
+    "vector": {
+      "estrutura": 13.8,
+      "representacao": 20,
+      "poder": 86.2,
+      "imigracao": 70,
+      "geopolitica": 54.5,
+      "soberania": 46.2,
+      "economia": 58.8,
+      "controle": 70,
+      "comercio": 38.8,
+      "religiao": 71.2,
+      "moral": 37.5,
+      "ecologia": 34.1,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "countryId": "indonesia",
+    "vector": {
+      "estrutura": 38.8,
+      "representacao": 56.2,
+      "poder": 76.2,
+      "imigracao": 58.8,
+      "geopolitica": 37.6,
+      "soberania": 49.5,
+      "economia": 48.8,
+      "controle": 62.5,
+      "comercio": 60,
+      "religiao": 23.8,
+      "moral": 25,
+      "ecologia": 38.5,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "turquia",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 28,
+      "poder": 84,
+      "imigracao": 70,
+      "geopolitica": 78.1,
+      "soberania": 71.6,
+      "economia": 42,
+      "controle": 70,
+      "comercio": 56,
+      "religiao": 16,
+      "moral": 24,
+      "ecologia": 30.1,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "countryId": "ira",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 17.5,
+      "poder": 91.3,
+      "imigracao": 83.8,
+      "geopolitica": 74.9,
+      "soberania": 76.5,
+      "economia": 67.5,
+      "controle": 80,
+      "comercio": 86.3,
+      "religiao": 0,
+      "moral": 8.8,
+      "ecologia": 36.9,
+      "tecnociencia": 40
+    }
+  },
+  {
+    "countryId": "arabia-saudita",
+    "vector": {
+      "estrutura": 11.2,
+      "representacao": 8.8,
+      "poder": 92.5,
+      "imigracao": 83.8,
+      "geopolitica": 72.3,
+      "soberania": 68.3,
+      "economia": 58,
+      "controle": 67.5,
+      "comercio": 52.5,
+      "religiao": 6.2,
+      "moral": 10,
+      "ecologia": 19.1,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "countryId": "israel",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 60,
+      "poder": 74,
+      "imigracao": 68,
+      "geopolitica": 86.5,
+      "soberania": 60,
+      "economia": 40,
+      "controle": 38,
+      "comercio": 30,
+      "religiao": 22,
+      "moral": 44,
+      "ecologia": 26.1,
+      "tecnociencia": 82
+    }
+  },
+  {
+    "countryId": "africa-do-sul",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 72,
+      "poder": 48,
+      "imigracao": 42,
+      "geopolitica": 31.5,
+      "soberania": 40.4,
+      "economia": 56,
+      "controle": 56,
+      "comercio": 44,
+      "religiao": 46,
+      "moral": 58,
+      "ecologia": 49.1,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "countryId": "atenas-democratica",
+    "vector": {
+      "estrutura": 33.8,
+      "representacao": 81.2,
+      "poder": 73.8,
+      "imigracao": 85,
+      "geopolitica": 79,
+      "soberania": 60.2,
+      "economia": 57.5,
+      "controle": 66.2,
+      "comercio": 13.8,
+      "religiao": 13.8,
+      "moral": 22.5,
+      "ecologia": 39.7,
+      "tecnociencia": 47.5
+    }
+  },
+  {
+    "countryId": "esparta",
+    "vector": {
+      "estrutura": 13.8,
+      "representacao": 15,
+      "poder": 85,
+      "imigracao": 98.8,
+      "geopolitica": 88.2,
+      "soberania": 85,
+      "economia": 65,
+      "controle": 78.8,
+      "comercio": 96.2,
+      "religiao": 15,
+      "moral": 27.5,
+      "ecologia": 45.6,
+      "tecnociencia": 35
+    }
+  },
+  {
+    "countryId": "imperio-macedonico",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 5,
+      "poder": 73.8,
+      "imigracao": 32.5,
+      "geopolitica": 88.4,
+      "soberania": 73,
+      "economia": 46.2,
+      "controle": 70,
+      "comercio": 43.8,
+      "religiao": 18.8,
+      "moral": 33.8,
+      "ecologia": 41.2,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "imperio-romano",
+    "vector": {
+      "estrutura": 25,
+      "representacao": 8,
+      "poder": 79,
+      "imigracao": 55,
+      "geopolitica": 75.3,
+      "soberania": 73,
+      "economia": 45,
+      "controle": 65,
+      "comercio": 55,
+      "religiao": 20,
+      "moral": 15,
+      "ecologia": 38.2,
+      "tecnociencia": 45
+    }
+  },
+  {
+    "countryId": "sacro-imperio-romano-germanico",
+    "vector": {
+      "estrutura": 95,
+      "representacao": 28.7,
+      "poder": 65,
+      "imigracao": 66.2,
+      "geopolitica": 50.4,
+      "soberania": 54.3,
+      "economia": 42.5,
+      "controle": 46.2,
+      "comercio": 62.5,
+      "religiao": 2.5,
+      "moral": 10,
+      "ecologia": 48.7,
+      "tecnociencia": 28.7
+    }
+  },
+  {
+    "countryId": "republica-de-veneza",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 30,
+      "poder": 68.8,
+      "imigracao": 66.2,
+      "geopolitica": 65.6,
+      "soberania": 65.8,
+      "economia": 31.2,
+      "controle": 68.8,
+      "comercio": 57.5,
+      "religiao": 36.2,
+      "moral": 33.8,
+      "ecologia": 30.5,
+      "tecnociencia": 71.2
+    }
+  },
+  {
+    "countryId": "imperio-otomano",
+    "vector": {
+      "estrutura": 18.8,
+      "representacao": 7.5,
+      "poder": 77.5,
+      "imigracao": 32,
+      "geopolitica": 80.4,
+      "soberania": 75.3,
+      "economia": 53.8,
+      "controle": 75,
+      "comercio": 70,
+      "religiao": 5,
+      "moral": 13.8,
+      "ecologia": 38.9,
+      "tecnociencia": 43.8
+    }
+  },
+  {
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 27.5,
+      "poder": 70,
+      "imigracao": 77.5,
+      "geopolitica": 79.1,
+      "soberania": 62.3,
+      "economia": 23.8,
+      "controle": 25,
+      "comercio": 22.5,
+      "religiao": 18.8,
+      "moral": 8.8,
+      "ecologia": 24,
+      "tecnociencia": 71.2
+    }
+  },
+  {
+    "countryId": "imperio-do-brasil",
+    "vector": {
+      "estrutura": 16,
+      "representacao": 22,
+      "poder": 68,
+      "imigracao": 46,
+      "geopolitica": 61.5,
+      "soberania": 61.6,
+      "economia": 36,
+      "controle": 58,
+      "comercio": 52,
+      "religiao": 18,
+      "moral": 14,
+      "ecologia": 45.1,
+      "tecnociencia": 36
+    }
+  },
+  {
+    "countryId": "alemanha-nazista-terceiro-reich",
+    "vector": {
+      "estrutura": 5,
+      "representacao": 7.5,
+      "poder": 91.2,
+      "imigracao": 100,
+      "geopolitica": 96.5,
+      "soberania": 92.5,
+      "economia": 47.5,
+      "controle": 78.8,
+      "comercio": 96.2,
+      "religiao": 38.8,
+      "moral": 11.2,
+      "ecologia": 17.7,
+      "tecnociencia": 76.2
+    }
+  },
+  {
+    "countryId": "italia-fascista-mussolini",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 10,
+      "poder": 91.2,
+      "imigracao": 95,
+      "geopolitica": 93.1,
+      "soberania": 88.5,
+      "economia": 51.2,
+      "controle": 77.5,
+      "comercio": 93.8,
+      "religiao": 16.2,
+      "moral": 5,
+      "ecologia": 17.4,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "countryId": "chile-de-pinochet",
+    "vector": {
+      "estrutura": 12.5,
+      "representacao": 15,
+      "poder": 88.8,
+      "imigracao": 77.5,
+      "geopolitica": 70.4,
+      "soberania": 47.5,
+      "economia": 7.5,
+      "controle": 17.5,
+      "comercio": 17.5,
+      "religiao": 23.8,
+      "moral": 6.2,
+      "ecologia": 24.4,
+      "tecnociencia": 62.5
+    }
+  },
+  {
+    "countryId": "uniao-sovietica-urss",
+    "vector": {
+      "estrutura": 3.8,
+      "representacao": 16.2,
+      "poder": 95,
+      "imigracao": 35,
+      "geopolitica": 80.9,
+      "soberania": 82,
+      "economia": 97.5,
+      "controle": 97.5,
+      "comercio": 81.2,
+      "religiao": 97.5,
+      "moral": 45,
+      "ecologia": 27.4,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "countryId": "china-maoista",
+    "vector": {
+      "estrutura": 11.3,
+      "representacao": 22.5,
+      "poder": 93.2,
+      "imigracao": 57.5,
+      "geopolitica": 74.4,
+      "soberania": 73.2,
+      "economia": 91.9,
+      "controle": 95.6,
+      "comercio": 86.9,
+      "religiao": 93.8,
+      "moral": 45,
+      "ecologia": 30.8,
+      "tecnociencia": 66.9
+    }
+  },
+  {
+    "countryId": "camboja-do-khmer-vermelho-pol-pot",
+    "vector": {
+      "estrutura": 1.2,
+      "representacao": 12.5,
+      "poder": 97.5,
+      "imigracao": 96.2,
+      "geopolitica": 67.4,
+      "soberania": 66.2,
+      "economia": 90,
+      "controle": 86.2,
+      "comercio": 96.2,
+      "religiao": 93.8,
+      "moral": 37.5,
+      "ecologia": 60,
+      "tecnociencia": 8.8
+    }
+  },
+  {
+    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 83.8,
+      "poder": 17.5,
+      "imigracao": 13.8,
+      "geopolitica": 18,
+      "soberania": 35.3,
+      "economia": 81.2,
+      "controle": 68.8,
+      "comercio": 60,
+      "religiao": 90,
+      "moral": 71.2,
+      "ecologia": 68.7,
+      "tecnociencia": 37.5
+    }
+  },
+  {
+    "countryId": "argentina-peronista",
+    "vector": {
+      "estrutura": 18.8,
+      "representacao": 40,
+      "poder": 80,
+      "imigracao": 65,
+      "geopolitica": 56.6,
+      "soberania": 64,
+      "economia": 85,
+      "controle": 93.8,
+      "comercio": 77.5,
+      "religiao": 32.5,
+      "moral": 30,
+      "ecologia": 32.1,
+      "tecnociencia": 62.5
+    }
+  },
+  {
+    "countryId": "egito-de-nasser",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 16.2,
+      "poder": 85,
+      "imigracao": 72.5,
+      "geopolitica": 77.9,
+      "soberania": 79.2,
+      "economia": 87.5,
+      "controle": 91.2,
+      "comercio": 83.8,
+      "religiao": 53,
+      "moral": 23.8,
+      "ecologia": 28.9,
+      "tecnociencia": 63.7
+    }
+  },
+  {
+    "countryId": "africa-do-sul-do-apartheid",
+    "vector": {
+      "estrutura": 16.3,
+      "representacao": 21.3,
+      "poder": 89,
+      "imigracao": 92.5,
+      "geopolitica": 72.8,
+      "soberania": 79,
+      "economia": 31.3,
+      "controle": 78,
+      "comercio": 70,
+      "religiao": 5,
+      "moral": 5,
+      "ecologia": 30.3,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "countryId": "hong-kong",
+    "vector": {
+      "estrutura": 32.5,
+      "representacao": 25,
+      "poder": 71.2,
+      "imigracao": 42.5,
+      "geopolitica": 46.3,
+      "soberania": 37.8,
+      "economia": 25,
+      "controle": 23.8,
+      "comercio": 21.2,
+      "religiao": 56.2,
+      "moral": 46.2,
+      "ecologia": 35.9,
+      "tecnociencia": 66.2
+    }
+  },
+  {
+    "countryId": "argentina",
+    "vector": {
+      "estrutura": 58,
+      "representacao": 72,
+      "poder": 52,
+      "imigracao": 40,
+      "geopolitica": 49,
+      "soberania": 58.8,
+      "economia": 44,
+      "controle": 48,
+      "comercio": 54,
+      "religiao": 46,
+      "moral": 54,
+      "ecologia": 41.8,
+      "tecnociencia": 66
+    }
+  },
+  {
+    "countryId": "liechtenstein",
+    "vector": {
+      "estrutura": 78.8,
+      "representacao": 55,
+      "poder": 31.2,
+      "imigracao": 62.5,
+      "geopolitica": 21.5,
+      "soberania": 27.3,
+      "economia": 28.7,
+      "controle": 23.8,
+      "comercio": 25,
+      "religiao": 43.8,
+      "moral": 43.8,
+      "ecologia": 49.5,
+      "tecnociencia": 55
+    }
+  },
+  {
+    "countryId": "rojava",
+    "vector": {
+      "estrutura": 91.2,
+      "representacao": 87.5,
+      "poder": 31.2,
+      "imigracao": 13.8,
+      "geopolitica": 28.9,
+      "soberania": 47.3,
+      "economia": 85,
+      "controle": 73.8,
+      "comercio": 67.5,
+      "religiao": 71.2,
+      "moral": 72.5,
+      "ecologia": 70.4,
+      "tecnociencia": 30
+    }
+  },
+  {
+    "countryId": "iugoslavia-socialista",
+    "vector": {
+      "estrutura": 78,
+      "representacao": 27.5,
+      "poder": 82.5,
+      "imigracao": 27.5,
+      "geopolitica": 46,
+      "soberania": 42.3,
+      "economia": 78.8,
+      "controle": 68.8,
+      "comercio": 55,
+      "religiao": 82.5,
+      "moral": 47.5,
+      "ecologia": 30.5,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "countryId": "espanha-franquista",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 3.8,
+      "poder": 87.5,
+      "imigracao": 90,
+      "geopolitica": 70.8,
+      "soberania": 67,
+      "economia": 33.8,
+      "controle": 72.5,
+      "comercio": 81.2,
+      "religiao": 1.2,
+      "moral": 5,
+      "ecologia": 33.5,
+      "tecnociencia": 46
+    }
+  },
+  {
+    "countryId": "islandia-medieval",
+    "vector": {
+      "estrutura": 98.8,
+      "representacao": 76.2,
+      "poder": 15,
+      "imigracao": 66.2,
+      "geopolitica": 28.1,
+      "soberania": 23,
+      "economia": 21.2,
+      "controle": 15,
+      "comercio": 27.5,
+      "religiao": 28.7,
+      "moral": 15,
+      "ecologia": 62.7,
+      "tecnociencia": 23.8
+    }
+  },
+  {
+    "countryId": "emirados-arabes-unidos",
+    "vector": {
+      "estrutura": 53.8,
+      "representacao": 12.5,
+      "poder": 80,
+      "imigracao": 57.5,
+      "geopolitica": 67.6,
+      "soberania": 53,
+      "economia": 28.7,
+      "controle": 35,
+      "comercio": 23.8,
+      "religiao": 16.2,
+      "moral": 22.5,
+      "ecologia": 22,
+      "tecnociencia": 77.5
+    }
+  },
+  {
+    "countryId": "portugal-estado-novo",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 3.8,
+      "poder": 90,
+      "imigracao": 82.5,
+      "geopolitica": 70,
+      "soberania": 74.5,
+      "economia": 50,
+      "controle": 72.5,
+      "comercio": 81.2,
+      "religiao": 3.8,
+      "moral": 6.2,
+      "ecologia": 43.4,
+      "tecnociencia": 27.5
+    }
+  },
+  {
+    "countryId": "prussia",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 10,
+      "poder": 66.3,
+      "imigracao": 66.3,
+      "geopolitica": 83.6,
+      "soberania": 78.2,
+      "economia": 52.5,
+      "controle": 75,
+      "comercio": 77.5,
+      "religiao": 63.7,
+      "moral": 41.3,
+      "ecologia": 39.7,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "countryId": "polonia",
+    "vector": {
+      "estrutura": 34,
+      "representacao": 78,
+      "poder": 54,
+      "imigracao": 70,
+      "geopolitica": 77.1,
+      "soberania": 54.4,
+      "economia": 50,
+      "controle": 48,
+      "comercio": 34,
+      "religiao": 24,
+      "moral": 30,
+      "ecologia": 42,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "countryId": "ucrania-territorio-livre",
+    "vector": {
+      "estrutura": 97.5,
+      "representacao": 86.2,
+      "poder": 8.8,
+      "imigracao": 10,
+      "geopolitica": 17,
+      "soberania": 35.3,
+      "economia": 78.8,
+      "controle": 55,
+      "comercio": 67.5,
+      "religiao": 88.8,
+      "moral": 62.5,
+      "ecologia": 65.5,
+      "tecnociencia": 42.5
+    }
+  },
+  {
+    "countryId": "brasil-era-vargas",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 14,
+      "poder": 84,
+      "imigracao": 80,
+      "geopolitica": 60.6,
+      "soberania": 66,
+      "economia": 64,
+      "controle": 78,
+      "comercio": 78,
+      "religiao": 32,
+      "moral": 22,
+      "ecologia": 28.5,
+      "tecnociencia": 64
+    }
+  },
+  {
+    "countryId": "tchequia",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 76.2,
+      "poder": 36.2,
+      "imigracao": 65,
+      "geopolitica": 47.2,
+      "soberania": 45.7,
+      "economia": 41.2,
+      "controle": 40,
+      "comercio": 37.5,
+      "religiao": 75,
+      "moral": 61.3,
+      "ecologia": 54.2,
+      "tecnociencia": 52.5
+    }
+  },
+  {
+    "countryId": "eua-california",
+    "vector": {
+      "estrutura": 75,
+      "representacao": 85,
+      "poder": 28.7,
+      "imigracao": 18.8,
+      "geopolitica": 29,
+      "soberania": 31.3,
+      "economia": 60,
+      "controle": 56.2,
+      "comercio": 23.8,
+      "religiao": 71.2,
+      "moral": 83.8,
+      "ecologia": 57.9,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "countryId": "eua-texas",
+    "vector": {
+      "estrutura": 80,
+      "representacao": 72.5,
+      "poder": 47.5,
+      "imigracao": 72.5,
+      "geopolitica": 72.9,
+      "soberania": 58.8,
+      "economia": 16.2,
+      "controle": 17.5,
+      "comercio": 40,
+      "religiao": 33,
+      "moral": 23.8,
+      "ecologia": 33.6,
+      "tecnociencia": 68.8
+    }
+  },
+  {
+    "countryId": "eua-nova-york",
+    "vector": {
+      "estrutura": 68.8,
+      "representacao": 82.5,
+      "poder": 40,
+      "imigracao": 16.2,
+      "geopolitica": 39.8,
+      "soberania": 38.3,
+      "economia": 60,
+      "controle": 51.2,
+      "comercio": 22.5,
+      "religiao": 66.2,
+      "moral": 81.2,
+      "ecologia": 57.7,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "countryId": "eua-new-hampshire",
+    "vector": {
+      "estrutura": 83.8,
+      "representacao": 81.2,
+      "poder": 15,
+      "imigracao": 62.5,
+      "geopolitica": 33.3,
+      "soberania": 31,
+      "economia": 15,
+      "controle": 15,
+      "comercio": 28.7,
+      "religiao": 71.2,
+      "moral": 65,
+      "ecologia": 53.2,
+      "tecnociencia": 63.7
+    }
+  },
+  {
+    "countryId": "eua-washington-dc",
+    "vector": {
+      "estrutura": 65,
+      "representacao": 76.2,
+      "poder": 50,
+      "imigracao": 46.2,
+      "geopolitica": 72.5,
+      "soberania": 62,
+      "economia": 31.2,
+      "controle": 42.5,
+      "comercio": 42.5,
+      "religiao": 53.8,
+      "moral": 60,
+      "ecologia": 46.3,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "countryId": "eua-massachusetts",
+    "vector": {
+      "estrutura": 66.2,
+      "representacao": 83.8,
+      "poder": 33.8,
+      "imigracao": 25,
+      "geopolitica": 33.9,
+      "soberania": 39.7,
+      "economia": 58.8,
+      "controle": 58.8,
+      "comercio": 37.5,
+      "religiao": 71.2,
+      "moral": 83.8,
+      "ecologia": 55.5,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "countryId": "canada",
+    "vector": {
+      "estrutura": 74,
+      "representacao": 86,
+      "poder": 36,
+      "imigracao": 28,
+      "geopolitica": 36.8,
+      "soberania": 36.4,
+      "economia": 52,
+      "controle": 38,
+      "comercio": 28,
+      "religiao": 68,
+      "moral": 76,
+      "ecologia": 57.1,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "countryId": "paises-baixos",
+    "vector": {
+      "estrutura": 35,
+      "representacao": 77.5,
+      "poder": 36.2,
+      "imigracao": 57.5,
+      "geopolitica": 39.1,
+      "soberania": 38.8,
+      "economia": 46.2,
+      "controle": 42.5,
+      "comercio": 23.8,
+      "religiao": 71.2,
+      "moral": 81.2,
+      "ecologia": 57.8,
+      "tecnociencia": 55
+    }
+  },
+  {
+    "countryId": "italia",
+    "vector": {
+      "estrutura": 42,
+      "representacao": 78,
+      "poder": 52,
+      "imigracao": 68,
+      "geopolitica": 45.5,
+      "soberania": 45.6,
+      "economia": 58,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 38,
+      "moral": 42,
+      "ecologia": 48.7,
+      "tecnociencia": 48
+    }
+  },
+  {
+    "countryId": "espanha",
+    "vector": {
+      "estrutura": 64,
+      "representacao": 82,
+      "poder": 40,
+      "imigracao": 42,
+      "geopolitica": 37.5,
+      "soberania": 39.2,
+      "economia": 58,
+      "controle": 52,
+      "comercio": 32,
+      "religiao": 66,
+      "moral": 72,
+      "ecologia": 57.5,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "noruega",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 89,
+      "poder": 36,
+      "imigracao": 48,
+      "geopolitica": 48,
+      "soberania": 36,
+      "economia": 62,
+      "controle": 34,
+      "comercio": 26,
+      "religiao": 72,
+      "moral": 78,
+      "ecologia": 82,
+      "tecnociencia": 72
+    }
+  },
+  {
+    "countryId": "dinamarca",
+    "vector": {
+      "estrutura": 44,
+      "representacao": 89,
+      "poder": 34,
+      "imigracao": 68,
+      "geopolitica": 46,
+      "soberania": 28,
+      "economia": 56,
+      "controle": 28,
+      "comercio": 22,
+      "religiao": 64,
+      "moral": 76,
+      "ecologia": 84,
+      "tecnociencia": 74
+    }
+  },
+  {
+    "countryId": "australia",
+    "vector": {
+      "estrutura": 62,
+      "representacao": 86,
+      "poder": 48,
+      "imigracao": 52,
+      "geopolitica": 58.2,
+      "soberania": 50,
+      "economia": 42,
+      "controle": 34,
+      "comercio": 26,
+      "religiao": 64,
+      "moral": 70,
+      "ecologia": 53.2,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "countryId": "nova-zelandia",
+    "vector": {
+      "estrutura": 34,
+      "representacao": 88,
+      "poder": 34,
+      "imigracao": 36,
+      "geopolitica": 28.8,
+      "soberania": 29.2,
+      "economia": 48,
+      "controle": 28,
+      "comercio": 22,
+      "religiao": 72,
+      "moral": 80,
+      "ecologia": 62.9,
+      "tecnociencia": 46
+    }
+  },
+  {
+    "countryId": "irlanda",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 78.8,
+      "poder": 37.5,
+      "imigracao": 35,
+      "geopolitica": 21.5,
+      "soberania": 29.2,
+      "economia": 51.2,
+      "controle": 43.8,
+      "comercio": 26.2,
+      "religiao": 67.5,
+      "moral": 66.2,
+      "ecologia": 55.9,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "countryId": "ucrania",
+    "vector": {
+      "estrutura": 32,
+      "representacao": 56,
+      "poder": 74,
+      "imigracao": 58,
+      "geopolitica": 84.3,
+      "soberania": 59.6,
+      "economia": 58,
+      "controle": 60,
+      "comercio": 44,
+      "religiao": 44,
+      "moral": 46,
+      "ecologia": 36.5,
+      "tecnociencia": 64
+    }
+  },
+  {
+    "countryId": "bielorrussia",
+    "vector": {
+      "estrutura": 11.6,
+      "representacao": 11.4,
+      "poder": 91,
+      "imigracao": 71.8,
+      "geopolitica": 75.6,
+      "soberania": 69,
+      "economia": 68.5,
+      "controle": 73.1,
+      "comercio": 75.2,
+      "religiao": 37.9,
+      "moral": 24.4,
+      "ecologia": 22.4,
+      "tecnociencia": 73.7
+    }
+  },
+  {
+    "countryId": "catar",
+    "vector": {
+      "estrutura": 11.2,
+      "representacao": 11.2,
+      "poder": 91.2,
+      "imigracao": 81.2,
+      "geopolitica": 48.9,
+      "soberania": 57.5,
+      "economia": 58,
+      "controle": 57.5,
+      "comercio": 38.8,
+      "religiao": 7,
+      "moral": 10,
+      "ecologia": 29.6,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "countryId": "libano",
+    "vector": {
+      "estrutura": 82.5,
+      "representacao": 70,
+      "poder": 42.5,
+      "imigracao": 46.2,
+      "geopolitica": 29.3,
+      "soberania": 32,
+      "economia": 35,
+      "controle": 35,
+      "comercio": 31.2,
+      "religiao": 38.8,
+      "moral": 37.5,
+      "ecologia": 48.4,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "siria",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 32.9,
+      "poder": 77.9,
+      "imigracao": 46.9,
+      "geopolitica": 53.2,
+      "soberania": 41.9,
+      "economia": 37.7,
+      "controle": 42.6,
+      "comercio": 31.8,
+      "religiao": 24.6,
+      "moral": 19.4,
+      "ecologia": 33.6,
+      "tecnociencia": 55.8
+    }
+  },
+  {
+    "countryId": "filipinas",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 53.8,
+      "poder": 72.5,
+      "imigracao": 60,
+      "geopolitica": 48.6,
+      "soberania": 50,
+      "economia": 43.8,
+      "controle": 47.5,
+      "comercio": 38.8,
+      "religiao": 26.2,
+      "moral": 35,
+      "ecologia": 42.4,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "countryId": "tailandia",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 28.7,
+      "poder": 71.2,
+      "imigracao": 66.2,
+      "geopolitica": 51.3,
+      "soberania": 47.8,
+      "economia": 43.8,
+      "controle": 51.2,
+      "comercio": 38.8,
+      "religiao": 27.5,
+      "moral": 46.2,
+      "ecologia": 44.2,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "countryId": "malasia",
+    "vector": {
+      "estrutura": 42,
+      "representacao": 48.8,
+      "poder": 75,
+      "imigracao": 58.8,
+      "geopolitica": 34.6,
+      "soberania": 37.8,
+      "economia": 51.2,
+      "controle": 60,
+      "comercio": 43.8,
+      "religiao": 21.2,
+      "moral": 18.8,
+      "ecologia": 33.1,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "countryId": "taiwan",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 81.2,
+      "poder": 48.8,
+      "imigracao": 45,
+      "geopolitica": 56.2,
+      "soberania": 47.8,
+      "economia": 48.8,
+      "controle": 55,
+      "comercio": 38.8,
+      "religiao": 62.5,
+      "moral": 73.8,
+      "ecologia": 43.8,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "countryId": "el-salvador",
+    "vector": {
+      "estrutura": 15,
+      "representacao": 24,
+      "poder": 86,
+      "imigracao": 66,
+      "geopolitica": 58,
+      "soberania": 49.2,
+      "economia": 34,
+      "controle": 38,
+      "comercio": 36,
+      "religiao": 32,
+      "moral": 24,
+      "ecologia": 26.4,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "countryId": "colombia",
+    "vector": {
+      "estrutura": 34,
+      "representacao": 72,
+      "poder": 64,
+      "imigracao": 56,
+      "geopolitica": 62.1,
+      "soberania": 56.4,
+      "economia": 44,
+      "controle": 46,
+      "comercio": 42,
+      "religiao": 34,
+      "moral": 42,
+      "ecologia": 40.8,
+      "tecnociencia": 58
+    }
+  },
+  {
+    "countryId": "uruguai",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 34,
+      "geopolitica": 28.1,
+      "soberania": 36.8,
+      "economia": 58,
+      "controle": 52,
+      "comercio": 44,
+      "religiao": 82,
+      "moral": 76,
+      "ecologia": 59.7,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "japao-meiji",
+    "vector": {
+      "estrutura": 12.5,
+      "representacao": 21.2,
+      "poder": 81.2,
+      "imigracao": 81.2,
+      "geopolitica": 79.7,
+      "soberania": 78.3,
+      "economia": 35,
+      "controle": 62.5,
+      "comercio": 70,
+      "religiao": 20,
+      "moral": 21.2,
+      "ecologia": 28.3,
+      "tecnociencia": 65
+    }
+  },
+  {
+    "countryId": "republica-holandesa",
+    "vector": {
+      "estrutura": 87.5,
+      "representacao": 42.5,
+      "poder": 33.8,
+      "imigracao": 37.5,
+      "geopolitica": 54,
+      "soberania": 49,
+      "economia": 32.5,
+      "controle": 26.2,
+      "comercio": 25,
+      "religiao": 32.5,
+      "moral": 22.5,
+      "ecologia": 44.3,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "countryId": "republica-de-weimar",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 63.7,
+      "poder": 41.2,
+      "imigracao": 57.5,
+      "geopolitica": 37.9,
+      "soberania": 41.7,
+      "economia": 62.5,
+      "controle": 66.2,
+      "comercio": 46.2,
+      "religiao": 51.2,
+      "moral": 52.5,
+      "ecologia": 49.6,
+      "tecnociencia": 55
+    }
+  },
+  {
+    "countryId": "gra-colombia",
+    "vector": {
+      "estrutura": 15.7,
+      "representacao": 22.5,
+      "poder": 58,
+      "imigracao": 53.4,
+      "geopolitica": 69,
+      "soberania": 68.7,
+      "economia": 56.7,
+      "controle": 63.7,
+      "comercio": 63.8,
+      "religiao": 44,
+      "moral": 35,
+      "ecologia": 43.6,
+      "tecnociencia": 51.9
+    }
+  },
+  {
+    "countryId": "vaticano",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 22.5,
+      "poder": 58.8,
+      "imigracao": 28.7,
+      "geopolitica": 23.1,
+      "soberania": 30.3,
+      "economia": 71.2,
+      "controle": 65,
+      "comercio": 32.5,
+      "religiao": 2.5,
+      "moral": 17.5,
+      "ecologia": 53.9,
+      "tecnociencia": 25
+    }
+  },
+  {
+    "countryId": "monaco",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 28,
+      "poder": 58.8,
+      "imigracao": 52.5,
+      "geopolitica": 20.5,
+      "soberania": 26.2,
+      "economia": 27.5,
+      "controle": 23.8,
+      "comercio": 26.2,
+      "religiao": 42.5,
+      "moral": 45,
+      "ecologia": 44.2,
+      "tecnociencia": 55
+    }
+  },
+  {
+    "countryId": "estonia",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 80,
+      "poder": 36.2,
+      "imigracao": 66.2,
+      "geopolitica": 57.5,
+      "soberania": 45.5,
+      "economia": 26.2,
+      "controle": 26.2,
+      "comercio": 23.8,
+      "religiao": 76.2,
+      "moral": 66.2,
+      "ecologia": 47.9,
+      "tecnociencia": 66.2
+    }
+  },
+  {
+    "countryId": "luxemburgo",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 71.2,
+      "poder": 36.2,
+      "imigracao": 33.8,
+      "geopolitica": 28.6,
+      "soberania": 32,
+      "economia": 40,
+      "controle": 32.5,
+      "comercio": 20,
+      "religiao": 68.8,
+      "moral": 71.2,
+      "ecologia": 54.7,
+      "tecnociencia": 56.2
+    }
+  },
+  {
+    "countryId": "eua-florida",
+    "vector": {
+      "estrutura": 78.8,
+      "representacao": 63.7,
+      "poder": 43.8,
+      "imigracao": 76.2,
+      "geopolitica": 73.4,
+      "soberania": 63.5,
+      "economia": 22.5,
+      "controle": 20,
+      "comercio": 46.2,
+      "religiao": 35,
+      "moral": 23.8,
+      "ecologia": 35.1,
+      "tecnociencia": 67.5
+    }
+  },
+  {
+    "countryId": "imperio-do-japao",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 12,
+      "poder": 90,
+      "imigracao": 85,
+      "geopolitica": 88,
+      "soberania": 86.8,
+      "economia": 45,
+      "controle": 75,
+      "comercio": 85,
+      "religiao": 12,
+      "moral": 15,
+      "ecologia": 27.8,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "countryId": "imperio-austro-hungaro",
+    "vector": {
+      "estrutura": 47.5,
+      "representacao": 18.8,
+      "poder": 77.5,
+      "imigracao": 46,
+      "geopolitica": 71.2,
+      "soberania": 69.8,
+      "economia": 35,
+      "controle": 60,
+      "comercio": 67.5,
+      "religiao": 16.2,
+      "moral": 16.2,
+      "ecologia": 40.9,
+      "tecnociencia": 41.2
+    }
+  },
+  {
+    "countryId": "butao",
+    "vector": {
+      "estrutura": 31.2,
+      "representacao": 53.8,
+      "poder": 65,
+      "imigracao": 73.8,
+      "geopolitica": 24,
+      "soberania": 68,
+      "economia": 46,
+      "controle": 62.5,
+      "comercio": 60,
+      "religiao": 25,
+      "moral": 40,
+      "ecologia": 92,
+      "tecnociencia": 28
+    }
+  },
+  {
+    "countryId": "imperio-persa-aquemenida",
+    "vector": {
+      "estrutura": 73.8,
+      "representacao": 6.2,
+      "poder": 68.8,
+      "imigracao": 30,
+      "geopolitica": 81.3,
+      "soberania": 75.3,
+      "economia": 58.8,
+      "controle": 77.5,
+      "comercio": 62.5,
+      "religiao": 23.8,
+      "moral": 25,
+      "ecologia": 29,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "countryId": "comuna-de-paris",
+    "vector": {
+      "estrutura": 91.2,
+      "representacao": 88.8,
+      "poder": 30,
+      "imigracao": 12.5,
+      "geopolitica": 12.3,
+      "soberania": 32.3,
+      "economia": 90,
+      "controle": 83.8,
+      "comercio": 52.5,
+      "religiao": 90,
+      "moral": 63.7,
+      "ecologia": 55.3,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "countryId": "catalunha",
+    "vector": {
+      "estrutura": 88.8,
+      "representacao": 85,
+      "poder": 23.8,
+      "imigracao": 40,
+      "geopolitica": 25.6,
+      "soberania": 32.8,
+      "economia": 61.3,
+      "controle": 57.5,
+      "comercio": 31.2,
+      "religiao": 73.8,
+      "moral": 82.5,
+      "ecologia": 63.4,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "florenca-renascentista",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 37.5,
+      "poder": 67.5,
+      "imigracao": 68.8,
+      "geopolitica": 65.1,
+      "soberania": 54,
+      "economia": 26.2,
+      "controle": 26.2,
+      "comercio": 30,
+      "religiao": 26.2,
+      "moral": 30,
+      "ecologia": 28.4,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "countryId": "roma-republicana",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 62.5,
+      "poder": 55,
+      "imigracao": 62.5,
+      "geopolitica": 76.2,
+      "soberania": 68.9,
+      "economia": 30,
+      "controle": 37.5,
+      "comercio": 46.3,
+      "religiao": 36.3,
+      "moral": 27.5,
+      "ecologia": 42,
+      "tecnociencia": 52.5
+    }
+  },
+  {
+    "countryId": "hungria-de-kadar",
+    "vector": {
+      "estrutura": 1.2,
+      "representacao": 7.5,
+      "poder": 90,
+      "imigracao": 72.5,
+      "geopolitica": 59.6,
+      "soberania": 64.4,
+      "economia": 77.5,
+      "controle": 91.2,
+      "comercio": 62,
+      "religiao": 88.8,
+      "moral": 37,
+      "ecologia": 29.8,
+      "tecnociencia": 66.2
+    }
+  },
+  {
+    "countryId": "chile-de-allende",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 82.5,
+      "poder": 33.8,
+      "imigracao": 35,
+      "geopolitica": 22.5,
+      "soberania": 44.5,
+      "economia": 86.2,
+      "controle": 88.8,
+      "comercio": 73.8,
+      "religiao": 70,
+      "moral": 65,
+      "ecologia": 55.6,
+      "tecnociencia": 52.5
+    }
+  },
+  {
+    "countryId": "burkina-faso-de-sankara",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 41.2,
+      "poder": 62.5,
+      "imigracao": 46.2,
+      "geopolitica": 36.8,
+      "soberania": 55,
+      "economia": 75,
+      "controle": 76.2,
+      "comercio": 77.5,
+      "religiao": 67.5,
+      "moral": 62.5,
+      "ecologia": 55.5,
+      "tecnociencia": 41.2
+    }
+  },
+  {
+    "countryId": "eua-confederados",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 42.5,
+      "poder": 67.5,
+      "imigracao": 88.8,
+      "geopolitica": 63.1,
+      "soberania": 50.5,
+      "economia": 26.2,
+      "controle": 26.2,
+      "comercio": 28.7,
+      "religiao": 6.2,
+      "moral": 5,
+      "ecologia": 44.9,
+      "tecnociencia": 32.5
+    }
+  },
+  {
+    "countryId": "macau",
+    "vector": {
+      "estrutura": 38.8,
+      "representacao": 23.8,
+      "poder": 68.8,
+      "imigracao": 37.5,
+      "geopolitica": 43.4,
+      "soberania": 39,
+      "economia": 25,
+      "controle": 31.2,
+      "comercio": 26.2,
+      "religiao": 52.5,
+      "moral": 43.8,
+      "ecologia": 39.9,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "countryId": "estados-papais",
+    "vector": {
+      "estrutura": 16.2,
+      "representacao": 10,
+      "poder": 82.5,
+      "imigracao": 77.5,
+      "geopolitica": 50.3,
+      "soberania": 67.2,
+      "economia": 53.8,
+      "controle": 73.8,
+      "comercio": 78,
+      "religiao": 0,
+      "moral": 10,
+      "ecologia": 44.5,
+      "tecnociencia": 30
+    }
+  },
+  {
+    "countryId": "imperio-bizantino",
+    "vector": {
+      "estrutura": 13.8,
+      "representacao": 11.2,
+      "poder": 80,
+      "imigracao": 72.5,
+      "geopolitica": 74.7,
+      "soberania": 74.2,
+      "economia": 50,
+      "controle": 72.5,
+      "comercio": 63.7,
+      "religiao": 1.2,
+      "moral": 11.2,
+      "ecologia": 37.7,
+      "tecnociencia": 43.8
+    }
+  },
+  {
+    "countryId": "espanha-habsburgos",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 8.8,
+      "poder": 87.5,
+      "imigracao": 95,
+      "geopolitica": 85.1,
+      "soberania": 86,
+      "economia": 45,
+      "controle": 72,
+      "comercio": 83.8,
+      "religiao": 1.2,
+      "moral": 7.5,
+      "ecologia": 36,
+      "tecnociencia": 42.5
+    }
+  },
+  {
+    "countryId": "imperio-russo-czarista",
+    "vector": {
+      "estrutura": 11.2,
+      "representacao": 7.5,
+      "poder": 87.5,
+      "imigracao": 85,
+      "geopolitica": 82.6,
+      "soberania": 79.5,
+      "economia": 40,
+      "controle": 71.2,
+      "comercio": 67.5,
+      "religiao": 2.5,
+      "moral": 7.5,
+      "ecologia": 37.4,
+      "tecnociencia": 40
+    }
+  },
+  {
+    "countryId": "genebra-calvinista",
+    "vector": {
+      "estrutura": 18,
+      "representacao": 28.7,
+      "poder": 80,
+      "imigracao": 77.5,
+      "geopolitica": 57.1,
+      "soberania": 52.3,
+      "economia": 36.2,
+      "controle": 62,
+      "comercio": 42.5,
+      "religiao": 0,
+      "moral": 6.2,
+      "ecologia": 43,
+      "tecnociencia": 32
+    }
+  },
+  {
+    "countryId": "imperio-portugues",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 6.2,
+      "poder": 68.8,
+      "imigracao": 76.2,
+      "geopolitica": 81.2,
+      "soberania": 77.2,
+      "economia": 52.5,
+      "controle": 70,
+      "comercio": 71.2,
+      "religiao": 4,
+      "moral": 21.3,
+      "ecologia": 34.2,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "countryId": "austria",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 78.8,
+      "poder": 38.8,
+      "imigracao": 63.7,
+      "geopolitica": 28,
+      "soberania": 34.7,
+      "economia": 58.8,
+      "controle": 51.2,
+      "comercio": 40,
+      "religiao": 65,
+      "moral": 63.7,
+      "ecologia": 61.2,
+      "tecnociencia": 40
+    }
+  },
+  {
+    "countryId": "imperio-alemao",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 18.8,
+      "poder": 77.5,
+      "imigracao": 81.2,
+      "geopolitica": 71.3,
+      "soberania": 73.5,
+      "economia": 46.2,
+      "controle": 61.3,
+      "comercio": 78.8,
+      "religiao": 25,
+      "moral": 16.2,
+      "ecologia": 31.2,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "countryId": "portugal",
+    "vector": {
+      "estrutura": 28,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 38,
+      "geopolitica": 34.2,
+      "soberania": 36.4,
+      "economia": 54,
+      "controle": 46,
+      "comercio": 28,
+      "religiao": 56,
+      "moral": 66,
+      "ecologia": 55.7,
+      "tecnociencia": 52
+    }
+  },
+  {
+    "countryId": "alemanha-oriental",
+    "vector": {
+      "estrutura": 2.5,
+      "representacao": 8.8,
+      "poder": 97.5,
+      "imigracao": 70,
+      "geopolitica": 59.6,
+      "soberania": 70.2,
+      "economia": 93.8,
+      "controle": 95,
+      "comercio": 83.8,
+      "religiao": 85,
+      "moral": 48.8,
+      "ecologia": 29.9,
+      "tecnociencia": 68.8
+    }
+  },
+  {
+    "countryId": "islandia",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 83.8,
+      "poder": 30,
+      "imigracao": 38.8,
+      "geopolitica": 21.9,
+      "soberania": 33,
+      "economia": 58.8,
+      "controle": 53.8,
+      "comercio": 33.8,
+      "religiao": 70,
+      "moral": 76.2,
+      "ecologia": 61.2,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "countryId": "finlandia",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 88,
+      "poder": 38,
+      "imigracao": 54,
+      "geopolitica": 57.3,
+      "soberania": 43.2,
+      "economia": 58,
+      "controle": 32,
+      "comercio": 24,
+      "religiao": 70,
+      "moral": 75,
+      "ecologia": 52.1,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "countryId": "imperio-mongol",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 6.9,
+      "poder": 76.2,
+      "imigracao": 42.5,
+      "geopolitica": 90.7,
+      "soberania": 69.1,
+      "economia": 40.7,
+      "controle": 61.9,
+      "comercio": 43.4,
+      "religiao": 41.9,
+      "moral": 16.6,
+      "ecologia": 43,
+      "tecnociencia": 38
+    }
+  },
+  {
+    "countryId": "brasil-regime-militar",
+    "vector": {
+      "estrutura": 12,
+      "representacao": 14,
+      "poder": 88,
+      "imigracao": 70,
+      "geopolitica": 78.5,
+      "soberania": 74.4,
+      "economia": 60,
+      "controle": 76,
+      "comercio": 78,
+      "religiao": 22,
+      "moral": 10,
+      "ecologia": 20.3,
+      "tecnociencia": 72
+    }
+  },
+  {
+    "countryId": "mexico-de-cardenas",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 46.2,
+      "poder": 62.5,
+      "imigracao": 46.2,
+      "geopolitica": 35.8,
+      "soberania": 51.5,
+      "economia": 85,
+      "controle": 75,
+      "comercio": 76.2,
+      "religiao": 67.5,
+      "moral": 46.2,
+      "ecologia": 45.2,
+      "tecnociencia": 52.5
+    }
+  },
+  {
+    "countryId": "confederacao-helvetica",
+    "vector": {
+      "estrutura": 95,
+      "representacao": 77.5,
+      "poder": 36.2,
+      "imigracao": 38,
+      "geopolitica": 48.3,
+      "soberania": 38.8,
+      "economia": 46.2,
+      "controle": 36.2,
+      "comercio": 53.8,
+      "religiao": 28,
+      "moral": 16.2,
+      "ecologia": 48.4,
+      "tecnociencia": 42.5
+    }
+  },
+  {
+    "countryId": "imperio-napoleonico",
+    "vector": {
+      "estrutura": 3.8,
+      "representacao": 3.8,
+      "poder": 91.2,
+      "imigracao": 68.8,
+      "geopolitica": 97,
+      "soberania": 87.7,
+      "economia": 42.8,
+      "controle": 67.5,
+      "comercio": 75,
+      "religiao": 37.5,
+      "moral": 22.2,
+      "ecologia": 21.7,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "countryId": "armenia",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 73.8,
+      "poder": 51.2,
+      "imigracao": 63.7,
+      "geopolitica": 53.8,
+      "soberania": 49.3,
+      "economia": 50,
+      "controle": 45,
+      "comercio": 42.5,
+      "religiao": 37.5,
+      "moral": 31.2,
+      "ecologia": 40.9,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "countryId": "georgia",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 53.7,
+      "poder": 60.3,
+      "imigracao": 74.1,
+      "geopolitica": 41,
+      "soberania": 31.6,
+      "economia": 24.6,
+      "controle": 25.9,
+      "comercio": 17.5,
+      "religiao": 16.4,
+      "moral": 16,
+      "ecologia": 34.3,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "countryId": "panama",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 66.2,
+      "poder": 52.5,
+      "imigracao": 38.8,
+      "geopolitica": 21.9,
+      "soberania": 27,
+      "economia": 33.8,
+      "controle": 28.7,
+      "comercio": 22.5,
+      "religiao": 45,
+      "moral": 42.5,
+      "ecologia": 42.8,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "countryId": "belgica",
+    "vector": {
+      "estrutura": 71.2,
+      "representacao": 77.5,
+      "poder": 42.5,
+      "imigracao": 30,
+      "geopolitica": 35.7,
+      "soberania": 40.3,
+      "economia": 66.2,
+      "controle": 51.2,
+      "comercio": 27.5,
+      "religiao": 60,
+      "moral": 80,
+      "ecologia": 61.1,
+      "tecnociencia": 46.2
+    }
+  },
+  {
+    "countryId": "peru",
+    "vector": {
+      "estrutura": 36.2,
+      "representacao": 62.5,
+      "poder": 61.3,
+      "imigracao": 57.5,
+      "geopolitica": 36.4,
+      "soberania": 37.7,
+      "economia": 42.5,
+      "controle": 37.5,
+      "comercio": 32.5,
+      "religiao": 36.2,
+      "moral": 33.8,
+      "ecologia": 45.1,
+      "tecnociencia": 47.5
+    }
+  },
+  {
+    "countryId": "paraguai",
+    "vector": {
+      "estrutura": 25,
+      "representacao": 50,
+      "poder": 63.7,
+      "imigracao": 51.2,
+      "geopolitica": 38.6,
+      "soberania": 43,
+      "economia": 36.2,
+      "controle": 28.7,
+      "comercio": 36.2,
+      "religiao": 30,
+      "moral": 32.5,
+      "ecologia": 43.5,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "countryId": "eslovenia",
+    "vector": {
+      "estrutura": 32.5,
+      "representacao": 78.8,
+      "poder": 38.8,
+      "imigracao": 61.3,
+      "geopolitica": 34.3,
+      "soberania": 39.5,
+      "economia": 62.5,
+      "controle": 55,
+      "comercio": 38.8,
+      "religiao": 68.8,
+      "moral": 66.2,
+      "ecologia": 61.8,
+      "tecnociencia": 40
+    }
+  },
+  {
+    "countryId": "eslovaquia",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 61.3,
+      "poder": 58.8,
+      "imigracao": 73.8,
+      "geopolitica": 37.5,
+      "soberania": 36.5,
+      "economia": 47.5,
+      "controle": 45,
+      "comercio": 35,
+      "religiao": 32.5,
+      "moral": 31.2,
+      "ecologia": 42.9,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "countryId": "rodesia",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 28.7,
+      "poder": 80,
+      "imigracao": 86.2,
+      "geopolitica": 77.4,
+      "soberania": 65.5,
+      "economia": 27.5,
+      "controle": 57.5,
+      "comercio": 55,
+      "religiao": 23.8,
+      "moral": 18.8,
+      "ecologia": 32.8,
+      "tecnociencia": 56.2
+    }
+  },
+  {
+    "countryId": "suica-zug",
+    "vector": {
+      "estrutura": 88.8,
+      "representacao": 88.8,
+      "poder": 28.7,
+      "imigracao": 57.5,
+      "geopolitica": 36.7,
+      "soberania": 30,
+      "economia": 27.5,
+      "controle": 11.2,
+      "comercio": 18.8,
+      "religiao": 48.8,
+      "moral": 51.2,
+      "ecologia": 38.1,
+      "tecnociencia": 80
+    }
+  },
+  {
+    "countryId": "chiapas",
+    "vector": {
+      "estrutura": 90,
+      "representacao": 88.8,
+      "poder": 18.8,
+      "imigracao": 31.2,
+      "geopolitica": 13.1,
+      "soberania": 43.8,
+      "economia": 86.2,
+      "controle": 66.2,
+      "comercio": 81.2,
+      "religiao": 50,
+      "moral": 66.2,
+      "ecologia": 76.8,
+      "tecnociencia": 20
+    }
+  },
+  {
+    "countryId": "baviera",
+    "vector": {
+      "estrutura": 73.8,
+      "representacao": 72.5,
+      "poder": 58.8,
+      "imigracao": 70,
+      "geopolitica": 47.5,
+      "soberania": 44,
+      "economia": 38.8,
+      "controle": 33.8,
+      "comercio": 42.5,
+      "religiao": 28.7,
+      "moral": 36.2,
+      "ecologia": 42.7,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "countryId": "porto-rico",
+    "vector": {
+      "estrutura": 72.5,
+      "representacao": 78.8,
+      "poder": 38.8,
+      "imigracao": 40,
+      "geopolitica": 36.3,
+      "soberania": 35.7,
+      "economia": 55,
+      "controle": 56.2,
+      "comercio": 31.2,
+      "religiao": 43.8,
+      "moral": 47.5,
+      "ecologia": 51.6,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "eua-wyoming",
+    "vector": {
+      "estrutura": 83.8,
+      "representacao": 80,
+      "poder": 22.5,
+      "imigracao": 71.2,
+      "geopolitica": 54.8,
+      "soberania": 39.5,
+      "economia": 7.5,
+      "controle": 11.2,
+      "comercio": 31.2,
+      "religiao": 38.8,
+      "moral": 32.5,
+      "ecologia": 45.6,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "countryId": "peru-fujimorista",
+    "vector": {
+      "estrutura": 16.2,
+      "representacao": 27.5,
+      "poder": 80,
+      "imigracao": 68.8,
+      "geopolitica": 68.1,
+      "soberania": 43.5,
+      "economia": 18.8,
+      "controle": 27.5,
+      "comercio": 22.5,
+      "religiao": 48.8,
+      "moral": 28.7,
+      "ecologia": 31.1,
+      "tecnociencia": 63.7
+    }
+  },
+  {
+    "countryId": "palestina",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 35.2,
+      "poder": 76.7,
+      "imigracao": 57.6,
+      "geopolitica": 31.9,
+      "soberania": 42.8,
+      "economia": 59.1,
+      "controle": 70,
+      "comercio": 47.2,
+      "religiao": 30.6,
+      "moral": 20.6,
+      "ecologia": 34.8,
+      "tecnociencia": 54.6
+    }
+  },
+  {
+    "countryId": "escocia",
+    "vector": {
+      "estrutura": 80,
+      "representacao": 80,
+      "poder": 36.2,
+      "imigracao": 32.5,
+      "geopolitica": 24.7,
+      "soberania": 30.8,
+      "economia": 77.5,
+      "controle": 70,
+      "comercio": 33.8,
+      "religiao": 60,
+      "moral": 75,
+      "ecologia": 61.8,
+      "tecnociencia": 45
+    }
+  },
+  {
+    "countryId": "sao-paulo",
+    "vector": {
+      "estrutura": 60,
+      "representacao": 72,
+      "poder": 58,
+      "imigracao": 34,
+      "geopolitica": 38.9,
+      "soberania": 42.4,
+      "economia": 38,
+      "controle": 36,
+      "comercio": 34,
+      "religiao": 52,
+      "moral": 48,
+      "ecologia": 36.9,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "countryId": "rio-de-janeiro",
+    "vector": {
+      "estrutura": 62,
+      "representacao": 70,
+      "poder": 66,
+      "imigracao": 38,
+      "geopolitica": 36.2,
+      "soberania": 44,
+      "economia": 56,
+      "controle": 52,
+      "comercio": 44,
+      "religiao": 36,
+      "moral": 46,
+      "ecologia": 45.8,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "santa-catarina",
+    "vector": {
+      "estrutura": 66,
+      "representacao": 74,
+      "poder": 62,
+      "imigracao": 64,
+      "geopolitica": 44.7,
+      "soberania": 45.2,
+      "economia": 38,
+      "controle": 38,
+      "comercio": 44,
+      "religiao": 30,
+      "moral": 30,
+      "ecologia": 34.9,
+      "tecnociencia": 64
+    }
+  },
+  {
+    "countryId": "parana",
+    "vector": {
+      "estrutura": 64,
+      "representacao": 72,
+      "poder": 62,
+      "imigracao": 64,
+      "geopolitica": 50.1,
+      "soberania": 50.8,
+      "economia": 40,
+      "controle": 38,
+      "comercio": 46,
+      "religiao": 32,
+      "moral": 32,
+      "ecologia": 36.5,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "countryId": "rio-grande-do-sul",
+    "vector": {
+      "estrutura": 66,
+      "representacao": 78,
+      "poder": 46,
+      "imigracao": 42,
+      "geopolitica": 37.5,
+      "soberania": 41.6,
+      "economia": 52,
+      "controle": 48,
+      "comercio": 38,
+      "religiao": 52,
+      "moral": 58,
+      "ecologia": 46.2,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "countryId": "minas-gerais",
+    "vector": {
+      "estrutura": 54,
+      "representacao": 76,
+      "poder": 52,
+      "imigracao": 42,
+      "geopolitica": 38.8,
+      "soberania": 44,
+      "economia": 46,
+      "controle": 44,
+      "comercio": 44,
+      "religiao": 42,
+      "moral": 40,
+      "ecologia": 40.5,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "countryId": "reino-de-jerusalem",
+    "vector": {
+      "estrutura": 71.2,
+      "representacao": 20,
+      "poder": 75,
+      "imigracao": 66.2,
+      "geopolitica": 91.6,
+      "soberania": 63.5,
+      "economia": 25,
+      "controle": 53.8,
+      "comercio": 23.8,
+      "religiao": 0,
+      "moral": 6.2,
+      "ecologia": 36.1,
+      "tecnociencia": 46.2
+    }
+  },
+  {
+    "countryId": "siria-de-assad",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 11.4,
+      "poder": 93.3,
+      "imigracao": 78.1,
+      "geopolitica": 84.2,
+      "soberania": 74.4,
+      "economia": 57.8,
+      "controle": 73.1,
+      "comercio": 58.6,
+      "religiao": 69.4,
+      "moral": 28.6,
+      "ecologia": 36.7,
+      "tecnociencia": 48.7
+    }
+  },
+  {
+    "countryId": "ira-pahlavi",
+    "vector": {
+      "estrutura": 6.8,
+      "representacao": 11.4,
+      "poder": 89.8,
+      "imigracao": 63.8,
+      "geopolitica": 83.3,
+      "soberania": 79.9,
+      "economia": 61.3,
+      "controle": 82.6,
+      "comercio": 59.8,
+      "religiao": 40.8,
+      "moral": 41.7,
+      "ecologia": 27.6,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "countryId": "libia-de-gaddafi",
+    "vector": {
+      "estrutura": 22.3,
+      "representacao": 30.5,
+      "poder": 93.3,
+      "imigracao": 62.1,
+      "geopolitica": 82.2,
+      "soberania": 80.8,
+      "economia": 88.1,
+      "controle": 92.4,
+      "comercio": 76.4,
+      "religiao": 27.4,
+      "moral": 26,
+      "ecologia": 34.8,
+      "tecnociencia": 51
+    }
+  },
+  {
+    "countryId": "iraque-baathista",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 11.4,
+      "poder": 98.1,
+      "imigracao": 75.3,
+      "geopolitica": 87.5,
+      "soberania": 91.5,
+      "economia": 85.1,
+      "controle": 92.1,
+      "comercio": 87.1,
+      "religiao": 31.9,
+      "moral": 17.2,
+      "ecologia": 21.1,
+      "tecnociencia": 70.1
+    }
+  },
+  {
+    "countryId": "reino-da-franca",
+    "vector": {
+      "estrutura": 50.6,
+      "representacao": 15,
+      "poder": 81.7,
+      "imigracao": 73,
+      "geopolitica": 83.9,
+      "soberania": 81.4,
+      "economia": 39.9,
+      "controle": 64.8,
+      "comercio": 70.5,
+      "religiao": 8.1,
+      "moral": 5.3,
+      "ecologia": 27.9,
+      "tecnociencia": 58.3
+    }
+  },
+  {
+    "countryId": "reino-de-castela",
+    "vector": {
+      "estrutura": 53,
+      "representacao": 15,
+      "poder": 84,
+      "imigracao": 77.7,
+      "geopolitica": 83.4,
+      "soberania": 86.6,
+      "economia": 41.1,
+      "controle": 67.1,
+      "comercio": 72.9,
+      "religiao": 3.3,
+      "moral": 7.7,
+      "ecologia": 32,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "countryId": "coroa-de-aragao",
+    "vector": {
+      "estrutura": 73.2,
+      "representacao": 21,
+      "poder": 80.5,
+      "imigracao": 64.6,
+      "geopolitica": 76,
+      "soberania": 70.6,
+      "economia": 48.4,
+      "controle": 68.8,
+      "comercio": 54.4,
+      "religiao": 4.5,
+      "moral": 8.9,
+      "ecologia": 33.6,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "reino-da-hungria",
+    "vector": {
+      "estrutura": 50.6,
+      "representacao": 21,
+      "poder": 59,
+      "imigracao": 60,
+      "geopolitica": 69.3,
+      "soberania": 68,
+      "economia": 37.7,
+      "controle": 56.9,
+      "comercio": 56.8,
+      "religiao": 21,
+      "moral": 14.6,
+      "ecologia": 36.1,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "countryId": "antigo-egito",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 9,
+      "poder": 73.1,
+      "imigracao": 68.2,
+      "geopolitica": 62.2,
+      "soberania": 63.9,
+      "economia": 61.3,
+      "controle": 74.3,
+      "comercio": 53.8,
+      "religiao": 6.9,
+      "moral": 28,
+      "ecologia": 45.8,
+      "tecnociencia": 39.3
+    }
+  },
+  {
+    "countryId": "paquistao",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 36.4,
+      "poder": 85.2,
+      "imigracao": 80.1,
+      "geopolitica": 76.7,
+      "soberania": 69.5,
+      "economia": 45.9,
+      "controle": 68.3,
+      "comercio": 58.6,
+      "religiao": 3.3,
+      "moral": 7.7,
+      "ecologia": 27.2,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "countryId": "egito-atual",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 15,
+      "poder": 92.1,
+      "imigracao": 74.1,
+      "geopolitica": 67.5,
+      "soberania": 61.2,
+      "economia": 62.5,
+      "controle": 73.1,
+      "comercio": 58.6,
+      "religiao": 17.6,
+      "moral": 19.6,
+      "ecologia": 29.5,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "countryId": "afeganistao",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 10.2,
+      "poder": 80.2,
+      "imigracao": 83.7,
+      "geopolitica": 59.1,
+      "soberania": 43.5,
+      "economia": 39.9,
+      "controle": 54,
+      "comercio": 53.8,
+      "religiao": 1,
+      "moral": 4.1,
+      "ecologia": 42.2,
+      "tecnociencia": 32.4
+    }
+  },
+  {
+    "countryId": "bahrein",
+    "vector": {
+      "estrutura": 9,
+      "representacao": 18.6,
+      "poder": 91.2,
+      "imigracao": 56.4,
+      "geopolitica": 63.3,
+      "soberania": 48.1,
+      "economia": 39.9,
+      "controle": 37.3,
+      "comercio": 19.6,
+      "religiao": 12.7,
+      "moral": 23,
+      "ecologia": 28.5,
+      "tecnociencia": 61.8
+    }
+  },
+  {
+    "countryId": "albania",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 77.5,
+      "poder": 62.7,
+      "imigracao": 41.4,
+      "geopolitica": 45.3,
+      "soberania": 44.4,
+      "economia": 33,
+      "controle": 47.3,
+      "comercio": 24.6,
+      "religiao": 64.3,
+      "moral": 47.9,
+      "ecologia": 37.2,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "marrocos",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 43,
+      "poder": 79.4,
+      "imigracao": 67.1,
+      "geopolitica": 59.7,
+      "soberania": 54.9,
+      "economia": 49.4,
+      "controle": 60,
+      "comercio": 41.9,
+      "religiao": 10.3,
+      "moral": 17,
+      "ecologia": 29.4,
+      "tecnociencia": 61.8
+    }
+  },
+  {
+    "countryId": "califado-abassida",
+    "vector": {
+      "estrutura": 25.9,
+      "representacao": 17.4,
+      "poder": 81.4,
+      "imigracao": 49.1,
+      "geopolitica": 69.4,
+      "soberania": 54.2,
+      "economia": 46,
+      "controle": 49.7,
+      "comercio": 18.7,
+      "religiao": 3.3,
+      "moral": 12.5,
+      "ecologia": 26.6,
+      "tecnociencia": 64.1
+    }
+  },
+  {
+    "countryId": "sri-lanka",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 77.5,
+      "poder": 73.4,
+      "imigracao": 70.7,
+      "geopolitica": 37.3,
+      "soberania": 38,
+      "economia": 54.4,
+      "controle": 62.8,
+      "comercio": 47.2,
+      "religiao": 12.7,
+      "moral": 14.6,
+      "ecologia": 45.7,
+      "tecnociencia": 33.3
+    }
+  },
+  {
+    "countryId": "mianmar",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 7.9,
+      "poder": 94.5,
+      "imigracao": 92,
+      "geopolitica": 74.6,
+      "soberania": 66.1,
+      "economia": 54.2,
+      "controle": 74.3,
+      "comercio": 82.4,
+      "religiao": 4.5,
+      "moral": 7.7,
+      "ecologia": 24,
+      "tecnociencia": 61.8
+    }
+  },
+  {
+    "countryId": "mongolia",
+    "vector": {
+      "estrutura": 24,
+      "representacao": 62,
+      "poder": 58,
+      "imigracao": 64,
+      "geopolitica": 34.1,
+      "soberania": 36.4,
+      "economia": 54,
+      "controle": 58,
+      "comercio": 34,
+      "religiao": 52,
+      "moral": 36,
+      "ecologia": 49.3,
+      "tecnociencia": 42
+    }
+  },
+  {
+    "countryId": "turquia-de-ataturk",
+    "vector": {
+      "estrutura": 3.2,
+      "representacao": 22.1,
+      "poder": 88.6,
+      "imigracao": 86.4,
+      "geopolitica": 49.1,
+      "soberania": 58.2,
+      "economia": 61.3,
+      "controle": 76.7,
+      "comercio": 87.1,
+      "religiao": 92,
+      "moral": 40.5,
+      "ecologia": 27.5,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "countryId": "daguestao",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 26.9,
+      "poder": 94.5,
+      "imigracao": 78.9,
+      "geopolitica": 75.8,
+      "soberania": 69.9,
+      "economia": 62.5,
+      "controle": 75.5,
+      "comercio": 66.9,
+      "religiao": 4.5,
+      "moral": 5.3,
+      "ecologia": 30.6,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "countryId": "madrid",
+    "vector": {
+      "estrutura": 51,
+      "representacao": 77.5,
+      "poder": 46,
+      "imigracao": 55.2,
+      "geopolitica": 55.1,
+      "soberania": 46,
+      "economia": 24.4,
+      "controle": 18.2,
+      "comercio": 16,
+      "religiao": 49.6,
+      "moral": 45.6,
+      "ecologia": 40,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "japao-tokugawa",
+    "vector": {
+      "estrutura": 49.7,
+      "representacao": 6.7,
+      "poder": 95.7,
+      "imigracao": 95.6,
+      "geopolitica": 50,
+      "soberania": 56.6,
+      "economia": 56.6,
+      "controle": 82.6,
+      "comercio": 99,
+      "religiao": 24.8,
+      "moral": 26.8,
+      "ecologia": 51.9,
+      "tecnociencia": 19.3
+    }
+  },
+  {
+    "countryId": "senegal",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 76.3,
+      "poder": 72.2,
+      "imigracao": 44.4,
+      "geopolitica": 37.8,
+      "soberania": 50.9,
+      "economia": 69.7,
+      "controle": 77.9,
+      "comercio": 65.7,
+      "religiao": 20,
+      "moral": 11.3,
+      "ecologia": 43.1,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "countryId": "nigeria",
+    "vector": {
+      "estrutura": 37.9,
+      "representacao": 62,
+      "poder": 83,
+      "imigracao": 51.5,
+      "geopolitica": 56.2,
+      "soberania": 63.7,
+      "economia": 43.5,
+      "controle": 61.2,
+      "comercio": 65.7,
+      "religiao": 15.2,
+      "moral": 10.1,
+      "ecologia": 28.3,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "countryId": "argelia",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 28.1,
+      "poder": 93.3,
+      "imigracao": 81.3,
+      "geopolitica": 53.4,
+      "soberania": 57.6,
+      "economia": 76.8,
+      "controle": 80.2,
+      "comercio": 83.6,
+      "religiao": 16.4,
+      "moral": 13.7,
+      "ecologia": 29.1,
+      "tecnociencia": 55.8
+    }
+  },
+  {
+    "countryId": "grecia",
+    "vector": {
+      "estrutura": 17.6,
+      "representacao": 77.5,
+      "poder": 63.9,
+      "imigracao": 75.5,
+      "geopolitica": 55,
+      "soberania": 48,
+      "economia": 46,
+      "controle": 34.2,
+      "comercio": 31.8,
+      "religiao": 22.2,
+      "moral": 49.1,
+      "ecologia": 50.9,
+      "tecnociencia": 42.9
+    }
+  },
+  {
+    "countryId": "servia",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 58.5,
+      "poder": 69.9,
+      "imigracao": 73,
+      "geopolitica": 54.3,
+      "soberania": 40.4,
+      "economia": 55.4,
+      "controle": 68.3,
+      "comercio": 33.6,
+      "religiao": 21.2,
+      "moral": 24.4,
+      "ecologia": 37.1,
+      "tecnociencia": 54.6
+    }
+  },
+  {
+    "countryId": "equador",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 71.6,
+      "poder": 67.5,
+      "imigracao": 32.6,
+      "geopolitica": 38.9,
+      "soberania": 35.2,
+      "economia": 53.2,
+      "controle": 41.4,
+      "comercio": 28.2,
+      "religiao": 53.2,
+      "moral": 42,
+      "ecologia": 54.3,
+      "tecnociencia": 32.1
+    }
+  },
+  {
+    "countryId": "china-qing",
+    "vector": {
+      "estrutura": 42.5,
+      "representacao": 3.1,
+      "poder": 81.4,
+      "imigracao": 51.5,
+      "geopolitica": 77.5,
+      "soberania": 84.2,
+      "economia": 60.1,
+      "controle": 75.5,
+      "comercio": 95.5,
+      "religiao": 35.5,
+      "moral": 10.1,
+      "ecologia": 49.5,
+      "tecnociencia": 21.4
+    }
+  },
+  {
+    "countryId": "tibete",
+    "vector": {
+      "estrutura": 47,
+      "representacao": 12.6,
+      "poder": 74.5,
+      "imigracao": 94.4,
+      "geopolitica": 29.7,
+      "soberania": 49.7,
+      "economia": 23.4,
+      "controle": 34.2,
+      "comercio": 84.1,
+      "religiao": 2.1,
+      "moral": 20.8,
+      "ecologia": 60.6,
+      "tecnociencia": 8.6
+    }
+  },
+  {
+    "countryId": "reino-de-israel",
+    "vector": {
+      "estrutura": 37.5,
+      "representacao": 30.5,
+      "poder": 72.1,
+      "imigracao": 67,
+      "geopolitica": 80.2,
+      "soberania": 73.5,
+      "economia": 54.2,
+      "controle": 60,
+      "comercio": 66.9,
+      "religiao": 1,
+      "moral": 12.5,
+      "ecologia": 54.4,
+      "tecnociencia": 16.9
+    }
+  },
+  {
+    "countryId": "inglaterra",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 75.1,
+      "poder": 61.5,
+      "imigracao": 59.3,
+      "geopolitica": 61.4,
+      "soberania": 54.2,
+      "economia": 52,
+      "controle": 52.1,
+      "comercio": 29.4,
+      "religiao": 56,
+      "moral": 64.5,
+      "ecologia": 44.8,
+      "tecnociencia": 61.8
+    }
+  },
+  {
+    "countryId": "eua-vermont",
+    "vector": {
+      "estrutura": 71.2,
+      "representacao": 87,
+      "poder": 23.4,
+      "imigracao": 27.1,
+      "geopolitica": 32.3,
+      "soberania": 52.4,
+      "economia": 76.2,
+      "controle": 67.4,
+      "comercio": 69.3,
+      "religiao": 77.4,
+      "moral": 77.6,
+      "ecologia": 76.5,
+      "tecnociencia": 24
+    }
+  },
+  {
+    "countryId": "eua-utah",
+    "vector": {
+      "estrutura": 72.4,
+      "representacao": 81.1,
+      "poder": 41.3,
+      "imigracao": 41,
+      "geopolitica": 58.6,
+      "soberania": 52.1,
+      "economia": 27,
+      "controle": 28.3,
+      "comercio": 33,
+      "religiao": 19.9,
+      "moral": 13.4,
+      "ecologia": 35.4,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "countryId": "eua-alasca",
+    "vector": {
+      "estrutura": 79.5,
+      "representacao": 85.9,
+      "poder": 27,
+      "imigracao": 42.4,
+      "geopolitica": 66.4,
+      "soberania": 55.3,
+      "economia": 46,
+      "controle": 35.4,
+      "comercio": 34.1,
+      "religiao": 57.6,
+      "moral": 41.9,
+      "ecologia": 48.1,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "countryId": "treze-colonias",
+    "vector": {
+      "estrutura": 86.3,
+      "representacao": 61.4,
+      "poder": 51.9,
+      "imigracao": 69.4,
+      "geopolitica": 67.7,
+      "soberania": 55.5,
+      "economia": 30.3,
+      "controle": 36.1,
+      "comercio": 29.1,
+      "religiao": 17.6,
+      "moral": 8.9,
+      "ecologia": 38,
+      "tecnociencia": 52.4
+    }
+  },
+  {
+    "countryId": "eua-pensilvania",
+    "vector": {
+      "estrutura": 67.6,
+      "representacao": 85.9,
+      "poder": 40.1,
+      "imigracao": 50.5,
+      "geopolitica": 61.8,
+      "soberania": 68.2,
+      "economia": 54.4,
+      "controle": 49.7,
+      "comercio": 66.3,
+      "religiao": 49.6,
+      "moral": 42,
+      "ecologia": 44.2,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "countryId": "eua-illinois",
+    "vector": {
+      "estrutura": 61.7,
+      "representacao": 85.9,
+      "poder": 36.5,
+      "imigracao": 26,
+      "geopolitica": 48.3,
+      "soberania": 55.2,
+      "economia": 65.5,
+      "controle": 59.1,
+      "comercio": 44.3,
+      "religiao": 59.5,
+      "moral": 69.3,
+      "ecologia": 51.6,
+      "tecnociencia": 60.7
+    }
+  },
+  {
+    "countryId": "vice-reino-da-nova-espanha",
+    "vector": {
+      "estrutura": 28,
+      "representacao": 19.8,
+      "poder": 86.4,
+      "imigracao": 76.5,
+      "geopolitica": 73.5,
+      "soberania": 78,
+      "economia": 59,
+      "controle": 75.5,
+      "comercio": 83.6,
+      "religiao": 3.3,
+      "moral": 11.3,
+      "ecologia": 28.5,
+      "tecnociencia": 58.3
+    }
+  },
+  {
+    "countryId": "groenlandia",
+    "vector": {
+      "estrutura": 84.3,
+      "representacao": 84.7,
+      "poder": 34.1,
+      "imigracao": 48.6,
+      "geopolitica": 27.2,
+      "soberania": 38.3,
+      "economia": 72.7,
+      "controle": 63.9,
+      "comercio": 39.5,
+      "religiao": 52.4,
+      "moral": 63.3,
+      "ecologia": 63.7,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "countryId": "lituania",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 85.9,
+      "poder": 53.2,
+      "imigracao": 66,
+      "geopolitica": 66.5,
+      "soberania": 56.3,
+      "economia": 50.8,
+      "controle": 47.3,
+      "comercio": 33,
+      "religiao": 50.8,
+      "moral": 34.9,
+      "ecologia": 43.1,
+      "tecnociencia": 54.6
+    }
+  },
+  {
+    "countryId": "letonia",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 81.1,
+      "poder": 52,
+      "imigracao": 76.7,
+      "geopolitica": 63.2,
+      "soberania": 50.6,
+      "economia": 48.4,
+      "controle": 45,
+      "comercio": 29.4,
+      "religiao": 59.1,
+      "moral": 37.2,
+      "ecologia": 44.4,
+      "tecnociencia": 53.6
+    }
+  },
+  {
+    "countryId": "romenia",
+    "vector": {
+      "estrutura": 15.2,
+      "representacao": 79.9,
+      "poder": 58,
+      "imigracao": 58.8,
+      "geopolitica": 55.9,
+      "soberania": 57.1,
+      "economia": 54.4,
+      "controle": 54.5,
+      "comercio": 43.7,
+      "religiao": 28.2,
+      "moral": 26.5,
+      "ecologia": 41.9,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "countryId": "bulgaria",
+    "vector": {
+      "estrutura": 18.8,
+      "representacao": 77.5,
+      "poder": 52,
+      "imigracao": 83.8,
+      "geopolitica": 40.3,
+      "soberania": 44.5,
+      "economia": 52,
+      "controle": 47.3,
+      "comercio": 35.3,
+      "religiao": 42.5,
+      "moral": 23,
+      "ecologia": 43.5,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "countryId": "croacia",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 75.1,
+      "poder": 48.4,
+      "imigracao": 63.6,
+      "geopolitica": 52.3,
+      "soberania": 55.4,
+      "economia": 58,
+      "controle": 54.5,
+      "comercio": 44.9,
+      "religiao": 24.6,
+      "moral": 31.3,
+      "ecologia": 50.2,
+      "tecnociencia": 41.7
+    }
+  },
+  {
+    "countryId": "chipre",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 77.5,
+      "poder": 58,
+      "imigracao": 64.8,
+      "geopolitica": 47,
+      "soberania": 41.8,
+      "economia": 58,
+      "controle": 53.3,
+      "comercio": 30.6,
+      "religiao": 22.2,
+      "moral": 31.3,
+      "ecologia": 46.4,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "countryId": "imperio-sueco",
+    "vector": {
+      "estrutura": 19.7,
+      "representacao": 18.6,
+      "poder": 79.3,
+      "imigracao": 74.1,
+      "geopolitica": 91.8,
+      "soberania": 83.7,
+      "economia": 42.3,
+      "controle": 81.4,
+      "comercio": 69.3,
+      "religiao": 5.7,
+      "moral": 8.9,
+      "ecologia": 29.4,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "countryId": "suecia-finlandia",
+    "vector": {
+      "estrutura": 24.4,
+      "representacao": 31.7,
+      "poder": 73.3,
+      "imigracao": 74.1,
+      "geopolitica": 72.3,
+      "soberania": 72,
+      "economia": 35.1,
+      "controle": 70.7,
+      "comercio": 74,
+      "religiao": 9.3,
+      "moral": 11.3,
+      "ecologia": 32.4,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "countryId": "shenzhen",
+    "vector": {
+      "estrutura": 19.9,
+      "representacao": 16.2,
+      "poder": 91,
+      "imigracao": 68.6,
+      "geopolitica": 50.3,
+      "soberania": 42.8,
+      "economia": 51.8,
+      "controle": 69.5,
+      "comercio": 34.8,
+      "religiao": 94.4,
+      "moral": 39.3,
+      "ecologia": 20.9,
+      "tecnociencia": 83.2
+    }
+  },
+  {
+    "countryId": "chongqing",
+    "vector": {
+      "estrutura": 16.3,
+      "representacao": 19.8,
+      "poder": 95.7,
+      "imigracao": 73.3,
+      "geopolitica": 57.5,
+      "soberania": 50.9,
+      "economia": 73.2,
+      "controle": 85,
+      "comercio": 52.6,
+      "religiao": 92,
+      "moral": 28.6,
+      "ecologia": 19.2,
+      "tecnociencia": 79.6
+    }
+  },
+  {
+    "countryId": "imperio-austriaco",
+    "vector": {
+      "estrutura": 15.1,
+      "representacao": 5.5,
+      "poder": 89.8,
+      "imigracao": 55.1,
+      "geopolitica": 77,
+      "soberania": 82.8,
+      "economia": 42.3,
+      "controle": 62.4,
+      "comercio": 74,
+      "religiao": 5.7,
+      "moral": 8.9,
+      "ecologia": 37,
+      "tecnociencia": 40.5
+    }
+  },
+  {
+    "countryId": "quebec",
+    "vector": {
+      "estrutura": 72.4,
+      "representacao": 88.2,
+      "poder": 35.3,
+      "imigracao": 53.3,
+      "geopolitica": 31.1,
+      "soberania": 44,
+      "economia": 65.5,
+      "controle": 60.3,
+      "comercio": 50.2,
+      "religiao": 69,
+      "moral": 71.7,
+      "ecologia": 55.7,
+      "tecnociencia": 54.8
+    }
+  },
+  {
+    "countryId": "pais-basco",
+    "vector": {
+      "estrutura": 84.3,
+      "representacao": 90.6,
+      "poder": 33,
+      "imigracao": 29.5,
+      "geopolitica": 19.4,
+      "soberania": 40.7,
+      "economia": 62,
+      "controle": 48.4,
+      "comercio": 49,
+      "religiao": 66.7,
+      "moral": 69.3,
+      "ecologia": 62.8,
+      "tecnociencia": 41.7
+    }
+  },
+  {
+    "countryId": "reino-da-irlanda",
+    "vector": {
+      "estrutura": 25.6,
+      "representacao": 26.9,
+      "poder": 76.9,
+      "imigracao": 51.5,
+      "geopolitica": 69.5,
+      "soberania": 63.2,
+      "economia": 32.8,
+      "controle": 56.4,
+      "comercio": 53.8,
+      "religiao": 11.7,
+      "moral": 14.9,
+      "ecologia": 31.9,
+      "tecnociencia": 57.1
+    }
+  },
+  {
+    "countryId": "rus-de-kiev",
+    "vector": {
+      "estrutura": 63.7,
+      "representacao": 26.9,
+      "poder": 62.6,
+      "imigracao": 46.8,
+      "geopolitica": 77.1,
+      "soberania": 62.8,
+      "economia": 43.7,
+      "controle": 56.9,
+      "comercio": 40.1,
+      "religiao": 3.3,
+      "moral": 18.4,
+      "ecologia": 37.6,
+      "tecnociencia": 53.6
+    }
+  },
+  {
+    "countryId": "reino-da-escocia",
+    "vector": {
+      "estrutura": 49.4,
+      "representacao": 24.5,
+      "poder": 75.7,
+      "imigracao": 50.3,
+      "geopolitica": 72.7,
+      "soberania": 68.5,
+      "economia": 37.5,
+      "controle": 58.8,
+      "comercio": 59.8,
+      "religiao": 6.9,
+      "moral": 10.1,
+      "ecologia": 33.6,
+      "tecnociencia": 52.4
+    }
+  },
+  {
+    "countryId": "oma",
+    "vector": {
+      "estrutura": 19.9,
+      "representacao": 22.1,
+      "poder": 82.6,
+      "imigracao": 74.1,
+      "geopolitica": 35.5,
+      "soberania": 33.6,
+      "economia": 55.4,
+      "controle": 61.2,
+      "comercio": 41.9,
+      "religiao": 5.7,
+      "moral": 6.5,
+      "ecologia": 28,
+      "tecnociencia": 58.3
+    }
+  },
+  {
+    "countryId": "kuwait",
+    "vector": {
+      "estrutura": 11.3,
+      "representacao": 22.1,
+      "poder": 91.2,
+      "imigracao": 78.9,
+      "geopolitica": 41,
+      "soberania": 40.8,
+      "economia": 48.2,
+      "controle": 67.1,
+      "comercio": 37.1,
+      "religiao": 6.9,
+      "moral": 7.7,
+      "ecologia": 26,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "countryId": "iraque",
+    "vector": {
+      "estrutura": 42.6,
+      "representacao": 59.7,
+      "poder": 83,
+      "imigracao": 69.4,
+      "geopolitica": 45.6,
+      "soberania": 42.3,
+      "economia": 62.5,
+      "controle": 75.5,
+      "comercio": 52.6,
+      "religiao": 11.7,
+      "moral": 10.1,
+      "ecologia": 29.6,
+      "tecnociencia": 57
+    }
+  },
+  {
+    "countryId": "bangladesh",
+    "vector": {
+      "estrutura": 20.9,
+      "representacao": 34,
+      "poder": 80.5,
+      "imigracao": 71.9,
+      "geopolitica": 39,
+      "soberania": 43.1,
+      "economia": 54.2,
+      "controle": 66,
+      "comercio": 52.6,
+      "religiao": 21,
+      "moral": 17,
+      "ecologia": 31.8,
+      "tecnociencia": 57
+    }
+  },
+  {
+    "countryId": "jordania",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 31.7,
+      "poder": 80.5,
+      "imigracao": 71.9,
+      "geopolitica": 48.8,
+      "soberania": 42.7,
+      "economia": 50.6,
+      "controle": 58.8,
+      "comercio": 38.3,
+      "religiao": 11.5,
+      "moral": 14.6,
+      "ecologia": 26.6,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "countryId": "tunisia",
+    "vector": {
+      "estrutura": 18.7,
+      "representacao": 41.2,
+      "poder": 76.7,
+      "imigracao": 74.3,
+      "geopolitica": 36.9,
+      "soberania": 46.1,
+      "economia": 76.2,
+      "controle": 75.8,
+      "comercio": 65.7,
+      "religiao": 27,
+      "moral": 25.3,
+      "ecologia": 36.5,
+      "tecnociencia": 53.6
+    }
+  },
+  {
+    "countryId": "uzbequistao",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 31.7,
+      "poder": 93.3,
+      "imigracao": 85.2,
+      "geopolitica": 42.3,
+      "soberania": 42.8,
+      "economia": 56.6,
+      "controle": 76.7,
+      "comercio": 61,
+      "religiao": 74.1,
+      "moral": 11.9,
+      "ecologia": 21.4,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "countryId": "cazaquistao",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 29.3,
+      "poder": 77.9,
+      "imigracao": 56.7,
+      "geopolitica": 44.5,
+      "soberania": 45.4,
+      "economia": 49.4,
+      "controle": 69.5,
+      "comercio": 55,
+      "religiao": 58.7,
+      "moral": 19,
+      "ecologia": 21.7,
+      "tecnociencia": 77.2
+    }
+  },
+  {
+    "countryId": "iemen",
+    "vector": {
+      "estrutura": 59.2,
+      "representacao": 31.7,
+      "poder": 74.3,
+      "imigracao": 73,
+      "geopolitica": 58.9,
+      "soberania": 48.5,
+      "economia": 34,
+      "controle": 44.5,
+      "comercio": 53.8,
+      "religiao": 2.1,
+      "moral": 7.7,
+      "ecologia": 37,
+      "tecnociencia": 45.5
+    }
+  },
+  {
+    "countryId": "sudao",
+    "vector": {
+      "estrutura": 19.9,
+      "representacao": 15,
+      "poder": 88.6,
+      "imigracao": 80.1,
+      "geopolitica": 72.5,
+      "soberania": 53,
+      "economia": 34,
+      "controle": 63.6,
+      "comercio": 58.6,
+      "religiao": 4.5,
+      "moral": 7.7,
+      "ecologia": 31.8,
+      "tecnociencia": 49.9
+    }
+  },
+  {
+    "countryId": "somalia",
+    "vector": {
+      "estrutura": 69.7,
+      "representacao": 42.4,
+      "poder": 75.7,
+      "imigracao": 79,
+      "geopolitica": 45.2,
+      "soberania": 27.5,
+      "economia": 22,
+      "controle": 23,
+      "comercio": 17.2,
+      "religiao": 2,
+      "moral": 7.5,
+      "ecologia": 36.9,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "countryId": "maldivas",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 71.6,
+      "poder": 77,
+      "imigracao": 78.9,
+      "geopolitica": 33,
+      "soberania": 34,
+      "economia": 48.4,
+      "controle": 67.6,
+      "comercio": 27,
+      "religiao": 3.3,
+      "moral": 11.3,
+      "ecologia": 37.6,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "countryId": "azerbaijao",
+    "vector": {
+      "estrutura": 16.3,
+      "representacao": 26.9,
+      "poder": 77.9,
+      "imigracao": 68.6,
+      "geopolitica": 75.6,
+      "soberania": 61.8,
+      "economia": 54.2,
+      "controle": 71.9,
+      "comercio": 53.8,
+      "religiao": 70.6,
+      "moral": 20.2,
+      "ecologia": 25.9,
+      "tecnociencia": 70.1
+    }
+  },
+  {
+    "countryId": "kosovo",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 87,
+      "poder": 47.2,
+      "imigracao": 42.6,
+      "geopolitica": 39.7,
+      "soberania": 44.4,
+      "economia": 50.8,
+      "controle": 40.2,
+      "comercio": 28.2,
+      "religiao": 65.5,
+      "moral": 37.1,
+      "ecologia": 41.5,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "countryId": "bosnia",
+    "vector": {
+      "estrutura": 74.8,
+      "representacao": 79.9,
+      "poder": 48.4,
+      "imigracao": 52.9,
+      "geopolitica": 30.7,
+      "soberania": 37.8,
+      "economia": 49.6,
+      "controle": 48.5,
+      "comercio": 36.5,
+      "religiao": 53.2,
+      "moral": 31.3,
+      "ecologia": 51.5,
+      "tecnociencia": 39.3
+    }
+  },
+  {
+    "countryId": "laos",
+    "vector": {
+      "estrutura": 11.6,
+      "representacao": 22.1,
+      "poder": 82.6,
+      "imigracao": 73.1,
+      "geopolitica": 36.4,
+      "soberania": 31.7,
+      "economia": 59,
+      "controle": 79,
+      "comercio": 38.7,
+      "religiao": 49.6,
+      "moral": 27.7,
+      "ecologia": 33.4,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "countryId": "camboja",
+    "vector": {
+      "estrutura": 15.1,
+      "representacao": 29.3,
+      "poder": 82.6,
+      "imigracao": 80.1,
+      "geopolitica": 42.8,
+      "soberania": 27.8,
+      "economia": 23.2,
+      "controle": 43.3,
+      "comercio": 18.1,
+      "religiao": 17.6,
+      "moral": 19.6,
+      "ecologia": 26.1,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "quirguistao",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 46,
+      "poder": 77.9,
+      "imigracao": 58.8,
+      "geopolitica": 41.7,
+      "soberania": 38.2,
+      "economia": 47.2,
+      "controle": 49.7,
+      "comercio": 34.1,
+      "religiao": 40.1,
+      "moral": 15.8,
+      "ecologia": 41.1,
+      "tecnociencia": 40.5
+    }
+  },
+  {
+    "countryId": "brunei",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 12.6,
+      "poder": 94.5,
+      "imigracao": 86,
+      "geopolitica": 37.3,
+      "soberania": 43.1,
+      "economia": 50.6,
+      "controle": 62.4,
+      "comercio": 59.8,
+      "religiao": 1,
+      "moral": 7.7,
+      "ecologia": 22.1,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "countryId": "tadjiquistao",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 21,
+      "poder": 87.4,
+      "imigracao": 78.1,
+      "geopolitica": 52.8,
+      "soberania": 50.4,
+      "economia": 54.2,
+      "controle": 68.3,
+      "comercio": 50.2,
+      "religiao": 59.9,
+      "moral": 13.1,
+      "ecologia": 26.8,
+      "tecnociencia": 61.8
+    }
+  },
+  {
+    "countryId": "timor-leste",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 81.1,
+      "poder": 54.4,
+      "imigracao": 51.7,
+      "geopolitica": 27.5,
+      "soberania": 33.4,
+      "economia": 62,
+      "controle": 56.7,
+      "comercio": 32.4,
+      "religiao": 15.1,
+      "moral": 23,
+      "ecologia": 44.4,
+      "tecnociencia": 46.3
+    }
+  },
+  {
+    "countryId": "etiopia",
+    "vector": {
+      "estrutura": 48.5,
+      "representacao": 44.8,
+      "poder": 79,
+      "imigracao": 50.5,
+      "geopolitica": 59.2,
+      "soberania": 59,
+      "economia": 64.9,
+      "controle": 77.9,
+      "comercio": 61,
+      "religiao": 24.6,
+      "moral": 14.6,
+      "ecologia": 34.8,
+      "tecnociencia": 51
+    }
+  },
+  {
+    "countryId": "rd-congo",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 34,
+      "poder": 80.2,
+      "imigracao": 50.3,
+      "geopolitica": 46.8,
+      "soberania": 42,
+      "economia": 42.3,
+      "controle": 64.8,
+      "comercio": 41.9,
+      "religiao": 28.3,
+      "moral": 22,
+      "ecologia": 28.5,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "countryId": "quenia",
+    "vector": {
+      "estrutura": 40.2,
+      "representacao": 76.3,
+      "poder": 77,
+      "imigracao": 49.3,
+      "geopolitica": 41,
+      "soberania": 43,
+      "economia": 41.3,
+      "controle": 50.9,
+      "comercio": 35.3,
+      "religiao": 15.1,
+      "moral": 9.9,
+      "ecologia": 30.7,
+      "tecnociencia": 57
+    }
+  },
+  {
+    "countryId": "gana",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 85.9,
+      "poder": 60.3,
+      "imigracao": 50.3,
+      "geopolitica": 34.7,
+      "soberania": 43.6,
+      "economia": 50.8,
+      "controle": 50.9,
+      "comercio": 43.7,
+      "religiao": 12.9,
+      "moral": 14.9,
+      "ecologia": 31.4,
+      "tecnociencia": 64.1
+    }
+  },
+  {
+    "countryId": "angola",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 38.8,
+      "poder": 76.7,
+      "imigracao": 57.6,
+      "geopolitica": 47.4,
+      "soberania": 50.4,
+      "economia": 45.9,
+      "controle": 74.3,
+      "comercio": 55,
+      "religiao": 33,
+      "moral": 19.4,
+      "ecologia": 28.6,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "countryId": "imperio-etiope",
+    "vector": {
+      "estrutura": 15.1,
+      "representacao": 15,
+      "poder": 86.2,
+      "imigracao": 78.9,
+      "geopolitica": 55.9,
+      "soberania": 65.9,
+      "economia": 37.5,
+      "controle": 44.5,
+      "comercio": 65.7,
+      "religiao": 3.3,
+      "moral": 6.5,
+      "ecologia": 29.9,
+      "tecnociencia": 53.6
+    }
+  },
+  {
+    "countryId": "ruanda",
+    "vector": {
+      "estrutura": 2,
+      "representacao": 21,
+      "poder": 88.6,
+      "imigracao": 57.9,
+      "geopolitica": 75.2,
+      "soberania": 66.6,
+      "economia": 38.7,
+      "controle": 68.3,
+      "comercio": 44.3,
+      "religiao": 62.2,
+      "moral": 27.4,
+      "ecologia": 19.7,
+      "tecnociencia": 80.8
+    }
+  },
+  {
+    "countryId": "mocambique",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 35.2,
+      "poder": 75.5,
+      "imigracao": 44.5,
+      "geopolitica": 37.6,
+      "soberania": 36.7,
+      "economia": 57.8,
+      "controle": 68.3,
+      "comercio": 40.7,
+      "religiao": 54.4,
+      "moral": 27.7,
+      "ecologia": 31.6,
+      "tecnociencia": 64.1
+    }
+  },
+  {
+    "countryId": "zimbabue",
+    "vector": {
+      "estrutura": 11.6,
+      "representacao": 23.3,
+      "poder": 88.6,
+      "imigracao": 74.1,
+      "geopolitica": 50.5,
+      "soberania": 50.6,
+      "economia": 76.8,
+      "controle": 88.6,
+      "comercio": 70.5,
+      "religiao": 16.4,
+      "moral": 8.9,
+      "ecologia": 28.8,
+      "tecnociencia": 55.8
+    }
+  },
+  {
+    "countryId": "cabo-verde",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 85.9,
+      "poder": 44.9,
+      "imigracao": 38.6,
+      "geopolitica": 25.3,
+      "soberania": 31.6,
+      "economia": 43.7,
+      "controle": 50.9,
+      "comercio": 24.6,
+      "religiao": 48.4,
+      "moral": 49.1,
+      "ecologia": 42.9,
+      "tecnociencia": 64.3
+    }
+  },
+  {
+    "countryId": "tanzania",
+    "vector": {
+      "estrutura": 22.3,
+      "representacao": 46,
+      "poder": 77.9,
+      "imigracao": 55.2,
+      "geopolitica": 34.2,
+      "soberania": 45.5,
+      "economia": 53.6,
+      "controle": 68.6,
+      "comercio": 57.4,
+      "religiao": 18.7,
+      "moral": 11,
+      "ecologia": 34.1,
+      "tecnociencia": 51
+    }
+  },
+  {
+    "countryId": "costa-do-marfim",
+    "vector": {
+      "estrutura": 18.8,
+      "representacao": 49,
+      "poder": 72.2,
+      "imigracao": 44.5,
+      "geopolitica": 40.4,
+      "soberania": 43.9,
+      "economia": 40.1,
+      "controle": 52.1,
+      "comercio": 37.7,
+      "religiao": 34.1,
+      "moral": 18.2,
+      "ecologia": 30.5,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "countryId": "turcomenistao",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 18.6,
+      "poder": 89.8,
+      "imigracao": 82.5,
+      "geopolitica": 37.5,
+      "soberania": 47.1,
+      "economia": 76.8,
+      "controle": 85,
+      "comercio": 86,
+      "religiao": 47.4,
+      "moral": 13.7,
+      "ecologia": 24.6,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "countryId": "malta",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 83.5,
+      "poder": 46,
+      "imigracao": 57.6,
+      "geopolitica": 29.4,
+      "soberania": 33.5,
+      "economia": 49.6,
+      "controle": 50.9,
+      "comercio": 27,
+      "religiao": 21,
+      "moral": 43.2,
+      "ecologia": 45.2,
+      "tecnociencia": 57.1
+    }
+  },
+  {
+    "countryId": "moldavia",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 79.9,
+      "poder": 59.1,
+      "imigracao": 51.7,
+      "geopolitica": 33.9,
+      "soberania": 37.9,
+      "economia": 52,
+      "controle": 47.3,
+      "comercio": 33,
+      "religiao": 33,
+      "moral": 23,
+      "ecologia": 40.1,
+      "tecnociencia": 52.4
+    }
+  },
+  {
+    "countryId": "camaroes",
+    "vector": {
+      "estrutura": 22.3,
+      "representacao": 31.7,
+      "poder": 75.5,
+      "imigracao": 53.9,
+      "geopolitica": 48.8,
+      "soberania": 49.9,
+      "economia": 48.2,
+      "controle": 63.6,
+      "comercio": 56.2,
+      "religiao": 20,
+      "moral": 18.4,
+      "ecologia": 27.9,
+      "tecnociencia": 66.5
+    }
+  },
+  {
+    "countryId": "montenegro",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 84.7,
+      "poder": 40.1,
+      "imigracao": 57.6,
+      "geopolitica": 39.3,
+      "soberania": 43.7,
+      "economia": 44.9,
+      "controle": 43.8,
+      "comercio": 31.8,
+      "religiao": 46,
+      "moral": 31.3,
+      "ecologia": 55.8,
+      "tecnociencia": 34.5
+    }
+  },
+  {
+    "countryId": "macedonia-do-norte",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 78.7,
+      "poder": 50.8,
+      "imigracao": 50.5,
+      "geopolitica": 42.9,
+      "soberania": 43.9,
+      "economia": 43.7,
+      "controle": 48.5,
+      "comercio": 23.4,
+      "religiao": 47.2,
+      "moral": 23,
+      "ecologia": 42.5,
+      "tecnociencia": 51
+    }
+  },
+  {
+    "countryId": "guiana",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 77.5,
+      "poder": 55.6,
+      "imigracao": 44.5,
+      "geopolitica": 37.5,
+      "soberania": 40.8,
+      "economia": 49.6,
+      "controle": 61.6,
+      "comercio": 38.9,
+      "religiao": 22.2,
+      "moral": 26.5,
+      "ecologia": 38.5,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "countryId": "reino-da-bulgaria",
+    "vector": {
+      "estrutura": 19.9,
+      "representacao": 25.7,
+      "poder": 75.5,
+      "imigracao": 78.9,
+      "geopolitica": 76.3,
+      "soberania": 73,
+      "economia": 55.4,
+      "controle": 67.1,
+      "comercio": 69.3,
+      "religiao": 18.8,
+      "moral": 13.7,
+      "ecologia": 38.5,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "countryId": "jamaica",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 77.5,
+      "poder": 62.7,
+      "imigracao": 48.1,
+      "geopolitica": 30.3,
+      "soberania": 36.6,
+      "economia": 43.7,
+      "controle": 42.6,
+      "comercio": 35.3,
+      "religiao": 21,
+      "moral": 21.8,
+      "ecologia": 37.1,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "countryId": "polonia-lituania",
+    "vector": {
+      "estrutura": 78,
+      "representacao": 81.7,
+      "poder": 40,
+      "imigracao": 31.4,
+      "geopolitica": 46.6,
+      "soberania": 36.8,
+      "economia": 22,
+      "controle": 24.2,
+      "comercio": 24.4,
+      "religiao": 22.2,
+      "moral": 9.9,
+      "ecologia": 51.7,
+      "tecnociencia": 32.4
+    }
+  },
+  {
+    "countryId": "primeira-republica-francesa",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 55.5,
+      "poder": 71.9,
+      "imigracao": 80.7,
+      "geopolitica": 85.4,
+      "soberania": 85.6,
+      "economia": 66.1,
+      "controle": 83.8,
+      "comercio": 84.8,
+      "religiao": 88.1,
+      "moral": 36,
+      "ecologia": 28.4,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "countryId": "califado-omiada",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 11.4,
+      "poder": 80.2,
+      "imigracao": 71.8,
+      "geopolitica": 85.8,
+      "soberania": 72,
+      "economia": 48.2,
+      "controle": 62.4,
+      "comercio": 52.6,
+      "religiao": 5.7,
+      "moral": 6.5,
+      "ecologia": 31.9,
+      "tecnociencia": 52.2
+    }
+  },
+  {
+    "countryId": "suriname",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 76.3,
+      "poder": 46,
+      "imigracao": 35,
+      "geopolitica": 29.8,
+      "soberania": 36,
+      "economia": 54.4,
+      "controle": 62.8,
+      "comercio": 38.9,
+      "religiao": 35.3,
+      "moral": 39.6,
+      "ecologia": 46.2,
+      "tecnociencia": 53.6
+    }
+  },
+  {
+    "countryId": "imperio-cajar",
+    "vector": {
+      "estrutura": 56.6,
+      "representacao": 23.3,
+      "poder": 67.4,
+      "imigracao": 71.8,
+      "geopolitica": 52.1,
+      "soberania": 43,
+      "economia": 25.6,
+      "controle": 26.6,
+      "comercio": 32.7,
+      "religiao": 4.5,
+      "moral": 7.7,
+      "ecologia": 36.5,
+      "tecnociencia": 49
+    }
+  },
+  {
+    "countryId": "reino-da-sardenha",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 57.3,
+      "poder": 66.3,
+      "imigracao": 62.4,
+      "geopolitica": 72,
+      "soberania": 54.9,
+      "economia": 28.2,
+      "controle": 31.9,
+      "comercio": 22.2,
+      "religiao": 46,
+      "moral": 12.2,
+      "ecologia": 26.9,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "countryId": "grao-ducado-da-toscana",
+    "vector": {
+      "estrutura": 26.8,
+      "representacao": 25.7,
+      "poder": 66.2,
+      "imigracao": 49.3,
+      "geopolitica": 27.1,
+      "soberania": 28,
+      "economia": 43.7,
+      "controle": 34.2,
+      "comercio": 29.4,
+      "religiao": 18.7,
+      "moral": 15.8,
+      "ecologia": 38.2,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "reino-da-baviera",
+    "vector": {
+      "estrutura": 66.1,
+      "representacao": 48.3,
+      "poder": 69.8,
+      "imigracao": 75.5,
+      "geopolitica": 62.1,
+      "soberania": 53.2,
+      "economia": 50.8,
+      "controle": 37.8,
+      "comercio": 35.3,
+      "religiao": 11.5,
+      "moral": 9.9,
+      "ecologia": 38.7,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "countryId": "reino-da-saxonia",
+    "vector": {
+      "estrutura": 49.4,
+      "representacao": 57.9,
+      "poder": 61.4,
+      "imigracao": 70.7,
+      "geopolitica": 61.3,
+      "soberania": 53.2,
+      "economia": 36.5,
+      "controle": 34.2,
+      "comercio": 37.7,
+      "religiao": 23.4,
+      "moral": 18.2,
+      "ecologia": 31.4,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "countryId": "reino-de-napoles",
+    "vector": {
+      "estrutura": 25.6,
+      "representacao": 23.3,
+      "poder": 75.7,
+      "imigracao": 75.3,
+      "geopolitica": 47.8,
+      "soberania": 58.8,
+      "economia": 53,
+      "controle": 67.1,
+      "comercio": 74,
+      "religiao": 5.7,
+      "moral": 12.5,
+      "ecologia": 42.6,
+      "tecnociencia": 37.1
+    }
+  },
+  {
+    "countryId": "reino-de-italia",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 32.9,
+      "poder": 74.5,
+      "imigracao": 76.7,
+      "geopolitica": 76.3,
+      "soberania": 75.9,
+      "economia": 43.5,
+      "controle": 61.2,
+      "comercio": 72.9,
+      "religiao": 30.6,
+      "moral": 13.4,
+      "ecologia": 30.1,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "countryId": "reino-da-dinamarca-e-noruega",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 21,
+      "poder": 75.7,
+      "imigracao": 76.7,
+      "geopolitica": 64.4,
+      "soberania": 68.3,
+      "economia": 49.4,
+      "controle": 70.7,
+      "comercio": 76.4,
+      "religiao": 6.8,
+      "moral": 12.2,
+      "ecologia": 25.7,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "eleitorado-de-hanover",
+    "vector": {
+      "estrutura": 79.2,
+      "representacao": 19.8,
+      "poder": 78.1,
+      "imigracao": 82.6,
+      "geopolitica": 71.4,
+      "soberania": 66.1,
+      "economia": 39.9,
+      "controle": 67.1,
+      "comercio": 43.1,
+      "religiao": 15.1,
+      "moral": 7.5,
+      "ecologia": 23.9,
+      "tecnociencia": 67.9
+    }
+  },
+  {
+    "countryId": "reino-da-grecia",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 65.6,
+      "poder": 69.9,
+      "imigracao": 76.5,
+      "geopolitica": 71.2,
+      "soberania": 72.3,
+      "economia": 36.3,
+      "controle": 49.3,
+      "comercio": 69.3,
+      "religiao": 17.6,
+      "moral": 13.7,
+      "ecologia": 35.6,
+      "tecnociencia": 52.4
+    }
+  },
+  {
+    "countryId": "india",
+    "vector": {
+      "estrutura": 56,
+      "representacao": 52,
+      "poder": 68,
+      "imigracao": 66,
+      "geopolitica": 61.1,
+      "soberania": 56.8,
+      "economia": 50,
+      "controle": 62,
+      "comercio": 64,
+      "religiao": 24,
+      "moral": 34,
+      "ecologia": 35.8,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "countryId": "nepal",
+    "vector": {
+      "estrutura": 45,
+      "representacao": 82.3,
+      "poder": 53.2,
+      "imigracao": 54,
+      "geopolitica": 30.6,
+      "soberania": 41.4,
+      "economia": 59.6,
+      "controle": 69.8,
+      "comercio": 56.2,
+      "religiao": 24.6,
+      "moral": 38.4,
+      "ecologia": 49.1,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "countryId": "mauricia",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 82.3,
+      "poder": 61.5,
+      "imigracao": 35,
+      "geopolitica": 22.1,
+      "soberania": 30.2,
+      "economia": 53.2,
+      "controle": 50.9,
+      "comercio": 24.6,
+      "religiao": 31.8,
+      "moral": 23,
+      "ecologia": 47.5,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "countryId": "bali",
+    "vector": {
+      "estrutura": 51,
+      "representacao": 77.5,
+      "poder": 71,
+      "imigracao": 63.6,
+      "geopolitica": 34.2,
+      "soberania": 40,
+      "economia": 49.6,
+      "controle": 60.4,
+      "comercio": 43.7,
+      "religiao": 15.1,
+      "moral": 20.6,
+      "ecologia": 48.9,
+      "tecnociencia": 31
+    }
+  },
+  {
+    "countryId": "imperio-maurya",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 17.4,
+      "poder": 86.2,
+      "imigracao": 45.7,
+      "geopolitica": 75.6,
+      "soberania": 72.5,
+      "economia": 67.3,
+      "controle": 85,
+      "comercio": 61,
+      "religiao": 23.4,
+      "moral": 26.5,
+      "ecologia": 30.4,
+      "tecnociencia": 61.8
+    }
+  },
+  {
+    "countryId": "imperio-gupta",
+    "vector": {
+      "estrutura": 60.1,
+      "representacao": 19.8,
+      "poder": 65,
+      "imigracao": 49.1,
+      "geopolitica": 75.6,
+      "soberania": 58.9,
+      "economia": 36.4,
+      "controle": 35,
+      "comercio": 30.4,
+      "religiao": 12.9,
+      "moral": 22,
+      "ecologia": 34.8,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "countryId": "raj-britanico",
+    "vector": {
+      "estrutura": 17.3,
+      "representacao": 16.2,
+      "poder": 85.2,
+      "imigracao": 61.2,
+      "geopolitica": 82.5,
+      "soberania": 62.4,
+      "economia": 24.4,
+      "controle": 34.9,
+      "comercio": 16,
+      "religiao": 33,
+      "moral": 8.7,
+      "ecologia": 17.7,
+      "tecnociencia": 77.2
+    }
+  },
+  {
+    "countryId": "reino-do-nepal",
+    "vector": {
+      "estrutura": 19.9,
+      "representacao": 22.1,
+      "poder": 79,
+      "imigracao": 76.5,
+      "geopolitica": 43.3,
+      "soberania": 54.2,
+      "economia": 50.6,
+      "controle": 64.8,
+      "comercio": 75.2,
+      "religiao": 5.7,
+      "moral": 11.3,
+      "ecologia": 39.1,
+      "tecnociencia": 41.7
+    }
+  },
+  {
+    "countryId": "tamil-nadu",
+    "vector": {
+      "estrutura": 77.1,
+      "representacao": 85.9,
+      "poder": 59.1,
+      "imigracao": 45,
+      "geopolitica": 44,
+      "soberania": 48.1,
+      "economia": 67.9,
+      "controle": 72.2,
+      "comercio": 55,
+      "religiao": 63.1,
+      "moral": 59.8,
+      "ecologia": 40.9,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "kerala",
+    "vector": {
+      "estrutura": 68.8,
+      "representacao": 91.8,
+      "poder": 52,
+      "imigracao": 31.9,
+      "geopolitica": 33.8,
+      "soberania": 47.1,
+      "economia": 72.7,
+      "controle": 73.4,
+      "comercio": 63.3,
+      "religiao": 52.4,
+      "moral": 51.4,
+      "ecologia": 55.2,
+      "tecnociencia": 40.5
+    }
+  },
+  {
+    "countryId": "punjab",
+    "vector": {
+      "estrutura": 72.4,
+      "representacao": 87,
+      "poder": 63.9,
+      "imigracao": 55.2,
+      "geopolitica": 57.2,
+      "soberania": 57.8,
+      "economia": 64.3,
+      "controle": 68.6,
+      "comercio": 68.1,
+      "religiao": 22.2,
+      "moral": 27.7,
+      "ecologia": 40.3,
+      "tecnociencia": 52.4
+    }
+  },
+  {
+    "countryId": "caxemira",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 30.5,
+      "poder": 93.3,
+      "imigracao": 78.9,
+      "geopolitica": 86.5,
+      "soberania": 81.1,
+      "economia": 54.2,
+      "controle": 68.3,
+      "comercio": 78.8,
+      "religiao": 15.2,
+      "moral": 7.7,
+      "ecologia": 27.6,
+      "tecnociencia": 55.8
+    }
+  },
+  {
+    "countryId": "bengala-ocidental",
+    "vector": {
+      "estrutura": 65.2,
+      "representacao": 83.5,
+      "poder": 54.4,
+      "imigracao": 41.4,
+      "geopolitica": 45.2,
+      "soberania": 50.3,
+      "economia": 69.1,
+      "controle": 69.8,
+      "comercio": 58.6,
+      "religiao": 46.4,
+      "moral": 51.4,
+      "ecologia": 48.8,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "countryId": "gujarat",
+    "vector": {
+      "estrutura": 33.1,
+      "representacao": 68,
+      "poder": 75.8,
+      "imigracao": 64.8,
+      "geopolitica": 63.1,
+      "soberania": 48.7,
+      "economia": 19.9,
+      "controle": 35.4,
+      "comercio": 35.3,
+      "religiao": 21,
+      "moral": 25.3,
+      "ecologia": 29.6,
+      "tecnociencia": 66.5
+    }
+  },
+  {
+    "countryId": "venezuela-de-chavez",
+    "vector": {
+      "estrutura": 22.3,
+      "representacao": 61.4,
+      "poder": 69.5,
+      "imigracao": 38.3,
+      "geopolitica": 49.7,
+      "soberania": 62.4,
+      "economia": 91.7,
+      "controle": 92.4,
+      "comercio": 84.8,
+      "religiao": 38.1,
+      "moral": 33.2,
+      "ecologia": 40.7,
+      "tecnociencia": 52.2
+    }
+  },
+  {
+    "countryId": "terceira-republica-francesa",
+    "vector": {
+      "estrutura": 17.6,
+      "representacao": 70.4,
+      "poder": 56.8,
+      "imigracao": 76.9,
+      "geopolitica": 62.7,
+      "soberania": 74.9,
+      "economia": 34.1,
+      "controle": 35.4,
+      "comercio": 72.2,
+      "religiao": 86,
+      "moral": 16.7,
+      "ecologia": 29.3,
+      "tecnociencia": 70.1
+    }
+  },
+  {
+    "countryId": "cuba-de-fidel-castro",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 36.4,
+      "poder": 85,
+      "imigracao": 48.6,
+      "geopolitica": 56.7,
+      "soberania": 61.3,
+      "economia": 93.7,
+      "controle": 93.7,
+      "comercio": 74,
+      "religiao": 91.7,
+      "moral": 51.4,
+      "ecologia": 36.2,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "countryId": "burkina-faso",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 25.7,
+      "poder": 88.6,
+      "imigracao": 57.5,
+      "geopolitica": 66.9,
+      "soberania": 59.9,
+      "economia": 66.1,
+      "controle": 75.5,
+      "comercio": 71.7,
+      "religiao": 33.1,
+      "moral": 14.9,
+      "ecologia": 33.6,
+      "tecnociencia": 49.9
+    }
+  },
+  {
+    "countryId": "eua-new-deal",
+    "vector": {
+      "estrutura": 39,
+      "representacao": 71.6,
+      "poder": 63.9,
+      "imigracao": 70.7,
+      "geopolitica": 60.9,
+      "soberania": 59.2,
+      "economia": 56.8,
+      "controle": 77.1,
+      "comercio": 59.1,
+      "religiao": 29.4,
+      "moral": 12.2,
+      "ecologia": 30,
+      "tecnociencia": 64.1
+    }
+  },
+  {
+    "countryId": "eua-velho-oeste",
+    "vector": {
+      "estrutura": 73.6,
+      "representacao": 70.4,
+      "poder": 38.9,
+      "imigracao": 80.2,
+      "geopolitica": 64.6,
+      "soberania": 61,
+      "economia": 12.5,
+      "controle": 20.6,
+      "comercio": 66,
+      "religiao": 29.4,
+      "moral": 11,
+      "ecologia": 30.8,
+      "tecnociencia": 71.3
+    }
+  },
+  {
+    "countryId": "pais-de-gales",
+    "vector": {
+      "estrutura": 62.9,
+      "representacao": 88.2,
+      "poder": 31.8,
+      "imigracao": 24.8,
+      "geopolitica": 23.2,
+      "soberania": 37.4,
+      "economia": 75,
+      "controle": 68.6,
+      "comercio": 44.3,
+      "religiao": 72.6,
+      "moral": 76.4,
+      "ecologia": 65.5,
+      "tecnociencia": 40.5
+    }
+  },
+  {
+    "countryId": "segunda-republica-espanhola",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 79.9,
+      "poder": 58,
+      "imigracao": 52.1,
+      "geopolitica": 37.2,
+      "soberania": 49.3,
+      "economia": 81,
+      "controle": 80.5,
+      "comercio": 66.9,
+      "religiao": 89.3,
+      "moral": 56.2,
+      "ecologia": 37.6,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "countryId": "brasil-republica-velha",
+    "vector": {
+      "estrutura": 72,
+      "representacao": 20,
+      "poder": 72,
+      "imigracao": 72,
+      "geopolitica": 32.8,
+      "soberania": 42,
+      "economia": 32,
+      "controle": 44,
+      "comercio": 48,
+      "religiao": 56,
+      "moral": 14,
+      "ecologia": 38.8,
+      "tecnociencia": 46
+    }
+  },
+  {
+    "countryId": "franca-de-vichy",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 6.7,
+      "poder": 92.1,
+      "imigracao": 93.2,
+      "geopolitica": 36.5,
+      "soberania": 54.6,
+      "economia": 54.3,
+      "controle": 83.8,
+      "comercio": 92.3,
+      "religiao": 6.9,
+      "moral": 6.5,
+      "ecologia": 43,
+      "tecnociencia": 27.6
+    }
+  },
+  {
+    "countryId": "comunidade-da-inglaterra",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 5.5,
+      "poder": 92.1,
+      "imigracao": 88.4,
+      "geopolitica": 89.4,
+      "soberania": 90.9,
+      "economia": 26.8,
+      "controle": 82.6,
+      "comercio": 94.3,
+      "religiao": 12.9,
+      "moral": 6.5,
+      "ecologia": 37.3,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "countryId": "liga-hanseatica",
+    "vector": {
+      "estrutura": 95.9,
+      "representacao": 30.5,
+      "poder": 56.7,
+      "imigracao": 79,
+      "geopolitica": 49.1,
+      "soberania": 46.6,
+      "economia": 16,
+      "controle": 27.8,
+      "comercio": 49.4,
+      "religiao": 18.7,
+      "moral": 8.7,
+      "ecologia": 34.4,
+      "tecnociencia": 57.1
+    }
+  },
+  {
+    "countryId": "eua-alabama",
+    "vector": {
+      "estrutura": 79.5,
+      "representacao": 70.4,
+      "poder": 68.7,
+      "imigracao": 81.3,
+      "geopolitica": 77.4,
+      "soberania": 61,
+      "economia": 13.7,
+      "controle": 19.4,
+      "comercio": 41,
+      "religiao": 16.4,
+      "moral": 14.9,
+      "ecologia": 30.3,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "countryId": "eua-arizona",
+    "vector": {
+      "estrutura": 73.6,
+      "representacao": 75.1,
+      "poder": 49.6,
+      "imigracao": 74.3,
+      "geopolitica": 47.9,
+      "soberania": 38.6,
+      "economia": 24.4,
+      "controle": 24.2,
+      "comercio": 38.7,
+      "religiao": 63.9,
+      "moral": 53.9,
+      "ecologia": 36.8,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "countryId": "eua-minnesota",
+    "vector": {
+      "estrutura": 52.1,
+      "representacao": 84.7,
+      "poder": 25.8,
+      "imigracao": 31.9,
+      "geopolitica": 30.3,
+      "soberania": 48.8,
+      "economia": 65.5,
+      "controle": 55.5,
+      "comercio": 62.1,
+      "religiao": 56,
+      "moral": 63.3,
+      "ecologia": 50.3,
+      "tecnociencia": 64.3
+    }
+  },
+  {
+    "countryId": "eua-oregon",
+    "vector": {
+      "estrutura": 66.4,
+      "representacao": 88.2,
+      "poder": 21,
+      "imigracao": 23.6,
+      "geopolitica": 21.5,
+      "soberania": 35.4,
+      "economia": 53.6,
+      "controle": 43.6,
+      "comercio": 50.2,
+      "religiao": 94,
+      "moral": 88.3,
+      "ecologia": 79,
+      "tecnociencia": 25.2
+    }
+  },
+  {
+    "countryId": "bahia",
+    "vector": {
+      "estrutura": 44,
+      "representacao": 74,
+      "poder": 50,
+      "imigracao": 28,
+      "geopolitica": 33.6,
+      "soberania": 44,
+      "economia": 56,
+      "controle": 58,
+      "comercio": 44,
+      "religiao": 36,
+      "moral": 48,
+      "ecologia": 44,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "countryId": "pernambuco",
+    "vector": {
+      "estrutura": 46,
+      "representacao": 76,
+      "poder": 48,
+      "imigracao": 30,
+      "geopolitica": 32.9,
+      "soberania": 41.2,
+      "economia": 58,
+      "controle": 56,
+      "comercio": 40,
+      "religiao": 44,
+      "moral": 56,
+      "ecologia": 45.3,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "countryId": "ceara",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 78,
+      "poder": 62,
+      "imigracao": 32,
+      "geopolitica": 36.3,
+      "soberania": 46.4,
+      "economia": 52,
+      "controle": 52,
+      "comercio": 44,
+      "religiao": 34,
+      "moral": 42,
+      "ecologia": 35.7,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "countryId": "goias",
+    "vector": {
+      "estrutura": 62,
+      "representacao": 72,
+      "poder": 68,
+      "imigracao": 66,
+      "geopolitica": 52.8,
+      "soberania": 48.4,
+      "economia": 36,
+      "controle": 38,
+      "comercio": 34,
+      "religiao": 24,
+      "moral": 24,
+      "ecologia": 31.1,
+      "tecnociencia": 66
+    }
+  },
+  {
+    "countryId": "flandres",
+    "vector": {
+      "estrutura": 70,
+      "representacao": 83.5,
+      "poder": 47.2,
+      "imigracao": 74.5,
+      "geopolitica": 44,
+      "soberania": 38.5,
+      "economia": 34.1,
+      "controle": 35.4,
+      "comercio": 18.7,
+      "religiao": 68.3,
+      "moral": 70.5,
+      "ecologia": 43.9,
+      "tecnociencia": 71.4
+    }
+  },
+  {
+    "countryId": "veneto",
+    "vector": {
+      "estrutura": 70,
+      "representacao": 83.5,
+      "poder": 46,
+      "imigracao": 80.2,
+      "geopolitica": 46.2,
+      "soberania": 45.1,
+      "economia": 35.3,
+      "controle": 31.9,
+      "comercio": 35.3,
+      "religiao": 27,
+      "moral": 30.1,
+      "ecologia": 50.4,
+      "tecnociencia": 41.7
+    }
+  },
+  {
+    "countryId": "dubai",
+    "vector": {
+      "estrutura": 64.9,
+      "representacao": 23.3,
+      "poder": 90,
+      "imigracao": 46.9,
+      "geopolitica": 60.9,
+      "soberania": 42,
+      "economia": 33.9,
+      "controle": 43.2,
+      "comercio": 7.7,
+      "religiao": 6.8,
+      "moral": 9.9,
+      "ecologia": 13.1,
+      "tecnociencia": 84.4
+    }
+  },
+  {
+    "countryId": "brasil-de-juscelino-kubitschek",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 70,
+      "poder": 48,
+      "imigracao": 52,
+      "geopolitica": 41.6,
+      "soberania": 53.6,
+      "economia": 58,
+      "controle": 68,
+      "comercio": 56,
+      "religiao": 44,
+      "moral": 22,
+      "ecologia": 31.3,
+      "tecnociencia": 72
+    }
+  },
+  {
+    "countryId": "japao-do-alto-crescimento",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 64.4,
+      "poder": 69.9,
+      "imigracao": 79,
+      "geopolitica": 34.8,
+      "soberania": 60.4,
+      "economia": 55.4,
+      "controle": 77.9,
+      "comercio": 78.8,
+      "religiao": 62.7,
+      "moral": 18.2,
+      "ecologia": 28.3,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "indonesia-de-suharto",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 11.4,
+      "poder": 96.9,
+      "imigracao": 88.4,
+      "geopolitica": 61.9,
+      "soberania": 59.2,
+      "economia": 42.3,
+      "controle": 69.5,
+      "comercio": 63.3,
+      "religiao": 26,
+      "moral": 12.5,
+      "ecologia": 22.8,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "countryId": "taiwan-do-kuomintang",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 10.2,
+      "poder": 95.7,
+      "imigracao": 86.4,
+      "geopolitica": 85.3,
+      "soberania": 75.1,
+      "economia": 59,
+      "controle": 80.2,
+      "comercio": 65.7,
+      "religiao": 63.4,
+      "moral": 11.9,
+      "ecologia": 21.6,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "eua-de-reagan",
+    "vector": {
+      "estrutura": 67.6,
+      "representacao": 72.8,
+      "poder": 61.5,
+      "imigracao": 52.7,
+      "geopolitica": 80.1,
+      "soberania": 64.8,
+      "economia": 17.2,
+      "controle": 19.4,
+      "comercio": 29.1,
+      "religiao": 21.2,
+      "moral": 11.3,
+      "ecologia": 27,
+      "tecnociencia": 70.1
+    }
+  },
+  {
+    "countryId": "eua-independencia",
+    "vector": {
+      "estrutura": 89,
+      "representacao": 74,
+      "poder": 55.6,
+      "imigracao": 62.4,
+      "geopolitica": 58.9,
+      "soberania": 57,
+      "economia": 32.7,
+      "controle": 56.3,
+      "comercio": 51.8,
+      "religiao": 19.9,
+      "moral": 13.4,
+      "ecologia": 39.7,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "franca-de-gaulle",
+    "vector": {
+      "estrutura": 16.4,
+      "representacao": 58.5,
+      "poder": 78.2,
+      "imigracao": 77.9,
+      "geopolitica": 73.9,
+      "soberania": 74.4,
+      "economia": 64.9,
+      "controle": 83.8,
+      "comercio": 76.4,
+      "religiao": 58,
+      "moral": 19.4,
+      "ecologia": 27,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "africa-do-sul-de-mandela",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 85.9,
+      "poder": 42.5,
+      "imigracao": 23.6,
+      "geopolitica": 30.1,
+      "soberania": 39.7,
+      "economia": 61.5,
+      "controle": 54.5,
+      "comercio": 34.1,
+      "religiao": 59.5,
+      "moral": 64.5,
+      "ecologia": 55.1,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "countryId": "romenia-legionaria",
+    "vector": {
+      "estrutura": 9.2,
+      "representacao": 13.8,
+      "poder": 92.1,
+      "imigracao": 99.1,
+      "geopolitica": 87.6,
+      "soberania": 82,
+      "economia": 63.8,
+      "controle": 81.4,
+      "comercio": 82.8,
+      "religiao": 2.1,
+      "moral": 7.7,
+      "ecologia": 46.6,
+      "tecnociencia": 21.7
+    }
+  },
+  {
+    "countryId": "austria-corporativista",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 7.9,
+      "poder": 88.6,
+      "imigracao": 77.7,
+      "geopolitica": 51.3,
+      "soberania": 61.5,
+      "economia": 57.9,
+      "controle": 69.5,
+      "comercio": 74.4,
+      "religiao": 2.1,
+      "moral": 7.7,
+      "ecologia": 38.9,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "countryId": "espanha-primo-de-rivera",
+    "vector": {
+      "estrutura": 9.2,
+      "representacao": 10.2,
+      "poder": 85,
+      "imigracao": 77.7,
+      "geopolitica": 76.1,
+      "soberania": 78.9,
+      "economia": 63.8,
+      "controle": 86.1,
+      "comercio": 91.1,
+      "religiao": 2.1,
+      "moral": 7.7,
+      "ecologia": 27.3,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "countryId": "argentina-regime-militar",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 7.9,
+      "poder": 93.3,
+      "imigracao": 83.7,
+      "geopolitica": 89,
+      "soberania": 72.5,
+      "economia": 29.2,
+      "controle": 51.7,
+      "comercio": 50.2,
+      "religiao": 6.9,
+      "moral": 3,
+      "ecologia": 19.9,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "countryId": "tanzania-de-nyerere",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 38.8,
+      "poder": 80.2,
+      "imigracao": 51.4,
+      "geopolitica": 44.3,
+      "soberania": 65.7,
+      "economia": 85.3,
+      "controle": 88.9,
+      "comercio": 81.2,
+      "religiao": 53.6,
+      "moral": 23.7,
+      "ecologia": 38.7,
+      "tecnociencia": 47.6
+    }
+  },
+  {
+    "countryId": "nova-zelandia-de-roger-douglas",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 82.3,
+      "poder": 36.5,
+      "imigracao": 33.1,
+      "geopolitica": 31.4,
+      "soberania": 32.7,
+      "economia": 29.1,
+      "controle": 15.9,
+      "comercio": 7.7,
+      "religiao": 69,
+      "moral": 71.7,
+      "ecologia": 55.5,
+      "tecnociencia": 54.8
+    }
+  },
+  {
+    "countryId": "eua-nevada",
+    "vector": {
+      "estrutura": 74.8,
+      "representacao": 89.4,
+      "poder": 27,
+      "imigracao": 31.7,
+      "geopolitica": 69.9,
+      "soberania": 51.7,
+      "economia": 22,
+      "controle": 30.1,
+      "comercio": 23.2,
+      "religiao": 71.9,
+      "moral": 69.3,
+      "ecologia": 45.7,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "countryId": "brasil-de-fernando-henrique-cardoso",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 78,
+      "poder": 52,
+      "imigracao": 46,
+      "geopolitica": 37.5,
+      "soberania": 42.4,
+      "economia": 44,
+      "controle": 46,
+      "comercio": 40,
+      "religiao": 52,
+      "moral": 46,
+      "ecologia": 44.2,
+      "tecnociencia": 58
+    }
+  },
+  {
+    "countryId": "mocambique-de-samora-machel",
+    "vector": {
+      "estrutura": 4.4,
+      "representacao": 28.1,
+      "poder": 95.7,
+      "imigracao": 74.5,
+      "geopolitica": 70.9,
+      "soberania": 80.7,
+      "economia": 96,
+      "controle": 91.3,
+      "comercio": 84.8,
+      "religiao": 98,
+      "moral": 35.7,
+      "ecologia": 19,
+      "tecnociencia": 83.2
+    }
+  },
+  {
+    "countryId": "polonia-socialista",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 31.7,
+      "poder": 85,
+      "imigracao": 74.5,
+      "geopolitica": 61.8,
+      "soberania": 68.9,
+      "economia": 84.1,
+      "controle": 91.3,
+      "comercio": 68.1,
+      "religiao": 71.8,
+      "moral": 33.3,
+      "ecologia": 25.8,
+      "tecnociencia": 73.7
+    }
+  }
+]

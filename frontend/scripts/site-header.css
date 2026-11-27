@@ -1,0 +1,86 @@
+/* Cabeçalho único e rodapé Studio Obsidian das páginas estáticas (catálogos, perfis, livros, políticas) e da teia.
+   Usado por scripts/site-header.mjs (HTML gerado) e por src/tree/TreePage.tsx. */
+.sh{position:sticky;top:0;z-index:20;background:rgba(6,8,11,.92);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid rgba(226,232,240,.095);font-family:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.5;color:#F5F7FA;-webkit-font-smoothing:antialiased}
+.sh *{box-sizing:border-box}
+.sh .sh-wrap{max-width:1320px;margin:0 auto;padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.sh .sh-logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-size:19.5px;line-height:1;letter-spacing:-.03em;color:#F5F7FA;flex:none;white-space:nowrap}
+.sh .sh-logo-mark{width:22px;height:22px;flex:none;fill:none;stroke:#2DD4BF;stroke-width:1.9}
+.sh .sh-logo-core{fill:#F5F7FA;stroke:none}
+.sh .sh-logo b{font-weight:700;letter-spacing:-.04em;color:#F5F7FA}
+.sh .sh-logo span{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Consolas,monospace;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#2DD4BF;padding:2px 7px;border-radius:4px;background:rgba(45,212,191,.10);border:1px solid rgba(45,212,191,.28)}
+.sh .sh-links{display:flex;align-items:center;gap:22px;font-size:13.5px;font-weight:500}
+.sh .sh-links a{text-decoration:none;color:#9EA6B6;white-space:nowrap;transition:color .14s ease}
+.sh .sh-links a:hover{color:#F5F7FA}
+.sh .sh-links a[aria-current="page"],.sh .sh-atlas>summary[aria-current="page"]{color:#F5F7FA;font-weight:600;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px;text-decoration-color:#2DD4BF}
+.sh .sh-atlas{position:relative}
+.sh .sh-atlas>summary{display:inline-flex;align-items:center;gap:5px;list-style:none;cursor:pointer;color:#9EA6B6;white-space:nowrap;user-select:none;transition:color .14s ease}
+.sh .sh-atlas>summary:hover,.sh .sh-atlas[open]>summary{color:#F5F7FA}
+.sh .sh-atlas>summary::-webkit-details-marker{display:none}
+.sh .sh-atlas[open] .sh-caret{transform:rotate(180deg)}
+.sh .sh-atlas-menu{position:absolute;left:0;top:calc(100% + 10px);z-index:60;min-width:196px;margin:0;padding:6px;list-style:none;border:1px solid rgba(255,255,255,.14);border-radius:8px;background:rgba(10,12,18,.97);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 20px 44px -14px rgba(0,0,0,.85)}
+.sh .sh-atlas-menu a{display:flex;align-items:center;padding:8px 10px;border-radius:6px;font-size:13.5px;color:#E6E8EE;text-decoration:none;white-space:nowrap}
+.sh .sh-atlas-menu a:hover,.sh .sh-atlas-menu a:focus-visible{background:rgba(255,255,255,.07);color:#F5F7FA}
+.sh .sh-atlas-menu a[aria-current="page"]{color:#2DD4BF;font-weight:700;text-decoration:none;background:rgba(45,212,191,.09)}
+/* Seletor de idioma compacto: sem caixa/borda, idêntico ao .e-lang da SPA. */
+.sh .sh-lang{position:relative}
+.sh .sh-lang>summary{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 8px;border:0;border-radius:6px;background:transparent;cursor:pointer;list-style:none;font-size:12.5px;font-weight:600;color:#C4D0E2;user-select:none;transition:background .14s ease,color .14s ease}
+.sh .sh-lang>summary:hover,.sh .sh-lang[open]>summary{background:rgba(255,255,255,.06);color:#F5F7FA}
+.sh .sh-lang>summary::-webkit-details-marker{display:none}
+.sh .sh-lang-ico{width:14px;height:14px;flex:none;color:currentColor}
+.sh .sh-lang-code{font-size:12px;font-weight:600;line-height:1;letter-spacing:.04em}
+.sh .sh-lang-tag{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:10.5px;font-weight:600;color:#56D6C4;min-width:22px;letter-spacing:.04em}
+.sh .sh-flag{width:20px;height:20px;flex:none;border-radius:50%;stroke:none}
+.sh .sh-caret{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s ease}
+.sh .sh-lang[open] .sh-caret{transform:rotate(180deg)}
+.sh .sh-lang-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:176px;margin:0;padding:6px;list-style:none;border:1px solid rgba(255,255,255,.14);border-radius:8px;background:rgba(10,12,18,.97);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 20px 44px -14px rgba(0,0,0,.85)}
+.sh .sh-lang-menu a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:6px;font-size:13.5px;color:#E6E8EE;text-decoration:none;white-space:nowrap}
+.sh .sh-lang-menu a:hover,.sh .sh-lang-menu a:focus-visible{background:rgba(255,255,255,.07);color:#F5F7FA}
+.sh .sh-lang-menu a[aria-current]{font-weight:700;color:#56D6C4}
+@media (prefers-reduced-motion:reduce){.sh .sh-caret{transition:none}}
+.sh .sh-actions{display:flex;align-items:center;gap:10px;flex:none}
+.sh .sh-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:32px;padding:0 14px;border-radius:6px;font:inherit;font-weight:600;font-size:13px;text-decoration:none;white-space:nowrap;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,border-color .15s ease,color .15s ease}
+.sh .sh-btn:hover{transform:translateY(-1px)}
+.sh .sh-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sh .sh-btn-primary{background:#F4F6FA;color:#050608;border:1px solid #F4F6FA}
+.sh .sh-btn-primary:hover{background:#FFFFFF;border-color:#FFFFFF;color:#050608}
+.sh .sh-btn-ghost{border:1px solid transparent;color:#C4D0E2;background:transparent}
+.sh .sh-btn-ghost:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#F5F7FA}
+.sh a:focus-visible,.sh button:focus-visible,.sh input:focus-visible,.sh summary:focus-visible{outline:2px solid #56D6C4;outline-offset:2px;border-radius:6px}
+@media (forced-colors:active){.sh .sh-btn,.sh .sh-lang>summary{border:1px solid ButtonBorder}.sh .sh-links a[aria-current="page"]{text-decoration:underline}}
+.sh .sh-mobile{display:none;position:relative}
+.sh .sh-mobile>summary{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:0;border-radius:6px;background:transparent;color:#F5F7FA;cursor:pointer;list-style:none}
+.sh .sh-mobile>summary:hover,.sh .sh-mobile[open]>summary{background:rgba(255,255,255,.07)}
+.sh .sh-mobile>summary::-webkit-details-marker{display:none}
+.sh .sh-burger{width:20px;height:20px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+.sh .sh-mobile-menu{position:fixed;left:0;right:0;top:56px;z-index:60;display:grid;gap:2px;padding:10px 16px 16px;background:rgba(10,12,18,.98);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.14);box-shadow:0 20px 44px -14px rgba(0,0,0,.85)}
+.sh .sh-mobile-menu>a{display:flex;align-items:center;padding:10px 4px;font-size:14px;font-weight:500;color:#DCE4F0;text-decoration:none;border-bottom:1px solid rgba(226,232,240,.06)}
+.sh .sh-mobile-menu>a[aria-current="page"]{color:#2DD4BF;font-weight:700}
+.sh .sh-mobile-group{display:grid;gap:2px;padding:8px 4px 10px}
+.sh .sh-mobile-group>span{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Consolas,monospace;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7D8B9F;margin-bottom:4px}
+.sh .sh-mobile-group>a{padding:7px 8px;border-radius:6px;font-size:13.5px;color:#C4D0E2;text-decoration:none}
+.sh .sh-mobile-group>a:hover,.sh .sh-mobile-group>a[aria-current="page"]{background:rgba(45,212,191,.09);color:#5EEAD4}
+.sh .sh-mobile-menu>a.sh-mobile-cta{margin-top:6px;justify-content:center;gap:8px;height:38px;border-radius:6px;background:#F4F6FA;color:#050608;font-weight:700;border-bottom:0}
+.sh .sh-mobile-cta svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none}
+@media (max-width:1060px){.sh .sh-links{gap:18px}}
+@media (max-width:900px){.sh .sh-links{display:none}.sh .sh-mobile{display:block}.sh .sh-btn-primary{display:none}}
+@media (max-width:560px){.sh .sh-wrap{padding:0 14px;gap:8px}.sh .sh-logo span{display:none}.sh .sh-actions{gap:4px}.sh .sh-btn-ghost{display:none}}
+@media (max-width:400px){.sh .sh-wrap{padding:0 12px;gap:4px}}
+
+/* Rodapé compartilhado Studio Obsidian das páginas estáticas */
+.foot{background:#06080D;color:#F5F7FA;padding:34px 0;border-top:1px solid rgba(255,255,255,.095);font-family:"Manrope",ui-sans-serif,system-ui,sans-serif}
+.foot .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.foot .foot-in{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.foot .foot-brand{display:flex;flex-direction:column;gap:8px;min-width:0}
+.foot .logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-size:20px;line-height:1;letter-spacing:-.03em;color:#F5F7FA;width:fit-content}
+.foot .logo-mark{width:22px;height:22px;flex:none;fill:none;stroke:#56D6C4;stroke-width:1.9}
+.foot .logo-core{fill:#F5F7FA;stroke:none}
+.foot .logo b{font-weight:700;letter-spacing:-.04em;color:#F5F7FA}
+.foot .logo span{font-weight:400;letter-spacing:-.025em;color:#C8D3E3}
+.foot .foot-copy{margin:4px 0 0;font-size:13.5px;color:#C5CBD8;font-weight:500}
+.foot .foot-upstream{margin:0;font-size:12.5px;color:#9EA6B6}
+.foot .foot-upstream a,.foot .foot-copy a{color:#E6E8EE;text-decoration:underline;text-underline-offset:3px}
+.foot .foot-upstream a:hover,.foot .foot-copy a:hover{color:#FFFFFF}
+.foot .foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;font-size:13.5px}
+.foot .foot-links a{color:#C5CBD8;text-decoration:none;white-space:nowrap;transition:color .14s ease}
+.foot .foot-links a:hover{color:#F5F7FA;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:640px){.foot{padding:32px 0}.foot .wrap{padding:0 16px}.foot .foot-in{flex-direction:column;gap:18px}}

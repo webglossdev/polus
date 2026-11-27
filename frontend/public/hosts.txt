@@ -1,0 +1,18 @@
+# Open 12 Axes — Hostnames Allowlist
+# Define de quais endereços (Host / hostname) o site pode ser acessado.
+# Um endereço por linha; linhas em branco e comentários (#) são ignorados.
+# Formatos aceitos:
+#   - Hostname exato: localhost, 127.0.0.1, open-12axes.org
+#   - IPv6 entre colchetes: [::1]
+#   - Subdomínio curinga: *.open-12axes.org
+#   - Host com porta específica: localhost:5179
+
+localhost
+127.0.0.1
+[::1]
+open-12axes.org
+www.open-12axes.org
+*.open-12axes.org
+webglossdev.github.io
+polus.webglossdev.tech
+12axes.webglossdev.tech

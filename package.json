@@ -1,0 +1,19 @@
+{
+  "name": "open-12axes",
+  "version": "1.0.0",
+  "description": "Open 12 Axes — 100% Free & Open-Source Multidimensional Political Spectrum Observatory (GNU AGPLv3, Rust/WebAssembly + ES2024)",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "start": "npm --prefix frontend run preview",
+    "preview": "npm --prefix frontend run preview",
+    "compile:data": "node scripts/merge-women-into-data.mjs",
+    "compile:wasm": "node scripts/build-wasm-binary.mjs",
+    "test": "npm --prefix frontend test",
+    "build": "npm --prefix frontend run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

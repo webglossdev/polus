@@ -1,0 +1,505 @@
+{
+  "version": "2.0.0",
+  "framework": "Polus Engine v2.0 Scientific Calibration Protocol (13 Orthogonal Axes)",
+  "archetypePolicy": {
+    "mode": "OPTION_A_ZERO_WEIGHT_MIRROR",
+    "axisWeight": 0,
+    "scientificBasis": "Christopher Ellis & James A. Stimson (2012), Ideology in America, Cambridge University Press — operational policy preferences vs. symbolic ideological self-identification."
+  },
+  "matchingPolicy": {
+    "partiesUsePracticeVector": true,
+    "countriesUseObservedInstitutions": true,
+    "personalitiesSeparateRulersFromTheorists": true,
+    "primaryBrazilianSources": [
+      {
+        "institution": "FGV CPDOC / DHBB",
+        "name": "Centro de Pesquisa e Documentação de História Contemporânea do Brasil & Dicionário Histórico-Biográfico Brasileiro",
+        "url": "https://cpdoc.fgv.br/"
+      },
+      {
+        "institution": "FGV IBRE",
+        "name": "Instituto Brasileiro de Economia — Conjuntura Econômica, Séries Fiscais e Comércio Exterior",
+        "url": "https://portalibre.fgv.br/"
+      },
+      {
+        "institution": "FGV Direito / FGV DAPP",
+        "name": "Estudos Empíricos de Comportamento Legislativo, Federalismo e Estado de Direito",
+        "url": "https://direitosp.fgv.br/"
+      },
+      {
+        "institution": "Câmara dos Deputados & Senado Federal",
+        "name": "Dados Abertos de Votações Nominais e Execução Orçamentária",
+        "url": "https://dadosabertos.camara.leg.br/"
+      }
+    ]
+  },
+  "axes": [
+    {
+      "axisId": "estrutura",
+      "label": "Estrutura",
+      "leftPole": "Federal",
+      "rightPole": "Unitário",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede a distribuição territorial e fiscal efetiva do poder entre governos subnacionais (estados/regiões/municípios) e o governo central (100 = descentralização máxima/confederação; 0 = centralismo unitário absoluto).",
+      "anchors": {
+        "0": "Estado estritamente unitário sem autonomia legislativa ou tributária subnacional (governadores nomeados pelo centro).",
+        "25": "Estado unitário descentralizado ou federação fortemente centralizada na União, com baixa autonomia tributária local.",
+        "50": "Equilíbrio entre competências federativas e coordenação nacional de padrões mínimos.",
+        "75": "Federação descentralizada com ampla autonomia tributária, legislativa e policial subnacional.",
+        "100": "Confederação altamente descentralizada, pactos locais autônomos ou direito efetivo de secessão."
+      },
+      "countrySources": [
+        {
+          "institution": "Regional Authority Index (Hooghe, Marks et al.)",
+          "dataset": "RAI Country Scores (Self-rule + Shared-rule)",
+          "url": "https://garymarks.web.unc.edu/data/regional-authority/",
+          "conversionRule": "Normalização linear dos pontos de self-rule/shared-rule observados na prática (0..30 -> 0..100)."
+        },
+        {
+          "institution": "IMF Fiscal Affairs Department",
+          "dataset": "Fiscal Decentralization Dataset (% gasto e receita subnacional real)",
+          "url": "https://data.imf.org/",
+          "conversionRule": "Participação subnacional nos gastos públicos totais combinada com autonomia tributária efetiva."
+        },
+        {
+          "institution": "FGV CPDOC / FGV IBRE / FGV Direito",
+          "dataset": "Verbetes históricos de regimes brasileiros e partilha fiscal federativa",
+          "url": "https://cpdoc.fgv.br/",
+          "conversionRule": "Usado para distinguir federação nominal de centralismo de fato (ex.: Estado Novo, Regime Militar 1964–1985 vs. CF/1988)."
+        }
+      ],
+      "partySources": [
+        "Votações em PECs federativas, repartição de royalties/fundos constitucionais (Câmara/Senado) e Chapel Hill Expert Survey (CHES Decentralization)."
+      ],
+      "personalitySources": [
+        "Decretos de intervenção federal, nomeação vs. eleição de governadores e reformas tributárias executadas (FGV CPDOC/DHBB)."
+      ]
+    },
+    {
+      "axisId": "representacao",
+      "label": "Representação",
+      "leftPole": "Democracia",
+      "rightPole": "Autocracia",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede o grau efetivo de competição eleitoral livre, pluralismo partidário, independência judicial/legislativa e controle popular sobre o poder (100 = democracia plena/participativa; 0 = autocracia fechada/ditadura).",
+      "anchors": {
+        "0": "Ditadura personalista, militar ou de partido único sem eleições competitivas e sem oposição legal.",
+        "25": "Autocracia eleitoral ou regime híbrido com assédio à oposição, mídia controlada e freios institucionais frágeis.",
+        "50": "Modelo misto equilibrando mecanismos representativos com forte peso tecnocrático/corporativo ou democracia limitada.",
+        "75": "Democracia liberal consolidada com alternância de poder, voto universal e freios e contrapesos efetivos.",
+        "100": "Democracia direta, conselhos populares autônomos ou parlamentarismo participativo altamente horizontalizado."
+      },
+      "countrySources": [
+        {
+          "institution": "V-Dem Institute (University of Gothenburg)",
+          "dataset": "Liberal Democracy Index (v2x_libdem) & Electoral Democracy Index (v2x_polyarchy)",
+          "url": "https://v-dem.net/data/the-v-dem-dataset/",
+          "conversionRule": "Conversão direta 100 * (0.6 * v2x_libdem + 0.4 * v2x_polyarchy) ajustada por indicadores históricos."
+        },
+        {
+          "institution": "Freedom House & EIU",
+          "dataset": "Freedom in the World & Democracy Index",
+          "url": "https://freedomhouse.org/report/freedom-world",
+          "conversionRule": "Validação cruzada da proteção a eleições limpas e pluralismo de fato."
+        },
+        {
+          "institution": "FGV CPDOC / DHBB",
+          "dataset": "Atos Institucionais, censura, cassações e períodos eleitorais no Brasil",
+          "url": "https://cpdoc.fgv.br/",
+          "conversionRule": "Calibração histórica para Estado Novo (1937–1945), Quarta República (1946–1964) e Regime Militar (1964–1985)."
+        }
+      ],
+      "partySources": [
+        "V-Party Dataset (v2paanti_plural / respeito a normas democráticas), apoio histórico a golpes, atos de exceção, censura ou regimes de partido único (FGV CPDOC)."
+      ],
+      "personalitySources": [
+        "Archigos Database, V-Dem Leader Data e histórico de fechamento de congressos, censura prévia ou ampliação de sufrágio (FGV CPDOC/DHBB)."
+      ]
+    },
+    {
+      "axisId": "poder",
+      "label": "Poder",
+      "leftPole": "Segurança",
+      "rightPole": "Liberdade",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede o equilíbrio real entre poder coercitivo, vigilância e punitivismo do Estado versus garantias individuais, devido processo legal, privacidade e autonomia civil (100 = vigilância/coerção máxima; 0 = liberdade civil máxima).",
+      "anchors": {
+        "0": "Autonomia civil extrema, abolição de vigilância estatal e mínima coerção penal.",
+        "25": "Forte proteção a direitos civis, privacidade digital, liberdade de expressão ampla e garantismo penal.",
+        "50": "Equilíbrio entre policiamento ordinário e garantias constitucionais do devido processo legal.",
+        "75": "Endurecimento penal, vigilância ampliada, excludentes estendidas de ilicitude e restrições preventivas.",
+        "100": "Estado policial/totalitário com detenção sem julgamento, vigilância massiva e supressão de privacidade."
+      },
+      "countrySources": [
+        {
+          "institution": "World Justice Project (WJP)",
+          "dataset": "Rule of Law Index — Fundamental Rights & Criminal Justice",
+          "url": "https://worldjusticeproject.org/rule-of-law-index/",
+          "conversionRule": "Inverso do subíndice de Direitos Fundamentais e restrições ao abuso policial/penal."
+        },
+        {
+          "institution": "V-Dem Institute & Cato/Fraser Institute",
+          "dataset": "V-Dem Civil Liberties (v2x_civlib) & Human Freedom Index (Personal Freedom)",
+          "url": "https://www.cato.org/human-freedom-index/",
+          "conversionRule": "100 * (1 - PersonalFreedomScore/10) ponderado com encarceramento e vigilância real."
+        }
+      ],
+      "partySources": [
+        "Votações em códigos penais, excludente de ilicitude, redução da maioridade, regulamentação digital/censura, políticas de drogas e vigilância (Câmara/Senado e Voteview)."
+      ],
+      "personalitySources": [
+        "Leis de segurança nacional decretadas, políticas prisionais, censura, grampos e defesa real ou restrição de habeas corpus (FGV CPDOC/DHBB)."
+      ]
+    },
+    {
+      "axisId": "imigracao",
+      "label": "Imigração",
+      "leftPole": "Assimilação",
+      "rightPole": "Multicultura",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede políticas culturais e migratórias praticadas: exigência de homogeneidade cultural, controle restritivo de fronteiras e assimilação linguística versus pluralismo multicultural e abertura migratória (100 = assimilacionismo/fechamento máximo; 0 = multiculturalismo/abertura máxima).",
+      "anchors": {
+        "0": "Livre circulação sem fronteiras rígidas e reconhecimento institucional amplo de pluralismo cultural.",
+        "25": "Abertura legal a imigrantes e refugiados com políticas antidiscriminação e integração plural.",
+        "50": "Controle regular de fronteiras por critérios objetivos sem restrição cultural/étnica.",
+        "75": "Quotas restritivas, testes obrigatórios de idioma/costumes e prioridade à assimilação cultural.",
+        "100": "Fechamento rigoroso de fronteiras, deportações massivas e imposição cultural assimilacionista."
+      },
+      "countrySources": [
+        {
+          "institution": "Barcelona Centre for International Affairs (CIDOB) & Migration Policy Group",
+          "dataset": "MIPEX — Migrant Integration Policy Index",
+          "url": "https://www.mipex.eu/",
+          "conversionRule": "Inverso normalizado da pontuação global do MIPEX (0..100), ajustado por políticas de asilo e naturalização."
+        },
+        {
+          "institution": "IMPIC Project",
+          "dataset": "Immigration Policies in Comparison",
+          "url": "https://www.impic-project.eu/",
+          "conversionRule": "Subíndices de elegibilidade e controle de entrada aplicados na prática."
+        }
+      ],
+      "partySources": [
+        "V-Party (v2paimmig / anti-imigração), CHES Multiculturalism vs. Assimilation e votos em leis de migração/asilo/cotas."
+      ],
+      "personalitySources": [
+        "Políticas migratórias efetivamente promulgadas (ex.: cotas imigratórias da Era Vargas via FGV CPDOC, fronteiras Schengen, decretos de deportação)."
+      ]
+    },
+    {
+      "axisId": "geopolitica",
+      "label": "Geopolítica",
+      "leftPole": "Militarista",
+      "rightPole": "Pacifista",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede o peso efetivo das Forças Armadas, orçamento bélico (% PIB), prontidão de dissuasão e recurso à força armada versus desarmamento, mediação diplomática e contenção militar (100 = militarismo/dissuasão máxima; 0 = pacifismo/desarmamento integral).",
+      "anchors": {
+        "0": "Abolição ou ausência de exército permanente ofensivo; política externa estritamente desmilitarizada.",
+        "25": "Baixo orçamento militar (<1,1% PIB), diplomacia preventiva e restrições estritas de exportação bélica.",
+        "50": "Forças armadas proporcionais puramente defensivas (~1,2%–1,9% PIB) combinadas a negociação diplomática ativa.",
+        "75": "Orçamento militar elevado (2,5%–4% PIB), indústria de defesa robusta e doutrina de resposta militar rápida.",
+        "100": "Militarização intensa (>4,5% PIB), serviço compulsório amplo, arsenal estratégico e doutrina ofensiva/preventiva."
+      },
+      "countrySources": [
+        {
+          "institution": "SIPRI — Stockholm International Peace Research Institute",
+          "dataset": "SIPRI Military Expenditure Database (% do PIB e transferências de armas)",
+          "url": "https://milex.sipri.org/sipri",
+          "conversionRule": "Escala contínua calibrada por % do PIB em defesa, efetivos e capacidade estratégica."
+        },
+        {
+          "institution": "Institute for Economics & Peace (IEP)",
+          "dataset": "Global Peace Index — Militarisation Domain",
+          "url": "https://www.visionofhumanity.org/maps/",
+          "conversionRule": "Subíndice de militarização combinado com postura histórica em conflitos armados."
+        }
+      ],
+      "partySources": [
+        "Votações nominais em orçamentos de defesa, tratados de não proliferação, exportação bélica e engajamento militar (CHES / Câmara / Voteview)."
+      ],
+      "personalitySources": [
+        "Ações de mobilização militar, expansão/corte de orçamento bélico e doutrinas defensivas ou pacifistas documentadas (FGV CPDOC/DHBB)."
+      ]
+    },
+    {
+      "axisId": "soberania",
+      "label": "Soberania",
+      "leftPole": "Soberanista",
+      "rightPole": "Multilateralista",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede a primazia da decisão constitucional nacional unilateral e não alinhamento estratégico versus vinculação a tratados multilaterais, tribunais internacionais e governança supranacional (100 = soberanismo unilateral estrito; 0 = integração supranacional profunda).",
+      "anchors": {
+        "0": "Integração política e jurídica supranacional avançada, moeda/corte comuns vinculantes e governança global forte.",
+        "25": "Multilateralismo institucional ativo, adesão plena a cortes internacionais e coordenação regulatória em blocos.",
+        "50": "Cooperação internacional seletiva com controle parlamentar doméstico sobre tratados e bens comuns globais.",
+        "75": "Soberania constitucional estrita, recusa de jurisdição supranacional e autonomia diplomática não alinhada.",
+        "100": "Unilateralismo soberanista rígido com rejeição sistemática a pactos vinculantes e organismos multilaterais."
+      },
+      "countrySources": [
+        {
+          "institution": "V-Dem Institute & Correlates of War (CoW)",
+          "dataset": "Treaty Ratifications, Supranational Integration & Sovereignty Indicators",
+          "url": "https://v-dem.net/data/the-v-dem-dataset/",
+          "conversionRule": "Grau de vinculação efetiva a blocos supranacionais (UE, TPI, moedas comuns) vs. autonomia unilateral."
+        },
+        {
+          "institution": "FGV CPDOC / Itamaraty",
+          "dataset": "Política Externa Independente, Multilateralismo e Não Ingerência",
+          "url": "https://cpdoc.fgv.br/",
+          "conversionRule": "Registra posição histórica entre cooperação multilateral universalista e preservação estrita da autonomia doméstica."
+        }
+      ],
+      "partySources": [
+        "Votações sobre tratados internacionais, adesão/saída de blocos regionais, cortes internacionais e regras estrangeiras (CHES EU/International)."
+      ],
+      "personalitySources": [
+        "Assinatura ou denúncia de tratados multilaterais, adesão a tribunais globais e doutrina diplomática executada."
+      ]
+    },
+    {
+      "axisId": "economia",
+      "label": "Economia",
+      "leftPole": "Público",
+      "rightPole": "Privado",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede quem detém, financia e presta bens, serviços e propriedade produtiva na prática (100 = estatização integral / propriedade coletiva; 0 = propriedade privada plena com estado mínimo).",
+      "anchors": {
+        "0": "Privatização integral de infraestrutura e serviços; gasto público residual (<15% PIB) focado em segurança e justiça.",
+        "25": "Economia predominantemente privada com rede de proteção focalizada e baixos encargos públicos (~20%–30% PIB).",
+        "50": "Economia mista equilibrada: setor privado predominante coexistindo com serviços públicos universais ou estatais setoriais (~35%–42% PIB).",
+        "75": "Forte protagonismo estatal, empresas públicas estratégicas, bancos estatais e elevado gasto social (~45%–60% PIB).",
+        "100": "Coletivização ou estatização integral dos meios de produção, serviços e terra."
+      },
+      "countrySources": [
+        {
+          "institution": "IMF — World Economic Outlook / Government Finance Statistics",
+          "dataset": "General Government Total Expenditure (% GDP) & Public Ownership",
+          "url": "https://www.imf.org/en/Data",
+          "conversionRule": "Ponderação entre gasto público primário (% PIB) e participação estatal em setores de infraestrutura/bancos."
+        },
+        {
+          "institution": "Fraser Institute",
+          "dataset": "Economic Freedom of the World — Area 1: Size of Government",
+          "url": "https://www.fraserinstitute.org/studies/economic-freedom",
+          "conversionRule": "100 - (10 * Area1Score), garantindo que países nórdicos com mercado privado e gasto alto fiquem separados de economias estatizadas."
+        },
+        {
+          "institution": "FGV IBRE",
+          "dataset": "Séries Históricas de Carga Tributária, Estatais e Investimento Público no Brasil",
+          "url": "https://portalibre.fgv.br/",
+          "conversionRule": "Base empírica para calibrar Brasil atual e ciclos históricos (Era Vargas, Regime Militar, FHC, Lula/Dilma, Temer/Bolsonaro)."
+        }
+      ],
+      "partySources": [
+        "Votações nominais em privatizações, estatizações, renúncias/subsídios a empresas, emendas parlamentares de gasto, fundos públicos e seguridade social (Câmara/Senado, Basômetro, FGV CPDOC)."
+      ],
+      "personalitySources": [
+        "Programas de privatização ou estatização efetivamente executados no governo e execução orçamentária documentada pelo FGV IBRE/CPDOC."
+      ]
+    },
+    {
+      "axisId": "controle",
+      "label": "Controle",
+      "leftPole": "Planejamento",
+      "rightPole": "Livre mercado",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede o grau de intervenção regulatória, dirigismo de preços, crédito e trabalho pelo Estado versus livre formação de preços e autonomia empresarial (100 = economia centralmente planificada; 0 = laissez-faire desregulado).",
+      "anchors": {
+        "0": "Ausência de controle de preços, juros ou câmbio; regulação trabalhista e societária mínima.",
+        "25": "Ambiente altamente competitivo e desregulado, Banco Central independente e baixa barreira à abertura de empresas.",
+        "50": "Economia de mercado regulada (leis antitruste, regulação prudencial e salário mínimo moderado sem dirigismo de preços).",
+        "75": "Dirigismo setorial intenso, crédito direcionado, forte regulação de mercados e intervenção recorrente em preços/câmbio.",
+        "100": "Planificação central estatal de metas de produção, preços, salários e alocação de capital."
+      },
+      "countrySources": [
+        {
+          "institution": "OECD",
+          "dataset": "Product Market Regulation (PMR) Indicators",
+          "url": "https://www.oecd.org/en/topics/sub-issues/product-market-regulation.html",
+          "conversionRule": "Normalização do PMR de barreiras regulatórias, controle de preços e distorções estatais."
+        },
+        {
+          "institution": "Fraser Institute",
+          "dataset": "Economic Freedom of the World — Area 5: Regulation (Credit, Labor, Business)",
+          "url": "https://www.fraserinstitute.org/studies/economic-freedom",
+          "conversionRule": "100 - (10 * Area5Score): captura o fato de países como Dinamarca e Suíça terem baixíssimo dirigismo (baixo planejamento regulatório) apesar do welfare."
+        },
+        {
+          "institution": "FGV IBRE",
+          "dataset": "Indicadores de Crédito Direcionado (BNDES), Tabelamentos e Marcos Regulatórios Brasileiros",
+          "url": "https://portalibre.fgv.br/",
+          "conversionRule": "Calibração de planos econômicos (Cruzado, Real, Nova Matriz Econômica) e leis de mercado no Brasil."
+        }
+      ],
+      "partySources": [
+        "Votos sobre teto de preços, subsídios direcionados, juros do BNDES, autonomia do Banco Central, reforma trabalhista e marcos regulatórios (Câmara/Senado)."
+      ],
+      "personalitySources": [
+        "Congelamentos de preços, criação de planos estatais de metas, autonomia do BC e reformas microeconômicas executadas (FGV CPDOC/IBRE)."
+      ]
+    },
+    {
+      "axisId": "comercio",
+      "label": "Comércio",
+      "leftPole": "Protecionismo",
+      "rightPole": "Livre-comércio",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede barreiras reais ao comércio internacional e fluxos de capital: tarifas alfandegárias, cotas e regras de conteúdo local versus livre-comércio e integração global (100 = autarquia/protecionismo fechado; 0 = livre-comércio global sem tarifas).",
+      "anchors": {
+        "0": "Abertura comercial unilateral quase total (tarifas perto de 0%) e livre mobilidade de capitais.",
+        "25": "Baixas tarifas médias (<4%), ampla rede de acordos de livre comércio (OCDE/EFTA) e abertura a IED.",
+        "50": "Integração regional seletiva equilibrada com proteção tarifária moderada em indústrias sensíveis.",
+        "75": "Tarifas elevadas (>10% média ponderada), exigências de conteúdo nacional e barreiras não tarifárias fortes.",
+        "100": "Autarquia econômica, monopólio estatal de comércio exterior e substituição rígida de importações."
+      },
+      "countrySources": [
+        {
+          "institution": "ETH Zürich — KOF Swiss Economic Institute",
+          "dataset": "KOF Globalisation Index (Trade & Financial Globalisation De Jure / De Facto)",
+          "url": "https://kof.ethz.ch/en/forecasts-and-indicators/indicators/kof-globalisation-index.html",
+          "conversionRule": "100 - KOF_Economic_Globalisation ponderado pelas tarifas aplicadas reais da OMC."
+        },
+        {
+          "institution": "WTO / UNCTAD",
+          "dataset": "World Tariff Profiles — Applied MFN Tariff Rate",
+          "url": "https://www.wto.org/english/res_e/statis_e/tariff_profiles_list_e.htm",
+          "conversionRule": "Tarifa média aplicada real combinada com barreiras de conteúdo local (FGV IBRE para Brasil/Mercosul)."
+        }
+      ],
+      "partySources": [
+        "Votos reais em tarifas de importação ('taxa das blusinhas', alíquotas industriais, acordo Mercosul–UE, reservas de mercado) em votações nominais."
+      ],
+      "personalitySources": [
+        "Alíquotas alfandegárias e tratados comerciais assinados ou revogados no exercício do cargo (FGV CPDOC/IBRE)."
+      ]
+    },
+    {
+      "axisId": "religiao",
+      "label": "Religião",
+      "leftPole": "Laico",
+      "rightPole": "Confessional",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede o grau de laicidade estatal, neutralidade legal diante da fé e secularização pública versus estado confessional, privilégios religiosos e influência clerical sobre leis (100 = laicidade rígida/ateísmo de Estado; 0 = teocracia/lei religiosa suprema).",
+      "anchors": {
+        "0": "Teocracia ou lei religiosa codificada como fonte jurídica vinculante; perseguição à heresia ou ausência de liberdade de descrença.",
+        "25": "Estado confessional com religião oficial privilegiada ou forte presença institucional religiosa nas leis e escolas.",
+        "50": "Estado laico cooperativo (neutralidade formal coexistindo com isenções e presença cultural religiosa majoritária).",
+        "75": "Laicidade constitucional rigorosa sem símbolos confessionais, subsídios ou isenções em instituições públicas.",
+        "100": "Secularismo estrito militante ou antirreligiosidade institucional."
+      },
+      "countrySources": [
+        {
+          "institution": "Pew Research Center",
+          "dataset": "Government Restrictions Index (GRI) & Religious Favoritism",
+          "url": "https://www.pewresearch.org/religion/",
+          "conversionRule": "Inverso do vínculo confessional estatal medido pelo favoritism score + laicidade jurídica real."
+        },
+        {
+          "institution": "Bar-Ilan University (Jonathan Fox)",
+          "dataset": "Religion and State (RAS) Project",
+          "url": "https://www.religionandstate.org/",
+          "conversionRule": "Score composto de legislação religiosa estatal (0..108 invertido para 0..100)."
+        }
+      ],
+      "partySources": [
+        "Votos sobre isenção tributária religiosa, ensino confessional obrigatório, bancadas religiosas e laicidade em políticas públicas."
+      ],
+      "personalitySources": [
+        "Concordatas, laicização constitucional (ex.: República Velha vs. 1934 no FGV CPDOC) ou imposição jurídica confessional."
+      ]
+    },
+    {
+      "axisId": "moral",
+      "label": "Moral",
+      "leftPole": "Progressista",
+      "rightPole": "Tradicionalista",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede valores culturais, autonomia individual em costumes e igualdade civil versus preservação da estrutura familiar tradicional e costumes históricos (100 = progressismo emancipatório pleno; 0 = tradicionalismo moral rígido).",
+      "anchors": {
+        "0": "Conservadorismo social estrito: proibição legal de diversidade afetiva, restrição estrita a aborto/drogas e papéis tradicionais rígidos.",
+        "25": "Predomínio de costumes tradicionais, defesa conservadora da família nuclear e resistência a reformas culturais rápidas.",
+        "50": "Pluralismo social moderado com reconhecimento legal básico e costumes divididos na população.",
+        "75": "Igualdade civil consolidada (casamento igualitário, identidade de gênero, ações afirmativas, direitos reprodutivos amplos).",
+        "100": "Progressismo cultural de vanguarda, ampliação máxima de autonomia corporal e ruptura com normas tradicionais."
+      },
+      "countrySources": [
+        {
+          "institution": "World Values Survey Association",
+          "dataset": "WVS Wave 7 — Inglehart–Welzel Emancipative Values Index",
+          "url": "https://www.worldvaluessurvey.org/wvs.jsp",
+          "conversionRule": "100 * Emancipative Values Score combinado com marcos legais efetivos (ILGA / Center for Reproductive Rights)."
+        }
+      ],
+      "partySources": [
+        "Votos reais sobre direitos LGBT+, aborto, políticas raciais/gênero e descriminalização de drogas na Câmara/Senado e V-Party."
+      ],
+      "personalitySources": [
+        "Reformas civis sancionadas ou vetadas e posições documentadas em direitos civis, sufrágio feminino e costumes (FGV CPDOC/DHBB)."
+      ]
+    },
+    {
+      "axisId": "ecologia",
+      "label": "Ecologia",
+      "leftPole": "Preservação",
+      "rightPole": "Produtivismo",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede a prioridade conferida à conservação ambiental estrita, descarbonização e respeito aos limites planetários versus expansão produtiva/extrativa e crescimento energético imediato (100 = preservação ecológica máxima; 0 = produtivismo extrativo sem travas).",
+      "anchors": {
+        "0": "Expansão extrativa e produtiva irrestrita sem metas climáticas vinculantes ou barreiras ambientais.",
+        "25": "Prioridade à energia barata e crescimento físico industrial com regulação ambiental enxuta.",
+        "50": "Desenvolvimento sustentável equilibrado com transição gradual e licenciamento proporcional.",
+        "75": "Taxação rigorosa de carbono, fim de novos projetos fósseis e forte proteção legal de biomas e biodiversidade.",
+        "100": "Preservação ecológica radical / economia estacionária subordinando toda extração aos limites físicos da biosfera."
+      },
+      "countrySources": [
+        {
+          "institution": "Yale Center for Environmental Law & Policy",
+          "dataset": "Environmental Performance Index (EPI) & Desmatamento / Matriz Limpa",
+          "url": "https://epi.yale.edu/",
+          "conversionRule": "Combinação normalizada de proteção de biomas, política climática e transição de matriz energética."
+        },
+        {
+          "institution": "FGV IBRE / INPE",
+          "dataset": "Economia Ambiental, Desmatamento e Matriz Energética Brasileira",
+          "url": "https://portalibre.fgv.br/",
+          "conversionRule": "Calibração empírica de metas climáticas e políticas florestais e extrativas observadas."
+        }
+      ],
+      "partySources": [
+        "Votações em códigos florestais, taxação de carbono, licenciamento ambiental, mineração e metas líquidas zero."
+      ],
+      "personalitySources": [
+        "Criação/revogação de áreas protegidas, acordos climáticos e políticas extrativas executadas (FGV CPDOC/DHBB)."
+      ]
+    },
+    {
+      "axisId": "tecnociencia",
+      "label": "Tecnociência",
+      "leftPole": "Aceleração",
+      "rightPole": "Precaução",
+      "neutralAnchor": 50,
+      "operationalDefinition": "Mede a disposição em acelerar pesquisa científica de fronteira, inteligência artificial, energia nuclear, biotecnologia e automação versus impor moratórias éticas, princípio da precaução e contenção tecnológica humana (100 = aceleração tecnocientífica plena; 0 = precaução rigorosa / bioconservadorismo).",
+      "anchors": {
+        "0": "Precaução rigorosa / restrição ética severa a IA, energia nuclear, transgênicos e intervenções genéticas.",
+        "25": "Princípio da precaução forte exigindo auditorias prévias demoradas e controle de impacto trabalhista/bioético.",
+        "50": "Governança científica baseada em evidências com sandboxes regulatórios proporcionais.",
+        "75": "Forte investimento público/privado em P&D, IA aberta, energia nuclear avançada e terapias genéticas sob supervisão.",
+        "100": "Aceleracionismo científico máximo, automação integral, aprimoramento humano e mínima trava regulatória prévia."
+      },
+      "countrySources": [
+        {
+          "institution": "WIPO & OECD",
+          "dataset": "Global Innovation Index (GII), R&D Intensity (% GDP) & Tech Regulatory Indexes",
+          "url": "https://www.wipo.int/global_innovation_index/",
+          "conversionRule": "Intensidade em P&D e energia nuclear combinada com abertura/restrição regulatória em IA, OGMs e biotecnologia (OECD / EU)."
+        }
+      ],
+      "partySources": [
+        "Votações em regulação de IA, energia nuclear, biotecnologia/OGMs, edição genética e abertura digital."
+      ],
+      "personalitySources": [
+        "Apoio real ou imposição de moratórias a programas nucleares, bioéticos, espaciais e de automação."
+      ]
+    }
+  ]
+}

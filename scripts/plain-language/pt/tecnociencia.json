@@ -1,0 +1,425 @@
+{
+  "axisId": "tecnociencia",
+  "items": {
+    "tecnociencia_01": {
+      "q": "Governos devem investir forte e aprovar rápido IA e robôs para produzir muito mais.",
+      "plain": "O país aposta em avançar rápido com robôs e IA para gerar mais riqueza e eficiência.",
+      "analogy": "É como colocar máquinas modernas para fazer contas e tarefas pesadas, em vez de fazer tudo na mão.",
+      "agree": "Você acha que IA e robôs ajudam a achar curas, fazem trabalhos perigosos e melhoram serviços.",
+      "disagree": "Você acha que correr demais tira empregos rápido e concentra poder em poucas empresas de tecnologia.",
+      "agreeEx": "Planos rápidos pró-IA nos Estados Unidos, Reino Unido e Singapura.",
+      "disagreeEx": "Países que criam pausas e regras rígidas antes de liberar sistemas novos de IA.",
+      "note": "Aqui a pergunta trata de acelerar tecnologia digital, e não de meio ambiente.",
+      "ctx": {
+        "brasil": "No Brasil, planos nacionais investem em supercomputadores e pesquisa de IA para saúde e indústria.",
+        "estados-unidos": "Nos Estados Unidos, grandes empresas correm na frente com pouco freio para aprovar novas IAs.",
+        "portugal": "Em Portugal, polos digitais atraem empresas de robôs e IA, seguindo as normas da União Europeia.",
+        "reino-unido": "No Reino Unido, o governo incentiva o uso rápido de IA em serviços com regras leves.",
+        "europa": "Na Europa, empresas pedem menos burocracia para competir na corrida da IA com China e EUA.",
+        "america-latina": "Na América Latina, países tentam usar IA e robôs para produzir mais e manter empregos.",
+        "global": "Potências disputam quem lidera o avanço em IA e robôs para ampliar sua força econômica."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_02": {
+      "q": "Sistemas fortes de IA devem passar por testes obrigatórios de segurança antes de ir ao público.",
+      "plain": "As empresas precisam provar ao governo que programas fortes de IA são seguros antes da venda.",
+      "analogy": "É como testar um avião novo por meses com engenheiros antes de deixar passageiros embarcarem nele.",
+      "agree": "Você acha que testar antes evita golpes em massa, notícias falsas e falhas graves difíceis de corrigir.",
+      "disagree": "Você acha que exigir testes lentos atrasa pesquisas úteis e deixa países rivais saírem na frente.",
+      "agreeEx": "Na Europa, a lei de IA exige testes prévios para sistemas de maior risco.",
+      "disagreeEx": "Países onde empresas lançam modelos novos rápido, sem licença prévia do governo.",
+      "note": "Não é contra a IA. A dúvida é testar antes ou lançar logo.",
+      "ctx": {
+        "brasil": "No Brasil, projetos de lei sobre IA propõem exigir análise de risco antes de lançar sistemas críticos.",
+        "estados-unidos": "Nos Estados Unidos, o debate divide quem pede testes por lei de quem defende testes livres.",
+        "portugal": "Em Portugal, órgãos públicos vigiam sistemas de IA de alto risco conforme as regras da Europa.",
+        "reino-unido": "No Reino Unido, um centro público testa modelos grandes de IA, mas evita travas legais duras.",
+        "europa": "Na Europa, a lei de IA exige testes e clareza para os sistemas de IA mais fortes.",
+        "america-latina": "Na América Latina, países estudam leis como a europeia para evitar golpes e erros com IA.",
+        "global": "Governos debatem se sistemas avançados de IA precisam de selo público antes da venda."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_03": {
+      "q": "Fazer mais usinas nucleares novas é vital para gerar muita luz limpa de forma firme.",
+      "plain": "Usinas nucleares modernas geram luz firme dia e noite e não soltam fumaça no clima.",
+      "analogy": "É como ter uma usina pequena que gera luz firme o ano todo, faça sol ou chuva.",
+      "agree": "Você acha que usinas novas geram muita luz limpa em pouco espaço, mesmo quando falta vento.",
+      "disagree": "Você acha que usinas nucleares geram lixo perigoso por milênios e têm risco de acidentes graves.",
+      "agreeEx": "A França gera grande parte da luz com energia nuclear e faz usinas menores.",
+      "disagreeEx": "A Alemanha fechou suas usinas nucleares por medo de acidentes e do lixo nuclear.",
+      "note": "Você pode defender matas e clima e ainda apoiar usinas nucleares limpas.",
+      "ctx": {
+        "brasil": "No Brasil, as usinas de Angra geram luz firme, e o debate sobre terminar Angra 3 divide opiniões.",
+        "estados-unidos": "Nos Estados Unidos, empresas de rede usam energia nuclear para abastecer centros de dados.",
+        "portugal": "Em Portugal, não há usinas nucleares. O país foca em sol, vento e água para gerar luz.",
+        "reino-unido": "No Reino Unido, o governo investe em novas usinas nucleares e pequenos reatores para luz limpa.",
+        "europa": "Na Europa, a França lidera o bloco pró-nuclear, enquanto Alemanha e Áustria rejeitam a ideia.",
+        "america-latina": "Na América Latina, Brasil, Argentina e México têm poucas usinas nucleares pelo alto custo.",
+        "global": "Reatores menores voltaram ao debate como opção de luz limpa e firme para o futuro."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_04": {
+      "q": "A lei deve barrar trocas no DNA humano que passem dos pais para os filhos.",
+      "plain": "Mesmo que dê para editar genes de embriões, a lei barra mexer na herança dos filhos.",
+      "analogy": "É como pôr um freio na medicina para ninguém escolher cor ou traço de bebês.",
+      "agree": "Você acha que mexer no DNA dos filhos cria castas e erros permanentes nas famílias.",
+      "disagree": "Você acha que proibir tudo barra curas para doenças graves que já nascem com o bebê.",
+      "agreeEx": "Tratados na Europa proíbem alterar o DNA de embriões humanos que vão gerar bebês.",
+      "disagreeEx": "Médicos que querem editar genes em casos graves para evitar doenças de nascença.",
+      "note": "Não proíbe remédios comuns. Fala só de mudar o DNA que passa para os filhos.",
+      "ctx": {
+        "brasil": "No Brasil, a Lei de Biossegurança proíbe alterar genes de células que geram bebês.",
+        "estados-unidos": "Nos Estados Unidos, verbas públicas não podem pagar edição de embriões para gerar filhos.",
+        "portugal": "Em Portugal, leis da Europa proíbem mexer no DNA de forma que passe para filhos.",
+        "reino-unido": "No Reino Unido, testes em laboratório são aceitos, mas é proibido gerar bebês editados.",
+        "europa": "Na Europa, um tratado proíbe alterar genes humanos que passem para os filhos e netos.",
+        "america-latina": "Na América Latina, conselhos de ética mantêm barreiras fortes contra editar DNA de futuros bebês.",
+        "global": "Quase todos os países mantêm proibição contra gerar bebês com DNA editado."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_05": {
+      "q": "Plantas com genes editados são seguras e vitais para colher mais comida em menos terra.",
+      "plain": "Mudar genes de plantas contra secas e pragas ajuda a colher mais e poupa novas matas.",
+      "analogy": "É como melhorar uma semente na estufa para ela aguentar falta de chuva e render mais no mesmo espaço.",
+      "agree": "Você acha que essas sementes dão colheitas maiores, usam menos veneno e poupam matas nativas.",
+      "disagree": "Você acha que isso entrega o controle das sementes a poucas empresas e traz riscos à natureza.",
+      "agreeEx": "Países das Américas usam em larga escala milho e soja com genes melhorados.",
+      "disagreeEx": "Países da Europa barram várias sementes mudadas por cautela e regras duras.",
+      "note": "Trata de tecnologia nas sementes para produzir mais, não de agrotóxicos em si.",
+      "ctx": {
+        "brasil": "No Brasil, quase toda a soja e o milho usam sementes mudadas, com debates sobre patentes.",
+        "estados-unidos": "Nos Estados Unidos, sementes editadas são usadas livremente na maior parte das lavouras.",
+        "portugal": "Em Portugal, o plantio de sementes mudadas é raro e segue regras duras de aviso e teste.",
+        "reino-unido": "No Reino Unido, uma lei nova liberou sementes editadas para resistir melhor a secas.",
+        "europa": "Na Europa, vários países barram plantas transgênicas, mas debatem liberar edições simples de genes.",
+        "america-latina": "Na América Latina, Brasil e Argentina usam sementes editadas. O México restringe no milho.",
+        "global": "O mundo se divide entre liberar sementes editadas para colher mais ou restringi-las por cautela."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_06": {
+      "q": "Trocar gente por robôs e IA rápido demais deve ter freio ou taxa para salvar vagas.",
+      "plain": "O governo desacelera a entrada de máquinas que cortam vagas de trabalho ou cobra taxa para ajudar quem perdeu o posto.",
+      "analogy": "É como cobrar taxa da máquina que substitui dez caixas de mercado para pagar cursos a esses trabalhadores.",
+      "agree": "Você acha que ir mais devagar dá tempo para o trabalhador aprender novas funções.",
+      "disagree": "Você acha que frear máquinas atrasa o país, sobe preços e trava ganhos de salário.",
+      "agreeEx": "Sindicatos que pedem taxa sobre robôs ou regras contra cortes em massa por IA.",
+      "disagreeEx": "Empresas que põem robôs e sistemas novos livremente para produzir mais rápido.",
+      "note": "Não quer acabar com máquinas. Quer evitar que milhões percam renda ao mesmo tempo.",
+      "ctx": {
+        "brasil": "No Brasil, trabalhadores e sindicatos pedem regras e cursos diante do avanço de máquinas e IA.",
+        "estados-unidos": "Nos Estados Unidos, greves em estúdios e portos exigiram limites ao uso de IA e robôs.",
+        "portugal": "Em Portugal, o governo estuda como treinar pessoas que perdem vagas para programas e máquinas.",
+        "reino-unido": "No Reino Unido, estudos alertam para cortes em escritórios pela IA e pedem apoio aos demitidos.",
+        "europa": "Na Europa, a ideia de taxar robôs perdeu força frente ao foco em treinar trabalhadores.",
+        "america-latina": "Na América Latina, o trabalho informal alto torna a troca rápida por máquinas mais sensível.",
+        "global": "Governos estudam se cobram taxas sobre robôs ou se apenas treinam pessoas para novas vagas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_07": {
+      "q": "Curas por DNA, órgãos impressos e estudos contra a velhice merecem apoio forte.",
+      "plain": "Apoiar avanços ousados para curar doenças raras, repor órgãos e dar mais anos de vida saudável.",
+      "analogy": "É como ir além de óculos e remédios comuns para criar tratamentos que consertam o próprio tecido doente.",
+      "agree": "Você acha que a ciência deve combater toda doença e dar mais décadas de vida com saúde.",
+      "disagree": "Você acha que curas caras de ponta podem ficar só para ricos e ampliar desigualdades.",
+      "agreeEx": "Investimentos altos em terapias com genes e impressão de tecidos humanos para transplantes.",
+      "disagreeEx": "Regras que barram pesquisas médicas que tentam ir além da cura de doenças comuns.",
+      "note": "Foca em apoiar avanços médicos de ponta, sem entrar no debate sobre quem paga a conta.",
+      "ctx": {
+        "brasil": "No Brasil, centros públicos estudam curas com células e genes para câncer e doenças raras.",
+        "estados-unidos": "Nos Estados Unidos, bilhões privados pagam estudos contra a velhice e novas curas por DNA.",
+        "portugal": "Em Portugal, institutos de saúde estudam tecidos feitos em estufa e curas para o cérebro.",
+        "reino-unido": "No Reino Unido, órgãos de saúde aprovaram a primeira cura comercial por genes contra anemia grave.",
+        "europa": "Na Europa, curas por genes têm apoio para casos raros, mas passam por longas análises de preço.",
+        "america-latina": "Na América Latina, o preço alto de curas genéticas gera debates nos sistemas públicos de saúde.",
+        "global": "A medicina de ponta avança rápido com genes e órgãos novos, abrindo debates sobre custo e acesso."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_08": {
+      "q": "Redes sociais e IAs precisam de leis duras para proteger jovens, dados pessoais e saúde mental.",
+      "plain": "O governo limita como redes prendem a atenção, usam dados das pessoas e expõem jovens.",
+      "analogy": "É como exigir cinto de segurança, aviso no rótulo e idade mínima antes de liberar algo que vicia.",
+      "agree": "Você acha que regras firmes protegem crianças, evitam vício em telas e barram o abuso de dados.",
+      "disagree": "Você acha que leis rígidas sobre redes e sistemas viram censura e travam novos aplicativos úteis.",
+      "agreeEx": "Leis na Europa que cobram proteção a jovens e freiam vícios em redes.",
+      "disagreeEx": "Plataformas digitais que decidem sozinhas seus ajustes e deixam a escolha para os pais.",
+      "note": "Não é proibir a internet, mas pôr limites no que prende atenção e coleta dados.",
+      "ctx": {
+        "brasil": "No Brasil, leis protegem dados pessoais e projetos debatem deveres das redes com crianças e jovens.",
+        "estados-unidos": "Nos Estados Unidos, estados criam regras de idade e processos cobram redes por saúde mental.",
+        "portugal": "Em Portugal, escolas barram celulares e redes seguem leis europeias para proteger jovens.",
+        "reino-unido": "No Reino Unido, uma lei dura obriga redes sociais a barrar riscos a crianças sob pena de multa.",
+        "europa": "Na Europa, uma lei proíbe anúncios voltados a jovens com base em seus dados pessoais.",
+        "america-latina": "Na América Latina, cresce o debate para proteger jovens em redes e barrar fotos falsas.",
+        "global": "Vários países apertam as regras sobre redes e apps para proteger saúde mental e dados."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_09": {
+      "q": "Crises de energia e clima serão vencidas mais com novas invenções do que freando a produção.",
+      "plain": "Aposta na ciência para criar energia limpa farta e novos bens, mantendo o ritmo de produção.",
+      "analogy": "É como criar aparelhos que gastam quase zero de luz em vez de racionar a energia da casa.",
+      "agree": "Você acha que novas invenções melhoram a vida de todos mantendo fábricas e conforto ativos.",
+      "disagree": "Você acha arriscado apostar em ideias que ainda estão em teste e adiar ações hoje.",
+      "agreeEx": "Grandes verbas para fusão nuclear, baterias avançadas e máquinas que tiram carbono do ar.",
+      "disagreeEx": "Planos que preferem cortar o gasto atual de luz e bens em vez de esperar invenções.",
+      "note": "Mede fé em soluções novas da ciência frente a limites impostos hoje.",
+      "ctx": {
+        "brasil": "No Brasil, aposta-se em biocombustíveis e hidrogênio verde para limpar a indústria produzindo mais.",
+        "estados-unidos": "Nos Estados Unidos, empresas põem muito dinheiro em fusão nuclear e captura de carbono.",
+        "portugal": "Em Portugal, projetos testam hidrogênio verde e baterias para guardar sobras de vento e sol.",
+        "reino-unido": "No Reino Unido, estudos de fusão nuclear e captura de carbono recebem verba como aposta técnica.",
+        "europa": "Na Europa, planos juntam metas de corte de gasto com verbas para baterias e aço limpo.",
+        "america-latina": "Na América Latina, governos debatem se apostam em novas técnicas verdes ou mudam o uso da terra.",
+        "global": "O mundo se divide entre confiar em grandes invenções futuras ou mudar o ritmo de produção já."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_10": {
+      "q": "Testes extremos, como IA sem freio ou vírus mudados, devem parar até provar que são seguros.",
+      "plain": "Antes de mexer com vírus perigosos ou criar IAs mais espertas que humanos, seria obrigatório pausar até haver segurança.",
+      "analogy": "É como proibir testes com explosivos dentro do bairro até construir um abrigo totalmente seguro.",
+      "agree": "Você acha que um único acidente com vírus ou IA fora de controle seria grave demais para arriscar.",
+      "disagree": "Você acha que parar testes em países abertos empurra pesquisas para lugares secretos.",
+      "agreeEx": "Pausas na lei para vírus perigosos e pedidos de pausa em IAs gigantes.",
+      "disagreeEx": "Deixar centros abertos testando sem parar e corrigir riscos ao longo do tempo.",
+      "note": "Fala só de pesquisas de risco extremo, não de ciência do dia a dia.",
+      "ctx": {
+        "brasil": "No Brasil, comitês vigiam locais com vírus, mas quase não há freio a pesquisas de IA.",
+        "estados-unidos": "Nos Estados Unidos, o governo endureceu regras para estudos que deixam vírus mais fortes.",
+        "portugal": "Em Portugal, centros seguem normas europeias duras para qualquer estudo com agentes de risco.",
+        "reino-unido": "No Reino Unido, cúpulas globais buscam vigiar IAs fortes sem parar a pesquisa.",
+        "europa": "Na Europa, cientistas pedem regras globais para conter riscos graves em IA e vírus.",
+        "america-latina": "Na América Latina, centros locais seguem regras de fora ao lidar com vírus perigosos.",
+        "global": "Cientistas debatem onde pôr travas e pausas contra riscos raros e graves em IA e vírus."
+      },
+      "scopeChange": "Trocou 'moratórias' por 'devem parar' para evitar termo técnico.",
+      "lowConfidence": []
+    },
+    "tecnociencia_11": {
+      "q": "Ir ao espaço e fazer ciência pura merecem verba firme, mesmo com problemas urgentes aqui.",
+      "plain": "O governo mantém verba alta para foguetes, telescópios e estudos, mesmo com contas urgentes aqui.",
+      "analogy": "É como pagar estudos de estrelas e mapas mesmo quando a cidade ainda asfalta suas ruas.",
+      "agree": "Você acha que pesquisas espaciais criaram o GPS, a previsão do tempo e avanços na medicina.",
+      "disagree": "Você acha errado gastar bilhões com foguetes se ainda faltam esgoto, escolas e saúde.",
+      "agreeEx": "Agências espaciais como a NASA e a ESA, além de grandes centros de física.",
+      "disagreeEx": "Governos que cortam verbas do espaço para focar só em gastos sociais imediatos.",
+      "note": "Não pede abandono de escolas e saúde, mas defende manter verba firme para o espaço e a ciência.",
+      "ctx": {
+        "brasil": "No Brasil, cientistas reclamam que cortes de verba atingem o programa espacial e bolsas de pesquisa.",
+        "estados-unidos": "Nos Estados Unidos, a NASA recebe bilhões por ano, e empresas também lançam foguetes ao espaço.",
+        "portugal": "Em Portugal, a agência espacial foca em satélites para vigiar o mar, matas e o clima.",
+        "reino-unido": "No Reino Unido, o governo investe em lançamentos espaciais próprios e em grandes centros de física.",
+        "europa": "Na Europa, a Agência Espacial Europeia junta verbas de vários países para foguetes e ciência pura.",
+        "america-latina": "Na América Latina, faltas urgentes na saúde e escola deixam pouca verba para o espaço.",
+        "global": "Países debatem quanto do dinheiro público deve ir para ciência de ponta frente a gastos do dia."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_12": {
+      "q": "Hospitais, bancos e redes de luz devem manter controle manual além dos programas automáticos.",
+      "plain": "Serviços vitais dependem de IA e rede, mas devem manter um jeito manual caso tudo caia.",
+      "analogy": "É como um prédio novo que mantém escadas de cimento e chave comum junto ao elevador.",
+      "agree": "Você acha que ter opção manual evita o caos se faltar luz, cair a rede ou houver ataque.",
+      "disagree": "Você acha que manter dois sistemas ao mesmo tempo custa caro e atrasa serviços digitais rápidos.",
+      "agreeEx": "Regras que obrigam hospitais e usinas a manter planos manuais fora da rede.",
+      "disagreeEx": "Países muito digitais, como a Estônia, que colocam quase tudo em rede.",
+      "note": "Não é contra computadores, mas exige um plano manual caso o sistema digital falhe.",
+      "ctx": {
+        "brasil": "No Brasil, quedas recentes de internet e sistemas de banco mostraram o risco de depender só da rede.",
+        "estados-unidos": "Nos Estados Unidos, ataques a hospitais e dutos levam a manter planos de ação manual.",
+        "portugal": "Em Portugal, hospitais e redes de luz mantêm planos de reserva em papel caso a rede caia.",
+        "reino-unido": "No Reino Unido, após panes em aeroportos e hospitais, pediu-se mais reserva manual.",
+        "europa": "Na Europa, uma lei nova exige que serviços vitais aguentem ataques sem parar tudo.",
+        "america-latina": "Na América Latina, o avanço rápido no digital convive com riscos de queda de rede e ataques.",
+        "global": "Após panes globais em sistemas de computador, serviços vitais debatem quanto manter de modo manual."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_13": {
+      "q": "Juntar fichas de saúde e usar IA para achar doenças devem avançar rápido.",
+      "plain": "Juntar exames e prontuários em grandes sistemas para a IA ajudar médicos a achar doenças bem mais cedo.",
+      "analogy": "É como deixar sistemas lerem milhões de raios-X anônimos para achar sinais cedo.",
+      "agree": "Você acha que cruzar dados de saúde com IA salva vidas ao achar doenças cedo e evitar erros.",
+      "disagree": "Você acha que juntar todos os dados num lugar abre brecha para vazamentos e abusos.",
+      "agreeEx": "Hospitais que usam IA para ler exames e juntar dados clínicos sem nomes.",
+      "disagreeEx": "Leis rígidas de sigilo que bloqueiam o cruzamento automático de dados entre hospitais.",
+      "note": "O debate aqui é acelerar diagnósticos com dados médicos juntos ou frear por risco de privacidade.",
+      "ctx": {
+        "brasil": "No Brasil, a rede pública de saúde busca ligar exames entre postos respeitando a lei de dados.",
+        "estados-unidos": "Nos Estados Unidos, hospitais usam IA em exames, mas dados ficam presos em empresas.",
+        "portugal": "Em Portugal, a rede pública junta receitas e fichas de saúde protegendo o sigilo.",
+        "reino-unido": "No Reino Unido, um plano para juntar dados do sistema de saúde gerou debate sobre privacidade.",
+        "europa": "Na Europa, criou-se um espaço comum de dados para juntar exames e apoiar estudos de saúde.",
+        "america-latina": "Na América Latina, hospitais adotam fichas digitais aos poucos, com medo de vazamentos.",
+        "global": "Sistemas de saúde tentam juntar dados para treinar IAs sem expor a vida dos pacientes."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_14": {
+      "q": "Chips cerebrais fora de uso médico e robôs no lugar de amigos passam do limite ético.",
+      "plain": "Aparelhos devem ajudar por fora. Chips para turbinar sadios e robôs no lugar de amigos passam do limite.",
+      "analogy": "É como usar uma ferramenta no trabalho, mantendo a máquina fora do próprio corpo.",
+      "agree": "Você acha que isso protege nossa mente, nossa liberdade e os laços verdadeiros entre pessoas.",
+      "disagree": "Você acha que barrar implantes fora do uso médico atrasa pesquisas que depois ajudam quem tem paralisia.",
+      "agreeEx": "Regras éticas contra chips só para turbinar sadios e contra robôs que fingem afeto.",
+      "disagreeEx": "Empresas e pesquisas que testam ligar o cérebro a computadores e criam companheiros virtuais.",
+      "note": "Não proíbe próteses para quem perdeu movimentos. Barra turbinar sadios e falsos afetos.",
+      "ctx": {
+        "brasil": "No Brasil, conselhos de ética aprovam implantes apenas para tratar doenças, barrando outros fins.",
+        "estados-unidos": "Nos Estados Unidos, empresas testam chips no cérebro e vendem apps de amigos virtuais por IA.",
+        "portugal": "Em Portugal, comitês de ética debatem os limites da relação entre pessoas sós e chats de IA.",
+        "reino-unido": "No Reino Unido, grupos pedem leis para proteger a mente contra leitura por aparelhos.",
+        "europa": "Na Europa, a lei de IA barra sistemas que enganam emoções ou fingem ser gente.",
+        "america-latina": "Na América Latina, o Chile criou leis para proteger a mente contra abusos de chips neurais.",
+        "global": "Avanços em chips e robôs de companhia abrem debates sobre o limite entre pessoa e máquina."
+      },
+      "scopeChange": "Trocou 'instrumento externo' por 'limites éticos' e linguagem simples sobre chips e vínculos.",
+      "lowConfidence": []
+    },
+    "tecnociencia_15": {
+      "q": "Usar a ciência segura para superar os limites naturais do corpo e da mente é válido.",
+      "plain": "Assim como criamos óculos e vacinas, seria bom usar implantes e genética para deixar corpo e cérebro mais fortes.",
+      "analogy": "É como ver a vacina, o óculos e um futuro implante no cérebro como passos da mesma busca por saúde.",
+      "agree": "Você acha que ampliar capacidades humanas ajuda contra doenças graves, dor crônica e perda de memória.",
+      "disagree": "Você acha que mudar o corpo e a mente humana além do natural traz riscos éticos profundos.",
+      "agreeEx": "Pesquisas de chips que devolvem visão ou movimento e estudos para ampliar a memória.",
+      "disagreeEx": "Leis que limitam a medicina a manter o corpo natural, proibindo melhorias extras.",
+      "note": "Fala de melhorias feitas com segurança médica, não de experimentos sem controle.",
+      "ctx": {
+        "brasil": "No Brasil, estudos com próteses ligadas ao cérebro focam em devolver gestos a quem tem paralisia.",
+        "estados-unidos": "Nos Estados Unidos, grupos do setor tech defendem usar a ciência para ampliar mente e vida.",
+        "portugal": "Em Portugal, a ética médica separa curar lesões da tentativa de turbinar pessoas sadias.",
+        "reino-unido": "No Reino Unido, grupos estudam o risco de chips e remédios darem vantagens extras a poucos.",
+        "europa": "Na Europa, leis costumam liberar ações no corpo para curar, com travas para melhorias extras.",
+        "america-latina": "Na América Latina, centros públicos testam próteses neurais para devolver gestos a pacientes.",
+        "global": "Pensadores debatem se a ciência deve apenas curar o corpo ou também superar limites naturais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_16": {
+      "q": "Químicos novos só devem ser vendidos após a empresa provar segurança por muitos anos.",
+      "plain": "A empresa prova por muitos anos que o produto é seguro antes de vender, em vez de agir só se houver dano.",
+      "analogy": "É como exigir anos de testes de um material antes da venda, em vez de liberar após checagem básica e vigiar depois.",
+      "agree": "Você acha melhor evitar um dano que só apareceria na saúde ou na água depois de muitos anos.",
+      "disagree": "Você acha que exigir tantos testes deixa tudo mais caro e atrasa materiais leves e úteis.",
+      "agreeEx": "Na Europa, a regra REACH exige dados de segurança antes de vender químicos.",
+      "disagreeEx": "Países que liberam o produto logo e só agem se aparecerem problemas comprovados.",
+      "note": "Não é contra a ciência. A dúvida é: provar antes ou corrigir depois?",
+      "ctx": {
+        "brasil": "No Brasil, órgãos exigem registro para novos químicos, mas há pressão por aprovações mais rápidas.",
+        "estados-unidos": "Nos Estados Unidos, muitos químicos foram à venda antes de testes longos de risco.",
+        "portugal": "Em Portugal, vale a regra europeia que proíbe vender químicos novos sem prova prévia.",
+        "reino-unido": "No Reino Unido, o país manteve regra própria parecida com a europeia após sair do bloco.",
+        "europa": "Na Europa, a lei REACH exige que o fabricante prove que o químico é seguro antes de vender.",
+        "america-latina": "Na América Latina, países compram químicos de fora e dependem de testes feitos lá.",
+        "global": "O mundo debate quem tem o dever da prova: a empresa antes ou o público depois do dano."
+      },
+      "scopeChange": "Tirou 'nanomateriais' (a ideia central é a prova de segurança antes da venda).",
+      "lowConfidence": []
+    },
+    "tecnociencia_17": {
+      "q": "Códigos e IAs abertos merecem apoio forte para espalhar ciência sem travas caras.",
+      "plain": "Deixar códigos e estudos livres para qualquer grupo usar acelera avanços e evita controle único.",
+      "analogy": "É como deixar receitas de remédios abertas para qualquer laboratório testar e melhorar, em vez de trancar num cofre.",
+      "agree": "Você acha que código aberto deixa milhares de cientistas conferirem erros e impede poucas empresas de mandar.",
+      "disagree": "Você acha que abrir sistemas fortes deixa gente maldosa tirar travas de risco fácil.",
+      "agreeEx": "Modelos de IA e bancos de dados científicos gratuitos e abertos para qualquer pesquisador.",
+      "disagreeEx": "Regras que pedem trancar IAs muito fortes em redes fechadas e seguras.",
+      "note": "Código aberto significa que o funcionamento pode ser visto e testado por todos, não que não há leis.",
+      "ctx": {
+        "brasil": "No Brasil, faculdades e órgãos públicos usam códigos abertos para evitar pagar licenças caras.",
+        "estados-unidos": "Nos Estados Unidos, empresas disputam se liberar modelos abertos de IA ajuda ou traz riscos.",
+        "portugal": "Em Portugal, faculdades adotam ciência aberta para trocar dados e códigos sem custos extras.",
+        "reino-unido": "No Reino Unido, estudos públicos são incentivados a abrir dados, com cuidado em temas sensíveis.",
+        "europa": "Na Europa, a lei de IA dá regras mais leves a códigos abertos de pesquisa sem alto risco.",
+        "america-latina": "Na América Latina, o código aberto corta custos e ajuda grupos locais a criar seus sistemas.",
+        "global": "Há um debate forte entre abrir modelos de IA para todos ou trancar os mais fortes por risco."
+      },
+      "scopeChange": "Trocou 'monopólios' por 'travas caras' e foco em código aberto acessível.",
+      "lowConfidence": []
+    },
+    "tecnociencia_18": {
+      "q": "Quando uma IA julga vaga, crédito ou saúde, deve ter checagem prévia e revisão humana.",
+      "plain": "Antes de um sistema decidir vaga, crédito ou consulta, alguém checa o risco e pode revisar.",
+      "analogy": "É como exigir teste antes e um médico de plantão para rever quando o sistema indica exame.",
+      "agree": "Você acha que rever antes evita vieses escondidos no código e decisões injustas.",
+      "disagree": "Você acha que testes longos encarecem e atrasam sistemas que cortam filas e demora.",
+      "agreeEx": "Leis na Europa que exigem olhar humano sobre decisões graves de IA.",
+      "disagreeEx": "Bancos e sites de emprego que usam sistemas automáticos logo e corrigem erros depois.",
+      "note": "Não proíbe usar IA para apoiar. Exige que uma pessoa possa revisar casos graves.",
+      "ctx": {
+        "brasil": "No Brasil, a lei de dados já deixa o cidadão pedir revisão de decisões feitas só por computador.",
+        "estados-unidos": "Nos Estados Unidos, cidades como Nova York exigem testes contra viés em IAs de emprego.",
+        "portugal": "Em Portugal, leis da Europa põem IA em saúde e vagas como alto risco, com revisão humana.",
+        "reino-unido": "No Reino Unido, órgãos cobram explicações claras quando um programa nega crédito ou vaga.",
+        "europa": "Na Europa, sistemas em saúde, vaga ou crédito exigem análise prévia e olhar humano.",
+        "america-latina": "Na América Latina, bancos e governos usam sistemas automáticos, com debate sobre direito a recurso.",
+        "global": "Leis no mundo passam a exigir que decisões graves de máquinas tenham revisão de uma pessoa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "tecnociencia_19": {
+      "q": "Devemos investir forte em saúde e energia nova, com regras rápidas só para riscos graves.",
+      "plain": "A ideia é acelerar pesquisas úteis e novas tecnologias, usando regras leves que só barram perigos reais já mostrados.",
+      "analogy": "É como aprovar logo um remédio que salva vidas após testes sérios, mantendo controle de risco.",
+      "agree": "Você acha que dá para colher ganhos rápidos da ciência mantendo proteção contra riscos sérios.",
+      "disagree": "Quem quer correr livre rejeita freios. Quem quer mais cautela pede provas duras antes.",
+      "agreeEx": "Áreas de teste seguras para liberar remédios ou energias novas com checagem rápida.",
+      "disagreeEx": "Liberar novidades sem nenhuma regra prévia ou travar pesquisas com proibições amplas.",
+      "note": "Este é um meio-termo pró-ciência: quer avançar rápido, mas bloqueia danos graves comprovados.",
+      "ctx": {
+        "brasil": "No Brasil, órgãos criam áreas de teste para novas técnicas de saúde e bancos sem travar avanços.",
+        "estados-unidos": "Nos Estados Unidos, aprovações rápidas com base em testes clínicos aceleram novas curas.",
+        "portugal": "Em Portugal, zonas livres de teste permitem testar carros sem motorista e energia limpa.",
+        "reino-unido": "No Reino Unido, áreas de teste flexíveis ajudam empresas a provar ideias antes de virar lei.",
+        "europa": "Na Europa, governos buscam equilibrar regras de segurança com aprovações ágeis para remédios.",
+        "america-latina": "Na América Latina, centros buscam regras claras e rápidas para atrair testes de saúde e luz.",
+        "global": "Vários países criam áreas controladas para acelerar avanços úteis focando só em riscos reais."
+      },
+      "scopeChange": "Trocou 'regulação ágil' por 'regras rápidas'.",
+      "lowConfidence": []
+    },
+    "tecnociencia_20": {
+      "q": "A tecnologia deve avançar aos poucos, vendo efeitos na saúde e emprego antes de espalhar.",
+      "plain": "Em vez de espalhar novidades no país inteiro de uma vez, testa-se primeiro em grupos menores para ver os efeitos.",
+      "analogy": "É como testar um sistema novo em duas escolas antes de mudar todas as escolas da cidade no mesmo dia.",
+      "agree": "Você acha que ir por etapas traz ganhos da ciência e poupa famílias de sustos.",
+      "disagree": "Quem quer acelerar acha lento demais. Quem desconfia prefere barrar mudanças grandes.",
+      "agreeEx": "Projetos-piloto testados aos poucos em hospitais ou cidades antes de virarem regra geral.",
+      "disagreeEx": "Mudar tudo no país em um só dia ou recusar qualquer novidade.",
+      "note": "Este é um meio-termo prudente: aceita o avanço da tecnologia, mas prefere ir por etapas.",
+      "ctx": {
+        "brasil": "No Brasil, escolas e postos de saúde testam sistemas digitais em pilotos antes de ampliar.",
+        "estados-unidos": "Nos Estados Unidos, cidades testam carros sem motorista em poucos bairros antes de liberar.",
+        "portugal": "Em Portugal, serviços digitais entram por fases, mantendo balcões de apoio durante a troca.",
+        "reino-unido": "No Reino Unido, planos de saúde digital são testados em áreas menores antes do país todo.",
+        "europa": "Na Europa, planos digitais exigem checar efeitos em dados e empregos a cada etapa.",
+        "america-latina": "Na América Latina, testes por etapas ajudam a adaptar sistemas novos a cada região.",
+        "global": "Muitos países preferem testar novidades por etapas para evitar choques sociais difíceis."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

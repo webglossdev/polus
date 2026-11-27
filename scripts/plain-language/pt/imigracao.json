@@ -1,0 +1,425 @@
+{
+  "axisId": "imigracao",
+  "items": {
+    "imigracao_01": {
+      "q": "Para virar morador fixo, o imigrante deve provar que entende a língua e as leis locais.",
+      "plain": "Quem pede para morar de vez no país faria uma prova simples. Ela testaria o básico da língua e das leis.",
+      "analogy": "É como entrar em um clube de futebol e ter de aprender os sinais do técnico e as regras do jogo antes de estrear.",
+      "agree": "Você acha que falar a língua local ajuda a achar emprego, evita ruídos e une todo mundo no bairro.",
+      "disagree": "Você acha que provas formais barram idosos, refugiados e gente simples que já trabalha duro no dia a dia.",
+      "agreeEx": "Alemanha e Reino Unido pedem prova de língua e leis para dar cidadania.",
+      "disagreeEx": "Vários países dão visto fixo a trabalhadores sem cobrar prova formal de idioma.",
+      "note": "A pergunta não proíbe aulas grátis de língua. Só pergunta se a prova final deve ser obrigatória.",
+      "ctx": {
+        "brasil": "No Brasil, quem pede cidadania mostra que sabe falar português. Para o visto comum de moradia, a prova fica de fora.",
+        "estados-unidos": "Nos EUA, quem quer virar cidadão faz entrevista em inglês e responde perguntas sobre a história e as leis do país.",
+        "portugal": "Em Portugal, o governo dá aulas grátis de português e pede nível básico da língua para quem quer a cidadania.",
+        "reino-unido": "No Reino Unido, há o teste Vida no Reino Unido sobre história, leis e costumes para quem busca moradia fixa.",
+        "europa": "Na França e na Dinamarca, testes de língua e de valores civis pesam bastante para aceitar novos moradores fixos.",
+        "america-latina": "Na maioria dos países da região, basta um tempo de moradia legal e ficha limpa, sem prova rígida de idioma.",
+        "global": "Países ricos costumam exigir prova de língua e leis locais; outros priorizam o tempo de trabalho e moradia."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_02": {
+      "q": "Várias culturas juntas fazem o país melhor do que cobrar que todos adotem o mesmo jeito de viver.",
+      "plain": "Manter vários costumes e línguas seria melhor para o país do que esperar que todos sigam a cultura da maioria.",
+      "analogy": "É como um almoço de turma onde cada um traz um prato diferente, em vez de todos comerem exatamente a mesma marmita.",
+      "agree": "Você acha que a mistura de culturas traz ideias novas, comidas variadas, criatividade e abertura para o mundo.",
+      "disagree": "Você acha que, sem valores comuns claros, os bairros se isolam e os vizinhos confiam menos uns nos outros.",
+      "agreeEx": "Canadá e Austrália têm leis oficiais que apoiam a troca entre várias culturas.",
+      "disagreeEx": "França e Dinamarca cobram adesão firme a hábitos comuns na vida pública.",
+      "note": "Defender várias culturas respeita as leis básicas do país e os direitos iguais para todo mundo.",
+      "ctx": {
+        "brasil": "O Brasil valoriza a mistura de culturas na música e na comida, mas ainda debate como integrar imigrantes recentes nas cidades.",
+        "estados-unidos": "Nos EUA, há disputa entre misturar tudo num padrão comum e manter cada grupo com suas próprias raízes.",
+        "portugal": "Em Portugal, cresce a presença de imigrantes brasileiros, asiáticos e africanos, gerando debates sobre convívio nos bairros.",
+        "reino-unido": "O Reino Unido protege por lei festas e hábitos de minorias, mas também discute como evitar bairros muito separados.",
+        "europa": "Na Europa, a Suécia apoiou por anos a troca entre culturas. Já a França foca mais em regras civis iguais.",
+        "america-latina": "Países da América do Sul têm povos nativos e vindos de fora. Hoje eles debatem como acolher novos grupos.",
+        "global": "No mundo todo, governos escolhem entre incentivar um padrão único ou proteger culturas diversas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_03": {
+      "q": "O governo deve limitar a entrada anual de imigrantes de acordo com empregos e serviços disponíveis.",
+      "plain": "Haveria um teto máximo de novos imigrantes por ano. O número dependeria das vagas em escolas, hospitais e trabalho.",
+      "analogy": "É como controlar quantas pessoas entram em um estádio ou escola para garantir segurança e lugar para todo mundo.",
+      "agree": "Você acha que limites planejados evitam falta de vagas em escolas e hospitais e ajudam a receber bem.",
+      "disagree": "Você acha que tetos rígidos fecham portas a famílias que trabalham duro e fogem do perigo.",
+      "agreeEx": "Austrália, Suíça e Canadá fixam um limite anual de vistos conforme a demanda.",
+      "disagreeEx": "Na área de livre circulação da Europa, vizinhos entram sem teto anual.",
+      "note": "Definir um limite por ano é diferente de proibir toda imigração.",
+      "ctx": {
+        "brasil": "O Brasil não usa teto rígido por ano, mas cidades de fronteira como Pacaraima pedem apoio quando chega muita gente junta.",
+        "estados-unidos": "Nos EUA, o Congresso fixa cotas anuais para certos vistos de trabalho e família, mas há grande disputa sobre o total.",
+        "portugal": "Em Portugal, a chegada rápida de moradores levantou debates sobre aluguéis caros e filas em postos de saúde.",
+        "reino-unido": "Depois do Brexit, o Reino Unido criou um sistema de pontos e tenta reduzir o saldo anual de novos moradores.",
+        "europa": "Na União Europeia, países discutem se aceitam cotas divididas entre si ou se cada país decide quantos recebe.",
+        "america-latina": "Colômbia e Peru receberam milhões de vizinhos em poucos anos e buscaram ajuda para não lotar escolas e clínicas.",
+        "global": "Economias ricas ajustam tetos de entrada todo ano conforme falta mão de obra ou aperta o custo de moradia."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_04": {
+      "q": "Trabalhadores de outros países devem ter caminhos legais fáceis e rápidos para conseguir visto.",
+      "plain": "Tirar visto de trabalho e moradia seria simples e rápido para quem quer vir trabalhar dentro da lei.",
+      "analogy": "É como abrir mais caixas e portões num show para todos entrarem na fila certa e em paz.",
+      "agree": "Você acha que vistos fáceis cortam entradas ilegais, cobrem falta de gente no trabalho e geram impostos.",
+      "disagree": "Você acha que facilitar demais a entrada pode baixar os salários de quem já trabalha no país.",
+      "agreeEx": "Alemanha e Canadá criaram vistos rápidos para atrair trabalhadores que faltavam lá.",
+      "disagreeEx": "Japão e Coreia do Sul mantêm regras bem duras para vistos comuns de trabalho.",
+      "note": "Facilitar o visto legal não impede checar documentos e ficha policial na entrada.",
+      "ctx": {
+        "brasil": "No Brasil, vistos de trabalho costumam exigir oferta prévia de empresa, mas acordos regionais deixam a troca mais simples.",
+        "estados-unidos": "Nos EUA, faltam vistos legais para trabalho comum no campo e em serviços, levando muita gente a entrar sem papel.",
+        "portugal": "Portugal criou o visto para procura de trabalho e regras da comunidade lusófona, mas mudou regras após filas nos guichês.",
+        "reino-unido": "No Reino Unido, empresas de saúde e obras reclamam que os vistos ficaram caros e cheios de etapas depois do Brexit.",
+        "europa": "Com população envelhecendo, países da União Europeia testam cartões azuis e vistos mais ágeis para atrair mão de obra.",
+        "america-latina": "Acordos no Mercosul deixam moradores da região tirarem visto de dois anos com menos papelada.",
+        "global": "Estudos mostram que caminhos legais claros diminuem redes ilegais de transporte de pessoas nas fronteiras."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_05": {
+      "q": "Quem entra no país de forma ilegal deve voltar para casa após uma análise rápida.",
+      "plain": "Quem atravessa a fronteira ou fica morando fora da lei seria devolvido ao país de origem após checagem rápida.",
+      "analogy": "É como pedir para sair quem entrou na sessão do cinema sem ingresso, para respeitar quem ficou na fila e pagou.",
+      "agree": "Você acha que cumprir a lei vale para todos, respeita a fila do visto e protege as fronteiras.",
+      "disagree": "Você acha que mandar embora rápido separa famílias daqui. Também devolve gente para locais com perigo.",
+      "agreeEx": "Japão e União Europeia aplicam ordens rápidas de retorno para quem entra fora da lei.",
+      "disagreeEx": "Algumas cidades dos EUA evitam usar a polícia local para entregar moradores sem documentos.",
+      "note": "Mesmo com regras duras, acordos mundiais mandam checar antes se a pessoa corre risco de morte ao voltar.",
+      "ctx": {
+        "brasil": "A lei brasileira evita expulsões em massa na fronteira e analisa pedidos de refúgio antes de devolver alguém.",
+        "estados-unidos": "Nos EUA, a expulsão de moradores sem documentos divide governos, tribunais e cidades que acolhem ou fiscalizam.",
+        "portugal": "Em Portugal, ordens de saída existem na lei, mas faltam agentes e voos para cumprir muitas delas na prática.",
+        "reino-unido": "O Reino Unido tenta acelerar o retorno de quem chega de barco pequeno pelo Canal da Mancha.",
+        "europa": "A União Europeia aprovou novas regras para checar rápido pedidos na fronteira e devolver quem tiver o pedido negado.",
+        "america-latina": "México e Chile reforçaram expulsões em pontos de fronteira diante do aumento forte de travessias irregulares.",
+        "global": "Governos equilibram o dever de cumprir leis de entrada com garantias humanas contra riscos no país de origem."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_06": {
+      "q": "O país deve receber quem foge de guerras ou perseguição mesmo depois de bater o limite anual de vagas.",
+      "plain": "O dever humano de abrigar refugiados em risco falaria mais alto do que fechar a entrada quando acaba a cota do ano.",
+      "analogy": "É como abrir sua casa para um vizinho cuja casa pegou fogo, mesmo que a sala fique mais apertada por um tempo.",
+      "agree": "Você acha que salvar vidas em perigo é um dever básico que vem antes de qualquer cálculo.",
+      "disagree": "Você acha que receber muita gente de uma vez pesa no caixa público e lota cidades da fronteira.",
+      "agreeEx": "Alemanha e Colômbia receberam mais de um milhão de refugiados e deslocados nos últimos anos.",
+      "disagreeEx": "Alguns países fixam teto baixo de asilo por ano e analisam pedidos fora dali.",
+      "note": "Refugiado é quem foge de perigo grave. É diferente de quem muda de país só buscando salário maior.",
+      "ctx": {
+        "brasil": "O Brasil reconhece fuga de crise grave como motivo de refúgio e acolheu milhares de venezuelanos e haitianos.",
+        "estados-unidos": "Nos EUA, o direito de pedir asilo na fronteira sul sofre restrições quando o número diário passa de certos limites.",
+        "portugal": "Portugal deu abrigo rápido a quem fugiu da guerra na Ucrânia. Deu casa e vaga nas escolas.",
+        "reino-unido": "O Reino Unido criou rotas especiais para Ucrânia e Hong Kong, mas endureceu muito para quem chega de barco.",
+        "europa": "A Europa abriu portas rápidas para fugidos da Ucrânia, mas trava debates duros sobre outros refugiados.",
+        "america-latina": "A Declaração de Cartagena amplia o refúgio na região para incluir violência grave e grandes crises.",
+        "global": "Mais de 100 milhões de pessoas foram deslocadas no mundo, pressionando países vizinhos de menor renda."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_07": {
+      "q": "Imigrantes devem seguir as leis e costumes públicos do país, em vez de pedir exceções.",
+      "plain": "Quem vem de fora precisaria aceitar as normas civis e regras comuns de convívio, sem pedir tratamento especial.",
+      "analogy": "É como morar na casa de outra família e seguir os horários e combinados de lá, sem pedir regras só para você.",
+      "agree": "Você acha que uma lei igual para todos protege direitos de mulheres e minorias e evita regras paralelas.",
+      "disagree": "Você acha que proibir roupas, festas ou hábitos de paz fere a liberdade de quem respeita os outros.",
+      "agreeEx": "Países europeus fazem novos moradores assinarem cartas de respeito às leis e igualdade.",
+      "disagreeEx": "No Canadá, o trabalho deixa adaptar uniformes para respeitar a fé de cada um.",
+      "note": "Fala de regras públicas e leis iguais para todos, não de proibir comidas ou crenças dentro de casa.",
+      "ctx": {
+        "brasil": "No Brasil, a lei garante liberdade de fé e cultura, desde que nada fira os direitos da Constituição.",
+        "estados-unidos": "Nos EUA, empresas e escolas costumam adaptar feriados e uniformes, desde que tudo siga funcionando bem.",
+        "portugal": "Em Portugal, a lei pune preconceito religioso, mas exige cumprimento total das leis civis e direitos das mulheres.",
+        "reino-unido": "O Reino Unido aceita turbantes e véus no trabalho, mas combate casamentos forçados e tribunais paralelos.",
+        "europa": "A França proíbe símbolos religiosos chamativos em escolas públicas para manter o espaço comum neutro.",
+        "america-latina": "Na região, leis civis valem igual em público, enquanto festas e hábitos locais seguem vivos nos bairros.",
+        "global": "O debate mede o limite entre liberdade de cada grupo e regras civis iguais para todo morador."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_08": {
+      "q": "Escolas públicas devem dar apoio na língua de origem para filhos de imigrantes nos primeiros anos.",
+      "plain": "Crianças que acabaram de chegar teriam aulas na língua materna por um tempo. Assim não encaram só a língua nova logo.",
+      "analogy": "É como colocar placas em dois idiomas para um aluno novo de intercâmbio até ele pegar o ritmo da turma.",
+      "agree": "Você acha que o apoio inicial evita que a criança reprove ou largue a escola enquanto aprende a língua.",
+      "disagree": "Você acha que mergulhar direto na língua do país acelera o aprendizado e evita separar alunos por origem.",
+      "agreeEx": "Escolas do Canadá e dos EUA dão aulas em duas línguas nos primeiros anos.",
+      "disagreeEx": "Escolas em vários países põem alunos direto em salas comuns com reforço local.",
+      "note": "A ideia é um apoio no começo, não impedir a criança de aprender a língua do país.",
+      "ctx": {
+        "brasil": "Escolas de São Paulo e de Roraima criaram materiais em espanhol e crioulo para acolher alunos migrantes.",
+        "estados-unidos": "Nos EUA, alguns estados mantêm ensino bilíngue público, enquanto outros cobram imersão rápida em inglês.",
+        "portugal": "Em Portugal, escolas públicas dão aulas extras de português para alunos vindos de outros países.",
+        "reino-unido": "No Reino Unido, escolas recebem verba extra para apoiar alunos que ainda estão aprendendo inglês.",
+        "europa": "Na Suécia, filhos de imigrantes têm direito a aulas na língua da família junto ao ensino do sueco.",
+        "america-latina": "Países andinos e do Cone Sul testam apoio em espanhol, português e línguas nativas nas fronteiras.",
+        "global": "Pesquisas comparam se o ensino em duas línguas reduz a saída da escola sem atrasar o idioma local."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_09": {
+      "q": "Quem chega de fora deve trabalhar por alguns anos antes de ganhar ajuda do governo.",
+      "plain": "Quem acabou de chegar trabalharia e pagaria impostos por um prazo. Só depois poderia pedir auxílios em dinheiro.",
+      "analogy": "É como um plano de saúde ou vaquinha do bairro onde o novato cumpre uma carência antes de usar o fundo comum.",
+      "agree": "Você acha que esperar um prazo protege o caixa público e dá mais apoio popular à chegada de gente.",
+      "disagree": "Você acha que cortar essa ajuda joga famílias novas na pobreza e em bicos precários.",
+      "agreeEx": "Dinamarca, Austrália e Reino Unido exigem anos de moradia antes de liberar certos auxílios.",
+      "disagreeEx": "Vários países dão os mesmos auxílios a moradores legais desde os primeiros meses.",
+      "note": "Mesmo com espera por bolsas em dinheiro, o socorro médico urgente continua aberto para todos.",
+      "ctx": {
+        "brasil": "No Brasil, imigrantes com documentos têm direito ao sistema público de saúde e a programas sociais sem carência longa.",
+        "estados-unidos": "Nos EUA, a maioria dos imigrantes legais precisa esperar cinco anos para pedir benefícios federais em dinheiro.",
+        "portugal": "Em Portugal, quem tem papel em dia usa saúde e apoio social, mas certas bolsas pedem descontos prévios.",
+        "reino-unido": "Muitos vistos britânicos trazem a regra de não acesso a fundos públicos nos primeiros cinco anos de moradia.",
+        "europa": "Na Dinamarca e na Áustria, governos criaram prazos de espera maiores para reduzir o peso de auxílios a recém-chegados.",
+        "america-latina": "Na região, sistemas de saúde atendem todos na prática, mas auxílios em dinheiro pedem cadastro fixo.",
+        "global": "Governos se dividem entre evitar gastos extras na chegada e proteger famílias novas da miséria."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_10": {
+      "q": "Toda criança nascida no país deve ganhar cidadania na hora, sem depender do visto dos pais.",
+      "plain": "Nascer dentro do país já daria cidadania ao bebê. Isso valeria mesmo para filhos de pais estrangeiros ou sem visto.",
+      "analogy": "É como ser considerado morador nato da cidade só por ter nascido lá, independente de onde vieram os pais.",
+      "agree": "Você acha que toda criança deve ter os mesmos direitos desde cedo e ter um país seu.",
+      "disagree": "Você acha que dar cidadania automática incentiva viagens irregulares só para ter filhos dentro da fronteira.",
+      "agreeEx": "Brasil, Estados Unidos e Canadá dão cidadania automática a quem nasce lá.",
+      "disagreeEx": "Na Alemanha, Japão e Suíça, a cidadania segue os pais ou pede anos de moradia.",
+      "note": "Isso compara dar cidadania pelo lugar do parto com dar cidadania só pelo sangue ou tempo dos pais.",
+      "ctx": {
+        "brasil": "No Brasil, a Constituição dá cidadania na hora a quase todo bebê nascido aqui, salvo filhos de diplomatas.",
+        "estados-unidos": "Nos EUA, a cidadania por parto no país está na lei máxima, mas políticos debatem limitar o direito.",
+        "portugal": "Em Portugal, nascer lá só dá cidadania na hora se um dos pais morar legalmente lá há um ano.",
+        "reino-unido": "O Reino Unido acabou com a regra automática em 1983. Hoje o bebê precisa que um dos pais tenha moradia fixa.",
+        "europa": "Na maior parte da Europa, o bebê herda a cidadania dos pais, com atalhos se crescer e estudar lá.",
+        "america-latina": "Quase todos os países da América Latina dão cidadania na hora a quem nasce no território.",
+        "global": "Enquanto as Américas dão cidadania por solo, Europa, Ásia e África priorizam o vínculo dos pais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_11": {
+      "q": "Um país pode frear a entrada rápida de imigrantes para proteger sua cultura e seus costumes.",
+      "plain": "O governo nacional colocaria um freio no ritmo de chegada de imigrantes para tentar preservar os costumes tradicionais do país.",
+      "analogy": "É como uma cidade antiga cuidar para manter a cara dos seus bairros enquanto recebe novos moradores aos poucos.",
+      "agree": "Você acha que mudanças muito rápidas assustam moradores. Fica mais difícil receber bem quem chega.",
+      "disagree": "Você acha que culturas sempre mudam com o tempo e usar isso para barrar pessoas vira preconceito.",
+      "agreeEx": "Japão e Islândia controlam bem quem entra para guardar sua língua e seus costumes.",
+      "disagreeEx": "Cidades como Toronto e Nova York veem a troca de povos como parte da sua identidade.",
+      "note": "Não significa proibir toda entrada, e sim limitar o ritmo para a sociedade absorver aos poucos.",
+      "ctx": {
+        "brasil": "O Brasil se vê como país de misturas, mas cidades pequenas às vezes reagem com medo a chegadas súbitas.",
+        "estados-unidos": "Nos EUA, mudanças rápidas em cidades do interior geram debates fortes sobre identidade local.",
+        "portugal": "Em Portugal, a queda de nascimentos disputa espaço com o medo de perder costumes locais.",
+        "reino-unido": "No Reino Unido, a defesa da cultura local e dos serviços pesou muito no voto pela saída da UE.",
+        "europa": "Países do leste e norte europeu citam a cultura local para aceitar menos imigrantes de fora do bloco.",
+        "america-latina": "Na América Latina, o atrito cultural costuma ser menor porque grande parte dos migrantes fala línguas parecidas.",
+        "global": "Países com poucos nascimentos escolhem entre perder população ou lidar com mudanças culturais rápidas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_12": {
+      "q": "Acordos entre países vizinhos devem deixar seu povo morar, estudar e trabalhar livre na região.",
+      "plain": "Grupos de países próximos poderiam abrir suas divisas entre si. Cidadãos circulariam e trabalhariam sem visto comum.",
+      "analogy": "É como cidades vizinhas tirarem cancelas da estrada para todo mundo estudar e trabalhar em qualquer uma delas.",
+      "agree": "Você acha que ir e vir livre ajuda lojas, escolas e viagens. Também cobre vagas de trabalho.",
+      "disagree": "Você acha que abrir divisas atrapalha a polícia. Também faz médicos e engenheiros saírem de países pobres.",
+      "agreeEx": "A União Europeia e o Mercosul facilitam moradia e trabalho entre países vizinhos.",
+      "disagreeEx": "Fronteiras entre Estados Unidos e México pedem visto e checagem para morar e trabalhar.",
+      "note": "Mesmo com passagem livre, os países trocam dados de polícia para barrar crimes.",
+      "ctx": {
+        "brasil": "Pelo acordo do Mercosul, cidadãos de países vizinhos conseguem morar e trabalhar no Brasil com processo bem simples.",
+        "estados-unidos": "Nos EUA, o pacto com Canadá e México facilita vistos só para certas áreas, sem passagem livre geral.",
+        "portugal": "Em Portugal, cidadãos da União Europeia entram, moram e trabalham livremente sem precisar de visto prévio.",
+        "reino-unido": "Ao sair da União Europeia, o Reino Unido encerrou a passagem livre com vizinhos, mantendo só com a Irlanda.",
+        "europa": "Na Europa, mais de vinte países tiraram checagens fixas nas fronteiras para facilitar trabalho e viagens.",
+        "america-latina": "Mercosul e países andinos têm regras que facilitam morar e trabalhar nos países vizinhos.",
+        "global": "Blocos na Europa, América do Sul e África testam fronteiras abertas para impulsionar o comércio."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_13": {
+      "q": "Virar cidadão do país deve exigir muitos anos de moradia fixa e ficha limpa, sem atalhos rápidos.",
+      "plain": "Ganhar o passaporte e o direito pleno de cidadão levaria bastante tempo. Seria um prêmio após anos morando lá.",
+      "analogy": "É como exigir anos de casa e confiança antes de tornar alguém sócio definitivo de uma empresa.",
+      "agree": "Você acha que a cidadania mostra um compromisso sério e duradouro com o futuro comum do país.",
+      "disagree": "Você acha injusto quem paga impostos por dez anos ficar tanto tempo longe do direito de votar.",
+      "agreeEx": "Suíça, Áustria e Dinamarca pedem oito a doze anos de moradia para dar cidadania.",
+      "disagreeEx": "Canadá e Estados Unidos deixam pedir cidadania após três a cinco anos legais.",
+      "note": "A questão trata do tempo para virar cidadão pleno, não para conseguir visto comum de trabalho.",
+      "ctx": {
+        "brasil": "No Brasil, o prazo normal para pedir cidadania é de quatro anos, caindo para um ano em casos de família.",
+        "estados-unidos": "Nos EUA, quem tem visto fixo pode pedir cidadania após cinco anos, ou três se casado com cidadão.",
+        "portugal": "Em Portugal, o pedido de cidadania pode ser feito após cinco anos legais, um dos menores prazos da Europa.",
+        "reino-unido": "No Reino Unido, a cidadania exige cinco anos de residência e um ano com status fixo, além de teste e ficha limpa.",
+        "europa": "Os prazos variam na Europa: cinco anos na França contra dez anos na Suíça, Áustria e Itália.",
+        "america-latina": "Quase toda a região pede de dois a cinco anos de moradia legal para virar cidadão.",
+        "global": "Prazos de três a doze anos mostram a diferença entre países que integram rápido e os mais seletivos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_14": {
+      "q": "O governo deve criar programas para apoiar e dar espaço às tradições culturais de imigrantes e minorias.",
+      "plain": "Ações públicas financiariam festas, línguas e centros culturais de grupos de fora, dando espaço oficial a essas tradições.",
+      "analogy": "É como a escola fazer feiras para mostrar músicas e comidas das famílias que vieram de fora.",
+      "agree": "Você acha que apoiar tradições de cada grupo reduz a exclusão, acolhe crianças e enriquece a vida nas cidades.",
+      "disagree": "Você acha que focar demais em grupos por origem divide a sociedade e gera ciúmes entre moradores locais.",
+      "agreeEx": "Canadá e Suécia têm leis duras contra preconceito e conselhos de apoio cultural.",
+      "disagreeEx": "Alguns países preferem leis gerais iguais para todos, sem programas por origem.",
+      "note": "Fala de dar espaço e apoio oficial às culturas de fora. Não cria regras separadas acima da lei comum.",
+      "ctx": {
+        "brasil": "No Brasil, a lei proíbe discriminação por origem, mas imigrantes negros e indígenas sofrem mais barreiras.",
+        "estados-unidos": "Nos EUA, leis federais proíbem empresas de discriminar por país de origem ou sotaque na hora de contratar.",
+        "portugal": "Portugal faz campanhas contra o racismo. O governo também aperta o cerco contra abusos no trabalho.",
+        "reino-unido": "A lei britânica protege quem vem de fora contra racismo e preconceito de fé no emprego.",
+        "europa": "Na União Europeia, regras obrigam os países a punir preconceito por origem em vagas e aluguéis.",
+        "america-latina": "Vários países criaram planos contra xenofobia para proteger migrantes regionais em escolas e trabalhos.",
+        "global": "Estudos no mundo mostram uma coisa clara. Leis contra o preconceito ajudam quem vem de fora a achar bom emprego."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_15": {
+      "q": "Antes de contratar de fora, a empresa deve provar que faltam trabalhadores no país para aquela vaga.",
+      "plain": "As vagas teriam de ir primeiro para quem já mora no país. Só depois a empresa traria gente de fora.",
+      "analogy": "É como uma loja abrir a vaga primeiro para quem já trabalha lá dentro antes de anunciar na porta da rua.",
+      "agree": "Você acha que priorizar moradores protege salários locais e incentiva empresas a treinar quem já vive ali.",
+      "disagree": "Você acha que essa regra cria papelada lenta e atrasa empresas que precisam logo de gente capaz.",
+      "agreeEx": "Países da União Europeia e os EUA checam o mercado local antes de dar certos vistos.",
+      "disagreeEx": "Cidades de tecnologia contratam gente de fora direto quando faltam nomes na área.",
+      "note": "Muitos países dispensam essa prova apenas em áreas com grande falta de gente, como saúde ou engenharia.",
+      "ctx": {
+        "brasil": "No Brasil, empresas com gente de fora precisam manter maioria de trabalhadores locais na folha de pagamento.",
+        "estados-unidos": "Nos EUA, para dar visto fixo de trabalho, a firma precisa anunciar a vaga antes e provar falta local.",
+        "portugal": "Portugal acabou com a checagem prévia de falta local em várias áreas para preencher vagas abertas.",
+        "reino-unido": "No Reino Unido, firmas pagam taxas extras ao contratar de fora, mas têm lista de áreas em falta.",
+        "europa": "Muitos países europeus pedem que a firma anuncie a vaga no sistema público antes de pedir visto externo.",
+        "america-latina": "Países como Chile e México limitam o percentual de funcionários estrangeiros em cada firma privada.",
+        "global": "Governos usam listas de áreas em falta para equilibrar a proteção local e a pressa das empresas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_16": {
+      "q": "Estrangeiros que moram legalmente na cidade há anos devem poder votar para prefeito e vereador.",
+      "plain": "Quem veio de fora, está com documentos em dia e mora na cidade há anos poderia votar nas eleições municipais.",
+      "analogy": "É como deixar quem paga a taxa do prédio e mora ali há anos votar na reforma da portaria e da garagem.",
+      "agree": "Você acha que quem paga impostos na cidade e usa ônibus e escolas locais merece opinar sobre o bairro.",
+      "disagree": "Você acha que votar deve ficar restrito a quem já tem a cidadania do país.",
+      "agreeEx": "Nova Zelândia, Irlanda e Suécia deixam moradores de fora votar na cidade.",
+      "disagreeEx": "Na França e na Alemanha, só cidadãos votam, mesmo para prefeito e vereador.",
+      "note": "Fala só de eleições da cidade. Votar para presidente e congresso continuaria só para cidadãos.",
+      "ctx": {
+        "brasil": "No Brasil, só cidadãos votam em eleições locais. Apenas portugueses com acordo especial têm esse direito.",
+        "estados-unidos": "Nos EUA, estrangeiros não votam para prefeito ou congresso. Poucas cidades deixam votar em conselhos de escola.",
+        "portugal": "Em Portugal, estrangeiros de países com acordo de troca, como brasileiros, podem votar nas eleições locais.",
+        "reino-unido": "Na Escócia e no País de Gales, todo morador legal vota para parlamentos locais. Na Inglaterra vale só para certos países.",
+        "europa": "Na União Europeia, cidadãos do bloco votam na cidade onde moram, mas poucos países ampliam além disso.",
+        "america-latina": "Uruguai, Chile e Equador deixam estrangeiros votar após alguns anos de moradia legal.",
+        "global": "Mais de quarenta países permitem algum voto local a moradores estrangeiros após anos na cidade."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_17": {
+      "q": "As fronteiras devem ter barreiras e vigilância mais rígidas para barrar qualquer entrada fora da lei.",
+      "plain": "O país gastaria pesado com cercas, câmeras, sensores e patrulhas. O objetivo seria fechar passagens escondidas nas divisas.",
+      "analogy": "É como cercar todo um sítio com câmeras e portões vigiados para saber exatamente quem entra e quem sai.",
+      "agree": "Você acha que fronteiras vigiadas barram contrabando e tráfico de pessoas e permitem planejar quem entra.",
+      "disagree": "Você acha que fechar tudo custa bilhões, empurra pessoas para rotas mortais e não muda o motivo da fuga.",
+      "agreeEx": "Estados Unidos e União Europeia gastam bilhões em muros, drones, sensores e guardas.",
+      "disagreeEx": "Alguns grupos propõem trocar muros por postos civis de registro e rotas legais.",
+      "note": "Trata do reforço contra entradas escondidas, sem fechar portos e aeroportos para vistos legais.",
+      "ctx": {
+        "brasil": "O Brasil usa radares e tropas contra crimes na divisa, mas a selva amazônica impede cercar tudo.",
+        "estados-unidos": "Nos EUA, muros, sensores e milhares de agentes vigiam a divisa sul em meio a forte disputa política.",
+        "portugal": "Como porta marítima da Europa, Portugal foca na vigilância de aeroportos e portos dentro das regras do bloco.",
+        "reino-unido": "O Reino Unido reforçou patrulhas no mar e acordos com a França para barrar botes no canal.",
+        "europa": "Vários países europeus ergueram cercas nas divisas de fora e ampliaram barcos e drones de patrulha.",
+        "america-latina": "Chile e México passaram a usar forças e barreiras em rotas de deserto e selva para conter travessias.",
+        "global": "Cercas e câmeras nas divisas cresceram no mundo todo, embora as pessoas continuem buscando novas rotas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_18": {
+      "q": "Quem vive no país dentro da lei deve poder trazer marido ou esposa, filhos e pais sem demora.",
+      "plain": "Moradores estrangeiros com documentos em ordem teriam direito fácil de trazer a família próxima para viver junto.",
+      "analogy": "É como uma firma que muda um funcionário de cidade e ajuda a trazer esposa e filhos para ele viver bem.",
+      "agree": "Você acha que famílias unidas se adaptam mais rápido, cuidam melhor dos filhos e dão paz ao bairro.",
+      "disagree": "Você acha que trazer parentes sem exigir renda mínima multiplica entradas e pesa na saúde e previdência.",
+      "agreeEx": "Canadá e Espanha tratam a união da família como caminho central e rápido de visto.",
+      "disagreeEx": "Dinamarca e Reino Unido cobram salário alto para quem quer trazer marido, esposa ou pais.",
+      "note": "Fala só de familiares próximos de quem já está na lei, não de parentes distantes.",
+      "ctx": {
+        "brasil": "No Brasil, quem tem visto de moradia consegue visto rápido para trazer marido ou esposa, filhos e pais.",
+        "estados-unidos": "Nos EUA, muitos vistos permanentes vão para famílias, mas a fila para certos parentes leva anos.",
+        "portugal": "Em Portugal, a reunião da família é direito na lei, mas atrasos no guichê criaram filas longas.",
+        "reino-unido": "O Reino Unido subiu bastante o salário exigido para trazer marido ou esposa e cortou vistos de pais.",
+        "europa": "Na União Europeia, há direito de trazer parceiro e filhos menores, mas países como a Dinamarca cobram renda alta.",
+        "america-latina": "Leis da América do Sul veem a união da família como direito básico. Isso facilita o visto.",
+        "global": "Países equilibram o direito à família com exigências de renda para evitar dependência de auxílios."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_19": {
+      "q": "O país deve dar prioridade de visto a profissionais qualificados em vez de abrir vagas sem seleção.",
+      "plain": "As regras de entrada escolheriam mais gente com estudo técnico ou superior em áreas que faltam no país.",
+      "analogy": "É como um time montar o elenco escolhendo exatamente os jogadores das posições em que precisa mais.",
+      "agree": "Você acha que gente bem formada paga mais imposto e traz novas ideias. Também ajuda saúde e obras.",
+      "disagree": "Você acha que focar só em diplomas esquece que o país precisa muito de gente no campo e em serviços.",
+      "agreeEx": "Austrália e Nova Zelândia dão pontos por diploma, profissão e idade no visto.",
+      "disagreeEx": "Regras mais abertas aceitam também gente sem faculdade, parentes e refugiados.",
+      "note": "Dá preferência a quem tem estudo para trabalhar. Não barra quem foge de guerra.",
+      "ctx": {
+        "brasil": "O Brasil dá vistos para gente com diploma e trabalho remoto. Também acolhe quem foge de crises perto.",
+        "estados-unidos": "Nos EUA, firmas de tecnologia disputam vistos anuais para engenheiros, enquanto faltam braços em serviços.",
+        "portugal": "Portugal atrai gente de tecnologia e também precisa muito de mão de obra no campo, turismo e obras.",
+        "reino-unido": "O sistema de pontos britânico privilegia vagas com diploma e salário alto, abrindo exceção para cuidadores.",
+        "europa": "O Cartão Azul europeu abre as portas para quem tem faculdade e boa oferta de vaga.",
+        "america-latina": "Países da região têm pouca seleção por pontos e recebem mais fluxos regionais de trabalho variado.",
+        "global": "Canadá e Austrália lideram modelos por pontos, mas ajustam regras quando faltam braços em serviços básicos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "imigracao_20": {
+      "q": "Escolas e museus públicos devem mostrar as culturas e histórias de todos os povos do país.",
+      "plain": "O ensino e os museus públicos dariam destaque às histórias e culturas de imigrantes e minorias, além da história tradicional do país.",
+      "analogy": "É como a biblioteca da escola ter livros sobre a história de todas as famílias do bairro, além da de um grupo só.",
+      "agree": "Você acha que isso faz minorias e filhos de imigrantes se sentirem respeitados e parte do mesmo país.",
+      "disagree": "Você acha que dividir a história em muitos grupos enfraquece a memória comum que une os cidadãos.",
+      "agreeEx": "Escolas e museus do Canadá destacam a história de vários grupos de imigrantes.",
+      "disagreeEx": "Escolas na França focam em uma história nacional comum única na sala de aula.",
+      "note": "Não é apagar a história tradicional do país, e sim incluir também a contribuição de quem veio de fora.",
+      "ctx": {
+        "brasil": "No Brasil, a lei manda a escola ensinar várias raízes. Mostra povos nativos, negros e quem veio de fora.",
+        "estados-unidos": "Nos EUA, escolas e museus debatem quanto espaço dar às histórias de imigrantes junto à história clássica.",
+        "portugal": "Em Portugal, museus e escolas debatem como incluir mais a voz de povos africanos, asiáticos e sul-americanos.",
+        "reino-unido": "A TV pública britânica e os museus costumam incluir sotaques e histórias das antigas colônias e novos grupos.",
+        "europa": "Na Europa, museus de imigração em Paris e Berlim mostram o papel de trabalhadores estrangeiros no país.",
+        "america-latina": "Países como Argentina e Brasil mantêm museus dedicados à chegada de imigrantes de várias épocas.",
+        "global": "Escolas no mundo variam bastante. Umas contam uma só história nacional e outras mostram várias raízes."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

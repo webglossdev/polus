@@ -1,0 +1,438 @@
+/* Teia de ideologias — mesma identidade editorial do resultado (Papel / Floresta / Carmim / Tinta).
+   A página usa as classes .ed / .e-nav / .e-panel / .e-axes-list do próprio resultado; aqui só o que é da teia. */
+.tree-page.ed {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-size: 15px;
+}
+.tree-page .tree-hud-tl {
+  position: absolute;
+  top: 16px;
+  left: 24px;
+  width: 260px;
+  z-index: 15;
+}
+.tree-page .tree-search {
+  position: relative;
+  width: 100%;
+}
+.tree-page .tree-search-ico {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: #8E9DB3;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+  z-index: 2;
+}
+.tree-page .tree-search-kbd {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.04);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #9BAAC0;
+  pointer-events: none;
+  z-index: 2;
+}
+.tree-page .tree-search input {
+  width: 100%;
+  padding: 9px 36px 9px 36px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(10, 13, 20, 0.88);
+  backdrop-filter: blur(12px);
+  color: #F5F7FA;
+  font: inherit;
+  font-size: 13.5px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+}
+.tree-page .tree-view-toggle {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  z-index: 15;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(10, 12, 18, 0.9);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+  gap: 2px;
+}
+.tree-page .tvt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #A6B5C9;
+  white-space: nowrap;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+.tree-page .tvt-btn:hover {
+  color: #F5F7FA;
+}
+.tree-page .tvt-btn.is-active {
+  background: rgba(86, 214, 196, 0.14);
+  color: #56D6C4;
+  box-shadow: inset 0 0 0 1px rgba(86, 214, 196, 0.36);
+}
+.tree-page .tree-hud-br {
+  position: absolute;
+  right: 20px;
+  bottom: 16px;
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+.tree-page .tree-zoom-group {
+  display: inline-flex;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 7px;
+  overflow: hidden;
+  background: rgba(10, 12, 18, 0.9);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+}
+.tree-page .tree-zoom-group button {
+  min-width: 34px;
+  height: 32px;
+  padding: 0 10px;
+  border: 0;
+  background: transparent;
+  color: #E6ECF6;
+  font: 600 13px var(--font-mono, ui-monospace, monospace);
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+.tree-page .tree-zoom-group button + button {
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+.tree-page .tree-zoom-group button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+}
+.tree-page .tree-proj-note {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  color: #8794AA;
+}
+.tree-page .tree-search input:focus-visible {
+  outline: 2px solid #56D6C4;
+  outline-offset: 2px;
+}
+.tree-page .tree-search input::placeholder {
+  color: #8794AA;
+}
+.tree-page .tree-suggestions {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  padding: 6px;
+  background: rgba(10, 12, 18, 0.96);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  box-shadow: 0 20px 44px -14px rgba(0, 0, 0, 0.85);
+  z-index: 30;
+}
+.tree-page .tree-suggestions button,
+.tree-page .tree-similar button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.tree-page .tree-suggestions button:hover,
+.tree-page .tree-similar button:hover {
+  background: var(--borda);
+}
+.tree-page .tree-dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.tree-page .tree-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+.tree-page .tree-canvas-wrap {
+  position: absolute;
+  inset: 0;
+}
+.tree-page .tree-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+.tree-page .tree-canvas:active {
+  cursor: grabbing;
+}
+
+/* Rótulos dos extremos, como na bússola política do resultado */
+.tree-page .tree-compass {
+  position: absolute;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--tinta);
+  pointer-events: none;
+}
+.tree-page .tree-compass-top {
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.tree-page .tree-compass-bottom {
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.tree-page .tree-compass-left {
+  left: 14px;
+  top: 50%;
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+}
+.tree-page .tree-compass-right {
+  right: 14px;
+  top: 50%;
+  writing-mode: vertical-rl;
+  transform: translateY(-50%);
+}
+
+.tree-page .tree-legend {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  padding: 14px 16px;
+  display: grid;
+  gap: 7px;
+  font-size: 12.5px;
+  background: rgba(10, 12, 18, 0.88);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  color: #E6ECF6;
+}
+.tree-page .tree-legend li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+/* Painel: o mesmo cartão (.e-panel) das seções do resultado, flutuando sobre o mapa */
+.tree-page .tree-panel {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  bottom: 16px;
+  width: min(440px, calc(100% - 32px));
+  overflow-y: auto;
+  padding: 28px 24px 24px;
+  background: rgba(10, 12, 18, 0.96);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.9);
+  z-index: 20;
+  animation: tree-panel-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes tree-panel-in {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.tree-page .tree-title {
+  font-size: clamp(26px, 3vw, 34px);
+  letter-spacing: -0.03em;
+  margin: 16px 0 10px;
+  padding-right: 36px;
+}
+.tree-page .tree-desc {
+  font-size: 15px;
+  color: var(--texto-suave);
+  line-height: 1.6;
+  margin: 0 0 26px;
+}
+.tree-page .tree-panel .e-axes-list {
+  grid-template-columns: 1fr;
+  gap: 22px;
+  margin-top: 0;
+}
+.tree-page .tree-panel .e-axis-row {
+  order: 0;
+}
+.tree-page .tree-eyebrow {
+  margin: 32px 0 10px;
+}
+.tree-page .tree-similar-name {
+  flex: 1;
+}
+.tree-page .tree-similar-pct {
+  color: var(--texto-suave);
+  font-size: 12.5px;
+}
+.tree-page .tree-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  line-height: 1;
+  border-radius: 50%;
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  color: var(--tinta);
+  cursor: pointer;
+}
+.tree-page .tree-close:focus-visible {
+  outline: 3px solid var(--carmim);
+  outline-offset: 2px;
+}
+
+@media (max-width: 820px) {
+  .tree-page .tree-hud-tl {
+    left: 16px;
+    right: 16px;
+    width: auto;
+  }
+  .tree-page .tree-hud-br {
+    right: 16px;
+    bottom: 16px;
+  }
+  .tree-page .tree-proj-note,
+  .tree-page .tree-legend,
+  .tree-page .tree-compass-left,
+  .tree-page .tree-compass-right {
+    display: none;
+  }
+  
+  .tree-page .tree-panel {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 62vh;
+    border-radius: 28px 28px 0 0;
+    animation-name: tree-sheet-in;
+  }
+  @keyframes tree-sheet-in {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tree-page .tree-panel {
+    animation: none;
+  }
+}
+
+
+/* Troca de catálogo (ideologias / personalidades / países / partidos) */
+.tree-page .tree-loading {
+  margin: 0;
+  padding: 40px 24px;
+  color: var(--texto-suave);
+  text-align: center;
+}
+
+/* Painel: identificação com retrato / bandeira / logo */
+.tree-page .tree-id {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.tree-page .tree-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  background: var(--papel);
+  border: 1px solid var(--borda);
+}
+.tree-page .tree-subtitle {
+  margin: -4px 0 10px;
+  font-size: 13.5px;
+  color: var(--texto-suave);
+}
+.tree-page .tree-profile {
+  margin: 0 0 26px;
+}
+
+@media (max-width: 1100px) {
+  
+}
+@media (max-width: 820px) {
+  
+  
+  .tree-page .tree-search {
+    margin-left: auto;
+  }
+}

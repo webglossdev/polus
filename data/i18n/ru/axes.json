@@ -1,0 +1,80 @@
+[
+  {
+    "id": "estrutura",
+    "label": "Структура",
+    "leftPole": "Федерализм",
+    "rightPole": "Унитаризм"
+  },
+  {
+    "id": "representacao",
+    "label": "Представительство",
+    "leftPole": "Демократия",
+    "rightPole": "Автократия"
+  },
+  {
+    "id": "poder",
+    "label": "Власть",
+    "leftPole": "Безопасность",
+    "rightPole": "Свобода"
+  },
+  {
+    "id": "imigracao",
+    "label": "Иммиграция",
+    "leftPole": "Ассимиляция",
+    "rightPole": "Мультикультура"
+  },
+  {
+    "id": "geopolitica",
+    "label": "Геополитика",
+    "leftPole": "Милитаризм",
+    "rightPole": "Пацифизм"
+  },
+  {
+    "id": "soberania",
+    "label": "Суверенитет",
+    "leftPole": "Суверенизм",
+    "rightPole": "Мультилатерализм"
+  },
+  {
+    "id": "economia",
+    "label": "Экономика",
+    "leftPole": "Госсектор",
+    "rightPole": "Частный сектор"
+  },
+  {
+    "id": "controle",
+    "label": "Контроль",
+    "leftPole": "Планирование",
+    "rightPole": "Свободный рынок"
+  },
+  {
+    "id": "comercio",
+    "label": "Торговля",
+    "leftPole": "Протекционизм",
+    "rightPole": "Свободная торговля"
+  },
+  {
+    "id": "religiao",
+    "label": "Религия",
+    "leftPole": "Светский",
+    "rightPole": "Конфессиональный"
+  },
+  {
+    "id": "moral",
+    "label": "Мораль",
+    "leftPole": "Прогрессивизм",
+    "rightPole": "Традиционализм"
+  },
+  {
+    "id": "ecologia",
+    "label": "Экология",
+    "leftPole": "Сохранение",
+    "rightPole": "Продуктивизм"
+  },
+  {
+    "id": "tecnociencia",
+    "label": "Технонаука",
+    "leftPole": "Ускорение",
+    "rightPole": "Предосторожность"
+  }
+]

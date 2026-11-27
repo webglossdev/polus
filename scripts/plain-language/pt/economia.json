@@ -1,0 +1,425 @@
+{
+  "axisId": "economia",
+  "items": {
+    "economia_01": {
+      "q": "Quem ganha muito ou tem grandes bens deve pagar uma fatia bem maior de imposto.",
+      "plain": "Quem tem renda ou fortuna muito alta pagaria uma parte maior de imposto para custear serviços públicos.",
+      "analogy": "É como dividir a conta de um churrasco da turma fazendo quem ganha bem mais pagar uma parte maior.",
+      "agree": "Você acha que cobrar mais dos mais ricos reduz desigualdades e ajuda a pagar escolas e hospitais.",
+      "disagree": "Você acha que impostos altos demais afastam investimentos, levam dinheiro para fora e criam menos vagas.",
+      "agreeEx": "Suécia e Dinamarca cobram taxas bem maiores de quem ganha mais.",
+      "disagreeEx": "A Estônia cobra a mesma taxa baixa de imposto de renda para todo mundo.",
+      "note": "Não é sobre tirar tudo de quem tem dinheiro, e sim sobre a fatia paga em imposto.",
+      "ctx": {
+        "brasil": "No Brasil, boa parte dos impostos vem nas compras e pesa mais nos pobres, gerando debate sobre cobrar mais dos ricos.",
+        "estados-unidos": "Nos EUA, parte dos políticos quer cortar impostos de empresas, enquanto outros propõem cobrar mais de bilionários.",
+        "portugal": "Em Portugal, o imposto de renda cresce por faixas para quem ganha mais e financia serviços públicos.",
+        "reino-unido": "No Reino Unido, há debate entre cobrar mais sobre ganhos de fortuna ou manter taxas menores para atrair investimentos.",
+        "europa": "Países nórdicos cobram impostos altos de quem ganha mais, mas mantêm taxas competitivas para empresas inovarem.",
+        "america-latina": "Na América Latina, reformas buscam cobrar mais da renda e de bens grandes para reduzir desigualdades.",
+        "global": "Cada país decide se cobra bem mais dos mais ricos para dividir renda ou mantém impostos baixos para atrair negócios."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_02": {
+      "q": "Escolas, saúde e planos para aposentar vão melhor com firmas privadas em disputa.",
+      "plain": "Clínicas, colégios e planos de aposentadoria seriam geridos por firmas em disputa, e não só pelo governo.",
+      "analogy": "É como escolher entre várias oficinas e lojas da rua que disputam clientes para atender melhor.",
+      "agree": "Você acha que a disputa entre empresas melhora o atendimento, corta filas e traz soluções novas.",
+      "disagree": "Você acha que empresas buscam lucro e podem deixar de lado quem ganha pouco ou mora longe.",
+      "agreeEx": "Na Suíça e na Holanda, firmas privadas competem para vender planos de saúde.",
+      "disagreeEx": "No Reino Unido, o sistema público de saúde atende todos de forma gratuita.",
+      "note": "Quem prefere firmas privadas ainda debate dar ajuda para quem ganha pouco pagar.",
+      "ctx": {
+        "brasil": "No Brasil, a rede pública de saúde e escolas convive com planos de saúde e colégios pagos.",
+        "estados-unidos": "Nos EUA, planos privados e faculdades pagas dominam. Há programas públicos para idosos e baixa renda.",
+        "portugal": "Em Portugal, a rede pública garante saúde e escola básica para todos, paga com impostos.",
+        "reino-unido": "No Reino Unido, a saúde pública gratuita existe desde 1948 e convive com escolas privadas pagas.",
+        "europa": "Na Europa, vários países juntam saúde e ensino públicos fortes com opções privadas pagas ou em parceria.",
+        "america-latina": "Na América Latina, há disputa entre ampliar redes públicas gratuitas ou usar parcerias e vales privados.",
+        "global": "Os países escolhem entre garantir saúde, escola e aposentadoria pelo governo ou deixar a oferta para empresas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_03": {
+      "q": "Hospitais e faculdades do governo devem ser grátis para todos e pagos com impostos.",
+      "plain": "Qualquer pessoa poderia ir ao médico ou fazer faculdade pública sem pagar na hora, pois sairia dos impostos.",
+      "analogy": "É como pagar pela luz da rua e pelos bombeiros nos impostos para ninguém pagar na hora do aperto.",
+      "agree": "Você acha que todos merecem acesso a médicos e estudo superior, mesmo tendo pouca renda.",
+      "disagree": "Você acha que faculdade e saúde grátis para todos sobem impostos e bancam cursos de quem pode pagar.",
+      "agreeEx": "Na Alemanha e na Noruega, o povo vai ao médico e à faculdade pública de graça.",
+      "disagreeEx": "Nos EUA, muitos pagam seguros privados de saúde e empréstimos pela faculdade.",
+      "note": "Não significa que o serviço custe zero ao país, mas que todos pagam juntos pelos impostos.",
+      "ctx": {
+        "brasil": "No Brasil, o SUS e as faculdades públicas atendem sem cobrar taxa na hora, pagos pelos impostos.",
+        "estados-unidos": "Nos EUA, faculdades públicas cobram mensalidade e muita gente faz dívidas altas para estudar.",
+        "portugal": "Em Portugal, a saúde pública garante acesso amplo e faculdades públicas cobram bem menos que as privadas.",
+        "reino-unido": "No Reino Unido, a saúde pública é gratuita na hora do uso, mas faculdades cobram taxas com empréstimo.",
+        "europa": "Na Alemanha e nos países nórdicos, saúde e faculdade pública são gratuitas, bancadas por impostos altos.",
+        "america-latina": "Na região, países como Argentina e Uruguai têm faculdades públicas de graça para todos.",
+        "global": "O mundo se divide entre saúde e faculdade pagas por impostos ou pagas por cada família."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_04": {
+      "q": "Empresas do governo em luz, bancos, trens e telefonia devem passar para donos privados.",
+      "plain": "Firmas hoje do governo passariam para donos privados para tentar cortar gastos e melhorar o serviço.",
+      "analogy": "É como passar uma oficina pública para donos privados. Eles precisam evitar perdas para ter lucro.",
+      "agree": "Você acha que donos privados cortam cargos políticos, trazem dinheiro novo e evitam perdas pagas pelo povo.",
+      "disagree": "Você acha que empresas privadas podem cobrar tarifas altas e deixar cidades pequenas com serviço ruim.",
+      "agreeEx": "O Reino Unido vendeu empresas públicas de telefonia, luz e água nos anos 1980.",
+      "disagreeEx": "A França mantém sua grande empresa de energia elétrica sob controle direto do governo.",
+      "note": "Não é sobre fechar esses serviços, mas sobre quem é o dono e toma as decisões.",
+      "ctx": {
+        "brasil": "No Brasil, há disputa entre vender empresas públicas de energia e água ou mantê-las com o governo.",
+        "estados-unidos": "Nos EUA, quase todas as firmas de luz, bancos e trens são privadas, sobrando poucas estatais como os correios.",
+        "portugal": "Em Portugal, empresas de telefonia e parte da energia foram vendidas, enquanto trens e água seguem públicos.",
+        "reino-unido": "No Reino Unido, a venda de ferrovias e água nos anos 1980 ainda gera debate sobre voltar ao setor público.",
+        "europa": "Na Europa, a França mantém fortes estatais de energia, enquanto outros países usam mais empresas privadas.",
+        "america-latina": "No México, Chile e Brasil, estatais de petróleo e mineração estão no centro do debate econômico.",
+        "global": "Cada país decide se setores de energia, bancos e transporte ficam com o governo ou com donos privados."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_05": {
+      "q": "O governo deve reduzir a distância entre ricos e pobres com impostos e ajudas em dinheiro.",
+      "plain": "O governo agiria de forma ativa para tirar parte da renda do topo e apoiar quem ganha menos.",
+      "analogy": "É como cobrar mais no caixa do grupo para ajudar a completar a renda de quem ganha menos.",
+      "agree": "Você acha que desigualdade muito grande trava o país e tira chances reais de quem nasce pobre.",
+      "disagree": "Você acha que o foco deve ser gerar empregos e renda, sem igualar ganhos tirando de quem produz.",
+      "agreeEx": "Países da Europa Ocidental usam bolsas e impostos altos para cortar a desigualdade.",
+      "disagreeEx": "Singapura foca em crescimento e trabalho, com poucos repasses diretos de renda.",
+      "note": "Não é sobre deixar todo mundo com o mesmo salário, e sim reduzir a distância entre extremos.",
+      "ctx": {
+        "brasil": "No Brasil, programas como o Bolsa Família repassam dinheiro a famílias pobres para diminuir a pobreza extrema.",
+        "estados-unidos": "Nos EUA, há menor repasse direto de renda que na Europa e forte foco em crescimento e trabalho.",
+        "portugal": "Em Portugal, pensões e apoios sociais reduzem a pobreza, mas a desigualdade ainda é tema central.",
+        "reino-unido": "No Reino Unido, benefícios sociais apoiam famílias de baixa renda, com debates sobre cortes ou ampliações.",
+        "europa": "Na Europa Ocidental, impostos e ajudas sociais diminuem muito a diferença entre quem ganha mais e menos.",
+        "america-latina": "Na América Latina, repasses de renda ajudaram a cortar a miséria, mas a desigualdade segue alta.",
+        "global": "Os países escolhem quanto usar impostos e repasses para diminuir a desigualdade ou focar só em crescer."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_06": {
+      "q": "Cobrar menos impostos de pessoas e empresas gera mais riqueza do que aumentar gastos do governo.",
+      "plain": "Deixar mais dinheiro nas mãos de trabalhadores e negócios criaria mais prosperidade do que ampliar gastos públicos.",
+      "analogy": "É como deixar famílias e lojas gastarem seu dinheiro direto no bairro, sem passar pelo caixa comum.",
+      "agree": "Você acha que pessoas e firmas investem melhor o próprio dinheiro do que políticos em gabinetes.",
+      "disagree": "Você acha que cortar impostos tira verba de estradas e escolas, ajudando mais quem já tem muito.",
+      "agreeEx": "A Irlanda baixou o imposto das empresas nos anos 1990 e atraiu muitas fábricas.",
+      "disagreeEx": "A Dinamarca cobra impostos altos para manter escolas, creches e estradas bem avaliados.",
+      "note": "A escolha é onde o dinheiro faz o país crescer mais: nas mãos privadas ou no gasto público.",
+      "ctx": {
+        "brasil": "No Brasil, empresas reclamam do peso dos impostos. Outros grupos pedem mais verba pública para saúde e obras.",
+        "estados-unidos": "Nos EUA, cortes de impostos para empresas são defendidos como motor de empregos e crescimento rápido.",
+        "portugal": "Em Portugal, há debate entre baixar impostos de empresas ou manter receitas para serviços públicos.",
+        "reino-unido": "No Reino Unido, governos alternam cortes de impostos para crescer com altas para cobrir contas da saúde.",
+        "europa": "Enquanto a Irlanda atrai empresas com impostos baixos, países nórdicos mantêm taxas altas e serviços amplos.",
+        "america-latina": "Na região, governos debatem se cortar impostos traz investimentos ou só piora a falta de verba pública.",
+        "global": "O debate global opõe cortar impostos para aquecer negócios ou gastar mais verba pública em serviços e obras."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_07": {
+      "q": "Água, grandes redes de luz e minérios do país devem ficar sob controle do governo.",
+      "plain": "Bens naturais básicos e grandes redes ficariam nas mãos do país, fora da busca por lucro privado.",
+      "analogy": "É como manter o poço e a caixa de água do condomínio como bem de todos, sem vender a um morador.",
+      "agree": "Você acha que isso garante água e luz em lugares distantes e guarda os lucros para o país.",
+      "disagree": "Você acha que o governo investe mal nessas áreas e usa cargos para pagar favores políticos.",
+      "agreeEx": "A Noruega controla o petróleo e guarda os ganhos num fundo para o país.",
+      "disagreeEx": "O Chile passou a gestão da água e de parte das minas a empresas privadas.",
+      "note": "Fala só de grandes recursos naturais e redes básicas, não de qualquer empresa comum.",
+      "ctx": {
+        "brasil": "No Brasil, água, petróleo e minérios geram debate entre empresas estatais ou concessões a grupos privados.",
+        "estados-unidos": "Nos EUA, quase toda a rede elétrica e a extração de petróleo e minérios ficam em mãos privadas.",
+        "portugal": "Em Portugal, a água segue em geral pública, mas parte da rede de energia foi vendida a grupos privados.",
+        "reino-unido": "No Reino Unido, empresas privadas são donas da água e das redes de luz, gerando críticas sobre tarifas.",
+        "europa": "Na França e na Noruega, o governo mantém controle forte sobre água, energia elétrica e petróleo.",
+        "america-latina": "Na região, petróleo, cobre e lítio são vistos por muitos como riquezas que o governo deve controlar.",
+        "global": "Cada nação escolhe se mantém água, redes de luz e minérios como bem público ou abre para donos privados."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_08": {
+      "q": "A aposentadoria deve vir da poupança privada de cada pessoa, em vez de um fundo público.",
+      "plain": "O valor guardado todo mês iria para uma conta só sua no mercado, e não para um caixa único.",
+      "analogy": "É como juntar dinheiro no seu próprio cofrinho para o futuro, em vez de pagar um caixa coletivo.",
+      "agree": "Você acha que assim o saldo é seu de verdade e aguenta melhor quando a população envelhece.",
+      "disagree": "Você acha que taxas de bancos e quedas na bolsa podem diminuir a renda de quem trabalhou muito.",
+      "agreeEx": "Na Austrália, cada trabalhador junta sua aposentadoria em uma conta privada própria.",
+      "disagreeEx": "Na França e na Alemanha, quem trabalha hoje paga as pensões no caixa público.",
+      "note": "A escolha é entre conta privada pessoal ou caixa comum pago por quem está trabalhando.",
+      "ctx": {
+        "brasil": "No Brasil, o INSS funciona por caixa comum público, mas muitos também pagam planos privados.",
+        "estados-unidos": "Nos EUA, milhões dependem de contas privadas no emprego, além de um fundo público básico.",
+        "portugal": "Em Portugal, a pensão vem sobretudo do sistema público, com o desafio de ter menos jovens que idosos.",
+        "reino-unido": "No Reino Unido, há uma pensão pública básica. Ela se soma a contas privadas no trabalho.",
+        "europa": "Na maior parte da Europa, o caixa público solidário domina, mas a Holanda usa grandes fundos privados.",
+        "america-latina": "No Chile e no México, contas privadas trocaram o modelo público, gerando debates sobre valores baixos.",
+        "global": "Com o envelhecimento mundial, países decidem entre contas privadas individuais ou fundos públicos comuns."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_09": {
+      "q": "O governo deve fazer casas populares para manter a moradia barata em cidades caras.",
+      "plain": "Em cidades caras, o setor público construiria ou subsidiaria casas populares com valor mais baixo para famílias de menor renda.",
+      "analogy": "É como a prefeitura abrir casas a preço baixo quando o aluguel expulsa trabalhadores do bairro.",
+      "agree": "Você acha que quem trabalha precisa morar perto do emprego, com aluguel que caiba no bolso.",
+      "disagree": "Você acha que obras públicas custam caro nos impostos e que liberar mais prédios privados baixa melhor os preços.",
+      "agreeEx": "Em Viena, na Áustria, muita gente mora em prédios públicos com aluguel baixo.",
+      "disagreeEx": "Austin, nos EUA, liberou regras para erguer mais prédios privados e baixar aluguéis.",
+      "note": "Não é proibir imóveis privados, mas usar dinheiro e imóveis públicos para baratear a moradia.",
+      "ctx": {
+        "brasil": "No Brasil, programas públicos financiam casas populares. Grandes cidades ainda sofrem com aluguéis altos.",
+        "estados-unidos": "Nos EUA, poucas cidades limitam aluguéis e a maioria aposta em construir mais casas privadas.",
+        "portugal": "Em Portugal, a alta forte dos aluguéis em Lisboa e no Porto gerou debate sobre limites e casas públicas.",
+        "reino-unido": "No Reino Unido, faltam casas baratas depois da venda de muitos imóveis públicos nos anos 1980.",
+        "europa": "Na Europa, Viena e Amsterdã têm muitas casas públicas, enquanto Berlim debateu travar os aluguéis.",
+        "america-latina": "Na região, governos combinam programas de casas populares com bairros criados sem apoio oficial.",
+        "global": "Cidades do mundo todo buscam saída para moradia cara: mais casas públicas e travas ou mais obras privadas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_10": {
+      "q": "O imposto sobre heranças e bens deixados aos filhos deve ser baixo ou zero.",
+      "plain": "Quem juntou patrimônio na vida poderia passá-lo para a família sem perder uma grande parte em impostos.",
+      "analogy": "É como os pais deixarem a casa da família para os filhos sem pagar nova taxa ao governo.",
+      "agree": "Você acha que a renda já pagou imposto quando foi ganha e pertence à família que poupou.",
+      "disagree": "Você acha que heranças grandes livres de taxa passam poder demais de geração em geração.",
+      "agreeEx": "Canadá, Austrália e Suécia não cobram imposto direto sobre heranças da família.",
+      "disagreeEx": "Japão, França e Reino Unido cobram taxas altas sobre grandes heranças.",
+      "note": "Fala do imposto na passagem de bens após a morte, não sobre o imposto de renda normal.",
+      "ctx": {
+        "brasil": "No Brasil, o imposto sobre heranças é bem mais baixo que na Europa e varia conforme cada estado.",
+        "estados-unidos": "Nos EUA, só fortunas muito altas pagam imposto de herança, tema que sempre divide os partidos.",
+        "portugal": "Em Portugal, filhos e cônjuges são isentos de pagar imposto sobre a herança que recebem.",
+        "reino-unido": "No Reino Unido, heranças acima de um limite pagam taxa alta, gerando críticas da classe média.",
+        "europa": "A Suécia acabou com o imposto de herança em 2004, enquanto a França mantém taxas altas para grandes bens.",
+        "america-latina": "Na América Latina, impostos sobre heranças costumam ser baixos ou nulos na maioria dos países.",
+        "global": "Os países escolhem entre deixar famílias herdarem bens quase sem taxas ou cobrar impostos para dividir chances."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_11": {
+      "q": "O governo deve dar força a cooperativas de trabalho para competir com grandes firmas.",
+      "plain": "Negócios em que os próprios trabalhadores são donos receberiam apoio público para crescer e competir.",
+      "analogy": "É como apoiar motoristas ou produtores a abrir sua cooperativa, em vez de trabalhar só para um patrão.",
+      "agree": "Você acha que cooperativas dividem melhor os ganhos, cuidam da equipe e mantêm dinheiro na cidade.",
+      "disagree": "Você acha que dar vantagens a um modelo de empresa distorce a disputa justa e gasta verba pública.",
+      "agreeEx": "Na Espanha e na Itália, redes de cooperativas têm leis favoráveis e crédito próprio.",
+      "disagreeEx": "Países onde cooperativas e firmas comuns pagam as mesmas taxas, sem ajuda extra.",
+      "note": "Não é proibir empresas comuns, mas dar apoio extra a negócios geridos por quem trabalha neles.",
+      "ctx": {
+        "brasil": "No Brasil, cooperativas são fortes no campo e no crédito, com leis próprias e apoio de bancos públicos.",
+        "estados-unidos": "Nos EUA, cooperativas existem em energia rural e crédito, mas competem sem grandes vantagens do governo.",
+        "portugal": "Em Portugal, a constituição reconhece o setor cooperativo ao lado do público e do privado.",
+        "reino-unido": "No Reino Unido, cooperativas atuam em mercados e bancos sem apoio especial frente a empresas comuns.",
+        "europa": "Na Espanha, o grupo Mondragon tem grandes cooperativas. Na Itália, há redes parecidas com apoio da lei.",
+        "america-latina": "Na região, há cooperativas no campo e em fábricas. Vários países dão apoio a esses grupos.",
+        "global": "Muitos países debatem se cooperativas merecem apoio extra do governo. Outros preferem regra igual para todos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_12": {
+      "q": "A ajuda em dinheiro aos mais pobres deve ser temporária e ligada à busca por trabalho.",
+      "plain": "Programas sociais serviriam como apoio rápido em momentos difíceis, em vez de durar para sempre.",
+      "analogy": "É como dar uma boia e aula de natação a quem caiu na água, até a pessoa nadar sozinha.",
+      "agree": "Você acha que ajudas curtas evitam dependência do governo, dão estímulo ao trabalho e cortam impostos.",
+      "disagree": "Você acha que cortar o apoio cedo demais deixa famílias sem saída quando faltam vagas na região.",
+      "agreeEx": "Nos EUA, vários programas de ajuda exigem trabalho ou cursos para seguir recebendo.",
+      "disagreeEx": "Países da Europa mantêm ajudas contínuas e amplas para famílias de baixa renda.",
+      "note": "Não é contra ajudar quem passa necessidade, mas sobre o prazo e as exigências desse apoio.",
+      "ctx": {
+        "brasil": "No Brasil, o Bolsa Família exige escola e vacina das crianças, e há debate sobre ligar a ajuda ao emprego.",
+        "estados-unidos": "Nos EUA, reformas nos anos 1990 criaram prazos e exigência de trabalho para receber apoio em dinheiro.",
+        "portugal": "Em Portugal, o apoio social de inserção pede que o adulto procure emprego ou faça formação.",
+        "reino-unido": "No Reino Unido, quem recebe ajuda precisa provar que está buscando vagas de emprego todo mês.",
+        "europa": "Na Europa, muitos países garantem renda mínima contínua, mas também cobram cursos ou busca por vaga.",
+        "america-latina": "Na América Latina, programas costumam ligar a ajuda em dinheiro à saúde e escola dos filhos.",
+        "global": "Os países escolhem entre dar ajuda curta ligada ao trabalho ou garantir renda social contínua."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_13": {
+      "q": "Vale pagar impostos maiores para o governo bancar ciência, trens baratos e forte apoio social.",
+      "plain": "O país arrecadaria mais para oferecer bens públicos amplos e baratos a todos, poupando o bolso privado.",
+      "analogy": "É como pagar um condomínio mais caro no prédio para todo mundo ter piscina, biblioteca e segurança.",
+      "agree": "Você acha que bons serviços públicos barateiam a vida das famílias mais do que pagar tudo no privado.",
+      "disagree": "Você acha que governos muito grandes tiram dinheiro demais de quem produz e gastam com lentidão.",
+      "agreeEx": "Dinamarca e França têm gastos públicos altos, perto de metade da riqueza do país.",
+      "disagreeEx": "Irlanda e Suíça mantêm governos menores, com gastos públicos bem abaixo de um terço.",
+      "note": "Não é sobre gastar sem controle, mas sobre escolher um setor público grande com mais serviços.",
+      "ctx": {
+        "brasil": "No Brasil, o gasto público fica perto de países médios, mas muitos cobram mais retorno em ciência e transporte.",
+        "estados-unidos": "Nos EUA, impostos e gastos sociais são menores que na Europa, deixando mais escolhas ao setor privado.",
+        "portugal": "Em Portugal, impostos mantêm transporte apoiado e rede social, mas há debate sobre o peso no salário.",
+        "reino-unido": "No Reino Unido, o peso do governo cresceu após crises recentes. Agora se debate cortar gastos ou manter serviços.",
+        "europa": "Países nórdicos e a França investem muito em ciência, trens baratos e proteção social usando impostos altos.",
+        "america-latina": "Na região, governos arrecadam menos em média que a Europa, o que limita gastos em ciência e trens.",
+        "global": "A escolha opõe países de governo grande e impostos altos a países de governo enxuto e taxas menores."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_14": {
+      "q": "Ter bens próprios e liberdade para abrir negócios gera mais riqueza que bens coletivos.",
+      "plain": "Permitir que pessoas tenham bens próprios, abram firmas e lucrem funcionaria melhor que gestão coletiva.",
+      "analogy": "É como cuidar com muito mais capricho da casa que é sua do que de algo sem dono certo.",
+      "agree": "Você acha que quem arrisca trabalho e dinheiro merece os frutos, criando inovação e eficiência.",
+      "disagree": "Você acha que sem limites claros, poucos donos acumulam tudo e deixam a maioria com salários baixos.",
+      "agreeEx": "Suíça e Nova Zelândia protegem forte os bens privados e a liberdade para abrir negócios.",
+      "disagreeEx": "Modelos socialistas ou mistos em que governos ou grupos controlam terras e fábricas.",
+      "note": "Trata do princípio central da economia: posse privada de bens contra posse coletiva.",
+      "ctx": {
+        "brasil": "No Brasil, a lei garante bens privados e negócios livres, mas cobra muitas regras e exige uso social da terra.",
+        "estados-unidos": "Nos EUA, a proteção forte à posse privada e a facilidade de abrir negócios são vistas como base da economia.",
+        "portugal": "Em Portugal, a economia é privada e aberta, depois de deixar para trás tomadas pelo governo nos anos 1970.",
+        "reino-unido": "No Reino Unido, regras claras de posse e contratos privados sustentam bancos, comércio e fábricas.",
+        "europa": "A Europa combina posse privada protegida com regras sociais e ambientais firmes sobre empresas.",
+        "america-latina": "Na região, há disputas por terras e empresas estatais. Isso divide ideias sobre a economia.",
+        "global": "A maior parte do mundo usa economia privada, mas varia muito em quanto protege donos ou bens coletivos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_15": {
+      "q": "Bancos do governo são vitais para emprestar barato a grandes obras e pequenos negócios.",
+      "plain": "O governo manteria bancos próprios para dar crédito a estradas, energia e firmas que bancos comuns evitam.",
+      "analogy": "É como uma caixa da cidade emprestar ao agricultor quando nenhum banco quer esperar a colheita.",
+      "agree": "Você acha que obras de água e pequenas firmas demoram a dar retorno e precisam desse crédito.",
+      "disagree": "Você acha que bancos do governo emprestam a juros baixos para grandes amigos políticos e dão prejuízo.",
+      "agreeEx": "A Alemanha usa o banco público KfW para pagar obras verdes, casas e pequenas firmas.",
+      "disagreeEx": "Países onde todo crédito vem de bancos privados que cobram juros segundo o risco.",
+      "note": "Não é sobre contas comuns do dia a dia, mas sobre bancos públicos para grandes obras e crédito longo.",
+      "ctx": {
+        "brasil": "No Brasil, o BNDES e bancos públicos financiam obras e o campo, gerando debate sobre juros baixos.",
+        "estados-unidos": "Nos EUA, bancos privados dão quase todo o crédito, com órgãos públicos apenas para garantias pontuais.",
+        "portugal": "Em Portugal, um banco público de fomento apoia empresas junto com fundos de crédito europeus.",
+        "reino-unido": "No Reino Unido, o governo criou um banco público verde para ajudar projetos de energia e obras.",
+        "europa": "A Alemanha com o KfW e o Banco Europeu usam dinheiro público para pagar obras e a transição verde.",
+        "america-latina": "Bancos públicos de fomento têm peso grande no Brasil, México e Colômbia para crédito longo.",
+        "global": "Países debatem se bancos públicos são vitais para obras longas ou se atrapalham os bancos privados."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_16": {
+      "q": "Quando falta dinheiro nas contas do governo, ele deve cortar gastos em vez de aumentar impostos.",
+      "plain": "Para fechar as contas no azul, o governo reduziria despesas próprias antes de cobrar mais da população.",
+      "analogy": "É como uma família cortar gastos de casa quando falta dinheiro, em vez de pedir mais renda fora.",
+      "agree": "Você acha que cortar gastos segura dívidas e inflação, sem sufocar firmas e quem trabalha.",
+      "disagree": "Você acha que cortar verba em crises piora o desemprego e prejudica famílias que dependem de serviços.",
+      "agreeEx": "Suíça e Alemanha têm leis duras que limitam dívidas e obrigam a cortar gastos.",
+      "disagreeEx": "Países que aumentam gastos e impostos em crises para manter empregos e renda girando.",
+      "note": "A escolha é como equilibrar a conta quando falta dinheiro: cortando despesas ou subindo impostos.",
+      "ctx": {
+        "brasil": "No Brasil, regras de limite de gastos dividem quem pede cortes e quem defende investir e cobrar mais imposto.",
+        "estados-unidos": "Nos EUA, a dívida pública alta gera brigas seguidas entre cortar programas sociais ou subir impostos.",
+        "portugal": "Em Portugal, após a crise de 2011, cortes de gastos fecharam a conta, mas geraram queixas sobre serviços.",
+        "reino-unido": "No Reino Unido, há disputa entre cortar gastos para conter a dívida ou subir impostos pela saúde.",
+        "europa": "A União Europeia impõe metas de dívida, mas países como a França resistem a cortes duros em benefícios.",
+        "america-latina": "Na região, ajustar contas públicas sem causar queda na renda ou crise social é um dilema constante.",
+        "global": "Governos com dívida alta enfrentam a escolha entre cortar gastos públicos ou subir a cobrança de impostos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_17": {
+      "q": "Empresas com lucros fora do comum em crises devem pagar taxa extra para o povo.",
+      "plain": "Quando uma crise faz o lucro de um setor disparar, o governo cobraria taxa extra sobre essa sobra.",
+      "analogy": "É como cobrar taxa extra de quem lucrou muito só porque uma crise tirou rivais do caminho.",
+      "agree": "Você acha injusto empresas faturarem bilhões por choques de energia ou falta de rivais enquanto o povo sofre.",
+      "disagree": "Você acha que impostos surpresa quebram a confiança nas regras e afastam empresas de investir ali.",
+      "agreeEx": "Em 2022, a Europa e o Reino Unido cobraram taxa extra sobre lucros de energia.",
+      "disagreeEx": "Países que mantêm a mesma taxa de imposto todo ano, sem cobrança extra em crises.",
+      "note": "Não é sobre lucros normais do comércio, mas sobre ganhos muito acima do normal em crises.",
+      "ctx": {
+        "brasil": "No Brasil, altas do petróleo geraram debate sobre taxar lucros extras ou vendas fora em momentos de preço alto.",
+        "estados-unidos": "Nos EUA, ideias de cobrar imposto extra de empresas de petróleo em crises costumam parar no Congresso.",
+        "portugal": "Em Portugal, foi criada uma taxa temporária sobre lucros acima da média em energia e grandes redes.",
+        "reino-unido": "No Reino Unido, empresas de petróleo e gás passaram a pagar taxa extra sobre lucros de crise.",
+        "europa": "A União Europeia usou taxas temporárias sobre lucros extras de energia em 2022 para aliviar contas de luz.",
+        "america-latina": "Países exportadores da região debatem cobrar mais sobre ganhos extras quando preços globais disparam.",
+        "global": "Crises de energia e preços reabrem a disputa entre taxar lucros inesperados ou manter taxas estáveis."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_18": {
+      "q": "Cada pessoa deve ganhar vales do governo para usar em escola ou clínica privada.",
+      "plain": "Em vez de manter só a rede do governo, a verba pública pagaria vagas privadas escolhidas pelas pessoas.",
+      "analogy": "É como ganhar uma bolsa de estudos para escolher a escola do bairro que você achar melhor.",
+      "agree": "Você acha que famílias pobres ganham poder de escolha e escolas privadas competem para melhorar.",
+      "disagree": "Você acha que esses vales tiram verba da rede pública e separam alunos ricos e pobres.",
+      "agreeEx": "Suécia e Chile usam vales pagos pelo governo para famílias escolherem escolas privadas.",
+      "disagreeEx": "A Finlândia põe toda a verba pública nas próprias escolas públicas, quase sem rede privada.",
+      "note": "O dinheiro continua sendo público, mas quem presta o serviço são escolas e clínicas privadas.",
+      "ctx": {
+        "brasil": "No Brasil, programas pagam bolsas em faculdades e creches privadas, mas a escola básica segue na rede pública.",
+        "estados-unidos": "Nos EUA, vários estados ampliaram vales escolares para famílias usarem verba pública em escolas privadas.",
+        "portugal": "Em Portugal, o governo paga vagas em escolas privadas só onde não há rede pública suficiente.",
+        "reino-unido": "No Reino Unido, quase todo ensino público é gratuito direto, sem sistema amplo de vales para escolas pagas.",
+        "europa": "A Suécia deixa usar verba pública em escolas privadas com lucro, o que gera debate sobre desigualdade.",
+        "america-latina": "O Chile adotou vales escolares nos anos 1980, mas depois criou regras contra seleção de alunos e lucro.",
+        "global": "Muitos países debatem os vales escolares. Uns veem melhora pela disputa, e outros temem pela rede pública."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_19": {
+      "q": "Serviços básicos como água, esgoto e metrô devem ser públicos e sem fins de lucro.",
+      "plain": "Esses serviços essenciais focariam em atender toda a cidade, e não em gerar ganhos para donos privados.",
+      "analogy": "É como cuidar do posto de água do bairro para chegar a todas as casas, sem buscar lucro.",
+      "agree": "Você acha que empresas em busca de lucro deixam bairros distantes sem obra porque dão menos retorno.",
+      "disagree": "Você acha que empresas privadas com metas claras fazem obras de esgoto e metrô mais rápido.",
+      "agreeEx": "Paris e Berlim retomaram a água para o setor público depois de contratos privados.",
+      "disagreeEx": "Londres tem água e parte do transporte operados por empresas privadas.",
+      "note": "Fala de grandes serviços essenciais onde não há concorrência fácil na rua, não de lojas comuns.",
+      "ctx": {
+        "brasil": "No Brasil, uma lei abriu espaço para empresas privadas assumirem água e esgoto, dividindo prefeituras e estados.",
+        "estados-unidos": "Nos EUA, quase todos os sistemas de água e metrô seguem da cidade, mas há concessões privadas pontuais.",
+        "portugal": "Em Portugal, a água e os metrôs de Lisboa e Porto continuam sob gestão pública.",
+        "reino-unido": "No Reino Unido, dívidas e vazamentos de firmas privadas de água reacenderam pedidos de volta ao setor público.",
+        "europa": "Mais de cem cidades da Europa, como Paris e Berlim, retomaram o serviço de água para mãos públicas.",
+        "america-latina": "Na região, contratos privados de água e ônibus costumam gerar protestos quando as tarifas sobem.",
+        "global": "Cidades avaliam se serviços básicos de rede vão melhor sem fins de lucro ou com firmas privadas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "economia_20": {
+      "q": "Diferenças de riqueza são aceitáveis quando a lei trata todos igual e há chance de empreender.",
+      "plain": "O governo garantiria regras iguais no começo, sem tentar igualar quanto cada um ganha no fim.",
+      "analogy": "É como garantir que todos larguem da mesma linha na corrida, aceitando que cheguem em tempos diferentes.",
+      "agree": "Você acha justo premiar esforço e risco individuais, sem forçar resultados iguais para todo mundo.",
+      "disagree": "Você acha que fortunas acumuladas mudam o ponto de partida dos filhos e compram poder político.",
+      "agreeEx": "Países liberais dão mais peso a regras iguais na lei do que a igualar salários.",
+      "disagreeEx": "Modelos sociais da Europa usam impostos e serviços para reduzir diferenças de renda.",
+      "note": "Resume a escolha central: igualdade de regras na largada ou igualdade maior nos resultados.",
+      "ctx": {
+        "brasil": "No Brasil, a desigualdade é alta. Ela divide quem pede chances iguais de quem defende dividir melhor a renda.",
+        "estados-unidos": "Nos EUA, a cultura política valoriza a chance de enriquecer pelo esforço, aceitando mais desigualdade.",
+        "portugal": "Em Portugal, a constituição une liberdade de empreender com metas de diminuir desigualdades sociais.",
+        "reino-unido": "No Reino Unido, o debate sobre chances iguais convive com grandes diferenças de renda em Londres.",
+        "europa": "A Europa combina liberdade de mercado com redes sociais fortes para evitar que a desigualdade cresça demais.",
+        "america-latina": "Na região, diferenças herdadas de renda e ensino tornam acirrado o debate sobre justiça social.",
+        "global": "Essa é a escolha central da economia: focar em regras iguais na partida ou diminuir a distância final."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

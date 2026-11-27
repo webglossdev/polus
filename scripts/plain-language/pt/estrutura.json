@@ -1,0 +1,425 @@
+{
+  "axisId": "estrutura",
+  "items": {
+    "estrutura_01": {
+      "q": "Cidades e regiões devem poder fazer suas leis locais sem depender da licença do governo do país.",
+      "plain": "A decisão sobre regras da cidade fica com quem mora perto do problema, e não com políticos da capital.",
+      "analogy": "É como cada sala de aula criar suas próprias regras de convivência, em vez de esperar a direção aprovar tudo.",
+      "agree": "Você acha que quem vive no lugar conhece melhor as urgências e o jeito de resolver os problemas.",
+      "disagree": "Você acha que leis diferentes em cada cidade criam confusão e direitos desiguais no mesmo país.",
+      "agreeEx": "Na Suíça e nos Estados Unidos, cidades e regiões criam muitas de suas próprias leis.",
+      "disagreeEx": "Na França e no Japão, quase todas as leis vêm do governo central.",
+      "note": "Não é sobre acabar com o país. A dúvida é quem decide as regras do dia a dia.",
+      "ctx": {
+        "brasil": "No Brasil, prefeitos e vereadores fazem leis da cidade, mas as grandes regras vêm do governo do país.",
+        "estados-unidos": "Nos Estados Unidos, estados e cidades criam muitas leis próprias, do trânsito ao ensino.",
+        "portugal": "Em Portugal, só Açores e Madeira têm governo e leis regionais. O resto segue o governo central.",
+        "reino-unido": "No Reino Unido, Escócia e Gales têm parlamentos próprios para leis locais, além do parlamento em Londres.",
+        "europa": "Na Alemanha e na Suíça, regiões criam muitas leis. Na França, quase tudo parte de Paris.",
+        "america-latina": "Na Argentina e no México, províncias e estados têm peso próprio. No Chile, o centro manda mais.",
+        "global": "Cada país decide quanto poder entrega às cidades e quanto deixa nas mãos do governo central."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_02": {
+      "q": "As leis de crimes e contratos devem ser iguais no país todo, mesmo que uma região prefira outro jeito.",
+      "plain": "As regras mais sérias da justiça valeriam da mesma forma em qualquer estado ou cidade do país.",
+      "analogy": "É como ter uma só regra de trânsito no país inteiro, para ninguém ser pego de surpresa numa viagem.",
+      "agree": "Você acha que todo cidadão merece os mesmos direitos e punições em qualquer parte do país.",
+      "disagree": "Você acha que uma regra única ignora costumes locais e tira a chance de cada região se adaptar.",
+      "agreeEx": "Em Portugal, França e Uruguai, o código penal e civil é único no país inteiro.",
+      "disagreeEx": "Nos Estados Unidos e na Austrália, cada estado tem suas próprias leis criminais e civis.",
+      "note": "Mesmo com leis nacionais iguais, as cidades ainda podem cuidar de obras e serviços locais.",
+      "ctx": {
+        "brasil": "No Brasil, leis de crimes, família e trabalho são iguais no país todo, feitas pelo congresso nacional.",
+        "estados-unidos": "Nos Estados Unidos, cada estado define seus próprios crimes, penas e regras de contratos.",
+        "portugal": "Em Portugal, o código penal e o código civil valem da mesma forma em todo o país.",
+        "reino-unido": "No Reino Unido, a Escócia tem seu próprio sistema de justiça e leis, separado do da Inglaterra.",
+        "europa": "A França usa códigos únicos para todo o país. A Suíça já deu mais espaço aos cantões no passado.",
+        "america-latina": "No Uruguai e no Chile, as leis centrais são únicas. No México, estados definem parte dos crimes.",
+        "global": "Países divergem entre ter justiça igual em todo o território ou adaptar as leis a cada região."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_03": {
+      "q": "A maior parte dos impostos deve ficar na cidade ou região onde foi paga.",
+      "plain": "O dinheiro pago em impostos ficaria direto com os governos locais para pagar serviços perto de quem contribuiu.",
+      "analogy": "É como cada bloco de um prédio usar a própria taxa de condomínio para seus reparos, sem mandar tudo ao caixa geral.",
+      "agree": "Você acha que gastar o dinheiro perto de onde ele nasceu evita desvios e facilita cobrar o prefeito.",
+      "disagree": "Você acha que regiões ricas ficariam ainda mais ricas, deixando as regiões pobres sem ajuda para crescer.",
+      "agreeEx": "Na Suíça, o cidadão paga a maior parte do imposto direto para a cidade e o cantão.",
+      "disagreeEx": "No Reino Unido, quase todos os impostos vão para o caixa nacional, que depois reparte o dinheiro.",
+      "note": "Dá para deixar mais verba local e ainda manter um fundo menor para ajudar áreas pobres.",
+      "ctx": {
+        "brasil": "No Brasil, grande parte dos impostos vai para o governo do país, que depois reparte verbas com estados e cidades.",
+        "estados-unidos": "Nos Estados Unidos, cidades e estados cobram impostos próprios sobre vendas e casas para pagar escolas e ruas.",
+        "portugal": "Em Portugal, as cidades têm caixa menor e dependem bastante de repasses do orçamento do país.",
+        "reino-unido": "No Reino Unido, quase todo imposto vai para Londres, e as cidades têm pouca liberdade para cobrar taxas.",
+        "europa": "Na Suíça, prefeituras e cantões arrecadam a maior parte dos impostos. Na França, o centro concentra o caixa.",
+        "america-latina": "Na Argentina, a divisão dos impostos entre o governo central e as províncias gera disputas constantes.",
+        "global": "Quem segura o dinheiro dos impostos define se prefeitos decidem obras sozinhos ou dependem da capital."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_04": {
+      "q": "Todas as escolas públicas do país devem ter as mesmas aulas, feitas pelo governo central.",
+      "plain": "Um ministério nacional decidiria as matérias e metas de todas as escolas públicas, sem grandes diferenças entre regiões.",
+      "analogy": "É como todas as lojas de uma rede de ensino usarem o mesmo livro, em vez de cada unidade montar sua aula.",
+      "agree": "Você acha que qualquer aluno deve aprender na mesma qualidade, seja numa vila pobre ou numa grande cidade.",
+      "disagree": "Você acha que um programa único ignora a cultura local e concentra poder demais sobre o ensino.",
+      "agreeEx": "Na França, em Portugal e em Singapura, o currículo escolar é único no país.",
+      "disagreeEx": "Na Alemanha e nos Estados Unidos, cada estado ou distrito decide o que as escolas ensinam.",
+      "note": "Mesmo com uma base nacional, as escolas podem reservar um espaço pequeno para a história local.",
+      "ctx": {
+        "brasil": "No Brasil, existe uma base comum nacional de ensino, mas estados e cidades administram escolas e planos locais.",
+        "estados-unidos": "Nos Estados Unidos, conselhos escolares de cada bairro ou cidade escolhem currículos e livros das escolas.",
+        "portugal": "Em Portugal, o ministério define o currículo único e coloca professores em todo o país.",
+        "reino-unido": "No Reino Unido, Inglaterra, Escócia e Gales têm currículos escolares próprios e notas diferentes.",
+        "europa": "Na Alemanha, cada estado escolhe até o calendário de férias e os conteúdos das escolas.",
+        "america-latina": "No Uruguai, o ensino público tem comando central. Na Colômbia, municípios têm mais voz na gestão.",
+        "global": "O dilema é escolher entre um ensino igual para todo o país ou escolas adaptadas à realidade local."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_05": {
+      "q": "Cada estado ou região deve poder fazer sua própria constituição, desde que respeite os direitos humanos.",
+      "plain": "Regiões poderiam criar sua própria carta de regras políticas acima das leis comuns, valendo dentro de seus limites.",
+      "analogy": "É como cada clube de um campeonato ter seu próprio estatuto interno, seguindo só as regras gerais da liga.",
+      "agree": "Você acha que regiões fortes precisam de regras próprias garantidas, sem serem apenas escritórios da capital.",
+      "disagree": "Você acha que várias constituições criam brigas na justiça sobre qual regra vale e dividem o país.",
+      "agreeEx": "Nos Estados Unidos e na Alemanha, cada estado tem sua própria constituição há décadas.",
+      "disagreeEx": "Em Portugal e no Chile, vale só uma lei maior para o país todo.",
+      "note": "Mesmo com cartas regionais, direitos básicos de todos os cidadãos continuam garantidos no país todo.",
+      "ctx": {
+        "brasil": "No Brasil, cada estado tem sua constituição estadual, mas ela precisa seguir de perto a carta nacional.",
+        "estados-unidos": "Nos Estados Unidos, cada estado tem uma constituição própria bem forte, com regras eleitorais e direitos locais.",
+        "portugal": "Em Portugal, existe apenas a constituição nacional, e ilhas como Açores têm estatutos próprios menores.",
+        "reino-unido": "No Reino Unido, não há uma constituição escrita única, mas leis dão poder próprio a Escócia e Gales.",
+        "europa": "Na Alemanha e na Suíça, estados e cantões têm constituições próprias. Na Espanha, há estatutos regionais.",
+        "america-latina": "Na Argentina e no México, províncias e estados redigem suas cartas próprias dentro da lei do país.",
+        "global": "Cartas regionais medem o quanto uma região manda em si mesma ou depende só da lei da capital."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_06": {
+      "q": "Ter uma só polícia no país todo é melhor do que ter várias por estado ou cidade.",
+      "plain": "Toda a segurança pública teria um só comando e o mesmo treinamento no país inteiro, em vez de polícias locais.",
+      "analogy": "É como uma empresa ter uma só equipe de segurança integrada para todas as filiais, em vez de times que não se falam.",
+      "agree": "Você acha que uma polícia única troca dados mais rápido, treina igual e combate melhor grandes quadrilhas.",
+      "disagree": "Você acha que uma chefia distante não entende o bairro e concentra força armada demais em um só chefe.",
+      "agreeEx": "Finlândia, Nova Zelândia e Portugal têm forças policiais integradas em nível nacional.",
+      "disagreeEx": "Estados Unidos e Alemanha dividem a polícia por cidades, condados ou estados.",
+      "note": "Polícias locais podem trocar informações entre si sem precisar virar uma força única.",
+      "ctx": {
+        "brasil": "No Brasil, cada estado comanda suas polícias militar e civil, e o país mantém uma polícia federal.",
+        "estados-unidos": "Nos Estados Unidos, cidades têm sua polícia, condados têm xerifes e o país tem agências nacionais.",
+        "portugal": "Em Portugal, as principais forças de polícia seguem comandos nacionais em todo o território.",
+        "reino-unido": "No Reino Unido, há dezenas de polícias regionais independentes, com regras próprias na Escócia.",
+        "europa": "Na Alemanha, cada estado cuida de sua polícia. Na França, a polícia nacional é chefiada de Paris.",
+        "america-latina": "No México, prefeitos e governo central debatem juntar polícias locais numa guarda nacional única.",
+        "global": "Países escolhem entre comando policial único no país ou forças locais mais perto dos moradores."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_07": {
+      "q": "Cidades e regiões devem escolher onde gastar a verba de saúde e obras por conta própria.",
+      "plain": "Cidades e estados teriam liberdade para decidir onde aplicar o dinheiro da saúde e de obras, sem autorização da capital.",
+      "analogy": "É como dar o salário livre para a família pagar o que mais precisa, em vez de dar vales separados só para um item.",
+      "agree": "Você acha que o morador e o prefeito sabem se é mais urgente arrumar um posto de saúde ou uma rua.",
+      "disagree": "Você acha que, sem regras firmes da capital, o dinheiro acaba gasto em obras para ganhar votos ou se perde.",
+      "agreeEx": "Na Suécia e no Canadá, governos locais recebem verbas livres para aplicar conforme a necessidade.",
+      "disagreeEx": "Em vários países, ministérios só mandam dinheiro carimbado para projetos que a capital aprovou.",
+      "note": "Ter liberdade para gastar a verba não dispensa prestação de contas aberta ao público.",
+      "ctx": {
+        "brasil": "No Brasil, boa parte da verba que vai às cidades já chega carimbada para áreas fixas de saúde ou ensino.",
+        "estados-unidos": "Nos Estados Unidos, verbas federais costumam exigir regras locais, mas estados disputam repasses livres.",
+        "portugal": "Em Portugal, fundos locais crescem aos poucos, mas grandes verbas ainda seguem metas de Lisboa.",
+        "reino-unido": "No Reino Unido, prefeituras reclamam de ter pouco espaço livre no caixa após cortar gastos obrigatórios.",
+        "europa": "Nos países nórdicos, cidades gerem grande parte do dinheiro público com alta liberdade local.",
+        "america-latina": "Na Colômbia e no Peru, repasses da capital costumam vir com listas rígidas do que pode ser comprado.",
+        "global": "Repasses livres dão agilidade às cidades, enquanto verbas carimbadas garantem metas iguais no país."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_08": {
+      "q": "O parlamento do país deve poder anular leis regionais quando elas contrariarem o plano nacional.",
+      "plain": "O governo nacional teria a palavra final para derrubar regras criadas por estados ou cidades que batam de frente com o plano nacional.",
+      "analogy": "É como a diretoria do prédio poder cancelar uma regra criada por um andar se ela atrapalhar os outros.",
+      "agree": "Você acha que isso evita que uma região trave projetos importantes para o país inteiro.",
+      "disagree": "Você acha que isso apaga o voto de quem mora na região, pois a capital pode desfazer tudo.",
+      "agreeEx": "No Reino Unido e na França, o parlamento nacional pode derrubar ou mudar leis locais.",
+      "disagreeEx": "No Canadá e na Suíça, a lei protege áreas regionais contra cortes do parlamento central.",
+      "note": "Aqui o parlamento anula por política, diferente do juiz que barra uma lei por ferir direitos.",
+      "ctx": {
+        "brasil": "No Brasil, só a justiça derruba uma lei estadual se ela ferir a constituição, não o congresso por vontade política.",
+        "estados-unidos": "Nos Estados Unidos, leis nacionais vencem em temas federais, mas a justiça impede o congresso de invadir áreas estaduais.",
+        "portugal": "Em Portugal, o parlamento e a justiça controlam limites das leis criadas nas regiões das ilhas.",
+        "reino-unido": "No Reino Unido, Londres tem poder formal para vetar ou mudar leis aprovadas na Escócia e em Gales.",
+        "europa": "Na Espanha, o governo central já usou poderes especiais para suspender decisões regionais em crises.",
+        "america-latina": "No Chile, leis regionais dependem do centro. Na Argentina, províncias defendem suas áreas na justiça.",
+        "global": "O ponto chave é se o parlamento nacional manda acima de tudo ou se regiões têm áreas intocáveis."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_09": {
+      "q": "Cidades devem definir onde construir e como usar o solo local, mesmo mudando a regra nacional.",
+      "plain": "Cada município ou região decidiria regras de prédios, bairros e proteção verde local, sem seguir tudo da capital.",
+      "analogy": "É como o próprio bairro decidir a altura máxima dos prédios, em vez de um órgão na capital mandar nisso.",
+      "agree": "Você acha que o clima, o trânsito e o espaço de cada cidade pedem regras feitas perto dali.",
+      "disagree": "Você acha que cidades podem liberar obras demais para atrair empresas e destruir rios e matas vizinhos.",
+      "agreeEx": "Nos Estados Unidos e na Suíça, cidades e cantões definem quase todo o plano de construção.",
+      "disagreeEx": "Em Singapura e nos Países Baixos, o uso do solo segue um plano nacional rigoroso.",
+      "note": "Rios e florestas que cruzam cidades costumam precisar de acordo conjunto entre regiões.",
+      "ctx": {
+        "brasil": "No Brasil, o plano diretor de obras é da cidade, mas leis ambientais nacionais e estaduais põem limites.",
+        "estados-unidos": "Nos Estados Unidos, conselhos de bairro e prefeituras decidem quase tudo sobre altura de prédios e uso da terra.",
+        "portugal": "Em Portugal, planos municipais organizam as cidades, mas seguem regras gerais de proteção do governo central.",
+        "reino-unido": "No Reino Unido, conselhos locais aprovam obras, mas ministros em Londres podem intervir em grandes projetos.",
+        "europa": "Na Holanda, a falta de espaço leva a forte plano nacional. Na Suíça, comunas decidem boa parte do solo.",
+        "america-latina": "Na América Latina, cidades decidem o mapa urbano, mas grandes obras e matas ficam sob leis nacionais.",
+        "global": "Cidades querem liberdade para crescer, mas governos nacionais temem danos que passem de um município ao outro."
+      },
+      "scopeChange": "Substituiu 'licenciamento ambiental' por 'onde construir e como usar o solo local' para evitar termo técnico.",
+      "lowConfidence": []
+    },
+    "estrutura_10": {
+      "q": "O governo central deve reunir a verba dos impostos e repassar às regiões conforme a necessidade.",
+      "plain": "A capital juntaria todo o dinheiro arrecadado e distribuiria para cada região segundo a pobreza e o tamanho dela.",
+      "analogy": "É como a matriz de uma empresa juntar todo o lucro e dividir o orçamento entre as filiais que mais precisam.",
+      "agree": "Você acha que isso corrige diferenças entre regiões ricas e pobres e ajuda áreas em crise.",
+      "disagree": "Você acha que isso cria troca de favores políticos e faz regiões dependerem sempre da capital.",
+      "agreeEx": "Na França e no Reino Unido, o tesouro nacional junta a verba e reparte entre as regiões.",
+      "disagreeEx": "Nos Estados Unidos e na Suíça, cada região arrecada e paga a maior parte do próprio orçamento.",
+      "note": "Regras claras de cálculo ajudam a evitar favores, mas o centro ainda mantém a chave do cofre.",
+      "ctx": {
+        "brasil": "No Brasil, fundos nacionais repassam verba extra aos estados e cidades mais pobres do país.",
+        "estados-unidos": "Nos Estados Unidos, estados mais ricos pagam mais impostos nacionais, mas cada estado banca seus serviços.",
+        "portugal": "Em Portugal, o caixa do país manda verba ao interior. Assim, áreas com menos renda mantêm serviços.",
+        "reino-unido": "No Reino Unido, um cálculo fixo repassa mais verba por pessoa para a Escócia, Gales e Irlanda do Norte.",
+        "europa": "Na Alemanha, estados ricos transferem dinheiro para ajudar estados mais pobres a manter serviços parecidos.",
+        "america-latina": "No Uruguai e no Chile, o governo central concentra o caixa e financia serviços nas regiões.",
+        "global": "Dividir dinheiro pelo centro ajuda regiões pobres, mas pode tirar o estímulo de cada lugar gerar renda."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_11": {
+      "q": "O governo da minha região deve ter tanto poder de decisão quanto o governo nacional.",
+      "plain": "O governo local teria força própria para decidir leis e regras da região, com peso parecido ao da capital.",
+      "analogy": "É como o representante de cada turma ter o mesmo peso nas decisões que a direção da escola.",
+      "agree": "Você acha que países grandes têm realidades locais diferentes que pedem poder próprio de decisão.",
+      "disagree": "Você acha que dar poder demais aos governos regionais divide o país e dificulta regras comuns.",
+      "agreeEx": "Na Espanha, no Canadá e na Alemanha, o orgulho regional e o governo próprio têm muito peso.",
+      "disagreeEx": "Na França, a lei trata o país como um todo único acima das regiões.",
+      "note": "Ter poder próprio na região não significa querer separar ela do resto do país.",
+      "ctx": {
+        "brasil": "No Brasil, culturas regionais são fortes, mas a língua comum e leis centrais mantêm forte peso nacional.",
+        "estados-unidos": "Nos Estados Unidos, muitos cidadãos se veem primeiro pelo país e também têm forte orgulho do próprio estado.",
+        "portugal": "Em Portugal, a identidade nacional é muito antiga, mas Açores e Madeira cultivam forte perfil próprio.",
+        "reino-unido": "No Reino Unido, muitos moradores da Escócia e de Gales valorizam sua identidade local acima da britânica.",
+        "europa": "Na Catalunha e no País Basco, na Espanha, a língua e a cultura locais dão base a forte governo próprio.",
+        "america-latina": "Em países dos Andes como Bolívia e Peru, culturas regionais e povos locais pedem mais voz política.",
+        "global": "Países grandes lidam com a tensão entre celebrar identidades locais e manter um projeto nacional comum."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_12": {
+      "q": "Hospitais públicos devem seguir regras únicas e chefia do ministério nacional da saúde.",
+      "plain": "O sistema público de saúde seria gerido do mesmo jeito pela capital, em vez de mudar de estado para estado.",
+      "analogy": "É como uma rede de hospitais ter uma só diretoria nacional, em vez de cada cidade mandar no seu.",
+      "agree": "Você acha que isso garante o mesmo atendimento em qualquer cidade e barateia a compra de remédios.",
+      "disagree": "Você acha que chefes longe do local demoram para agir e ignoram doenças típicas de cada região.",
+      "agreeEx": "Em Portugal e na Nova Zelândia, o serviço público de saúde tem gestão centralizada.",
+      "disagreeEx": "No Canadá e na Espanha, cada província ou região administra os próprios hospitais.",
+      "note": "O governo nacional ainda pode comprar vacinas para todos enquanto cidades gerem os postos.",
+      "ctx": {
+        "brasil": "No Brasil, o sistema público tem regras nacionais, mas prefeituras e estados cuidam dos postos e hospitais.",
+        "estados-unidos": "Nos Estados Unidos, a saúde pública mistura regras nacionais de ajuda com programas bem diferentes por estado.",
+        "portugal": "Em Portugal, o Serviço Nacional de Saúde tem comando central único para hospitais e centros de saúde.",
+        "reino-unido": "No Reino Unido, o sistema público de saúde é separado entre Inglaterra, Escócia, Gales e Irlanda do Norte.",
+        "europa": "Na Espanha, cada região gere seus hospitais. Na França, o plano hospitalar vem mais do centro.",
+        "america-latina": "Na Costa Rica, um órgão nacional único cuida da saúde pública. Na Argentina, províncias gerem hospitais.",
+        "global": "Centralizar a saúde garante padrão único, mas gerir por região adapta o serviço às filas locais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_13": {
+      "q": "Se a maioria de uma região votar em paz para se separar, o país deve aceitar.",
+      "plain": "Moradores de uma região teriam o direito de formar um novo país se aprovarem isso por voto pacífico e claro.",
+      "analogy": "É como um sócio poder sair amigavelmente de uma empresa se a maioria da equipe dele aprovar.",
+      "agree": "Você acha que nenhum povo deve ser obrigado a ficar dentro de um país contra a sua vontade.",
+      "disagree": "Você acha que aceitar separações coloca o território em risco e pode prejudicar minorias que queriam ficar.",
+      "agreeEx": "O Canadá e o Reino Unido aceitaram votações oficiais de separação no Quebec e na Escócia.",
+      "disagreeEx": "A maioria dos países, como Espanha e Brasil, proíbe na lei qualquer separação de território.",
+      "note": "Esse é o limite máximo de liberdade para uma região decidir o próprio destino político.",
+      "ctx": {
+        "brasil": "No Brasil, a constituição diz que o país é inseparável e proíbe qualquer estado de sair da união.",
+        "estados-unidos": "Nos Estados Unidos, após a guerra civil, a justiça firmou que nenhum estado pode se separar sozinho.",
+        "portugal": "Em Portugal, a constituição define o território como único e proíbe a criação de partidos separatistas.",
+        "reino-unido": "No Reino Unido, Londres autorizou um voto oficial na Escócia em 2014, onde a maioria escolheu ficar.",
+        "europa": "Na Espanha, a justiça barrou o voto de separação da Catalunha porque a constituição proíbe dividir o país.",
+        "america-latina": "Na América Latina, a lei proíbe dividir países. O medo é causar guerras e brigas de fronteira.",
+        "global": "Poucos países deixam uma região votar para sair. Quase todos temem quebrar o mapa do país."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_14": {
+      "q": "Um único governo nacional forte funciona melhor do que dividir o poder entre estados e cidades.",
+      "plain": "Concentrar decisões em um nível só traria mais rapidez e clareza do que ter vários governos mandando juntos.",
+      "analogy": "É como um projeto ter um único gerente responsável por tudo, em vez de três comitês dividindo a culpa.",
+      "agree": "Você acha que fica claro quem cobrar quando algo dá errado, evitando jogo de empurra entre chefes.",
+      "disagree": "Você acha que concentrar poder demais abre espaço para abusos e mata boas ideias que nascem nas cidades.",
+      "agreeEx": "Dinamarca, Irlanda e Japão funcionam bem com um governo nacional central forte.",
+      "disagreeEx": "Suíça, Alemanha e Estados Unidos dividem o poder em vários níveis para evitar abusos.",
+      "note": "Esse modelo de governo único costuma funcionar melhor em países menores e mais parecidos.",
+      "ctx": {
+        "brasil": "No Brasil, prefeitos, governadores e presidente dividem tarefas, o que gera dúvidas sobre quem culpar por falhas.",
+        "estados-unidos": "Nos Estados Unidos, dividir o poder entre estados e país evita abusos, mas trava respostas rápidas em crises.",
+        "portugal": "Em Portugal, o governo central responde pela maior parte das áreas, facilitando saber quem decide.",
+        "reino-unido": "No Reino Unido, decisões rápidas vêm de Londres, embora divisões regionais tenham crescido desde 1999.",
+        "europa": "Países pequenos como Irlanda e Dinamarca funcionam com menos níveis de poder. A Alemanha divide tudo.",
+        "america-latina": "No Uruguai e na Costa Rica, o governo central concentra decisões de um território menor.",
+        "global": "Um centro forte age mais rápido, mas dividir o poder cria travas contra um chefe autoritário."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_15": {
+      "q": "Regiões com menos moradores devem ter vagas iguais no senado para equilibrar o poder das maiores.",
+      "plain": "O parlamento teria uma casa onde regiões pequenas e grandes têm o mesmo peso, barrando o domínio das mais cheias.",
+      "analogy": "É como cada turma da escola ter um voto igual no conselho, além da votação pelo total de alunos.",
+      "agree": "Você acha que isso impede que poucas regiões cheias de gente mandem em tudo e esqueçam o resto.",
+      "disagree": "Você acha injusto o voto de quem mora num lugar pequeno valer muito mais do que o da cidade grande.",
+      "agreeEx": "Nos Estados Unidos, Austrália e Brasil, todos os estados têm o mesmo número de senadores.",
+      "disagreeEx": "Em Portugal e na Suécia, há só uma câmara, com vagas divididas pelo total de moradores.",
+      "note": "Essa regra mostra o choque entre dar peso igual a cada território ou a cada eleitor.",
+      "ctx": {
+        "brasil": "No Brasil, cada estado elege três senadores, tanto os estados menores quanto os mais populosos.",
+        "estados-unidos": "Nos Estados Unidos, cada estado tem dois senadores, dando enorme peso a estados com pouca gente.",
+        "portugal": "Em Portugal, existe só uma câmara no parlamento, e as vagas seguem o número de eleitores por região.",
+        "reino-unido": "No Reino Unido, só a câmara eleita manda de fato, e seus distritos têm tamanhos parecidos de eleitores.",
+        "europa": "Na Suíça, o conselho dos estados dá peso igual aos cantões. A Suécia usa uma câmara só por população.",
+        "america-latina": "Na Argentina e no México, senadores representam províncias e estados por igual. No Chile, mudou para peso misto.",
+        "global": "Países federais usam o senado para proteger regiões menores contra o peso das grandes metrópoles."
+      },
+      "scopeChange": "Usou 'senado' em vez de 'segunda câmara legislativa' para ficar mais claro.",
+      "lowConfidence": []
+    },
+    "estrutura_16": {
+      "q": "As taxas de impostos devem ser iguais no país todo, sem regiões baixando imposto para competir.",
+      "plain": "Impostos sobre compras, renda e empresas teriam o mesmo valor no país inteiro, evitando brigas para atrair fábricas.",
+      "analogy": "É como proibir que filiais da mesma loja façam descontos entre si só para roubar clientes da outra.",
+      "agree": "Você acha que acabar com essa disputa evita que governos locais fiquem sem dinheiro para escolas e postos.",
+      "disagree": "Você acha que baixar impostos ajuda regiões mais pobres a atrair empregos e força chefes a gastar menos.",
+      "agreeEx": "Vários países europeus cobram uma taxa única nacional de imposto sobre vendas e renda.",
+      "disagreeEx": "Nos Estados Unidos e na Suíça, regiões baixam impostos para atrair firmas e gente.",
+      "note": "Mesmo quem quer taxas iguais costuma aceitar pequenas ajudas para áreas muito pobres.",
+      "ctx": {
+        "brasil": "No Brasil, estados brigam oferecendo descontos de impostos para fábricas, o que levou a reformas recentes.",
+        "estados-unidos": "Nos Estados Unidos, estados como Flórida e Texas atraem moradores e firmas com imposto de renda zero.",
+        "portugal": "Em Portugal, quase todas as taxas são nacionais, com descontos leves nas ilhas dos Açores e Madeira.",
+        "reino-unido": "No Reino Unido, quase todos os impostos têm taxa igual, com pequena diferença na renda da Escócia.",
+        "europa": "Na Suíça, cantões competem com impostos baixos. Na França, as taxas principais valem igual no país todo.",
+        "america-latina": "No Uruguai e no Chile, taxas de impostos valem no país inteiro, sem guerra entre regiões.",
+        "global": "Competição de impostos atrai empresas a regiões menores, mas pode reduzir a verba para serviços públicos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_17": {
+      "q": "Regras regionais sobre assuntos locais devem valer mais ali do que ordens gerais da capital.",
+      "plain": "Quando o tema afeta só a região, a decisão feita perto das pessoas deve vencer a regra genérica do governo central.",
+      "analogy": "É como o time da loja resolver o problema do cliente na hora, chamando a matriz só se for algo maior.",
+      "agree": "Você acha que problemas locais funcionam melhor quando resolvidos por quem está perto e entende o caso.",
+      "disagree": "Você acha que isso abre brecha para chefes locais fugirem de regras básicas feitas para proteger todos.",
+      "agreeEx": "Na Suíça e na Alemanha, a lei manda resolver no nível local tudo o que ele der conta.",
+      "disagreeEx": "Em países de centro forte, as ordens da capital sempre vencem as regras da cidade.",
+      "note": "Mesmo assim, tarefas de escala nacional como defesa e moeda ficam com o governo do país.",
+      "ctx": {
+        "brasil": "No Brasil, leis do país detalham muito o dia a dia, deixando pouco espaço para regras próprias das cidades.",
+        "estados-unidos": "Nos Estados Unidos, a constituição diz que poderes não dados ao país ficam com os estados e o povo.",
+        "portugal": "Em Portugal, câmaras municipais cuidam de regras da rua, mas leis nacionais limitam o que podem mudar.",
+        "reino-unido": "No Reino Unido, assuntos locais de saúde e moradia passam cada vez mais às prefeituras e regiões.",
+        "europa": "A União Europeia e países como a Alemanha usam a regra de decidir o mais perto possível do cidadão.",
+        "america-latina": "Na Colômbia e no Peru, governos locais ganham tarefas, mas muitas regras ainda vêm dos ministérios.",
+        "global": "Decidir perto do cidadão dá agilidade local, enquanto ordens centrais mantêm o país alinhado."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_18": {
+      "q": "O governo do país deve poder intervir numa região que quebrar ou descumprir a lei nacional.",
+      "plain": "A capital poderia assumir por um tempo o comando de um estado ou cidade em crise grave de contas ou ordem.",
+      "analogy": "É como a matriz assumir a direção de uma filial endividada até colocar as contas e as regras em dia.",
+      "agree": "Você acha que isso impede que a bagunça financeira ou abusos de um lugar prejudiquem o país todo.",
+      "disagree": "Você acha que isso dá ao presidente uma arma perigosa para tirar do cargo rivais eleitos na região.",
+      "agreeEx": "Em vários países unitários, o centro pode afastar prefeitos e gerir cidades quebradas.",
+      "disagreeEx": "Em federações rígidas, só os eleitores ou a justiça local podem tirar um chefe regional.",
+      "note": "Em democracias, o chefe não age só. O parlamento e os juízes têm que aprovar a ação.",
+      "ctx": {
+        "brasil": "No Brasil, o presidente só intervém num estado em casos extremos e com aval rápido do congresso.",
+        "estados-unidos": "Nos Estados Unidos, a capital não pode assumir um estado quebrado, embora estados possam intervir em cidades.",
+        "portugal": "Em Portugal, o governo central só pode dissolver câmaras municipais por faltas graves previstas em lei.",
+        "reino-unido": "No Reino Unido, Londres já mandou interventores assumirem o caixa de cidades que declararam falência.",
+        "europa": "Na Espanha, o governo central assumiu por um tempo o governo da Catalunha com aval do senado em 2017.",
+        "america-latina": "Na Argentina, a intervenção federal em províncias foi muito usada no passado, hoje exige lei do congresso.",
+        "global": "Intervir salva contas em colapso, mas também pode virar arma política contra governos locais rivais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_19": {
+      "q": "Cidades e vilas devem poder escolher seu modelo de governo local e votações sem pedir licença.",
+      "plain": "Cada cidade escolheria seu próprio jeito de funcionar. Ela definiria seus conselhos e suas votações locais.",
+      "analogy": "É como cada bairro poder montar sua associação e forma de votar da maneira que funcionar melhor ali.",
+      "agree": "Você acha que vilas pequenas e cidades gigantes precisam de jeitos diferentes para funcionar e ouvir o povo.",
+      "disagree": "Você acha que faltar um modelo único abre espaço para regras eleitorais confusas e chefes mandões.",
+      "agreeEx": "Vilas da Nova Inglaterra nos EUA e comunas da Suíça fazem assembleias locais próprias.",
+      "disagreeEx": "Em muitos países, uma lei nacional fixa o mesmo formato de prefeitura para todas as cidades.",
+      "note": "Mesmo com formatos próprios, as cidades mantêm regras básicas de voto limpo e contas abertas.",
+      "ctx": {
+        "brasil": "No Brasil, toda cidade tem o mesmo desenho de prefeito e câmara de vereadores, definido na lei do país.",
+        "estados-unidos": "Nos Estados Unidos, cidades escolhem entre ter prefeito forte, gerente contratado ou assembleia aberta.",
+        "portugal": "Em Portugal, todas as cidades e freguesias seguem o mesmo formato de órgãos eleitos na lei nacional.",
+        "reino-unido": "No Reino Unido, algumas cidades escolhem ter prefeito eleito direto e outras preferem conselhos locais.",
+        "europa": "Na Suíça, cada comuna organiza assembleias de moradores ou parlamentos locais do seu próprio jeito.",
+        "america-latina": "Na América Latina, a maioria dos países adota um modelo igual de prefeitura fixado pela lei nacional.",
+        "global": "Modelos locais livres testam novas ideias, enquanto um desenho único facilita o controle e o voto."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "estrutura_20": {
+      "q": "Grandes obras de estradas, energia e internet devem ter um plano único do governo do país.",
+      "plain": "Rodovias, trens, usinas e redes de dados seguiriam um projeto nacional central, em vez de planos soltos por região.",
+      "analogy": "É como fazer todos os trilhos de trem do país na mesma largura, em vez de cada região usar um tamanho.",
+      "agree": "Você acha que isso liga o país todo, barateia obras e impede que uma região trave a ligação com a vizinha.",
+      "disagree": "Você acha que planos feitos longe ignoram obras urgentes do interior e favorecem áreas perto do poder.",
+      "agreeEx": "França e Japão planejaram suas redes de trens rápidos e energia de forma centralizada.",
+      "disagreeEx": "Nos Estados Unidos e na Alemanha, estados cuidam de boa parte das estradas e licitações de energia.",
+      "note": "Mesmo quando a capital faz o plano único, empresas e governos locais podem ajudar a construir.",
+      "ctx": {
+        "brasil": "No Brasil, rodovias e linhas de energia seguem planos do governo do país, com apoio de governos estaduais.",
+        "estados-unidos": "Nos Estados Unidos, o país financia rodovias interestaduais, mas estados decidem muitas obras e redes locais.",
+        "portugal": "Em Portugal, planos de rodovias, energia e trens são decididos pelo governo central em Lisboa.",
+        "reino-unido": "No Reino Unido, grandes linhas de trem e energia têm plano nacional, com disputa sobre quanto vai fora de Londres.",
+        "europa": "Na França, o centro planejou trens e energia nuclear. Na Alemanha, estados negociam traçados com o centro.",
+        "america-latina": "Na América Latina, grandes obras de estrada e energia costumam depender de verba e plano da capital.",
+        "global": "Planejar pelo centro liga melhor o país inteiro, mas pode esquecer prioridades de regiões mais distantes."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

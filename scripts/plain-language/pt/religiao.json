@@ -1,0 +1,425 @@
+{
+  "axisId": "religiao",
+  "items": {
+    "religiao_01": {
+      "q": "As leis do país devem seguir apenas razões civis, deixando regras de fé de lado.",
+      "plain": "Decisões que valem para todo mundo usam argumentos práticos e civis, e não textos sagrados de uma religião.",
+      "analogy": "É como decidir as regras de trânsito pela segurança da rua, e não pelo livro de regras de uma igreja.",
+      "agree": "Você acha que leis neutras tratam igual quem tem fé e quem não segue religião.",
+      "disagree": "Você acha que valores religiosos tradicionais ajudam a guiar leis justas para a sociedade.",
+      "agreeEx": "Países onde a constituição proíbe leis baseadas em textos sagrados, como França e Uruguai.",
+      "disagreeEx": "Países onde leis sobre família ou feriados seguem regras religiosas tradicionais.",
+      "note": "Fala das leis do governo, não proíbe ninguém de praticar sua fé.",
+      "ctx": {
+        "brasil": "No Brasil, a Constituição diz que o governo não tem religião oficial desde 1891, mas grupos debatem esse limite.",
+        "estados-unidos": "Nos Estados Unidos, a lei proíbe religião oficial, mas políticos e juízes debatem o papel da fé nas leis.",
+        "portugal": "Em Portugal, o governo é separado das igrejas, mas coopera com religiões em feriados e temas sociais.",
+        "reino-unido": "No Reino Unido, a Igreja da Inglaterra tem bispos no parlamento, mas as leis são quase todas civis.",
+        "europa": "Na França, leis seguem separação rígida da fé. Na Alemanha e Itália, tradições cristãs ainda pesam no debate.",
+        "america-latina": "O Uruguai separa governo e fé há mais de cem anos. Outros países mantêm mais laços com igrejas.",
+        "global": "Cada país escolhe entre manter o governo longe da religião ou dar espaço para valores de fé."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_02": {
+      "q": "Escolas públicas devem poder dar aulas opcionais de religião quando os pais quiserem.",
+      "plain": "A escola paga por impostos daria aula de fé só para quem pedir.",
+      "analogy": "É como a escola oferecer uma aula extra de música ou xadrez só para os alunos que se inscreverem.",
+      "agree": "Você acha que famílias religiosas têm direito a esse apoio na escola pública sem pagar colégio particular.",
+      "disagree": "Você acha que a escola pública é de todos e ensinar religião cabe às famílias e igrejas.",
+      "agreeEx": "Na Alemanha e em Portugal, escolas públicas oferecem aula opcional de religião.",
+      "disagreeEx": "Na França e nos Estados Unidos, escolas públicas proíbem aulas confessionais.",
+      "note": "A aula é opcional. Ninguém seria obrigado a participar contra a vontade.",
+      "ctx": {
+        "brasil": "No Brasil, escolas públicas devem oferecer ensino religioso opcional, mas há briga se a aula pode pregar uma fé.",
+        "estados-unidos": "Nos Estados Unidos, professores de escola pública não podem dar aula de fé, mas clubes de alunos são livres.",
+        "portugal": "Em Portugal, alunos de escola pública escolhem se querem cursar Educação Moral e Religiosa.",
+        "reino-unido": "No Reino Unido, escolas públicas dão aulas sobre várias religiões e muitas escolas ligadas a igrejas são públicas.",
+        "europa": "Na França, escolas públicas não têm aula de religião. Na Áustria e Alemanha há aulas opcionais de fé.",
+        "america-latina": "No Uruguai, escolas públicas são totalmente civis. No Peru e na Colômbia, aulas de religião são comuns.",
+        "global": "Países decidem se a escola pública ensina religião de forma opcional ou deixa isso só para as famílias."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_03": {
+      "q": "Igrejas e templos devem pagar os mesmos impostos que outros grupos sobre imóveis e lucros.",
+      "plain": "Prédios comerciais e ganhos em dinheiro de grupos religiosos pagariam imposto como qualquer clube ou associação.",
+      "analogy": "É como cobrar a mesma taxa de luz e lixo de todos os prédios da rua, sem dar desconto por fé.",
+      "agree": "Você acha injusto dar desconto de imposto a igrejas enquanto outras entidades pagam a conta.",
+      "disagree": "Você acha que cobrar impostos de templos atrapalha ações sociais gratuitas que ajudam muita gente pobre.",
+      "agreeEx": "Países que cobram imposto sobre imóveis alugados ou negócios comerciais ligados a igrejas.",
+      "disagreeEx": "Países que dão imunidade de impostos para templos, terrenos e rendas de igrejas.",
+      "note": "Ações sociais comprovadas poderiam seguir com desconto, como qualquer projeto social sem fins de lucro.",
+      "ctx": {
+        "brasil": "No Brasil, templos não pagam impostos sobre renda e prédios ligados à fé, o que gera debate sobre negócios.",
+        "estados-unidos": "Nos Estados Unidos, igrejas não pagam impostos se seguirem regras de entidade social e não apoiarem candidatos.",
+        "portugal": "Em Portugal, igrejas têm corte de imposto para cultos e ajuda social, mas pagam em negócios.",
+        "reino-unido": "No Reino Unido, igrejas registradas como obras de ajuda ganham corte de imposto para manter prédios.",
+        "europa": "Na Alemanha, o governo cobra um imposto opcional dos fiéis e repassa às igrejas. Na França, o governo não financia cultos.",
+        "america-latina": "Na maior parte da região, templos não pagam imposto predial, mas empresas ligadas a igrejas costumam pagar.",
+        "global": "Governos escolhem se igrejas ficam livres de impostos ou se pagam como qualquer empresa quando lucram."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_04": {
+      "q": "As leis do país ficam melhores quando honram os valores e a fé do povo.",
+      "plain": "Leis e instituições públicas usam como base os valores morais da religião tradicional do país, em vez de seguir só regras civis.",
+      "analogy": "É como o estatuto de um clube antigo seguir os princípios morais que os fundadores trouxeram de sua igreja.",
+      "agree": "Você acha que essa tradição une as pessoas e lembra valores morais importantes para a comunidade.",
+      "disagree": "Você acha que dar destaque a uma fé faz quem tem outra crença se sentir deixado de lado.",
+      "agreeEx": "Constituições na Europa e na América Latina que citam a herança religiosa do país.",
+      "disagreeEx": "Países que tiram qualquer referência religiosa de leis, hinos e prédios públicos.",
+      "note": "Não obriga ninguém a ter fé. Trata do peso dado aos valores religiosos nas leis e instituições.",
+      "ctx": {
+        "brasil": "No Brasil, a Constituição cita a proteção de Deus no início, mas garante respeito a todas as crenças.",
+        "estados-unidos": "Nos Estados Unidos, notas de dinheiro e juramentos citam Deus, mas leis não podem criar igreja oficial.",
+        "portugal": "Em Portugal, datas e tradições católicas fazem parte da cultura, junto com a liberdade de outras fés.",
+        "reino-unido": "No Reino Unido, o rei é chefe da Igreja da Inglaterra, mesmo com grande parte do povo sem prática religiosa.",
+        "europa": "Irlanda e Polônia destacam tradições cristãs na lei. França e República Tcheca mantêm cultura pública bem secular.",
+        "america-latina": "Muitos países mantêm referências cristãs na cultura cívica, enquanto o Uruguai retirou nomes religiosos de feriados.",
+        "global": "Nações decidem se mantêm suas raízes religiosas visíveis nas leis ou se adotam postura neutra."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_05": {
+      "q": "Cruzes, bíblias e imagens de fé fixas devem sair de tribunais e prédios públicos.",
+      "plain": "Lugares onde o governo atende e julga o povo ficariam livres de símbolos de fé na parede.",
+      "analogy": "É como deixar a sala do juiz de um jogo livre de bandeiras de times, para todos confiarem.",
+      "agree": "Você acha que um prédio sem símbolos mostra na hora que todos serão tratados de forma justa.",
+      "disagree": "Você acha que esses símbolos fazem parte da história local e não ofendem quem pensa diferente.",
+      "agreeEx": "Tribunais e escolas públicas da França e do Uruguai, onde símbolos fixos são proibidos.",
+      "disagreeEx": "Parlamentos e tribunais da Itália, Polônia e Brasil, que ainda mantêm crucifixos em algumas salas.",
+      "note": "Fala de objetos fixos do prédio público, não de colares ou roupas pessoais de quem entra lá.",
+      "ctx": {
+        "brasil": "No Brasil, tribunais e câmaras ainda têm crucifixos e bíblias, mas grupos pedem a retirada para garantir neutralidade.",
+        "estados-unidos": "Nos Estados Unidos, juízes proibiram placas com os Dez Mandamentos em tribunais, mas mantiveram símbolos históricos antigos.",
+        "portugal": "Em Portugal, crucifixos não são obrigatórios em prédios públicos, mas aparecem em locais antigos por tradição.",
+        "reino-unido": "No Reino Unido, prédios históricos mantêm símbolos cristãos tradicionais, mas novos órgãos seguem padrão neutro.",
+        "europa": "Na França, nenhum prédio público pode ter símbolo de fé. Na Itália, a corte europeia permitiu crucifixos em escolas.",
+        "america-latina": "O Uruguai proíbe símbolos religiosos em prédios do governo. Outros países vizinhos mantêm imagens em tribunais.",
+        "global": "O debate decide se símbolos religiosos em prédios públicos mostram história local ou ferem quem não crê."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_06": {
+      "q": "Hospitais, escolas e abrigos de igrejas devem receber verba pública como outros grupos sociais.",
+      "plain": "O governo pode contratar e pagar entidades religiosas que já cuidam de doentes, alunos ou moradores de rua.",
+      "analogy": "É como a prefeitura pagar a cozinha de uma igreja do bairro que já serve cem refeições por dia.",
+      "agree": "Você acha que essas redes já estão nos bairros e ajudam quem precisa com menos demora.",
+      "disagree": "Você acha que dinheiro de todos não deve ir para grupos que escolhem equipe ou regras pela própria fé.",
+      "agreeEx": "Na Alemanha e no Reino Unido, hospitais e abrigos ligados a igrejas recebem dinheiro público.",
+      "disagreeEx": "Países onde a lei barra envio de verba do governo para grupos de fé.",
+      "note": "Fala só de pagar pelo serviço feito ao povo, e não por cultos ou templos.",
+      "ctx": {
+        "brasil": "No Brasil, o governo paga Santas Casas, abrigos e clínicas ligadas a igrejas que atendem pelo sistema público.",
+        "estados-unidos": "Nos Estados Unidos, abrigos e hospitais religiosos recebem verba pública se não usarem o dinheiro para pregar.",
+        "portugal": "Em Portugal, muitas creches e casas de idosos são ligadas à Igreja e recebem apoio do governo.",
+        "reino-unido": "No Reino Unido, entidades de fé que ajudam pobres e sem-teto concorrem a verbas públicas como grupos civis.",
+        "europa": "Na Alemanha, redes sociais ligadas às igrejas operam grande parte dos hospitais com dinheiro do seguro público.",
+        "america-latina": "Em vários países da região, igrejas gerem abrigos e escolas com ajuda financeira das prefeituras.",
+        "global": "Governos escolhem entre usar a rede social das igrejas com dinheiro público ou atender só por órgãos civis."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_07": {
+      "q": "Saúde pública, ciência e ensino de saúde devem seguir só provas médicas, sem vetos religiosos.",
+      "plain": "Quando ciência e crença batem de frente, vacinas, remédios e informações de saúde seguem os dados médicos.",
+      "analogy": "É como escolher o remédio de uma emergência pelo teste do laboratório, e não pela opinião de um grupo.",
+      "agree": "Você acha que pacientes e jovens precisam de informação segura e baseada em testes reais.",
+      "disagree": "Você acha que temas como começo da vida e moral também envolvem valores humanos além dos testes médicos.",
+      "agreeEx": "Países que definem vacinas, tratamentos e cartilhas de saúde apenas por conselhos médicos.",
+      "disagreeEx": "Países onde regras de saúde reprodutiva e pesquisa seguem limites de doutrinas religiosas.",
+      "note": "Trata das regras do sistema público de saúde e pesquisa, não das escolhas pessoais do paciente.",
+      "ctx": {
+        "brasil": "No Brasil, planos de saúde reprodutiva, células-tronco e cartilhas nas escolas geram forte debate entre médicos e igrejas.",
+        "estados-unidos": "Nos Estados Unidos, grupos religiosos já contestaram planos de saúde que cobrem remédios para evitar gravidez.",
+        "portugal": "Em Portugal, leis de saúde e pesquisa avançaram por voto popular e do parlamento seguindo critérios médicos.",
+        "reino-unido": "No Reino Unido, pesquisas com embriões e regras de saúde seguem conselhos científicos com debate ético aberto.",
+        "europa": "Países do norte seguem só regras médicas. Polônia e Malta põem limites de fé em temas de saúde.",
+        "america-latina": "Na região, programas de saúde sexual e acesso a métodos médicos enfrentam disputa entre médicos e setores de fé.",
+        "global": "O dilema opõe decisões guiadas só por dados médicos contra limites éticos ligados a tradições religiosas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_08": {
+      "q": "Médicos e servidores públicos devem poder recusar tarefas que firam sua crença.",
+      "plain": "Ninguém no serviço público ou em clínicas seria obrigado por lei a fazer algo que vai contra sua crença.",
+      "analogy": "É como um funcionário pedir para trocar de tarefa com um colega quando um serviço fere seus princípios.",
+      "agree": "Você acha que ninguém deve ser forçado a escolher entre o emprego e sua fé mais profunda.",
+      "disagree": "Você acha que, se o médico ou servidor recusa, quem fica sem atendimento garantido por lei é o cidadão.",
+      "agreeEx": "Leis que permitem a médicos recusar procedimentos específicos por motivo religioso, como no Reino Unido.",
+      "disagreeEx": "Regras em países como a Suécia, onde todo médico público deve cumprir os serviços previstos em lei.",
+      "note": "Não impede o serviço de existir, discute se o profissional individual pode dizer não.",
+      "ctx": {
+        "brasil": "No Brasil, médicos podem recusar abortos legais por consciência, desde que outro profissional atenda a paciente.",
+        "estados-unidos": "Nos Estados Unidos, a lei protege médicos e escolas de fé que recusam tarefas contrárias à sua crença.",
+        "portugal": "Em Portugal, médicos têm direito de recusar participar de abortos ou morte assistida por convicção pessoal.",
+        "reino-unido": "No Reino Unido, médicos podem recusar certos atos por fé, mas servidores civis devem atender todos os casais.",
+        "europa": "Na Suécia, médicos não podem recusar serviços legais. Na Itália, grande parte dos médicos usa esse direito de recusa.",
+        "america-latina": "Em países como Chile e Colômbia, cortes discutem até onde médicos e clínicas podem recusar atendimentos por fé.",
+        "global": "Leis buscam equilíbrio entre proteger a fé do profissional e garantir o atendimento ao cidadão."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_09": {
+      "q": "Aulas de ciências na escola pública devem ensinar só ciência, deixando a fé de fora.",
+      "plain": "A escola pública ensina evolução na aula de biologia, e deixa ideias de fé fora dessa aula.",
+      "analogy": "É como usar telescópios e contas na aula de astronomia, deixando mitos antigos para a aula de história.",
+      "agree": "Você acha que aula de ciência precisa mostrar o que foi testado com provas e experimentos.",
+      "disagree": "Você acha que as famílias devem poder pedir que a escola apresente também a visão religiosa da criação.",
+      "agreeEx": "Currículos da Europa e dos Estados Unidos que proíbem ensinar criacionismo como ciência.",
+      "disagreeEx": "Escolas ou regiões que incluem textos religiosos sobre a origem humana junto à biologia.",
+      "note": "Não proíbe falar de religiões em aulas de história ou cultura, só na aula de ciências.",
+      "ctx": {
+        "brasil": "No Brasil, o ensino de evolução segue nas aulas de biologia, mas alguns projetos locais tentam incluir o criacionismo.",
+        "estados-unidos": "Nos Estados Unidos, tribunais proibiram ensinar criacionismo nas aulas de ciências das escolas públicas.",
+        "portugal": "Em Portugal, a aula de ciências segue apenas a teoria da evolução, sem explicações religiosas.",
+        "reino-unido": "No Reino Unido, escolas públicas que recebem verba oficial são proibidas de ensinar criacionismo como fato científico.",
+        "europa": "Na maior parte da Europa, aulas de ciências ensinam só evolução, e crenças ficam na aula de religião.",
+        "america-latina": "Na região, escolas ensinam evolução em ciências, mas há debates em colégios ligados a igrejas.",
+        "global": "Quase todos os países separam ciência e fé na escola, mas disputas sobre evolução ainda existem."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_10": {
+      "q": "Líderes de fé devem poder guiar leis e decisões políticas do país com seus valores.",
+      "plain": "Padres, pastores e grupos religiosos teriam peso direto para orientar projetos de lei e decisões do governo.",
+      "analogy": "É como líderes de uma tradição do bairro ajudarem a definir as regras gerais da cidade.",
+      "agree": "Você acha que igrejas falam por milhões de fiéis e trazem bons valores ao debate.",
+      "disagree": "Você acha que, quando líderes religiosos guiam leis, quem tem outra fé ou nenhuma acaba perdendo direitos.",
+      "agreeEx": "Partidos cristãos na Alemanha e conselhos religiosos que debatem leis em vários países.",
+      "disagreeEx": "Países onde falas de fé ficam fora das leis e das votações do parlamento.",
+      "note": "Fala do peso direto de líderes religiosos nas leis, não proíbe ninguém de expressar sua fé.",
+      "ctx": {
+        "brasil": "No Brasil, lideranças religiosas têm grande peso no Congresso e participam de debates sobre leis e costumes.",
+        "estados-unidos": "Nos Estados Unidos, pastores e grupos de fé influenciam eleições, mas igrejas perdem descontos se apoiarem candidatos.",
+        "portugal": "Em Portugal, líderes de igrejas opinam sobre temas sociais e éticos, sem formar bancadas religiosas no parlamento.",
+        "reino-unido": "No Reino Unido, bispos opinam e votam na Câmara dos Lordes em debates sobre pobreza e ética.",
+        "europa": "Partidos cristãos governaram vários países da Europa, unindo fé e voto livre.",
+        "america-latina": "Na região, líderes católicos e evangélicos têm voz forte em debates sobre família, pobreza e educação.",
+        "global": "Democracias permitem a voz de grupos religiosos na política, mas debatem o limite dessa influência."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_11": {
+      "q": "Verba pública não deve pagar padres ou pastores para atuar em quartéis, prisões e câmaras.",
+      "plain": "O apoio espiritual em hospitais ou quartéis seria pago pelas próprias igrejas ou feito por voluntários, não com impostos.",
+      "analogy": "É como o paciente chamar um líder de sua fé no hospital, sem a prefeitura pagar o salário dele.",
+      "agree": "Você acha injusto usar imposto de todo mundo para pagar o salário de líderes de algumas religiões.",
+      "disagree": "Você acha que soldados, presos e doentes têm direito ao apoio espiritual garantido pelo governo.",
+      "agreeEx": "Locais públicos onde a visita de fé é só voluntária, feita sem salário do governo.",
+      "disagreeEx": "Forças Armadas do Brasil e dos Estados Unidos, que pagam salários para capelães militares.",
+      "note": "Não proíbe visitas religiosas voluntárias em hospitais ou quartéis, só o pagamento com impostos.",
+      "ctx": {
+        "brasil": "No Brasil, as Forças Armadas e polícias militares têm padres e pastores concursados pagos com dinheiro público.",
+        "estados-unidos": "Nos Estados Unidos, o Congresso e as Forças Armadas contratam e pagam líderes de várias religiões.",
+        "portugal": "Em Portugal, há serviço religioso pago para hospitais, prisões e militares, aberto a várias confissões.",
+        "reino-unido": "No Reino Unido, hospitais públicos e prisões mantêm equipes espirituais pagas de várias fés e até humanistas.",
+        "europa": "A França paga capelães só em quartéis e prisões fechadas para garantir acesso à fé. Outros países pagam mais amplamente.",
+        "america-latina": "Na região, exércitos costumam ter padres pagos pelo governo, enquanto o Uruguai cortou esses cargos.",
+        "global": "O debate decide se o governo deve pagar por apoio espiritual em locais fechados ou deixar isso com voluntários."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_12": {
+      "q": "Quando a fé perde força, caem o respeito, o dever e os laços de família.",
+      "plain": "Longe da força da religião na vida pública, o povo ficaria mais frio e egoísta.",
+      "analogy": "É como um bairro onde ninguém mais participa das festas e tradições da rua e cada um vive isolado.",
+      "agree": "Você acha que tradições de fé incentivam caridade, união familiar e cuidado com o próximo.",
+      "disagree": "Você acha que países pouco religiosos, como Japão e Suécia, têm baixo crime e forte solidariedade.",
+      "agreeEx": "Pensadores que ligam a queda da prática religiosa ao aumento da solidão e da crise moral.",
+      "disagreeEx": "Países nórdicos com pouca prática religiosa, mas com alto respeito social e ajuda mútua.",
+      "note": "Avalia o efeito da fé na união social, não julga a bondade individual de quem não crê.",
+      "ctx": {
+        "brasil": "No Brasil, cresce o número de pessoas sem religião, enquanto igrejas seguem como forte rede de apoio nos bairros.",
+        "estados-unidos": "Nos Estados Unidos, pesquisas mostram queda de frequentadores de igrejas e debate sobre aumento da solidão.",
+        "portugal": "Em Portugal, a prática religiosa caiu entre os jovens, mas festas comunitárias e paróquias ainda reúnem famílias.",
+        "reino-unido": "No Reino Unido, menos pessoas vão à igreja, mas a confiança comunitária segue forte em ações voluntárias.",
+        "europa": "Países nórdicos têm baixa frequência em igrejas e alta confiança social. Outros países veem risco na perda de tradições.",
+        "america-latina": "Na região, igrejas continuam centrais na ajuda social, mas jovens nas grandes cidades se afastam mais das práticas.",
+        "global": "Pesquisas comparam se a queda da religião enfraquece a comunidade ou apenas muda a forma de solidariedade."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_13": {
+      "q": "Feriados oficiais devem marcar datas civis e do país, tratando todas as religiões de forma igual.",
+      "plain": "Os dias de folga para todo o país seriam datas civis, sem dar feriado nacional só para uma fé.",
+      "analogy": "É como a escola dar folga no aniversário da cidade e deixar cada aluno faltar no dia da sua festa.",
+      "agree": "Você acha que isso mostra respeito igual por judeus, muçulmanos, espíritas, umbandistas e quem não tem fé.",
+      "disagree": "Você acha que feriados antigos são parte da cultura do povo e reúnem famílias mesmo fora da igreja.",
+      "agreeEx": "Propostas de trocar feriados religiosos fixos por dias de folga à escolha do trabalhador.",
+      "disagreeEx": "Calendários da Europa e das Américas onde Natal e Páscoa seguem como feriados nacionais.",
+      "note": "Não acaba com feriados nem festas religiosas, apenas muda quais datas viram folga nacional.",
+      "ctx": {
+        "brasil": "No Brasil, feriados nacionais incluem datas cristãs e civis, e algumas cidades criaram feriados ligados a outras matrizes.",
+        "estados-unidos": "Nos Estados Unidos, quase todos os feriados nacionais são civis, com exceção do Natal no calendário federal.",
+        "portugal": "Em Portugal, há feriados católicos e datas civis nacionais, e trabalhadores de outras fés podem pedir troca de dia.",
+        "reino-unido": "No Reino Unido, Natal e Sexta-Feira Santa são feriados tradicionais, junto com dias de descanso civis.",
+        "europa": "Quase toda a Europa mantém Natal e Páscoa no calendário. Alguns países deixam minorias trocar feriados por outros dias.",
+        "america-latina": "O Uruguai rebatizou feriados religiosos com nomes civis, como Semana do Turismo, em 1919.",
+        "global": "Países escolhem entre manter feriados ligados à fé da maioria ou criar dias de folga flexíveis para cada credo."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_14": {
+      "q": "TVs públicas e festas oficiais do país devem dar espaço respeitoso às tradições de fé.",
+      "plain": "Eventos do governo e TVs públicas não precisam esconder a fé, e podem incluir falas e tradições religiosas.",
+      "analogy": "É como uma festa da cidade convidar corais de igrejas locais para cantar junto com bandas da escola.",
+      "agree": "Você acha que respeitar a fé é dar espaço público para ela, em vez de varrer a religião da vista.",
+      "disagree": "Você acha que eventos oficiais são de todos os cidadãos e devem ficar livres de ritos de fé.",
+      "agreeEx": "Cerimônias nos Estados Unidos e em Portugal que incluem orações ou cultos ecumênicos.",
+      "disagreeEx": "Regra rígida da França que proíbe ritos religiosos em eventos oficiais do governo.",
+      "note": "Fala de espaço respeitoso para várias fés, não de impor uma só religião a todos.",
+      "ctx": {
+        "brasil": "No Brasil, TVs públicas transmitem eventos de várias crenças, e cerimônias civis às vezes incluem momentos ecumênicos.",
+        "estados-unidos": "Nos Estados Unidos, posses presidenciais e eventos públicos costumam ter orações feitas por líderes de diferentes fés.",
+        "portugal": "Em Portugal, canais públicos dão espaço a programas de várias religiões reconhecidas no país.",
+        "reino-unido": "No Reino Unido, a TV pública BBC transmite cultos e programas sobre diferentes religiões do país.",
+        "europa": "Na Alemanha, igrejas têm espaço garantido na TV pública. Na França, cerimônias oficiais ficam longe de ritos de fé.",
+        "america-latina": "Em vários países da região, atos oficiais ainda incluem bênçãos ou missas tradicionais em datas nacionais.",
+        "global": "O debate decide se o espaço público deve acolher várias tradições de fé ou ficar totalmente neutro."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_15": {
+      "q": "Críticas ou piadas sobre crenças e símbolos de fé devem ser livres, sem crime de blasfêmia.",
+      "plain": "A lei protege pessoas reais contra ameaças e violência, mas permite criticar, debater ou fazer humor com dogmas.",
+      "analogy": "É como poder criticar ou zoar qualquer time ou ideia política, punindo apenas quem ameaça ou agride pessoas.",
+      "agree": "Você acha que leis de blasfêmia servem para censurar jornalistas, artistas e minorias que pensam diferente.",
+      "disagree": "Você acha que insultos pesados a figuras sagradas ferem comunidades inteiras e geram brigas graves.",
+      "agreeEx": "Irlanda, Dinamarca, Reino Unido e Canadá acabaram com suas leis de blasfêmia nos últimos anos.",
+      "disagreeEx": "Países que ainda aplicam multa ou prisão por ofensa a textos e figuras sagradas.",
+      "note": "Não libera ataques ou violência contra fiéis. Só evita crime por criticar ideias ou símbolos.",
+      "ctx": {
+        "brasil": "No Brasil, ofender ou impedir um culto é crime, mas criticar ideias religiosas ou fazer humor continua permitido.",
+        "estados-unidos": "Nos Estados Unidos, a Constituição protege críticas e sátiras a qualquer religião contra leis de blasfêmia.",
+        "portugal": "Em Portugal, não há crime de blasfêmia contra ideias, apenas contra ofensas graves que atrapalhem cultos.",
+        "reino-unido": "O Reino Unido acabou com o antigo crime de blasfêmia em 2008, mantendo punição apenas para incitação ao ódio.",
+        "europa": "Irlanda e Dinamarca revogaram leis de blasfêmia. Já na Polônia, ofender sentimentos religiosos ainda pode dar pena.",
+        "america-latina": "Na maioria dos países da região, criticar dogmas é livre, e a lei pune apenas discriminação contra pessoas.",
+        "global": "Mais de setenta países ainda têm leis contra blasfêmia, enquanto democracias liberais preferem revogá-las."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_16": {
+      "q": "Leis e símbolos do país podem se inspirar nos valores de fé da sua história.",
+      "plain": "A constituição e as instituições do país carregam a marca moral da religião que ajudou a construir sua história.",
+      "analogy": "É como um clube antigo manter na entrada o lema dos seus fundadores para lembrar de onde veio.",
+      "agree": "Você acha que essas raízes protegem ideias fortes sobre dignidade humana, perdão e vida em comunidade.",
+      "disagree": "Você acha que ligar o país a uma religião faz cidadãos de outras crenças se sentirem estrangeiros em casa.",
+      "agreeEx": "Preâmbulos de constituições europeias que citam valores cristãos ou Deus como base histórica.",
+      "disagreeEx": "Constituições totalmente seculares, como as da França e dos Estados Unidos, sem referência religiosa.",
+      "note": "Fala de inspiração nos valores antigos, não de criar um governo chefiado por padres.",
+      "ctx": {
+        "brasil": "No Brasil, a República separou igreja e governo, mas o debate sobre raízes cristãs na identidade do país continua.",
+        "estados-unidos": "Nos Estados Unidos, há disputa entre quem vê o país fundado em ideias iluministas e quem destaca raízes cristãs.",
+        "portugal": "Em Portugal, a Constituição atual é neutra em religião, embora reconheça o peso histórico da cultura cristã.",
+        "reino-unido": "No Reino Unido, tradições cristãs moldaram instituições antigas, mas hoje a lei protege todas as crenças.",
+        "europa": "A Hungria e a Polônia citam raízes cristãs na constituição. A França define o país como república totalmente laica.",
+        "america-latina": "Alguns países citam a fé histórica em suas leis básicas, enquanto outros mantêm textos totalmente civis.",
+        "global": "Leis básicas de países variam entre ficar neutras na fé ou citar suas raízes de crença."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_17": {
+      "q": "Juízes, políticos e servidores devem seguir a lei civil, sem usar a fé para negar direitos.",
+      "plain": "No trabalho público, a lei igual para todos vale mais do que a crença pessoal de quem ocupa o cargo.",
+      "analogy": "É como exigir que o funcionário do cartório registre todo casamento permitido por lei, mesmo se discordar dele.",
+      "agree": "Você acha que quem recebe salário público tem dever de atender todos os cidadãos igual, sem exceções.",
+      "disagree": "Você acha que forçar servidores a agir contra a consciência empurra pessoas religiosas para fora do serviço público.",
+      "agreeEx": "Regras em democracias seculares onde o juiz ou servidor aplica a lei civil acima de sua crença.",
+      "disagreeEx": "Leis locais em alguns países que permitem a funcionários públicos recusar casamentos ou atos por fé.",
+      "note": "Vale só para o trabalho no cargo público. Na vida privada, o servidor segue sua fé livremente.",
+      "ctx": {
+        "brasil": "No Brasil, cartórios e juízes devem seguir a lei civil em casamentos e documentos, sem recusas por crença pessoal.",
+        "estados-unidos": "Nos Estados Unidos, cortes julgaram casos de funcionários que tentaram recusar registros civis por motivos religiosos.",
+        "portugal": "Em Portugal, servidores públicos e juízes têm obrigação legal de aplicar a lei civil de forma igual a todos.",
+        "reino-unido": "No Reino Unido, tribunais decidiram que funcionários de cartório não podem recusar registro civil de casais por fé.",
+        "europa": "A Corte Europeia de Direitos Humanos já confirmou que o dever civil do servidor vem antes da recusa religiosa.",
+        "america-latina": "Na região, cortes garantiram que funcionários devem aplicar direitos civis iguais, mesmo com opiniões pessoais contrárias.",
+        "global": "Sistemas jurídicos decidem se o servidor público pode alegar consciência religiosa ou deve cumprir a lei civil."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_18": {
+      "q": "Escolas ligadas a igrejas devem receber verba por aluno se ensinarem também as matérias comuns.",
+      "plain": "Se uma escola religiosa ensina português, matemática e ciências direito, o governo paga a vaga do aluno ali.",
+      "analogy": "É como a prefeitura pagar a creche mantida por uma igreja do bairro quando ela segue as mesmas regras das outras.",
+      "agree": "Você acha que os pais podem escolher uma escola alinhada aos seus valores sem pagar imposto duas vezes.",
+      "disagree": "Você acha que dinheiro público só deve ir para escolas abertas a todos, sem seleção por religião.",
+      "agreeEx": "Nos Países Baixos, Irlanda e Reino Unido, escolas religiosas recebem verba pública por aluno.",
+      "disagreeEx": "Países que proíbem enviar dinheiro público de educação para escolas ligadas a igrejas.",
+      "note": "Exige que a escola siga as matérias básicas comuns, não financia só ensino religioso.",
+      "ctx": {
+        "brasil": "No Brasil, verba pública vai sobretudo para escolas públicas, mas creches conveniadas de igrejas recebem apoio por vaga.",
+        "estados-unidos": "Nos Estados Unidos, cortes liberaram bolsas públicas que famílias podem usar para pagar escolas religiosas.",
+        "portugal": "Em Portugal, colégios privados, inclusive religiosos, podem firmar contratos com o governo onde faltam vagas públicas.",
+        "reino-unido": "No Reino Unido, cerca de um terço das escolas financiadas pelo governo são ligadas a igrejas ou outras fés.",
+        "europa": "Nos Países Baixos e na Bélgica, escolas religiosas recebem o mesmo valor por aluno que as escolas do governo.",
+        "america-latina": "No Chile, escolas privadas de igrejas também ganham verba por aluno se seguirem as regras comuns.",
+        "global": "Países escolhem entre financiar só escolas do governo ou pagar vagas também em escolas de fé autorizadas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_19": {
+      "q": "É bom que mais escola e ciência reduzam o peso político das igrejas no país.",
+      "plain": "Quanto mais a sociedade estuda e debate como cidadã, menor deveria ser o peso político das igrejas nas leis.",
+      "analogy": "É como uma turma crescer e passar a decidir as regras por votação aberta, sem depender só de antigos guias.",
+      "agree": "Você acha que menos poder político religioso trouxe mais ciência livre, direitos das mulheres e tolerância.",
+      "disagree": "Você acha que tirar a força pública da religião deixa as pessoas mais vazias e sem referência moral.",
+      "agreeEx": "Tendência vista em países europeus muito escolarizados, onde igrejas influenciam pouco as leis.",
+      "disagreeEx": "Movimentos em vários países que defendem mais presença da fé nas decisões políticas.",
+      "note": "Fala do poder político das igrejas, não diz que pessoas instruídas deixam de ter fé pessoal.",
+      "ctx": {
+        "brasil": "No Brasil, educação e tecnologia cresceram, mas a religião continua com forte presença na vida pública e nas eleições.",
+        "estados-unidos": "Nos Estados Unidos, jovens têm menos vínculo com igrejas, enquanto grupos religiosos mantêm força política.",
+        "portugal": "Em Portugal, o avanço escolar após a democracia diminuiu o peso direto da Igreja nas decisões políticas.",
+        "reino-unido": "No Reino Unido, a população ficou bem mais secular ao longo das décadas, reduzindo o peso político do clero.",
+        "europa": "No oeste da Europa, mais estudo veio junto com queda forte do peso das igrejas na lei.",
+        "america-latina": "Na região, mais jovens vão à faculdade, mas líderes de fé ganham força nos votos.",
+        "global": "Estudiosos debatem se o mundo fica mais secular com a educação ou se a fé apenas muda de papel político."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "religiao_20": {
+      "q": "Em debates sobre vida e família, as leis devem respeitar valores de fé e tradições antigas.",
+      "plain": "Em temas sensíveis como começo da vida e genética, o governo ouviria também tradições de fé antes de mudar leis.",
+      "analogy": "É como ouvir conselhos antigos sobre respeito à vida antes de liberar experiências novas em laboratório.",
+      "agree": "Você acha que esses princípios protegem a dignidade humana quando a ciência ou o mercado aceleram sem freio.",
+      "disagree": "Você acha que seguir regras de uma religião na lei tira a liberdade de quem pensa diferente.",
+      "agreeEx": "Conselhos de ética médica na Europa e nas Américas que incluem representantes religiosos.",
+      "disagreeEx": "Leis de saúde e família baseadas apenas em ciência e consentimento, sem peso religioso.",
+      "note": "Pede respeito a esses princípios em temas sensíveis, não proíbe pesquisas médicas comuns.",
+      "ctx": {
+        "brasil": "No Brasil, temas como genética, início da vida e família envolvem audiências públicas com médicos e grupos religiosos.",
+        "estados-unidos": "Nos Estados Unidos, comitês de bioética e a Suprema Corte debatem limites morais para pesquisa e família.",
+        "portugal": "Em Portugal, o conselho nacional de ética para ciências da vida reúne cientistas, juristas e nomes ligados à fé.",
+        "reino-unido": "No Reino Unido, grupos de ética ouvem líderes de fé antes de mudar leis de saúde e vida.",
+        "europa": "Na Alemanha e na Itália, tradições morais religiosas pesam nos debates sobre embriões, genética e fim da vida.",
+        "america-latina": "Na região, igrejas participam com força das discussões sobre leis de família, reprodução e bioética.",
+        "global": "O mundo debate se a bioética moderna deve seguir só regras médicas ou também limites espirituais antigos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

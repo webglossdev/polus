@@ -1,0 +1,3728 @@
+[
+  {
+    "partyId": "nsdap",
+    "vector": {
+      "estrutura": 2,
+      "representacao": 9,
+      "poder": 94.5,
+      "imigracao": 96.8,
+      "geopolitica": 96.1,
+      "soberania": 93.9,
+      "economia": 55.4,
+      "controle": 88.6,
+      "comercio": 93.1,
+      "religiao": 45,
+      "moral": 14.9,
+      "ecologia": 19.3,
+      "tecnociencia": 73.7
+    }
+  },
+  {
+    "partyId": "partido-republicano-eua",
+    "vector": {
+      "estrutura": 64,
+      "representacao": 66,
+      "poder": 56,
+      "imigracao": 86,
+      "geopolitica": 78.5,
+      "soberania": 72.8,
+      "economia": 28,
+      "controle": 36,
+      "comercio": 74,
+      "religiao": 12,
+      "moral": 11,
+      "ecologia": 27,
+      "tecnociencia": 72
+    }
+  },
+  {
+    "partyId": "partido-republicano-eua-new-deal",
+    "vector": {
+      "estrutura": 70,
+      "representacao": 82.3,
+      "poder": 50.8,
+      "imigracao": 79,
+      "geopolitica": 43,
+      "soberania": 54.7,
+      "economia": 18.7,
+      "controle": 20,
+      "comercio": 71,
+      "religiao": 27,
+      "moral": 12.2,
+      "ecologia": 42.4,
+      "tecnociencia": 46.3
+    }
+  },
+  {
+    "partyId": "partido-democrata-eua",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 82,
+      "poder": 42,
+      "imigracao": 38,
+      "geopolitica": 62.9,
+      "soberania": 62.4,
+      "economia": 48,
+      "controle": 52,
+      "comercio": 48,
+      "religiao": 63,
+      "moral": 78,
+      "ecologia": 52,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "partyId": "vox",
+    "vector": {
+      "estrutura": 16,
+      "representacao": 78,
+      "poder": 62,
+      "imigracao": 88,
+      "geopolitica": 69.4,
+      "soberania": 67.2,
+      "economia": 30,
+      "controle": 32,
+      "comercio": 60,
+      "religiao": 24,
+      "moral": 14,
+      "ecologia": 32,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "partyId": "partido-comunista-da-china",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 8,
+      "poder": 95,
+      "imigracao": 85,
+      "geopolitica": 74.6,
+      "soberania": 60.8,
+      "economia": 58,
+      "controle": 76,
+      "comercio": 44,
+      "religiao": 85,
+      "moral": 24,
+      "ecologia": 15.8,
+      "tecnociencia": 84
+    }
+  },
+  {
+    "partyId": "al-qaeda",
+    "vector": {
+      "estrutura": 18.7,
+      "representacao": 12.6,
+      "poder": 80.2,
+      "imigracao": 89.6,
+      "geopolitica": 89.6,
+      "soberania": 80.6,
+      "economia": 57.8,
+      "controle": 60,
+      "comercio": 77.6,
+      "religiao": 1,
+      "moral": 6.5,
+      "ecologia": 38.9,
+      "tecnociencia": 39.5
+    }
+  },
+  {
+    "partyId": "acao-integralista-brasileira",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 20,
+      "poder": 78,
+      "imigracao": 80,
+      "geopolitica": 61.7,
+      "soberania": 62,
+      "economia": 62,
+      "controle": 76,
+      "comercio": 80,
+      "religiao": 6,
+      "moral": 6,
+      "ecologia": 35.6,
+      "tecnociencia": 46
+    }
+  },
+  {
+    "partyId": "casa-de-habsburgo",
+    "vector": {
+      "estrutura": 23.2,
+      "representacao": 25.7,
+      "poder": 74.5,
+      "imigracao": 62.2,
+      "geopolitica": 71.6,
+      "soberania": 74.5,
+      "economia": 36.3,
+      "controle": 43.3,
+      "comercio": 72.9,
+      "religiao": 6.9,
+      "moral": 7.7,
+      "ecologia": 37.8,
+      "tecnociencia": 44
+    }
+  },
+  {
+    "partyId": "casa-de-orleans-e-braganca",
+    "vector": {
+      "estrutura": 56,
+      "representacao": 68,
+      "poder": 50,
+      "imigracao": 66,
+      "geopolitica": 45.2,
+      "soberania": 36,
+      "economia": 32,
+      "controle": 32,
+      "comercio": 30,
+      "religiao": 20,
+      "moral": 16,
+      "ecologia": 39.3,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "partyId": "movimento-democratico-brasileiro",
+    "vector": {
+      "estrutura": 62,
+      "representacao": 76,
+      "poder": 52,
+      "imigracao": 42,
+      "geopolitica": 40.7,
+      "soberania": 44.4,
+      "economia": 52,
+      "controle": 50,
+      "comercio": 48,
+      "religiao": 40,
+      "moral": 44,
+      "ecologia": 39.3,
+      "tecnociencia": 66
+    }
+  },
+  {
+    "partyId": "partido-dos-trabalhadores",
+    "vector": {
+      "estrutura": 38,
+      "representacao": 78,
+      "poder": 46,
+      "imigracao": 24,
+      "geopolitica": 35.4,
+      "soberania": 46,
+      "economia": 63,
+      "controle": 62,
+      "comercio": 58,
+      "religiao": 56,
+      "moral": 66,
+      "ecologia": 53.7,
+      "tecnociencia": 52
+    }
+  },
+  {
+    "partyId": "partido-da-social-democracia-brasileira",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 80,
+      "poder": 52,
+      "imigracao": 36,
+      "geopolitica": 40.7,
+      "soberania": 40.4,
+      "economia": 42,
+      "controle": 44,
+      "comercio": 38,
+      "religiao": 54,
+      "moral": 54,
+      "ecologia": 42.4,
+      "tecnociencia": 65
+    }
+  },
+  {
+    "partyId": "partido-democratico-trabalhista",
+    "vector": {
+      "estrutura": 38,
+      "representacao": 78,
+      "poder": 54,
+      "imigracao": 32,
+      "geopolitica": 41.8,
+      "soberania": 53.4,
+      "economia": 64,
+      "controle": 65,
+      "comercio": 66,
+      "religiao": 60,
+      "moral": 52,
+      "ecologia": 42,
+      "tecnociencia": 64
+    }
+  },
+  {
+    "partyId": "partido-liberal-brasil",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 54,
+      "poder": 68,
+      "imigracao": 74,
+      "geopolitica": 67,
+      "soberania": 61.4,
+      "economia": 44,
+      "controle": 46,
+      "comercio": 56,
+      "religiao": 12,
+      "moral": 10,
+      "ecologia": 27.6,
+      "tecnociencia": 66
+    }
+  },
+  {
+    "partyId": "partido-comunista-do-brasil",
+    "vector": {
+      "estrutura": 24,
+      "representacao": 46,
+      "poder": 58,
+      "imigracao": 20,
+      "geopolitica": 39.9,
+      "soberania": 48,
+      "economia": 68,
+      "controle": 70,
+      "comercio": 66,
+      "religiao": 78,
+      "moral": 76,
+      "ecologia": 46.1,
+      "tecnociencia": 66
+    }
+  },
+  {
+    "partyId": "partido-socialismo-e-liberdade",
+    "vector": {
+      "estrutura": 44,
+      "representacao": 84,
+      "poder": 30,
+      "imigracao": 10,
+      "geopolitica": 26.6,
+      "soberania": 49.8,
+      "economia": 78,
+      "controle": 76,
+      "comercio": 72,
+      "religiao": 86,
+      "moral": 90,
+      "ecologia": 73.9,
+      "tecnociencia": 32
+    }
+  },
+  {
+    "partyId": "democracia-crista-brasil",
+    "vector": {
+      "estrutura": 47,
+      "representacao": 80,
+      "poder": 56,
+      "imigracao": 50,
+      "geopolitica": 39.2,
+      "soberania": 48.6,
+      "economia": 54,
+      "controle": 52,
+      "comercio": 54,
+      "religiao": 12,
+      "moral": 16,
+      "ecologia": 42.5,
+      "tecnociencia": 46
+    }
+  },
+  {
+    "partyId": "partido-novo",
+    "vector": {
+      "estrutura": 62,
+      "representacao": 80,
+      "poder": 58,
+      "imigracao": 56,
+      "geopolitica": 44.7,
+      "soberania": 36.4,
+      "economia": 16,
+      "controle": 15,
+      "comercio": 22,
+      "religiao": 28,
+      "moral": 22,
+      "ecologia": 27.1,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "partyId": "partido-missao",
+    "vector": {
+      "estrutura": 24,
+      "representacao": 64,
+      "poder": 74,
+      "imigracao": 52,
+      "geopolitica": 59.4,
+      "soberania": 54.8,
+      "economia": 34,
+      "controle": 45,
+      "comercio": 44,
+      "religiao": 64,
+      "moral": 36,
+      "ecologia": 25.2,
+      "tecnociencia": 80
+    }
+  },
+  {
+    "partyId": "unidade-popular",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 50,
+      "poder": 48,
+      "imigracao": 12,
+      "geopolitica": 33.4,
+      "soberania": 54.4,
+      "economia": 98,
+      "controle": 94,
+      "comercio": 82,
+      "religiao": 86,
+      "moral": 86,
+      "ecologia": 56.1,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "partyId": "partido-socialista-dos-trabalhadores-unificado",
+    "vector": {
+      "estrutura": 42,
+      "representacao": 68,
+      "poder": 36,
+      "imigracao": 8,
+      "geopolitica": 25.9,
+      "soberania": 42.8,
+      "economia": 96,
+      "controle": 89,
+      "comercio": 74,
+      "religiao": 88,
+      "moral": 92,
+      "ecologia": 64.4,
+      "tecnociencia": 48
+    }
+  },
+  {
+    "partyId": "partido-da-causa-operaria",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 56,
+      "poder": 18,
+      "imigracao": 24,
+      "geopolitica": 33.2,
+      "soberania": 52,
+      "economia": 96,
+      "controle": 94,
+      "comercio": 88,
+      "religiao": 88,
+      "moral": 66,
+      "ecologia": 45,
+      "tecnociencia": 78
+    }
+  },
+  {
+    "partyId": "movimento-dos-trabalhadores-rurais-sem-terra",
+    "vector": {
+      "estrutura": 32,
+      "representacao": 76,
+      "poder": 38,
+      "imigracao": 14,
+      "geopolitica": 28.9,
+      "soberania": 54.8,
+      "economia": 88,
+      "controle": 84,
+      "comercio": 80,
+      "religiao": 40,
+      "moral": 74,
+      "ecologia": 76,
+      "tecnociencia": 18
+    }
+  },
+  {
+    "partyId": "partido-comunista-brasileiro-era-vargas",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 52,
+      "poder": 48,
+      "imigracao": 22,
+      "geopolitica": 46.1,
+      "soberania": 62,
+      "economia": 92,
+      "controle": 90,
+      "comercio": 80,
+      "religiao": 84,
+      "moral": 44,
+      "ecologia": 34.6,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "partyId": "partido-trabalhista-brasileiro-era-vargas",
+    "vector": {
+      "estrutura": 24,
+      "representacao": 58,
+      "poder": 68,
+      "imigracao": 68,
+      "geopolitica": 46.7,
+      "soberania": 60,
+      "economia": 72,
+      "controle": 82,
+      "comercio": 78,
+      "religiao": 30,
+      "moral": 22,
+      "ecologia": 28.4,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "partyId": "alianca-renovadora-nacional",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 12,
+      "poder": 92,
+      "imigracao": 74,
+      "geopolitica": 73.9,
+      "soberania": 71.6,
+      "economia": 52,
+      "controle": 74,
+      "comercio": 74,
+      "religiao": 18,
+      "moral": 10,
+      "ecologia": 17.3,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "partyId": "uniao-democratica-nacional",
+    "vector": {
+      "estrutura": 44,
+      "representacao": 56,
+      "poder": 66,
+      "imigracao": 70,
+      "geopolitica": 54.7,
+      "soberania": 47.2,
+      "economia": 34,
+      "controle": 36,
+      "comercio": 34,
+      "religiao": 28,
+      "moral": 18,
+      "ecologia": 32.2,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "partyId": "la-libertad-avanza",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 72,
+      "poder": 56,
+      "imigracao": 68,
+      "geopolitica": 62.8,
+      "soberania": 48.8,
+      "economia": 14,
+      "controle": 18,
+      "comercio": 20,
+      "religiao": 26,
+      "moral": 26,
+      "ecologia": 23,
+      "tecnociencia": 86
+    }
+  },
+  {
+    "partyId": "partido-justicialista",
+    "vector": {
+      "estrutura": 44,
+      "representacao": 74,
+      "poder": 48,
+      "imigracao": 38,
+      "geopolitica": 37.4,
+      "soberania": 51.2,
+      "economia": 66,
+      "controle": 72,
+      "comercio": 68,
+      "religiao": 35,
+      "moral": 52,
+      "ecologia": 45.4,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "partyId": "partido-republicano-de-chile",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 82.3,
+      "poder": 55.6,
+      "imigracao": 87.2,
+      "geopolitica": 55.5,
+      "soberania": 37.1,
+      "economia": 16.3,
+      "controle": 15.2,
+      "comercio": 18.7,
+      "religiao": 14,
+      "moral": 8.9,
+      "ecologia": 28.9,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "partyId": "frente-amplio-chile",
+    "vector": {
+      "estrutura": 48.6,
+      "representacao": 90.6,
+      "poder": 35.3,
+      "imigracao": 16.4,
+      "geopolitica": 27.8,
+      "soberania": 36,
+      "economia": 76.2,
+      "controle": 66.2,
+      "comercio": 44.3,
+      "religiao": 85.7,
+      "moral": 91.9,
+      "ecologia": 70,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "partyId": "partido-socialista-unido-da-venezuela",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 14,
+      "poder": 88,
+      "imigracao": 34,
+      "geopolitica": 49.5,
+      "soberania": 50,
+      "economia": 82,
+      "controle": 86,
+      "comercio": 80,
+      "religiao": 50,
+      "moral": 40,
+      "ecologia": 37.7,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "partyId": "partido-libertario-eua",
+    "vector": {
+      "estrutura": 82,
+      "representacao": 82,
+      "poder": 10,
+      "imigracao": 24,
+      "geopolitica": 14.6,
+      "soberania": 11.2,
+      "economia": 8,
+      "controle": 8,
+      "comercio": 10,
+      "religiao": 72,
+      "moral": 70,
+      "ecologia": 49.8,
+      "tecnociencia": 74
+    }
+  },
+  {
+    "partyId": "partido-verde-eua",
+    "vector": {
+      "estrutura": 67.6,
+      "representacao": 93,
+      "poder": 21,
+      "imigracao": 9.3,
+      "geopolitica": 12.4,
+      "soberania": 40.8,
+      "economia": 84.6,
+      "controle": 75.8,
+      "comercio": 76.4,
+      "religiao": 79.8,
+      "moral": 87.1,
+      "ecologia": 79.4,
+      "tecnociencia": 24
+    }
+  },
+  {
+    "partyId": "america-first-fuentes",
+    "vector": {
+      "estrutura": 24.7,
+      "representacao": 23.3,
+      "poder": 71.9,
+      "imigracao": 98,
+      "geopolitica": 54.8,
+      "soberania": 58.5,
+      "economia": 36.3,
+      "controle": 62.4,
+      "comercio": 93.1,
+      "religiao": 1,
+      "moral": 4.1,
+      "ecologia": 34.1,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "partyId": "ezln",
+    "vector": {
+      "estrutura": 90.2,
+      "representacao": 96,
+      "poder": 14.7,
+      "imigracao": 4.5,
+      "geopolitica": 11.3,
+      "soberania": 42.1,
+      "economia": 83.4,
+      "controle": 67.4,
+      "comercio": 86,
+      "religiao": 64.3,
+      "moral": 78.8,
+      "ecologia": 87,
+      "tecnociencia": 8.6
+    }
+  },
+  {
+    "partyId": "morena",
+    "vector": {
+      "estrutura": 24,
+      "representacao": 64,
+      "poder": 58,
+      "imigracao": 42,
+      "geopolitica": 39.7,
+      "soberania": 34.4,
+      "economia": 68,
+      "controle": 64,
+      "comercio": 44,
+      "religiao": 64,
+      "moral": 70,
+      "ecologia": 55.6,
+      "tecnociencia": 46
+    }
+  },
+  {
+    "partyId": "nuevas-ideas",
+    "vector": {
+      "estrutura": 6.8,
+      "representacao": 31.7,
+      "poder": 80.2,
+      "imigracao": 75.3,
+      "geopolitica": 56.7,
+      "soberania": 45.1,
+      "economia": 36.3,
+      "controle": 46.9,
+      "comercio": 37.1,
+      "religiao": 27.1,
+      "moral": 10.1,
+      "ecologia": 19.7,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "partyId": "partido-comunista-americano",
+    "vector": {
+      "estrutura": 3.2,
+      "representacao": 35.2,
+      "poder": 77.9,
+      "imigracao": 75.7,
+      "geopolitica": 69.7,
+      "soberania": 71.1,
+      "economia": 92.5,
+      "controle": 90.1,
+      "comercio": 86,
+      "religiao": 46.8,
+      "moral": 13.1,
+      "ecologia": 18.3,
+      "tecnociencia": 80.8
+    }
+  },
+  {
+    "partyId": "partido-comunista-de-cuba",
+    "vector": {
+      "estrutura": 6.8,
+      "representacao": 44.8,
+      "poder": 83.8,
+      "imigracao": 49.8,
+      "geopolitica": 38,
+      "soberania": 49.2,
+      "economia": 94.9,
+      "controle": 91.3,
+      "comercio": 82.4,
+      "religiao": 85.7,
+      "moral": 75.2,
+      "ecologia": 36.5,
+      "tecnociencia": 73.7
+    }
+  },
+  {
+    "partyId": "partido-comunista-dos-eua",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 93,
+      "poder": 27,
+      "imigracao": 8.1,
+      "geopolitica": 14,
+      "soberania": 41.4,
+      "economia": 96,
+      "controle": 90.1,
+      "comercio": 74,
+      "religiao": 78.6,
+      "moral": 87.1,
+      "ecologia": 61.2,
+      "tecnociencia": 54.8
+    }
+  },
+  {
+    "partyId": "partido-conservador-do-canada",
+    "vector": {
+      "estrutura": 62.9,
+      "representacao": 87,
+      "poder": 41.3,
+      "imigracao": 54,
+      "geopolitica": 66.9,
+      "soberania": 58.5,
+      "economia": 27,
+      "controle": 24.7,
+      "comercio": 40.1,
+      "religiao": 44.9,
+      "moral": 38.4,
+      "ecologia": 35.1,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "partido-liberal-do-canada",
+    "vector": {
+      "estrutura": 56.9,
+      "representacao": 83.5,
+      "poder": 31.8,
+      "imigracao": 27.1,
+      "geopolitica": 49.1,
+      "soberania": 52.5,
+      "economia": 56.8,
+      "controle": 52.1,
+      "comercio": 44.9,
+      "religiao": 66.7,
+      "moral": 78.8,
+      "ecologia": 52.3,
+      "tecnociencia": 65.5
+    }
+  },
+  {
+    "partyId": "psoe",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 82,
+      "poder": 44,
+      "imigracao": 36,
+      "geopolitica": 44.3,
+      "soberania": 50.4,
+      "economia": 64,
+      "controle": 58,
+      "comercio": 42,
+      "religiao": 80,
+      "moral": 86,
+      "ecologia": 59.1,
+      "tecnociencia": 52
+    }
+  },
+  {
+    "partyId": "partido-popular-espanha",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 82.3,
+      "poder": 58,
+      "imigracao": 60,
+      "geopolitica": 58.7,
+      "soberania": 54.9,
+      "economia": 28.2,
+      "controle": 27.1,
+      "comercio": 33,
+      "religiao": 36.5,
+      "moral": 38.4,
+      "ecologia": 35.1,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "partyId": "podemos",
+    "vector": {
+      "estrutura": 58.1,
+      "representacao": 93,
+      "poder": 29.4,
+      "imigracao": 11.7,
+      "geopolitica": 18.7,
+      "soberania": 45.2,
+      "economia": 94.1,
+      "controle": 91.2,
+      "comercio": 76.4,
+      "religiao": 85.7,
+      "moral": 89.5,
+      "ecologia": 70.5,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "partyId": "cdu-csu",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 82,
+      "poder": 64,
+      "imigracao": 64,
+      "geopolitica": 53.5,
+      "soberania": 48,
+      "economia": 42,
+      "controle": 38,
+      "comercio": 30,
+      "religiao": 26,
+      "moral": 36,
+      "ecologia": 38.2,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "partyId": "spd",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 84,
+      "poder": 46,
+      "imigracao": 40,
+      "geopolitica": 48.8,
+      "soberania": 44.4,
+      "economia": 62,
+      "controle": 56,
+      "comercio": 30,
+      "religiao": 66,
+      "moral": 76,
+      "ecologia": 52.9,
+      "tecnociencia": 58
+    }
+  },
+  {
+    "partyId": "afd",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 74,
+      "poder": 52,
+      "imigracao": 98,
+      "geopolitica": 51.8,
+      "soberania": 51.2,
+      "economia": 32,
+      "controle": 28,
+      "comercio": 62,
+      "religiao": 34,
+      "moral": 14,
+      "ecologia": 35.1,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "partyId": "die-linke",
+    "vector": {
+      "estrutura": 46.2,
+      "representacao": 89.4,
+      "poder": 27,
+      "imigracao": 12.9,
+      "geopolitica": 16.7,
+      "soberania": 39.3,
+      "economia": 88.1,
+      "controle": 84.1,
+      "comercio": 66.9,
+      "religiao": 82.1,
+      "moral": 87.1,
+      "ecologia": 70.4,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "partyId": "verdes-alemanha",
+    "vector": {
+      "estrutura": 58.1,
+      "representacao": 89.4,
+      "poder": 31.8,
+      "imigracao": 20,
+      "geopolitica": 35.6,
+      "soberania": 43,
+      "economia": 65.1,
+      "controle": 65.2,
+      "comercio": 35.3,
+      "religiao": 78.6,
+      "moral": 84.8,
+      "ecologia": 68.9,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "partyId": "fdp",
+    "vector": {
+      "estrutura": 61.7,
+      "representacao": 85.9,
+      "poder": 27,
+      "imigracao": 42.4,
+      "geopolitica": 47.5,
+      "soberania": 38.1,
+      "economia": 25.6,
+      "controle": 18.2,
+      "comercio": 12.5,
+      "religiao": 79,
+      "moral": 69.3,
+      "ecologia": 43.1,
+      "tecnociencia": 79.6
+    }
+  },
+  {
+    "partyId": "rassemblement-national",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 74,
+      "poder": 68,
+      "imigracao": 88,
+      "geopolitica": 59.8,
+      "soberania": 64.8,
+      "economia": 54,
+      "controle": 66,
+      "comercio": 84,
+      "religiao": 48,
+      "moral": 32,
+      "ecologia": 45.2,
+      "tecnociencia": 44
+    }
+  },
+  {
+    "partyId": "la-france-insoumise",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 93,
+      "poder": 31.8,
+      "imigracao": 17.6,
+      "geopolitica": 30.3,
+      "soberania": 55.9,
+      "economia": 95.3,
+      "controle": 91.2,
+      "comercio": 83.6,
+      "religiao": 88.1,
+      "moral": 86,
+      "ecologia": 73.8,
+      "tecnociencia": 29.8
+    }
+  },
+  {
+    "partyId": "renaissance-franca",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 78,
+      "poder": 58,
+      "imigracao": 56,
+      "geopolitica": 58.9,
+      "soberania": 58.4,
+      "economia": 44,
+      "controle": 48,
+      "comercio": 44,
+      "religiao": 74,
+      "moral": 62,
+      "ecologia": 41.5,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "partyId": "partido-democratico-italia",
+    "vector": {
+      "estrutura": 39,
+      "representacao": 85.9,
+      "poder": 41.3,
+      "imigracao": 30.7,
+      "geopolitica": 43.7,
+      "soberania": 48.5,
+      "economia": 71.5,
+      "controle": 62.7,
+      "comercio": 34.8,
+      "religiao": 65.5,
+      "moral": 80,
+      "ecologia": 60.6,
+      "tecnociencia": 47.6
+    }
+  },
+  {
+    "partyId": "movimento-5-estrelas",
+    "vector": {
+      "estrutura": 30.7,
+      "representacao": 95.4,
+      "poder": 38.9,
+      "imigracao": 42.6,
+      "geopolitica": 28.3,
+      "soberania": 51.4,
+      "economia": 76.2,
+      "controle": 80.5,
+      "comercio": 74,
+      "religiao": 71.4,
+      "moral": 70.5,
+      "ecologia": 69.8,
+      "tecnociencia": 27.4
+    }
+  },
+  {
+    "partyId": "partido-trabalhista-reino-unido",
+    "vector": {
+      "estrutura": 45,
+      "representacao": 84,
+      "poder": 54,
+      "imigracao": 48,
+      "geopolitica": 56.2,
+      "soberania": 52.8,
+      "economia": 58,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 64,
+      "moral": 70,
+      "ecologia": 45.4,
+      "tecnociencia": 66
+    }
+  },
+  {
+    "partyId": "partido-conservador-reino-unido",
+    "vector": {
+      "estrutura": 28,
+      "representacao": 80,
+      "poder": 66,
+      "imigracao": 70,
+      "geopolitica": 63.6,
+      "soberania": 58.8,
+      "economia": 34,
+      "controle": 36,
+      "comercio": 36,
+      "religiao": 40,
+      "moral": 44,
+      "ecologia": 35.4,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "partyId": "reform-uk",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 88.2,
+      "poder": 49.6,
+      "imigracao": 88.6,
+      "geopolitica": 68.4,
+      "soberania": 57,
+      "economia": 33,
+      "controle": 27.1,
+      "comercio": 36.5,
+      "religiao": 36.5,
+      "moral": 34.9,
+      "ecologia": 34.6,
+      "tecnociencia": 71.3
+    }
+  },
+  {
+    "partyId": "liberais-democratas-reino-unido",
+    "vector": {
+      "estrutura": 64,
+      "representacao": 88.2,
+      "poder": 28.2,
+      "imigracao": 26,
+      "geopolitica": 38.5,
+      "soberania": 40.9,
+      "economia": 54.4,
+      "controle": 45,
+      "comercio": 21,
+      "religiao": 77.4,
+      "moral": 80,
+      "ecologia": 58,
+      "tecnociencia": 57.1
+    }
+  },
+  {
+    "partyId": "lei-e-justica",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 65.6,
+      "poder": 71,
+      "imigracao": 83.7,
+      "geopolitica": 73.2,
+      "soberania": 74.4,
+      "economia": 66.1,
+      "controle": 76.7,
+      "comercio": 65.7,
+      "religiao": 6.9,
+      "moral": 6.5,
+      "ecologia": 35.6,
+      "tecnociencia": 48.7
+    }
+  },
+  {
+    "partyId": "fidesz",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 34,
+      "poder": 80,
+      "imigracao": 88,
+      "geopolitica": 48.6,
+      "soberania": 52.4,
+      "economia": 44,
+      "controle": 66,
+      "comercio": 62,
+      "religiao": 14,
+      "moral": 10,
+      "ecologia": 32.9,
+      "tecnociencia": 52
+    }
+  },
+  {
+    "partyId": "chega",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 74,
+      "poder": 70,
+      "imigracao": 86,
+      "geopolitica": 65.2,
+      "soberania": 61.6,
+      "economia": 36,
+      "controle": 38,
+      "comercio": 64,
+      "religiao": 16,
+      "moral": 8,
+      "ecologia": 33.3,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "partyId": "partido-comunista-da-russia",
+    "vector": {
+      "estrutura": 22.3,
+      "representacao": 68.6,
+      "poder": 75.5,
+      "imigracao": 75.3,
+      "geopolitica": 80.2,
+      "soberania": 82.1,
+      "economia": 88.9,
+      "controle": 91.3,
+      "comercio": 88.3,
+      "religiao": 52.1,
+      "moral": 13.7,
+      "ecologia": 30,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "partyId": "democratas-da-suecia",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 79.9,
+      "poder": 52,
+      "imigracao": 86,
+      "geopolitica": 57.3,
+      "soberania": 52.3,
+      "economia": 52,
+      "controle": 37.8,
+      "comercio": 38.9,
+      "religiao": 48.6,
+      "moral": 38.7,
+      "ecologia": 42.3,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "partyId": "pvv",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 83.5,
+      "poder": 58,
+      "imigracao": 98.3,
+      "geopolitica": 61.9,
+      "soberania": 62.7,
+      "economia": 47.2,
+      "controle": 35.4,
+      "comercio": 72.2,
+      "religiao": 67,
+      "moral": 57.1,
+      "ecologia": 36.5,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "fpo",
+    "vector": {
+      "estrutura": 30.7,
+      "representacao": 81.1,
+      "poder": 53.2,
+      "imigracao": 90.8,
+      "geopolitica": 41.1,
+      "soberania": 47.8,
+      "economia": 50.6,
+      "controle": 38.6,
+      "comercio": 78.8,
+      "religiao": 22.4,
+      "moral": 14.9,
+      "ecologia": 43.9,
+      "tecnociencia": 44
+    }
+  },
+  {
+    "partyId": "sinn-fein",
+    "vector": {
+      "estrutura": 34.3,
+      "representacao": 89.4,
+      "poder": 31.8,
+      "imigracao": 30.7,
+      "geopolitica": 23.1,
+      "soberania": 40.2,
+      "economia": 77.4,
+      "controle": 77,
+      "comercio": 58.6,
+      "religiao": 77.4,
+      "moral": 77.6,
+      "ecologia": 65.8,
+      "tecnociencia": 40.5
+    }
+  },
+  {
+    "partyId": "syriza",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 88.2,
+      "poder": 30.6,
+      "imigracao": 22.4,
+      "geopolitica": 27.9,
+      "soberania": 44.5,
+      "economia": 81,
+      "controle": 79.3,
+      "comercio": 58.6,
+      "religiao": 81,
+      "moral": 81.2,
+      "ecologia": 64.3,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "partyId": "fratelli-ditalia",
+    "vector": {
+      "estrutura": 24,
+      "representacao": 76,
+      "poder": 60,
+      "imigracao": 80,
+      "geopolitica": 57.5,
+      "soberania": 61.6,
+      "economia": 42,
+      "controle": 48,
+      "comercio": 58,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 39.6,
+      "tecnociencia": 48
+    }
+  },
+  {
+    "partyId": "russia-unida",
+    "vector": {
+      "estrutura": 5,
+      "representacao": 12,
+      "poder": 94,
+      "imigracao": 84,
+      "geopolitica": 93.1,
+      "soberania": 89,
+      "economia": 52,
+      "controle": 70,
+      "comercio": 80,
+      "religiao": 12,
+      "moral": 6,
+      "ecologia": 14.8,
+      "tecnociencia": 78
+    }
+  },
+  {
+    "partyId": "akp",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 28,
+      "poder": 84,
+      "imigracao": 72,
+      "geopolitica": 86,
+      "soberania": 76.4,
+      "economia": 48,
+      "controle": 72,
+      "comercio": 62,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 19.5,
+      "tecnociencia": 74
+    }
+  },
+  {
+    "partyId": "casa-imperial-do-japao",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 58,
+      "poder": 53.2,
+      "imigracao": 60,
+      "geopolitica": 23.3,
+      "soberania": 37.3,
+      "economia": 61.5,
+      "controle": 58,
+      "comercio": 60.3,
+      "religiao": 34,
+      "moral": 26,
+      "ecologia": 50.6,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "partyId": "dinastia-qing",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 6.7,
+      "poder": 89.8,
+      "imigracao": 88.4,
+      "geopolitica": 66.2,
+      "soberania": 69.9,
+      "economia": 38.7,
+      "controle": 54,
+      "comercio": 89.5,
+      "religiao": 14,
+      "moral": 5.3,
+      "ecologia": 41.9,
+      "tecnociencia": 30
+    }
+  },
+  {
+    "partyId": "casa-de-saud",
+    "vector": {
+      "estrutura": 5.6,
+      "representacao": 4.3,
+      "poder": 96.9,
+      "imigracao": 92,
+      "geopolitica": 69.2,
+      "soberania": 64.4,
+      "economia": 42.3,
+      "controle": 56.4,
+      "comercio": 51.4,
+      "religiao": 1,
+      "moral": 4.1,
+      "ecologia": 16.1,
+      "tecnociencia": 73.7
+    }
+  },
+  {
+    "partyId": "casa-de-al-nahyan",
+    "vector": {
+      "estrutura": 23.2,
+      "representacao": 7.9,
+      "poder": 91.2,
+      "imigracao": 43.3,
+      "geopolitica": 66.6,
+      "soberania": 55.2,
+      "economia": 39.9,
+      "controle": 48.1,
+      "comercio": 22.9,
+      "religiao": 13.9,
+      "moral": 12.2,
+      "ecologia": 14.1,
+      "tecnociencia": 83.2
+    }
+  },
+  {
+    "partyId": "casa-de-bourbon-franca",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 12.6,
+      "poder": 87.4,
+      "imigracao": 83.7,
+      "geopolitica": 91.9,
+      "soberania": 92.7,
+      "economia": 45.9,
+      "controle": 81.4,
+      "comercio": 88.3,
+      "religiao": 2.1,
+      "moral": 8.9,
+      "ecologia": 32.2,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "partyId": "casa-de-hohenzollern",
+    "vector": {
+      "estrutura": 25.6,
+      "representacao": 18.6,
+      "poder": 78.1,
+      "imigracao": 83.7,
+      "geopolitica": 84.5,
+      "soberania": 81.3,
+      "economia": 44.7,
+      "controle": 56.4,
+      "comercio": 81.2,
+      "religiao": 12.9,
+      "moral": 7.7,
+      "ecologia": 25.4,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "partyId": "casa-de-braganca",
+    "vector": {
+      "estrutura": 17.3,
+      "representacao": 21,
+      "poder": 75.7,
+      "imigracao": 76.5,
+      "geopolitica": 70,
+      "soberania": 75.4,
+      "economia": 32.8,
+      "controle": 55.2,
+      "comercio": 75.2,
+      "religiao": 4.5,
+      "moral": 6.5,
+      "ecologia": 37.9,
+      "tecnociencia": 42.9
+    }
+  },
+  {
+    "partyId": "casa-de-hanover",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 54.9,
+      "poder": 62.7,
+      "imigracao": 74.3,
+      "geopolitica": 71.8,
+      "soberania": 54.1,
+      "economia": 14.9,
+      "controle": 17,
+      "comercio": 11.3,
+      "religiao": 8,
+      "moral": 11,
+      "ecologia": 25.3,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "partyId": "casa-de-tudor",
+    "vector": {
+      "estrutura": 9,
+      "representacao": 17.4,
+      "poder": 87.6,
+      "imigracao": 86.2,
+      "geopolitica": 81.8,
+      "soberania": 77.8,
+      "economia": 32.8,
+      "controle": 63.6,
+      "comercio": 70.5,
+      "religiao": 8,
+      "moral": 8.7,
+      "ecologia": 29.6,
+      "tecnociencia": 54.6
+    }
+  },
+  {
+    "partyId": "casa-de-stuart",
+    "vector": {
+      "estrutura": 22.3,
+      "representacao": 12.6,
+      "poder": 83.8,
+      "imigracao": 86,
+      "geopolitica": 72.5,
+      "soberania": 80.6,
+      "economia": 25.6,
+      "controle": 55.2,
+      "comercio": 81.2,
+      "religiao": 3.3,
+      "moral": 6.5,
+      "ecologia": 31,
+      "tecnociencia": 52.4
+    }
+  },
+  {
+    "partyId": "casa-de-bonaparte",
+    "vector": {
+      "estrutura": 0.9,
+      "representacao": 17.4,
+      "poder": 87.4,
+      "imigracao": 76.9,
+      "geopolitica": 90.8,
+      "soberania": 80.4,
+      "economia": 39.9,
+      "controle": 62.4,
+      "comercio": 71.7,
+      "religiao": 51.5,
+      "moral": 14.3,
+      "ecologia": 19.3,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "partyId": "casa-de-medici",
+    "vector": {
+      "estrutura": 25.6,
+      "representacao": 21,
+      "poder": 78.1,
+      "imigracao": 48.1,
+      "geopolitica": 58.6,
+      "soberania": 56.1,
+      "economia": 29.2,
+      "controle": 55.2,
+      "comercio": 43.1,
+      "religiao": 12.7,
+      "moral": 13.4,
+      "ecologia": 22.1,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "partyId": "casa-de-windsor",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 58,
+      "poder": 54.4,
+      "imigracao": 35,
+      "geopolitica": 45.9,
+      "soberania": 44.5,
+      "economia": 47.2,
+      "controle": 47.3,
+      "comercio": 31.8,
+      "religiao": 28,
+      "moral": 34,
+      "ecologia": 49.7,
+      "tecnociencia": 41.7
+    }
+  },
+  {
+    "partyId": "casa-de-orange-nassau",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 60,
+      "poder": 37.7,
+      "imigracao": 37.9,
+      "geopolitica": 37.3,
+      "soberania": 40.6,
+      "economia": 52,
+      "controle": 49.7,
+      "comercio": 25.8,
+      "religiao": 38,
+      "moral": 38,
+      "ecologia": 44.9,
+      "tecnociencia": 58.3
+    }
+  },
+  {
+    "partyId": "casa-de-bourbon-espanha",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 58,
+      "poder": 52,
+      "imigracao": 51.7,
+      "geopolitica": 46.9,
+      "soberania": 50.1,
+      "economia": 46,
+      "controle": 41.4,
+      "comercio": 35.3,
+      "religiao": 28,
+      "moral": 32,
+      "ecologia": 42.5,
+      "tecnociencia": 54.8
+    }
+  },
+  {
+    "partyId": "nucleo-nacional",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 16.2,
+      "poder": 73.1,
+      "imigracao": 98,
+      "geopolitica": 79.9,
+      "soberania": 76.8,
+      "economia": 59,
+      "controle": 73.1,
+      "comercio": 89.5,
+      "religiao": 22.4,
+      "moral": 7.7,
+      "ecologia": 37.4,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "partyId": "falange-espanola",
+    "vector": {
+      "estrutura": 5.6,
+      "representacao": 7.9,
+      "poder": 92.1,
+      "imigracao": 84.9,
+      "geopolitica": 90.5,
+      "soberania": 89.8,
+      "economia": 74.5,
+      "controle": 89.7,
+      "comercio": 93.5,
+      "religiao": 11.7,
+      "moral": 7.7,
+      "ecologia": 33.6,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "partyId": "comunion-tradicionalista-carlista",
+    "vector": {
+      "estrutura": 74.4,
+      "representacao": 37.6,
+      "poder": 55.5,
+      "imigracao": 80.1,
+      "geopolitica": 51.3,
+      "soberania": 61.1,
+      "economia": 57.9,
+      "controle": 65.9,
+      "comercio": 78,
+      "religiao": 1,
+      "moral": 6.5,
+      "ecologia": 52.9,
+      "tecnociencia": 22.9
+    }
+  },
+  {
+    "partyId": "les-identitaires",
+    "vector": {
+      "estrutura": 74.8,
+      "representacao": 74,
+      "poder": 46,
+      "imigracao": 94.8,
+      "geopolitica": 58.9,
+      "soberania": 62.8,
+      "economia": 53,
+      "controle": 64.8,
+      "comercio": 89.5,
+      "religiao": 52.7,
+      "moral": 14.3,
+      "ecologia": 52.3,
+      "tecnociencia": 31
+    }
+  },
+  {
+    "partyId": "action-francaise",
+    "vector": {
+      "estrutura": 56.6,
+      "representacao": 17.4,
+      "poder": 75.7,
+      "imigracao": 98,
+      "geopolitica": 86.4,
+      "soberania": 80.8,
+      "economia": 38.8,
+      "controle": 57.6,
+      "comercio": 81.6,
+      "religiao": 12.9,
+      "moral": 8.9,
+      "ecologia": 43.1,
+      "tecnociencia": 34.5
+    }
+  },
+  {
+    "partyId": "nova-resistencia",
+    "vector": {
+      "estrutura": 24,
+      "representacao": 26,
+      "poder": 74,
+      "imigracao": 74,
+      "geopolitica": 74.4,
+      "soberania": 74.4,
+      "economia": 84,
+      "controle": 88,
+      "comercio": 90,
+      "religiao": 18,
+      "moral": 10,
+      "ecologia": 38.5,
+      "tecnociencia": 44
+    }
+  },
+  {
+    "partyId": "batalhao-azov",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 62,
+      "poder": 66.3,
+      "imigracao": 85.2,
+      "geopolitica": 84.2,
+      "soberania": 77.3,
+      "economia": 50.6,
+      "controle": 62.4,
+      "comercio": 65.7,
+      "religiao": 56.3,
+      "moral": 13.1,
+      "ecologia": 27.1,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "partyId": "partido-de-acao-popular",
+    "vector": {
+      "estrutura": 11.3,
+      "representacao": 35.2,
+      "poder": 88.8,
+      "imigracao": 44.5,
+      "geopolitica": 44.4,
+      "soberania": 25.7,
+      "economia": 49.6,
+      "controle": 56.9,
+      "comercio": 9.1,
+      "religiao": 66.3,
+      "moral": 27.7,
+      "ecologia": 25,
+      "tecnociencia": 71.3
+    }
+  },
+  {
+    "partyId": "casa-de-liechtenstein",
+    "vector": {
+      "estrutura": 78.3,
+      "representacao": 69.2,
+      "poder": 40.1,
+      "imigracao": 67.1,
+      "geopolitica": 21,
+      "soberania": 26.4,
+      "economia": 24.4,
+      "controle": 21.8,
+      "comercio": 17.2,
+      "religiao": 18.7,
+      "moral": 18.2,
+      "ecologia": 49.9,
+      "tecnociencia": 39.3
+    }
+  },
+  {
+    "partyId": "ordem-teutonica",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 15,
+      "poder": 81.4,
+      "imigracao": 71.8,
+      "geopolitica": 84.5,
+      "soberania": 68,
+      "economia": 57.8,
+      "controle": 74.3,
+      "comercio": 47.9,
+      "religiao": 1,
+      "moral": 16,
+      "ecologia": 31.4,
+      "tecnociencia": 57
+    }
+  },
+  {
+    "partyId": "ordem-dos-templarios",
+    "vector": {
+      "estrutura": 26.8,
+      "representacao": 9,
+      "poder": 80.5,
+      "imigracao": 64.6,
+      "geopolitica": 90.8,
+      "soberania": 61.1,
+      "economia": 24.6,
+      "controle": 18.8,
+      "comercio": 23.4,
+      "religiao": 2.1,
+      "moral": 8.9,
+      "ecologia": 40.8,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "partyId": "xogunato-tokugawa",
+    "vector": {
+      "estrutura": 49.4,
+      "representacao": 5.5,
+      "poder": 92.4,
+      "imigracao": 95.6,
+      "geopolitica": 61.2,
+      "soberania": 64.7,
+      "economia": 44.7,
+      "controle": 81.4,
+      "comercio": 97.9,
+      "religiao": 21.2,
+      "moral": 22,
+      "ecologia": 48.8,
+      "tecnociencia": 24
+    }
+  },
+  {
+    "partyId": "dinastia-cajar",
+    "vector": {
+      "estrutura": 24.7,
+      "representacao": 6.7,
+      "poder": 85,
+      "imigracao": 65.8,
+      "geopolitica": 73.8,
+      "soberania": 52.3,
+      "economia": 24.6,
+      "controle": 53.3,
+      "comercio": 24.6,
+      "religiao": 2.1,
+      "moral": 6.5,
+      "ecologia": 29.5,
+      "tecnociencia": 54.8
+    }
+  },
+  {
+    "partyId": "partido-liberal-vitoriano",
+    "vector": {
+      "estrutura": 55.7,
+      "representacao": 65.6,
+      "poder": 43.7,
+      "imigracao": 46.9,
+      "geopolitica": 38.3,
+      "soberania": 31.8,
+      "economia": 25.6,
+      "controle": 15.9,
+      "comercio": 5.3,
+      "religiao": 33,
+      "moral": 9.9,
+      "ecologia": 31.5,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "partyId": "partido-conservador-vitoriano",
+    "vector": {
+      "estrutura": 39.9,
+      "representacao": 48.3,
+      "poder": 73.3,
+      "imigracao": 74.1,
+      "geopolitica": 79.1,
+      "soberania": 63.9,
+      "economia": 24.6,
+      "controle": 31.9,
+      "comercio": 37.7,
+      "religiao": 5.7,
+      "moral": 5.3,
+      "ecologia": 33.5,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "partyId": "jacobinos",
+    "vector": {
+      "estrutura": 6.8,
+      "representacao": 37.6,
+      "poder": 86.2,
+      "imigracao": 67.6,
+      "geopolitica": 86.6,
+      "soberania": 85.8,
+      "economia": 71.5,
+      "controle": 86.5,
+      "comercio": 87.1,
+      "religiao": 76.2,
+      "moral": 37.1,
+      "ecologia": 27.8,
+      "tecnociencia": 71.3
+    }
+  },
+  {
+    "partyId": "partido-nacional-fascista",
+    "vector": {
+      "estrutura": 6.8,
+      "representacao": 9,
+      "poder": 91,
+      "imigracao": 83.7,
+      "geopolitica": 89.8,
+      "soberania": 91.3,
+      "economia": 59,
+      "controle": 83.8,
+      "comercio": 93.5,
+      "religiao": 21.2,
+      "moral": 18.4,
+      "ecologia": 23.5,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "partyId": "optimates-roma",
+    "vector": {
+      "estrutura": 26.8,
+      "representacao": 30.5,
+      "poder": 74.5,
+      "imigracao": 86,
+      "geopolitica": 90.6,
+      "soberania": 77.5,
+      "economia": 22.2,
+      "controle": 30.7,
+      "comercio": 59.1,
+      "religiao": 6.9,
+      "moral": 12.5,
+      "ecologia": 38.4,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "partyId": "populares-roma",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 49.5,
+      "poder": 61.2,
+      "imigracao": 63.3,
+      "geopolitica": 90.6,
+      "soberania": 71.3,
+      "economia": 54.4,
+      "controle": 62.8,
+      "comercio": 40.1,
+      "religiao": 19,
+      "moral": 34.4,
+      "ecologia": 43.2,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "partyId": "pcus",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 21,
+      "poder": 98.1,
+      "imigracao": 42.6,
+      "geopolitica": 79.7,
+      "soberania": 90.6,
+      "economia": 96,
+      "controle": 92.5,
+      "comercio": 91.9,
+      "religiao": 95.2,
+      "moral": 45.5,
+      "ecologia": 20.3,
+      "tecnociencia": 84.4
+    }
+  },
+  {
+    "partyId": "exercito-vermelho",
+    "vector": {
+      "estrutura": 11.6,
+      "representacao": 11.4,
+      "poder": 96.9,
+      "imigracao": 76.9,
+      "geopolitica": 94.5,
+      "soberania": 93.5,
+      "economia": 94.9,
+      "controle": 92.5,
+      "comercio": 91.9,
+      "religiao": 95.6,
+      "moral": 29.8,
+      "ecologia": 15.3,
+      "tecnociencia": 86.8
+    }
+  },
+  {
+    "partyId": "exercito-branco",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 26.9,
+      "poder": 78.1,
+      "imigracao": 77.7,
+      "geopolitica": 79.3,
+      "soberania": 58.9,
+      "economia": 35.3,
+      "controle": 49.7,
+      "comercio": 34.1,
+      "religiao": 20,
+      "moral": 11.3,
+      "ecologia": 28.9,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "partyId": "partido-socialista-operario-hungaro",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 23.3,
+      "poder": 91,
+      "imigracao": 47.4,
+      "geopolitica": 59.8,
+      "soberania": 69.2,
+      "economia": 92.5,
+      "controle": 85.3,
+      "comercio": 66.9,
+      "religiao": 94,
+      "moral": 38.3,
+      "ecologia": 29.1,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "partyId": "uniao-nacional-portugal",
+    "vector": {
+      "estrutura": 15.1,
+      "representacao": 15,
+      "poder": 83.8,
+      "imigracao": 77.7,
+      "geopolitica": 54.1,
+      "soberania": 63.2,
+      "economia": 42.4,
+      "controle": 70.7,
+      "comercio": 74.4,
+      "religiao": 20,
+      "moral": 10.1,
+      "ecologia": 43.7,
+      "tecnociencia": 31
+    }
+  },
+  {
+    "partyId": "chp-kemalista",
+    "vector": {
+      "estrutura": 4.4,
+      "representacao": 22.1,
+      "poder": 85,
+      "imigracao": 86.4,
+      "geopolitica": 54.2,
+      "soberania": 61.4,
+      "economia": 62.5,
+      "controle": 86.2,
+      "comercio": 89.5,
+      "religiao": 89.6,
+      "moral": 38.1,
+      "ecologia": 26.3,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "uniao-socialista-arabe",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 21,
+      "poder": 89.8,
+      "imigracao": 77.6,
+      "geopolitica": 78.6,
+      "soberania": 82.5,
+      "economia": 87.5,
+      "controle": 91,
+      "comercio": 89.5,
+      "religiao": 33.3,
+      "moral": 18.9,
+      "ecologia": 26.5,
+      "tecnociencia": 64.1
+    }
+  },
+  {
+    "partyId": "baath-iraquiano",
+    "vector": {
+      "estrutura": 5.6,
+      "representacao": 13.8,
+      "poder": 93.3,
+      "imigracao": 79.3,
+      "geopolitica": 90.4,
+      "soberania": 84.9,
+      "economia": 85.1,
+      "controle": 89.8,
+      "comercio": 84.8,
+      "religiao": 56.3,
+      "moral": 22.6,
+      "ecologia": 20.2,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "partyId": "baath-siriano",
+    "vector": {
+      "estrutura": 3.2,
+      "representacao": 13.8,
+      "poder": 95.7,
+      "imigracao": 79.3,
+      "geopolitica": 85.2,
+      "soberania": 81.8,
+      "economia": 81.6,
+      "controle": 88.6,
+      "comercio": 86,
+      "religiao": 56.3,
+      "moral": 14.3,
+      "ecologia": 26.8,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "partyId": "casa-pahlavi",
+    "vector": {
+      "estrutura": 6.8,
+      "representacao": 21,
+      "poder": 82.6,
+      "imigracao": 69.8,
+      "geopolitica": 84.3,
+      "soberania": 74,
+      "economia": 55.4,
+      "controle": 77.9,
+      "comercio": 50.2,
+      "religiao": 57.5,
+      "moral": 40.5,
+      "ecologia": 20.9,
+      "tecnociencia": 86.8
+    }
+  },
+  {
+    "partyId": "partido-rastakhiz",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 12.6,
+      "poder": 88.6,
+      "imigracao": 76.9,
+      "geopolitica": 80.4,
+      "soberania": 78.9,
+      "economia": 72.1,
+      "controle": 92.1,
+      "comercio": 69.7,
+      "religiao": 71.8,
+      "moral": 45.2,
+      "ecologia": 26.1,
+      "tecnociencia": 77.2
+    }
+  },
+  {
+    "partyId": "casa-de-romanov",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 10.2,
+      "poder": 86.2,
+      "imigracao": 74.1,
+      "geopolitica": 78.9,
+      "soberania": 81.1,
+      "economia": 50.6,
+      "controle": 66,
+      "comercio": 68.1,
+      "religiao": 3.3,
+      "moral": 11.3,
+      "ecologia": 28.6,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "partyId": "republicanos",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 68,
+      "poder": 64,
+      "imigracao": 48,
+      "geopolitica": 45.8,
+      "soberania": 52.6,
+      "economia": 48,
+      "controle": 50,
+      "comercio": 52,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 33.3,
+      "tecnociencia": 58
+    }
+  },
+  {
+    "partyId": "progressistas",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 62,
+      "poder": 62,
+      "imigracao": 50,
+      "geopolitica": 48.1,
+      "soberania": 52.8,
+      "economia": 52,
+      "controle": 54,
+      "comercio": 54,
+      "religiao": 28,
+      "moral": 22,
+      "ecologia": 30.7,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "partyId": "psd",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 76,
+      "poder": 52,
+      "imigracao": 42,
+      "geopolitica": 40.8,
+      "soberania": 46,
+      "economia": 50,
+      "controle": 50,
+      "comercio": 46,
+      "religiao": 46,
+      "moral": 44,
+      "ecologia": 40.4,
+      "tecnociencia": 64
+    }
+  },
+  {
+    "partyId": "mdb-regime-militar",
+    "vector": {
+      "estrutura": 52,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 36,
+      "geopolitica": 32.9,
+      "soberania": 50.8,
+      "economia": 62,
+      "controle": 64,
+      "comercio": 64,
+      "religiao": 48,
+      "moral": 40,
+      "ecologia": 49.6,
+      "tecnociencia": 52
+    }
+  },
+  {
+    "partyId": "psb",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 80,
+      "poder": 50,
+      "imigracao": 30,
+      "geopolitica": 40.2,
+      "soberania": 48,
+      "economia": 56,
+      "controle": 55,
+      "comercio": 48,
+      "religiao": 58,
+      "moral": 62,
+      "ecologia": 53,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "partyId": "likud",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 68,
+      "poder": 61.5,
+      "imigracao": 79,
+      "geopolitica": 87.7,
+      "soberania": 64.4,
+      "economia": 29.4,
+      "controle": 31.9,
+      "comercio": 35.3,
+      "religiao": 25.8,
+      "moral": 36,
+      "ecologia": 29.2,
+      "tecnociencia": 77.2
+    }
+  },
+  {
+    "partyId": "shas",
+    "vector": {
+      "estrutura": 30.7,
+      "representacao": 58.5,
+      "poder": 69.9,
+      "imigracao": 76.4,
+      "geopolitica": 57.5,
+      "soberania": 53.7,
+      "economia": 64.3,
+      "controle": 69.8,
+      "comercio": 51.4,
+      "religiao": 1.2,
+      "moral": 10.6,
+      "ecologia": 38.8,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "partyId": "bjp",
+    "vector": {
+      "estrutura": 17.6,
+      "representacao": 56.1,
+      "poder": 83,
+      "imigracao": 82.5,
+      "geopolitica": 74.2,
+      "soberania": 70.4,
+      "economia": 42.3,
+      "controle": 63.6,
+      "comercio": 71.7,
+      "religiao": 22.4,
+      "moral": 23.2,
+      "ecologia": 29.6,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "partyId": "rss",
+    "vector": {
+      "estrutura": 18.7,
+      "representacao": 40,
+      "poder": 77.9,
+      "imigracao": 89.6,
+      "geopolitica": 81.7,
+      "soberania": 81.6,
+      "economia": 59,
+      "controle": 70.7,
+      "comercio": 90.7,
+      "religiao": 8.1,
+      "moral": 17.2,
+      "ecologia": 46.1,
+      "tecnociencia": 32.1
+    }
+  },
+  {
+    "partyId": "cnt-fai",
+    "vector": {
+      "estrutura": 90.2,
+      "representacao": 76.9,
+      "poder": 27.8,
+      "imigracao": 12.9,
+      "geopolitica": 34.3,
+      "soberania": 39.5,
+      "economia": 83,
+      "controle": 60.3,
+      "comercio": 70.5,
+      "religiao": 97.6,
+      "moral": 78.8,
+      "ecologia": 57.7,
+      "tecnociencia": 57.1
+    }
+  },
+  {
+    "partyId": "makhnovistas",
+    "vector": {
+      "estrutura": 90.2,
+      "representacao": 69.8,
+      "poder": 33.7,
+      "imigracao": 16.4,
+      "geopolitica": 35.8,
+      "soberania": 31.4,
+      "economia": 69.9,
+      "controle": 44.9,
+      "comercio": 50.2,
+      "religiao": 92.9,
+      "moral": 68.1,
+      "ecologia": 68.9,
+      "tecnociencia": 29.8
+    }
+  },
+  {
+    "partyId": "hezbollah",
+    "vector": {
+      "estrutura": 62.8,
+      "representacao": 34,
+      "poder": 81.4,
+      "imigracao": 76.5,
+      "geopolitica": 85.6,
+      "soberania": 76.3,
+      "economia": 64.3,
+      "controle": 69.8,
+      "comercio": 74,
+      "religiao": 3.3,
+      "moral": 6.5,
+      "ecologia": 32.3,
+      "tecnociencia": 51
+    }
+  },
+  {
+    "partyId": "hamas",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 34,
+      "poder": 88.6,
+      "imigracao": 74.1,
+      "geopolitica": 71,
+      "soberania": 52.1,
+      "economia": 63.1,
+      "controle": 69.8,
+      "comercio": 52.6,
+      "religiao": 1,
+      "moral": 7.7,
+      "ecologia": 27.8,
+      "tecnociencia": 57.1
+    }
+  },
+  {
+    "partyId": "taliba",
+    "vector": {
+      "estrutura": 15.1,
+      "representacao": 4.3,
+      "poder": 85,
+      "imigracao": 90.8,
+      "geopolitica": 68.2,
+      "soberania": 57.1,
+      "economia": 54.2,
+      "controle": 73.1,
+      "comercio": 75.2,
+      "religiao": 1,
+      "moral": 7.7,
+      "ecologia": 39.6,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "partyId": "guarda-de-ferro",
+    "vector": {
+      "estrutura": 19.9,
+      "representacao": 11.4,
+      "poder": 81.4,
+      "imigracao": 99.1,
+      "geopolitica": 83.3,
+      "soberania": 82.5,
+      "economia": 69.7,
+      "controle": 75.5,
+      "comercio": 89.5,
+      "religiao": 1,
+      "moral": 8.9,
+      "ecologia": 51.1,
+      "tecnociencia": 17.9
+    }
+  },
+  {
+    "partyId": "uniao-britanica-de-fascistas",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 13.8,
+      "poder": 86.2,
+      "imigracao": 96,
+      "geopolitica": 73.3,
+      "soberania": 79.1,
+      "economia": 61.4,
+      "controle": 87.3,
+      "comercio": 97,
+      "religiao": 52.7,
+      "moral": 17.9,
+      "ecologia": 20.4,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "partyId": "ss",
+    "vector": {
+      "estrutura": 3.2,
+      "representacao": 3.1,
+      "poder": 92.1,
+      "imigracao": 96,
+      "geopolitica": 95.6,
+      "soberania": 92.8,
+      "economia": 57.8,
+      "controle": 88.6,
+      "comercio": 95.5,
+      "religiao": 80.1,
+      "moral": 27.4,
+      "ecologia": 22.2,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "les-republicains",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 78.7,
+      "poder": 65.1,
+      "imigracao": 76.7,
+      "geopolitica": 63,
+      "soberania": 68.5,
+      "economia": 34.1,
+      "controle": 37.8,
+      "comercio": 61.5,
+      "religiao": 60.3,
+      "moral": 33.7,
+      "ecologia": 37.1,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "partyId": "pld-japao",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 69.2,
+      "poder": 67.5,
+      "imigracao": 76.7,
+      "geopolitica": 58.8,
+      "soberania": 59.2,
+      "economia": 38.9,
+      "controle": 54.5,
+      "comercio": 40.1,
+      "religiao": 53.2,
+      "moral": 27.7,
+      "ecologia": 33.8,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "partyId": "kuomintang",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 74,
+      "poder": 53.2,
+      "imigracao": 56.4,
+      "geopolitica": 40.1,
+      "soberania": 39.3,
+      "economia": 49.6,
+      "controle": 52.1,
+      "comercio": 33,
+      "religiao": 60.3,
+      "moral": 34.9,
+      "ecologia": 35.9,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "partyId": "partido-comunista-do-vietna",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 18.6,
+      "poder": 95.7,
+      "imigracao": 73.3,
+      "geopolitica": 47.3,
+      "soberania": 41.8,
+      "economia": 70.9,
+      "controle": 82.6,
+      "comercio": 40.7,
+      "religiao": 89.6,
+      "moral": 33.3,
+      "ecologia": 29.5,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "partyId": "bolcheviques",
+    "vector": {
+      "estrutura": 24.7,
+      "representacao": 23.3,
+      "poder": 85,
+      "imigracao": 17.6,
+      "geopolitica": 75.4,
+      "soberania": 74.4,
+      "economia": 92.5,
+      "controle": 92.5,
+      "comercio": 76.4,
+      "religiao": 97.6,
+      "moral": 64.5,
+      "ecologia": 27.7,
+      "tecnociencia": 84.4
+    }
+  },
+  {
+    "partyId": "mencheviques",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 89.4,
+      "poder": 33,
+      "imigracao": 17.6,
+      "geopolitica": 37.4,
+      "soberania": 36.4,
+      "economia": 83.4,
+      "controle": 80.5,
+      "comercio": 31.2,
+      "religiao": 92.9,
+      "moral": 66.9,
+      "ecologia": 42.7,
+      "tecnociencia": 77.2
+    }
+  },
+  {
+    "partyId": "pcch-maoista",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 15,
+      "poder": 96.9,
+      "imigracao": 71,
+      "geopolitica": 82.8,
+      "soberania": 80.9,
+      "economia": 93.7,
+      "controle": 92.5,
+      "comercio": 94.3,
+      "religiao": 95.6,
+      "moral": 42.9,
+      "ecologia": 27.1,
+      "tecnociencia": 71.3
+    }
+  },
+  {
+    "partyId": "rhodesian-front",
+    "vector": {
+      "estrutura": 30.4,
+      "representacao": 24.5,
+      "poder": 76.9,
+      "imigracao": 81.3,
+      "geopolitica": 79.9,
+      "soberania": 68,
+      "economia": 28.2,
+      "controle": 48.5,
+      "comercio": 67.5,
+      "religiao": 24.8,
+      "moral": 10.1,
+      "ecologia": 32.8,
+      "tecnociencia": 53.4
+    }
+  },
+  {
+    "partyId": "casa-de-habsburgo-espanha",
+    "vector": {
+      "estrutura": 59.2,
+      "representacao": 12.6,
+      "poder": 86.2,
+      "imigracao": 83.7,
+      "geopolitica": 82.9,
+      "soberania": 84.4,
+      "economia": 42.3,
+      "controle": 75.5,
+      "comercio": 72.9,
+      "religiao": 3.3,
+      "moral": 7.7,
+      "ecologia": 32.2,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "partyId": "casa-de-orange",
+    "vector": {
+      "estrutura": 48.2,
+      "representacao": 25.7,
+      "poder": 75.7,
+      "imigracao": 39.6,
+      "geopolitica": 83.9,
+      "soberania": 62,
+      "economia": 23.4,
+      "controle": 36.6,
+      "comercio": 25.8,
+      "religiao": 10.5,
+      "moral": 6.5,
+      "ecologia": 26.2,
+      "tecnociencia": 64.1
+    }
+  },
+  {
+    "partyId": "casa-de-osman",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 7.9,
+      "poder": 88.6,
+      "imigracao": 30.1,
+      "geopolitica": 91,
+      "soberania": 73.3,
+      "economia": 60.1,
+      "controle": 81.4,
+      "comercio": 46.7,
+      "religiao": 2.1,
+      "moral": 8.9,
+      "ecologia": 26.8,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "partyId": "estado-islamico",
+    "vector": {
+      "estrutura": 15.1,
+      "representacao": 9,
+      "poder": 92.1,
+      "imigracao": 67,
+      "geopolitica": 88.6,
+      "soberania": 80.1,
+      "economia": 54.2,
+      "controle": 73.1,
+      "comercio": 87.1,
+      "religiao": 3.3,
+      "moral": 13.7,
+      "ecologia": 39.7,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "partyId": "dpp-taiwan",
+    "vector": {
+      "estrutura": 39,
+      "representacao": 90.6,
+      "poder": 48.4,
+      "imigracao": 35.5,
+      "geopolitica": 59.3,
+      "soberania": 54.9,
+      "economia": 53.2,
+      "controle": 61.6,
+      "comercio": 43.7,
+      "religiao": 59.5,
+      "moral": 74,
+      "ecologia": 49.8,
+      "tecnociencia": 61.8
+    }
+  },
+  {
+    "partyId": "taisei-yokusankai",
+    "vector": {
+      "estrutura": 10.1,
+      "representacao": 19.8,
+      "poder": 90,
+      "imigracao": 89.6,
+      "geopolitica": 93.3,
+      "soberania": 92.3,
+      "economia": 59,
+      "controle": 88.6,
+      "comercio": 90.7,
+      "religiao": 14,
+      "moral": 17.2,
+      "ecologia": 20.1,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "partido-pirata-alemanha",
+    "vector": {
+      "estrutura": 65.2,
+      "representacao": 95.4,
+      "poder": 17.5,
+      "imigracao": 17.6,
+      "geopolitica": 22.5,
+      "soberania": 31.9,
+      "economia": 72.2,
+      "controle": 55.7,
+      "comercio": 30.6,
+      "religiao": 86.9,
+      "moral": 81.2,
+      "ecologia": 57.2,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "partyId": "liga-dos-comunistas-da-iugoslavia",
+    "vector": {
+      "estrutura": 61.6,
+      "representacao": 32.9,
+      "poder": 85,
+      "imigracao": 26,
+      "geopolitica": 41.9,
+      "soberania": 49.7,
+      "economia": 88.1,
+      "controle": 82.9,
+      "comercio": 68.1,
+      "religiao": 94,
+      "moral": 49,
+      "ecologia": 29.1,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "uniao-brasil",
+    "vector": {
+      "estrutura": 54,
+      "representacao": 70,
+      "poder": 58,
+      "imigracao": 48,
+      "geopolitica": 48.1,
+      "soberania": 49.6,
+      "economia": 46,
+      "controle": 47,
+      "comercio": 46,
+      "religiao": 38,
+      "moral": 32,
+      "ecologia": 34,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "partyId": "partido-dos-trabalhadores-da-coreia",
+    "vector": {
+      "estrutura": 3.2,
+      "representacao": 16.2,
+      "poder": 98.1,
+      "imigracao": 92.4,
+      "geopolitica": 82.6,
+      "soberania": 77,
+      "economia": 97.2,
+      "controle": 90.1,
+      "comercio": 91.9,
+      "religiao": 92,
+      "moral": 21.4,
+      "ecologia": 22.2,
+      "tecnociencia": 70.1
+    }
+  },
+  {
+    "partyId": "dpk-coreia",
+    "vector": {
+      "estrutura": 39,
+      "representacao": 91.8,
+      "poder": 50.8,
+      "imigracao": 35.5,
+      "geopolitica": 41.4,
+      "soberania": 44.7,
+      "economia": 67.5,
+      "controle": 67.6,
+      "comercio": 37.7,
+      "religiao": 69,
+      "moral": 53.8,
+      "ecologia": 47.6,
+      "tecnociencia": 55.8
+    }
+  },
+  {
+    "partyId": "ppp-coreia",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 68,
+      "poder": 74.6,
+      "imigracao": 74.3,
+      "geopolitica": 71.6,
+      "soberania": 58.5,
+      "economia": 30.6,
+      "controle": 31.9,
+      "comercio": 33,
+      "religiao": 36.5,
+      "moral": 14.6,
+      "ecologia": 27.2,
+      "tecnociencia": 66.5
+    }
+  },
+  {
+    "partyId": "partido-democratico-republicano-coreia",
+    "vector": {
+      "estrutura": 13.7,
+      "representacao": 26.9,
+      "poder": 93.6,
+      "imigracao": 78.1,
+      "geopolitica": 75.4,
+      "soberania": 66.8,
+      "economia": 41.1,
+      "controle": 76.7,
+      "comercio": 57.4,
+      "religiao": 62.2,
+      "moral": 13.1,
+      "ecologia": 17.1,
+      "tecnociencia": 77.2
+    }
+  },
+  {
+    "partyId": "partido-democrata-eua-new-deal",
+    "vector": {
+      "estrutura": 39,
+      "representacao": 72.8,
+      "poder": 65.1,
+      "imigracao": 60,
+      "geopolitica": 58.9,
+      "soberania": 52.8,
+      "economia": 61.5,
+      "controle": 81.9,
+      "comercio": 36.5,
+      "religiao": 31.8,
+      "moral": 9.9,
+      "ecologia": 31.1,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "partyId": "partido-nacional-africa-do-sul-apartheid",
+    "vector": {
+      "estrutura": 25.6,
+      "representacao": 16.2,
+      "poder": 90,
+      "imigracao": 92,
+      "geopolitica": 90.2,
+      "soberania": 85.2,
+      "economia": 47,
+      "controle": 64.8,
+      "comercio": 80,
+      "religiao": 3.3,
+      "moral": 1.8,
+      "ecologia": 18.2,
+      "tecnociencia": 71.3
+    }
+  },
+  {
+    "partyId": "anc-africa-do-sul",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 74,
+      "poder": 41.3,
+      "imigracao": 30.7,
+      "geopolitica": 25.7,
+      "soberania": 36.6,
+      "economia": 78.6,
+      "controle": 71,
+      "comercio": 55,
+      "religiao": 50,
+      "moral": 59.8,
+      "ecologia": 50.3,
+      "tecnociencia": 57.1
+    }
+  },
+  {
+    "partyId": "inc-india",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 87,
+      "poder": 42.5,
+      "imigracao": 27.1,
+      "geopolitica": 49,
+      "soberania": 54,
+      "economia": 71,
+      "controle": 73.5,
+      "comercio": 60.3,
+      "religiao": 52.4,
+      "moral": 62.1,
+      "ecologia": 55.8,
+      "tecnociencia": 47.6
+    }
+  },
+  {
+    "partyId": "dsa-eua",
+    "vector": {
+      "estrutura": 54.5,
+      "representacao": 90.6,
+      "poder": 19.9,
+      "imigracao": 2.1,
+      "geopolitica": 5.1,
+      "soberania": 31.8,
+      "economia": 95.3,
+      "controle": 90,
+      "comercio": 71.7,
+      "religiao": 79.8,
+      "moral": 96.7,
+      "ecologia": 72.9,
+      "tecnociencia": 40.5
+    }
+  },
+  {
+    "partyId": "centro-democratico",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 77.5,
+      "poder": 56.8,
+      "imigracao": 52.9,
+      "geopolitica": 74.4,
+      "soberania": 59.6,
+      "economia": 33,
+      "controle": 34.2,
+      "comercio": 30.6,
+      "religiao": 34.1,
+      "moral": 26.5,
+      "ecologia": 39.6,
+      "tecnociencia": 55.8
+    }
+  },
+  {
+    "partyId": "pacto-historico",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 81.1,
+      "poder": 37.7,
+      "imigracao": 22.4,
+      "geopolitica": 28.1,
+      "soberania": 50.7,
+      "economia": 89.3,
+      "controle": 85.3,
+      "comercio": 66.9,
+      "religiao": 69,
+      "moral": 80,
+      "ecologia": 72.4,
+      "tecnociencia": 27.4
+    }
+  },
+  {
+    "partyId": "ddp-weimar",
+    "vector": {
+      "estrutura": 30.7,
+      "representacao": 89.4,
+      "poder": 37.7,
+      "imigracao": 38.8,
+      "geopolitica": 31.3,
+      "soberania": 30.7,
+      "economia": 38.9,
+      "controle": 39,
+      "comercio": 29.4,
+      "religiao": 68.3,
+      "moral": 56.2,
+      "ecologia": 41.6,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "partyId": "partido-liberal-imperio",
+    "vector": {
+      "estrutura": 74,
+      "representacao": 56,
+      "poder": 38,
+      "imigracao": 58,
+      "geopolitica": 35.3,
+      "soberania": 33.2,
+      "economia": 34,
+      "controle": 30,
+      "comercio": 32,
+      "religiao": 58,
+      "moral": 26,
+      "ecologia": 56.3,
+      "tecnociencia": 32
+    }
+  },
+  {
+    "partyId": "partido-conservador-imperio",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 28,
+      "poder": 62,
+      "imigracao": 70,
+      "geopolitica": 72.3,
+      "soberania": 78.4,
+      "economia": 38,
+      "controle": 58,
+      "comercio": 70,
+      "religiao": 28,
+      "moral": 6,
+      "ecologia": 46.5,
+      "tecnociencia": 32
+    }
+  },
+  {
+    "partyId": "liberais-italianos-giolitti",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 75.1,
+      "poder": 42.5,
+      "imigracao": 60.2,
+      "geopolitica": 56.6,
+      "soberania": 54.9,
+      "economia": 50.8,
+      "controle": 58,
+      "comercio": 68.7,
+      "religiao": 68.3,
+      "moral": 31.2,
+      "ecologia": 35.1,
+      "tecnociencia": 71.3
+    }
+  },
+  {
+    "partyId": "partido-radical-franca",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 91.8,
+      "poder": 38.9,
+      "imigracao": 68.8,
+      "geopolitica": 48.2,
+      "soberania": 57.8,
+      "economia": 41.3,
+      "controle": 64,
+      "comercio": 61.5,
+      "religiao": 97.6,
+      "moral": 31.2,
+      "ecologia": 37.1,
+      "tecnociencia": 69
+    }
+  },
+  {
+    "partyId": "spd-weimar",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 93,
+      "poder": 40.1,
+      "imigracao": 28.3,
+      "geopolitica": 29.3,
+      "soberania": 29.8,
+      "economia": 63.1,
+      "controle": 60.3,
+      "comercio": 32.4,
+      "religiao": 97.6,
+      "moral": 70.5,
+      "ecologia": 47.4,
+      "tecnociencia": 67.7
+    }
+  },
+  {
+    "partyId": "pnl-chile",
+    "vector": {
+      "estrutura": 68.5,
+      "representacao": 70,
+      "poder": 53,
+      "imigracao": 83.7,
+      "geopolitica": 66.1,
+      "soberania": 39.1,
+      "economia": 7.7,
+      "controle": 14.7,
+      "comercio": 14.9,
+      "religiao": 24.8,
+      "moral": 6.5,
+      "ecologia": 24.8,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "casa-de-al-thani",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 15,
+      "poder": 86.2,
+      "imigracao": 75.3,
+      "geopolitica": 31.9,
+      "soberania": 42.6,
+      "economia": 44.7,
+      "controle": 64.8,
+      "comercio": 46.7,
+      "religiao": 24.8,
+      "moral": 12.5,
+      "ecologia": 17.8,
+      "tecnociencia": 78.4
+    }
+  },
+  {
+    "partyId": "casa-de-al-sabah",
+    "vector": {
+      "estrutura": 25.6,
+      "representacao": 47.1,
+      "poder": 74.5,
+      "imigracao": 76.5,
+      "geopolitica": 33.1,
+      "soberania": 29.5,
+      "economia": 37.7,
+      "controle": 66.4,
+      "comercio": 35.3,
+      "religiao": 24.8,
+      "moral": 20.8,
+      "ecologia": 32.6,
+      "tecnociencia": 59.5
+    }
+  },
+  {
+    "partyId": "casa-de-alaouite",
+    "vector": {
+      "estrutura": 16.1,
+      "representacao": 28.1,
+      "poder": 82.9,
+      "imigracao": 56.4,
+      "geopolitica": 67.6,
+      "soberania": 58.5,
+      "economia": 43.7,
+      "controle": 65.2,
+      "comercio": 40.1,
+      "religiao": 13.9,
+      "moral": 17,
+      "ecologia": 24.8,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "partyId": "casa-de-bernadotte",
+    "vector": {
+      "estrutura": 42.6,
+      "representacao": 60,
+      "poder": 23.4,
+      "imigracao": 37.6,
+      "geopolitica": 34.2,
+      "soberania": 35.9,
+      "economia": 58.4,
+      "controle": 46,
+      "comercio": 33.6,
+      "religiao": 40,
+      "moral": 38,
+      "ecologia": 47.8,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "partyId": "reconquete",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 56.1,
+      "poder": 63.9,
+      "imigracao": 98,
+      "geopolitica": 66.5,
+      "soberania": 60.7,
+      "economia": 30.4,
+      "controle": 43.3,
+      "comercio": 75.2,
+      "religiao": 24.8,
+      "moral": 6.5,
+      "ecologia": 23.3,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "partyId": "psd-portugal",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 85.9,
+      "poder": 40.1,
+      "imigracao": 50.5,
+      "geopolitica": 46.7,
+      "soberania": 42.1,
+      "economia": 33,
+      "controle": 33,
+      "comercio": 25.8,
+      "religiao": 56.8,
+      "moral": 42,
+      "ecologia": 41.6,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "partyId": "partido-socialista-portugal",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 88,
+      "poder": 36,
+      "imigracao": 32,
+      "geopolitica": 45.7,
+      "soberania": 47.2,
+      "economia": 56,
+      "controle": 52,
+      "comercio": 28,
+      "religiao": 74,
+      "moral": 75,
+      "ecologia": 48.1,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "partyId": "plaid-cymru",
+    "vector": {
+      "estrutura": 87.9,
+      "representacao": 87,
+      "poder": 28.2,
+      "imigracao": 21.2,
+      "geopolitica": 22.2,
+      "soberania": 28.3,
+      "economia": 81,
+      "controle": 74.6,
+      "comercio": 36,
+      "religiao": 75,
+      "moral": 80,
+      "ecologia": 67.1,
+      "tecnociencia": 40.5
+    }
+  },
+  {
+    "partyId": "koalicja-obywatelska",
+    "vector": {
+      "estrutura": 30.7,
+      "representacao": 84.7,
+      "poder": 42.5,
+      "imigracao": 63.8,
+      "geopolitica": 73.5,
+      "soberania": 53,
+      "economia": 28.2,
+      "controle": 30.7,
+      "comercio": 24.6,
+      "religiao": 48.1,
+      "moral": 62.1,
+      "ecologia": 43.5,
+      "tecnociencia": 70.1
+    }
+  },
+  {
+    "partyId": "rozwoj-plus",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 75.1,
+      "poder": 63.9,
+      "imigracao": 81.3,
+      "geopolitica": 71,
+      "soberania": 62.3,
+      "economia": 39.9,
+      "controle": 48.1,
+      "comercio": 58.6,
+      "religiao": 24.8,
+      "moral": 17.2,
+      "ecologia": 26.6,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "partyId": "arbeiderpartiet",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 85.9,
+      "poder": 30.6,
+      "imigracao": 62.9,
+      "geopolitica": 53.2,
+      "soberania": 54.7,
+      "economia": 65.5,
+      "controle": 60.3,
+      "comercio": 36,
+      "religiao": 65.5,
+      "moral": 80,
+      "ecologia": 47.7,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "fremskrittspartiet",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 82.3,
+      "poder": 54.4,
+      "imigracao": 76.7,
+      "geopolitica": 65.6,
+      "soberania": 55.7,
+      "economia": 24.4,
+      "controle": 24.2,
+      "comercio": 38.7,
+      "religiao": 63.9,
+      "moral": 27.7,
+      "ecologia": 36.4,
+      "tecnociencia": 63
+    }
+  },
+  {
+    "partyId": "socialdemokraterna",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 83.5,
+      "poder": 52,
+      "imigracao": 62.9,
+      "geopolitica": 50.7,
+      "soberania": 52.3,
+      "economia": 72.7,
+      "controle": 55.5,
+      "comercio": 40.7,
+      "religiao": 82.1,
+      "moral": 80,
+      "ecologia": 51.3,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "partyId": "moderaterna",
+    "vector": {
+      "estrutura": 30.7,
+      "representacao": 87,
+      "poder": 49.6,
+      "imigracao": 73.3,
+      "geopolitica": 58.3,
+      "soberania": 43.4,
+      "economia": 25.8,
+      "controle": 25.9,
+      "comercio": 25.8,
+      "religiao": 69.5,
+      "moral": 50.2,
+      "ecologia": 36.4,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "partyId": "union-por-la-patria",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 76.3,
+      "poder": 61.5,
+      "imigracao": 58.1,
+      "geopolitica": 25.3,
+      "soberania": 43.3,
+      "economia": 75.7,
+      "controle": 75.4,
+      "comercio": 76.8,
+      "religiao": 53.6,
+      "moral": 75.2,
+      "ecologia": 60.5,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "partyId": "anr-colorado",
+    "vector": {
+      "estrutura": 18.8,
+      "representacao": 49,
+      "poder": 73.4,
+      "imigracao": 65.8,
+      "geopolitica": 45.2,
+      "soberania": 36.4,
+      "economia": 28,
+      "controle": 36.2,
+      "comercio": 39.5,
+      "religiao": 24.8,
+      "moral": 11.3,
+      "ecologia": 42.2,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "partyId": "pri",
+    "vector": {
+      "estrutura": 37.9,
+      "representacao": 41.8,
+      "poder": 63.9,
+      "imigracao": 48.1,
+      "geopolitica": 27.9,
+      "soberania": 35.6,
+      "economia": 57.9,
+      "controle": 49.2,
+      "comercio": 51.8,
+      "religiao": 52,
+      "moral": 32.5,
+      "ecologia": 42.8,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "partyId": "pan",
+    "vector": {
+      "estrutura": 59.3,
+      "representacao": 75.1,
+      "poder": 44.9,
+      "imigracao": 57.6,
+      "geopolitica": 50.8,
+      "soberania": 47.8,
+      "economia": 25.8,
+      "controle": 25.9,
+      "comercio": 22.2,
+      "religiao": 25.8,
+      "moral": 25.3,
+      "ecologia": 32.5,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "partyId": "partido-republicano-paulista",
+    "vector": {
+      "estrutura": 68,
+      "representacao": 30,
+      "poder": 68,
+      "imigracao": 64,
+      "geopolitica": 42.6,
+      "soberania": 36.4,
+      "economia": 32,
+      "controle": 44,
+      "comercio": 34,
+      "religiao": 56,
+      "moral": 18,
+      "ecologia": 28.5,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "partyId": "psd-historico",
+    "vector": {
+      "estrutura": 46,
+      "representacao": 68,
+      "poder": 60,
+      "imigracao": 58,
+      "geopolitica": 50.2,
+      "soberania": 58.8,
+      "economia": 56,
+      "controle": 70,
+      "comercio": 60,
+      "religiao": 26,
+      "moral": 18,
+      "ecologia": 33.4,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "partyId": "dup",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 83.5,
+      "poder": 66.3,
+      "imigracao": 74.1,
+      "geopolitica": 61.7,
+      "soberania": 55.4,
+      "economia": 30.6,
+      "controle": 34.2,
+      "comercio": 41.3,
+      "religiao": 10.5,
+      "moral": 11.3,
+      "ecologia": 37.7,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "partyId": "lega-nord",
+    "vector": {
+      "estrutura": 87.9,
+      "representacao": 82.3,
+      "poder": 55.6,
+      "imigracao": 86.2,
+      "geopolitica": 42.6,
+      "soberania": 52.6,
+      "economia": 30.6,
+      "controle": 27.1,
+      "comercio": 67.5,
+      "religiao": 34.1,
+      "moral": 31.3,
+      "ecologia": 42.2,
+      "tecnociencia": 53.6
+    }
+  },
+  {
+    "partyId": "sumar",
+    "vector": {
+      "estrutura": 53.3,
+      "representacao": 85.9,
+      "poder": 30.6,
+      "imigracao": 17.6,
+      "geopolitica": 28.5,
+      "soberania": 45.2,
+      "economia": 75,
+      "controle": 74.6,
+      "comercio": 51.4,
+      "religiao": 77.4,
+      "moral": 87.1,
+      "ecologia": 65.1,
+      "tecnociencia": 46.4
+    }
+  },
+  {
+    "partyId": "partido-verde-reino-unido",
+    "vector": {
+      "estrutura": 62.9,
+      "representacao": 89.4,
+      "poder": 24.6,
+      "imigracao": 12.9,
+      "geopolitica": 18,
+      "soberania": 22,
+      "economia": 85.8,
+      "controle": 75.8,
+      "comercio": 70.5,
+      "religiao": 79.8,
+      "moral": 88.3,
+      "ecologia": 91,
+      "tecnociencia": 34
+    }
+  },
+  {
+    "partyId": "snp",
+    "vector": {
+      "estrutura": 73.6,
+      "representacao": 88.2,
+      "poder": 35.3,
+      "imigracao": 24.8,
+      "geopolitica": 25.7,
+      "soberania": 38.8,
+      "economia": 72.7,
+      "controle": 66.2,
+      "comercio": 37.1,
+      "religiao": 65.5,
+      "moral": 77.6,
+      "ecologia": 62.5,
+      "tecnociencia": 45.2
+    }
+  },
+  {
+    "partyId": "union-civica-radical",
+    "vector": {
+      "estrutura": 47.4,
+      "representacao": 85.9,
+      "poder": 42.5,
+      "imigracao": 35.5,
+      "geopolitica": 36.2,
+      "soberania": 41.7,
+      "economia": 55.6,
+      "controle": 52.1,
+      "comercio": 42.5,
+      "religiao": 57.1,
+      "moral": 63.3,
+      "ecologia": 52.2,
+      "tecnociencia": 54.8
+    }
+  },
+  {
+    "partyId": "csu",
+    "vector": {
+      "estrutura": 61.7,
+      "representacao": 76.3,
+      "poder": 68.7,
+      "imigracao": 76.7,
+      "geopolitica": 53.8,
+      "soberania": 54,
+      "economia": 37.7,
+      "controle": 40.2,
+      "comercio": 44.9,
+      "religiao": 25.8,
+      "moral": 31.3,
+      "ecologia": 38.3,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "partyId": "forza-italia",
+    "vector": {
+      "estrutura": 35.5,
+      "representacao": 79.9,
+      "poder": 42.5,
+      "imigracao": 63.6,
+      "geopolitica": 48.1,
+      "soberania": 48.5,
+      "economia": 24.6,
+      "controle": 28.3,
+      "comercio": 29.4,
+      "religiao": 29.4,
+      "moral": 34.9,
+      "ecologia": 38.7,
+      "tecnociencia": 66.5
+    }
+  },
+  {
+    "partyId": "avante",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 76,
+      "poder": 58,
+      "imigracao": 46,
+      "geopolitica": 47.4,
+      "soberania": 50.8,
+      "economia": 50,
+      "controle": 54,
+      "comercio": 52,
+      "religiao": 38,
+      "moral": 36,
+      "ecologia": 37.2,
+      "tecnociencia": 64
+    }
+  },
+  {
+    "partyId": "refah-partisi",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 64.4,
+      "poder": 56.8,
+      "imigracao": 49.1,
+      "geopolitica": 60,
+      "soberania": 64.2,
+      "economia": 59,
+      "controle": 68.3,
+      "comercio": 75.2,
+      "religiao": 10.5,
+      "moral": 12.5,
+      "ecologia": 34.1,
+      "tecnociencia": 59.4
+    }
+  },
+  {
+    "partyId": "partido-federalista-eua",
+    "vector": {
+      "estrutura": 22,
+      "representacao": 32.9,
+      "poder": 75.7,
+      "imigracao": 81.4,
+      "geopolitica": 72.3,
+      "soberania": 66.8,
+      "economia": 25.6,
+      "controle": 56.4,
+      "comercio": 57.4,
+      "religiao": 24.6,
+      "moral": 6.3,
+      "ecologia": 23.5,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "partyId": "yabloko",
+    "vector": {
+      "estrutura": 67.6,
+      "representacao": 93,
+      "poder": 30.6,
+      "imigracao": 34.3,
+      "geopolitica": 20.5,
+      "soberania": 28.8,
+      "economia": 54.4,
+      "controle": 45,
+      "comercio": 24.6,
+      "religiao": 75,
+      "moral": 62.1,
+      "ecologia": 63.5,
+      "tecnociencia": 38.1
+    }
+  },
+  {
+    "partyId": "ldpr",
+    "vector": {
+      "estrutura": 9.2,
+      "representacao": 29.3,
+      "poder": 79,
+      "imigracao": 89.6,
+      "geopolitica": 93.6,
+      "soberania": 88.3,
+      "economia": 67.3,
+      "controle": 79,
+      "comercio": 86,
+      "religiao": 39,
+      "moral": 13.7,
+      "ecologia": 29.3,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "partyId": "russia-justa",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 64.4,
+      "poder": 71,
+      "imigracao": 89.6,
+      "geopolitica": 83.9,
+      "soberania": 83.7,
+      "economia": 83.4,
+      "controle": 84.1,
+      "comercio": 76.4,
+      "religiao": 35.5,
+      "moral": 14.9,
+      "ecologia": 32.5,
+      "tecnociencia": 58.2
+    }
+  },
+  {
+    "partyId": "novas-pessoas",
+    "vector": {
+      "estrutura": 52.1,
+      "representacao": 70.4,
+      "poder": 47.2,
+      "imigracao": 72.1,
+      "geopolitica": 63.7,
+      "soberania": 57.1,
+      "economia": 37.7,
+      "controle": 30.7,
+      "comercio": 43.7,
+      "religiao": 63.4,
+      "moral": 33.3,
+      "ecologia": 36.7,
+      "tecnociencia": 67.7
+    }
+  }
+]

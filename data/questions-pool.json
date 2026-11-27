@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "estrutura_01",
+    "axisId": "estrutura",
+    "text": "Cidades e regiões devem poder fazer suas leis locais sem depender da licença do governo do país.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_02",
+    "axisId": "estrutura",
+    "text": "As leis de crimes e contratos devem ser iguais no país todo, mesmo que uma região prefira outro jeito.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_03",
+    "axisId": "estrutura",
+    "text": "A maior parte dos impostos deve ficar na cidade ou região onde foi paga.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_04",
+    "axisId": "estrutura",
+    "text": "Todas as escolas públicas do país devem ter as mesmas aulas, feitas pelo governo central.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_05",
+    "axisId": "estrutura",
+    "text": "Cada estado ou região deve poder fazer sua própria constituição, desde que respeite os direitos humanos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_06",
+    "axisId": "estrutura",
+    "text": "Ter uma só polícia no país todo é melhor do que ter várias por estado ou cidade.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_07",
+    "axisId": "estrutura",
+    "text": "Cidades e regiões devem escolher onde gastar a verba de saúde e obras por conta própria.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_08",
+    "axisId": "estrutura",
+    "text": "O parlamento do país deve poder anular leis regionais quando elas contrariarem o plano nacional.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_09",
+    "axisId": "estrutura",
+    "text": "Cidades devem definir onde construir e como usar o solo local, mesmo mudando a regra nacional.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_10",
+    "axisId": "estrutura",
+    "text": "O governo central deve reunir a verba dos impostos e repassar às regiões conforme a necessidade.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_11",
+    "axisId": "estrutura",
+    "text": "O governo da minha região deve ter tanto poder de decisão quanto o governo nacional.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_12",
+    "axisId": "estrutura",
+    "text": "Hospitais públicos devem seguir regras únicas e chefia do ministério nacional da saúde.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_13",
+    "axisId": "estrutura",
+    "text": "Se a maioria de uma região votar em paz para se separar, o país deve aceitar.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_14",
+    "axisId": "estrutura",
+    "text": "Um único governo nacional forte funciona melhor do que dividir o poder entre estados e cidades.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_15",
+    "axisId": "estrutura",
+    "text": "Regiões com menos moradores devem ter vagas iguais no senado para equilibrar o poder das maiores.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_16",
+    "axisId": "estrutura",
+    "text": "As taxas de impostos devem ser iguais no país todo, sem regiões baixando imposto para competir.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_17",
+    "axisId": "estrutura",
+    "text": "Regras regionais sobre assuntos locais devem valer mais ali do que ordens gerais da capital.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_18",
+    "axisId": "estrutura",
+    "text": "O governo do país deve poder intervir numa região que quebrar ou descumprir a lei nacional.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_19",
+    "axisId": "estrutura",
+    "text": "Cidades e vilas devem poder escolher seu modelo de governo local e votações sem pedir licença.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "estrutura_20",
+    "axisId": "estrutura",
+    "text": "Grandes obras de estradas, energia e internet devem ter um plano único do governo do país.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_01",
+    "axisId": "representacao",
+    "text": "Quem faz as leis e cobra impostos deve ser escolhido em eleições livres, com vários grupos na disputa.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_02",
+    "axisId": "representacao",
+    "text": "Em crises graves, o chefe do governo deve poder baixar decretos direto, sem esperar o parlamento.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_03",
+    "axisId": "representacao",
+    "text": "Leis muito importantes para o país devem passar pelo voto direto do povo antes de valer.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_04",
+    "axisId": "representacao",
+    "text": "Um grupo de técnicos sem voto governaria o país melhor do que políticos eleitos pelo povo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_05",
+    "axisId": "representacao",
+    "text": "Partidos de oposição e jornais críticos devem ser protegidos por lei, mesmo quando atrapalham o governo.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_06",
+    "axisId": "representacao",
+    "text": "Só deveria poder votar quem provar ter estudo mínimo ou conhecimento básico de política.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_07",
+    "axisId": "representacao",
+    "text": "Eleitores devem poder convocar uma votação para tirar do cargo, antes do fim, quem traiu promessas.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_08",
+    "axisId": "representacao",
+    "text": "O chefe simbólico do país deve herdar o cargo ou ficar nele a vida toda, acima dos partidos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_09",
+    "axisId": "representacao",
+    "text": "Deve haver limite máximo de mandatos para impedir que um líder fique no cargo para sempre.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_10",
+    "axisId": "representacao",
+    "text": "Planos longos funcionam melhor com um líder forte do que em acordos lentos entre vários partidos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_11",
+    "axisId": "representacao",
+    "text": "Tribunais livres devem poder anular atos de governantes e leis que firam a Constituição.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_12",
+    "axisId": "representacao",
+    "text": "O país seria mais organizado com um único movimento nacional, sem brigas constantes entre partidos rivais.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_13",
+    "axisId": "representacao",
+    "text": "O povo da cidade deve votar direto onde gastar parte da verba em reuniões abertas.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_14",
+    "axisId": "representacao",
+    "text": "O governo deve poder banir partidos com ideias vistas como risco à união do país.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_15",
+    "axisId": "representacao",
+    "text": "As vagas no parlamento devem seguir a fatia de votos que cada partido recebeu na eleição.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_16",
+    "axisId": "representacao",
+    "text": "Enquanto durar o mandato, o chefe do governo deve ficar protegido de processos na justiça comum.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_17",
+    "axisId": "representacao",
+    "text": "Sindicatos, ONGs e grupos locais devem ter direito livre de fiscalizar o governo e opinar.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_18",
+    "axisId": "representacao",
+    "text": "Democracias cheias de brigas internas ficam para trás de países autoritários mais firmes e unidos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_19",
+    "axisId": "representacao",
+    "text": "Contas públicas, contratos e decisões do governo devem ser abertos a todos, mesmo que causem desgaste.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "representacao_20",
+    "axisId": "representacao",
+    "text": "O poder funciona melhor guiado por uma elite experiente do que pelo voto da maioria comum.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_01",
+    "axisId": "poder",
+    "text": "A polícia deve poder usar câmeras com leitura facial nas ruas e praças para evitar crimes.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_02",
+    "axisId": "poder",
+    "text": "Mensagens e dados pessoais devem ter proteção digital forte, sem porta secreta aberta para a polícia.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_03",
+    "axisId": "poder",
+    "text": "Penas de prisão mais longas e rígidas reduzem o crime melhor do que programas mais leves.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_04",
+    "axisId": "poder",
+    "text": "Qualquer pessoa deve ser livre para criticar chefes, leis e órgãos públicos, mesmo com palavras duras.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_05",
+    "axisId": "poder",
+    "text": "A polícia deve poder revistar suspeitos em áreas de risco sem esperar autorização prévia de um juiz.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_06",
+    "axisId": "poder",
+    "text": "Governos só podem bloquear sites ou perfis após ordem de um juiz e direito de defesa.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_07",
+    "axisId": "poder",
+    "text": "Em ondas graves de violência ou tumulto, o governo deve poder decretar toque de recolher temporário.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_08",
+    "axisId": "poder",
+    "text": "Carregar pouca droga para uso próprio deve ser caso de saúde, e não crime com prisão.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_09",
+    "axisId": "poder",
+    "text": "O governo deve controlar com rigor quem pode comprar ou carregar armas para reduzir mortes violentas.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_10",
+    "axisId": "poder",
+    "text": "Quem ainda espera o julgamento final deve ficar solto, salvo risco real de fuga ou violência.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_11",
+    "axisId": "poder",
+    "text": "A polícia deve poder desobstruir ruas ou estradas fechadas por protestos, mesmo sem haver violência.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_12",
+    "axisId": "poder",
+    "text": "O governo deve ser proibido de guardar o rastro de celular e internet de cidadãos comuns.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_13",
+    "axisId": "poder",
+    "text": "Jovens que cometem crimes violentos graves devem ser julgados como adultos para trazer mais segurança.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_14",
+    "axisId": "poder",
+    "text": "O governo deve deixar adultos livres em suas escolhas pessoais quando elas não fazem mal direto a outra pessoa.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_15",
+    "axisId": "poder",
+    "text": "Policiais enfrentando suspeitos violentos precisam de mais apoio da lei para usar força letal em confronto.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_16",
+    "axisId": "poder",
+    "text": "Mesmo em emergências, governos devem ser proibidos de tirar o ir e vir e o sigilo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_17",
+    "axisId": "poder",
+    "text": "O governo deve ter um banco único com digitais e rosto de todos para evitar fraudes.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_18",
+    "axisId": "poder",
+    "text": "Provas pegas pela polícia sem ordem de um juiz devem ser descartadas, mesmo em crime grave.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "poder_19",
+    "axisId": "poder",
+    "text": "Presos por crime grave devem trabalhar na cadeia para ajudar a pagar seus custos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "poder_20",
+    "axisId": "poder",
+    "text": "Qualquer pessoa deve poder usar a internet sem precisar ligar seu documento oficial às contas.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_01",
+    "axisId": "imigracao",
+    "text": "Para virar morador fixo, o imigrante deve provar que entende a língua e as leis locais.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_02",
+    "axisId": "imigracao",
+    "text": "Várias culturas juntas fazem o país melhor do que cobrar que todos adotem o mesmo jeito de viver.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_03",
+    "axisId": "imigracao",
+    "text": "O governo deve limitar a entrada anual de imigrantes de acordo com empregos e serviços disponíveis.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_04",
+    "axisId": "imigracao",
+    "text": "Trabalhadores de outros países devem ter caminhos legais fáceis e rápidos para conseguir visto.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_05",
+    "axisId": "imigracao",
+    "text": "Quem entra no país de forma ilegal deve voltar para casa após uma análise rápida.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_06",
+    "axisId": "imigracao",
+    "text": "O país deve receber quem foge de guerras ou perseguição mesmo depois de bater o limite anual de vagas.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_07",
+    "axisId": "imigracao",
+    "text": "Imigrantes devem seguir as leis e costumes públicos do país, em vez de pedir exceções.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_08",
+    "axisId": "imigracao",
+    "text": "Escolas públicas devem dar apoio na língua de origem para filhos de imigrantes nos primeiros anos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_09",
+    "axisId": "imigracao",
+    "text": "Quem chega de fora deve trabalhar por alguns anos antes de ganhar ajuda do governo.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_10",
+    "axisId": "imigracao",
+    "text": "Toda criança nascida no país deve ganhar cidadania na hora, sem depender do visto dos pais.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_11",
+    "axisId": "imigracao",
+    "text": "Um país pode frear a entrada rápida de imigrantes para proteger sua cultura e seus costumes.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_12",
+    "axisId": "imigracao",
+    "text": "Acordos entre países vizinhos devem deixar seu povo morar, estudar e trabalhar livre na região.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_13",
+    "axisId": "imigracao",
+    "text": "Virar cidadão do país deve exigir muitos anos de moradia fixa e ficha limpa, sem atalhos rápidos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_14",
+    "axisId": "imigracao",
+    "text": "O governo deve criar programas para apoiar e dar espaço às tradições culturais de imigrantes e minorias.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_15",
+    "axisId": "imigracao",
+    "text": "Antes de contratar de fora, a empresa deve provar que faltam trabalhadores no país para aquela vaga.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_16",
+    "axisId": "imigracao",
+    "text": "Estrangeiros que moram legalmente na cidade há anos devem poder votar para prefeito e vereador.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_17",
+    "axisId": "imigracao",
+    "text": "As fronteiras devem ter barreiras e vigilância mais rígidas para barrar qualquer entrada fora da lei.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_18",
+    "axisId": "imigracao",
+    "text": "Quem vive no país dentro da lei deve poder trazer marido ou esposa, filhos e pais sem demora.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_19",
+    "axisId": "imigracao",
+    "text": "O país deve dar prioridade de visto a profissionais qualificados em vez de abrir vagas sem seleção.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "imigracao_20",
+    "axisId": "imigracao",
+    "text": "Escolas e museus públicos devem mostrar as culturas e histórias de todos os povos do país.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_01",
+    "axisId": "geopolitica",
+    "text": "Ter forças armadas modernas e bem pagas é o jeito mais seguro de impedir ataques ao país.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_02",
+    "axisId": "geopolitica",
+    "text": "Governos devem cortar gastos com armas aos poucos e pôr esse dinheiro em saúde e escolas.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_03",
+    "axisId": "geopolitica",
+    "text": "O treino militar obrigatório para jovens deixa o país mais preparado e unido para se defender.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_04",
+    "axisId": "geopolitica",
+    "text": "Brigas entre países devem ser resolvidas só na conversa e em tribunais internacionais neutros, longe de armas.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_05",
+    "axisId": "geopolitica",
+    "text": "O país deve investir na própria indústria de armas e defesa digital para não depender de fora numa crise.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_06",
+    "axisId": "geopolitica",
+    "text": "Todos os países devem assinar pactos checados para dar fim às bombas nucleares.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_07",
+    "axisId": "geopolitica",
+    "text": "Para proteger navios e seu povo lá fora, o país pode mandar tropas.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_08",
+    "axisId": "geopolitica",
+    "text": "A lei deve proibir vender armas para zonas em guerra ou ditaduras.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_09",
+    "axisId": "geopolitica",
+    "text": "Diante de ameaça grave e imediata de um rival, o país pode atacar primeiro para se defender antes do golpe.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_10",
+    "axisId": "geopolitica",
+    "text": "Investir em conversa, ajuda humana e comércio evita guerras melhor do que juntar armas.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_11",
+    "axisId": "geopolitica",
+    "text": "A verba de defesa, salários dos militares e pesquisa militar deve ficar protegida mesmo quando o governo corta gastos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_12",
+    "axisId": "geopolitica",
+    "text": "Armas que escolhem e atacam alvos sozinhas, sem decisão humana direta, devem ser proibidas no mundo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_13",
+    "axisId": "geopolitica",
+    "text": "O respeito às forças armadas e o preparo para defesa devem ter lugar de destaque no país.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_14",
+    "axisId": "geopolitica",
+    "text": "Em qualquer ação militar, proteger civis e seguir regras humanas vale mais do que vencer rápido.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_15",
+    "axisId": "geopolitica",
+    "text": "Só a força armada capaz de punir duro qualquer agressor garante uma paz duradoura de verdade.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_16",
+    "axisId": "geopolitica",
+    "text": "No futuro, o mundo deve fechar exércitos de ataque e ficar só com defesa civil e diálogo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_17",
+    "axisId": "geopolitica",
+    "text": "Satélites, espiões e defesa digital ativa são vitais para barrar golpes de rivais.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_18",
+    "axisId": "geopolitica",
+    "text": "A força militar só se justifica para defender o próprio chão quando outro país invade.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_19",
+    "axisId": "geopolitica",
+    "text": "O país deve manter um exército enxuto focado na própria defesa, sem buscar armas de ataque longe de casa.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "geopolitica_20",
+    "axisId": "geopolitica",
+    "text": "A paz funciona melhor pondo conversa e acordos na frente, com uma defesa simples de apoio.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_01",
+    "axisId": "soberania",
+    "text": "Nenhuma regra internacional deve valer mais do que a Constituição e as leis do próprio país.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_02",
+    "axisId": "soberania",
+    "text": "Crises como clima e pandemias pedem órgãos mundiais fortes para cobrar regras de todos os países.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_03",
+    "axisId": "soberania",
+    "text": "O país deve escolher seus caminhos lá fora sem depender de alianças fixas com grandes potências.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_04",
+    "axisId": "soberania",
+    "text": "Países vizinhos ficam mais fortes quando juntam mercados, adotam regras comuns e cooperam de perto.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_05",
+    "axisId": "soberania",
+    "text": "Redes de luz, internet, portos e dados públicos do país não podem ficar sob controle estrangeiro.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_06",
+    "axisId": "soberania",
+    "text": "Tribunais mundiais devem poder julgar crimes graves contra o povo cometidos por líderes de qualquer país.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_07",
+    "axisId": "soberania",
+    "text": "O dinheiro dos impostos deve ir primeiro para demandas internas antes de financiar ações no exterior.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_08",
+    "axisId": "soberania",
+    "text": "O país deve aceitar limites comuns em acordos globais para manter regras claras entre nações.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_09",
+    "axisId": "soberania",
+    "text": "O país deve evitar pactos militares fixos que obriguem a entrar de forma automática em conflitos de aliados.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_10",
+    "axisId": "soberania",
+    "text": "Quando um governo massacra seu povo, outros países têm o dever de pressionar e aplicar punições.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_11",
+    "axisId": "soberania",
+    "text": "Manter moeda própria e banco central nacional é essencial, sem entrar em moeda única regional.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_12",
+    "axisId": "soberania",
+    "text": "Vale manter e reformar órgãos como a ONU para dar a eles mais força, em vez de abandoná-los.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_13",
+    "axisId": "soberania",
+    "text": "ONGs e grupos pagos do exterior devem ter limites rígidos para atuar em eleições e leis locais.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_14",
+    "axisId": "soberania",
+    "text": "Países devem formar alianças duradouras para manter regras comuns e proteger uns aos outros.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_15",
+    "axisId": "soberania",
+    "text": "O país deve poder sair de qualquer tratado mundial quando o governo julgar que ele prejudica interesses nacionais.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_16",
+    "axisId": "soberania",
+    "text": "No futuro, é bom criar leis e órgãos mundiais mais fortes para problemas de todo o planeta.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_17",
+    "axisId": "soberania",
+    "text": "Impostos, leis trabalhistas e regras ambientais devem ser feitos no país, sem pressão de fora.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_18",
+    "axisId": "soberania",
+    "text": "Trocar dados mundiais de saúde e clima deve valer mais que leis locais de sigilo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_19",
+    "axisId": "soberania",
+    "text": "O país deve participar de bons acordos globais, mas mantendo a palavra final do próprio Parlamento.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "soberania_20",
+    "axisId": "soberania",
+    "text": "Regras globais devem cuidar de clima, mares e comércio, deixando cultura e impostos com cada país.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_01",
+    "axisId": "economia",
+    "text": "Quem ganha muito ou tem grandes bens deve pagar uma fatia bem maior de imposto.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_02",
+    "axisId": "economia",
+    "text": "Escolas, saúde e planos para aposentar vão melhor com firmas privadas em disputa.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_03",
+    "axisId": "economia",
+    "text": "Hospitais e faculdades do governo devem ser grátis para todos e pagos com impostos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_04",
+    "axisId": "economia",
+    "text": "Empresas do governo em luz, bancos, trens e telefonia devem passar para donos privados.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_05",
+    "axisId": "economia",
+    "text": "O governo deve reduzir a distância entre ricos e pobres com impostos e ajudas em dinheiro.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_06",
+    "axisId": "economia",
+    "text": "Cobrar menos impostos de pessoas e empresas gera mais riqueza do que aumentar gastos do governo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_07",
+    "axisId": "economia",
+    "text": "Água, grandes redes de luz e minérios do país devem ficar sob controle do governo.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_08",
+    "axisId": "economia",
+    "text": "A aposentadoria deve vir da poupança privada de cada pessoa, em vez de um fundo público.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_09",
+    "axisId": "economia",
+    "text": "O governo deve fazer casas populares para manter a moradia barata em cidades caras.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_10",
+    "axisId": "economia",
+    "text": "O imposto sobre heranças e bens deixados aos filhos deve ser baixo ou zero.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_11",
+    "axisId": "economia",
+    "text": "O governo deve dar força a cooperativas de trabalho para competir com grandes firmas.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_12",
+    "axisId": "economia",
+    "text": "A ajuda em dinheiro aos mais pobres deve ser temporária e ligada à busca por trabalho.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_13",
+    "axisId": "economia",
+    "text": "Vale pagar impostos maiores para o governo bancar ciência, trens baratos e forte apoio social.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_14",
+    "axisId": "economia",
+    "text": "Ter bens próprios e liberdade para abrir negócios gera mais riqueza que bens coletivos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_15",
+    "axisId": "economia",
+    "text": "Bancos do governo são vitais para emprestar barato a grandes obras e pequenos negócios.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_16",
+    "axisId": "economia",
+    "text": "Quando falta dinheiro nas contas do governo, ele deve cortar gastos em vez de aumentar impostos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_17",
+    "axisId": "economia",
+    "text": "Empresas com lucros fora do comum em crises devem pagar taxa extra para o povo.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_18",
+    "axisId": "economia",
+    "text": "Cada pessoa deve ganhar vales do governo para usar em escola ou clínica privada.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "economia_19",
+    "axisId": "economia",
+    "text": "Serviços básicos como água, esgoto e metrô devem ser públicos e sem fins de lucro.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "economia_20",
+    "axisId": "economia",
+    "text": "Diferenças de riqueza são aceitáveis quando a lei trata todos igual e há chance de empreender.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_01",
+    "axisId": "controle",
+    "text": "Em crises graves, o governo deve poder fixar um preço máximo para comida, água e combustível.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_02",
+    "axisId": "controle",
+    "text": "Preços, salários e aluguéis vão melhor pelo acordo livre do que por tabelas do governo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_03",
+    "axisId": "controle",
+    "text": "As leis devem fixar limite de horas, piso de salário forte e proteção contra demissão.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_04",
+    "axisId": "controle",
+    "text": "O governo deve cortar bem as licenças e papéis para abrir uma empresa.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_05",
+    "axisId": "controle",
+    "text": "O governo deve guiar crédito e apoios para as indústrias que julga mais importantes.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_06",
+    "axisId": "controle",
+    "text": "O Banco Central deve decidir os juros com total autonomia, longe da pressão política.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_07",
+    "axisId": "controle",
+    "text": "A união de grandes bancos, lojas e sites deve passar por análise rigorosa do governo.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_08",
+    "axisId": "controle",
+    "text": "Empresas devem poder contratar por hora, temporada ou projeto com menos custos para abrir vagas.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_09",
+    "axisId": "controle",
+    "text": "O governo deve pôr regras duras em operações financeiras de alto risco para evitar crises bancárias.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_10",
+    "axisId": "controle",
+    "text": "Salários devem ser combinados direto em cada local, em vez de seguir um piso único nacional.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_11",
+    "axisId": "controle",
+    "text": "Aplicativos de entrega e corrida devem seguir regras duras do governo sobre taxas, trabalho e dados.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_12",
+    "axisId": "controle",
+    "text": "O governo deve deixar grandes firmas falirem, em vez de usar dinheiro público para salvá-las.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_13",
+    "axisId": "controle",
+    "text": "O governo deve guardar reservas de comida básica para segurar os preços quando faltar safra.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_14",
+    "axisId": "controle",
+    "text": "Motoristas, lojas e prestadores devem pôr preços e horários livres, sem limite de vagas ou licenças do governo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_15",
+    "axisId": "controle",
+    "text": "Um plano econômico de vários anos feito pelo governo guia o país melhor que empresas soltas.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_16",
+    "axisId": "controle",
+    "text": "Os juros de cartões e créditos devem seguir o risco real, sem teto na lei.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_17",
+    "axisId": "controle",
+    "text": "As leis devem exigir padrão alto, garantia longa e rótulos claros, mesmo subindo os preços.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_18",
+    "axisId": "controle",
+    "text": "Empresas em disputa e selos privados corrigem falhas melhor do que órgãos do governo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "controle_19",
+    "axisId": "controle",
+    "text": "Sindicatos fortes que fecham salários por setor são vitais para o equilíbrio dos ganhos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "controle_20",
+    "axisId": "controle",
+    "text": "Um mercado livre traz riqueza e liberdade mais rápido que um plano do governo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_01",
+    "axisId": "comercio",
+    "text": "O país deve cobrar taxas altas sobre produtos de fora para proteger fábricas e empregos locais.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_02",
+    "axisId": "comercio",
+    "text": "Acordos que zeram taxas entre países ajudam a maioria, baixando preços e abrindo vendas fora.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_03",
+    "axisId": "comercio",
+    "text": "Itens vitais como comida, remédios e chips devem ser feitos no país, mesmo custando mais.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_04",
+    "axisId": "comercio",
+    "text": "Empresas de fora devem poder investir e operar negócios no país sob as mesmas regras das firmas locais.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_05",
+    "axisId": "comercio",
+    "text": "Compras e obras pagas pelo governo devem priorizar produtos feitos dentro do próprio país.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_06",
+    "axisId": "comercio",
+    "text": "O comércio livre entre países aproxima os povos e reduz o risco de guerras.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_07",
+    "axisId": "comercio",
+    "text": "Firmas locais que fecham fábricas para ir a países de salário baixo devem pagar taxa extra.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_08",
+    "axisId": "comercio",
+    "text": "O dinheiro e os investimentos devem entrar e sair do país livremente, sem travas do governo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_09",
+    "axisId": "comercio",
+    "text": "Produtos feitos com leis fracas de ambiente ou trabalho devem pagar taxa extra para entrar.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_10",
+    "axisId": "comercio",
+    "text": "O país deve aceitar regras comuns de grupos internacionais para facilitar o comércio no mundo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_11",
+    "axisId": "comercio",
+    "text": "Um país que está crescendo precisa proteger suas fábricas novas contra gigantes de fora.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_12",
+    "axisId": "comercio",
+    "text": "Pessoas devem poder comprar em sites de fora sem pagar taxas extras de importação.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_13",
+    "axisId": "comercio",
+    "text": "Terras de plantio e fontes de água devem pertencer só a cidadãos e empresas do país.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_14",
+    "axisId": "comercio",
+    "text": "Fazer cada peça no país onde sai melhor e mais barata ajuda todo mundo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_15",
+    "axisId": "comercio",
+    "text": "O governo deve ajudar com verba o campo e as fábricas para depender menos de fora.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_16",
+    "axisId": "comercio",
+    "text": "Cinemas, rádios e TVs não devem ter cota obrigatória de filmes e músicas nacionais.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_17",
+    "axisId": "comercio",
+    "text": "Cobrar taxa extra de bens de fora vendidos abaixo do custo com ajuda estatal é justo.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_18",
+    "axisId": "comercio",
+    "text": "Comércio aberto com o mundo funciona melhor do que tentar produzir tudo dentro do próprio país.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_19",
+    "axisId": "comercio",
+    "text": "Dados de cidadãos, bancos e redes de telefonia devem ficar em servidores dentro do país.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "comercio_20",
+    "axisId": "comercio",
+    "text": "Cortar taxas de máquinas e peças importadas ajuda firmas locais a competir e vender fora.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_01",
+    "axisId": "religiao",
+    "text": "As leis do país devem seguir apenas razões civis, deixando regras de fé de lado.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_02",
+    "axisId": "religiao",
+    "text": "Escolas públicas devem poder dar aulas opcionais de religião quando os pais quiserem.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_03",
+    "axisId": "religiao",
+    "text": "Igrejas e templos devem pagar os mesmos impostos que outros grupos sobre imóveis e lucros.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_04",
+    "axisId": "religiao",
+    "text": "As leis do país ficam melhores quando honram os valores e a fé do povo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_05",
+    "axisId": "religiao",
+    "text": "Cruzes, bíblias e imagens de fé fixas devem sair de tribunais e prédios públicos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_06",
+    "axisId": "religiao",
+    "text": "Hospitais, escolas e abrigos de igrejas devem receber verba pública como outros grupos sociais.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_07",
+    "axisId": "religiao",
+    "text": "Saúde pública, ciência e ensino de saúde devem seguir só provas médicas, sem vetos religiosos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_08",
+    "axisId": "religiao",
+    "text": "Médicos e servidores públicos devem poder recusar tarefas que firam sua crença.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_09",
+    "axisId": "religiao",
+    "text": "Aulas de ciências na escola pública devem ensinar só ciência, deixando a fé de fora.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_10",
+    "axisId": "religiao",
+    "text": "Líderes de fé devem poder guiar leis e decisões políticas do país com seus valores.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_11",
+    "axisId": "religiao",
+    "text": "Verba pública não deve pagar padres ou pastores para atuar em quartéis, prisões e câmaras.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_12",
+    "axisId": "religiao",
+    "text": "Quando a fé perde força, caem o respeito, o dever e os laços de família.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_13",
+    "axisId": "religiao",
+    "text": "Feriados oficiais devem marcar datas civis e do país, tratando todas as religiões de forma igual.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_14",
+    "axisId": "religiao",
+    "text": "TVs públicas e festas oficiais do país devem dar espaço respeitoso às tradições de fé.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_15",
+    "axisId": "religiao",
+    "text": "Críticas ou piadas sobre crenças e símbolos de fé devem ser livres, sem crime de blasfêmia.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_16",
+    "axisId": "religiao",
+    "text": "Leis e símbolos do país podem se inspirar nos valores de fé da sua história.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_17",
+    "axisId": "religiao",
+    "text": "Juízes, políticos e servidores devem seguir a lei civil, sem usar a fé para negar direitos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_18",
+    "axisId": "religiao",
+    "text": "Escolas ligadas a igrejas devem receber verba por aluno se ensinarem também as matérias comuns.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_19",
+    "axisId": "religiao",
+    "text": "É bom que mais escola e ciência reduzam o peso político das igrejas no país.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "religiao_20",
+    "axisId": "religiao",
+    "text": "Em debates sobre vida e família, as leis devem respeitar valores de fé e tradições antigas.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_01",
+    "axisId": "moral",
+    "text": "Casais do mesmo sexo devem ter o mesmo direito de casar e adotar que qualquer casal.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_02",
+    "axisId": "moral",
+    "text": "A família tradicional e a firmeza dos pais são a base mais segura para criar filhos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_03",
+    "axisId": "moral",
+    "text": "Mulheres devem ter direito legal ao aborto seguro nas primeiras semanas de gravidez.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_04",
+    "axisId": "moral",
+    "text": "Mudar costumes antigos rápido demais traz mais confusão e perda de raízes do que ganhos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_05",
+    "axisId": "moral",
+    "text": "O governo deve agir por salários iguais e mais mulheres na política e na chefia.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_06",
+    "axisId": "moral",
+    "text": "Escolas públicas devem focar nas matérias comuns e deixar moral e sexo para os pais.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_07",
+    "axisId": "moral",
+    "text": "Cotas e vagas reservadas são certas para compensar perdas antigas de grupos excluídos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_08",
+    "axisId": "moral",
+    "text": "Todos devem honrar as tradições, a história e os deveres do país antes dos desejos próprios.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_09",
+    "axisId": "moral",
+    "text": "Adultos lúcidos com doença sem cura devem ter o direito legal de escolher a morte assistida.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_10",
+    "axisId": "moral",
+    "text": "Espaços separados para homens e mulheres em locais como vestiários e esportes têm valor real.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_11",
+    "axisId": "moral",
+    "text": "A venda legal de maconha para adultos sob regras corta o tráfico e respeita a escolha.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_12",
+    "axisId": "moral",
+    "text": "O governo deve apoiar casamentos e famílias com filhos para frear a queda de nascimentos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_13",
+    "axisId": "moral",
+    "text": "Quem já cumpriu toda a pena deve poder recomeçar a vida sem carregar essa marca.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_14",
+    "axisId": "moral",
+    "text": "Filmes, arte e livros pagos com dinheiro público devem seguir limites básicos de respeito e idade.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_15",
+    "axisId": "moral",
+    "text": "O trabalho sexual livre entre adultos deve sair do código penal para dar saúde e proteção.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_16",
+    "axisId": "moral",
+    "text": "A lei deve proteger a vida desde o início da gravidez, salvo risco para a mãe.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_17",
+    "axisId": "moral",
+    "text": "Qualquer adulto deve poder mudar nome e gênero no documento sem fazer cirurgia antes.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_18",
+    "axisId": "moral",
+    "text": "A cultura de hoje foca em direitos demais e cobra pouco respeito e firmeza dos jovens.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "moral_19",
+    "axisId": "moral",
+    "text": "Mudar costumes antigos e quebrar barreiras do passado deixa a vida mais justa para os jovens.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "moral_20",
+    "axisId": "moral",
+    "text": "A vida em grupo perde força quando escolhas pessoais substituem laços e papéis tradicionais de família.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_01",
+    "axisId": "ecologia",
+    "text": "Matas nativas e rios devem ficar livres de minas e obras, mesmo se o crescimento cair.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_02",
+    "axisId": "ecologia",
+    "text": "Ter luz barata, empregos e menos pobreza hoje deve vir antes de metas duras do clima.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_03",
+    "axisId": "ecologia",
+    "text": "Fábricas que poluem o clima devem pagar taxas altas para acelerar a troca por energia limpa.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_04",
+    "axisId": "ecologia",
+    "text": "Regras ambientais para aprovar casas, estradas e redes de luz devem ser mais rápidas e simples.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_05",
+    "axisId": "ecologia",
+    "text": "O mundo deve parar novos projetos de petróleo e carvão já, mesmo custando caro para mudar.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_06",
+    "axisId": "ecologia",
+    "text": "Rios, terras e minérios devem ser explorados para gerar riqueza, em vez de ficarem intocados.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_07",
+    "axisId": "ecologia",
+    "text": "O cuidado com bichos deve limitar fazendas de gado em massa e novos pastos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_08",
+    "axisId": "ecologia",
+    "text": "Países pobres devem focar em fábricas e obras antes de aceitar metas duras do clima.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_09",
+    "axisId": "ecologia",
+    "text": "Leis devem exigir bens que durem mais e sejam reciclados, cortando coisas descartáveis.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_10",
+    "axisId": "ecologia",
+    "text": "Crescer a produção gera riqueza para limpar o ambiente depois, melhor do que frear o consumo.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_11",
+    "axisId": "ecologia",
+    "text": "Cidades devem tirar faixas de carro para pôr mais árvores, parques e ônibus limpos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_12",
+    "axisId": "ecologia",
+    "text": "Grandes fazendas de alta colheita são vitais para ter comida farta e barata nas cidades.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_13",
+    "axisId": "ecologia",
+    "text": "Precisamos produzir e gastar menos coisas, pois os bens da Terra têm limite.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_14",
+    "axisId": "ecologia",
+    "text": "Fábricas vitais devem atuar livres de metas do clima e pagar só por danos diretos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_15",
+    "axisId": "ecologia",
+    "text": "Grandes rios e matas devem ter direitos na lei para barrar obras que os destruam.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_16",
+    "axisId": "ecologia",
+    "text": "Devemos apoiar novas minas de lítio, cobre e ferro, mesmo mudando a paisagem da região.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_17",
+    "axisId": "ecologia",
+    "text": "Ajudas e descontos públicos para petróleo e carvão devem acabar, indo para plantar matas e salvar rios.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_18",
+    "axisId": "ecologia",
+    "text": "Grandes usinas de rio e gás valem a pena se derem luz barata e firme.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_19",
+    "axisId": "ecologia",
+    "text": "Economia e natureza devem andar juntas, com metas firmes por fases para matas e empregos.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "ecologia_20",
+    "axisId": "ecologia",
+    "text": "Devemos crescer com fábricas limpas e regras leves, evitando cortes que subam muito os preços.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_01",
+    "axisId": "tecnociencia",
+    "text": "Governos devem investir forte e aprovar rápido IA e robôs para produzir muito mais.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_02",
+    "axisId": "tecnociencia",
+    "text": "Sistemas fortes de IA devem passar por testes obrigatórios de segurança antes de ir ao público.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_03",
+    "axisId": "tecnociencia",
+    "text": "Fazer mais usinas nucleares novas é vital para gerar muita luz limpa de forma firme.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_04",
+    "axisId": "tecnociencia",
+    "text": "A lei deve barrar trocas no DNA humano que passem dos pais para os filhos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_05",
+    "axisId": "tecnociencia",
+    "text": "Plantas com genes editados são seguras e vitais para colher mais comida em menos terra.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_06",
+    "axisId": "tecnociencia",
+    "text": "Trocar gente por robôs e IA rápido demais deve ter freio ou taxa para salvar vagas.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_07",
+    "axisId": "tecnociencia",
+    "text": "Curas por DNA, órgãos impressos e estudos contra a velhice merecem apoio forte.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_08",
+    "axisId": "tecnociencia",
+    "text": "Redes sociais e IAs precisam de leis duras para proteger jovens, dados pessoais e saúde mental.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_09",
+    "axisId": "tecnociencia",
+    "text": "Crises de energia e clima serão vencidas mais com novas invenções do que freando a produção.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_10",
+    "axisId": "tecnociencia",
+    "text": "Testes extremos, como IA sem freio ou vírus mudados, devem parar até provar que são seguros.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_11",
+    "axisId": "tecnociencia",
+    "text": "Ir ao espaço e fazer ciência pura merecem verba firme, mesmo com problemas urgentes aqui.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_12",
+    "axisId": "tecnociencia",
+    "text": "Hospitais, bancos e redes de luz devem manter controle manual além dos programas automáticos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_13",
+    "axisId": "tecnociencia",
+    "text": "Juntar fichas de saúde e usar IA para achar doenças devem avançar rápido.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_14",
+    "axisId": "tecnociencia",
+    "text": "Chips cerebrais fora de uso médico e robôs no lugar de amigos passam do limite ético.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_15",
+    "axisId": "tecnociencia",
+    "text": "Usar a ciência segura para superar os limites naturais do corpo e da mente é válido.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_16",
+    "axisId": "tecnociencia",
+    "text": "Químicos novos só devem ser vendidos após a empresa provar segurança por muitos anos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_17",
+    "axisId": "tecnociencia",
+    "text": "Códigos e IAs abertos merecem apoio forte para espalhar ciência sem travas caras.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_18",
+    "axisId": "tecnociencia",
+    "text": "Quando uma IA julga vaga, crédito ou saúde, deve ter checagem prévia e revisão humana.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_19",
+    "axisId": "tecnociencia",
+    "text": "Devemos investir forte em saúde e energia nova, com regras rápidas só para riscos graves.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "tecnociencia_20",
+    "axisId": "tecnociencia",
+    "text": "A tecnologia deve avançar aos poucos, vendo efeitos na saúde e emprego antes de espalhar.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  }
+]

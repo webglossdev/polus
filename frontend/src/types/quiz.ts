@@ -1,0 +1,685 @@
+export type AnswerValue =
+  | 'STRONGLY_AGREE'
+  | 'AGREE'
+  | 'NEUTRAL'
+  | 'DISAGREE'
+  | 'STRONGLY_DISAGREE'
+  | 'NO_OPINION';
+
+export type AxisConsistencyState =
+  | 'consistent_pole'
+  | 'consistent_moderate'
+  | 'syncretic'
+  | 'low_salience'
+  | 'high_uncertainty';
+
+export interface TradeOffOption {
+  id: 'A' | 'B' | 'C';
+  title: string;
+  benefit: string;
+  cost: string;
+  pragmatismDelta: number;
+  effects: Record<string, number>;
+}
+
+export interface TradeOffDilemma {
+  id: string;
+  category: string;
+  prompt: string;
+  options: TradeOffOption[];
+}
+
+export interface SubmittedTradeOff {
+  dilemmaId: string;
+  optionId: 'A' | 'B' | 'C';
+}
+
+export interface QuizV2Preferences {
+  priorities?: string[];
+  vetos?: string[];
+  tradeOffs?: SubmittedTradeOff[];
+}
+
+export type Pole = 'LEFT' | 'RIGHT';
+
+export type QuizVariant = 'short' | 'extended' | 'extreme';
+
+export interface Axis {
+  id: string;
+  label: string;
+  leftPole: string;
+  rightPole: string;
+  leftColor: string;
+  rightColor: string;
+}
+
+/** Termo do glossário no texto da pergunta: `start`/`end` são índices (UTF-16) em `text`. */
+export interface QuestionTerm {
+  start: number;
+  end: number;
+  term: string;
+  definition: string;
+}
+
+export type QuestionContextRegion =
+  | 'brasil'
+  | 'estados-unidos'
+  | 'portugal'
+  | 'reino-unido'
+  | 'europa'
+  | 'america-latina'
+  | 'global';
+
+/** Explicação pedagógica (em palavras simples, analogia, contexto nacional + lados e fontes). */
+export interface QuestionHelp {
+  plain?: string;
+  analogy?: string;
+  countryContexts?: Partial<Record<QuestionContextRegion, string>>;
+  agree: string;
+  disagree: string;
+  note?: string | null;
+  agreeExample?: string | null;
+  disagreeExample?: string | null;
+  sources?: EvidenceSource[];
+}
+
+export interface Question {
+  id: string;
+  axisId: string;
+  text: string;
+  agreePole: Pole;
+  weight: number;
+  terms?: QuestionTerm[];
+  help?: QuestionHelp | null;
+}
+
+export interface AnswerOption {
+  id: AnswerValue;
+  label: string;
+  scoreTowardAgreement: number;
+}
+
+export interface QuizPayload {
+  title: string;
+  description: string;
+  variant: QuizVariant;
+  questionCount: number;
+  questionsPerAxis: number;
+  axes: Axis[];
+  questions: Question[];
+  answerOptions: AnswerOption[];
+  /** Perguntas de arquétipo exibidas ao fim do quiz (cada alternativa pontua em vários eixos). */
+  archetypeQuestions?: ArchetypeQuestion[];
+  /** Dilemas Conjoint de Trade-Off exibidos na Etapa 3A do Polus v2. */
+  tradeOffDilemmas?: TradeOffDilemma[];
+}
+
+/** Ícone preenchido (mesmo formato de data/filledPoleIcons.ts). */
+export interface QuestionIcon {
+  viewBox: string;
+  paths: string[];
+  fillRule?: 'evenodd' | 'nonzero';
+}
+
+export interface ArchetypeQuestion {
+  id: string;
+  label: string;
+  text: string;
+  /** Selo do cabeçalho; sem ele, usa o ícone do tema pelo id. */
+  icon?: QuestionIcon;
+  /** Com icon, a alternativa mostra o ícone no lugar da letra. */
+  /** wide: em layout tiles, a alternativa ocupa a linha inteira, em formato de faixa (ex.: "Sem religião"). */
+  options: { id: string; text: string; icon?: QuestionIcon; wide?: boolean }[];
+  /** "tiles": alternativas em botões numa grade (3 colunas no desktop, 2 no mobile). Padrão: lista. */
+  layout?: 'list' | 'tiles';
+}
+
+export interface SubmittedAnswer {
+  questionId: string;
+  answer: AnswerValue;
+}
+
+export interface AxisResult {
+  axisId: string;
+  label: string;
+  leftPole: string;
+  rightPole: string;
+  leftPercent: number;
+  rightPercent: number;
+  dominantPole: string;
+  intensity: string;
+  /** Erro-padrão bayesiano (EAP SD) em pontos percentuais (0–100). */
+  stdError?: number;
+  /** Limite inferior do Intervalo de Credibilidade de 95%. */
+  ciLow?: number;
+  /** Limite superior do Intervalo de Credibilidade de 95%. */
+  ciHigh?: number;
+  /** Estado epistêmico/psicométrico (distingue moderação real, sincretismo e baixa saliência). */
+  consistencyState?: AxisConsistencyState;
+  /** Fração de respostas "Não tenho opinião" no eixo (0..1). */
+  skipRate?: number;
+  /** Índice normalizado de tensão interna (Q_d) dentro do eixo. */
+  inconsistencyQ?: number;
+  /** Marcado pelo usuário como eixo prioritário. */
+  isPriority?: boolean;
+  /** Marcado pelo usuário como princípio inegociável (gate de veto). */
+  isVeto?: boolean;
+}
+
+export interface EvidenceSource {
+  title: string;
+  institution: string;
+  url: string;
+  year?: string;
+}
+
+export interface PartyAxisDivergence {
+  axisId: string;
+  axisLabel: string;
+  leftPole: string;
+  rightPole: string;
+  rhetoricLeftPercent: number;
+  practiceLeftPercent: number;
+  delta: number;
+}
+
+export interface PartyPracticeAudit {
+  audited: boolean;
+  coherenceScore: number;
+  rhetoricVector: Record<string, number>;
+  practiceSummary: string;
+  divergentAxes: PartyAxisDivergence[];
+  evidence: EvidenceSource[];
+}
+
+/** Partido, movimento, casa dinástica ou organização, sempre com o país associado. */
+export interface PartyMatch {
+  partyId: string;
+  name: string;
+  category: string;
+  description: string;
+  /** Logo oficial quadrado 1:1 (PNG), em /parties/logos/. */
+  logoPath: string;
+  logoSourceName?: string;
+  logoSourceUrl?: string;
+  logoNote?: string;
+  countryId: string;
+  /** Nome do país associado, no idioma da resposta. */
+  countryName: string;
+  /** Bandeira do país associado (a mesma do catálogo de países). */
+  countryFlagPath: string;
+  historical: boolean;
+  period: string;
+  compatibility: number;
+  compatLow95?: number;
+  compatHigh95?: number;
+  winProbability?: number;
+  technicalTie?: boolean;
+  rhetoricCompatibility?: number;
+  /** Vetor de 13 eixos (leftPercent) do perfil (sempre a Prática Real). */
+  vector?: Record<string, number>;
+  /** Auditoria Discurso vs. Prática Real e fontes verificáveis. */
+  practiceAudit?: PartyPracticeAudit;
+}
+
+export interface IdeologyMatch {
+  ideologyId: string;
+  name: string;
+  category: string;
+  description: string;
+  longDescription: string;
+  phrase: string;
+  compatibility: number;
+  compatLow95?: number;
+  compatHigh95?: number;
+  winProbability?: number;
+  technicalTie?: boolean;
+  /** Vetor de 13 eixos (leftPercent) calibrado da ideologia. */
+  vector?: Record<string, number>;
+  /** Auditoria conceitual e fontes científicas verificáveis. */
+  practiceAudit?: PartyPracticeAudit;
+}
+
+export interface CountryMatch {
+  countryId: string;
+  name: string;
+  category: string;
+  description: string;
+  flagPath: string;
+  flagKind?: string;
+  flagSourceName?: string;
+  flagSourceUrl?: string;
+  flagNote?: string;
+  historical: boolean;
+  period: string;
+  compatibility: number;
+  compatLow95?: number;
+  compatHigh95?: number;
+  winProbability?: number;
+  technicalTie?: boolean;
+  /** Vetor de 13 eixos (leftPercent) do país. */
+  vector?: Record<string, number>;
+  /** Auditoria Realidade Institucional vs. Teoria e fontes verificáveis. */
+  practiceAudit?: PartyPracticeAudit;
+}
+
+/** Valor político do usuário em uma categoria (econômicos, ...), derivado dos eixos. */
+export interface PoliticalValue {
+  categoryId: string;
+  categoryLabel: string;
+  valueId: string;
+  name: string;
+  description: string;
+  /** Verdadeiro quando o valor é o neutro da categoria (usuário perto do centro nos eixos dela). */
+  neutral: boolean;
+}
+
+export type PersonalityCategory =
+  | 'politico'
+  | 'religioso'
+  | 'economista'
+  | 'filosofo'
+  | 'teorico'
+  | 'empresario'
+  | 'intelectual'
+  | 'ativista';
+
+export interface PersonalityMatch {
+  personalityId: string;
+  name: string;
+  role: string;
+  category: PersonalityCategory;
+  lifespan: string;
+  description: string;
+  imagePath: string;
+  imageSourceName?: string;
+  imageSourceUrl?: string;
+  imageNote?: string;
+  compatibility: number;
+  compatLow95?: number;
+  compatHigh95?: number;
+  winProbability?: number;
+  technicalTie?: boolean;
+  rhetoricCompatibility?: number;
+  /** Vetor de 13 eixos (leftPercent) da personalidade. */
+  vector?: Record<string, number>;
+  /** Espectro da pessoa (categoria da ideologia mais próxima do vetor dela): a cor dela no governo ideal. */
+  spectrum?: string | null;
+  /** Auditoria prática/biográfica e fontes científicas verificáveis da personalidade. */
+  practiceAudit?: PartyPracticeAudit;
+}
+
+export interface BookRecommendation {
+  personalityId: string;
+  personalityName: string;
+  imagePath: string;
+  title: string;
+  /** Ano da primeira publicação; negativo = a.C. */
+  year?: number;
+  url: string;
+  compatibility: number;
+}
+
+export interface AxisOutlier {
+  axisId: string;
+  label: string;
+  userPercent: number;
+  catalogMedian: number;
+  distanceFromMedian: number;
+  dominantPole: string | null;
+  balanced: boolean;
+  abovePole: string;
+  abovePercent: number;
+}
+
+export interface AxisTension {
+  firstAxisLabel: string;
+  firstPole: string;
+  secondAxisLabel: string;
+  secondPole: string;
+  matchingIdeologies: number;
+  catalogSize: number;
+  examples: string[];
+}
+
+export type ProfileDimension = 'political' | 'social' | 'economic';
+
+export interface DimensionMatch {
+  dimension: ProfileDimension;
+  match: PersonalityMatch;
+}
+
+export interface CountryDimensionMatch {
+  dimension: ProfileDimension;
+  match: CountryMatch;
+}
+
+export interface PartyDimensionMatch {
+  dimension: ProfileDimension;
+  match: PartyMatch;
+}
+
+export interface QuizResult {
+  axes: AxisResult[];
+  topMatch: IdeologyMatch;
+  matches: IdeologyMatch[];
+  bottomIdeologyMatch: IdeologyMatch;
+  topCountryMatch: CountryMatch;
+  topCountryMatches: CountryMatch[];
+  topHistoricalCountryMatch: CountryMatch;
+  countryDimensionMatches: CountryDimensionMatch[];
+  bottomCountryMatches: CountryMatch[];
+  topPersonalityMatch: PersonalityMatch;
+  personalityMatches: PersonalityMatch[];
+  dimensionMatches: DimensionMatch[];
+  bottomPersonalityMatches: PersonalityMatch[];
+  mostUnusualAxis: AxisOutlier;
+  mostCommonAxis: AxisOutlier;
+  // null quando o perfil nao contraria padrao nenhum (centristas e moderados).
+  axisTension: AxisTension | null;
+  /** Até 3 livros das personalidades mais compatíveis, com link de afiliado pronto. */
+  bookRecommendations?: BookRecommendation[];
+  /** Partido atual mais compatível. */
+  topPartyMatch?: PartyMatch;
+  /** Os 3 partidos/organizações mais compatíveis (atuais e históricos); vazio com o catálogo vazio. */
+  topPartyMatches?: PartyMatch[];
+  /** Partido histórico mais compatível. */
+  topHistoricalPartyMatch?: PartyMatch;
+  /** Dimensões (política, social, econômica) dos partidos compatíveis. */
+  partyDimensionMatches?: PartyDimensionMatch[];
+  /** Os 3 mais distantes, do menos ao mais distante. */
+  bottomPartyMatches?: PartyMatch[];
+  /** Um valor político nomeado por categoria, derivado só dos eixos. */
+  politicalValues?: PoliticalValue[];
+  /** Espelho Simbólico vs. Operacional (Opção A — peso zero nos 12 eixos; baseado em Ellis & Stimson, 2012). */
+  symbolicComparison?: SymbolicOperationalComparison | null;
+  /** Estatísticas empíricas comparando o resultado à população real (WVS Wave 7, LAPOP, FGV IBRE, Pew). */
+  populationComparison?: PopulationComparison;
+  /** Índice de Pragmatismo vs. Dogmatismo (Tetlock, 1983/2003; Zmigrod, 2020). */
+  pragmatismProfile?: PragmatismProfile;
+  /** Projeção validada das 6 Fundações Morais do MFQ-2 (Atari et al., 2023). */
+  moralFoundations?: MoralFoundationsProfile;
+  /** Modelo Dual Motivacional RWA / SDO (Duckitt, 2001). */
+  dualProcess?: DualProcessProfile;
+  /** Metadados psicométricos da sessão Polus v2. */
+  v2Meta?: {
+    arsHat: number;
+    ersHat: number;
+    answeredLikert: number;
+    skippedCount: number;
+    tradeOffCount: number;
+    priorities: string[];
+    vetos: string[];
+  };
+}
+
+export interface PragmatismProfile {
+  score: number;
+  tier: 'doctrinaire' | 'balanced' | 'pragmatic';
+  label: string;
+  summary: string;
+  components: {
+    tradeOffElasticity: number;
+    gradualism: number;
+    intensityCalibration: number;
+    vetoRestraint: number;
+  };
+}
+
+export interface MoralFoundationScore {
+  id: 'care' | 'equality' | 'proportionality' | 'loyalty' | 'authority' | 'purity';
+  label: string;
+  score: number;
+  description: string;
+}
+
+export interface MoralFoundationsProfile {
+  citation: string;
+  foundations: MoralFoundationScore[];
+}
+
+export interface DualProcessProfile {
+  citation: string;
+  rwaScore: number;
+  sdoScore: number;
+  summary: string;
+}
+
+export interface PopulationAxisComparison {
+  axisId: string;
+  axisLabel: string;
+  leftPole: string;
+  rightPole: string;
+  userLeftPercent: number;
+  brazilMeanLeftPercent: number;
+  globalMeanLeftPercent: number;
+  diffFromBrazil: number;
+  diffFromGlobal: number;
+  brazilPercentile: number;
+  globalPercentile: number;
+  sampleSizeBrazil: number;
+  sampleSizeGlobal: number;
+  surveyFinding: string;
+  sources: EvidenceSource[];
+}
+
+export interface PopulationComparison {
+  quadrantLabel: string;
+  quadrantSummary: string;
+  closestToBrazilAxis: PopulationAxisComparison;
+  furthestFromBrazilAxis: PopulationAxisComparison;
+  closestToGlobalAxis: PopulationAxisComparison;
+  furthestFromGlobalAxis: PopulationAxisComparison;
+  meanAbsDiffBrazil: number;
+  meanAbsDiffGlobal: number;
+  axes: PopulationAxisComparison[];
+}
+
+export interface SymbolicAxisComparison {
+  axisId: string;
+  axisLabel: string;
+  leftPole: string;
+  rightPole: string;
+  symbolicLeftPercent: number;
+  operationalLeftPercent: number;
+  delta: number;
+}
+
+export interface SymbolicDimensionComparison {
+  questionId: string;
+  label: string;
+  chosenOptionText: string;
+  symbolicMean: number;
+  operationalMean: number;
+  delta: number;
+  aligned: boolean;
+  axes: SymbolicAxisComparison[];
+}
+
+export interface SymbolicOperationalComparison {
+  alignmentScore: number;
+  alignedCount: number;
+  totalAnswered: number;
+  summary: string;
+  scientificReference: {
+    citation: string;
+    note: string;
+    url: string;
+  };
+  dimensions: SymbolicDimensionComparison[];
+}
+
+
+export type CompareType = 'personality' | 'country' | 'ideology' | 'party';
+
+/** Perfil pesquisável na seção de comparação (já filtrado pela religião do usuário). */
+export interface CompareItem {
+  type: CompareType;
+  id: string;
+  name: string;
+  caption: string;
+  /** Retrato (personalidade), bandeira (país) ou logo quadrado (partido/organização); ausente nas ideologias. */
+  imagePath?: string | null;
+  category: string;
+  historical: boolean;
+  /** Só na comparação entre pessoas: iniciais do nome, no lugar da bolinha colorida da ideologia. */
+  initials?: string;
+}
+
+export interface CompareDetail {
+  item: CompareItem;
+  description: string;
+  compatibility: number;
+  /** Vetor de 12 eixos (leftPercent) do perfil comparado. */
+  vector: Record<string, number>;
+  /** Religiões do perfil no catálogo (vazia quando não há vínculo). */
+  religions?: string[];
+  /** Espectro do perfil (categoria da ideologia mais próxima do vetor dele). */
+  spectrum?: string;
+  /** Período de vida (para personalidades). */
+  lifespan?: string;
+  /** Auditoria prática/conceitual e fontes científicas verificáveis do perfil. */
+  practiceAudit?: PartyPracticeAudit;
+}
+
+/** Um perfil da página /compare: dados do catálogo e vetor de 12 eixos (leftPercent). */
+export interface CompareProfile {
+  item: CompareItem;
+  vector: Record<string, number>;
+  nearest: CompareNearest;
+}
+
+/** Ideologia, país e partido mais próximos de um perfil da comparação (o próprio perfil fica de fora). */
+export interface CompareNearest {
+  ideology: IdeologyMatch | null;
+  country: CountryMatch | null;
+  party: PartyMatch | null;
+}
+
+/** Compatibilidade entre dois perfis da comparação (índices em CompareProfiles.profiles). */
+export interface ComparePair {
+  first: number;
+  second: number;
+  compatibility: number;
+}
+
+export interface CompareProfiles {
+  profiles: CompareProfile[];
+  pairs: ComparePair[];
+  /** Ideologia mais próxima da média dos perfis. */
+  commonIdeology: IdeologyMatch | null;
+}
+
+// Relatório Completo (pago): só chega do endpoint protegido, nunca da API livre.
+
+/** Quanto uma resposta puxou um eixo, em pontos de leftPercent (positivo = polo esquerdo). */
+export interface AnswerImpact {
+  questionId: string;
+  question: string;
+  answer: AnswerValue;
+  impact: number;
+}
+
+export interface AxisAnalysis {
+  axisId: string;
+  label: string;
+  userLeftPercent: number;
+  side: 'left' | 'right' | 'balanced';
+  /** equilibrado, inclinado, forte ou muito_forte */
+  level: 'equilibrado' | 'inclinado' | 'forte' | 'muito_forte';
+  /** Texto fixo daquela inclinação; nulo enquanto não houver texto. */
+  text: string | null;
+  /** Por que quem tem essa tendência costuma ser elogiado e criticado; nulo no equilibrado. */
+  pros: string | null;
+  cons: string | null;
+  impacts: AnswerImpact[];
+  ideologyLeftPercent: number | null;
+  personalityLeftPercent: number | null;
+  countryLeftPercent: number | null;
+}
+
+export interface AxisDivergence {
+  axisId: string;
+  label: string;
+  userLeftPercent: number;
+  profileLeftPercent: number;
+  /** Usuário menos perfil: positivo = o usuário está mais para o polo esquerdo. */
+  difference: number;
+}
+
+export interface Disagreement {
+  kind: 'ideology' | 'personality' | 'country';
+  profileId: string;
+  profileName: string;
+  /** Categoria (espectro político) da ideologia mais próxima deste perfil: a cor dele na tela. */
+  ideologyCategory: string;
+  axes: AxisDivergence[];
+}
+
+/** O comecinho do relatório pago, para o convite da compra: só o que o convite mostra; o resto fica atrás do token. */
+export interface ReportPreview {
+  /** O eixo mais forte, só com o início do texto e sem as respostas. */
+  analysis: AxisAnalysis;
+  /** Ideologia, personalidade e país mais compatíveis (só nome e cor; `axes` vem vazio). */
+  profiles: Disagreement[];
+  /** Só o líder e o vice-líder do governo ideal. */
+  government: GovernmentSeat[];
+  /** Só a primeira era (Antiguidade), com os perfis da lista (`entries` vazio e `compatibility` 0). */
+  timeline: TimelineEra[];
+}
+
+export interface GovernmentSeat {
+  seatKey: 'lider' | 'vice' | 'economia' | 'educacao' | 'estrategia' | 'filosofia' | 'social' | 'industria' | 'cultura';
+  category: string;
+  holder: PersonalityMatch;
+  /** As figuras mais compatíveis da categoria (a titular inclusive), para o usuário trocar quem ocupa o cargo; vazia na prévia. */
+  candidates: PersonalityMatch[];
+}
+
+export interface RankingRow {
+  id: string;
+  name: string;
+  category: string;
+  historical: boolean;
+  compatibility: number;
+}
+
+export interface PremiumRanking {
+  ideologies: RankingRow[];
+  personalities: RankingRow[];
+  countries: RankingRow[];
+  parties: RankingRow[];
+}
+
+/** Um perfil da linha do tempo: personalidade, país ou partido (os outros campos são nulos). */
+export interface TimelineEntry {
+  type: 'personality' | 'country' | 'party';
+  personality: PersonalityMatch | null;
+  country: CountryMatch | null;
+  party: PartyMatch | null;
+}
+
+/** Uma era da linha do tempo, com os perfis da lista e do cartão da época mais compatível. */
+export interface TimelineEra {
+  key: 'antiguidade' | 'medieval' | 'moderna' | 'xix' | 'xx' | 'xxi';
+  /** Ano em que a era começa (nulo na Antiguidade). */
+  fromYear: number | null;
+  /** Ano em que a era termina, exclusivo (nulo na era aberta, o século XXI). */
+  toYear: number | null;
+  /** Média da compatibilidade dos 10 perfis mais compatíveis da era (personalidades, países e partidos). */
+  compatibility: number;
+  /** Os 4 perfis mais compatíveis (até 3 personalidades, 3 países e 1 partido): cartão da época mais compatível. */
+  entries: TimelineEntry[];
+  /** Os 2 perfis da lista da linha do tempo (até 2 personalidades, 1 país e 1 partido). */
+  highlights: TimelineEntry[];
+}
+
+export interface PremiumReport {
+  axisAnalysis: AxisAnalysis[];
+  topCountries: CountryMatch[];
+  personalitiesByArea: PersonalityMatch[];
+  disagreements: Disagreement[];
+  idealGovernment: GovernmentSeat[];
+  timeline: TimelineEra[];
+  ranking: PremiumRanking;
+}

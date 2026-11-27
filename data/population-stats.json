@@ -1,0 +1,376 @@
+{
+  "version": "2.0.0",
+  "methodology": {
+    "pt": "Comparação empírica calibrada em pesquisas amostrais representativas nacionais e internacionais (World Values Survey Onda 7, LAPOP AmericasBarometer, FGV IBRE, FGV CPDOC, Pew Research Center, ISSP Role of Government, FBSP e CGI.br). Os percentis populacionais são estimados via distribuição normal padronizada Φ((x − μ) / σ) sobre a escala 0–100 de cada polo.",
+    "en": "Empirical benchmark calibrated on nationally and cross-nationally representative probability surveys (World Values Survey Wave 7, LAPOP AmericasBarometer, FGV IBRE, FGV CPDOC, Pew Research Center, ISSP Role of Government, FBSP, and CGI.br). Population percentiles are estimated via the standard normal CDF Φ((x − μ) / σ) on the 0–100 pole scale."
+  },
+  "samples": {
+    "brazil": {
+      "labelPt": "População Brasileira (WVS · LAPOP · FGV)",
+      "labelEn": "Brazilian Public (WVS · LAPOP · FGV)",
+      "sampleSize": 1762,
+      "period": "2018–2024",
+      "institutions": "World Values Survey Wave 7 (Brasil, N = 1.762), LAPOP AmericasBarometer (N = 1.526) & FGV IBRE / CPDOC"
+    },
+    "global": {
+      "labelPt": "Média Global (WVS Wave 7 · 90 países)",
+      "labelEn": "Global Public (WVS Wave 7 · 90 countries)",
+      "sampleSize": 129850,
+      "period": "2017–2023",
+      "institutions": "World Values Survey Wave 7 Global (N = 129.850+), Pew Global Attitudes & ISSP Role of Government"
+    }
+  },
+  "axes": [
+    {
+      "axisId": "estrutura",
+      "brazilMeanLeftPercent": 56,
+      "brazilStdDev": 19,
+      "globalMeanLeftPercent": 54,
+      "globalStdDev": 20,
+      "sampleSizeBrazil": 1526,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "No Brasil (LAPOP N = 1.526; FGV CPDOC), o eleitorado apoia maior autonomia de municípios e estados na prestação de serviços próximos ao cidadão, mas espera coordenação nacional na saúde (SUS) e educação básica (FUNDEB), resultando em média federativa moderada (56% Federal).",
+        "en": "In Brazil (LAPOP N = 1,526; FGV CPDOC), voters support stronger municipal and state autonomy for local public services while expecting federal coordination in healthcare (SUS) and basic education (FUNDEB), yielding a moderate federal average (56% Federal)."
+      },
+      "sources": [
+        {
+          "title": "The AmericasBarometer Brazil Country Report — Trust in Local vs. Federal Institutions",
+          "institution": "LAPOP Lab (Vanderbilt University)",
+          "year": "2023",
+          "url": "https://www.vanderbilt.edu/lapop/brazil.php"
+        },
+        {
+          "title": "Federalismo Fiscal e Pacto Federativo no Brasil Pós-1988",
+          "institution": "FGV CPDOC / FGV IBRE",
+          "year": "2023",
+          "url": "https://cpdoc.fgv.br/"
+        }
+      ]
+    },
+    {
+      "axisId": "representacao",
+      "brazilMeanLeftPercent": 74,
+      "brazilStdDev": 21,
+      "globalMeanLeftPercent": 72,
+      "globalStdDev": 22,
+      "sampleSizeBrazil": 1526,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "Segundo o LAPOP AmericasBarometer (N = 1.526) e o WVS Onda 7 Brasil (N = 1.762), cerca de três quartos dos brasileiros defendem a democracia e eleições livres como regime preferencial (média 74% Democracia), mesmo expressando baixa confiança nos partidos políticos tradicionais.",
+        "en": "According to LAPOP AmericasBarometer (N = 1,526) and WVS Wave 7 Brazil (N = 1,762), roughly three-quarters of Brazilians endorse democracy and free elections as the preferred system (mean 74% Democracy), despite low trust in traditional political parties."
+      },
+      "sources": [
+        {
+          "title": "World Values Survey Wave 7 — Political Culture & Support for Democracy (Brazil & Global)",
+          "institution": "World Values Survey Association",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "AmericasBarometer — Support for Democracy in Brazil",
+          "institution": "LAPOP Lab (Vanderbilt University)",
+          "year": "2023",
+          "url": "https://www.vanderbilt.edu/lapop/brazil.php"
+        }
+      ]
+    },
+    {
+      "axisId": "poder",
+      "brazilMeanLeftPercent": 66,
+      "brazilStdDev": 19,
+      "globalMeanLeftPercent": 57,
+      "globalStdDev": 20,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "Diante da insegurança urbana, o WVS Onda 7 Brasil (N = 1.762), o LAPOP e o FBSP registram forte demanda popular por policiamento ostensivo e penas mais rígidas (média 66% Segurança), mais acentuada que a média global (57% Segurança).",
+        "en": "Amid high urban crime concerns, WVS Wave 7 Brazil (N = 1,762), LAPOP, and FBSP document strong public demand for tougher policing and stricter sentencing (mean 66% Security), higher than the global survey mean (57% Security)."
+      },
+      "sources": [
+        {
+          "title": "World Values Survey Wave 7 — Security vs. Freedom Value Trade-off",
+          "institution": "World Values Survey Association",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Anuário Brasileiro de Segurança Pública — Percepção Social e Vitimização",
+          "institution": "Fórum Brasileiro de Segurança Pública (FBSP)",
+          "year": "2024",
+          "url": "https://forumseguranca.org.br/anuario-brasileiro-seguranca-publica/"
+        }
+      ]
+    },
+    {
+      "axisId": "imigracao",
+      "brazilMeanLeftPercent": 47,
+      "brazilStdDev": 20,
+      "globalMeanLeftPercent": 53,
+      "globalStdDev": 21,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "No WVS Onda 7 Brasil (N = 1.762), a opinião pública brasileira combina receptividade cultural à imigração humanitária com expectativa de integração trabalhista e controle documental (média 53% Multicultura / 47% Assimilação), sendo mais aberta que a média global (53% Assimilação).",
+        "en": "In WVS Wave 7 Brazil (N = 1,762), Brazilian public opinion combines cultural openness to humanitarian migration with expectations of labor integration and border documentation (mean 53% Multicultural / 47% Assimilation), remaining more open than the global average (53% Assimilation)."
+      },
+      "sources": [
+        {
+          "title": "World Values Survey Wave 7 — Attitudes Toward Immigrants & Diversity",
+          "institution": "World Values Survey Association",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Global Views on Immigration and National Integration",
+          "institution": "Pew Research Center",
+          "year": "2023",
+          "url": "https://www.pewresearch.org/global/"
+        }
+      ]
+    },
+    {
+      "axisId": "geopolitica",
+      "brazilMeanLeftPercent": 34,
+      "brazilStdDev": 18,
+      "globalMeanLeftPercent": 41,
+      "globalStdDev": 20,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "De acordo com o WVS Onda 7 + EVS Joint (2017–2023) e o FGV CPDOC (mapeamento por proxy atitudinal), a população brasileira favorece solução diplomática pacífica e defesa territorial enxuta em comparação à média global (34% Militarista no Brasil vs. 41% global).",
+        "en": "Based on proxy attitude mapping from WVS Wave 7 + EVS Joint (2017–2023) and FGV CPDOC, the Brazilian public strongly prefers peaceful diplomacy and modest territorial defense relative to global averages (34% Militarist in Brazil vs. 41% globally)."
+      },
+      "sources": [
+        {
+          "title": "WVS Wave 7 + EVS Joint (2017–2023) — Defense vs. Diplomacy Attitudes",
+          "institution": "World Values Survey Association / EVS",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Política Externa Brasileira — Tradição Pacífica (DHBB)",
+          "institution": "FGV CPDOC / DHBB",
+          "year": "2023",
+          "url": "https://cpdoc.fgv.br/"
+        }
+      ]
+    },
+    {
+      "axisId": "soberania",
+      "brazilMeanLeftPercent": 56,
+      "brazilStdDev": 18,
+      "globalMeanLeftPercent": 58,
+      "globalStdDev": 19,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "Mapeamento por proxy atitudinal no WVS Onda 7 + EVS Joint (2017–2023) e no LAPOP indica equilíbrio entre apoio a acordos multilaterais de comércio/clima e forte proteção à soberania constitucional nacional (56% Soberanista no Brasil; 58% global).",
+        "en": "Proxy attitude mapping from WVS Wave 7 + EVS Joint (2017–2023) and LAPOP surveys shows balanced support for global agreements paired with strong protection of domestic constitutional sovereignty (56% Sovereigntist in Brazil; 58% globally)."
+      },
+      "sources": [
+        {
+          "title": "WVS Wave 7 + EVS Joint (2017–2023) — Confidence in International Organizations",
+          "institution": "World Values Survey Association / EVS",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "AmericasBarometer — Foreign Policy & Sovereignty",
+          "institution": "LAPOP Lab (Vanderbilt University)",
+          "year": "2023",
+          "url": "https://www.vanderbilt.edu/lapop/"
+        }
+      ]
+    },
+    {
+      "axisId": "economia",
+      "brazilMeanLeftPercent": 61,
+      "brazilStdDev": 20,
+      "globalMeanLeftPercent": 55,
+      "globalStdDev": 21,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "No WVS Onda 7 Brasil (N = 1.762), no LAPOP (N = 1.526) e em estudos do FGV IBRE, a maioria da população apoia fortemente saúde e educação públicas gratuitas (SUS/ensino público), previdência social e políticas redistributivas (média 61% Público), acima da média global (55%).",
+        "en": "In WVS Wave 7 Brazil (N = 1,762), LAPOP (N = 1,526), and FGV IBRE studies, a clear majority favors universal free public health and education, social pensions, and redistributive transfers (mean 61% Public), above the global mean (55%)."
+      },
+      "sources": [
+        {
+          "title": "World Values Survey Wave 7 — State vs. Individual Responsibility & Income Equality",
+          "institution": "World Values Survey Association",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Desigualdade, Programas Sociais e Carga Tributária no Brasil",
+          "institution": "FGV IBRE — Instituto Brasileiro de Economia",
+          "year": "2024",
+          "url": "https://portalibre.fgv.br/"
+        }
+      ]
+    },
+    {
+      "axisId": "controle",
+      "brazilMeanLeftPercent": 63,
+      "brazilStdDev": 19.5,
+      "globalMeanLeftPercent": 56,
+      "globalStdDev": 20.5,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "Dados do WVS Onda 7 Brasil (N = 1.762) e do ISSP/FGV IBRE indicam apoio majoritário dos trabalhadores à proteção legal do emprego, regulação de tarifas essenciais e papel ativo do Estado na coordenação econômica (média 63% Planejamento).",
+        "en": "Data from WVS Wave 7 Brazil (N = 1,762) and ISSP/FGV IBRE indicate majority public support for statutory labor protections, utility price regulation, and an active state economic role (mean 63% Planned/Regulated)."
+      },
+      "sources": [
+        {
+          "title": "World Values Survey Wave 7 — Government vs. Private Ownership of Business",
+          "institution": "World Values Survey Association",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Regulação Econômica, Mercado de Trabalho e Estatais no Brasil",
+          "institution": "FGV IBRE",
+          "year": "2024",
+          "url": "https://portalibre.fgv.br/"
+        }
+      ]
+    },
+    {
+      "axisId": "comercio",
+      "brazilMeanLeftPercent": 58,
+      "brazilStdDev": 19,
+      "globalMeanLeftPercent": 54,
+      "globalStdDev": 20,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "Levantamentos do Pew Research Global Attitudes e do FGV IBRE mostram que, embora valorize acordos de exportação do agro e indústria, o público brasileiro tende a defender tarifas e proteção à indústria e aos empregos nacionais (média 58% Protecionismo).",
+        "en": "Pew Research Global Attitudes and FGV IBRE surveys show that while valuing agricultural and industrial exports, the Brazilian public leans toward protecting domestic industry and local jobs from import competition (mean 58% Protectionism)."
+      },
+      "sources": [
+        {
+          "title": "Política Comercial, Tarifas e Abertura Econômica Brasileira",
+          "institution": "FGV IBRE — Boletim Macro / Indicador de Comércio Exterior",
+          "year": "2024",
+          "url": "https://portalibre.fgv.br/"
+        },
+        {
+          "title": "Global Attitudes Survey — Public Views on Trade and Domestic Jobs",
+          "institution": "Pew Research Center",
+          "year": "2022",
+          "url": "https://www.pewresearch.org/global/"
+        }
+      ]
+    },
+    {
+      "axisId": "religiao",
+      "brazilMeanLeftPercent": 34,
+      "brazilStdDev": 21,
+      "globalMeanLeftPercent": 48,
+      "globalStdDev": 23,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "No WVS Onda 7 Brasil (N = 1.762) e no Pew Research, mais de dois terços atribuem alta importância à religião e valorizam referências cristãs na vida comunitária e ética pública, coexistindo com apoio à liberdade de culto (média 66% Religioso, bem acima dos 52% globais).",
+        "en": "In WVS Wave 7 Brazil (N = 1,762) and Pew Research, over two-thirds attach high importance to religion and endorse religious moral values in civic life alongside religious freedom (mean 66% Religious, well above the 52% global mean)."
+      },
+      "sources": [
+        {
+          "title": "World Values Survey Wave 7 — Importance of Religion & Moral Authority",
+          "institution": "World Values Survey Association",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Religion in Latin America & Global Religious Landscape",
+          "institution": "Pew Research Center",
+          "year": "2023",
+          "url": "https://www.pewresearch.org/religion/"
+        }
+      ]
+    },
+    {
+      "axisId": "moral",
+      "brazilMeanLeftPercent": 32,
+      "brazilStdDev": 21.5,
+      "globalMeanLeftPercent": 44,
+      "globalStdDev": 23,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "Um achado clássico do WVS Onda 7 Brasil (N = 1.762) e do LAPOP: enquanto apoia Estado social na economia, a maioria do eleitorado brasileiro mantém posições tradicionais em família, aborto e drogas (média 68% Tradicionalista), gerando forte tensão frente às elites partidárias.",
+        "en": "A classic empirical finding from WVS Wave 7 Brazil (N = 1,762) and LAPOP: while supporting state welfare in the economy, a majority of Brazilian voters hold traditionalist views on family, abortion, and drug policy (mean 68% Traditionalist)."
+      },
+      "sources": [
+        {
+          "title": "World Values Survey Wave 7 — Emancipative vs. Traditional Moral Values",
+          "institution": "World Values Survey Association",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Valores Sociais, Costumes e Polarização Eleitoral no Brasil",
+          "institution": "FGV CPDOC / LAPOP AmericasBarometer",
+          "year": "2023",
+          "url": "https://www.vanderbilt.edu/lapop/brazil.php"
+        }
+      ]
+    },
+    {
+      "axisId": "ecologia",
+      "brazilMeanLeftPercent": 61,
+      "brazilStdDev": 19,
+      "globalMeanLeftPercent": 59,
+      "globalStdDev": 20,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "No WVS Onda 7 + EVS Joint (2017–2023) e levantamentos FGV IBRE (mapeamento por proxy atitudinal), a maioria declara preferir proteção ambiental mesmo diante de algum custo ao crescimento imediato (61% Preservação no Brasil vs. 59% global), embora divida-se quando há alta direta nos preços de energia.",
+        "en": "Proxy item estimates from WVS Wave 7 + EVS Joint (2017–2023) and FGV IBRE indicate majorities endorse environmental protection even at some growth cost (61% Conservation in Brazil vs. 59% globally), though support softens when household energy prices spike."
+      },
+      "sources": [
+        {
+          "title": "WVS Wave 7 + EVS Joint (2017–2023) — Environment vs. Growth",
+          "institution": "World Values Survey Association / EVS",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Indicadores Econômicos e Transição Energética",
+          "institution": "FGV IBRE",
+          "year": "2024",
+          "url": "https://portalibre.fgv.br/"
+        }
+      ]
+    },
+    {
+      "axisId": "tecnociencia",
+      "brazilMeanLeftPercent": 54,
+      "brazilStdDev": 19,
+      "globalMeanLeftPercent": 56,
+      "globalStdDev": 20,
+      "sampleSizeBrazil": 1762,
+      "sampleSizeGlobal": 129850,
+      "surveyFinding": {
+        "pt": "Mapeamento por proxy atitudinal do WVS Onda 7 + EVS Joint (2017–2023) e do Pew Research Center aponta otimismo moderado com avanços médicos e científicos (54% Aceleração no Brasil; 56% global), combinado a forte demanda por regulação protetiva em IA, dados pessoais e biotecnologia.",
+        "en": "Proxy attitude mapping from WVS Wave 7 + EVS Joint (2017–2023) and Pew Research Center surveys shows moderate optimism toward medical breakthroughs (54% Acceleration in Brazil; 56% globally), paired with strong demand for safety guardrails on AI and genetics."
+      },
+      "sources": [
+        {
+          "title": "WVS Wave 7 + EVS Joint (2017–2023) — Science & Technology Optimism",
+          "institution": "World Values Survey Association / EVS",
+          "year": "2023",
+          "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+        },
+        {
+          "title": "Global Views on Artificial Intelligence & Biotechnology",
+          "institution": "Pew Research Center",
+          "year": "2024",
+          "url": "https://www.pewresearch.org/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "id": "tradeoff_fiscal_welfare",
+    "category": "Budget & State",
+    "prompt": "Facing a rising public deficit, the government must decide how to balance the national budget over the next decade.",
+    "options": [
+      {
+        "id": "A",
+        "title": "Protect universal services through progressive taxes",
+        "benefit": "Keeps universal public healthcare, schooling, and pensions free while curbing inequality.",
+        "cost": "Raises taxes on high incomes, profits, and wealth, risking slower private capital formation.",
+        "pragmatismDelta": 0.45,
+        "effects": { "economia": 10, "controle": 6 }
+      },
+      {
+        "id": "B",
+        "title": "Trim public outlays and privatize state enterprises",
+        "benefit": "Lowers public debt, keeps taxes down, and expands room for private enterprise.",
+        "cost": "Requires user fees or private coverage for services once universal and trims broad transfers.",
+        "pragmatismDelta": 0.45,
+        "effects": { "economia": -10, "controle": -6 }
+      },
+      {
+        "id": "C",
+        "title": "Hybrid reform pairing targeted safety nets with strict spending efficiency",
+        "benefit": "Protects vulnerable households while stabilizing debt through measurable public performance rules.",
+        "cost": "Requires costly means-testing administration that risks excluding borderline households while offering slower tax relief than sweeping cuts.",
+        "pragmatismDelta": 1.0,
+        "effects": { "economia": 0, "controle": -1 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_security_liberty",
+    "category": "Security & Civil Liberties",
+    "prompt": "In cities grappling with organized violent networks and digital fraud, which policing strategy should prevail?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Expand biometric street cameras, digital tracking, and preventive detention",
+        "benefit": "Speeds up street enforcement and deters organized gangs rapidly.",
+        "cost": "Shrinks urban anonymity and broadens state access to communications prior to trial.",
+        "pragmatismDelta": 0.45,
+        "effects": { "poder": 10, "representacao": -4 }
+      },
+      {
+        "id": "B",
+        "title": "Enforce strict warrant requirements, strong encryption, and privacy protections",
+        "benefit": "Shields innocent citizens from wrongful detention and sweeping state surveillance.",
+        "cost": "Slows investigative leads and limits rapid preventive monitoring powers.",
+        "pragmatismDelta": 0.45,
+        "effects": { "poder": -10, "representacao": 4 }
+      },
+      {
+        "id": "C",
+        "title": "Target financial intelligence with fast judicial review and mandatory officer bodycams",
+        "benefit": "Strikes organized crime finances while keeping police accountable and basic civil privacy intact.",
+        "cost": "Demands costly coordination between courts and investigators without instant sweeping dragnet tools.",
+        "pragmatismDelta": 1.0,
+        "effects": { "poder": 1, "representacao": 3 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_climate_energy",
+    "category": "Climate, Energy & Innovation",
+    "prompt": "To cut greenhouse emissions sharply by 2040 without power blackouts or crushing household bills:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Halt new fossil extraction now and impose steep carbon taxes",
+        "benefit": "Delivers immediate emissions cuts and guards intact forests, rivers, and wildlife.",
+        "cost": "Raises electricity, heating, freight, and food prices during the near-term transition.",
+        "pragmatismDelta": 0.45,
+        "effects": { "ecologia": 10, "controle": 4 }
+      },
+      {
+        "id": "B",
+        "title": "Prioritize abundant, cheap conventional energy and defer strict climate caps",
+        "benefit": "Keeps household utility bills low and supports immediate industrial employment.",
+        "cost": "Deepens severe warming risks, droughts, and long-run ecological damage.",
+        "pragmatismDelta": 0.45,
+        "effects": { "ecologia": -10, "economia": -3 }
+      },
+      {
+        "id": "C",
+        "title": "Combine modern nuclear power, carbon capture R&D, and phased decarbonization",
+        "benefit": "Cuts carbon steadily while keeping reliable 24/7 power and protecting key ecosystems.",
+        "cost": "Requires heavy upfront nuclear capital, long-term radioactive waste management, and cuts near-term emissions more slowly than immediate phase-outs.",
+        "pragmatismDelta": 1.0,
+        "effects": { "ecologia": 4, "tecnociencia": 5 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_trade_sovereignty",
+    "category": "Trade & Sovereignty",
+    "prompt": "With global supply chains concentrated for semiconductors, medicines, and strategic hardware:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Eliminate tariffs and open domestic markets to global competition",
+        "benefit": "Lowers consumer prices across households and spreads cutting-edge global goods fast.",
+        "cost": "Exposes local factories to closure and leaves supply lines reliant on foreign powers in crises.",
+        "pragmatismDelta": 0.45,
+        "effects": { "comercio": -10, "soberania": -7 }
+      },
+      {
+        "id": "B",
+        "title": "Impose high protective tariffs and broad domestic-content mandates",
+        "benefit": "Shields local factory jobs and ensures broad domestic manufacturing capacity.",
+        "cost": "Raises retail prices for families and invites retaliatory barriers against exports.",
+        "pragmatismDelta": 0.45,
+        "effects": { "comercio": 10, "soberania": 8 }
+      },
+      {
+        "id": "C",
+        "title": "Open consumer trade while securing strategic resilience strictly in defense and medicine",
+        "benefit": "Keeps everyday goods affordable while guarding essential sovereign crisis stockpiles.",
+        "cost": "Creates ongoing fiscal costs to maintain strategic reserves while leaving non-strategic domestic manufacturing exposed to global competition.",
+        "pragmatismDelta": 1.0,
+        "effects": { "comercio": -2, "soberania": 3 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_ai_work",
+    "category": "Technoscience & Labor",
+    "prompt": "As frontier AI rapidly automates white-collar administration, healthcare triage, and service roles:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Clear regulatory hurdles for fast deployment to lead global productivity",
+        "benefit": "Speeds medical cures, software breakthroughs, and high-tech investment.",
+        "cost": "Displaces jobs faster than retraining while giving weaker upfront oversight on algorithmic errors.",
+        "pragmatismDelta": 0.45,
+        "effects": { "tecnociencia": 10, "controle": -5 }
+      },
+      {
+        "id": "B",
+        "title": "Enact precautionary deployment pauses and heavy automation taxes",
+        "benefit": "Buffers traditional employment near-term and limits opaque automated disruption.",
+        "cost": "Slows clinical and scientific innovation while rivals pull ahead abroad.",
+        "pragmatismDelta": 0.45,
+        "effects": { "tecnociencia": -10, "controle": 6 }
+      },
+      {
+        "id": "C",
+        "title": "Require targeted audits on high-risk uses paired with rapid worker retraining",
+        "benefit": "Captures medical and economic gains from AI while enforcing human checks where stakes are high.",
+        "cost": "Demands sustained public investment in retraining and agile regulatory updating.",
+        "pragmatismDelta": 1.0,
+        "effects": { "tecnociencia": 3, "controle": 1 }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_federalism_standards",
+    "category": "Territorial Structure",
+    "prompt": "Different regions hold conflicting fiscal and social preferences on schooling, taxes, and policing:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Grant maximum fiscal and legislative autonomy to each region and city",
+        "benefit": "Keeps laws close to local voters and lets regions test diverse policy solutions.",
+        "cost": "Widens gaps in school funding, healthcare quality, and legal standards across regions.",
+        "pragmatismDelta": 0.45,
+        "effects": { "estrutura": 10 }
+      },
+      {
+        "id": "B",
+        "title": "Unify national standards and pool revenues under central government control",
+        "benefit": "Guarantees equal public services, funding, and rights across every region.",
+        "cost": "Overrides local preferences with uniform central mandates far from distant towns.",
+        "pragmatismDelta": 0.45,
+        "effects": { "estrutura": -10 }
+      },
+      {
+        "id": "C",
+        "title": "Set minimum national floors alongside broad regional tax and policy flexibility",
+        "benefit": "Secures equal basic protections without stifling regional experimentation and self-rule.",
+        "cost": "Creates constant intergovernmental bargaining over overlapping funding duties.",
+        "pragmatismDelta": 1.0,
+        "effects": { "estrutura": 2 }
+      }
+    ]
+  }
+]

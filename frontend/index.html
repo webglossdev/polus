@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050608" />
+
+    <!-- Primary SEO -->
+    <title>Polus · 12 Axes — Teste de Ideologia Política Gratuito em 13 Eixos (Open Source)</title>
+    <meta
+      name="description"
+      content="Faça o teste de ideologia política Polus (sucessor do 12 Axes) gratuito e sem paywall: 39, 52 ou 260 perguntas adaptativas com TRI, 13 eixos ortogonais, dilemas de troca e auditoria em 276 ideologias, 784 personalidades, 320 países e 207 partidos (FGV e V-Dem)."
+    />
+    <meta name="author" content="Polus — webglossdev" />
+    <meta name="copyright" content="© 2026 webglossdev · Polus · GNU AGPLv3" />
+    <meta name="application-name" content="Polus · 12 Axes" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="language" content="Portuguese" />
+    <link rel="canonical" href="https://polus.webglossdev.tech/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://polus.webglossdev.tech/" />
+    <link rel="alternate" hreflang="en" href="https://polus.webglossdev.tech/en" />
+    <link rel="alternate" hreflang="es" href="https://polus.webglossdev.tech/es" />
+    <link rel="alternate" hreflang="de" href="https://polus.webglossdev.tech/de" />
+    <link rel="alternate" hreflang="it" href="https://polus.webglossdev.tech/it" />
+    <link rel="alternate" hreflang="ru" href="https://polus.webglossdev.tech/ru" />
+    <link rel="alternate" hreflang="fr" href="https://polus.webglossdev.tech/fr" />
+    <link rel="alternate" hreflang="x-default" href="https://polus.webglossdev.tech/en" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Polus · 12 Axes" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://polus.webglossdev.tech/" />
+    <meta property="og:title" content="Polus · 12 Axes — Teste de Ideologia Política Gratuito em 13 Eixos" />
+    <meta
+      property="og:description"
+      content="Mapeie seu posicionamento político em 13 eixos ortogonais com TRI Bayesiana (39, 52 ou 260 perguntas), bússola política e dossiê completo FGV, V-Dem e WVS."
+    />
+    <meta property="og:image" content="https://polus.webglossdev.tech/og-cover-pt.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Polus · 12 Axes — Teste de ideologia política em 13 eixos" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Polus · 12 Axes — Teste de Ideologia Política Gratuito em 13 Eixos" />
+    <meta
+      name="twitter:description"
+      content="Quiz político gratuito em 13 eixos adaptativos (39, 52 ou 260 perguntas), com comparação de ideologias, países, partidos, personalidades e dossiê completo."
+    />
+    <meta name="twitter:image" content="https://polus.webglossdev.tech/og-cover-pt.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    />
+
+    <style>
+      :root{color-scheme:dark;--green-50:rgba(140,180,224,.12);--green-400:#B2CBE9;--green-500:#8CB4E0;--green-700:#4A78B0;--red-50:rgba(200,122,114,.12);--red-500:#C87A72;--red-700:#934B44;--ink-950:#F5F6F8;--ink-900:#E6E8EE;--ink-700:#9EA6B6;--ink-400:#6F7686;--ink-100:rgba(255,255,255,.09);--canvas:#06080B;--paper:#06080B;--text-muted:var(--ink-700);--text-strong:var(--ink-950);--line:rgba(255,255,255,.09);--line-strong:rgba(255,255,255,.16);--accent:var(--green-500);--accent-deep:var(--green-700);--accent-soft:var(--green-50);--critical-deep:var(--red-700);--critical-soft:var(--red-50);--grad-brand:linear-gradient(120deg,var(--green-700) 0%,var(--green-500) 50%,var(--green-400) 100%);--grad-mesh:radial-gradient(48% 42% at 72% 40%,rgba(140,180,224,.06),transparent 72%);--font-editorial:"Newsreader",Georgia,"Times New Roman",serif;--font-display:"Sora","Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--font-body:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--font-mono:"JetBrains Mono",ui-monospace,"SF Mono",Consolas,monospace;--radius-md:8px;--radius-lg:12px;--radius-xl:16px;--radius-pill:8px;--shadow-xs:0 1px 2px rgba(0,0,0,.45);--shadow-sm:0 4px 14px rgba(0,0,0,.5);--shadow-md:0 18px 42px -18px rgba(0,0,0,.78)}
+      *{box-sizing:border-box}html,body,#root{min-height:100dvh}body{margin:0;background:var(--canvas);color:var(--ink-900);font-family:var(--font-body);line-height:1.55;overflow-x:clip}#root{position:relative;z-index:1}
+    </style>
+
+    <!-- Structured data: Application + Organization/Dataset (@graph), FAQPage, WebSite+SearchAction -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://polus.webglossdev.tech/#organization",
+            "name": "Polus — Open 12 Axes",
+            "url": "https://polus.webglossdev.tech/",
+            "logo": "https://polus.webglossdev.tech/logo.png",
+            "sameAs": [
+              "https://github.com/webglossdev/open-12axes",
+              "https://github.com/webglossdev"
+            ]
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://polus.webglossdev.tech/#webapp",
+            "name": "Polus — 12 Axes",
+            "alternateName": ["Polus", "Polus Engine v2.0", "Polus 13 Axes", "Polus 12 Axes", "12 Axes", "12axes", "13 Eixos", "12 Eixos", "Teste de Ideologia Política 12 Axes", "Open 12 Axes"],
+            "url": "https://polus.webglossdev.tech/",
+            "description": "Aplicação web de código aberto para avaliação política em 13 eixos ortogonais com TRI Bayesiana e Testagem Adaptativa, com comparação empírica contra 276 ideologias, 784 personalidades, 320 países/regimes e 207 partidos auditados por prática real.",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Web",
+            "inLanguage": "pt-BR",
+            "isAccessibleForFree": true,
+            "publisher": { "@id": "https://polus.webglossdev.tech/#organization" },
+            "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+            "image": "https://polus.webglossdev.tech/og-cover-pt.png",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+            "featureList": [
+              "Modos adaptativos de 39 + 4, 52 + 5 ou 260 + 6 perguntas sem paywall",
+              "Mapeamento vetorial com TRI Bayesiana em 13 dimensões políticas ortogonais",
+              "Comparação com 276 ideologias, 784 figuras históricas/atuais, 320 países e 207 partidos",
+              "Espelho de autopercepção simbólica versus preferências operacionais (Ellis & Stimson)",
+              "Revisão integral de respostas e exportação de dossiê completo com fontes"
+            ]
+          },
+          {
+            "@type": "Dataset",
+            "@id": "https://polus.webglossdev.tech/#dataset",
+            "name": "Polus 13-Axis Scientific Calibration Corpus",
+            "description": "Vetores políticos auditados de ideologias, partidos, países e personalidades calibrados com base em FGV CPDOC/IBRE, V-Dem, World Values Survey 7, MARPOR, SIPRI e World Justice Project.",
+            "url": "https://polus.webglossdev.tech/ideologies",
+            "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+            "creator": { "@id": "https://polus.webglossdev.tech/#organization" }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que é o teste de ideologia política Polus (evolução do 12 Axes)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Polus avalia suas opiniões em 13 eixos políticos ortogonais — do federalismo e democracia à geopolítica, defesa, mercado, comércio, secularismo, ecologia e tecnociência — em versões adaptativas de 39+4, 52+5 ou 260+6 perguntas, totalmente gratuitas e sem paywall."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a diferença para o Political Compass ou o 8values?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enquanto o Political Compass usa apenas 2 eixos e o 8values usa 4 dimensões, o Polus separa 13 eixos ortogonais com TRI Bayesiana, Dilemas Conjoint e audita partidos, governantes e países por atos reais de governo com fontes como FGV CPDOC, FGV IBRE, V-Dem, WVS Wave 7 e MARPOR."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A comparação inicial de autopercepção altera minha pontuação?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Tanto o palpite inicial antes do quiz quanto as perguntas amplas de arquétipo recebem peso zero no cálculo dos 13 eixos, servindo exclusivamente para comparar identidade simbólica com respostas concretas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como os resultados de compatibilidade são calculados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cada item do quiz atualiza uma distribuição posterior bayesiana (Samejima GRM/GGUM), complementada por dilemas de escolha forçada, prioridades e vetos inegociáveis. A compatibilidade usa distância espacial regularizada (Ledoit-Wolf) com intervalos de confiança 95% via Monte Carlo Quase-Aleatório."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso revisar todas as minhas respostas e baixar o dossiê completo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Ao concluir o quiz, a tela de resultados exibe integralmente todas as 39, 52 ou 260 perguntas com filtros por eixo e postura, além de permitir baixar o dossiê completo em HTML imprimível/PDF e JSON com justificativas e fontes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona a privacidade e o consentimento pela LGPD?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O cálculo ocorre localmente no navegador, sem conta ou nome. Opinião política é dado sensível sob a LGPD; nenhuma telemetria é enviada antes do seu consentimento explícito no aviso inicial."
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Polus — 12 Axes",
+        "alternateName": ["Polus", "Polus 12 Axes", "Open 12 Axes", "12 Axes", "12 Eixos", "12axes"],
+        "url": "https://polus.webglossdev.tech/",
+        "inLanguage": ["pt-BR", "en", "es", "de", "it", "ru", "fr"],
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://polus.webglossdev.tech/personalities?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

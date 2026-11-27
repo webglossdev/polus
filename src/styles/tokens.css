@@ -1,0 +1,161 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Open 12 Axes — Seed-Derived OKLCH Design Token System
+ * Seed: SycTHPZOy3CXeXszZ1ljy6PeF010BBgjGZ8Bxo1fjv0W4V4Rti4KOiytRBz2PbVqc5MNPScn9VV0fCp8Lfj2ff4CkDrKowS9
+ * Subpatterns:
+ *   - Length 96 (8 × 12 orthogonal symmetry)
+ *   - Exact 38 Uppercase / 38 Lowercase equilibrium (bipolar balance)
+ *   - ASCII Sum 8172 mod 360 = 252deg (Twilight Cobalt-Indigo)
+ *   - Digit Sum 71 -> (252 + 142) mod 360 = 34deg (Burnished Terracotta-Coral)
+ *   - Tertiary Empirical Anchor = 168deg (Mineral Jade)
+ *   - Twin Bezels (BB, VV, ff, ff) -> Concentric Doppelrand Architecture (outer = inner + 6px)
+ */
+
+@font-face {
+  font-family: 'Sora Local';
+  src: url('/fonts/sora-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins Local';
+  src: url('/fonts/poppins-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins Local';
+  src: url('/fonts/poppins-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins Local';
+  src: url('/fonts/poppins-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Typography Stack (2+1: Editorial Serif + Display Grotesk + Tabular Mono) */
+  --font-display: 'Plus Jakarta Sans', 'Sora Local', system-ui, sans-serif;
+  --font-serif: 'Fraunces', 'Instrument Serif', Georgia, serif;
+  --font-body: 'Poppins Local', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', monospace;
+
+  /* Base Palette — Alabaster Mineral Mist (Hue 252deg, Light Mode) */
+  --bg-canvas: oklch(97.2% 0.008 252);
+  --bg-bezel: oklch(93.8% 0.012 252);
+  --bg-surface: oklch(99.3% 0.004 252);
+  --bg-elevated: oklch(100% 0 0);
+  --bg-muted: oklch(95.2% 0.01 252);
+  --bg-glass: oklch(98.5% 0.006 252 / 0.78);
+
+  /* Ink Scale — Tinted Twilight Slate */
+  --ink-primary: oklch(19.5% 0.028 252);
+  --ink-secondary: oklch(40% 0.022 252);
+  --ink-muted: oklch(53% 0.018 252);
+
+  /* Structural Borders & Inner Specular Highlights */
+  --line-subtle: oklch(86% 0.014 252 / 0.7);
+  --line-strong: oklch(75% 0.022 252 / 0.85);
+  --bezel-highlight: inset 0 1px 0 oklch(100% 0 0 / 0.9);
+  --image-ring: oklch(0% 0 0 / 0.1);
+
+  /* Harmonic Brand Accents (Seed 252deg / 34deg / 168deg) */
+  --accent-indigo: oklch(45% 0.155 252);
+  --accent-indigo-hover: oklch(39% 0.165 252);
+  --accent-indigo-soft: oklch(93% 0.038 252);
+
+  --accent-coral: oklch(56% 0.152 34);
+  --accent-coral-hover: oklch(50% 0.16 34);
+  --accent-coral-soft: oklch(94% 0.042 34);
+
+  --accent-jade: oklch(46% 0.115 168);
+  --accent-jade-soft: oklch(93% 0.038 168);
+
+  --accent-plum: oklch(48% 0.145 305);
+  --accent-plum-soft: oklch(93% 0.04 305);
+
+  /* Ambient Hue-Tinted Elevation Shadows */
+  --shadow-ambient:
+    0 0 0 1px oklch(22% 0.03 252 / 0.06),
+    0 4px 12px -2px oklch(25% 0.04 252 / 0.06),
+    0 16px 36px -12px oklch(25% 0.05 252 / 0.09);
+  --shadow-float:
+    0 0 0 1px oklch(22% 0.03 252 / 0.08),
+    0 12px 32px -8px oklch(22% 0.06 252 / 0.16);
+  --shadow-coral: 0 14px 32px -12px oklch(56% 0.152 34 / 0.4);
+  --shadow-indigo: 0 14px 32px -12px oklch(45% 0.155 252 / 0.36);
+
+  /* Concentric Radii (Doppelrand: outer = inner + bezel-pad) */
+  --pad-bezel: 6px;
+  --r-core: 18px;
+  --r-bezel: calc(var(--r-core) + var(--pad-bezel));
+  --r-sm: 10px;
+  --r-pill: 999px;
+
+  /* Easing & Timing (Jakub / Emil Spring Physics) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-settle: cubic-bezier(0.16, 0.84, 0.28, 1);
+  --ease-press: cubic-bezier(0.2, 0, 0, 1);
+  --dur-press: 130ms;
+  --dur-ui: 210ms;
+  --dur-card: 420ms;
+  --dur-measure: 760ms;
+
+  /* Z-index Discipline */
+  --z-grain: 5;
+  --z-nav: 40;
+  --z-popover: 60;
+  --z-modal: 80;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas: oklch(14% 0.02 252);
+  --bg-bezel: oklch(18% 0.024 252);
+  --bg-surface: oklch(21% 0.025 252);
+  --bg-elevated: oklch(24.5% 0.027 252);
+  --bg-muted: oklch(17.5% 0.022 252);
+  --bg-glass: oklch(17% 0.024 252 / 0.78);
+
+  --ink-primary: oklch(95.5% 0.008 252);
+  --ink-secondary: oklch(78% 0.015 252);
+  --ink-muted: oklch(62% 0.018 252);
+
+  --line-subtle: oklch(100% 0 0 / 0.09);
+  --line-strong: oklch(100% 0 0 / 0.18);
+  --bezel-highlight: inset 0 1px 0 oklch(100% 0 0 / 0.08);
+  --image-ring: oklch(100% 0 0 / 0.1);
+
+  --accent-indigo: oklch(68% 0.145 252);
+  --accent-indigo-hover: oklch(74% 0.14 252);
+  --accent-indigo-soft: oklch(29% 0.065 252);
+
+  --accent-coral: oklch(71% 0.145 34);
+  --accent-coral-hover: oklch(76% 0.14 34);
+  --accent-coral-soft: oklch(30% 0.06 34);
+
+  --accent-jade: oklch(70% 0.125 168);
+  --accent-jade-soft: oklch(28% 0.055 168);
+
+  --accent-plum: oklch(72% 0.145 305);
+  --accent-plum-soft: oklch(30% 0.065 305);
+
+  --shadow-ambient:
+    0 0 0 1px oklch(100% 0 0 / 0.07),
+    0 10px 30px -10px oklch(0% 0 0 / 0.55);
+  --shadow-float:
+    0 0 0 1px oklch(100% 0 0 / 0.11),
+    0 18px 42px -12px oklch(0% 0 0 / 0.65);
+}

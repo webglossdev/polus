@@ -1,0 +1,425 @@
+{
+  "axisId": "representacao",
+  "items": {
+    "representacao_01": {
+      "q": "Quem faz as leis e cobra impostos deve ser escolhido em eleições livres, com vários grupos na disputa.",
+      "plain": "Todo chefe com poder de fazer leis ou cobrar impostos precisa vencer uma disputa justa, com rivais livres.",
+      "analogy": "É como os moradores votarem livremente no síndico entre vários candidatos, em vez de aceitar um chefe imposto.",
+      "agree": "Você acha que eleições livres obrigam governantes a ouvir o povo e permitem trocar quem erra em paz.",
+      "disagree": "Você acha que eleições fazem políticos prometerem coisas fáceis só para ganhar votos, adiando medidas duras.",
+      "agreeEx": "Em democracias como Uruguai e Canadá, oposição livre disputa eleições limpas e troca o governo.",
+      "disagreeEx": "Em países de partido único como a China, líderes são escolhidos sem disputa eleitoral aberta.",
+      "note": "Não é só ter urna. É ter disputa real onde a oposição pode vencer.",
+      "ctx": {
+        "brasil": "No Brasil, o povo escolhe chefes de cidades, estados e país pelo voto. As eleições são regulares.",
+        "estados-unidos": "Nos Estados Unidos, quase todos os cargos são eleitos, mas o presidente vence pelo voto de cada estado.",
+        "portugal": "Em Portugal, o povo vota direto no parlamento, no presidente e nos chefes das cidades.",
+        "reino-unido": "No Reino Unido, o povo elege o parlamento, que escolhe o primeiro-ministro, mas o rei não é eleito.",
+        "europa": "Na União Europeia, cada país elege seu governo, e todos votam também no parlamento europeu.",
+        "america-latina": "Na América Latina, trocas de governo pelo voto firmaram-se desde os anos 1980, com exceções em alguns países.",
+        "global": "O ponto chave é se o poder deve vir sempre do voto livre ou de escolhas fechadas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_02": {
+      "q": "Em crises graves, o chefe do governo deve poder baixar decretos direto, sem esperar o parlamento.",
+      "plain": "Numa emergência séria, um líder nacional mandaria sozinho por um tempo, sem precisar de voto dos deputados.",
+      "analogy": "É como o capitão do navio assumir o comando total na tempestade e pausar reuniões da equipe.",
+      "agree": "Você acha que decisões rápidas de um só comando salvam vidas e evitam atrasos do parlamento em crises.",
+      "disagree": "Você acha que governantes usam crises como desculpa para calar o parlamento e virar chefes permanentes.",
+      "agreeEx": "Países que dão ao presidente poder amplo de baixar regras imediatas em emergências.",
+      "disagreeEx": "Países onde até em crises graves o governo precisa do aval constante do parlamento.",
+      "note": "O maior risco em crises é quando poderes extras viram rotina depois que o perigo passa.",
+      "ctx": {
+        "brasil": "No Brasil, o presidente pode editar medidas urgentes, mas o congresso e a justiça podem derrubá-las.",
+        "estados-unidos": "Nos Estados Unidos, o presidente usa decretos em crises, mas o congresso e a corte podem barrar excessos.",
+        "portugal": "Em Portugal, o estado de emergência dá mais força ao governo, mas exige aval do parlamento e prazo curto.",
+        "reino-unido": "No Reino Unido, leis de emergência permitem ação rápida do governo, sob revisão do parlamento e juízes.",
+        "europa": "Na Hungria, decretos de crise deram poder amplo e duradouro ao governo, gerando críticas na Europa.",
+        "america-latina": "Na América Latina, presidentes costumam pedir poderes de emergência que às vezes seguem além da crise.",
+        "global": "Crises testam o limite entre agir muito rápido e manter freios para o chefe não abusar."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_03": {
+      "q": "Leis muito importantes para o país devem passar pelo voto direto do povo antes de valer.",
+      "plain": "Grandes mudanças nas regras do país seriam decididas nas urnas pelos cidadãos, não só pelos deputados.",
+      "analogy": "É como todo o prédio votar uma grande reforma da fachada, em vez de deixar tudo com o síndico.",
+      "agree": "Você acha que dar voz direta ao povo em decisões históricas aproxima os cidadãos das leis.",
+      "disagree": "Você acha que temas complexos pedem estudo longo e que votações diretas viram brigas emocionais.",
+      "agreeEx": "Na Suíça, os cidadãos votam várias vezes ao ano diretamente sobre leis e impostos.",
+      "disagreeEx": "Em países como a Alemanha, quase todas as leis nacionais são votadas apenas pelo parlamento.",
+      "note": "Não é votar toda lei pequena, mas consultar o povo sobre grandes viradas no país.",
+      "ctx": {
+        "brasil": "No Brasil, a lei permite plebiscitos e referendos nacionais, mas os políticos convocam essas consultas raramente.",
+        "estados-unidos": "Nos Estados Unidos, dezenas de estados deixam cidadãos juntar assinaturas para levar leis direto à urna.",
+        "portugal": "Em Portugal, votos populares nacionais decidiram temas grandes como a divisão regional e regras de saúde.",
+        "reino-unido": "No Reino Unido, o voto direto do povo em 2016 decidiu a saída do país da União Europeia.",
+        "europa": "Na Suíça, consultas populares são rotina o ano inteiro em temas locais e nacionais.",
+        "america-latina": "No Uruguai, cidadãos usam votações diretas com frequência para aprovar ou derrubar leis do parlamento.",
+        "global": "Democracias escolhem entre deixar todas as leis com eleitos ou chamar o povo às urnas em temas maiores."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_04": {
+      "q": "Um grupo de técnicos sem voto governaria o país melhor do que políticos eleitos pelo povo.",
+      "plain": "Pessoas escolhidas por diploma e estudo técnico tomariam as decisões do país, no lugar de políticos eleitos.",
+      "analogy": "É como deixar um engenheiro escolher o projeto da ponte, em vez de botar os moradores para votar no desenho.",
+      "agree": "Você acha que técnicos planejam o futuro com base em dados, sem medo de perder a próxima eleição.",
+      "disagree": "Você acha que governar envolve valores. Técnicos sem voto ficam livres de cobrança nas urnas quando erram.",
+      "agreeEx": "Conselhos técnicos e bancos centrais blindados que decidem políticas sem depender de eleição.",
+      "disagreeEx": "Regras democráticas em que técnicos dão pareceres, mas só quem recebeu voto toma a decisão.",
+      "note": "Mede se você prefere governo de técnicos no comando ou controle pelo voto popular.",
+      "ctx": {
+        "brasil": "No Brasil, cargos técnicos dão pareceres, mas leis e chefias públicas dependem de políticos eleitos.",
+        "estados-unidos": "Nos Estados Unidos, agências técnicas têm forte peso, mas presidentes e deputados respondem às urnas.",
+        "portugal": "Em Portugal, o governo responde ao parlamento eleito, embora técnicos independentes cuidem de contas e juros.",
+        "reino-unido": "No Reino Unido, funcionários técnicos são fixos nos ministérios, mas os ministros eleitos dão a linha.",
+        "europa": "Na União Europeia, muitos criticam que órgãos técnicos em Bruxelas decidem demais longe do voto direto.",
+        "america-latina": "Em vários países da região, economistas técnicos já comandaram planos fortes sob pressão ou crise.",
+        "global": "A dúvida é quanto poder entregar a técnicos sem voto e quanto deixar com representantes eleitos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_05": {
+      "q": "Partidos de oposição e jornais críticos devem ser protegidos por lei, mesmo quando atrapalham o governo.",
+      "plain": "Quem critica e fiscaliza quem está no poder precisa ter liberdade garantida na lei, sem sofrer perseguição.",
+      "analogy": "É como garantir time adversário e juiz independente em todo jogo para o campeonato seguir limpo.",
+      "agree": "Você acha que oposição e jornais livres cobram o poder. Eles garantem eleições reais e limpas.",
+      "disagree": "Você acha que ataques seguidos de rivais e da mídia travam reformas urgentes quando o país precisa agir.",
+      "agreeEx": "Democracias onde jornais investigam chefes e partidos rivais usam verba e tempo de TV livres.",
+      "disagreeEx": "Países onde jornais críticos são fechados e partidos rivais ficam fora das eleições por ordem do governo.",
+      "note": "Isso não libera crimes nem mentiras pagas. O ponto é barrar censura política contra quem critica.",
+      "ctx": {
+        "brasil": "No Brasil, a lei garante imprensa livre e partidos de oposição com espaço próprio no congresso.",
+        "estados-unidos": "Nos Estados Unidos, a primeira emenda dá proteção muito forte para jornais e rivais atacarem o governo.",
+        "portugal": "Em Portugal, a lei maior proíbe censura. Jornais livres e partidos rivais têm proteção garantida.",
+        "reino-unido": "No Reino Unido, a oposição oficial tem até cargo e salário pagos pelo parlamento para cobrar o governo.",
+        "europa": "Na Hungria e na Polônia, brigas sobre controle de TVs e jornais mostraram como o tema divide a Europa.",
+        "america-latina": "Em países como Venezuela e Nicarágua, jornais e rivais foram fechados. Outros mantêm disputa aberta.",
+        "global": "Ter imprensa e oposição livres separa democracias reais de governos que só fingem ter eleição."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_06": {
+      "q": "Só deveria poder votar quem provar ter estudo mínimo ou conhecimento básico de política.",
+      "plain": "Em vez de todo adulto votar, haveria uma prova ou regra de escolaridade para liberar o título de eleitor.",
+      "analogy": "É como exigir uma carteira de motorista para votar nas leis, em vez de deixar todo adulto participar.",
+      "agree": "Você acha que eleitores que conhecem como o país funciona escolhem propostas melhores e cobram mais.",
+      "disagree": "Você acha que provas de voto excluem os mais pobres e transformam um direito de todos em privilégio.",
+      "agreeEx": "Regras antigas que exigiam saber ler ou ter diploma para votar em vários países no passado.",
+      "disagreeEx": "Voto livre e garantido para todos os adultos nas democracias atuais, sem prova de estudo.",
+      "note": "O grande risco de qualquer prova é: quem escolhe as perguntas pode barrar quem pensa diferente.",
+      "ctx": {
+        "brasil": "No Brasil, todo cidadão maior de 16 anos pode votar, incluindo quem não sabe ler nem escrever.",
+        "estados-unidos": "Nos Estados Unidos, testes de leitura foram usados no passado para barrar eleitores negros e depois proibidos.",
+        "portugal": "Em Portugal, todos os cidadãos maiores de 18 anos podem votar, sem qualquer filtro de escola ou renda.",
+        "reino-unido": "No Reino Unido, todo adulto vota igual desde o século vinte, após o fim das regras por renda e estudo.",
+        "europa": "Na Europa atual, nenhum país exige prova de política para votar, embora alguns baixem a idade para 16 anos.",
+        "america-latina": "Na América Latina, a troca para o voto de analfabetos nos anos 1970 e 1980 ampliou muito o eleitorado.",
+        "global": "Quase todo o mundo abandonou filtros de estudo para votar, adotando o voto igual para todo adulto."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_07": {
+      "q": "Eleitores devem poder convocar uma votação para tirar do cargo, antes do fim, quem traiu promessas.",
+      "plain": "O povo poderia juntar assinaturas e demitir um político eleito pelo voto no meio do mandato.",
+      "analogy": "É como os moradores poderem trocar o síndico antes do fim do ano se ele abandonar o prédio.",
+      "agree": "Você acha que isso obriga o político a cumprir o que prometeu e prestar contas o tempo inteiro.",
+      "disagree": "Você acha que o risco de cair cria caos. O chefe evita medidas duras e certas.",
+      "agreeEx": "Na Suíça e em estados dos Estados Unidos, eleitores fazem votações para tirar governantes antes do prazo.",
+      "disagreeEx": "Na maioria dos países, quem foi eleito só sai ao fim do mandato, salvo crime grave julgado.",
+      "note": "Na prática, essa regra exige muitas assinaturas para ninguém usar a votação por birra.",
+      "ctx": {
+        "brasil": "No Brasil, eleitores não podem convocar voto para tirar um político no meio do mandato, só o congresso pode.",
+        "estados-unidos": "Nos Estados Unidos, 19 estados deixam eleitores votarem para demitir governadores no meio do mandato.",
+        "portugal": "Em Portugal, o povo não demite eleitos no meio do mandato, mas o presidente pode dissolver o parlamento.",
+        "reino-unido": "No Reino Unido, eleitores podem pedir nova eleição contra um deputado só se ele for punido por falta grave.",
+        "europa": "Na Suíça, vários cantões permitem ao povo votar para dissolver o governo local antes do fim do prazo.",
+        "america-latina": "No Peru, Equador e Venezuela, a lei permite ao povo votar para tirar prefeitos ou presidentes no meio.",
+        "global": "Tirar políticos no meio do caminho dá poder ao eleitor, mas pode deixar governos sempre em campanha."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_08": {
+      "q": "O chefe simbólico do país deve herdar o cargo ou ficar nele a vida toda, acima dos partidos.",
+      "plain": "O chefe simbólico do país seria um rei ou líder vitalício, fora das eleições e da disputa entre partidos.",
+      "analogy": "É como manter o fundador da escola como figura de honra fixa enquanto os diretores mudam por eleição.",
+      "agree": "Você acha que um chefe fora da disputa eleitoral simboliza a história do país e acalma crises.",
+      "disagree": "Você acha que cargos públicos ganhos por nascimento ou sem prazo ferem a igualdade entre cidadãos.",
+      "agreeEx": "Reino Unido, Japão, Espanha e Noruega têm reis ou imperadores como chefes simbólicos.",
+      "disagreeEx": "Repúblicas como Brasil, França e Estados Unidos só têm chefes temporários ligados ao voto.",
+      "note": "Mesmo com rei ou rainha, nas democracias quem governa de verdade é o primeiro-ministro eleito.",
+      "ctx": {
+        "brasil": "No Brasil, o povo escolheu a república em voto popular em 1993, descartando a volta da monarquia.",
+        "estados-unidos": "Nos Estados Unidos, a república nasceu rejeitando reis e dando mandato de quatro anos ao presidente.",
+        "portugal": "Em Portugal, o rei saiu em 1910 e hoje um presidente eleito exerce o papel de árbitro acima dos partidos.",
+        "reino-unido": "No Reino Unido, o rei ou rainha herda o trono e representa o país, mas não manda nas leis nem no orçamento.",
+        "europa": "Na Europa, países ricos como Suécia, Dinamarca, Holanda e Espanha mantêm reis simbólicos com democracia.",
+        "america-latina": "Na América Latina, todos os países são repúblicas onde nenhum cargo de chefia é herdado por família.",
+        "global": "Reis simbólicos dão tradição a uns países. Já repúblicas acham injusto herdar um cargo de pai para filho."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_09": {
+      "q": "Deve haver limite máximo de mandatos para impedir que um líder fique no cargo para sempre.",
+      "plain": "Presidentes e chefes devem ser proibidos de se reeleger sem parar, garantindo troca de pessoas no poder.",
+      "analogy": "É como limitar quantas vezes seguidas alguém pode presidir o grêmio da escola para renovar ideias.",
+      "agree": "Você acha que trocar quem manda evita vícios e impede o líder de usar o governo para vencer sempre.",
+      "disagree": "Você acha que, se o povo aprova o trabalho do líder, proibir nova eleição tira a escolha do eleitor.",
+      "agreeEx": "Nos Estados Unidos e no México, a lei limita quantas vezes a pessoa pode ser presidente.",
+      "disagreeEx": "Em países sem limite, como na Rússia ou em parlamentos europeus, um líder pode ficar décadas.",
+      "note": "Em países com primeiro-ministro, ele cai se perder apoio no parlamento, mesmo sem limite fixo de anos.",
+      "ctx": {
+        "brasil": "No Brasil, presidentes, governadores e prefeitos só podem se reeleger uma vez seguida.",
+        "estados-unidos": "Nos Estados Unidos, a lei proíbe qualquer pessoa de exercer mais de dois mandatos como presidente.",
+        "portugal": "Em Portugal, o presidente pode cumprir no máximo dois mandatos seguidos, mas deputados não têm limite.",
+        "reino-unido": "No Reino Unido, o primeiro-ministro não tem limite de anos, mas cai na hora se perder votos no parlamento.",
+        "europa": "Na Alemanha, chefes como Angela Merkel ficaram 16 anos no cargo. Ela venceu vários votos livres seguidos.",
+        "america-latina": "Na América Latina, vários presidentes tentaram mudar a lei para liberar reeleições sem fim, gerando crises.",
+        "global": "Limitar reeleições evita chefes eternos no cargo. Mas também tira do povo a chance de manter um bom líder."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_10": {
+      "q": "Planos longos funcionam melhor com um líder forte do que em acordos lentos entre vários partidos.",
+      "plain": "Concentrar decisões num comando firme traria mais resultado do que negociar cada passo entre vários partidos.",
+      "analogy": "É como preferir um técnico escolhendo a tática sozinho, em vez de onze jogadores votarem cada jogada.",
+      "agree": "Você acha que assim o país faz projetos de vinte anos sem ceder a barganhas de pequenos grupos.",
+      "disagree": "Você acha que chefes sem freio cometem erros gigantes. Eles escapam da conta pelos danos que causam.",
+      "agreeEx": "Governos de comando único que erguem obras grandes e planos longos sem oposição no parlamento.",
+      "disagreeEx": "Democracias de acordo amplo, como Suíça e Alemanha, onde vários partidos governam juntos.",
+      "note": "Não é só sobre ser contra partidos, mas sobre preferir decisão rápida ou acordo lento.",
+      "ctx": {
+        "brasil": "No Brasil, o presidente precisa montar alianças com muitos partidos no congresso para aprovar leis grandes.",
+        "estados-unidos": "Nos Estados Unidos, presidentes e congresso divididos travam leis quando partidos opostos não fecham acordo.",
+        "portugal": "Em Portugal, vários governos fecharam acordos entre partidos. Isso garantiu votos para aprovar leis e contas.",
+        "reino-unido": "No Reino Unido, quem vence no parlamento governa com facilidade, sem depender de muitos partidos.",
+        "europa": "Na Alemanha e na Holanda, vários partidos negociam contratos longos de governo antes de assumir.",
+        "america-latina": "Na região, crises entre presidentes e congressos levam eleitores ora a pedir diálogo, ora um chefe mais duro.",
+        "global": "Governos negociados demoram mais para decidir, mas evitam decisões extremas de um único chefe."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_11": {
+      "q": "Tribunais livres devem poder anular atos de governantes e leis que firam a Constituição.",
+      "plain": "Juízes que não dependem do governo teriam força real para barrar presidentes e parlamentos que passem do limite.",
+      "analogy": "É como o juiz da partida poder anular um gol irregular mesmo com o estádio inteiro protestando.",
+      "agree": "Você acha que isso protege direitos de todos e as regras do jogo contra maiorias passageiras no poder.",
+      "disagree": "Você acha errado juízes que ninguém elegeu derrubarem leis aprovadas por quem o povo votou.",
+      "agreeEx": "Na Alemanha, nos Estados Unidos e no Brasil, cortes supremas anulam leis contrárias à Constituição.",
+      "disagreeEx": "Em países sem freio judicial ou com juízes submissos, o governo faz o que quer sem veto.",
+      "note": "Mesmo quem defende juízes livres cobra que eles sigam a lei e não façam política no lugar do congresso.",
+      "ctx": {
+        "brasil": "No Brasil, a corte suprema pode derrubar leis do congresso e decretos do presidente se ferirem a constituição.",
+        "estados-unidos": "Nos Estados Unidos, a suprema corte tem poder antigo e forte para anular leis federais e estaduais.",
+        "portugal": "Em Portugal, um tribunal próprio analisa leis novas e barra o que fere a constituição do país.",
+        "reino-unido": "No Reino Unido, juízes não anulam leis do parlamento, mas podem barrar abusos de ministros e chefes.",
+        "europa": "Na Polônia e na Hungria, governos mudaram regras dos tribunais para reduzir o poder dos juízes.",
+        "america-latina": "Na América Latina, choques entre presidentes e cortes supremas marcam debates sobre limites do poder.",
+        "global": "Juízes independentes protegem direitos de minorias, mas geram críticas quando parecem governar no lugar do voto."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_12": {
+      "q": "O país seria mais organizado com um único movimento nacional, sem brigas constantes entre partidos rivais.",
+      "plain": "Um só partido mandaria no país. Não haveria outros partidos disputando o voto.",
+      "analogy": "É como ter uma única empresa pública de ônibus para evitar brigas entre empresas concorrentes.",
+      "agree": "Você acha que acabar com disputas partidárias reduz brigas sociais e evita parar projetos a cada eleição.",
+      "disagree": "Você acha que partido único tira a liberdade de escolha, esconde corrupção e cala quem pensa diferente.",
+      "agreeEx": "Na China e no Vietnã, um único partido comanda o país sem rivais disputando o poder.",
+      "disagreeEx": "Nas democracias atuais, vários partidos livres disputam o governo e se alternam no poder.",
+      "note": "Ter vários partidos é a regra comum das democracias atuais, enquanto o partido único aposta na unidade sem disputa.",
+      "ctx": {
+        "brasil": "No Brasil, dezenas de partidos disputam eleições, o que dá escolha ampla mas gera queixas de brigas demais.",
+        "estados-unidos": "Nos Estados Unidos, dois grandes partidos dominam tudo, mas ambos competem livremente pelo poder.",
+        "portugal": "Em Portugal, após o fim da ditadura de partido único em 1974, vários partidos livres alternam no poder.",
+        "reino-unido": "No Reino Unido, partidos rivais debatem duro no parlamento e trocam de lugar quando perdem eleição.",
+        "europa": "Na Europa do Leste, a queda dos regimes de partido único em 1989 abriu espaço para disputas livres.",
+        "america-latina": "Em Cuba, um só partido governa. No resto da região, múltiplos partidos disputam eleições.",
+        "global": "Países de um só partido buscam ordem sem rivais. Democracias aceitam a disputa livre como parte do jogo."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_13": {
+      "q": "O povo da cidade deve votar direto onde gastar parte da verba em reuniões abertas.",
+      "plain": "Parte da verba da prefeitura seria decidida direto pelo voto da população em assembleias ou consultas locais.",
+      "analogy": "É como juntar todos os moradores do prédio para votar quais reformas entram primeiro no orçamento do ano.",
+      "agree": "Você acha que isso corta privilégios de políticos e leva o dinheiro para o que o bairro precisa.",
+      "disagree": "Você acha que reuniões abertas acabam dominadas por poucos ativistas, deixando fora quem trabalha muito.",
+      "agreeEx": "Cidades que fazem orçamento participativo deixam moradores votar direto obras de ruas, parques e escolas.",
+      "disagreeEx": "Cidades onde apenas o prefeito e os vereadores eleitos montam e aprovam todo o orçamento.",
+      "note": "Votar também pela internet ajuda quem trabalha o dia todo e não consegue ir a reuniões.",
+      "ctx": {
+        "brasil": "No Brasil, cidades como Porto Alegre criaram o orçamento participativo nos anos 1980, hoje usado em menos locais.",
+        "estados-unidos": "Nos Estados Unidos, grandes cidades como Nova York deixam moradores votarem parte das obras do bairro.",
+        "portugal": "Em Portugal, dezenas de cidades e até o país já testaram orçamentos onde cidadãos votam projetos.",
+        "reino-unido": "No Reino Unido, conselhos locais fazem consultas abertas, mas vereadores decidem quase toda a verba.",
+        "europa": "Cidades da Espanha, França e Polônia adotaram votações online de moradores para obras nos bairros.",
+        "america-latina": "Na América Latina, várias cidades da Argentina ao Peru copiam votações locais de orçamento.",
+        "global": "Consultar moradores aproxima o gasto público do bairro, mas exige cuidado para não ouvir só poucos grupos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_14": {
+      "q": "O governo deve poder banir partidos com ideias vistas como risco à união do país.",
+      "plain": "O governo teria poder para proibir partidos cujas ideias sejam consideradas uma ameaça ao país.",
+      "analogy": "É como um condomínio proibir grupos de moradores que querem rasgar as regras comuns do prédio.",
+      "agree": "Você acha que isso protege o país contra grupos radicais que poderiam destruir as leis por dentro.",
+      "disagree": "Você acha que quem está no poder acaba chamando qualquer opositor incômodo de ameaça para calá-lo.",
+      "agreeEx": "Governos autoritários que banem partidos rivais alegando risco à segurança ou à unidade nacional.",
+      "disagreeEx": "Democracias que só punem grupos que usam armas ou violência real, nunca apenas ideias.",
+      "note": "O ponto aqui é decidir onde acaba a fala livre e onde começa a proteção contra grupos.",
+      "ctx": {
+        "brasil": "No Brasil, a lei garante criação livre de partidos, desde que respeitem a democracia e não tenham milícia.",
+        "estados-unidos": "Nos Estados Unidos, a lei protege até partidos extremos, punindo só ações concretas de violência.",
+        "portugal": "Em Portugal, a lei só proíbe grupos armados ou fascistas. Outros partidos têm total liberdade.",
+        "reino-unido": "No Reino Unido, partidos legais defendem até separar a Escócia sem serem proibidos pelo governo.",
+        "europa": "Na Alemanha, um tribunal independente pode proibir um partido só se provar ataque violento à democracia.",
+        "america-latina": "Em países autoritários da região, governos cassam partidos rivais antes da eleição alegando risco ao país.",
+        "global": "Banir partidos pode conter grupos violentos, mas nas mãos do governo vira arma fácil contra rivais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_15": {
+      "q": "As vagas no parlamento devem seguir a fatia de votos que cada partido recebeu na eleição.",
+      "plain": "Se um partido teve dez por cento dos votos, ele teria dez por cento das cadeiras, dando voz também aos menores.",
+      "analogy": "É como dividir uma pizza pelo exato número de votos que cada sabor recebeu na turma.",
+      "agree": "Você acha que assim todas as opiniões da sociedade entram no parlamento e obrigam os grupos a dialogar.",
+      "disagree": "Você acha que isso cria dezenas de partidos pequenos que travam o governo e cobram caro por apoio.",
+      "agreeEx": "Nos Países Baixos, Suécia e Alemanha, as cadeiras seguem de perto a fatia de votos de cada partido.",
+      "disagreeEx": "No Reino Unido e nos Estados Unidos, só o vencedor de cada distrito leva a vaga.",
+      "note": "Muitos países usam uma nota de corte mínima para evitar partidos minúsculos sem perder a mistura.",
+      "ctx": {
+        "brasil": "No Brasil, deputados e vereadores são eleitos pela fatia de votos dos partidos, gerando muitos grupos na câmara.",
+        "estados-unidos": "Nos Estados Unidos, cada bairro elege um só deputado por maioria simples, mantendo apenas dois partidos.",
+        "portugal": "Em Portugal, as vagas do parlamento seguem os votos por região, dando força a partidos médios e menores.",
+        "reino-unido": "No Reino Unido, quem vence no distrito leva a vaga, o que pode dar maioria absoluta com menos de 40% dos votos.",
+        "europa": "Na Holanda, um partido precisa de menos de 1% dos votos para ganhar vaga. Na Alemanha, a barra é de 5%.",
+        "america-latina": "Quase toda a América Latina divide o parlamento pela fatia de votos, buscando incluir vários grupos.",
+        "global": "Voto proporcional reflete melhor toda a sociedade, enquanto voto por distrito cria maiorias mais rápidas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_16": {
+      "q": "Enquanto durar o mandato, o chefe do governo deve ficar protegido de processos na justiça comum.",
+      "plain": "Um presidente ou chefe eleito não responderia a ações comuns nos tribunais durante o governo.",
+      "analogy": "É como blindar o diretor de uma empresa contra qualquer auditoria enquanto o contrato dele estiver valendo.",
+      "agree": "Você acha que isso impede juízes e promotores de usarem processos para derrubar ou travar um chefe eleito.",
+      "disagree": "Você acha que ninguém deve ficar acima da lei, e que blindagem total protege corrupção e abusos.",
+      "agreeEx": "Países onde o presidente tem proteção total contra investigações comuns enquanto está no cargo.",
+      "disagreeEx": "Democracias onde até chefes eleitos respondem na justiça por crimes, com processo justo.",
+      "note": "Ter corte especial para julgar com cuidado é diferente de proibir qualquer investigação.",
+      "ctx": {
+        "brasil": "No Brasil, o presidente não responde na justiça comum durante o cargo por atos de fora do mandato.",
+        "estados-unidos": "Nos Estados Unidos, a corte deu proteção ampla ao presidente por atos oficiais, gerando forte debate.",
+        "portugal": "Em Portugal, o presidente só é processado durante o mandato por crimes no cargo se o parlamento autorizar.",
+        "reino-unido": "No Reino Unido, ministros e primeiro-ministro respondem na justiça comum como qualquer cidadão.",
+        "europa": "Na França e na Itália, presidentes costumam ter proteção temporária até deixar o cargo.",
+        "america-latina": "Na América Latina, o foro especial de presidentes gera disputas entre proteger o cargo e punir corrupção.",
+        "global": "O dilema é impedir perseguição judicial contra eleitos sem criar chefes intocáveis acima da lei."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_17": {
+      "q": "Sindicatos, ONGs e grupos locais devem ter direito livre de fiscalizar o governo e opinar.",
+      "plain": "Grupos independentes da sociedade devem agir e cobrar autoridades livremente, sem controle ou medo do poder.",
+      "analogy": "É como os moradores avaliarem os serviços do bairro. Ninguém precisa pedir licença ao prefeito para cobrar.",
+      "agree": "Você acha que grupos livres evitam que o governo mande sozinho e trazem problemas reais para as leis.",
+      "disagree": "Você acha que grupos não eleitos muitas vezes defendem interesses só da sua turma contra a maioria.",
+      "agreeEx": "Democracias com sindicatos, conselhos de bairro e ONGs atuando livremente ao cobrar ministérios.",
+      "disagreeEx": "Países que fecham ONGs ou obrigam sindicatos a seguir ordens do governo central.",
+      "note": "Grupos livres ainda precisam mostrar de onde vem seu dinheiro. Mas o governo não pode perseguir ninguém.",
+      "ctx": {
+        "brasil": "No Brasil, sindicatos e associações participam de conselhos públicos e cobram leis com liberdade garantida.",
+        "estados-unidos": "Nos Estados Unidos, grupos civis, igrejas e sindicatos têm ampla liberdade para pressionar o congresso.",
+        "portugal": "Em Portugal, associações, sindicatos e grupos locais são ouvidos por lei antes de várias decisões públicas.",
+        "reino-unido": "No Reino Unido, grupos livres vigiam serviços públicos. Eles levam falhas do governo direto aos juízes.",
+        "europa": "Na Rússia e na Hungria, leis contra ONGs ligadas ao exterior restringiram grupos independentes.",
+        "america-latina": "Na região, movimentos locais e sindicatos são fortes, mas sofrem restrições em países autoritários.",
+        "global": "Sociedade civil ativa ajuda a vigiar o poder, mas críticos apontam que grupos não foram eleitos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_18": {
+      "q": "Democracias cheias de brigas internas ficam para trás de países autoritários mais firmes e unidos.",
+      "plain": "A ideia é que um chefe sem eleições teria mais ordem e rapidez para fazer o país crescer do que democracias divididas.",
+      "analogy": "É como achar que uma firma mandada com mão de ferro sempre vence uma cooperativa que debate antes.",
+      "agree": "Você acha que governar sem trocar de chefe toda hora permite obras longas e menos briga nas ruas.",
+      "disagree": "Você acha que sem voto e imprensa livre os erros se escondem, a corrupção cresce e direitos somem.",
+      "agreeEx": "Defensores do modelo de comando único que apontam obras rápidas na China ou em Singapura.",
+      "disagreeEx": "Estudos que mostram democracias corrigindo erros mais rápido e protegendo melhor seus cidadãos.",
+      "note": "Essa frase mede se um regime firme parece mais atraente do que uma democracia com conflitos.",
+      "ctx": {
+        "brasil": "No Brasil, pesquisas mostram maioria pró-democracia, mas muitos jovens pedem mais rapidez nos resultados.",
+        "estados-unidos": "Nos Estados Unidos, brigas duras entre partidos levam críticos a temer perda de força frente a rivais.",
+        "portugal": "Em Portugal, a democracia pós-1974 trouxe crescimento e liberdades, superando décadas de atraso na ditadura.",
+        "reino-unido": "No Reino Unido, trocas rápidas de chefes em crises recentes levantaram dúvidas sobre eficiência do sistema.",
+        "europa": "Na Europa, democracias estáveis seguem entre os lugares mais ricos e seguros, apesar de crises políticas.",
+        "america-latina": "Na região, o cansaço com crime e economia fraca leva parte dos eleitores a aceitar líderes autoritários.",
+        "global": "Regimes fechados mostram vitrines rápidas, mas democracias corrigem rumos sem violência quando o povo cobra."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_19": {
+      "q": "Contas públicas, contratos e decisões do governo devem ser abertos a todos, mesmo que causem desgaste.",
+      "plain": "Qualquer cidadão deve conseguir ver quanto o governo gastou, quem contratou e por que tomou uma decisão.",
+      "analogy": "É como deixar todos os recibos e contas do prédio no mural para todo mundo conferir.",
+      "agree": "Você acha que mostrar tudo à luz do dia é o melhor jeito de evitar desvios, favores e mau gasto.",
+      "disagree": "Você acha que expor cada detalhe deixa gestores com medo de decidir e revela segredos úteis a rivais.",
+      "agreeEx": "Na Estônia e nos países nórdicos, gastos públicos e contratos ficam abertos em portais na internet.",
+      "disagreeEx": "Governos que escondem por anos as notas de compras, salários e contratos oficiais.",
+      "note": "Segredos reais de defesa militar são exceção, e não desculpa para esconder compras civis comuns.",
+      "ctx": {
+        "brasil": "No Brasil, a lei de acesso à informação obriga portais de gastos abertos, salvo sigilos raros previstos em lei.",
+        "estados-unidos": "Nos Estados Unidos, cidadãos e jornais usam leis de transparência para pedir documentos oficiais na justiça.",
+        "portugal": "Em Portugal, contratos públicos são publicados online, embora ainda haja cobrança por mais dados simples.",
+        "reino-unido": "No Reino Unido, gastos públicos e reuniões com lobistas são abertos por lei à consulta de qualquer pessoa.",
+        "europa": "Na Suécia, a lei de acesso a papéis públicos existe desde 1766 e vale como modelo mundial.",
+        "america-latina": "México, Chile e Brasil aprovaram leis fortes de dados abertos, mas enfrentam recuos em alguns órgãos.",
+        "global": "Contas abertas ajudam cidadãos e imprensa a achar desvios, mas exigem cuidado com dados privados."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "representacao_20": {
+      "q": "O poder funciona melhor guiado por uma elite experiente do que pelo voto da maioria comum.",
+      "plain": "Um grupo restrito de líderes preparados filtraria quem manda no país, em vez de deixar tudo ao voto popular.",
+      "analogy": "É como um conselho de antigos diretores escolher o novo chefe da escola em vez de abrir eleição geral.",
+      "agree": "Você acha que líderes treinados evitam modas passageiras e mantêm regras estáveis por gerações.",
+      "disagree": "Você acha que grupos fechados governam para manter os próprios privilégios e esquecem o povo comum.",
+      "agreeEx": "Sistemas antigos ou atuais onde conselhos não eleitos vetam candidatos e leis votadas pelo povo.",
+      "disagreeEx": "Democracias plenas onde o voto de qualquer cidadão tem o mesmo peso na escolha dos líderes.",
+      "note": "Não é só ter conselheiros. É dar a um grupo fechado a palavra final acima do voto popular.",
+      "ctx": {
+        "brasil": "No Brasil, não há conselhos acima do voto, embora críticos apontem forte peso de elites econômicas nas campanhas.",
+        "estados-unidos": "Nos Estados Unidos, o colégio eleitoral nasceu para filtrar o voto direto, hoje seguindo o voto de cada estado.",
+        "portugal": "Em Portugal, todos os cargos de mando passam pelo voto popular, sem câmaras herdadas ou conselhos fechados.",
+        "reino-unido": "No Reino Unido, a câmara dos lordes não é eleita, mas só pode atrasar leis da câmara eleita.",
+        "europa": "Na Europa moderna, câmaras de nobres perderam poder real, deixando a decisão final com eleitos.",
+        "america-latina": "Na região, constituições atuais rejeitam filtros de elite, mantendo o voto igual como única fonte legítima.",
+        "global": "A escolha opõe o governo guiado por poucos escolhidos contra a igualdade de poder entre todos os eleitores."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

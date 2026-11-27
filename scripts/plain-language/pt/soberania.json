@@ -1,0 +1,425 @@
+{
+  "axisId": "soberania",
+  "items": {
+    "soberania_01": {
+      "q": "Nenhuma regra internacional deve valer mais do que a Constituição e as leis do próprio país.",
+      "plain": "Decisões de tribunais ou acordos mundiais não passariam por cima da lei local. O parlamento do país manda sempre.",
+      "analogy": "É como as regras combinadas dentro da sua casa valerem sempre mais do que conselhos da associação do bairro.",
+      "agree": "Você acha que o povo troca governantes locais pelo voto, mas nunca vota em chefes de órgãos externos.",
+      "disagree": "Você acha que, sem regras acima dos governos, cada país ignora direitos humanos, clima e acordos quando quer.",
+      "agreeEx": "Países onde a lei do parlamento nacional fica acima de cortes mundiais.",
+      "disagreeEx": "Na União Europeia, regras do bloco valem acima das leis comuns locais.",
+      "note": "Não é contra assinar acordos. A dúvida é quem tem a palavra final se houver choque entre leis.",
+      "ctx": {
+        "brasil": "No Brasil, tratados de direitos podem ganhar força alta, mas a Constituição segue no topo das decisões.",
+        "estados-unidos": "Nos EUA, a Constituição fica acima de pactos de fora, e o Senado barra acordos que limitem leis locais.",
+        "portugal": "Como membro da União Europeia, Portugal aceita que regras europeias valham acima das leis comuns locais.",
+        "reino-unido": "O Reino Unido deixou a União Europeia justamente para devolver ao Parlamento a última palavra nas leis.",
+        "europa": "Na Europa, cortes da Polônia e Alemanha debatem quando regras de Bruxelas podem vencer suas leis máximas.",
+        "america-latina": "Na região, constituições debatem quanto poder têm ordens de cortes regionais sobre leis locais.",
+        "global": "A maioria dos países guarda na Constituição a palavra final, aceitando regras externas só com aval próprio."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_02": {
+      "q": "Crises como clima e pandemias pedem órgãos mundiais fortes para cobrar regras de todos os países.",
+      "plain": "Organizações globais teriam poder real para fiscalizar e cobrar metas de todo país em temas que cruzam fronteiras.",
+      "analogy": "É como um prédio precisar de regra obrigatória do condomínio para consertar vazamentos em todos os andares.",
+      "agree": "Você acha que, sem cobrança igual para todos, países que poluem muito ou escondem surtos levam vantagem injusta.",
+      "disagree": "Você acha que dar força obrigatória a órgãos distantes enfraquece o voto popular e concentra poder.",
+      "agreeEx": "Pactos da ONU do clima e regras obrigatórias da OMS para conter surtos.",
+      "disagreeEx": "Acordos livres em que cada país escolhe o que quer cumprir.",
+      "note": "Fala de problemas que nenhum país resolve sozinho, como aquecimento global e vírus.",
+      "ctx": {
+        "brasil": "O Brasil apoia metas globais para clima e saúde, mas cobra que países ricos paguem mais pela conta antiga.",
+        "estados-unidos": "Nos EUA, governos alternam entre entrar em acordos globais de clima e sair para não travar leis locais.",
+        "portugal": "Portugal apoia regras comuns fortes na ONU e na União Europeia para metas ambientais e controle de surtos.",
+        "reino-unido": "O Reino Unido participa de pactos mundiais de clima e impostos, buscando equilíbrio com suas próprias leis.",
+        "europa": "A União Europeia cobra metas firmes de corte de poluição e negocia um tratado mundial de saúde.",
+        "america-latina": "Países da região cobram órgãos mundiais mais justos, onde países mais pobres tenham mais voz.",
+        "global": "Mais de cento e quarenta países fecharam regras comuns contra fuga de impostos de grandes firmas no G20."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_03": {
+      "q": "O país deve escolher seus caminhos lá fora sem depender de alianças fixas com grandes potências.",
+      "plain": "A diplomacia nacional conversaria com todos os lados por conta própria. Assim evita ficar presa a um bloco fixo.",
+      "analogy": "É como uma loja independente que compra e vende para todo mundo, em vez de assinar exclusividade com um dono só.",
+      "agree": "Você acha que falar com todos dá mais liberdade comercial e evita virar peça na briga dos gigantes.",
+      "disagree": "Você acha que recusar alianças firmes deixa o país sozinho e sem apoio garantido em crises graves.",
+      "agreeEx": "Índia, Brasil e Suíça falam com vários blocos sem seguir ordens fixas.",
+      "disagreeEx": "Alianças fechadas de defesa e política externa, como entre membros da OTAN.",
+      "note": "Decidir sozinho não significa fechar fronteiras nem brigar, e sim escolher cada passo caso a caso.",
+      "ctx": {
+        "brasil": "O Brasil negocia ao mesmo tempo com Estados Unidos, China e Europa, evitando seguir só um bloco.",
+        "estados-unidos": "Como maior potência, os EUA lideram alianças amplas e cobram apoio claro de parceiros em disputas.",
+        "portugal": "Portugal mantém aliança firme com a União Europeia e os EUA, mas cultiva laços próprios com Brasil e África.",
+        "reino-unido": "O Reino Unido atua junto dos EUA em defesa, embora negocie acordos comerciais próprios pelo mundo.",
+        "europa": "Países europeus debatem como ter voz própria no mundo sem depender só de Washington ou Pequim.",
+        "america-latina": "Governos da região buscam manter comércio com a China e laços políticos com os EUA ao mesmo tempo.",
+        "global": "Muitos países médios evitam se prender a um lado só para escapar de novas guerras frias."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_04": {
+      "q": "Países vizinhos ficam mais fortes quando juntam mercados, adotam regras comuns e cooperam de perto.",
+      "plain": "Unir países próximos em blocos integrados traria mais força. Teriam comércio livre e regras combinadas entre si.",
+      "analogy": "É como lojas da mesma rua formarem uma equipe com regras iguais para vender mais barato.",
+      "agree": "Você acha que mercados juntos baixam preços, evitam guerras entre vizinhos e dão mais peso ao negociar.",
+      "disagree": "Você acha que blocos grandes impõem regras iguais a países diferentes e tiram poder dos eleitores.",
+      "agreeEx": "A União Europeia uniu moedas, regras de produtos e circulação entre vizinhos.",
+      "disagreeEx": "A saída do Reino Unido da União Europeia para negociar acordos próprios por fora.",
+      "note": "Não acaba com os países. Pergunta quanto vale juntar mercados e regras em um bloco regional.",
+      "ctx": {
+        "brasil": "O Brasil usa o Mercosul para facilitar vendas na região, mas debate o ritmo de abertura das tarifas.",
+        "estados-unidos": "Nos EUA, o pacto comercial com México e Canadá integra fábricas, mas sem parlamento ou moeda comum.",
+        "portugal": "Entrar na União Europeia trouxe dinheiro para estradas e escolas de Portugal e abriu mercados de venda.",
+        "reino-unido": "No Reino Unido, parte do povo quis sair das regras europeias, enquanto firmas lamentaram barreiras novas.",
+        "europa": "A União Europeia junta leis de consumo, ambiente e trabalho e usa moeda única em vinte países.",
+        "america-latina": "Blocos como Mercosul e Aliança do Pacífico avançam devagar e mudam conforme os governos.",
+        "global": "Blocos regionais na Europa, Ásia e África tentam ganhar força em um mundo de grandes mercados."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_05": {
+      "q": "Redes de luz, internet, portos e dados públicos do país não podem ficar sob controle estrangeiro.",
+      "plain": "Estruturas essenciais do dia a dia ficariam nas mãos do próprio país. Isso garante independência e segurança.",
+      "analogy": "É como guardar a caixa d'água e a chave da luz da sua casa no seu quintal, longe da casa do vizinho.",
+      "agree": "Você acha que o controle local evita cortes de luz, vazamento de dados e pressão em brigas externas.",
+      "disagree": "Você acha que barrar dinheiro e tecnologia de fora encarece obras e atrasa internet e portos.",
+      "agreeEx": "Regras em vários países barram firmas de fora de controlar luz, portos e redes 5G.",
+      "disagreeEx": "Países que abrem concessões de portos e energia para qualquer firma global de menor preço.",
+      "note": "Fala só de estruturas essenciais e segurança nacional, não de fechar lojas ou produtos comuns de fora.",
+      "ctx": {
+        "brasil": "No Brasil, firmas de vários países operam linhas de luz e portos, gerando debates sobre áreas críticas.",
+        "estados-unidos": "Os EUA barram firmas ligadas a rivais em redes 5G, portos e terras perto de bases militares.",
+        "portugal": "Em Portugal, a venda de partes de empresas de energia para grupos de fora já gerou debate local.",
+        "reino-unido": "O Reino Unido endureceu leis para checar compras estrangeiras em energia nuclear, chips e redes.",
+        "europa": "A União Europeia criou filtros para checar compras de fora em portos, satélites, luz e dados.",
+        "america-latina": "Portos, minas e redes de luz da região atraem dinheiro da China e dos EUA. Isso gera debate.",
+        "global": "Cresce no mundo a regra de proteger nuvens de dados, luz e portos como temas de segurança."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_06": {
+      "q": "Tribunais mundiais devem poder julgar crimes graves contra o povo cometidos por líderes de qualquer país.",
+      "plain": "Juízes mundiais livres poderiam processar e punir chefes de governo. Isso vale para massacres e crimes de guerra.",
+      "analogy": "É como um juiz neutro de fora investigar abusos graves dentro de uma firma quando os chefes acobertam tudo.",
+      "agree": "Você acha que cortes mundiais acabam com a impunidade de chefes que mandam nos juízes do próprio país.",
+      "disagree": "Você acha que cortes mundiais podem ser usadas por política e ferem quem não aceitou o tribunal.",
+      "agreeEx": "Mais de cento e vinte países aceitam o Tribunal Penal Internacional contra crimes graves.",
+      "disagreeEx": "Estados Unidos, China, Rússia e Índia recusam esse tribunal mundial para seus cidadãos.",
+      "note": "Esses tribunais só entram quando a justiça do próprio país não quer ou não consegue julgar crimes extremos.",
+      "ctx": {
+        "brasil": "O Brasil entrou no tribunal penal mundial. Também aceita a corte de direitos da região.",
+        "estados-unidos": "Os EUA apoiam julgar rivais por crimes de guerra, mas recusam que a corte julgue americanos.",
+        "portugal": "Portugal faz parte do tribunal penal mundial e também segue decisões da corte europeia de direitos.",
+        "reino-unido": "O Reino Unido apoia o tribunal mundial para crimes graves. Mas críticos reclamam quando cortes europeias barram expulsões.",
+        "europa": "Países europeus são os maiores defensores de cortes mundiais de direitos humanos e crimes de guerra.",
+        "america-latina": "A corte regional já condenou governos por abusos passados, levando países a mudar leis locais.",
+        "global": "O tribunal mundial julga crimes graves, mas depende da polícia de cada país para prender acusados."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_07": {
+      "q": "O dinheiro dos impostos deve ir primeiro para demandas internas antes de financiar ações no exterior.",
+      "plain": "O dinheiro público iria primeiro para o povo do país. Só depois pagaria projetos e órgãos fora.",
+      "analogy": "É como decidir quanto do orçamento vai para melhorias na sua casa e quanto vai para um projeto comum do bairro.",
+      "agree": "Você acha que quem paga impostos espera ver retorno primeiro em escolas, saúde e segurança locais.",
+      "disagree": "Você acha que ajudar outros países contra fome e doenças evita novas epidemias, fugas e guerras.",
+      "agreeEx": "Governos que cortam ajuda externa para usar o dinheiro em obras e auxílios locais.",
+      "disagreeEx": "A meta da ONU pede que países ricos invistam 0,7% do PIB em ajuda mundial.",
+      "note": "Trata da ordem de prioridade do dinheiro público, sem proibir ajuda rápida em grandes tragédias.",
+      "ctx": {
+        "brasil": "O Brasil contribui para a ONU e ajuda vizinhos e países africanos, mas o valor é pequeno perto do total.",
+        "estados-unidos": "Nos EUA, pacotes de ajuda ao exterior geram brigas fortes no Congresso frente a problemas internos.",
+        "portugal": "Portugal gasta menos que a meta da ONU lá fora, focando parte em países de língua portuguesa.",
+        "reino-unido": "O Reino Unido baixou sua ajuda externa de 0,7% para 0,5% do PIB para aliviar contas locais.",
+        "europa": "Países nórdicos e Alemanha doam valores altos lá fora, mas eleitores cobram foco dentro de casa.",
+        "america-latina": "Países da região recebem mais ajuda do que doam, trocando saberes em saúde e campo com vizinhos.",
+        "global": "Com inflação e dívida alta, eleitores em vários países cobram priorizar gastos dentro de casa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_08": {
+      "q": "O país deve aceitar limites comuns em acordos globais para manter regras claras entre nações.",
+      "plain": "A ideia é que leis combinadas entre países trariam mais estabilidade e confiança do que cada um agir por conta própria.",
+      "analogy": "É como motoristas aceitarem semáforos e mãos iguais na rua para o trânsito andar seguro e rápido.",
+      "agree": "Você acha que regras comuns protegem países menores e médios contra abusos das grandes potências.",
+      "disagree": "Você acha que acordos escritos longe dos eleitores acabam servindo a burocratas e países mais ricos.",
+      "agreeEx": "Regras comuns do comércio mundial e pactos do mar dão segurança ao transporte.",
+      "disagreeEx": "Governos que ignoram decisões de órgãos mundiais quando acham que perderam vantagem.",
+      "note": "Não cria um governo único mundial. Trata de aceitar limites combinados em acordos entre países.",
+      "ctx": {
+        "brasil": "Como potência média, o Brasil defende regras mundiais claras de comércio e mar contra a lei do mais forte.",
+        "estados-unidos": "Nos EUA, há disputa entre defender regras mundiais comuns e preferir acordos diretos sem amarras.",
+        "portugal": "Portugal apoia regras mundiais previsíveis que dão voz e segurança a países pequenos e médios.",
+        "reino-unido": "O Reino Unido defende regras mundiais de comércio e mar, mas quer controle livre sobre leis locais.",
+        "europa": "A União Europeia aposta em acordos globais com regras claras como base para comércio e calma.",
+        "america-latina": "Países da região usam regras mundiais de comércio. Assim cobram quando outros países barram seus produtos.",
+        "global": "Regras comuns sofrem crise quando grandes potências travam cortes de comércio e ignoram pactos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_09": {
+      "q": "O país deve evitar pactos militares fixos que obriguem a entrar de forma automática em conflitos de aliados.",
+      "plain": "O país evitaria acordos militares permanentes com outros governos para decidir caso a caso se entra em um conflito.",
+      "analogy": "É como preferir ajudar um amigo caso a caso, sem assinar contrato que obrigue a entrar em qualquer briga dele.",
+      "agree": "Você acha que isso evita que decisões de capitais de fora arrastem o país para guerras e perdas.",
+      "disagree": "Você acha que prometer ajuda mútua antes garante socorro rápido se o país sofrer ataque.",
+      "agreeEx": "A neutralidade fixa da Suíça evita qualquer pacto que a obrigue a lutar fora.",
+      "disagreeEx": "O pacto da OTAN trata o ataque a um membro como ataque contra todos.",
+      "note": "Não proíbe ter amigos nem negociar. Recusa compromissos automáticos que tirem a escolha na hora H.",
+      "ctx": {
+        "brasil": "O Brasil tem acordos de defesa na região, mas evita pactos militares fixos fora da América do Sul.",
+        "estados-unidos": "Os EUA lideram pactos de defesa na Europa e na Ásia, assumindo o dever de defender aliados.",
+        "portugal": "Portugal é membro fundador da OTAN e vê a defesa mútua como garantia central da sua segurança.",
+        "reino-unido": "O Reino Unido tem peso forte na OTAN e em acordos militares fixos com EUA e Austrália.",
+        "europa": "Após décadas neutras, Suécia e Finlândia entraram na OTAN para ter garantia fixa de defesa.",
+        "america-latina": "Acordos na região funcionam por conversa entre governos. Ninguém é forçado a entrar em guerra.",
+        "global": "Países escolhem entre a proteção de grandes alianças militares e ficar fora de brigas alheias."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_10": {
+      "q": "Quando um governo massacra seu povo, outros países têm o dever de pressionar e aplicar punições.",
+      "plain": "Diante de mortes e abusos graves dentro de um país, o mundo deve agir junto em vez de calar.",
+      "analogy": "É como a vizinhança chamar ajuda diante de violência grave em uma casa, sem fingir que é assunto privado.",
+      "agree": "Você acha que o poder de um governo não pode servir de escudo para matar seu próprio povo.",
+      "disagree": "Você acha que pressões de fora punem só países fracos e muitas vezes deixam o lugar em caos pior.",
+      "agreeEx": "A regra da ONU de proteger povos e bloqueios contra governos que atacam civis.",
+      "disagreeEx": "Países que rejeitam qualquer pressão de fora sobre assuntos internos de governos.",
+      "note": "Fala de crimes graves contra muita gente. Não trata de brigas comuns de política.",
+      "ctx": {
+        "brasil": "O Brasil prefere diálogo e critica punições isoladas, aceitando medidas mais duras só com aval da ONU.",
+        "estados-unidos": "Os EUA bloqueiam contas e vendas de outros governos. Fazem isso quando acusam abusos graves.",
+        "portugal": "Portugal apoia sanções da União Europeia e missões da ONU quando há crimes graves contra civis.",
+        "reino-unido": "O Reino Unido trava contas de chefes de fora. Faz isso em casos de tortura e mortes.",
+        "europa": "A União Europeia usa pacotes de sanções e corte de vistos para pressionar regimes violentos.",
+        "america-latina": "A região valoriza a não intromissão, mas cortes regionais cobram governos em crises graves.",
+        "global": "O Conselho da ONU muitas vezes trava por vetos, levando grupos de países a agir por conta própria."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_11": {
+      "q": "Manter moeda própria e banco central nacional é essencial, sem entrar em moeda única regional.",
+      "plain": "Ter moeda própria e controle sobre juros dentro do país seria melhor. Evita dividir moeda com outros países.",
+      "analogy": "É como dirigir um carro com seu próprio volante e freio, em vez de dividir os pedais com outros dez.",
+      "agree": "Você acha que moeda própria deixa ajustar juros e preços rápido quando o país enfrenta crise diferente.",
+      "disagree": "Você acha que uma moeda comum forte facilita vendas, barateia empréstimos e evita crises de câmbio.",
+      "agreeEx": "Reino Unido, Suécia e Suíça mantiveram libra, coroa e franco em vez do euro.",
+      "disagreeEx": "Vinte países europeus deixaram antigas moedas para usar o euro juntos.",
+      "note": "Não proíbe comércio nem turismo. Pergunta se vale dividir a mesma moeda e o banco central com vizinhos.",
+      "ctx": {
+        "brasil": "O Brasil mantém o real e banco central próprio. Ideias de moeda regional evitam trocar moedas locais.",
+        "estados-unidos": "Os EUA têm moeda própria forte, o dólar, e não pensam em dividir controle com outros países.",
+        "portugal": "Portugal entrou no euro em 1999, ganhando juros baixos, mas sem poder mexer na moeda em crises.",
+        "reino-unido": "O Reino Unido ficou fora do euro para manter a libra e o controle total das taxas de juros.",
+        "europa": "Na Europa, países fora do euro como Polônia e Suécia debatem se vale trocar a moeda própria.",
+        "america-latina": "A maioria usa moeda própria, mas Equador e El Salvador adotaram o dólar americano contra inflação.",
+        "global": "A Zona do Euro é a maior experiência de moeda única, gerando estudos sobre ganhos e crises juntos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_12": {
+      "q": "Vale manter e reformar órgãos como a ONU para dar a eles mais força, em vez de abandoná-los.",
+      "plain": "A proposta aposta em consertar órgãos globais como a ONU para mantê-los ativos e fortes, em vez de deixá-los de lado.",
+      "analogy": "É como reformar a associação do bairro para ouvir todos os moradores e funcionar bem, em vez de fechá-la.",
+      "agree": "Você acha que, sem órgãos mundiais fortes e renovados, o mundo cai na disputa bruta entre blocos armados.",
+      "disagree": "Você acha que reformas em órgãos globais quase nunca funcionam e só criam burocracia longe do povo.",
+      "agreeEx": "Planos para pôr países da África, América Latina e Ásia no Conselho da ONU.",
+      "disagreeEx": "Governos que preferem acordos diretos entre dois países em vez de depender da ONU.",
+      "note": "Reconhece que órgãos como a ONU têm falhas hoje, mas aposta em consertá-los em vez de abandoná-los.",
+      "ctx": {
+        "brasil": "O Brasil pede há décadas a reforma do Conselho da ONU para incluir mais países e conter o veto.",
+        "estados-unidos": "Os EUA apoiam novos assentos para aliados, mas resistem a perder seu poder de veto no Conselho.",
+        "portugal": "Portugal apoia reformas na ONU para dar mais voz à África e América Latina e melhorar a paz.",
+        "reino-unido": "O Reino Unido tem assento fixo na ONU e aceita ampliar membros se o conselho seguir ágil.",
+        "europa": "Países europeus defendem limitar o uso do veto na ONU em massacres e reforçar a mediação global.",
+        "america-latina": "Países da região cobram mudanças na ONU, no FMI e no Banco Mundial para ter mais peso.",
+        "global": "O Conselho da ONU ainda reflete os vencedores de 1945, gerando forte pressão por mudança."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_13": {
+      "q": "ONGs e grupos pagos do exterior devem ter limites rígidos para atuar em eleições e leis locais.",
+      "plain": "Verba de fora ficaria longe de campanhas e lobby no país. Leis e votos seriam só com gente daqui.",
+      "analogy": "É como proibir que moradores de outra cidade paguem propaganda política para escolher o prefeito do seu município.",
+      "agree": "Você acha que eleições e leis devem responder aos eleitores locais, nunca a governos ou doadores de fora.",
+      "disagree": "Você acha que leis duras contra verba externa servem para perseguir jornais livres, pesquisa e direitos.",
+      "agreeEx": "Leis nos EUA e Austrália obrigam a declarar e freiam dinheiro externo na política.",
+      "disagreeEx": "Países que permitem doação livre de fundações mundiais a grupos sociais locais.",
+      "note": "O foco está em eleições e pressão política paga de fora, não em pesquisas ou ajuda humana neutra.",
+      "ctx": {
+        "brasil": "O Brasil proíbe doação estrangeira em eleições, mas ONGs de matas e direitos recebem fundos de fora.",
+        "estados-unidos": "Nos EUA, dinheiro de fora é proibido em eleições e agentes pagos precisam de registro público.",
+        "portugal": "Em Portugal, partidos não recebem dinheiro de fora, enquanto grupos civis seguem regras de transparência.",
+        "reino-unido": "O Reino Unido proíbe doações políticas de quem não vota lá e criou registro de influência externa.",
+        "europa": "A União Europeia debate regras sobre lobby externo e critica leis que perseguem ONGs livres.",
+        "america-latina": "Alguns países proíbem verba externa em votos; regimes fechados usam isso para fechar ONGs críticas.",
+        "global": "Há diferença clara entre barrar verba de fora em eleições e usar leis para calar a imprensa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_14": {
+      "q": "Países devem formar alianças duradouras para manter regras comuns e proteger uns aos outros.",
+      "plain": "A ideia aposta que agir em blocos fixos de países parceiros gera mais segurança e peso do que atuar isolado.",
+      "analogy": "É como vizinhos de confiança montarem uma rede fixa de apoio para ajudar quem tiver problema em casa.",
+      "agree": "Você acha que alianças firmes aumentam a proteção contra ameaças e dão mais peso ao negociar no mundo.",
+      "disagree": "Você acha que blocos fixos dividem o mundo em lados rivais e tiram a chance de falar com todos.",
+      "agreeEx": "Alianças duradouras como a OTAN, a União Europeia e pactos fixos de cooperação.",
+      "disagreeEx": "Países que preferem neutralidade e acordos pontuais sem alianças fixas.",
+      "note": "Não exige inimizade com outros povos, mas aposta na força de grupos estáveis de aliados.",
+      "ctx": {
+        "brasil": "O Brasil prefere parcerias variadas, como BRICS e Mercosul, sem entrar em alianças militares fechadas.",
+        "estados-unidos": "A rede de alianças fixas na Europa e na Ásia é o centro da estratégia global dos EUA.",
+        "portugal": "A política externa portuguesa apoia-se em duas alianças duradouras: a União Europeia e a OTAN.",
+        "reino-unido": "O Reino Unido reforça alianças de segurança e comércio com parceiros atlânticos e do Pacífico.",
+        "europa": "A União Europeia combina mercado único com pactos de defesa e parcerias comerciais pelo mundo.",
+        "america-latina": "Na região, blocos comerciais mudam com os governos, havendo poucas alianças fixas de longo prazo.",
+        "global": "Alianças duradouras reduzem riscos entre membros, mas podem gerar desconfiança em quem fica fora."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_15": {
+      "q": "O país deve poder sair de qualquer tratado mundial quando o governo julgar que ele prejudica interesses nacionais.",
+      "plain": "O governo teria liberdade para deixar acordos internacionais por conta própria sempre que entender que não convêm mais ao país.",
+      "analogy": "É como rasgar um contrato de sociedade no instante em que ele começa a prejudicar sério a sua família.",
+      "agree": "Você acha que nenhum povo deve ficar preso a acordos antigos que hoje fazem mal ao país.",
+      "disagree": "Você acha que romper acordos sozinho destrói a confiança mundial no país e gera desordem.",
+      "agreeEx": "Saídas próprias de tratados de clima ou armas quando mudam governos e interesses.",
+      "disagreeEx": "A regra mundial de cumprir acordos assinados até fazer uma revisão combinada.",
+      "note": "Visão forte de autonomia: o interesse maior do país vale mais que qualquer papel assinado.",
+      "ctx": {
+        "brasil": "O Brasil raramente sai de tratados, preferindo negociar ajustes, mas a lei permite deixar acordos.",
+        "estados-unidos": "Os EUA já deixaram acordos de clima e armas nucleares por conta própria. Disseram que feriam seus interesses.",
+        "portugal": "Como membro da União Europeia, Portugal evita rupturas próprias e negocia metas dentro do bloco.",
+        "reino-unido": "Com o Brexit, o Reino Unido saiu da União Europeia pelo rito do tratado para ter regras próprias.",
+        "europa": "Na Europa, sair sozinho de tratados gera custos altos de comércio dentro do mercado comum.",
+        "america-latina": "Alguns países da região já saíram de cortes de comércio. Disseram que protegiam seus próprios interesses.",
+        "global": "Quase todo tratado tem saída com aviso prévio, mas rupturas súbitas abalam a confiança."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_16": {
+      "q": "No futuro, é bom criar leis e órgãos mundiais mais fortes para problemas de todo o planeta.",
+      "plain": "O mundo iria criando órgãos comuns mais fortes aos poucos. Cuidariam de temas que atingem todo o planeta.",
+      "analogy": "É como cidades vizinhas criarem uma prefeitura comum eleita para cuidar juntas da água, do ar e dos trens.",
+      "agree": "Você acha que clima, IA e vírus pedem ação global. Países isolados dão conta pior desses riscos.",
+      "disagree": "Você acha que juntar tanto poder mundial vira um governo distante, sem controle real dos cidadãos.",
+      "agreeEx": "Ideias de parlamento mundial eleito e órgãos comuns como o Parlamento Europeu.",
+      "disagreeEx": "Defesa firme de cada país independente como limite máximo do poder político.",
+      "note": "Posição forte de união global para o futuro longo, não uma mudança imediata sem voto dos povos.",
+      "ctx": {
+        "brasil": "No Brasil, predomina o apoio a parcerias entre países livres, sem defender um governo mundial.",
+        "estados-unidos": "Nos EUA, a ideia de órgãos políticos acima do país enfrenta forte recusa na política local.",
+        "portugal": "Em Portugal, há boa aceitação de órgãos europeus comuns, mas pouco debate sobre governo mundial.",
+        "reino-unido": "O Reino Unido desconfia de poderes políticos acima de seu Parlamento. Prefere acordos livres entre países.",
+        "europa": "O Parlamento Europeu é o caso mais próximo de assembleia acima dos países, mas gera debates.",
+        "america-latina": "Na região, parlamentos como o Parlasul existem há anos, mas só sugerem ideias sem criar leis.",
+        "global": "Poucos defendem um estado mundial único hoje, mas cresce o apoio a regras globais de clima e IA."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_17": {
+      "q": "Impostos, leis trabalhistas e regras ambientais devem ser feitos no país, sem pressão de fora.",
+      "plain": "Bancos de fora ou blocos de países não devem ditar regras aqui. Impostos, trabalho e matas ficam em casa.",
+      "analogy": "É como decidir em casa quanto poupar e como trabalhar, sem aceitar ordens de um banco de fora.",
+      "agree": "Você acha que quem vive no país conhece seus custos e prioridades melhor do que chefes de fora.",
+      "disagree": "Você acha que regras comuns evitam uma corrida injusta. Cortes em salários e matas por lucro caem.",
+      "agreeEx": "Países que recusam metas de corte ou de clima pedidas por bancos de fora.",
+      "disagreeEx": "Pactos mundiais de imposto mínimo de firmas, trabalho digno e defesa de matas.",
+      "note": "Fala de decidir regras internas sem imposição de fora, não de ser contra proteger o trabalho ou as matas.",
+      "ctx": {
+        "brasil": "O Brasil critica regras verdes em vendas de fora. Teme que sirvam só para proteger fazendas da Europa.",
+        "estados-unidos": "Os EUA rejeitam ordens de fora sobre impostos e usam leis próprias para apoiar fábricas locais.",
+        "portugal": "Em Portugal, metas de contas, trabalho e ambiente seguem muito as linhas combinadas na União Europeia.",
+        "reino-unido": "Após sair da União Europeia, o Reino Unido ganhou liberdade para ajustar impostos e leis verdes próprias.",
+        "europa": "A União Europeia cobra regras verdes de produtos importados, gerando queixas de países pobres.",
+        "america-latina": "Empréstimos do FMI na região já cobraram cortes e reformas, causando fortes protestos políticos.",
+        "global": "Países pobres temem perder voz com regras de fora. Blocos ricos temem venda barata sem regra."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_18": {
+      "q": "Trocar dados mundiais de saúde e clima deve valer mais que leis locais de sigilo.",
+      "plain": "Pactos mundiais de saúde e clima falariam mais alto. Passariam por cima de leis locais sobre guarda de dados.",
+      "analogy": "É como todos os hospitais das cidades avisarem uma rede central na hora que aparece uma doença nova.",
+      "agree": "Você acha que parar pandemias e desastres exige aviso rápido e dados abertos, sem travas locais.",
+      "disagree": "Você acha que mandar dados críticos para fora à força enfraquece o país e expõe dados genéticos.",
+      "agreeEx": "Regras obrigatórias da OMS para alertar surtos e avisos mundiais de clima.",
+      "disagreeEx": "Leis que mandam guardar dados de saúde e genes dentro de servidores do país.",
+      "note": "Trata apenas de dados públicos de saúde e clima entre países, não de expor dados pessoais de cidadãos.",
+      "ctx": {
+        "brasil": "O Brasil divide dados de clima e saúde com a ONU, mas cobra respeito às leis locais sobre plantas e genes.",
+        "estados-unidos": "Os EUA apoiam alertas rápidos de surtos, mas guardam com rigor dados de saúde por segurança.",
+        "portugal": "Portugal segue regras europeias de dados que facilitam troca de saúde e clima com garantias.",
+        "reino-unido": "O Reino Unido lidera troca de dados de vírus, buscando equilibrar ciência aberta e segurança.",
+        "europa": "A União Europeia cria espaços comuns de saúde e clima, mas trava saída de dados sem proteção igual.",
+        "america-latina": "Países amazônicos trocam dados de clima e discutem quem controla dados de plantas e remédios locais.",
+        "global": "Negociações na ONU buscam obrigar aviso cedo sobre novos vírus em troca de acesso justo a vacinas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_19": {
+      "q": "O país deve participar de bons acordos globais, mas mantendo a palavra final do próprio Parlamento.",
+      "plain": "É uma visão de meio-termo. Coopera com o mundo no comércio e no clima, mas o parlamento local revisa.",
+      "analogy": "É como entrar em um clube e seguir as regras do dia, mas poder vetar mudanças que firam seu estatuto.",
+      "agree": "Você acha que isso traz os ganhos de cooperar lá fora. Também mantém o controle de quem vota aqui.",
+      "disagree": "Quem defende isolamento rejeita tantos acordos; quem quer governo mundial rejeita o veto de cada país.",
+      "agreeEx": "Parceria em acordos úteis lá fora com aval e freio do parlamento local.",
+      "disagreeEx": "Isolamento total de acordos externos ou entrega plena de leis a órgãos mundiais.",
+      "note": "Posição de centro moderado pela autonomia do país: coopera lá fora, mas guarda a decisão final.",
+      "ctx": {
+        "brasil": "No Brasil, o governo negocia tratados, mas eles só viram lei local depois que o Congresso aprova.",
+        "estados-unidos": "Nos EUA, acordos simples funcionam no dia a dia, mas tratados grandes pedem voto firme do Senado.",
+        "portugal": "Em Portugal, o Parlamento acompanha regras da Europa. Também vota para aprovar os grandes tratados.",
+        "reino-unido": "O Reino Unido coopera em muitos tratados de comércio e defesa, mas mantém a palavra final no Parlamento.",
+        "europa": "Suíça e Noruega fecham vários acordos práticos com a União Europeia sem entrar de vez no bloco.",
+        "america-latina": "A maioria das constituições da região pede voto do parlamento local antes de qualquer tratado valer.",
+        "global": "Cooperar lá fora com controle do parlamento local é o modelo mais comum no mundo hoje."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "soberania_20": {
+      "q": "Regras globais devem cuidar de clima, mares e comércio, deixando cultura e impostos com cada país.",
+      "plain": "Acordos mundiais teriam força só em temas que cruzam fronteiras. Cada país cuidaria livre de suas leis locais.",
+      "analogy": "É como o condomínio cuidar só do telhado e do portão do prédio, deixando liberdade dentro de cada apartamento.",
+      "agree": "Você acha que isso resolve problemas comuns do planeta sem apagar as diferenças de cada povo.",
+      "disagree": "Centralistas globais querem leis iguais para tudo; nacionalistas puros rejeitam regras externas mesmo no clima.",
+      "agreeEx": "Divisão onde órgãos globais cuidam do clima e governos locais cuidam das leis internas.",
+      "disagreeEx": "Recusa total de metas globais ou tentativa de unificar quase todas as leis.",
+      "note": "Posição de centro moderado pela união entre países: resolve junto o global e deixa livre o local.",
+      "ctx": {
+        "brasil": "O Brasil busca pactos globais fortes em clima e comércio, mas mantém controle total sobre impostos e escola.",
+        "estados-unidos": "Os EUA combinam parcerias globais em mares e comércio com controle local firme de impostos e leis.",
+        "portugal": "Na Europa, tenta-se deixar cultura e ensino locais e unir forças no que cruza fronteiras.",
+        "reino-unido": "O Reino Unido apoia regras globais de mares e comércio, mantendo impostos, saúde e costumes locais.",
+        "europa": "Mesmo na União Europeia, escolas, cultura e a maior parte dos impostos ficam nas mãos de cada país.",
+        "america-latina": "Países da região defendem pactos globais para oceanos e clima, guardando impostos e leis próprias.",
+        "global": "Dividir o que pede ação global do que vai melhor perto de casa é um caminho clássico de equilíbrio."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

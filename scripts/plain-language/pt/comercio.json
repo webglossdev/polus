@@ -1,0 +1,425 @@
+{
+  "axisId": "comercio",
+  "items": {
+    "comercio_01": {
+      "q": "O país deve cobrar taxas altas sobre produtos de fora para proteger fábricas e empregos locais.",
+      "plain": "Deixar produtos importados mais caros na entrada do país ajudaria empresas locais a não perder clientes.",
+      "analogy": "É como um clube cobrar entrada de vendedores de fora para a padaria do bairro não fechar.",
+      "agree": "Você acha que isso defende empregos locais contra lugares com salários baixos ou ajuda do governo.",
+      "disagree": "Você acha que taxas de entrada encarecem roupas, comida e ferramentas para todas as famílias.",
+      "agreeEx": "Os EUA e a União Europeia cobram taxas extras sobre aço e carros elétricos de fora.",
+      "disagreeEx": "Singapura e Chile cobram taxas quase zero na entrada de quase todos os produtos.",
+      "note": "Não é proibir comprar de fora, mas encarecer o produto estrangeiro para proteger o local.",
+      "ctx": {
+        "brasil": "No Brasil, taxas altas sobre importados protegem fábricas locais, mas deixam eletrônicos e máquinas mais caros.",
+        "estados-unidos": "Nos EUA, taxas extras sobre aço, carros elétricos e bens da China ganharam força para proteger fábricas.",
+        "portugal": "Em Portugal, bens da União Europeia entram sem taxa, mas itens de fora do bloco pagam a tarifa comum.",
+        "reino-unido": "Após sair da União Europeia, o Reino Unido define taxas próprias e busca baixar tarifas em novos acordos.",
+        "europa": "A União Europeia mantém comércio livre entre membros e cobra taxas contra disputa desleal de fora.",
+        "america-latina": "O Chile cobra tarifas bem baixas de entrada, enquanto países do Mercosul mantêm taxas mais altas.",
+        "global": "Governos escolhem entre cobrar taxas altas para proteger fábricas locais ou abrir portas para baixar preços."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_02": {
+      "q": "Acordos que zeram taxas entre países ajudam a maioria, baixando preços e abrindo vendas fora.",
+      "plain": "Tirar barreiras para comprar e vender entre países deixaria itens mais baratos e ajudaria quem exporta.",
+      "analogy": "É como cidades vizinhas trocarem produtos livremente para cada uma fazer o que faz melhor e pagar menos.",
+      "agree": "Você acha que produtos mais baratos aumentam o poder de compra e abrem novos mercados para empresas locais.",
+      "disagree": "Você acha que abrir tudo rápido pode fechar fábricas inteiras e concentrar ganhos em poucos vendedores.",
+      "agreeEx": "O Chile e o Canadá têm dezenas de acordos sem taxas com vários países.",
+      "disagreeEx": "Países que evitam acordos amplos para proteger fábricas locais contra rivais de fora.",
+      "note": "Trata do efeito geral de zerar taxas de entrada e saída entre países parceiros.",
+      "ctx": {
+        "brasil": "No Brasil, acordos como o do Mercosul com a Europa dividem quem quer vender mais e quem teme fechar fábricas.",
+        "estados-unidos": "Nos EUA, grandes acordos de comércio perderam apoio político por receio de perda de vagas industriais.",
+        "portugal": "Como país pequeno na União Europeia, Portugal vende e compra livremente em todo o mercado europeu.",
+        "reino-unido": "O Reino Unido firmou acordos próprios com Austrália, Japão e países do Pacífico após deixar a Europa.",
+        "europa": "A Alemanha defende novos acordos comerciais para exportar mais. Mas produtores do campo costumam protestar.",
+        "america-latina": "Chile, Peru e México assinaram vários acordos comerciais, enquanto o Cone Sul fechou menos tratados.",
+        "global": "Acordos que zeram tarifas barateiam mercadorias, mas geram disputa sobre quem ganha e quem perde vagas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_03": {
+      "q": "Itens vitais como comida, remédios e chips devem ser feitos no país, mesmo custando mais.",
+      "plain": "O país garantiria fábrica própria de coisas essenciais para não depender de fora, ainda que o preço suba.",
+      "analogy": "É como manter uma horta e um kit de remédios em casa para não depender de entregas distantes.",
+      "agree": "Você acha que pandemias e guerras mostram o risco de depender de um só país para remédios ou chips.",
+      "disagree": "Você acha que tentar produzir tudo dentro de casa desperdiça dinheiro e deixa tudo mais caro.",
+      "agreeEx": "EUA e União Europeia dão bilhões para trazer fábricas de chips e remédios de volta.",
+      "disagreeEx": "Países pequenos que compram quase todos os remédios e aparelhos de vários fornecedores.",
+      "note": "Fala só de itens vitais em crises, não de fabricar todo tipo de produto dentro do país.",
+      "ctx": {
+        "brasil": "No Brasil, a falta de insumos na pandemia reforçou planos para fazer mais remédios e vacinas no país.",
+        "estados-unidos": "Nos EUA, leis dão bilhões para construir fábricas de chips e baterias dentro do território americano.",
+        "portugal": "Em Portugal, o país gera energia limpa e parte da comida, mas compra chips e remédios na Europa e Ásia.",
+        "reino-unido": "No Reino Unido, a falta de produtos após crises globais trouxe debates sobre garantir estoques e comida.",
+        "europa": "A União Europeia aprovou metas para fazer mais chips, remédios e painéis solares dentro do continente.",
+        "america-latina": "Na região, países grandes buscam produzir mais remédios e adubos para depender menos de compras de fora.",
+        "global": "Após a pandemia e guerras recentes, muitos países pagam mais caro para fazer itens vitais em casa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_04": {
+      "q": "Empresas de fora devem poder investir e operar negócios no país sob as mesmas regras das firmas locais.",
+      "plain": "Dinheiro e empresas de outros países seriam tratados igual aos locais, sem travas por serem estrangeiros.",
+      "analogy": "É como deixar investidores de outra cidade abrirem lojas no bairro seguindo exatamente a mesma regra.",
+      "agree": "Você acha que empresas de fora trazem tecnologia nova, criam empregos e modernizam a economia.",
+      "disagree": "Você acha que deixar grupos de fora comprarem setores-chave leva lucros e poder de decisão para fora do país.",
+      "agreeEx": "Irlanda e Holanda recebem grandes investimentos de fora sob regras iguais às locais.",
+      "disagreeEx": "Países que vetam vendas para fora ou exigem que um sócio local tenha o controle.",
+      "note": "Empresas de fora ainda seguem todas as leis do país. A dúvida é se têm limites extras.",
+      "ctx": {
+        "brasil": "No Brasil, empresas de fora atuam forte em carros e bancos, mas há limites em áreas como mídia e terras.",
+        "estados-unidos": "Nos EUA, o investimento externo é livre em geral, mas um comitê barra compras ligadas à segurança.",
+        "portugal": "Em Portugal, grandes firmas da China e da Europa compraram fatias de energia e bancos sem travas fortes.",
+        "reino-unido": "No Reino Unido, Londres atrai investidores do mundo todo, embora o governo vigie compras em defesa.",
+        "europa": "A União Europeia abriu portas a investimentos globais, mas passou a barrar compras de fora em portos e luz.",
+        "america-latina": "Na região, países buscam dinheiro de fora para obras e fábricas, mas debatem o controle de riquezas.",
+        "global": "Países disputam dinheiro de fora para gerar vagas, mas vigiam compras de empresas-chave por grupos externos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_05": {
+      "q": "Compras e obras pagas pelo governo devem priorizar produtos feitos dentro do próprio país.",
+      "plain": "Quando o governo comprasse ônibus, remédios ou aço, teria de escolher o que é feito no país.",
+      "analogy": "É como a associação de moradores contratar primeiro os marceneiros do bairro para arrumar o salão.",
+      "agree": "Você acha que o imposto pago pelo povo deve voltar em encomendas e vagas para fábricas locais.",
+      "disagree": "Você acha que fechar compras públicas para firmas locais deixa obras mais caras e reduz a qualidade.",
+      "agreeEx": "Nos EUA, regras de compra pública exigem aço e itens de obras feitos no país.",
+      "disagreeEx": "Acordos que obrigam governos a aceitar ofertas de empresas de fora pelo menor preço.",
+      "note": "Fala apenas das compras feitas com dinheiro do governo, não das compras das famílias nas lojas.",
+      "ctx": {
+        "brasil": "No Brasil, a lei permite pagar um pouco mais em compras do governo por produtos feitos dentro do país.",
+        "estados-unidos": "Nos EUA, a lei de compra americana obriga obras federais a usarem aço, trens e itens feitos no país.",
+        "portugal": "Em Portugal, compras públicas seguem regras europeias e devem aceitar empresas de toda a União Europeia.",
+        "reino-unido": "No Reino Unido, compras do governo costumam buscar o menor preço, mas há pedidos por fábricas locais.",
+        "europa": "Na União Europeia, compras públicas são abertas no bloco, mas discutem travas a firmas subsidiadas de fora.",
+        "america-latina": "Vários países da região usam compras de estatais e obras para manter pedidos para fábricas locais.",
+        "global": "Governos escolhem entre usar compras públicas para apoiar fábricas locais ou pegar o menor preço global."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_06": {
+      "q": "O comércio livre entre países aproxima os povos e reduz o risco de guerras.",
+      "plain": "A ideia é que, quanto mais os países compram e vendem entre si, mais dependem uns dos outros e evitam guerras.",
+      "analogy": "É como cidades vizinhas que vivem de negócios entre si: ninguém quer brigar com seu melhor cliente.",
+      "agree": "Você acha que países que dependem do comércio entre si ganham muito mais cooperando em paz.",
+      "disagree": "Você acha que depender demais de outros países vira arma de pressão em crises de energia ou chips.",
+      "agreeEx": "A União Europeia nasceu ligando França e Alemanha pelo comércio para evitar guerras.",
+      "disagreeEx": "Estratégias recentes em que países reduzem trocas com rivais para evitar depender deles.",
+      "note": "Fala do efeito geral de ligar economias pelo comércio, não de alianças militares.",
+      "ctx": {
+        "brasil": "No Brasil, o país vende comida e minério ao mundo todo e defende manter negócios abertos com vários parceiros.",
+        "estados-unidos": "Nos EUA, a ideia de que comércio aberto traria paz perdeu força diante da disputa com a China.",
+        "portugal": "Em Portugal, a entrada na União Europeia trouxe paz estável, crescimento e forte laço comercial com vizinhos.",
+        "reino-unido": "No Reino Unido, a tradição antiga de comércio aberto defende que trocas criam riqueza para todos.",
+        "europa": "A união europeia de carvão e aço após 1945 mostrou como o comércio conjunto pode afastar guerras.",
+        "america-latina": "Na região, blocos como o Mercosul buscam usar o comércio para aproximar países vizinhos.",
+        "global": "O mundo testa hoje se o comércio global ainda garante paz ou se disputas estão dividindo blocos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_07": {
+      "q": "Firmas locais que fecham fábricas para ir a países de salário baixo devem pagar taxa extra.",
+      "plain": "O governo cobraria uma taxa extra de empresas que trocam fábricas locais por mão de obra barata fora.",
+      "analogy": "É como cobrar uma taxa extra de uma oficina do bairro que fecha aqui para produzir onde a diária é mais barata.",
+      "agree": "Você acha que isso protege cidades operárias e evita uma corrida para pagar salários cada vez menores.",
+      "disagree": "Você acha que empresas precisam cortar custos para competir, e multar mudanças afasta futuros negócios.",
+      "agreeEx": "Debates nos EUA e na Europa propõem taxas extras sobre bens de fábricas levadas fora.",
+      "disagreeEx": "Países que deixam empresas fecharem e abrirem fábricas onde quiserem sem multa.",
+      "note": "Não proíbe a empresa de se mudar, mas cobra uma taxa pelo fechamento das vagas locais.",
+      "ctx": {
+        "brasil": "No Brasil, algumas fábricas mudam para países vizinhos atrás de custos menores, gerando debate sobre vagas.",
+        "estados-unidos": "Nos EUA, a ida de fábricas para o México e a Ásia gerou forte pressão por taxas sobre quem sai.",
+        "portugal": "Em Portugal, regras europeias tentam evitar que empresas peguem verba pública e depois fechem fábricas.",
+        "reino-unido": "No Reino Unido, o fechamento de fábricas antigas levou à perda de empregos no norte do país.",
+        "europa": "Na Europa, sindicatos pedem regras que obriguem empresas a devolver ajudas se levarem fábricas fora.",
+        "america-latina": "O México atraiu muitas fábricas vindas dos EUA, enquanto países do sul temem perder indústrias.",
+        "global": "A mudança de fábricas para países de salários baixos opõe custos menores à defesa de empregos locais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_08": {
+      "q": "O dinheiro e os investimentos devem entrar e sair do país livremente, sem travas do governo.",
+      "plain": "Pessoas e empresas poderiam enviar e trazer dinheiro de fora de forma livre e direta.",
+      "analogy": "É como poder sacar e mandar suas economias para outro banco, sem pedir licença a um inspetor.",
+      "agree": "Você acha que liberdade para o dinheiro atrai investimentos, barateia o crédito e protege poupanças.",
+      "disagree": "Você acha que dinheiro rápido demais entra e sai em crises, fazendo o dólar disparar.",
+      "agreeEx": "Nos EUA, no Reino Unido e na Suíça, o dinheiro entra e sai livre em qualquer moeda.",
+      "disagreeEx": "Países como China e Argentina põem limites duros para mandar dinheiro ao exterior.",
+      "note": "Ainda existem regras contra crimes e lavagem de dinheiro. O debate é sobre limites econômicos.",
+      "ctx": {
+        "brasil": "No Brasil, o dinheiro entra e sai com liberdade relativa, mas há taxas sobre trocas de moeda e compras fora.",
+        "estados-unidos": "Nos EUA, o dólar circula livre sem travas de saída ou entrada, atraindo dinheiro do mundo todo.",
+        "portugal": "Em Portugal, por usar o euro, o dinheiro circula livre para outros países da zona do euro e fora dela.",
+        "reino-unido": "No Reino Unido, Londres atua como grande centro de finanças pela saída e entrada livre de dinheiro.",
+        "europa": "A União Europeia proíbe travas à circulação livre de dinheiro entre seus países membros.",
+        "america-latina": "Na Argentina, limites duros para comprar dólares contrastam com a liberdade no Chile e no Uruguai.",
+        "global": "Países escolhem entre abrir total a saída de dinheiro ou pôr freios contra fugas rápidas em crises."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_09": {
+      "q": "Produtos feitos com leis fracas de ambiente ou trabalho devem pagar taxa extra para entrar.",
+      "plain": "O país cobraria uma taxa na fronteira de itens feitos fora poluindo mais ou pagando muito pouco.",
+      "analogy": "É como exigir que times visitantes sigam as mesmas regras de segurança do torneio para competir.",
+      "agree": "Você acha que isso evita que fábricas locais sérias quebrem para rivais que poluem ou exploram.",
+      "disagree": "Você acha que essas taxas muitas vezes escondem proteção local para barrar vendas de países pobres.",
+      "agreeEx": "A União Europeia criou uma taxa na fronteira sobre aço e cimento bem poluentes.",
+      "disagreeEx": "Países que deixam produtos entrar livres sem checar as leis ambientais de quem fez.",
+      "note": "Não impede o comércio com outros países, mas cobra diferença quando há vantagem por regras fracas.",
+      "ctx": {
+        "brasil": "No Brasil, quem vende soja, carne e aço enfrenta novas exigências verdes da Europa para entrar sem taxas.",
+        "estados-unidos": "Nos EUA, acordos novos passaram a exigir pisos de salário e direitos em fábricas do México.",
+        "portugal": "Em Portugal, itens de fora seguem as regras verdes e de trabalho exigidas nas fronteiras da Europa.",
+        "reino-unido": "O Reino Unido também prepara uma taxa na fronteira sobre aço e cimento de países mais poluentes.",
+        "europa": "A União Europeia barra itens ligados a desmatamento e cobra taxas extras por alta emissão de carbono.",
+        "america-latina": "Países da região criticam taxas verdes da Europa. Eles acham que isso barra suas vendas.",
+        "global": "Novas taxas verdes e trabalhistas na fronteira dividem países ricos que as criam e países em crescimento."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_10": {
+      "q": "O país deve aceitar regras comuns de grupos internacionais para facilitar o comércio no mundo.",
+      "plain": "Regras de segurança, medidas e comércio seriam combinadas entre países, em vez de cada um ter a sua.",
+      "analogy": "É como o mundo inteiro adotar a mesma tomada e o mesmo metro para tudo funcionar sem adaptador.",
+      "agree": "Você acha que regras únicas cortam testes repetidos e ajudam pequenas empresas a vender lá fora.",
+      "disagree": "Você acha que entregar regras a órgãos de fora tira poder dos eleitores e das leis do país.",
+      "agreeEx": "A União Europeia e a OMC criam padrões únicos para facilitar vendas entre países.",
+      "disagreeEx": "Países que exigem que todo item siga só regras feitas por seu parlamento.",
+      "note": "Fala de regras de comércio e qualidade de produtos, não de entrega de território.",
+      "ctx": {
+        "brasil": "No Brasil, o país usa regras da OMC em brigas comerciais, mas mantém normas próprias em vários itens.",
+        "estados-unidos": "Nos EUA, há resistência a deixar juízes da OMC decidirem sobre leis comerciais americanas.",
+        "portugal": "Em Portugal, quase todas as regras de produtos e comércio vêm de acordos comuns da União Europeia.",
+        "reino-unido": "O Reino Unido saiu das regras comuns europeias para criar normas próprias, embora ainda siga muitas.",
+        "europa": "O mercado único europeu funciona porque todos os países aceitam o mesmo padrão para cada produto.",
+        "america-latina": "Na região, normas diferentes entre países vizinhos ainda encarecem e travam vendas locais.",
+        "global": "O mundo debate entre seguir árbitros e regras comuns ou deixar cada país ditar suas normas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_11": {
+      "q": "Um país que está crescendo precisa proteger suas fábricas novas contra gigantes de fora.",
+      "plain": "Indústrias que estão começando receberiam proteção com taxas contra grandes marcas já maduras de fora.",
+      "analogy": "É como colocar times jovens para jogar na própria divisão antes de enfrentar campeões profissionais.",
+      "agree": "Você acha que quase todo país rico hoje protegeu suas fábricas no começo antes de abrir o mercado.",
+      "disagree": "Você acha que a proteção temporária dura décadas e cria empresas acomodadas que cobram caro.",
+      "agreeEx": "EUA no século 19 e Coreia do Sul protegeram suas fábricas novas com taxas.",
+      "disagreeEx": "Países que abriram logo o mercado para firmas locais competirem onde são fortes.",
+      "note": "A ideia é proteger indústrias novas por um tempo para ganharem força, não para sempre.",
+      "ctx": {
+        "brasil": "No Brasil, fábricas cresceram protegidas por taxas altas no século 20. Críticos dizem que durou demais.",
+        "estados-unidos": "Nos EUA do século 19, taxas altas protegeram fábricas jovens contra bens prontos vindos da Inglaterra.",
+        "portugal": "Em Portugal, após entrar na Europa, fábricas antigas tiveram de mudar para competir sem proteção.",
+        "reino-unido": "No Reino Unido, a indústria cresceu antes dos rivais e depois defendeu o comércio aberto no mundo.",
+        "europa": "A Alemanha e outros países usaram taxas no passado para erguer suas fábricas antes de abrir fronteiras.",
+        "america-latina": "Na região, o debate histórico opõe proteger novas fábricas ou focar no que já compete bem, como o campo.",
+        "global": "Economistas ainda debatem esse apoio. Uns veem fábricas novas crescerem, e outros temem firmas acomodadas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_12": {
+      "q": "Pessoas devem poder comprar em sites de fora sem pagar taxas extras de importação.",
+      "plain": "Encomendas pessoais de outros países pagariam o mesmo imposto baixo que compras normais dentro do país.",
+      "analogy": "É como encomendar um livro de outra cidade pelo correio sem pagar um pedágio extra na entrada.",
+      "agree": "Você acha que isso dá acesso a roupas, eletrônicos e peças por preços bem menores às famílias.",
+      "disagree": "Você acha que compras de fora sem taxa pesada quebram lojas locais que geram empregos e pagam impostos.",
+      "agreeEx": "Nos EUA, pacotes pessoais abaixo de 800 dólares entram sem taxa extra de entrada.",
+      "disagreeEx": "Vários países cobram imposto pesado desde o primeiro dólar em compras de sites de fora.",
+      "note": "Não é deixar tudo sem imposto, mas evitar taxa extra punitiva em compras de fora.",
+      "ctx": {
+        "brasil": "No Brasil, compras em sites de fora viraram tema quente, levando o país a cobrar imposto na entrada.",
+        "estados-unidos": "Nos EUA, pacotes abaixo de 800 dólares entram sem taxa, mas lojas locais pressionam para mudar a regra.",
+        "portugal": "Em Portugal, toda compra fora da União Europeia paga o imposto de consumo já na venda desde 2021.",
+        "reino-unido": "No Reino Unido, sites de fora devem cobrar o imposto local na venda para não ter vantagem sobre lojas.",
+        "europa": "A União Europeia acabou com a entrada sem taxa para pacotes baratos da Ásia e estuda cobrar mais.",
+        "america-latina": "Na região, países põem limites de valor ou número de compras por ano em sites de fora.",
+        "global": "O avanço de sites globais levou países do mundo todo a rever taxas sobre pacotes individuais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_13": {
+      "q": "Terras de plantio e fontes de água devem pertencer só a cidadãos e empresas do país.",
+      "plain": "A lei impediria que fundos ou empresas de outros países comprem fazendas grandes e reservas de água locais.",
+      "analogy": "É como manter o quintal e a nascente de água dentro da família, sem vender para quem é de fora.",
+      "agree": "Você acha que isso garante comida e água seguras para o país em crises globais.",
+      "disagree": "Você acha que barrar compradores de fora tira crédito, tecnologia e valor das terras dos produtores.",
+      "agreeEx": "Austrália, Canadá e Nova Zelândia limitam a venda de grandes terras a estrangeiros.",
+      "disagreeEx": "Países onde qualquer firma de fora pode comprar fazendas sob as mesmas regras locais.",
+      "note": "Fala de grandes áreas de plantio e água estratégica, não de casas urbanas ou pequenos terrenos.",
+      "ctx": {
+        "brasil": "No Brasil, a lei limita quanto de terra rural um estrangeiro pode comprar, embora haja projetos para liberar.",
+        "estados-unidos": "Nos EUA, vários estados proibiram governos ou firmas de países rivais de comprarem terras de plantio.",
+        "portugal": "Em Portugal, grupos de fora podem comprar terras livres. Isso gera debate sobre água no Alentejo.",
+        "reino-unido": "No Reino Unido, quase não há limite para estrangeiros comprarem terras, mas a água tem regras próprias.",
+        "europa": "Hungria e Polônia mantêm travas duras contra a venda de fazendas para compradores estrangeiros.",
+        "america-latina": "Na região, grandes compras de terras por fundos de fora geram leis de limite na Argentina e no Brasil.",
+        "global": "A busca global por comida e água levou muitos países a restringirem a venda de terras rurais para fora."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_14": {
+      "q": "Fazer cada peça no país onde sai melhor e mais barata ajuda todo mundo.",
+      "plain": "Celulares, carros e máquinas juntariam peças de vários países em vez de serem feitos inteiros num só lugar.",
+      "analogy": "É como montar uma orquestra com os melhores músicos de várias cidades para tocar melhor juntos.",
+      "agree": "Você acha que dividir tarefas no mundo deixa carros, aparelhos e remédios bem mais baratos e bons.",
+      "disagree": "Você acha que redes globais longas quebram fácil quando há greves, guerras ou falta de navios.",
+      "agreeEx": "Um celular ou avião moderno usa peças feitas em dezenas de países diferentes.",
+      "disagreeEx": "Planos atuais em vários países tentam trazer a produção de itens críticos para casa.",
+      "note": "Não é sobre fechar fábricas locais, mas sobre o valor de produzir em rede com outros países.",
+      "ctx": {
+        "brasil": "No Brasil, fábricas de carros e aparelhos dependem de peças trazidas da Ásia, Europa e EUA para montar itens.",
+        "estados-unidos": "Nos EUA, empresas desenham produtos no país e montam peças na Ásia, mas buscam encurtar rotas.",
+        "portugal": "Em Portugal, fábricas locais fazem peças de carros e aviões ligadas às linhas de montagem da Europa.",
+        "reino-unido": "No Reino Unido, montar carros envolve peças que cruzam o mar várias vezes antes de o carro ficar pronto.",
+        "europa": "A indústria alemã funciona ligada a fábricas de peças no leste europeu e na Ásia, baixando custos.",
+        "america-latina": "O México participa forte das linhas de montagem para os EUA, enquanto a América do Sul integra menos.",
+        "global": "Redes globais de peças baratearam bens, mas crises mostraram o risco de depender de rotas longas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_15": {
+      "q": "O governo deve ajudar com verba o campo e as fábricas para depender menos de fora.",
+      "plain": "O país usaria verba pública para manter fazendas e fábricas locais fortes frente aos rivais de fora.",
+      "analogy": "É como manter uma oficina na cidade com apoio de todos para não ter que rebocar carros para fora.",
+      "agree": "Você acha que isso protege o campo, guarda conhecimento local e evita crises se faltar item de fora.",
+      "disagree": "Você acha que ajudas fixas custam caro ao país, distorcem preços e ferem produtores de fora.",
+      "agreeEx": "A União Europeia e os EUA dão bilhões por ano em apoio direto ao campo.",
+      "disagreeEx": "A Nova Zelândia cortou quase toda ajuda em dinheiro ao campo nos anos 1980.",
+      "note": "Não proíbe comprar de fora, mas usa dinheiro público para sustentar produtores do país.",
+      "ctx": {
+        "brasil": "No Brasil, o campo recebe crédito mais barato pelo Plano Safra, e fábricas pedem apoios parecidos.",
+        "estados-unidos": "Nos EUA, o governo dá bilhões ao campo e passou a pagar também fábricas de energia limpa.",
+        "portugal": "Em Portugal, quem planta no campo depende muito de ajudas anuais vindas da União Europeia.",
+        "reino-unido": "No Reino Unido, após deixar a Europa, o governo trocou parte das ajudas rurais por metas verdes.",
+        "europa": "A União Europeia gasta cerca de um terço de sua verba anual apoiando direto agricultores do bloco.",
+        "america-latina": "Na região, governos criticam ajudas bilionárias de países ricos que derrubam preços do campo.",
+        "global": "Ajudas públicas ao campo e à indústria são comuns em países ricos, mas geram atritos nas regras globais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_16": {
+      "q": "Cinemas, rádios e TVs não devem ter cota obrigatória de filmes e músicas nacionais.",
+      "plain": "Cinemas, rádios e TVs escolheriam o que mostrar pela vontade do público, sem cota mínima de obras locais.",
+      "analogy": "É como deixar a livraria escolher a vitrine pelo gosto dos leitores, sem reservar metade por lei.",
+      "agree": "Você acha que artistas locais têm talento para vencer pelo público sem a lei mandar o que assistir.",
+      "disagree": "Você acha que grandes estúdios de fora esmagam filmes e músicas locais sem uma reserva mínima de espaço.",
+      "agreeEx": "Países que não exigem cotas de filmes ou músicas locais em cinemas e sites.",
+      "disagreeEx": "França, Canadá e Coreia do Sul exigem cotas de obras locais na TV e no cinema.",
+      "note": "Não é contra apoiar cultura local com prêmios ou editais, mas contra obrigar cotas na exibição.",
+      "ctx": {
+        "brasil": "No Brasil, cinemas e canais pagos têm cotas para filmes locais, com debate sobre levar isso ao streaming.",
+        "estados-unidos": "Nos EUA, não existem cotas culturais na tela, já que filmes e músicas americanos dominam o mercado.",
+        "portugal": "Em Portugal, rádios têm cota de música em português e a TV segue regras europeias de obras locais.",
+        "reino-unido": "No Reino Unido, TVs públicas apoiam obras locais em inglês sem barrar obras estrangeiras com cotas.",
+        "europa": "A França e a União Europeia exigem que sites de vídeo tenham ao menos trinta por cento de obras europeias.",
+        "america-latina": "Argentina e Brasil usam cotas de cinema para garantir salas a filmes locais frente a sucessos dos EUA.",
+        "global": "A disputa entre comércio livre e cultura opõe deixar o público escolher ou reservar espaço por lei."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_17": {
+      "q": "Cobrar taxa extra de bens de fora vendidos abaixo do custo com ajuda estatal é justo.",
+      "plain": "Quando outro país banca suas empresas para vender barato demais e quebrar rivais aqui, o governo deve agir.",
+      "analogy": "É como impedir uma rede gigante de vender com prejuízo só para fechar a loja da esquina.",
+      "agree": "Você acha que sem defesa rápida, fábricas locais boas fecham diante de disputa desleal paga por outro país.",
+      "disagree": "Você acha que firmas locais usam essa desculpa fácil para barrar rivais melhores e cobrar mais.",
+      "agreeEx": "Regras da OMC permitem taxas extras quando se prova venda abaixo do custo.",
+      "disagreeEx": "Países que evitam cobrar essas taxas para garantir peças e bens baratos às firmas.",
+      "note": "Não é sobre qualquer produto importado barato, mas sobre venda abaixo do custo para quebrar rivais.",
+      "ctx": {
+        "brasil": "No Brasil, fábricas de aço e pneus recebem taxas extras contra bens da Ásia vendidos abaixo do custo.",
+        "estados-unidos": "Nos EUA, taxas contra vendas abaixo do custo e apoios da China atingem painéis solares e aço.",
+        "portugal": "Em Portugal, queixas contra vendas desleais de fora são tocadas pela União Europeia pelo bloco todo.",
+        "reino-unido": "No Reino Unido, um órgão próprio investiga vendas abaixo do custo para aplicar taxas quando há dano.",
+        "europa": "A União Europeia pôs taxas extras sobre carros elétricos e aço da Ásia apontando ajudas estatais altas.",
+        "america-latina": "México, Brasil e Argentina aplicam taxas contra aço e tecidos asiáticos acusados de venda abaixo do custo.",
+        "global": "Até defensores do comércio livre aceitam taxas contra venda abaixo do custo, mas divergem sobre abusos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_18": {
+      "q": "Comércio aberto com o mundo funciona melhor do que tentar produzir tudo dentro do próprio país.",
+      "plain": "O país ganharia mais integrando sua economia com o mundo do que tentando fechar fronteiras para se bastar.",
+      "analogy": "É como escolher entre fazer negócios na cidade inteira ou tentar fabricar tudo sozinho no quintal.",
+      "agree": "Você acha que a abertura comercial tirou bilhões da pobreza e traz mais tecnologia e produtos bons.",
+      "disagree": "Você acha que abrir tudo deixa o país frágil e só vendendo matérias-primas sem fábrica própria.",
+      "agreeEx": "Chile, Suíça e Singapura abriram suas portas. Todos cresceram com trocas pelo mundo.",
+      "disagreeEx": "Modelos fechados que tentam trocar quase toda compra de fora por produção própria.",
+      "note": "Resume a escolha geral do eixo entre comércio aberto global e proteção interna.",
+      "ctx": {
+        "brasil": "No Brasil, a economia é menos aberta ao comércio global que a média mundial, dividindo quem quer abrir.",
+        "estados-unidos": "Nos EUA, a aposta antiga na abertura global hoje convive com forte pressão para proteger fábricas.",
+        "portugal": "Em Portugal, exportar turismo, serviços e bens na Europa é vital porque o mercado interno é pequeno.",
+        "reino-unido": "No Reino Unido, viver de comércio e finanças globais faz da abertura comercial um pilar antigo.",
+        "europa": "A União Europeia vive do comércio aberto entre vizinhos e com o mundo, mas cria defesas contra choques.",
+        "america-latina": "Na região, países abertos como o Chile trocam muito com o mundo, enquanto os maiores fecham mais.",
+        "global": "Essa é a escolha central do eixo: abrir a economia ao comércio mundial ou focar na produção interna."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_19": {
+      "q": "Dados de cidadãos, bancos e redes de telefonia devem ficar em servidores dentro do país.",
+      "plain": "Informações sensíveis não ficariam em computadores de outro país, mas guardadas e vigiadas pelas leis locais.",
+      "analogy": "É como guardar os documentos do cofre da cidade num prédio local, protegido pelas nossas próprias regras.",
+      "agree": "Você acha que isso impede que governos ou firmas de fora bisbilhotem ou travem serviços vitais.",
+      "disagree": "Você acha que exigir servidores locais divide a rede, encarece a nuvem e trava sites novos.",
+      "agreeEx": "A União Europeia e vários países criam regras para manter dados sensíveis sob leis locais.",
+      "disagreeEx": "Países que deixam dados circularem livres por servidores em qualquer lugar do mundo.",
+      "note": "Fala de dados sensíveis e redes vitais, não de impedir sites ou redes sociais comuns.",
+      "ctx": {
+        "brasil": "No Brasil, leis exigem cuidados para mandar dados pessoais fora e governos guardam certos dados no país.",
+        "estados-unidos": "Nos EUA, empresas de nuvem lideram o mundo, mas o governo barra acesso de rivais a dados sensíveis.",
+        "portugal": "Em Portugal, dados pessoais seguem a lei europeia, que pede proteção igual em servidores de fora.",
+        "reino-unido": "No Reino Unido, dados públicos e bancários têm regras fortes, mas o país defende troca livre em acordos.",
+        "europa": "A União Europeia impõe regras duras para dados em servidores dos EUA e apoia uma nuvem europeia.",
+        "america-latina": "Na região, países adotaram leis de dados inspiradas na Europa, mas sem barrar servidores de fora.",
+        "global": "Com a economia movida a dados, países disputam entre troca livre ou guarda local das informações."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "comercio_20": {
+      "q": "Cortar taxas de máquinas e peças importadas ajuda firmas locais a competir e vender fora.",
+      "plain": "Deixar fábricas locais comprarem máquinas e peças mais baratas de fora daria força para elas exportarem mais.",
+      "analogy": "É como deixar o marceneiro comprar serras melhores de fora sem taxa pesada para fazer móveis melhores.",
+      "agree": "Você acha que fábricas locais perdem clientes lá fora se pagam caro por peças e máquinas protegidas.",
+      "disagree": "Você acha que zerar taxas de máquinas e peças quebra as fábricas locais que fazem esses itens.",
+      "agreeEx": "Países que vendem muito na Ásia e Europa cortam taxas de máquinas de fábricas.",
+      "disagreeEx": "Países que mantêm taxas altas em peças e máquinas para proteger toda a produção local.",
+      "note": "Não é sobre acabar com a fábrica local, mas sobre baratear ferramentas para ela exportar mais.",
+      "ctx": {
+        "brasil": "No Brasil, indústrias reclamam que taxas altas sobre máquinas e peças de fora encarecem o item feito aqui.",
+        "estados-unidos": "Nos EUA, fábricas de carros pedem corte de taxa para peças importadas que não existem lá.",
+        "portugal": "Em Portugal, fábricas compram máquinas da Alemanha e Itália sem taxa na Europa para poder exportar.",
+        "reino-unido": "No Reino Unido, o governo zerou tarifas de dezenas de peças para baixar o custo das fábricas locais.",
+        "europa": "Na Europa, a entrada livre de peças entre membros torna montadoras e fábricas mais baratas e rápidas.",
+        "america-latina": "No México e no Chile, taxas baixas em máquinas ajudaram fábricas e fazendas a vender mais fora.",
+        "global": "Muitos países veem que cobrar taxas altas em máquinas importadas acaba travando suas próprias vendas fora."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

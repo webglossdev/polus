@@ -1,0 +1,80 @@
+[
+  {
+    "id": "estrutura",
+    "label": "Struttura",
+    "leftPole": "Federale",
+    "rightPole": "Unitario"
+  },
+  {
+    "id": "representacao",
+    "label": "Rappresentanza",
+    "leftPole": "Democrazia",
+    "rightPole": "Autocrazia"
+  },
+  {
+    "id": "poder",
+    "label": "Potere",
+    "leftPole": "Sicurezza",
+    "rightPole": "Libertà"
+  },
+  {
+    "id": "imigracao",
+    "label": "Immigrazione",
+    "leftPole": "Assimilazione",
+    "rightPole": "Multiculturalismo"
+  },
+  {
+    "id": "geopolitica",
+    "label": "Geopolitica",
+    "leftPole": "Militarista",
+    "rightPole": "Pacifista"
+  },
+  {
+    "id": "soberania",
+    "label": "Sovranità",
+    "leftPole": "Sovranista",
+    "rightPole": "Multilateralista"
+  },
+  {
+    "id": "economia",
+    "label": "Economia",
+    "leftPole": "Pubblico",
+    "rightPole": "Privato"
+  },
+  {
+    "id": "controle",
+    "label": "Controllo",
+    "leftPole": "Pianificazione",
+    "rightPole": "Libero mercato"
+  },
+  {
+    "id": "comercio",
+    "label": "Commercio",
+    "leftPole": "Protezionismo",
+    "rightPole": "Libero scambio"
+  },
+  {
+    "id": "religiao",
+    "label": "Religione",
+    "leftPole": "Laico",
+    "rightPole": "Confessionale"
+  },
+  {
+    "id": "moral",
+    "label": "Morale",
+    "leftPole": "Progressista",
+    "rightPole": "Tradizionalista"
+  },
+  {
+    "id": "ecologia",
+    "label": "Ecologia",
+    "leftPole": "Conservazione",
+    "rightPole": "Produttivismo"
+  },
+  {
+    "id": "tecnociencia",
+    "label": "Tecnoscienza",
+    "leftPole": "Accelerazione",
+    "rightPole": "Precauzione"
+  }
+]

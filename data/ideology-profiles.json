@@ -1,0 +1,4970 @@
+[
+  {
+    "ideologyId": "marxismo-leninismo",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 27.5,
+      "poder": 75,
+      "imigracao": 26.2,
+      "geopolitica": 76,
+      "soberania": 62,
+      "economia": 93.8,
+      "controle": 92.5,
+      "comercio": 83.8,
+      "religiao": 91.2,
+      "moral": 53.8,
+      "ecologia": 36,
+      "tecnociencia": 78
+    }
+  },
+  {
+    "ideologyId": "socialismo-stalinista",
+    "vector": {
+      "estrutura": 8,
+      "representacao": 10.2,
+      "poder": 96.9,
+      "imigracao": 79.3,
+      "geopolitica": 85.1,
+      "soberania": 92.6,
+      "economia": 93.7,
+      "controle": 92.5,
+      "comercio": 96.7,
+      "religiao": 96.8,
+      "moral": 25,
+      "ecologia": 14.8,
+      "tecnociencia": 85.6
+    }
+  },
+  {
+    "ideologyId": "comunismo-maoista",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 35,
+      "poder": 87.5,
+      "imigracao": 52.5,
+      "geopolitica": 71.3,
+      "soberania": 74,
+      "economia": 92.5,
+      "controle": 88.8,
+      "comercio": 98.8,
+      "religiao": 92.5,
+      "moral": 52.5,
+      "ecologia": 36.9,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "ideologyId": "comunismo-trotskista",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 43.8,
+      "poder": 70,
+      "imigracao": 18.8,
+      "geopolitica": 71.7,
+      "soberania": 67,
+      "economia": 88.8,
+      "controle": 92.5,
+      "comercio": 58.8,
+      "religiao": 85,
+      "moral": 71.2,
+      "ecologia": 38.9,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "socialismo-luxemburguista",
+    "vector": {
+      "estrutura": 66.2,
+      "representacao": 88.8,
+      "poder": 25,
+      "imigracao": 11.2,
+      "geopolitica": 12.6,
+      "soberania": 36,
+      "economia": 93.8,
+      "controle": 83.8,
+      "comercio": 63.7,
+      "religiao": 87.5,
+      "moral": 86.2,
+      "ecologia": 66.8,
+      "tecnociencia": 45
+    }
+  },
+  {
+    "ideologyId": "comunismo-nacional",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 15,
+      "poder": 88.8,
+      "imigracao": 75,
+      "geopolitica": 71.2,
+      "soberania": 65,
+      "economia": 93.8,
+      "controle": 96.2,
+      "comercio": 83.8,
+      "religiao": 75,
+      "moral": 18.8,
+      "ecologia": 18.6,
+      "tecnociencia": 78.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-pol-potista",
+    "vector": {
+      "estrutura": 1.2,
+      "representacao": 12.5,
+      "poder": 96.2,
+      "imigracao": 97.5,
+      "geopolitica": 69.5,
+      "soberania": 69.5,
+      "economia": 86.2,
+      "controle": 88.8,
+      "comercio": 98.8,
+      "religiao": 98.8,
+      "moral": 42.5,
+      "ecologia": 62.3,
+      "tecnociencia": 7.5
+    }
+  },
+  {
+    "ideologyId": "socialismo-denguista",
+    "vector": {
+      "estrutura": 40,
+      "representacao": 16.2,
+      "poder": 85,
+      "imigracao": 68.8,
+      "geopolitica": 56.7,
+      "soberania": 51.5,
+      "economia": 53.8,
+      "controle": 61.3,
+      "comercio": 42.5,
+      "religiao": 75,
+      "moral": 42.5,
+      "ecologia": 29.5,
+      "tecnociencia": 71.2
+    }
+  },
+  {
+    "ideologyId": "socialismo-de-estado",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 26.2,
+      "poder": 92.5,
+      "imigracao": 41.2,
+      "geopolitica": 60,
+      "soberania": 68,
+      "economia": 93.8,
+      "controle": 96.2,
+      "comercio": 80,
+      "religiao": 88.8,
+      "moral": 60,
+      "ecologia": 31.6,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "progressismo-autoritario",
+    "vector": {
+      "estrutura": 11.2,
+      "representacao": 26.2,
+      "poder": 82.5,
+      "imigracao": 32.5,
+      "geopolitica": 51.5,
+      "soberania": 61.8,
+      "economia": 77.5,
+      "controle": 85,
+      "comercio": 66.2,
+      "religiao": 90,
+      "moral": 92.5,
+      "ecologia": 51.4,
+      "tecnociencia": 55
+    }
+  },
+  {
+    "ideologyId": "ecoautoritarismo",
+    "vector": {
+      "estrutura": 13.8,
+      "representacao": 21.2,
+      "poder": 82.5,
+      "imigracao": 33.8,
+      "geopolitica": 26.5,
+      "soberania": 50.3,
+      "economia": 93.8,
+      "controle": 88.8,
+      "comercio": 75,
+      "religiao": 87.5,
+      "moral": 75,
+      "ecologia": 64.9,
+      "tecnociencia": 22.5
+    }
+  },
+  {
+    "ideologyId": "tecnocracia-de-esquerda",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 37.5,
+      "poder": 43.8,
+      "imigracao": 27.5,
+      "geopolitica": 29.1,
+      "soberania": 43.5,
+      "economia": 82.5,
+      "controle": 80,
+      "comercio": 67.5,
+      "religiao": 86.2,
+      "moral": 73.8,
+      "ecologia": 66,
+      "tecnociencia": 82
+    }
+  },
+  {
+    "ideologyId": "nacional-bolchevismo",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 23.3,
+      "poder": 73.1,
+      "imigracao": 74.5,
+      "geopolitica": 87.3,
+      "soberania": 85.8,
+      "economia": 87.7,
+      "controle": 92.5,
+      "comercio": 87.1,
+      "religiao": 71.8,
+      "moral": 35.7,
+      "ecologia": 27.5,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "ideologyId": "socialismo-strasserista",
+    "vector": {
+      "estrutura": 55.6,
+      "representacao": 18.6,
+      "poder": 85,
+      "imigracao": 96.8,
+      "geopolitica": 77.7,
+      "soberania": 80.3,
+      "economia": 84,
+      "controle": 93.3,
+      "comercio": 91.1,
+      "religiao": 18.8,
+      "moral": 6.5,
+      "ecologia": 42,
+      "tecnociencia": 32.1
+    }
+  },
+  {
+    "ideologyId": "fascismo",
+    "vector": {
+      "estrutura": 0.9,
+      "representacao": 9,
+      "poder": 94.5,
+      "imigracao": 92.4,
+      "geopolitica": 97,
+      "soberania": 94,
+      "economia": 73.3,
+      "controle": 87.3,
+      "comercio": 95.9,
+      "religiao": 49.1,
+      "moral": 17.9,
+      "ecologia": 28,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "ideologyId": "nacional-socialismo",
+    "vector": {
+      "estrutura": 5,
+      "representacao": 7.5,
+      "poder": 91.2,
+      "imigracao": 100,
+      "geopolitica": 96.5,
+      "soberania": 92.5,
+      "economia": 47.5,
+      "controle": 78.8,
+      "comercio": 96.2,
+      "religiao": 38.8,
+      "moral": 11.2,
+      "ecologia": 17.7,
+      "tecnociencia": 76.2
+    }
+  },
+  {
+    "ideologyId": "falangismo",
+    "vector": {
+      "estrutura": 18.7,
+      "representacao": 26.9,
+      "poder": 77.9,
+      "imigracao": 80.1,
+      "geopolitica": 69,
+      "soberania": 67,
+      "economia": 71,
+      "controle": 76.6,
+      "comercio": 80.4,
+      "religiao": 9.3,
+      "moral": 10.1,
+      "ecologia": 34.5,
+      "tecnociencia": 49.9
+    }
+  },
+  {
+    "ideologyId": "nacional-sindicalismo",
+    "vector": {
+      "estrutura": 13.8,
+      "representacao": 22.5,
+      "poder": 83.8,
+      "imigracao": 88.8,
+      "geopolitica": 80.4,
+      "soberania": 82.8,
+      "economia": 60,
+      "controle": 78.8,
+      "comercio": 88.8,
+      "religiao": 22.5,
+      "moral": 18.8,
+      "ecologia": 29.2,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "ideologyId": "integralismo-brasileiro",
+    "vector": {
+      "estrutura": 16.2,
+      "representacao": 20,
+      "poder": 83.8,
+      "imigracao": 76.2,
+      "geopolitica": 78.3,
+      "soberania": 78,
+      "economia": 51.2,
+      "controle": 70,
+      "comercio": 82.5,
+      "religiao": 7.5,
+      "moral": 8.8,
+      "ecologia": 39.8,
+      "tecnociencia": 37.5
+    }
+  },
+  {
+    "ideologyId": "capitalismo-autoritario",
+    "vector": {
+      "estrutura": 13.8,
+      "representacao": 13.8,
+      "poder": 87.5,
+      "imigracao": 73.8,
+      "geopolitica": 75.9,
+      "soberania": 64.5,
+      "economia": 32.5,
+      "controle": 52.5,
+      "comercio": 45,
+      "religiao": 40,
+      "moral": 15,
+      "ecologia": 16.6,
+      "tecnociencia": 81.2
+    }
+  },
+  {
+    "ideologyId": "capitalismo-nacional",
+    "vector": {
+      "estrutura": 13.8,
+      "representacao": 27.5,
+      "poder": 80,
+      "imigracao": 77.5,
+      "geopolitica": 76.6,
+      "soberania": 78,
+      "economia": 51.2,
+      "controle": 78.8,
+      "comercio": 82.5,
+      "religiao": 16.2,
+      "moral": 12.5,
+      "ecologia": 19.5,
+      "tecnociencia": 77.5
+    }
+  },
+  {
+    "ideologyId": "alt-right",
+    "vector": {
+      "estrutura": 15,
+      "representacao": 23.8,
+      "poder": 67.5,
+      "imigracao": 97.5,
+      "geopolitica": 73.6,
+      "soberania": 74.3,
+      "economia": 30,
+      "controle": 25,
+      "comercio": 90,
+      "religiao": 13.8,
+      "moral": 5,
+      "ecologia": 20.8,
+      "tecnociencia": 76.2
+    }
+  },
+  {
+    "ideologyId": "alt-lite",
+    "vector": {
+      "estrutura": 40,
+      "representacao": 38.8,
+      "poder": 56.2,
+      "imigracao": 85,
+      "geopolitica": 72.3,
+      "soberania": 70.5,
+      "economia": 43.8,
+      "controle": 40,
+      "comercio": 82.5,
+      "religiao": 17.5,
+      "moral": 13.8,
+      "ecologia": 34.9,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "ideologyId": "aceleracionismo-de-direita",
+    "vector": {
+      "estrutura": 74.4,
+      "representacao": 19.8,
+      "poder": 42.4,
+      "imigracao": 79.3,
+      "geopolitica": 75.9,
+      "soberania": 49.8,
+      "economia": 23.2,
+      "controle": 21.8,
+      "comercio": 29.1,
+      "religiao": 78.9,
+      "moral": 32.1,
+      "ecologia": 22,
+      "tecnociencia": 96
+    }
+  },
+  {
+    "ideologyId": "neoconservadorismo",
+    "vector": {
+      "estrutura": 36.2,
+      "representacao": 68.8,
+      "poder": 65,
+      "imigracao": 70,
+      "geopolitica": 75,
+      "soberania": 64,
+      "economia": 31.2,
+      "controle": 37.5,
+      "comercio": 47.5,
+      "religiao": 37.5,
+      "moral": 31.2,
+      "ecologia": 36.1,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "ideologyId": "monarquismo-absoluto",
+    "vector": {
+      "estrutura": 1.2,
+      "representacao": 6.2,
+      "poder": 81.5,
+      "imigracao": 82.5,
+      "geopolitica": 81.2,
+      "soberania": 82.2,
+      "economia": 52.5,
+      "controle": 83.8,
+      "comercio": 83.8,
+      "religiao": 6.2,
+      "moral": 7.5,
+      "ecologia": 29,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-autoritario",
+    "vector": {
+      "estrutura": 8.8,
+      "representacao": 25,
+      "poder": 87.5,
+      "imigracao": 86.2,
+      "geopolitica": 82,
+      "soberania": 82.2,
+      "economia": 52.5,
+      "controle": 81.2,
+      "comercio": 83.8,
+      "religiao": 6.2,
+      "moral": 7.5,
+      "ecologia": 28.5,
+      "tecnociencia": 56.2
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-nacional",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 62.5,
+      "poder": 62.5,
+      "imigracao": 78.8,
+      "geopolitica": 59.2,
+      "soberania": 66,
+      "economia": 45,
+      "controle": 55,
+      "comercio": 75,
+      "religiao": 16.2,
+      "moral": 11.2,
+      "ecologia": 38.5,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-paternalista",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 61.3,
+      "poder": 62.5,
+      "imigracao": 58.8,
+      "geopolitica": 45.6,
+      "soberania": 52.8,
+      "economia": 57.5,
+      "controle": 65,
+      "comercio": 58.8,
+      "religiao": 25,
+      "moral": 20,
+      "ecologia": 40.7,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "ideologyId": "fundamentalismo-religioso",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 23.8,
+      "poder": 87.5,
+      "imigracao": 88.8,
+      "geopolitica": 78.3,
+      "soberania": 79.5,
+      "economia": 52.5,
+      "controle": 78.8,
+      "comercio": 82.5,
+      "religiao": 1.2,
+      "moral": 5,
+      "ecologia": 32.6,
+      "tecnociencia": 47.5
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-etnico",
+    "vector": {
+      "estrutura": 11.2,
+      "representacao": 17.5,
+      "poder": 87.5,
+      "imigracao": 95,
+      "geopolitica": 75.3,
+      "soberania": 76.8,
+      "economia": 46.2,
+      "controle": 75,
+      "comercio": 88.8,
+      "religiao": 15,
+      "moral": 10,
+      "ecologia": 27,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-cultural",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 72.5,
+      "poder": 68.8,
+      "imigracao": 66.2,
+      "geopolitica": 51.7,
+      "soberania": 58,
+      "economia": 57.5,
+      "controle": 62.5,
+      "comercio": 66.2,
+      "religiao": 41.2,
+      "moral": 17.5,
+      "ecologia": 31.9,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "ideologyId": "neorreacionarismo",
+    "vector": {
+      "estrutura": 80.6,
+      "representacao": 10.2,
+      "poder": 56.4,
+      "imigracao": 81.7,
+      "geopolitica": 57.3,
+      "soberania": 38.2,
+      "economia": 19.6,
+      "controle": 27.8,
+      "comercio": 31.5,
+      "religiao": 39.6,
+      "moral": 26.2,
+      "ecologia": 25.3,
+      "tecnociencia": 81.8
+    }
+  },
+  {
+    "ideologyId": "cameralismo",
+    "vector": {
+      "estrutura": 6.2,
+      "representacao": 5,
+      "poder": 86.2,
+      "imigracao": 37.5,
+      "geopolitica": 36,
+      "soberania": 58.5,
+      "economia": 62.5,
+      "controle": 86.2,
+      "comercio": 82.5,
+      "religiao": 48.8,
+      "moral": 25,
+      "ecologia": 29,
+      "tecnociencia": 63.7
+    }
+  },
+  {
+    "ideologyId": "corporativismo",
+    "vector": {
+      "estrutura": 16.2,
+      "representacao": 22.5,
+      "poder": 73.8,
+      "imigracao": 73.8,
+      "geopolitica": 64.2,
+      "soberania": 70,
+      "economia": 61.3,
+      "controle": 72.5,
+      "comercio": 77.5,
+      "religiao": 18.8,
+      "moral": 23.8,
+      "ecologia": 37.3,
+      "tecnociencia": 52.5
+    }
+  },
+  {
+    "ideologyId": "reacionarismo",
+    "vector": {
+      "estrutura": 12.5,
+      "representacao": 11.2,
+      "poder": 81.2,
+      "imigracao": 91.2,
+      "geopolitica": 80.8,
+      "soberania": 83.5,
+      "economia": 51.2,
+      "controle": 75,
+      "comercio": 88.8,
+      "religiao": 2.5,
+      "moral": 5,
+      "ecologia": 51.8,
+      "tecnociencia": 15
+    }
+  },
+  {
+    "ideologyId": "quarta-teoria-politica",
+    "vector": {
+      "estrutura": 15,
+      "representacao": 20,
+      "poder": 78.8,
+      "imigracao": 88.8,
+      "geopolitica": 87.4,
+      "soberania": 83.5,
+      "economia": 66.2,
+      "controle": 71.2,
+      "comercio": 85,
+      "religiao": 6.2,
+      "moral": 12.5,
+      "ecologia": 43.8,
+      "tecnociencia": 33.8
+    }
+  },
+  {
+    "ideologyId": "democracia-nacional",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 72.5,
+      "poder": 66.2,
+      "imigracao": 72.5,
+      "geopolitica": 57.2,
+      "soberania": 65.2,
+      "economia": 57.5,
+      "controle": 65,
+      "comercio": 71.2,
+      "religiao": 37.5,
+      "moral": 21.2,
+      "ecologia": 35.4,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "ideologyId": "bioconservadorismo",
+    "vector": {
+      "estrutura": 45,
+      "representacao": 71.2,
+      "poder": 53.8,
+      "imigracao": 53.8,
+      "geopolitica": 21.8,
+      "soberania": 41.5,
+      "economia": 62.5,
+      "controle": 53.8,
+      "comercio": 62.5,
+      "religiao": 45,
+      "moral": 28.7,
+      "ecologia": 62,
+      "tecnociencia": 10
+    }
+  },
+  {
+    "ideologyId": "tecnocracia-de-direita",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 22.5,
+      "poder": 68.8,
+      "imigracao": 66.2,
+      "geopolitica": 65.1,
+      "soberania": 64.5,
+      "economia": 31.2,
+      "controle": 41.2,
+      "comercio": 56.2,
+      "religiao": 83.8,
+      "moral": 42.5,
+      "ecologia": 34,
+      "tecnociencia": 88
+    }
+  },
+  {
+    "ideologyId": "democracia-crista",
+    "vector": {
+      "estrutura": 55,
+      "representacao": 77.5,
+      "poder": 55,
+      "imigracao": 40,
+      "geopolitica": 31.4,
+      "soberania": 38.4,
+      "economia": 52,
+      "controle": 52,
+      "comercio": 38,
+      "religiao": 27.5,
+      "moral": 38.8,
+      "ecologia": 44,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-cristao",
+    "vector": {
+      "estrutura": 33.8,
+      "representacao": 66.2,
+      "poder": 65,
+      "imigracao": 67.5,
+      "geopolitica": 48.8,
+      "soberania": 58.2,
+      "economia": 48.8,
+      "controle": 41.2,
+      "comercio": 68.8,
+      "religiao": 10,
+      "moral": 10,
+      "ecologia": 40.4,
+      "tecnociencia": 43.8
+    }
+  },
+  {
+    "ideologyId": "republicanismo",
+    "vector": {
+      "estrutura": 58.8,
+      "representacao": 84,
+      "poder": 42,
+      "imigracao": 37.5,
+      "geopolitica": 32.2,
+      "soberania": 44.2,
+      "economia": 52,
+      "controle": 50,
+      "comercio": 52.5,
+      "religiao": 75,
+      "moral": 72.5,
+      "ecologia": 51.7,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "ideologyId": "monarquismo-constitucional",
+    "vector": {
+      "estrutura": 31.2,
+      "representacao": 58,
+      "poder": 45,
+      "imigracao": 45,
+      "geopolitica": 36.9,
+      "soberania": 50,
+      "economia": 56.2,
+      "controle": 47.5,
+      "comercio": 53.8,
+      "religiao": 55,
+      "moral": 34,
+      "ecologia": 42.9,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "ideologyId": "neoliberalismo",
+    "vector": {
+      "estrutura": 56,
+      "representacao": 70,
+      "poder": 44,
+      "imigracao": 31.2,
+      "geopolitica": 38.1,
+      "soberania": 28,
+      "economia": 16,
+      "controle": 16,
+      "comercio": 14,
+      "religiao": 77.5,
+      "moral": 54,
+      "ecologia": 38,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "ideologyId": "ordoliberalismo",
+    "vector": {
+      "estrutura": 56.9,
+      "representacao": 81.1,
+      "poder": 49.6,
+      "imigracao": 60,
+      "geopolitica": 40.2,
+      "soberania": 38.8,
+      "economia": 42.5,
+      "controle": 35.4,
+      "comercio": 28.2,
+      "religiao": 35.3,
+      "moral": 30.1,
+      "ecologia": 49.7,
+      "tecnociencia": 41.7
+    }
+  },
+  {
+    "ideologyId": "distributismo",
+    "vector": {
+      "estrutura": 80,
+      "representacao": 80,
+      "poder": 45,
+      "imigracao": 56.2,
+      "geopolitica": 29.6,
+      "soberania": 47.7,
+      "economia": 60,
+      "controle": 51.2,
+      "comercio": 72.5,
+      "religiao": 22.5,
+      "moral": 30,
+      "ecologia": 59.8,
+      "tecnociencia": 25
+    }
+  },
+  {
+    "ideologyId": "tecnocracia",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 37.5,
+      "poder": 47.5,
+      "imigracao": 43.8,
+      "geopolitica": 43.8,
+      "soberania": 32,
+      "economia": 52.5,
+      "controle": 56.2,
+      "comercio": 42.5,
+      "religiao": 75,
+      "moral": 66.2,
+      "ecologia": 58,
+      "tecnociencia": 84
+    }
+  },
+  {
+    "ideologyId": "comunitarismo",
+    "vector": {
+      "estrutura": 65,
+      "representacao": 83.8,
+      "poder": 58.8,
+      "imigracao": 47.5,
+      "geopolitica": 26.3,
+      "soberania": 38.1,
+      "economia": 58,
+      "controle": 56,
+      "comercio": 52,
+      "religiao": 38.8,
+      "moral": 43.8,
+      "ecologia": 59.1,
+      "tecnociencia": 27.5
+    }
+  },
+  {
+    "ideologyId": "liberalismo",
+    "vector": {
+      "estrutura": 70,
+      "representacao": 78.8,
+      "poder": 20,
+      "imigracao": 36.2,
+      "geopolitica": 34,
+      "soberania": 34.8,
+      "economia": 28.7,
+      "controle": 25,
+      "comercio": 21.2,
+      "religiao": 62.5,
+      "moral": 68.8,
+      "ecologia": 51.1,
+      "tecnociencia": 67.5
+    }
+  },
+  {
+    "ideologyId": "liberalismo-classico",
+    "vector": {
+      "estrutura": 68,
+      "representacao": 76,
+      "poder": 28,
+      "imigracao": 27.5,
+      "geopolitica": 26.9,
+      "soberania": 28.2,
+      "economia": 22,
+      "controle": 20,
+      "comercio": 18,
+      "religiao": 72.5,
+      "moral": 56,
+      "ecologia": 42.8,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "ideologyId": "libertarianismo",
+    "vector": {
+      "estrutura": 87.5,
+      "representacao": 83.8,
+      "poder": 3.8,
+      "imigracao": 21.2,
+      "geopolitica": 18,
+      "soberania": 66,
+      "economia": 7.5,
+      "controle": 2.5,
+      "comercio": 7.5,
+      "religiao": 71.2,
+      "moral": 65,
+      "ecologia": 36,
+      "tecnociencia": 80
+    }
+  },
+  {
+    "ideologyId": "liberalismo-verde",
+    "vector": {
+      "estrutura": 68.8,
+      "representacao": 81.2,
+      "poder": 27.5,
+      "imigracao": 28.7,
+      "geopolitica": 25.5,
+      "soberania": 26,
+      "economia": 50,
+      "controle": 33.8,
+      "comercio": 18.8,
+      "religiao": 76.2,
+      "moral": 77.5,
+      "ecologia": 82,
+      "tecnociencia": 66
+    }
+  },
+  {
+    "ideologyId": "liberalismo-social",
+    "vector": {
+      "estrutura": 40,
+      "representacao": 83.8,
+      "poder": 33.8,
+      "imigracao": 30,
+      "geopolitica": 30,
+      "soberania": 24,
+      "economia": 60,
+      "controle": 56.2,
+      "comercio": 40,
+      "religiao": 70,
+      "moral": 75,
+      "ecologia": 74,
+      "tecnociencia": 68
+    }
+  },
+  {
+    "ideologyId": "liberalismo-conservador",
+    "vector": {
+      "estrutura": 45,
+      "representacao": 67.5,
+      "poder": 38.8,
+      "imigracao": 56.2,
+      "geopolitica": 56.8,
+      "soberania": 46.5,
+      "economia": 21.2,
+      "controle": 16.2,
+      "comercio": 26.2,
+      "religiao": 31.2,
+      "moral": 33.8,
+      "ecologia": 39.3,
+      "tecnociencia": 66.2
+    }
+  },
+  {
+    "ideologyId": "geolibertarianismo",
+    "vector": {
+      "estrutura": 76.8,
+      "representacao": 81.9,
+      "poder": 13.7,
+      "imigracao": 10.2,
+      "geopolitica": 15.6,
+      "soberania": 11.9,
+      "economia": 41,
+      "controle": 12.3,
+      "comercio": 0.6,
+      "religiao": 71.9,
+      "moral": 53.8,
+      "ecologia": 42.6,
+      "tecnociencia": 78.4
+    }
+  },
+  {
+    "ideologyId": "liberalismo-de-estado",
+    "vector": {
+      "estrutura": 45,
+      "representacao": 81.2,
+      "poder": 38.8,
+      "imigracao": 33.8,
+      "geopolitica": 34,
+      "soberania": 44.3,
+      "economia": 57.5,
+      "controle": 62.5,
+      "comercio": 45,
+      "religiao": 73.8,
+      "moral": 80,
+      "ecologia": 56.3,
+      "tecnociencia": 56.2
+    }
+  },
+  {
+    "ideologyId": "ambientalismo",
+    "vector": {
+      "estrutura": 52.5,
+      "representacao": 78.8,
+      "poder": 35,
+      "imigracao": 27.5,
+      "geopolitica": 24.7,
+      "soberania": 28,
+      "economia": 60,
+      "controle": 64,
+      "comercio": 48,
+      "religiao": 66.2,
+      "moral": 73.8,
+      "ecologia": 88,
+      "tecnociencia": 48
+    }
+  },
+  {
+    "ideologyId": "conservadorismo",
+    "vector": {
+      "estrutura": 38.8,
+      "representacao": 66,
+      "poder": 62,
+      "imigracao": 70,
+      "geopolitica": 61.6,
+      "soberania": 56,
+      "economia": 34,
+      "controle": 38,
+      "comercio": 50,
+      "religiao": 26,
+      "moral": 24,
+      "ecologia": 41.1,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "ideologyId": "progressismo",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 83.8,
+      "poder": 35,
+      "imigracao": 22.5,
+      "geopolitica": 26.5,
+      "soberania": 39.8,
+      "economia": 64,
+      "controle": 64,
+      "comercio": 48.8,
+      "religiao": 76.2,
+      "moral": 82.5,
+      "ecologia": 56.7,
+      "tecnociencia": 58
+    }
+  },
+  {
+    "ideologyId": "nacionalismo",
+    "vector": {
+      "estrutura": 23.8,
+      "representacao": 51.2,
+      "poder": 67.5,
+      "imigracao": 75,
+      "geopolitica": 70.4,
+      "soberania": 72.3,
+      "economia": 50,
+      "controle": 61.3,
+      "comercio": 77.5,
+      "religiao": 41.2,
+      "moral": 31.2,
+      "ecologia": 36.3,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-civico",
+    "vector": {
+      "estrutura": 48.8,
+      "representacao": 83.8,
+      "poder": 31.2,
+      "imigracao": 38.8,
+      "geopolitica": 30.6,
+      "soberania": 42.7,
+      "economia": 65,
+      "controle": 57.5,
+      "comercio": 48.8,
+      "religiao": 76.2,
+      "moral": 76.2,
+      "ecologia": 56.9,
+      "tecnociencia": 56.2
+    }
+  },
+  {
+    "ideologyId": "indigenismo",
+    "vector": {
+      "estrutura": 80,
+      "representacao": 90,
+      "poder": 28.7,
+      "imigracao": 21.2,
+      "geopolitica": 12.6,
+      "soberania": 37.5,
+      "economia": 83.8,
+      "controle": 80,
+      "comercio": 67.5,
+      "religiao": 68.8,
+      "moral": 83.8,
+      "ecologia": 79.9,
+      "tecnociencia": 18.8
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-socialista",
+    "vector": {
+      "estrutura": 12.5,
+      "representacao": 42.5,
+      "poder": 82.5,
+      "imigracao": 67.5,
+      "geopolitica": 56.8,
+      "soberania": 68.5,
+      "economia": 90,
+      "controle": 91.2,
+      "comercio": 81.2,
+      "religiao": 23.8,
+      "moral": 20,
+      "ecologia": 40.8,
+      "tecnociencia": 41.2
+    }
+  },
+  {
+    "ideologyId": "anarquismo",
+    "vector": {
+      "estrutura": 91.2,
+      "representacao": 83.8,
+      "poder": 6.2,
+      "imigracao": 15,
+      "geopolitica": 8.5,
+      "soberania": 26,
+      "economia": 77.5,
+      "controle": 45,
+      "comercio": 42.5,
+      "religiao": 90,
+      "moral": 90,
+      "ecologia": 74.3,
+      "tecnociencia": 40
+    }
+  },
+  {
+    "ideologyId": "anarcocomunismo",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 88.8,
+      "poder": 7.5,
+      "imigracao": 5,
+      "geopolitica": 6.8,
+      "soberania": 31.5,
+      "economia": 90,
+      "controle": 81.2,
+      "comercio": 60,
+      "religiao": 88.8,
+      "moral": 90,
+      "ecologia": 73.3,
+      "tecnociencia": 41.2
+    }
+  },
+  {
+    "ideologyId": "anarcossindicalismo",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 88.8,
+      "poder": 10,
+      "imigracao": 7.5,
+      "geopolitica": 4.3,
+      "soberania": 18.5,
+      "economia": 83.8,
+      "controle": 78.8,
+      "comercio": 35,
+      "religiao": 91.2,
+      "moral": 88.8,
+      "ecologia": 76.6,
+      "tecnociencia": 33.8
+    }
+  },
+  {
+    "ideologyId": "sindicalismo",
+    "vector": {
+      "estrutura": 66.2,
+      "representacao": 91.2,
+      "poder": 21.2,
+      "imigracao": 11.2,
+      "geopolitica": 9.3,
+      "soberania": 34,
+      "economia": 92.5,
+      "controle": 82.5,
+      "comercio": 66.2,
+      "religiao": 87.5,
+      "moral": 81.2,
+      "ecologia": 73.9,
+      "tecnociencia": 31.2
+    }
+  },
+  {
+    "ideologyId": "socialismo-libertario",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 90,
+      "poder": 13.8,
+      "imigracao": 10,
+      "geopolitica": 4.3,
+      "soberania": 27.5,
+      "economia": 85,
+      "controle": 75,
+      "comercio": 57.5,
+      "religiao": 91.2,
+      "moral": 91.2,
+      "ecologia": 73.7,
+      "tecnociencia": 38.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-de-mercado",
+    "vector": {
+      "estrutura": 41.2,
+      "representacao": 78.8,
+      "poder": 33.8,
+      "imigracao": 30,
+      "geopolitica": 31.7,
+      "soberania": 37.1,
+      "economia": 76,
+      "controle": 46,
+      "comercio": 44,
+      "religiao": 70,
+      "moral": 71.2,
+      "ecologia": 57.9,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "ideologyId": "mutualismo",
+    "vector": {
+      "estrutura": 97.5,
+      "representacao": 86.2,
+      "poder": 3.8,
+      "imigracao": 8.8,
+      "geopolitica": 3.8,
+      "soberania": 18.2,
+      "economia": 55,
+      "controle": 22.5,
+      "comercio": 36.2,
+      "religiao": 91.2,
+      "moral": 40,
+      "ecologia": 64.3,
+      "tecnociencia": 36.2
+    }
+  },
+  {
+    "ideologyId": "minarco-mutualismo",
+    "vector": {
+      "estrutura": 91.2,
+      "representacao": 91.2,
+      "poder": 7.5,
+      "imigracao": 11.2,
+      "geopolitica": 10.4,
+      "soberania": 9.3,
+      "economia": 45,
+      "controle": 10,
+      "comercio": 10,
+      "religiao": 91.2,
+      "moral": 40,
+      "ecologia": 48.5,
+      "tecnociencia": 63.7
+    }
+  },
+  {
+    "ideologyId": "comunalismo",
+    "vector": {
+      "estrutura": 97.5,
+      "representacao": 90,
+      "poder": 15,
+      "imigracao": 7.5,
+      "geopolitica": 3.4,
+      "soberania": 33.5,
+      "economia": 91.2,
+      "controle": 86.2,
+      "comercio": 76.2,
+      "religiao": 91.2,
+      "moral": 87.5,
+      "ecologia": 76.7,
+      "tecnociencia": 31.2
+    }
+  },
+  {
+    "ideologyId": "socialismo-cristao",
+    "vector": {
+      "estrutura": 77.5,
+      "representacao": 35,
+      "poder": 72.5,
+      "imigracao": 31.2,
+      "geopolitica": 70,
+      "soberania": 65.2,
+      "economia": 88.8,
+      "controle": 78.8,
+      "comercio": 78.8,
+      "religiao": 11.2,
+      "moral": 23.8,
+      "ecologia": 53.4,
+      "tecnociencia": 23.8
+    }
+  },
+  {
+    "ideologyId": "trabalhismo-cristao",
+    "vector": {
+      "estrutura": 56,
+      "representacao": 82.5,
+      "poder": 52.5,
+      "imigracao": 31.2,
+      "geopolitica": 21.5,
+      "soberania": 38.9,
+      "economia": 62,
+      "controle": 62,
+      "comercio": 54,
+      "religiao": 27.5,
+      "moral": 40,
+      "ecologia": 53.9,
+      "tecnociencia": 37.5
+    }
+  },
+  {
+    "ideologyId": "social-democracia-crista",
+    "vector": {
+      "estrutura": 42.5,
+      "representacao": 82.5,
+      "poder": 50,
+      "imigracao": 22.5,
+      "geopolitica": 14.7,
+      "soberania": 34.3,
+      "economia": 68,
+      "controle": 64,
+      "comercio": 54,
+      "religiao": 28.7,
+      "moral": 43.8,
+      "ecologia": 58.8,
+      "tecnociencia": 31.2
+    }
+  },
+  {
+    "ideologyId": "social-democracia",
+    "vector": {
+      "estrutura": 45,
+      "representacao": 86,
+      "poder": 36.2,
+      "imigracao": 32.5,
+      "geopolitica": 31.4,
+      "soberania": 26,
+      "economia": 62,
+      "controle": 56,
+      "comercio": 38,
+      "religiao": 73.8,
+      "moral": 71.2,
+      "ecologia": 76,
+      "tecnociencia": 62
+    }
+  },
+  {
+    "ideologyId": "socialismo",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 62.5,
+      "poder": 38.8,
+      "imigracao": 17.5,
+      "geopolitica": 24.6,
+      "soberania": 41.3,
+      "economia": 87.5,
+      "controle": 86.2,
+      "comercio": 67.5,
+      "religiao": 85,
+      "moral": 73.8,
+      "ecologia": 47.9,
+      "tecnociencia": 68.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-liberal",
+    "vector": {
+      "estrutura": 53.8,
+      "representacao": 87.5,
+      "poder": 30,
+      "imigracao": 22.5,
+      "geopolitica": 27.3,
+      "soberania": 38.8,
+      "economia": 68.8,
+      "controle": 66.2,
+      "comercio": 42.5,
+      "religiao": 68.8,
+      "moral": 82.5,
+      "ecologia": 61.5,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "ideologyId": "libertarianismo-social",
+    "vector": {
+      "estrutura": 91.2,
+      "representacao": 92.5,
+      "poder": 5,
+      "imigracao": 7.5,
+      "geopolitica": 5.9,
+      "soberania": 22.5,
+      "economia": 90,
+      "controle": 77.5,
+      "comercio": 45,
+      "religiao": 91.2,
+      "moral": 88.8,
+      "ecologia": 68.7,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "ideologyId": "ecossocialismo",
+    "vector": {
+      "estrutura": 61.3,
+      "representacao": 90,
+      "poder": 31.2,
+      "imigracao": 12.5,
+      "geopolitica": 15.3,
+      "soberania": 43.5,
+      "economia": 82,
+      "controle": 78,
+      "comercio": 71.2,
+      "religiao": 85,
+      "moral": 88.8,
+      "ecologia": 75.6,
+      "tecnociencia": 28
+    }
+  },
+  {
+    "ideologyId": "ecologia-profunda",
+    "vector": {
+      "estrutura": 86.2,
+      "representacao": 91.2,
+      "poder": 28.7,
+      "imigracao": 18.8,
+      "geopolitica": 7.2,
+      "soberania": 35,
+      "economia": 86.2,
+      "controle": 81.2,
+      "comercio": 80,
+      "religiao": 83.8,
+      "moral": 85,
+      "ecologia": 97,
+      "tecnociencia": 14
+    }
+  },
+  {
+    "ideologyId": "anarquismo-agrario",
+    "vector": {
+      "estrutura": 95,
+      "representacao": 87.5,
+      "poder": 6.2,
+      "imigracao": 13.8,
+      "geopolitica": 3.4,
+      "soberania": 31.5,
+      "economia": 86.2,
+      "controle": 68.8,
+      "comercio": 71.2,
+      "religiao": 45,
+      "moral": 40,
+      "ecologia": 78.3,
+      "tecnociencia": 10
+    }
+  },
+  {
+    "ideologyId": "anarquismo-verde",
+    "vector": {
+      "estrutura": 96.2,
+      "representacao": 88.8,
+      "poder": 10,
+      "imigracao": 10,
+      "geopolitica": 4,
+      "soberania": 40,
+      "economia": 83.8,
+      "controle": 66.2,
+      "comercio": 70,
+      "religiao": 88.8,
+      "moral": 88.8,
+      "ecologia": 96,
+      "tecnociencia": 12
+    }
+  },
+  {
+    "ideologyId": "anarco-progressismo",
+    "vector": {
+      "estrutura": 87.5,
+      "representacao": 82.5,
+      "poder": 8.8,
+      "imigracao": 13.8,
+      "geopolitica": 10.1,
+      "soberania": 27,
+      "economia": 82.5,
+      "controle": 57.5,
+      "comercio": 45,
+      "religiao": 87.5,
+      "moral": 95,
+      "ecologia": 58.5,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "ideologyId": "anarcopacifismo",
+    "vector": {
+      "estrutura": 100,
+      "representacao": 88.8,
+      "poder": 10,
+      "imigracao": 7.5,
+      "geopolitica": 1.7,
+      "soberania": 10,
+      "economia": 87.5,
+      "controle": 61.3,
+      "comercio": 21.2,
+      "religiao": 82.5,
+      "moral": 90,
+      "ecologia": 82.4,
+      "tecnociencia": 23.8
+    }
+  },
+  {
+    "ideologyId": "anarquismo-cristao",
+    "vector": {
+      "estrutura": 96.2,
+      "representacao": 87.5,
+      "poder": 20,
+      "imigracao": 10,
+      "geopolitica": 2.5,
+      "soberania": 15,
+      "economia": 78.8,
+      "controle": 61.3,
+      "comercio": 30,
+      "religiao": 40,
+      "moral": 57.5,
+      "ecologia": 75.8,
+      "tecnociencia": 17.5
+    }
+  },
+  {
+    "ideologyId": "anarco-naturalismo",
+    "vector": {
+      "estrutura": 100,
+      "representacao": 87.5,
+      "poder": 3.8,
+      "imigracao": 8.8,
+      "geopolitica": 3,
+      "soberania": 31.2,
+      "economia": 75,
+      "controle": 38.8,
+      "comercio": 68.8,
+      "religiao": 91.2,
+      "moral": 88.8,
+      "ecologia": 94.4,
+      "tecnociencia": 3.8
+    }
+  },
+  {
+    "ideologyId": "geoanarquismo",
+    "vector": {
+      "estrutura": 90.2,
+      "representacao": 91.2,
+      "poder": 15.9,
+      "imigracao": 5.7,
+      "geopolitica": 13.2,
+      "soberania": 25.1,
+      "economia": 80.6,
+      "controle": 59.1,
+      "comercio": 37.1,
+      "religiao": 85.7,
+      "moral": 88.3,
+      "ecologia": 70.3,
+      "tecnociencia": 42.9
+    }
+  },
+  {
+    "ideologyId": "anarcocapitalismo",
+    "vector": {
+      "estrutura": 96.2,
+      "representacao": 76.2,
+      "poder": 2.5,
+      "imigracao": 28.7,
+      "geopolitica": 13.3,
+      "soberania": 9,
+      "economia": 3.8,
+      "controle": 3.8,
+      "comercio": 3.8,
+      "religiao": 71.2,
+      "moral": 60,
+      "ecologia": 40.7,
+      "tecnociencia": 88.8
+    }
+  },
+  {
+    "ideologyId": "minarquismo",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 76.2,
+      "poder": 5,
+      "imigracao": 28.7,
+      "geopolitica": 40.6,
+      "soberania": 24,
+      "economia": 11.2,
+      "controle": 5,
+      "comercio": 11.2,
+      "religiao": 66.2,
+      "moral": 62.5,
+      "ecologia": 44.3,
+      "tecnociencia": 82.5
+    }
+  },
+  {
+    "ideologyId": "paleolibertarianismo",
+    "vector": {
+      "estrutura": 98.8,
+      "representacao": 77.5,
+      "poder": 5,
+      "imigracao": 71.2,
+      "geopolitica": 18.9,
+      "soberania": 20.2,
+      "economia": 6.2,
+      "controle": 1.2,
+      "comercio": 11.2,
+      "religiao": 28.7,
+      "moral": 8.8,
+      "ecologia": 45.3,
+      "tecnociencia": 56.2
+    }
+  },
+  {
+    "ideologyId": "libertarianismo-hoppeano",
+    "vector": {
+      "estrutura": 95,
+      "representacao": 41.2,
+      "poder": 7.5,
+      "imigracao": 76.2,
+      "geopolitica": 20.6,
+      "soberania": 10.5,
+      "economia": 1.2,
+      "controle": 2.5,
+      "comercio": 7.5,
+      "religiao": 58.8,
+      "moral": 22.5,
+      "ecologia": 34.5,
+      "tecnociencia": 81.2
+    }
+  },
+  {
+    "ideologyId": "capitalismo",
+    "vector": {
+      "estrutura": 68.8,
+      "representacao": 61.3,
+      "poder": 35,
+      "imigracao": 33.8,
+      "geopolitica": 44.8,
+      "soberania": 39.8,
+      "economia": 18.8,
+      "controle": 18.8,
+      "comercio": 18.8,
+      "religiao": 72.5,
+      "moral": 47.5,
+      "ecologia": 36.5,
+      "tecnociencia": 78.8
+    }
+  },
+  {
+    "ideologyId": "objetivismo",
+    "vector": {
+      "estrutura": 65,
+      "representacao": 70,
+      "poder": 10,
+      "imigracao": 27.5,
+      "geopolitica": 59.1,
+      "soberania": 39,
+      "economia": 5,
+      "controle": 6.2,
+      "comercio": 11.2,
+      "religiao": 87.5,
+      "moral": 65,
+      "ecologia": 38.4,
+      "tecnociencia": 92.5
+    }
+  },
+  {
+    "ideologyId": "ecocapitalismo",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 83.8,
+      "poder": 26.2,
+      "imigracao": 21.2,
+      "geopolitica": 16.5,
+      "soberania": 23.2,
+      "economia": 20,
+      "controle": 40,
+      "comercio": 18.8,
+      "religiao": 78.8,
+      "moral": 57.5,
+      "ecologia": 44.3,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "ecoconservadorismo",
+    "vector": {
+      "estrutura": 63.7,
+      "representacao": 67.5,
+      "poder": 55,
+      "imigracao": 52.5,
+      "geopolitica": 36.5,
+      "soberania": 51.2,
+      "economia": 56.2,
+      "controle": 46.2,
+      "comercio": 58.8,
+      "religiao": 33.8,
+      "moral": 27.5,
+      "ecologia": 59.2,
+      "tecnociencia": 21.2
+    }
+  },
+  {
+    "ideologyId": "econacionalismo",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 75,
+      "poder": 47.5,
+      "imigracao": 56.2,
+      "geopolitica": 40.9,
+      "soberania": 54.5,
+      "economia": 67.5,
+      "controle": 76.2,
+      "comercio": 72.5,
+      "religiao": 52.5,
+      "moral": 40,
+      "ecologia": 61.8,
+      "tecnociencia": 25
+    }
+  },
+  {
+    "ideologyId": "criptoanarquismo",
+    "vector": {
+      "estrutura": 97.5,
+      "representacao": 85,
+      "poder": 1.2,
+      "imigracao": 12.5,
+      "geopolitica": 15.8,
+      "soberania": 14,
+      "economia": 10,
+      "controle": 5,
+      "comercio": 12.5,
+      "religiao": 88.8,
+      "moral": 71.2,
+      "ecologia": 41.1,
+      "tecnociencia": 93.5
+    }
+  },
+  {
+    "ideologyId": "libertarianismo-bleeding-heart",
+    "vector": {
+      "estrutura": 90,
+      "representacao": 76.2,
+      "poder": 7.5,
+      "imigracao": 12.5,
+      "geopolitica": 21,
+      "soberania": 22.5,
+      "economia": 46.2,
+      "controle": 23.8,
+      "comercio": 11.2,
+      "religiao": 80,
+      "moral": 77.5,
+      "ecologia": 54.4,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "ideologyId": "libertarianismo-nacional",
+    "vector": {
+      "estrutura": 73.8,
+      "representacao": 76.2,
+      "poder": 17.5,
+      "imigracao": 68.8,
+      "geopolitica": 47.8,
+      "soberania": 44.3,
+      "economia": 13.8,
+      "controle": 11.2,
+      "comercio": 45,
+      "religiao": 31.2,
+      "moral": 26.2,
+      "ecologia": 33.4,
+      "tecnociencia": 81.2
+    }
+  },
+  {
+    "ideologyId": "monarquismo-libertario",
+    "vector": {
+      "estrutura": 82.5,
+      "representacao": 43.8,
+      "poder": 7.5,
+      "imigracao": 55,
+      "geopolitica": 40.3,
+      "soberania": 25.3,
+      "economia": 8.8,
+      "controle": 6.2,
+      "comercio": 12.5,
+      "religiao": 36.2,
+      "moral": 30,
+      "ecologia": 36.3,
+      "tecnociencia": 81.2
+    }
+  },
+  {
+    "ideologyId": "monarquismo-federalista",
+    "vector": {
+      "estrutura": 68.5,
+      "representacao": 28.1,
+      "poder": 78.1,
+      "imigracao": 76.5,
+      "geopolitica": 59.1,
+      "soberania": 54.2,
+      "economia": 45.9,
+      "controle": 62.4,
+      "comercio": 52.6,
+      "religiao": 16.4,
+      "moral": 16,
+      "ecologia": 30.1,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-libertario",
+    "vector": {
+      "estrutura": 90,
+      "representacao": 71.2,
+      "poder": 23.8,
+      "imigracao": 57.5,
+      "geopolitica": 40.3,
+      "soberania": 31.3,
+      "economia": 8.8,
+      "controle": 10,
+      "comercio": 23.8,
+      "religiao": 27.5,
+      "moral": 18.8,
+      "ecologia": 37.8,
+      "tecnociencia": 67.5
+    }
+  },
+  {
+    "ideologyId": "feminismo-libertario",
+    "vector": {
+      "estrutura": 93.8,
+      "representacao": 90,
+      "poder": 3.8,
+      "imigracao": 12.5,
+      "geopolitica": 11.3,
+      "soberania": 12.3,
+      "economia": 16.2,
+      "controle": 5,
+      "comercio": 10,
+      "religiao": 82.5,
+      "moral": 88.8,
+      "ecologia": 57.3,
+      "tecnociencia": 71.2
+    }
+  },
+  {
+    "ideologyId": "anarcoconservadorismo",
+    "vector": {
+      "estrutura": 98.8,
+      "representacao": 57.5,
+      "poder": 18.8,
+      "imigracao": 76.2,
+      "geopolitica": 20.1,
+      "soberania": 24.5,
+      "economia": 3.8,
+      "controle": 2.5,
+      "comercio": 23.8,
+      "religiao": 12.5,
+      "moral": 7.5,
+      "ecologia": 53.9,
+      "tecnociencia": 35
+    }
+  },
+  {
+    "ideologyId": "anarcodistributismo",
+    "vector": {
+      "estrutura": 98.8,
+      "representacao": 87.5,
+      "poder": 11.2,
+      "imigracao": 26.2,
+      "geopolitica": 4.3,
+      "soberania": 33,
+      "economia": 47.5,
+      "controle": 51.2,
+      "comercio": 71.2,
+      "religiao": 47.5,
+      "moral": 47.5,
+      "ecologia": 75,
+      "tecnociencia": 17.5
+    }
+  },
+  {
+    "ideologyId": "centrismo",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 60,
+      "poder": 48,
+      "imigracao": 48,
+      "geopolitica": 48,
+      "soberania": 44,
+      "economia": 50,
+      "controle": 50,
+      "comercio": 48,
+      "religiao": 50,
+      "moral": 52,
+      "ecologia": 54,
+      "tecnociencia": 54
+    }
+  },
+  {
+    "ideologyId": "trabalhismo",
+    "vector": {
+      "estrutura": 48.8,
+      "representacao": 80,
+      "poder": 43.8,
+      "imigracao": 50,
+      "geopolitica": 41,
+      "soberania": 55.7,
+      "economia": 66,
+      "controle": 70,
+      "comercio": 68,
+      "religiao": 36.2,
+      "moral": 42.5,
+      "ecologia": 43.2,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "ideologyId": "positivismo",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 24,
+      "poder": 78,
+      "imigracao": 46.2,
+      "geopolitica": 41.8,
+      "soberania": 47.7,
+      "economia": 44,
+      "controle": 58,
+      "comercio": 48,
+      "religiao": 82.5,
+      "moral": 65,
+      "ecologia": 31.7,
+      "tecnociencia": 80
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-secular",
+    "vector": {
+      "estrutura": 32.5,
+      "representacao": 52.5,
+      "poder": 67.5,
+      "imigracao": 62.5,
+      "geopolitica": 59.1,
+      "soberania": 58.5,
+      "economia": 37.5,
+      "controle": 37.5,
+      "comercio": 60,
+      "religiao": 62.5,
+      "moral": 23.8,
+      "ecologia": 36.5,
+      "tecnociencia": 56.2
+    }
+  },
+  {
+    "ideologyId": "progressismo-cristao",
+    "vector": {
+      "estrutura": 41.2,
+      "representacao": 83.8,
+      "poder": 40,
+      "imigracao": 22.5,
+      "geopolitica": 23.6,
+      "soberania": 42,
+      "economia": 70,
+      "controle": 68,
+      "comercio": 56.2,
+      "religiao": 38.8,
+      "moral": 71.2,
+      "ecologia": 64.2,
+      "tecnociencia": 37.5
+    }
+  },
+  {
+    "ideologyId": "autoritarismo-modernizador",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 6.2,
+      "poder": 71.2,
+      "imigracao": 63.7,
+      "geopolitica": 54.3,
+      "soberania": 57,
+      "economia": 37.5,
+      "controle": 86.2,
+      "comercio": 52.5,
+      "religiao": 66.2,
+      "moral": 16.2,
+      "ecologia": 31.1,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "ideologyId": "desenvolvimentismo-de-estado",
+    "vector": {
+      "estrutura": 12.5,
+      "representacao": 27.5,
+      "poder": 78.8,
+      "imigracao": 47.5,
+      "geopolitica": 46.8,
+      "soberania": 62,
+      "economia": 55,
+      "controle": 91.2,
+      "comercio": 76.2,
+      "religiao": 81.2,
+      "moral": 68.8,
+      "ecologia": 33.1,
+      "tecnociencia": 78.8
+    }
+  },
+  {
+    "ideologyId": "atlantismo",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 72.5,
+      "poder": 56.2,
+      "imigracao": 50,
+      "geopolitica": 74.9,
+      "soberania": 57.5,
+      "economia": 32.5,
+      "controle": 38.8,
+      "comercio": 35,
+      "religiao": 47.5,
+      "moral": 58.8,
+      "ecologia": 40.6,
+      "tecnociencia": 68.8
+    }
+  },
+  {
+    "ideologyId": "tecno-monarquismo",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 12.6,
+      "poder": 83.8,
+      "imigracao": 71,
+      "geopolitica": 78.2,
+      "soberania": 52.9,
+      "economia": 17.2,
+      "controle": 18.2,
+      "comercio": 17.2,
+      "religiao": 75.3,
+      "moral": 51.2,
+      "ecologia": 17.6,
+      "tecnociencia": 97.2
+    }
+  },
+  {
+    "ideologyId": "progressismo-de-direita",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 33.8,
+      "poder": 48.8,
+      "imigracao": 31.2,
+      "geopolitica": 51.3,
+      "soberania": 52.5,
+      "economia": 41.2,
+      "controle": 42.5,
+      "comercio": 30,
+      "religiao": 82.5,
+      "moral": 82.5,
+      "ecologia": 39.8,
+      "tecnociencia": 83.8
+    }
+  },
+  {
+    "ideologyId": "tecno-socialismo",
+    "vector": {
+      "estrutura": 15,
+      "representacao": 20,
+      "poder": 82.5,
+      "imigracao": 13.8,
+      "geopolitica": 67.5,
+      "soberania": 66.7,
+      "economia": 96.2,
+      "controle": 98.8,
+      "comercio": 90,
+      "religiao": 100,
+      "moral": 81.2,
+      "ecologia": 27.2,
+      "tecnociencia": 93.8
+    }
+  },
+  {
+    "ideologyId": "tecno-fascismo",
+    "vector": {
+      "estrutura": 11.2,
+      "representacao": 10,
+      "poder": 92.5,
+      "imigracao": 92.5,
+      "geopolitica": 89.5,
+      "soberania": 84.7,
+      "economia": 47.5,
+      "controle": 77.5,
+      "comercio": 82.5,
+      "religiao": 63.7,
+      "moral": 17.5,
+      "ecologia": 12.8,
+      "tecnociencia": 87.5
+    }
+  },
+  {
+    "ideologyId": "liberalismo-autoritario",
+    "vector": {
+      "estrutura": 15,
+      "representacao": 16.2,
+      "poder": 77.5,
+      "imigracao": 66.2,
+      "geopolitica": 75.1,
+      "soberania": 59.2,
+      "economia": 35,
+      "controle": 35,
+      "comercio": 28,
+      "religiao": 78.8,
+      "moral": 45,
+      "ecologia": 24.7,
+      "tecnociencia": 83.8
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-progressista",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 76.2,
+      "poder": 53.8,
+      "imigracao": 40,
+      "geopolitica": 46.4,
+      "soberania": 55.5,
+      "economia": 56,
+      "controle": 66,
+      "comercio": 62,
+      "religiao": 71.2,
+      "moral": 81.2,
+      "ecologia": 53.6,
+      "tecnociencia": 56.2
+    }
+  },
+  {
+    "ideologyId": "ecofascismo",
+    "vector": {
+      "estrutura": 52.5,
+      "representacao": 13.8,
+      "poder": 75,
+      "imigracao": 95,
+      "geopolitica": 64.8,
+      "soberania": 69.5,
+      "economia": 57.5,
+      "controle": 75,
+      "comercio": 91.2,
+      "religiao": 41.2,
+      "moral": 20,
+      "ecologia": 58.8,
+      "tecnociencia": 11.2
+    }
+  },
+  {
+    "ideologyId": "comunismo-agrario",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 28.7,
+      "poder": 88.8,
+      "imigracao": 65,
+      "geopolitica": 40.4,
+      "soberania": 52.5,
+      "economia": 88.8,
+      "controle": 90,
+      "comercio": 97.5,
+      "religiao": 88.8,
+      "moral": 38.8,
+      "ecologia": 62.8,
+      "tecnociencia": 7.5
+    }
+  },
+  {
+    "ideologyId": "socialismo-bolivariano",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 31.2,
+      "poder": 68.8,
+      "imigracao": 33.8,
+      "geopolitica": 59.4,
+      "soberania": 71.7,
+      "economia": 91.2,
+      "controle": 92.5,
+      "comercio": 78,
+      "religiao": 48,
+      "moral": 38,
+      "ecologia": 47.4,
+      "tecnociencia": 42.5
+    }
+  },
+  {
+    "ideologyId": "nacional-desenvolvimentismo",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 58.8,
+      "poder": 55,
+      "imigracao": 48.8,
+      "geopolitica": 46.8,
+      "soberania": 58.8,
+      "economia": 64,
+      "controle": 74,
+      "comercio": 72,
+      "religiao": 65,
+      "moral": 52.5,
+      "ecologia": 33.8,
+      "tecnociencia": 78.8
+    }
+  },
+  {
+    "ideologyId": "populismo-libertario",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 86.2,
+      "poder": 6.2,
+      "imigracao": 42.5,
+      "geopolitica": 26.8,
+      "soberania": 26,
+      "economia": 8.8,
+      "controle": 2.5,
+      "comercio": 16.2,
+      "religiao": 71.2,
+      "moral": 43.8,
+      "ecologia": 38,
+      "tecnociencia": 85
+    }
+  },
+  {
+    "ideologyId": "teocratismo-cristao",
+    "vector": {
+      "estrutura": 11.2,
+      "representacao": 16.2,
+      "poder": 85,
+      "imigracao": 80,
+      "geopolitica": 70.6,
+      "soberania": 75.8,
+      "economia": 57.5,
+      "controle": 66.2,
+      "comercio": 78.8,
+      "religiao": 3.8,
+      "moral": 7.5,
+      "ecologia": 38.5,
+      "tecnociencia": 38.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-titoista",
+    "vector": {
+      "estrutura": 78,
+      "representacao": 27.5,
+      "poder": 82.5,
+      "imigracao": 27.5,
+      "geopolitica": 46,
+      "soberania": 42.3,
+      "economia": 78.8,
+      "controle": 68.8,
+      "comercio": 55,
+      "religiao": 82.5,
+      "moral": 47.5,
+      "ecologia": 30.5,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "socialismo-anticolonial",
+    "vector": {
+      "estrutura": 25,
+      "representacao": 50,
+      "poder": 75,
+      "imigracao": 27.5,
+      "geopolitica": 41,
+      "soberania": 49.3,
+      "economia": 92.5,
+      "controle": 95,
+      "comercio": 80,
+      "religiao": 70,
+      "moral": 63.7,
+      "ecologia": 42.9,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "ideologyId": "socialismo-juche",
+    "vector": {
+      "estrutura": 0,
+      "representacao": 8.8,
+      "poder": 98.8,
+      "imigracao": 87.5,
+      "geopolitica": 73.1,
+      "soberania": 56,
+      "economia": 92.5,
+      "controle": 96.2,
+      "comercio": 91.2,
+      "religiao": 88.8,
+      "moral": 16.2,
+      "ecologia": 17.4,
+      "tecnociencia": 76.2
+    }
+  },
+  {
+    "ideologyId": "tecno-comunismo",
+    "vector": {
+      "estrutura": 90,
+      "representacao": 95,
+      "poder": 12.5,
+      "imigracao": 0,
+      "geopolitica": 3.8,
+      "soberania": 11.3,
+      "economia": 93.8,
+      "controle": 85,
+      "comercio": 22.5,
+      "religiao": 92.5,
+      "moral": 88.8,
+      "ecologia": 45.9,
+      "tecnociencia": 88.8
+    }
+  },
+  {
+    "ideologyId": "tecno-anarquismo",
+    "vector": {
+      "estrutura": 100,
+      "representacao": 92.5,
+      "poder": 3.8,
+      "imigracao": 7.5,
+      "geopolitica": 5,
+      "soberania": 8.5,
+      "economia": 83.8,
+      "controle": 50,
+      "comercio": 13.8,
+      "religiao": 93.8,
+      "moral": 90,
+      "ecologia": 50.7,
+      "tecnociencia": 83.8
+    }
+  },
+  {
+    "ideologyId": "aceleracionismo-cristao",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 37.5,
+      "poder": 58.8,
+      "imigracao": 63.7,
+      "geopolitica": 68.3,
+      "soberania": 63,
+      "economia": 48.8,
+      "controle": 38.8,
+      "comercio": 56.2,
+      "religiao": 8.8,
+      "moral": 13.8,
+      "ecologia": 21.3,
+      "tecnociencia": 82.5
+    }
+  },
+  {
+    "ideologyId": "populismo-de-direita",
+    "vector": {
+      "estrutura": 23.8,
+      "representacao": 42.5,
+      "poder": 68.8,
+      "imigracao": 80,
+      "geopolitica": 71.9,
+      "soberania": 70.7,
+      "economia": 42.5,
+      "controle": 52.5,
+      "comercio": 77.5,
+      "religiao": 10,
+      "moral": 12.5,
+      "ecologia": 34.8,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "ideologyId": "populismo-de-esquerda",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 70,
+      "poder": 47.5,
+      "imigracao": 32.5,
+      "geopolitica": 34.4,
+      "soberania": 51.9,
+      "economia": 72,
+      "controle": 72,
+      "comercio": 66,
+      "religiao": 62.5,
+      "moral": 65,
+      "ecologia": 52.2,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "ideologyId": "centrismo-social",
+    "vector": {
+      "estrutura": 42.5,
+      "representacao": 78.8,
+      "poder": 43.8,
+      "imigracao": 40,
+      "geopolitica": 37.8,
+      "soberania": 44.5,
+      "economia": 57.5,
+      "controle": 50,
+      "comercio": 40,
+      "religiao": 55,
+      "moral": 58.8,
+      "ecologia": 51.4,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "ideologyId": "centrismo-liberal",
+    "vector": {
+      "estrutura": 42.5,
+      "representacao": 73.8,
+      "poder": 35,
+      "imigracao": 43.8,
+      "geopolitica": 42.7,
+      "soberania": 43.5,
+      "economia": 36.2,
+      "controle": 37.5,
+      "comercio": 33.8,
+      "religiao": 58.8,
+      "moral": 57.5,
+      "ecologia": 52.1,
+      "tecnociencia": 55
+    }
+  },
+  {
+    "ideologyId": "centrismo-ambientalista",
+    "vector": {
+      "estrutura": 42.5,
+      "representacao": 73.8,
+      "poder": 40,
+      "imigracao": 41.2,
+      "geopolitica": 32.7,
+      "soberania": 39.5,
+      "economia": 51.2,
+      "controle": 53.8,
+      "comercio": 38.8,
+      "religiao": 62.5,
+      "moral": 61.3,
+      "ecologia": 56.2,
+      "tecnociencia": 47.5
+    }
+  },
+  {
+    "ideologyId": "centrismo-conservador",
+    "vector": {
+      "estrutura": 33.8,
+      "representacao": 67.5,
+      "poder": 56.2,
+      "imigracao": 63.7,
+      "geopolitica": 41.4,
+      "soberania": 45.2,
+      "economia": 35,
+      "controle": 36.2,
+      "comercio": 43.8,
+      "religiao": 36.2,
+      "moral": 33.8,
+      "ecologia": 44.7,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "ideologyId": "nacional-liberalismo",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 60,
+      "poder": 58.8,
+      "imigracao": 76.2,
+      "geopolitica": 71.9,
+      "soberania": 48.8,
+      "economia": 18.8,
+      "controle": 23.8,
+      "comercio": 26.2,
+      "religiao": 30,
+      "moral": 26.2,
+      "ecologia": 38.2,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "ideologyId": "arqueofuturismo",
+    "vector": {
+      "estrutura": 37.5,
+      "representacao": 21.3,
+      "poder": 71.9,
+      "imigracao": 90,
+      "geopolitica": 77.7,
+      "soberania": 74.5,
+      "economia": 47.5,
+      "controle": 65.6,
+      "comercio": 81.3,
+      "religiao": 39.4,
+      "moral": 13.8,
+      "ecologia": 19.4,
+      "tecnociencia": 81.3
+    }
+  },
+  {
+    "ideologyId": "pragmatismo",
+    "vector": {
+      "estrutura": 46.2,
+      "representacao": 74,
+      "poder": 42.5,
+      "imigracao": 43.8,
+      "geopolitica": 45.6,
+      "soberania": 48.3,
+      "economia": 46,
+      "controle": 46,
+      "comercio": 40,
+      "religiao": 57.5,
+      "moral": 56.2,
+      "ecologia": 46.8,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "ideologyId": "pragmatismo-de-direita",
+    "vector": {
+      "estrutura": 46,
+      "representacao": 68,
+      "poder": 58,
+      "imigracao": 52.5,
+      "geopolitica": 47.8,
+      "soberania": 48,
+      "economia": 34,
+      "controle": 38,
+      "comercio": 33.8,
+      "religiao": 43.8,
+      "moral": 42.5,
+      "ecologia": 37.6,
+      "tecnociencia": 66.2
+    }
+  },
+  {
+    "ideologyId": "pragmatismo-de-esquerda",
+    "vector": {
+      "estrutura": 37.5,
+      "representacao": 67.5,
+      "poder": 38.8,
+      "imigracao": 32.5,
+      "geopolitica": 30.3,
+      "soberania": 45.5,
+      "economia": 65,
+      "controle": 65,
+      "comercio": 53.8,
+      "religiao": 61.3,
+      "moral": 67.5,
+      "ecologia": 56,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "ideologyId": "imperialismo",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 23.8,
+      "poder": 78.5,
+      "imigracao": 75,
+      "geopolitica": 91.2,
+      "soberania": 84.7,
+      "economia": 37.5,
+      "controle": 65,
+      "comercio": 75,
+      "religiao": 26.2,
+      "moral": 26.2,
+      "ecologia": 28,
+      "tecnociencia": 68.8
+    }
+  },
+  {
+    "ideologyId": "liberalismo-progressista",
+    "vector": {
+      "estrutura": 36.2,
+      "representacao": 80,
+      "poder": 38.8,
+      "imigracao": 21.2,
+      "geopolitica": 25.6,
+      "soberania": 28.8,
+      "economia": 58.8,
+      "controle": 50,
+      "comercio": 21.2,
+      "religiao": 81.2,
+      "moral": 83.8,
+      "ecologia": 60,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "ideologyId": "militarismo",
+    "vector": {
+      "estrutura": 8.8,
+      "representacao": 17.5,
+      "poder": 83.8,
+      "imigracao": 77.5,
+      "geopolitica": 86.2,
+      "soberania": 80.2,
+      "economia": 38.8,
+      "controle": 62.5,
+      "comercio": 71.2,
+      "religiao": 35,
+      "moral": 25,
+      "ecologia": 32.9,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "ideologyId": "federalismo",
+    "vector": {
+      "estrutura": 80,
+      "representacao": 78.8,
+      "poder": 25,
+      "imigracao": 40,
+      "geopolitica": 31.7,
+      "soberania": 34,
+      "economia": 32.5,
+      "controle": 33.8,
+      "comercio": 36.2,
+      "religiao": 50,
+      "moral": 47.5,
+      "ecologia": 54.4,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "ideologyId": "aceleracionismo-de-esquerda",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 88.2,
+      "poder": 18.7,
+      "imigracao": 9.3,
+      "geopolitica": 17.8,
+      "soberania": 36.8,
+      "economia": 86.5,
+      "controle": 79.4,
+      "comercio": 43.1,
+      "religiao": 86.2,
+      "moral": 91.9,
+      "ecologia": 41.4,
+      "tecnociencia": 96
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-americano",
+    "vector": {
+      "estrutura": 58,
+      "representacao": 62.5,
+      "poder": 66,
+      "imigracao": 76.2,
+      "geopolitica": 69.9,
+      "soberania": 66.2,
+      "economia": 26,
+      "controle": 34,
+      "comercio": 68,
+      "religiao": 22,
+      "moral": 20,
+      "ecologia": 35.2,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "ideologyId": "pacifismo-militar",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 75,
+      "poder": 52.5,
+      "imigracao": 65,
+      "geopolitica": 50,
+      "soberania": 36,
+      "economia": 48.8,
+      "controle": 46.2,
+      "comercio": 67.5,
+      "religiao": 51.2,
+      "moral": 52.5,
+      "ecologia": 44.6,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "ideologyId": "democracia-securitaria",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 78.8,
+      "poder": 75,
+      "imigracao": 55,
+      "geopolitica": 57.5,
+      "soberania": 56,
+      "economia": 45,
+      "controle": 46.2,
+      "comercio": 53.8,
+      "religiao": 61.3,
+      "moral": 60,
+      "ecologia": 40,
+      "tecnociencia": 63.7
+    }
+  },
+  {
+    "ideologyId": "teocracia-progressista",
+    "vector": {
+      "estrutura": 22.5,
+      "representacao": 18.8,
+      "poder": 62.5,
+      "imigracao": 22.5,
+      "geopolitica": 34.6,
+      "soberania": 45.8,
+      "economia": 78.8,
+      "controle": 72.5,
+      "comercio": 63.7,
+      "religiao": 8.8,
+      "moral": 85,
+      "ecologia": 70,
+      "tecnociencia": 25
+    }
+  },
+  {
+    "ideologyId": "ateismo-tradicionalista",
+    "vector": {
+      "estrutura": 23.8,
+      "representacao": 28.7,
+      "poder": 68.8,
+      "imigracao": 76.2,
+      "geopolitica": 75.4,
+      "soberania": 71.8,
+      "economia": 32.5,
+      "controle": 43.8,
+      "comercio": 68.8,
+      "religiao": 82.5,
+      "moral": 26.2,
+      "ecologia": 40.3,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "ideologyId": "mercantilismo",
+    "vector": {
+      "estrutura": 23.8,
+      "representacao": 42.5,
+      "poder": 63.7,
+      "imigracao": 66.2,
+      "geopolitica": 75.4,
+      "soberania": 77.2,
+      "economia": 38.8,
+      "controle": 48.8,
+      "comercio": 78.8,
+      "religiao": 55,
+      "moral": 32.5,
+      "ecologia": 31.9,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "ideologyId": "imperialismo-pluralista",
+    "vector": {
+      "estrutura": 22.5,
+      "representacao": 11.2,
+      "poder": 73.8,
+      "imigracao": 25,
+      "geopolitica": 81.9,
+      "soberania": 74.2,
+      "economia": 35,
+      "controle": 67.5,
+      "comercio": 71.2,
+      "religiao": 28.7,
+      "moral": 26.2,
+      "ecologia": 31.8,
+      "tecnociencia": 63.7
+    }
+  },
+  {
+    "ideologyId": "imperialismo-federalista",
+    "vector": {
+      "estrutura": 67.5,
+      "representacao": 25,
+      "poder": 70,
+      "imigracao": 63.7,
+      "geopolitica": 75.8,
+      "soberania": 70,
+      "economia": 48.8,
+      "controle": 62.5,
+      "comercio": 66.2,
+      "religiao": 27.5,
+      "moral": 30,
+      "ecologia": 35.5,
+      "tecnociencia": 60
+    }
+  },
+  {
+    "ideologyId": "aristotelismo",
+    "vector": {
+      "estrutura": 72.5,
+      "representacao": 41.2,
+      "poder": 70,
+      "imigracao": 68.8,
+      "geopolitica": 51.2,
+      "soberania": 57.2,
+      "economia": 43.8,
+      "controle": 50,
+      "comercio": 66.2,
+      "religiao": 26.2,
+      "moral": 30,
+      "ecologia": 51.3,
+      "tecnociencia": 31.2
+    }
+  },
+  {
+    "ideologyId": "monarquismo-financeiro",
+    "vector": {
+      "estrutura": 46.2,
+      "representacao": 13.8,
+      "poder": 57.5,
+      "imigracao": 33.8,
+      "geopolitica": 24.7,
+      "soberania": 25.2,
+      "economia": 13.8,
+      "controle": 11.2,
+      "comercio": 16.2,
+      "religiao": 65,
+      "moral": 61.3,
+      "ecologia": 38.2,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "ideologyId": "liberalismo-aristocratico",
+    "vector": {
+      "estrutura": 35,
+      "representacao": 42.5,
+      "poder": 26.2,
+      "imigracao": 68.8,
+      "geopolitica": 40.9,
+      "soberania": 34.5,
+      "economia": 22.5,
+      "controle": 18.8,
+      "comercio": 22.5,
+      "religiao": 48.8,
+      "moral": 32.5,
+      "ecologia": 39.4,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "ideologyId": "autoritarismo-libertario",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 25,
+      "poder": 23.8,
+      "imigracao": 50,
+      "geopolitica": 62.4,
+      "soberania": 52.5,
+      "economia": 26.2,
+      "controle": 26.2,
+      "comercio": 41.2,
+      "religiao": 65,
+      "moral": 67.5,
+      "ecologia": 52.7,
+      "tecnociencia": 62.5
+    }
+  },
+  {
+    "ideologyId": "liberalismo-jacobino",
+    "vector": {
+      "estrutura": 16.2,
+      "representacao": 78.8,
+      "poder": 42.5,
+      "imigracao": 56.2,
+      "geopolitica": 43.5,
+      "soberania": 55.5,
+      "economia": 42.5,
+      "controle": 65,
+      "comercio": 63.7,
+      "religiao": 73.8,
+      "moral": 62.5,
+      "ecologia": 48.4,
+      "tecnociencia": 61.3
+    }
+  },
+  {
+    "ideologyId": "militarismo-libertario",
+    "vector": {
+      "estrutura": 82.5,
+      "representacao": 76.2,
+      "poder": 18.8,
+      "imigracao": 63.7,
+      "geopolitica": 70.5,
+      "soberania": 51,
+      "economia": 13.8,
+      "controle": 15,
+      "comercio": 37.5,
+      "religiao": 60,
+      "moral": 55,
+      "ecologia": 45.1,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "zapatismo",
+    "vector": {
+      "estrutura": 88.8,
+      "representacao": 83.8,
+      "poder": 18.8,
+      "imigracao": 17.5,
+      "geopolitica": 13.8,
+      "soberania": 40.3,
+      "economia": 85,
+      "controle": 65,
+      "comercio": 80,
+      "religiao": 53.8,
+      "moral": 65,
+      "ecologia": 77.2,
+      "tecnociencia": 18.8
+    }
+  },
+  {
+    "ideologyId": "sindicalismo-revolucionario",
+    "vector": {
+      "estrutura": 77.5,
+      "representacao": 62.5,
+      "poder": 46.2,
+      "imigracao": 73.8,
+      "geopolitica": 70.4,
+      "soberania": 58.8,
+      "economia": 72.5,
+      "controle": 82.5,
+      "comercio": 68.2,
+      "religiao": 36.2,
+      "moral": 22.5,
+      "ecologia": 41.8,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "ideologyId": "confucionismo",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 21.2,
+      "poder": 78.8,
+      "imigracao": 80,
+      "geopolitica": 31,
+      "soberania": 55,
+      "economia": 58.8,
+      "controle": 65,
+      "comercio": 81.2,
+      "religiao": 51.2,
+      "moral": 13.8,
+      "ecologia": 51,
+      "tecnociencia": 21.2
+    }
+  },
+  {
+    "ideologyId": "socialismo-lassalliano",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 66.2,
+      "poder": 26.2,
+      "imigracao": 71.2,
+      "geopolitica": 64.6,
+      "soberania": 60.5,
+      "economia": 80,
+      "controle": 80,
+      "comercio": 76.2,
+      "religiao": 82.5,
+      "moral": 68.8,
+      "ecologia": 52.6,
+      "tecnociencia": 62.5
+    }
+  },
+  {
+    "ideologyId": "liberal-desenvolvimentismo",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 70,
+      "poder": 38.8,
+      "imigracao": 60,
+      "geopolitica": 56.8,
+      "soberania": 48.5,
+      "economia": 31.2,
+      "controle": 50,
+      "comercio": 27.5,
+      "religiao": 38.8,
+      "moral": 42.5,
+      "ecologia": 38,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "aristocratismo",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 18.8,
+      "poder": 76.2,
+      "imigracao": 77.5,
+      "geopolitica": 42.4,
+      "soberania": 43.2,
+      "economia": 70,
+      "controle": 73.8,
+      "comercio": 76.2,
+      "religiao": 41.2,
+      "moral": 16.2,
+      "ecologia": 48,
+      "tecnociencia": 28.7
+    }
+  },
+  {
+    "ideologyId": "aristocratismo-nietzschiano",
+    "vector": {
+      "estrutura": 78.8,
+      "representacao": 16.2,
+      "poder": 41.2,
+      "imigracao": 28.7,
+      "geopolitica": 67.1,
+      "soberania": 47,
+      "economia": 33.8,
+      "controle": 41.2,
+      "comercio": 38.8,
+      "religiao": 71.2,
+      "moral": 41.2,
+      "ecologia": 40.7,
+      "tecnociencia": 66.2
+    }
+  },
+  {
+    "ideologyId": "catolicismo",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 32.5,
+      "poder": 65,
+      "imigracao": 63.7,
+      "geopolitica": 29.7,
+      "soberania": 45.3,
+      "economia": 63.7,
+      "controle": 57.5,
+      "comercio": 62.5,
+      "religiao": 15,
+      "moral": 20,
+      "ecologia": 44.3,
+      "tecnociencia": 41.2
+    }
+  },
+  {
+    "ideologyId": "monarquismo-moderador",
+    "vector": {
+      "estrutura": 20,
+      "representacao": 30,
+      "poder": 60,
+      "imigracao": 43.8,
+      "geopolitica": 35.8,
+      "soberania": 48.3,
+      "economia": 38,
+      "controle": 52,
+      "comercio": 44,
+      "religiao": 28,
+      "moral": 26,
+      "ecologia": 40.9,
+      "tecnociencia": 52
+    }
+  },
+  {
+    "ideologyId": "mutualismo-proudhoniano",
+    "vector": {
+      "estrutura": 96.2,
+      "representacao": 82.5,
+      "poder": 13.8,
+      "imigracao": 68.8,
+      "geopolitica": 18,
+      "soberania": 39.3,
+      "economia": 72.5,
+      "controle": 40,
+      "comercio": 70,
+      "religiao": 80,
+      "moral": 17.5,
+      "ecologia": 49.1,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "ideologyId": "republicanismo-kantiano",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 48.8,
+      "poder": 40,
+      "imigracao": 33.8,
+      "geopolitica": 22.9,
+      "soberania": 23.2,
+      "economia": 35,
+      "controle": 31.2,
+      "comercio": 26.2,
+      "religiao": 70,
+      "moral": 33.8,
+      "ecologia": 45.9,
+      "tecnociencia": 53.8
+    }
+  },
+  {
+    "ideologyId": "socratismo",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 41.2,
+      "poder": 58.8,
+      "imigracao": 66.2,
+      "geopolitica": 35.5,
+      "soberania": 49.8,
+      "economia": 48.8,
+      "controle": 70,
+      "comercio": 70,
+      "religiao": 45,
+      "moral": 31.2,
+      "ecologia": 51.1,
+      "tecnociencia": 36.2
+    }
+  },
+  {
+    "ideologyId": "socialismo-marxista",
+    "vector": {
+      "estrutura": 26.2,
+      "representacao": 48.8,
+      "poder": 65,
+      "imigracao": 20,
+      "geopolitica": 55.8,
+      "soberania": 42.7,
+      "economia": 90,
+      "controle": 90,
+      "comercio": 48.8,
+      "religiao": 96.2,
+      "moral": 71.2,
+      "ecologia": 40.6,
+      "tecnociencia": 71.2
+    }
+  },
+  {
+    "ideologyId": "platonismo",
+    "vector": {
+      "estrutura": 15,
+      "representacao": 11.2,
+      "poder": 85,
+      "imigracao": 77.5,
+      "geopolitica": 46.3,
+      "soberania": 54,
+      "economia": 82.5,
+      "controle": 86.2,
+      "comercio": 86.2,
+      "religiao": 30,
+      "moral": 20,
+      "ecologia": 49.9,
+      "tecnociencia": 23.8
+    }
+  },
+  {
+    "ideologyId": "democracia-ateniense",
+    "vector": {
+      "estrutura": 33.8,
+      "representacao": 81.2,
+      "poder": 73.8,
+      "imigracao": 85,
+      "geopolitica": 79,
+      "soberania": 60.2,
+      "economia": 57.5,
+      "controle": 66.2,
+      "comercio": 13.8,
+      "religiao": 13.8,
+      "moral": 22.5,
+      "ecologia": 39.7,
+      "tecnociencia": 47.5
+    }
+  },
+  {
+    "ideologyId": "social-democracia-nordica",
+    "vector": {
+      "estrutura": 36.2,
+      "representacao": 88,
+      "poder": 34,
+      "imigracao": 45,
+      "geopolitica": 41.8,
+      "soberania": 38.9,
+      "economia": 60,
+      "controle": 36,
+      "comercio": 26,
+      "religiao": 73.8,
+      "moral": 75,
+      "ecologia": 55.3,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "ideologyId": "comunismo",
+    "vector": {
+      "estrutura": 30,
+      "representacao": 42.5,
+      "poder": 66.2,
+      "imigracao": 23.8,
+      "geopolitica": 62.3,
+      "soberania": 62,
+      "economia": 91.2,
+      "controle": 93.8,
+      "comercio": 72.5,
+      "religiao": 95,
+      "moral": 70,
+      "ecologia": 39.4,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "tecnocracia-liberal",
+    "vector": {
+      "estrutura": 23.8,
+      "representacao": 38.8,
+      "poder": 73.8,
+      "imigracao": 60,
+      "geopolitica": 56.1,
+      "soberania": 38.7,
+      "economia": 31.2,
+      "controle": 30,
+      "comercio": 20,
+      "religiao": 55,
+      "moral": 38.8,
+      "ecologia": 28.7,
+      "tecnociencia": 75
+    }
+  },
+  {
+    "ideologyId": "trabalhismo-de-direita",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 53.8,
+      "poder": 68.8,
+      "imigracao": 72.5,
+      "geopolitica": 58,
+      "soberania": 68.7,
+      "economia": 65,
+      "controle": 78.8,
+      "comercio": 80,
+      "religiao": 21.2,
+      "moral": 20,
+      "ecologia": 36,
+      "tecnociencia": 55
+    }
+  },
+  {
+    "ideologyId": "fascismo-vermelho",
+    "vector": {
+      "estrutura": 3.8,
+      "representacao": 6.2,
+      "poder": 90,
+      "imigracao": 91.2,
+      "geopolitica": 85.8,
+      "soberania": 86,
+      "economia": 83.8,
+      "controle": 88.8,
+      "comercio": 87.5,
+      "religiao": 73.8,
+      "moral": 28.7,
+      "ecologia": 32.6,
+      "tecnociencia": 57.5
+    }
+  },
+  {
+    "ideologyId": "estoicismo",
+    "vector": {
+      "estrutura": 22.5,
+      "representacao": 30,
+      "poder": 63.7,
+      "imigracao": 23.8,
+      "geopolitica": 58.2,
+      "soberania": 70.8,
+      "economia": 40,
+      "controle": 63.7,
+      "comercio": 70,
+      "religiao": 17.5,
+      "moral": 35,
+      "ecologia": 42.9,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "ideologyId": "agrarianismo",
+    "vector": {
+      "estrutura": 82.5,
+      "representacao": 77.5,
+      "poder": 13.8,
+      "imigracao": 65,
+      "geopolitica": 24.5,
+      "soberania": 26.7,
+      "economia": 37.5,
+      "controle": 17.5,
+      "comercio": 35,
+      "religiao": 65,
+      "moral": 30,
+      "ecologia": 70.8,
+      "tecnociencia": 16.2
+    }
+  },
+  {
+    "ideologyId": "socialismo-utopico",
+    "vector": {
+      "estrutura": 22.5,
+      "representacao": 35,
+      "poder": 70,
+      "imigracao": 28.7,
+      "geopolitica": 25.1,
+      "soberania": 30.5,
+      "economia": 71.2,
+      "controle": 73.8,
+      "comercio": 35,
+      "religiao": 71.2,
+      "moral": 68.8,
+      "ecologia": 37.6,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "ideologyId": "tecno-comercialismo",
+    "vector": {
+      "estrutura": 96.2,
+      "representacao": 16.2,
+      "poder": 22.5,
+      "imigracao": 37.5,
+      "geopolitica": 43.7,
+      "soberania": 28.7,
+      "economia": 8.8,
+      "controle": 6.2,
+      "comercio": 10,
+      "religiao": 68.8,
+      "moral": 51.2,
+      "ecologia": 35.2,
+      "tecnociencia": 87.5
+    }
+  },
+  {
+    "ideologyId": "neotomismo",
+    "vector": {
+      "estrutura": 58.1,
+      "representacao": 63.2,
+      "poder": 66.3,
+      "imigracao": 57.6,
+      "geopolitica": 49.4,
+      "soberania": 56.7,
+      "economia": 62.7,
+      "controle": 58,
+      "comercio": 53.2,
+      "religiao": 10.3,
+      "moral": 11,
+      "ecologia": 40.9,
+      "tecnociencia": 42.9
+    }
+  },
+  {
+    "ideologyId": "eurasianismo",
+    "vector": {
+      "estrutura": 60,
+      "representacao": 32.5,
+      "poder": 68.8,
+      "imigracao": 63.7,
+      "geopolitica": 77.5,
+      "soberania": 76,
+      "economia": 68.8,
+      "controle": 73.8,
+      "comercio": 70,
+      "religiao": 11.2,
+      "moral": 21.2,
+      "ecologia": 50.8,
+      "tecnociencia": 28.7
+    }
+  },
+  {
+    "ideologyId": "paleoconservadorismo",
+    "vector": {
+      "estrutura": 78.8,
+      "representacao": 60,
+      "poder": 40,
+      "imigracao": 86.2,
+      "geopolitica": 43.8,
+      "soberania": 53,
+      "economia": 30,
+      "controle": 48.8,
+      "comercio": 87.5,
+      "religiao": 13.8,
+      "moral": 6.2,
+      "ecologia": 54.8,
+      "tecnociencia": 25
+    }
+  },
+  {
+    "ideologyId": "terceira-via",
+    "vector": {
+      "estrutura": 25,
+      "representacao": 75,
+      "poder": 62.5,
+      "imigracao": 42.5,
+      "geopolitica": 58.9,
+      "soberania": 49.3,
+      "economia": 48.8,
+      "controle": 38.8,
+      "comercio": 27.5,
+      "religiao": 66.2,
+      "moral": 71.2,
+      "ecologia": 43.2,
+      "tecnociencia": 67.5
+    }
+  },
+  {
+    "ideologyId": "socialismo-democratico",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 88,
+      "poder": 32,
+      "imigracao": 14,
+      "geopolitica": 21.6,
+      "soberania": 41.4,
+      "economia": 76,
+      "controle": 74,
+      "comercio": 58,
+      "religiao": 76.2,
+      "moral": 82.4,
+      "ecologia": 68.9,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "ideologyId": "bonapartismo",
+    "vector": {
+      "estrutura": 13.8,
+      "representacao": 22.7,
+      "poder": 78.8,
+      "imigracao": 57.5,
+      "geopolitica": 80.8,
+      "soberania": 75.3,
+      "economia": 45,
+      "controle": 69,
+      "comercio": 72,
+      "religiao": 36.2,
+      "moral": 23.8,
+      "ecologia": 24.6,
+      "tecnociencia": 73.8
+    }
+  },
+  {
+    "ideologyId": "quilombismo",
+    "vector": {
+      "estrutura": 85,
+      "representacao": 62.5,
+      "poder": 31.2,
+      "imigracao": 25,
+      "geopolitica": 66.4,
+      "soberania": 59,
+      "economia": 76.2,
+      "controle": 65,
+      "comercio": 65,
+      "religiao": 36.2,
+      "moral": 47.5,
+      "ecologia": 59.3,
+      "tecnociencia": 38.8
+    }
+  },
+  {
+    "ideologyId": "democracia-intervencionista",
+    "vector": {
+      "estrutura": 47.5,
+      "representacao": 76.2,
+      "poder": 77.5,
+      "imigracao": 47.5,
+      "geopolitica": 93.3,
+      "soberania": 64,
+      "economia": 20,
+      "controle": 22.5,
+      "comercio": 25,
+      "religiao": 25,
+      "moral": 30,
+      "ecologia": 31.3,
+      "tecnociencia": 65
+    }
+  },
+  {
+    "ideologyId": "ambientalismo-malthusiano",
+    "vector": {
+      "estrutura": 47.5,
+      "representacao": 50,
+      "poder": 70,
+      "imigracao": 87.5,
+      "geopolitica": 35.3,
+      "soberania": 57,
+      "economia": 35,
+      "controle": 60,
+      "comercio": 75,
+      "religiao": 80,
+      "moral": 67.5,
+      "ecologia": 64.1,
+      "tecnociencia": 25
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-reaganista",
+    "vector": {
+      "estrutura": 62,
+      "representacao": 77.5,
+      "poder": 64,
+      "imigracao": 60,
+      "geopolitica": 78.7,
+      "soberania": 59.2,
+      "economia": 18,
+      "controle": 20,
+      "comercio": 28,
+      "religiao": 15,
+      "moral": 20,
+      "ecologia": 27.3,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "centrismo-radical",
+    "vector": {
+      "estrutura": 50,
+      "representacao": 50,
+      "poder": 50,
+      "imigracao": 50,
+      "geopolitica": 50,
+      "soberania": 50,
+      "economia": 50,
+      "controle": 50,
+      "comercio": 50,
+      "religiao": 50,
+      "moral": 50,
+      "ecologia": 50,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "ideologyId": "budismo-politico",
+    "vector": {
+      "estrutura": 70,
+      "representacao": 72.5,
+      "poder": 43.8,
+      "imigracao": 26.2,
+      "geopolitica": 12.9,
+      "soberania": 45.5,
+      "economia": 72.5,
+      "controle": 63.7,
+      "comercio": 72.5,
+      "religiao": 30,
+      "moral": 50,
+      "ecologia": 64.3,
+      "tecnociencia": 26.2
+    }
+  },
+  {
+    "ideologyId": "anarquismo-egoista",
+    "vector": {
+      "estrutura": 80,
+      "representacao": 65,
+      "poder": 2.5,
+      "imigracao": 25,
+      "geopolitica": 23,
+      "soberania": 27.8,
+      "economia": 51.2,
+      "controle": 27.5,
+      "comercio": 33.8,
+      "religiao": 82.5,
+      "moral": 68.8,
+      "ecologia": 51.8,
+      "tecnociencia": 72.5
+    }
+  },
+  {
+    "ideologyId": "social-desenvolvimentismo",
+    "vector": {
+      "estrutura": 42,
+      "representacao": 78,
+      "poder": 46,
+      "imigracao": 28.7,
+      "geopolitica": 29.7,
+      "soberania": 45,
+      "economia": 62,
+      "controle": 64,
+      "comercio": 58,
+      "religiao": 51.2,
+      "moral": 61.3,
+      "ecologia": 48.8,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "ideologyId": "liberalismo-new-deal",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 72,
+      "poder": 58,
+      "imigracao": 66.2,
+      "geopolitica": 62.3,
+      "soberania": 56.8,
+      "economia": 56,
+      "controle": 66,
+      "comercio": 38.8,
+      "religiao": 28.7,
+      "moral": 48,
+      "ecologia": 38.3,
+      "tecnociencia": 67.5
+    }
+  },
+  {
+    "ideologyId": "liberalismo-keynesiano",
+    "vector": {
+      "estrutura": 36.2,
+      "representacao": 78,
+      "poder": 36.2,
+      "imigracao": 37.5,
+      "geopolitica": 35.3,
+      "soberania": 42.2,
+      "economia": 54,
+      "controle": 58,
+      "comercio": 38,
+      "religiao": 78.8,
+      "moral": 68.8,
+      "ecologia": 47.8,
+      "tecnociencia": 67.5
+    }
+  },
+  {
+    "ideologyId": "social-democracia-brasileira",
+    "vector": {
+      "estrutura": 48,
+      "representacao": 78,
+      "poder": 46,
+      "imigracao": 35,
+      "geopolitica": 31.8,
+      "soberania": 36.1,
+      "economia": 44,
+      "controle": 44,
+      "comercio": 34,
+      "religiao": 60,
+      "moral": 63.7,
+      "ecologia": 47.3,
+      "tecnociencia": 62.5
+    }
+  },
+  {
+    "ideologyId": "socialismo-africano",
+    "vector": {
+      "estrutura": 22.5,
+      "representacao": 47.5,
+      "poder": 72.5,
+      "imigracao": 27.5,
+      "geopolitica": 41.2,
+      "soberania": 59.7,
+      "economia": 90,
+      "controle": 90,
+      "comercio": 87.5,
+      "religiao": 72.5,
+      "moral": 46.2,
+      "ecologia": 50.1,
+      "tecnociencia": 40
+    }
+  },
+  {
+    "ideologyId": "anarquismo-kropotkiniano",
+    "vector": {
+      "estrutura": 91.2,
+      "representacao": 88.8,
+      "poder": 12.5,
+      "imigracao": 17.5,
+      "geopolitica": 20.8,
+      "soberania": 39,
+      "economia": 85,
+      "controle": 65,
+      "comercio": 67.5,
+      "religiao": 91.2,
+      "moral": 70,
+      "ecologia": 61.8,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-varguista",
+    "vector": {
+      "estrutura": 12,
+      "representacao": 26,
+      "poder": 82,
+      "imigracao": 82.5,
+      "geopolitica": 62.6,
+      "soberania": 70.2,
+      "economia": 64,
+      "controle": 82,
+      "comercio": 78,
+      "religiao": 31.2,
+      "moral": 18.8,
+      "ecologia": 28.3,
+      "tecnociencia": 63.7
+    }
+  },
+  {
+    "ideologyId": "socialismo-cubano",
+    "vector": {
+      "estrutura": 10,
+      "representacao": 32.5,
+      "poder": 87.5,
+      "imigracao": 38.8,
+      "geopolitica": 63.7,
+      "soberania": 70.8,
+      "economia": 96.2,
+      "controle": 97.5,
+      "comercio": 81.2,
+      "religiao": 83.8,
+      "moral": 62.5,
+      "ecologia": 40.8,
+      "tecnociencia": 58.8
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-confederado",
+    "vector": {
+      "estrutura": 91.2,
+      "representacao": 51.2,
+      "poder": 55,
+      "imigracao": 96.2,
+      "geopolitica": 84.5,
+      "soberania": 54.3,
+      "economia": 18.8,
+      "controle": 20,
+      "comercio": 17.5,
+      "religiao": 10,
+      "moral": 2.5,
+      "ecologia": 43.3,
+      "tecnociencia": 38.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-agrario",
+    "vector": {
+      "estrutura": 18.8,
+      "representacao": 36.2,
+      "poder": 78.8,
+      "imigracao": 51.2,
+      "geopolitica": 32.6,
+      "soberania": 56.5,
+      "economia": 92.5,
+      "controle": 87.5,
+      "comercio": 85,
+      "religiao": 63.7,
+      "moral": 31.2,
+      "ecologia": 54.7,
+      "tecnociencia": 22.5
+    }
+  },
+  {
+    "ideologyId": "futurismo",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 30,
+      "poder": 63.7,
+      "imigracao": 75,
+      "geopolitica": 94.9,
+      "soberania": 85.5,
+      "economia": 58.8,
+      "controle": 73.8,
+      "comercio": 78.8,
+      "religiao": 90,
+      "moral": 67.5,
+      "ecologia": 28.3,
+      "tecnociencia": 92.5
+    }
+  },
+  {
+    "ideologyId": "anarcoprimitivismo",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 73.8,
+      "poder": 8.8,
+      "imigracao": 27.5,
+      "geopolitica": 18.6,
+      "soberania": 39.3,
+      "economia": 63.7,
+      "controle": 46.2,
+      "comercio": 77.5,
+      "religiao": 76.2,
+      "moral": 53.8,
+      "ecologia": 85.3,
+      "tecnociencia": 2.5
+    }
+  },
+  {
+    "ideologyId": "capitalismo-industrial",
+    "vector": {
+      "estrutura": 63.7,
+      "representacao": 41.2,
+      "poder": 53.8,
+      "imigracao": 65,
+      "geopolitica": 40.3,
+      "soberania": 55.5,
+      "economia": 7.5,
+      "controle": 18.8,
+      "comercio": 63.7,
+      "religiao": 37.5,
+      "moral": 16.2,
+      "ecologia": 27,
+      "tecnociencia": 75
+    }
+  },
+  {
+    "ideologyId": "catolicismo-universalista",
+    "vector": {
+      "estrutura": 62.5,
+      "representacao": 56.2,
+      "poder": 48.8,
+      "imigracao": 22.5,
+      "geopolitica": 26.8,
+      "soberania": 31,
+      "economia": 61.3,
+      "controle": 62.5,
+      "comercio": 32.5,
+      "religiao": 5,
+      "moral": 17.5,
+      "ecologia": 53.8,
+      "tecnociencia": 28.7
+    }
+  },
+  {
+    "ideologyId": "cesarismo",
+    "vector": {
+      "estrutura": 22.5,
+      "representacao": 12.5,
+      "poder": 73.8,
+      "imigracao": 45,
+      "geopolitica": 91.6,
+      "soberania": 69.5,
+      "economia": 51.2,
+      "controle": 75,
+      "comercio": 38.8,
+      "religiao": 12.5,
+      "moral": 35,
+      "ecologia": 42.9,
+      "tecnociencia": 47.5
+    }
+  },
+  {
+    "ideologyId": "neoliberalismo-autoritario",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 7.5,
+      "poder": 90,
+      "imigracao": 73.8,
+      "geopolitica": 81.1,
+      "soberania": 47.8,
+      "economia": 8.8,
+      "controle": 13.8,
+      "comercio": 8.8,
+      "religiao": 20,
+      "moral": 6.2,
+      "ecologia": 20.7,
+      "tecnociencia": 68.8
+    }
+  },
+  {
+    "ideologyId": "republicanismo-confederal",
+    "vector": {
+      "estrutura": 85,
+      "representacao": 57.5,
+      "poder": 42.5,
+      "imigracao": 48.8,
+      "geopolitica": 50.2,
+      "soberania": 33.2,
+      "economia": 25,
+      "controle": 26.2,
+      "comercio": 21.2,
+      "religiao": 16.2,
+      "moral": 15,
+      "ecologia": 35.9,
+      "tecnociencia": 62.5
+    }
+  },
+  {
+    "ideologyId": "socialismo-federalista",
+    "vector": {
+      "estrutura": 70,
+      "representacao": 36.2,
+      "poder": 85,
+      "imigracao": 20,
+      "geopolitica": 62,
+      "soberania": 70.2,
+      "economia": 97.5,
+      "controle": 96.2,
+      "comercio": 83.8,
+      "religiao": 92.5,
+      "moral": 71.2,
+      "ecologia": 29.7,
+      "tecnociencia": 83.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-patriotico",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 51.2,
+      "poder": 77.5,
+      "imigracao": 62.5,
+      "geopolitica": 65.3,
+      "soberania": 72.2,
+      "economia": 91.2,
+      "controle": 96.2,
+      "comercio": 88.8,
+      "religiao": 42.5,
+      "moral": 18.8,
+      "ecologia": 25.7,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "ideologyId": "socialismo-vietnamita",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 27.5,
+      "poder": 91.2,
+      "imigracao": 62.5,
+      "geopolitica": 46.6,
+      "soberania": 40.5,
+      "economia": 75,
+      "controle": 83.8,
+      "comercio": 37.5,
+      "religiao": 73.8,
+      "moral": 52.5,
+      "ecologia": 31.4,
+      "tecnociencia": 70
+    }
+  },
+  {
+    "ideologyId": "socialismo-baathista",
+    "vector": {
+      "estrutura": 0.9,
+      "representacao": 24.5,
+      "poder": 75.5,
+      "imigracao": 74.5,
+      "geopolitica": 75.5,
+      "soberania": 75.5,
+      "economia": 74.5,
+      "controle": 75.4,
+      "comercio": 75.6,
+      "religiao": 75.3,
+      "moral": 25,
+      "ecologia": 25,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "ideologyId": "islamismo",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 63.2,
+      "poder": 66.3,
+      "imigracao": 59.9,
+      "geopolitica": 65.7,
+      "soberania": 54.7,
+      "economia": 59.1,
+      "controle": 61.6,
+      "comercio": 56.8,
+      "religiao": 2.1,
+      "moral": 10.1,
+      "ecologia": 36.8,
+      "tecnociencia": 50
+    }
+  },
+  {
+    "ideologyId": "democracia-islamica",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 77.5,
+      "poder": 66.3,
+      "imigracao": 46.9,
+      "geopolitica": 46.4,
+      "soberania": 41.6,
+      "economia": 40.1,
+      "controle": 40.2,
+      "comercio": 31.8,
+      "religiao": 16.3,
+      "moral": 25.3,
+      "ecologia": 34.1,
+      "tecnociencia": 61.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-islamico",
+    "vector": {
+      "estrutura": 25.9,
+      "representacao": 51.9,
+      "poder": 76.7,
+      "imigracao": 55,
+      "geopolitica": 56.1,
+      "soberania": 56.8,
+      "economia": 90.1,
+      "controle": 85.3,
+      "comercio": 80,
+      "religiao": 4.8,
+      "moral": 17.7,
+      "ecologia": 38.6,
+      "tecnociencia": 46.4
+    }
+  },
+  {
+    "ideologyId": "pan-islamismo",
+    "vector": {
+      "estrutura": 30.6,
+      "representacao": 28.1,
+      "poder": 79,
+      "imigracao": 53.9,
+      "geopolitica": 73.5,
+      "soberania": 74.2,
+      "economia": 55.4,
+      "controle": 64.8,
+      "comercio": 74,
+      "religiao": 2.1,
+      "moral": 10.1,
+      "ecologia": 28.4,
+      "tecnociencia": 60.6
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-kemalista",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 44.8,
+      "poder": 76.7,
+      "imigracao": 81.7,
+      "geopolitica": 52.4,
+      "soberania": 57.3,
+      "economia": 61.3,
+      "controle": 75.5,
+      "comercio": 74,
+      "religiao": 78.9,
+      "moral": 38.1,
+      "ecologia": 31.3,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "ideologyId": "liberalismo-islamico",
+    "vector": {
+      "estrutura": 46.2,
+      "representacao": 84.7,
+      "poder": 37.7,
+      "imigracao": 30.7,
+      "geopolitica": 32.3,
+      "soberania": 37.4,
+      "economia": 56.8,
+      "controle": 47.3,
+      "comercio": 31.8,
+      "religiao": 51.2,
+      "moral": 61,
+      "ecologia": 50.6,
+      "tecnociencia": 58.3
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-budista",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 54.3,
+      "poder": 77.9,
+      "imigracao": 86,
+      "geopolitica": 66.8,
+      "soberania": 60.9,
+      "economia": 56.6,
+      "controle": 66,
+      "comercio": 72.9,
+      "religiao": 6.9,
+      "moral": 20.8,
+      "ecologia": 47.6,
+      "tecnociencia": 31
+    }
+  },
+  {
+    "ideologyId": "sionismo",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 74,
+      "poder": 60.3,
+      "imigracao": 69.5,
+      "geopolitica": 82.2,
+      "soberania": 63.4,
+      "economia": 49.6,
+      "controle": 58,
+      "comercio": 36.5,
+      "religiao": 35.3,
+      "moral": 50.3,
+      "ecologia": 34.3,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "ideologyId": "sionismo-trabalhista",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 77.5,
+      "poder": 66.3,
+      "imigracao": 71.2,
+      "geopolitica": 67.7,
+      "soberania": 62.3,
+      "economia": 79.8,
+      "controle": 77,
+      "comercio": 65.7,
+      "religiao": 69,
+      "moral": 68.1,
+      "ecologia": 42.9,
+      "tecnociencia": 65.3
+    }
+  },
+  {
+    "ideologyId": "feudalismo",
+    "vector": {
+      "estrutura": 89.9,
+      "representacao": 17.4,
+      "poder": 76.9,
+      "imigracao": 82.5,
+      "geopolitica": 79,
+      "soberania": 79.1,
+      "economia": 28.1,
+      "controle": 31.4,
+      "comercio": 82.8,
+      "religiao": 1,
+      "moral": 4.1,
+      "ecologia": 50.6,
+      "tecnociencia": 18.2
+    }
+  },
+  {
+    "ideologyId": "tradicionalismo-carlista",
+    "vector": {
+      "estrutura": 72,
+      "representacao": 31.7,
+      "poder": 61.4,
+      "imigracao": 78.9,
+      "geopolitica": 69.1,
+      "soberania": 73.1,
+      "economia": 55.5,
+      "controle": 68.3,
+      "comercio": 80.4,
+      "religiao": 1,
+      "moral": 7.7,
+      "ecologia": 55.4,
+      "tecnociencia": 16.9
+    }
+  },
+  {
+    "ideologyId": "fascismo-clerical",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 15,
+      "poder": 93.3,
+      "imigracao": 99.1,
+      "geopolitica": 92.8,
+      "soberania": 87.9,
+      "economia": 75.7,
+      "controle": 85,
+      "comercio": 88.7,
+      "religiao": 1,
+      "moral": 5.3,
+      "ecologia": 41.9,
+      "tecnociencia": 28.6
+    }
+  },
+  {
+    "ideologyId": "teocratismo-islamico",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 13.8,
+      "poder": 92.1,
+      "imigracao": 57.5,
+      "geopolitica": 82.5,
+      "soberania": 77.8,
+      "economia": 70.9,
+      "controle": 79,
+      "comercio": 81.2,
+      "religiao": 1,
+      "moral": 7.7,
+      "ecologia": 31.7,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-blanquista",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 23.3,
+      "poder": 69.5,
+      "imigracao": 52.1,
+      "geopolitica": 73.6,
+      "soberania": 65.4,
+      "economia": 92.5,
+      "controle": 86.5,
+      "comercio": 71.7,
+      "religiao": 98.8,
+      "moral": 56.2,
+      "ecologia": 30.7,
+      "tecnociencia": 80.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-budista",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 81.1,
+      "poder": 49.6,
+      "imigracao": 28.8,
+      "geopolitica": 20.3,
+      "soberania": 42.7,
+      "economia": 87,
+      "controle": 79.3,
+      "comercio": 74,
+      "religiao": 47.6,
+      "moral": 60.6,
+      "ecologia": 65.2,
+      "tecnociencia": 27.4
+    }
+  },
+  {
+    "ideologyId": "teocracia-budista",
+    "vector": {
+      "estrutura": 37.8,
+      "representacao": 10.2,
+      "poder": 74.3,
+      "imigracao": 81.3,
+      "geopolitica": 24.6,
+      "soberania": 47.8,
+      "economia": 35.1,
+      "controle": 44.5,
+      "comercio": 84.8,
+      "religiao": 5.7,
+      "moral": 22,
+      "ecologia": 59.6,
+      "tecnociencia": 11
+    }
+  },
+  {
+    "ideologyId": "monarquismo-iluminista",
+    "vector": {
+      "estrutura": 10.4,
+      "representacao": 7.9,
+      "poder": 73.1,
+      "imigracao": 30.5,
+      "geopolitica": 90.2,
+      "soberania": 79.4,
+      "economia": 59,
+      "controle": 71.9,
+      "comercio": 62.1,
+      "religiao": 69.4,
+      "moral": 35.7,
+      "ecologia": 26.8,
+      "tecnociencia": 77.2
+    }
+  },
+  {
+    "ideologyId": "teocracia-judaica",
+    "vector": {
+      "estrutura": 34,
+      "representacao": 26.9,
+      "poder": 62.6,
+      "imigracao": 80.1,
+      "geopolitica": 61.3,
+      "soberania": 55.9,
+      "economia": 60.3,
+      "controle": 58,
+      "comercio": 72.2,
+      "religiao": 1,
+      "moral": 11.3,
+      "ecologia": 45,
+      "tecnociencia": 36.9
+    }
+  },
+  {
+    "ideologyId": "municipalismo",
+    "vector": {
+      "estrutura": 97,
+      "representacao": 40.2,
+      "poder": 29.1,
+      "imigracao": 36.4,
+      "geopolitica": 32.6,
+      "soberania": 24.6,
+      "economia": 25.6,
+      "controle": 21.8,
+      "comercio": 20.8,
+      "religiao": 54,
+      "moral": 59.8,
+      "ecologia": 39.8,
+      "tecnociencia": 80.6
+    }
+  },
+  {
+    "ideologyId": "comunismo-de-conselhos",
+    "vector": {
+      "estrutura": 72.4,
+      "representacao": 90,
+      "poder": 18.2,
+      "imigracao": 12.9,
+      "geopolitica": 15.2,
+      "soberania": 24.9,
+      "economia": 85.3,
+      "controle": 75.8,
+      "comercio": 38.3,
+      "religiao": 91.7,
+      "moral": 72.9,
+      "ecologia": 53,
+      "tecnociencia": 66.5
+    }
+  },
+  {
+    "ideologyId": "aceleracionismo-efetivo",
+    "vector": {
+      "estrutura": 74.4,
+      "representacao": 73.6,
+      "poder": 22,
+      "imigracao": 28.1,
+      "geopolitica": 58.9,
+      "soberania": 47.4,
+      "economia": 25.6,
+      "controle": 21.8,
+      "comercio": 23.2,
+      "religiao": 69.5,
+      "moral": 57.4,
+      "ecologia": 34.7,
+      "tecnociencia": 91.3
+    }
+  },
+  {
+    "ideologyId": "democracia-direta",
+    "vector": {
+      "estrutura": 78.3,
+      "representacao": 90.6,
+      "poder": 33,
+      "imigracao": 54.3,
+      "geopolitica": 35.7,
+      "soberania": 35.2,
+      "economia": 54.4,
+      "controle": 29.5,
+      "comercio": 43.7,
+      "religiao": 57.6,
+      "moral": 57.4,
+      "ecologia": 58.6,
+      "tecnociencia": 44
+    }
+  },
+  {
+    "ideologyId": "confederalismo-democratico",
+    "vector": {
+      "estrutura": 68.8,
+      "representacao": 82.9,
+      "poder": 38.5,
+      "imigracao": 15.2,
+      "geopolitica": 36.9,
+      "soberania": 44.2,
+      "economia": 78.6,
+      "controle": 73.4,
+      "comercio": 64.5,
+      "religiao": 82.1,
+      "moral": 71.7,
+      "ecologia": 66.3,
+      "tecnociencia": 34.5
+    }
+  },
+  {
+    "ideologyId": "tradicionalismo",
+    "vector": {
+      "estrutura": 70.9,
+      "representacao": 17.4,
+      "poder": 56.7,
+      "imigracao": 52.9,
+      "geopolitica": 58,
+      "soberania": 56.8,
+      "economia": 53.1,
+      "controle": 55.2,
+      "comercio": 81.6,
+      "religiao": 22.2,
+      "moral": 28.9,
+      "ecologia": 66.8,
+      "tecnociencia": 7.5
+    }
+  },
+  {
+    "ideologyId": "iluminismo-sombrio",
+    "vector": {
+      "estrutura": 76.8,
+      "representacao": 7.9,
+      "poder": 54.3,
+      "imigracao": 88.8,
+      "geopolitica": 69.6,
+      "soberania": 42.7,
+      "economia": 11.3,
+      "controle": 12.3,
+      "comercio": 23.2,
+      "religiao": 71.8,
+      "moral": 32.1,
+      "ecologia": 20,
+      "tecnociencia": 94.9
+    }
+  },
+  {
+    "ideologyId": "neocameralismo",
+    "vector": {
+      "estrutura": 42.5,
+      "representacao": 5.5,
+      "poder": 66,
+      "imigracao": 49.5,
+      "geopolitica": 57.5,
+      "soberania": 38.2,
+      "economia": 16,
+      "controle": 27.8,
+      "comercio": 20.8,
+      "religiao": 74.3,
+      "moral": 51.4,
+      "ecologia": 33.5,
+      "tecnociencia": 74.9
+    }
+  },
+  {
+    "ideologyId": "tridemismo",
+    "vector": {
+      "estrutura": 48.6,
+      "representacao": 65.6,
+      "poder": 73.4,
+      "imigracao": 61.4,
+      "geopolitica": 56.4,
+      "soberania": 56.2,
+      "economia": 58,
+      "controle": 64,
+      "comercio": 56,
+      "religiao": 71.8,
+      "moral": 29.8,
+      "ecologia": 29.9,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "ideologyId": "posmodernismo",
+    "vector": {
+      "estrutura": 80.7,
+      "representacao": 91.8,
+      "poder": 9.1,
+      "imigracao": 13.8,
+      "geopolitica": 26,
+      "soberania": 39.3,
+      "economia": 61.5,
+      "controle": 50.9,
+      "comercio": 43.7,
+      "religiao": 82.6,
+      "moral": 88.3,
+      "ecologia": 67.1,
+      "tecnociencia": 51.2
+    }
+  },
+  {
+    "ideologyId": "socialismo-chines",
+    "vector": {
+      "estrutura": 14,
+      "representacao": 18.6,
+      "poder": 87.4,
+      "imigracao": 72.1,
+      "geopolitica": 58.9,
+      "soberania": 61.6,
+      "economia": 77.4,
+      "controle": 86.5,
+      "comercio": 58.6,
+      "religiao": 84.9,
+      "moral": 27.4,
+      "ecologia": 29.1,
+      "tecnociencia": 64.1
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-de-direita",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 76.3,
+      "poder": 68.7,
+      "imigracao": 82.6,
+      "geopolitica": 73.5,
+      "soberania": 75.6,
+      "economia": 29.2,
+      "controle": 58.8,
+      "comercio": 77.6,
+      "religiao": 31.8,
+      "moral": 18.2,
+      "ecologia": 27.9,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-de-esquerda",
+    "vector": {
+      "estrutura": 38,
+      "representacao": 89.4,
+      "poder": 30.6,
+      "imigracao": 31.9,
+      "geopolitica": 37.6,
+      "soberania": 59.1,
+      "economia": 66,
+      "controle": 70,
+      "comercio": 70,
+      "religiao": 70.2,
+      "moral": 68.1,
+      "ecologia": 45.4,
+      "tecnociencia": 73.7
+    }
+  },
+  {
+    "ideologyId": "republicanismo-maquiavelico",
+    "vector": {
+      "estrutura": 53.3,
+      "representacao": 72.8,
+      "poder": 55.6,
+      "imigracao": 62.6,
+      "geopolitica": 71.6,
+      "soberania": 71.8,
+      "economia": 67.5,
+      "controle": 68.8,
+      "comercio": 66.3,
+      "religiao": 61.2,
+      "moral": 33.6,
+      "ecologia": 34.9,
+      "tecnociencia": 67.9
+    }
+  },
+  {
+    "ideologyId": "eurocomunismo",
+    "vector": {
+      "estrutura": 37.9,
+      "representacao": 87,
+      "poder": 37.7,
+      "imigracao": 33.1,
+      "geopolitica": 35.1,
+      "soberania": 49.3,
+      "economia": 77.4,
+      "controle": 77,
+      "comercio": 59.8,
+      "religiao": 67.9,
+      "moral": 68.1,
+      "ecologia": 53.1,
+      "tecnociencia": 57.1
+    }
+  },
+  {
+    "ideologyId": "internacionalismo",
+    "vector": {
+      "estrutura": 67.6,
+      "representacao": 91.8,
+      "poder": 29.4,
+      "imigracao": 3.3,
+      "geopolitica": 21.2,
+      "soberania": 35.2,
+      "economia": 61.5,
+      "controle": 55.7,
+      "comercio": 21,
+      "religiao": 79.8,
+      "moral": 80,
+      "ecologia": 58.3,
+      "tecnociencia": 56
+    }
+  },
+  {
+    "ideologyId": "socialismo-internacionalista",
+    "vector": {
+      "estrutura": 60.5,
+      "representacao": 88.8,
+      "poder": 24.2,
+      "imigracao": 10.5,
+      "geopolitica": 16.7,
+      "soberania": 22.5,
+      "economia": 92.5,
+      "controle": 83,
+      "comercio": 28.8,
+      "religiao": 90.5,
+      "moral": 87.1,
+      "ecologia": 54,
+      "tecnociencia": 68.9
+    }
+  },
+  {
+    "ideologyId": "democracia-internacionalista",
+    "vector": {
+      "estrutura": 58.1,
+      "representacao": 88.2,
+      "poder": 35.3,
+      "imigracao": 22.4,
+      "geopolitica": 28.9,
+      "soberania": 36.7,
+      "economia": 56.8,
+      "controle": 52.1,
+      "comercio": 28.2,
+      "religiao": 77.4,
+      "moral": 76.4,
+      "ecologia": 51.7,
+      "tecnociencia": 64.3
+    }
+  },
+  {
+    "ideologyId": "georgismo",
+    "vector": {
+      "estrutura": 67.6,
+      "representacao": 90.6,
+      "poder": 25.8,
+      "imigracao": 26,
+      "geopolitica": 29.8,
+      "soberania": 27.4,
+      "economia": 55.6,
+      "controle": 30.7,
+      "comercio": 17.5,
+      "religiao": 65.5,
+      "moral": 63.3,
+      "ecologia": 46.5,
+      "tecnociencia": 71.3
+    }
+  },
+  {
+    "ideologyId": "geossocialismo",
+    "vector": {
+      "estrutura": 51,
+      "representacao": 88.2,
+      "poder": 31.8,
+      "imigracao": 14,
+      "geopolitica": 26,
+      "soberania": 27.6,
+      "economia": 72.7,
+      "controle": 59.1,
+      "comercio": 18.1,
+      "religiao": 77.4,
+      "moral": 78.8,
+      "ecologia": 58.9,
+      "tecnociencia": 53.6
+    }
+  },
+  {
+    "ideologyId": "distributismo-georgista",
+    "vector": {
+      "estrutura": 87.9,
+      "representacao": 94.2,
+      "poder": 35.3,
+      "imigracao": 57.4,
+      "geopolitica": 26.8,
+      "soberania": 37.2,
+      "economia": 56,
+      "controle": 48,
+      "comercio": 42,
+      "religiao": 9.5,
+      "moral": 15.3,
+      "ecologia": 65.7,
+      "tecnociencia": 11
+    }
+  },
+  {
+    "ideologyId": "malthusianismo",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 63.2,
+      "poder": 54.4,
+      "imigracao": 77.9,
+      "geopolitica": 47.4,
+      "soberania": 60.4,
+      "economia": 20.9,
+      "controle": 23.1,
+      "comercio": 71.7,
+      "religiao": 17.5,
+      "moral": 11,
+      "ecologia": 40,
+      "tecnociencia": 48.8
+    }
+  },
+  {
+    "ideologyId": "neomalthusianismo",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 88.2,
+      "poder": 31.8,
+      "imigracao": 28.3,
+      "geopolitica": 28.4,
+      "soberania": 35.9,
+      "economia": 67.5,
+      "controle": 56.9,
+      "comercio": 31.8,
+      "religiao": 82.1,
+      "moral": 80,
+      "ecologia": 58.5,
+      "tecnociencia": 54.8
+    }
+  },
+  {
+    "ideologyId": "anarco-monarquismo",
+    "vector": {
+      "estrutura": 95.9,
+      "representacao": 47.4,
+      "poder": 12.5,
+      "imigracao": 66,
+      "geopolitica": 12.4,
+      "soberania": 18.2,
+      "economia": 12.5,
+      "controle": 2.8,
+      "comercio": 23.2,
+      "religiao": 36.5,
+      "moral": 13.4,
+      "ecologia": 60.7,
+      "tecnociencia": 27.6
+    }
+  },
+  {
+    "ideologyId": "tecnoprogressismo",
+    "vector": {
+      "estrutura": 45,
+      "representacao": 88.2,
+      "poder": 22.2,
+      "imigracao": 11.7,
+      "geopolitica": 26.1,
+      "soberania": 34.3,
+      "economia": 72.7,
+      "controle": 67.4,
+      "comercio": 27.6,
+      "religiao": 88.1,
+      "moral": 93.1,
+      "ecologia": 48.1,
+      "tecnociencia": 83.2
+    }
+  },
+  {
+    "ideologyId": "federalismo-rioplatense",
+    "vector": {
+      "estrutura": 90.2,
+      "representacao": 70.4,
+      "poder": 61.5,
+      "imigracao": 16.9,
+      "geopolitica": 58.7,
+      "soberania": 48.8,
+      "economia": 58,
+      "controle": 54,
+      "comercio": 64,
+      "religiao": 35.7,
+      "moral": 35.6,
+      "ecologia": 54.6,
+      "tecnociencia": 31
+    }
+  },
+  {
+    "ideologyId": "vitalismo",
+    "vector": {
+      "estrutura": 73.2,
+      "representacao": 36.4,
+      "poder": 34,
+      "imigracao": 68.6,
+      "geopolitica": 76.9,
+      "soberania": 54.1,
+      "economia": 20.8,
+      "controle": 23,
+      "comercio": 25.6,
+      "religiao": 67,
+      "moral": 42.9,
+      "ecologia": 44.9,
+      "tecnociencia": 61.9
+    }
+  },
+  {
+    "ideologyId": "fascismo-britanico",
+    "vector": {
+      "estrutura": 6.8,
+      "representacao": 12.6,
+      "poder": 88.6,
+      "imigracao": 96,
+      "geopolitica": 71.4,
+      "soberania": 76.1,
+      "economia": 68.6,
+      "controle": 89.7,
+      "comercio": 95.9,
+      "religiao": 55.1,
+      "moral": 19,
+      "ecologia": 17.6,
+      "tecnociencia": 80.8
+    }
+  },
+  {
+    "ideologyId": "tecno-feudalismo",
+    "vector": {
+      "estrutura": 95.9,
+      "representacao": 5.5,
+      "poder": 60.2,
+      "imigracao": 76.7,
+      "geopolitica": 44.8,
+      "soberania": 16.5,
+      "economia": 4.1,
+      "controle": 8.7,
+      "comercio": 11.3,
+      "religiao": 55.6,
+      "moral": 34.9,
+      "ecologia": 18.2,
+      "tecnociencia": 97.2
+    }
+  },
+  {
+    "ideologyId": "liberalismo-pragmatico",
+    "vector": {
+      "estrutura": 47.4,
+      "representacao": 83.5,
+      "poder": 37.7,
+      "imigracao": 40,
+      "geopolitica": 49.1,
+      "soberania": 46.4,
+      "economia": 41.3,
+      "controle": 46.1,
+      "comercio": 25.8,
+      "religiao": 57.6,
+      "moral": 70.5,
+      "ecologia": 49.7,
+      "tecnociencia": 64.3
+    }
+  },
+  {
+    "ideologyId": "conservadorismo-pragmatico",
+    "vector": {
+      "estrutura": 36.7,
+      "representacao": 71.6,
+      "poder": 58,
+      "imigracao": 57.6,
+      "geopolitica": 55,
+      "soberania": 53.7,
+      "economia": 41.3,
+      "controle": 45,
+      "comercio": 46,
+      "religiao": 31.8,
+      "moral": 31.3,
+      "ecologia": 41.1,
+      "tecnociencia": 54.8
+    }
+  },
+  {
+    "ideologyId": "colonialismo",
+    "vector": {
+      "estrutura": 9,
+      "representacao": 16.2,
+      "poder": 84,
+      "imigracao": 87.2,
+      "geopolitica": 88.6,
+      "soberania": 86.6,
+      "economia": 24.4,
+      "controle": 67.1,
+      "comercio": 83.6,
+      "religiao": 1,
+      "moral": 6.5,
+      "ecologia": 15.4,
+      "tecnociencia": 80.8
+    }
+  },
+  {
+    "ideologyId": "desenvolvimentismo",
+    "vector": {
+      "estrutura": 42,
+      "representacao": 72.8,
+      "poder": 50.8,
+      "imigracao": 46.9,
+      "geopolitica": 43.4,
+      "soberania": 52.8,
+      "economia": 56,
+      "controle": 66,
+      "comercio": 56,
+      "religiao": 53.2,
+      "moral": 44,
+      "ecologia": 30.1,
+      "tecnociencia": 83.2
+    }
+  },
+  {
+    "ideologyId": "social-democracia-conservadora",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 81.1,
+      "poder": 60.3,
+      "imigracao": 76.7,
+      "geopolitica": 46.9,
+      "soberania": 58.5,
+      "economia": 69.1,
+      "controle": 60.3,
+      "comercio": 56.2,
+      "religiao": 54.4,
+      "moral": 49.1,
+      "ecologia": 49,
+      "tecnociencia": 47.6
+    }
+  },
+  {
+    "ideologyId": "austrofascismo",
+    "vector": {
+      "estrutura": 23.5,
+      "representacao": 17.4,
+      "poder": 83.8,
+      "imigracao": 80.1,
+      "geopolitica": 53.9,
+      "soberania": 58.9,
+      "economia": 56.7,
+      "controle": 71.9,
+      "comercio": 73.2,
+      "religiao": 4.5,
+      "moral": 7.7,
+      "ecologia": 37.2,
+      "tecnociencia": 41.7
+    }
+  },
+  {
+    "ideologyId": "iluminismo",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 74,
+      "poder": 25.8,
+      "imigracao": 24.8,
+      "geopolitica": 31.5,
+      "soberania": 31.2,
+      "economia": 40.1,
+      "controle": 31.9,
+      "comercio": 19.9,
+      "religiao": 81,
+      "moral": 68.1,
+      "ecologia": 45.1,
+      "tecnociencia": 76
+    }
+  },
+  {
+    "ideologyId": "neoliberalismo-conservador",
+    "vector": {
+      "estrutura": 26,
+      "representacao": 68,
+      "poder": 60.3,
+      "imigracao": 71.9,
+      "geopolitica": 75.1,
+      "soberania": 54.3,
+      "economia": 17.2,
+      "controle": 20.6,
+      "comercio": 20.8,
+      "religiao": 30.6,
+      "moral": 20.6,
+      "ecologia": 28.9,
+      "tecnociencia": 71.3
+    }
+  }
+]

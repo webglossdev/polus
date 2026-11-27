@@ -1,0 +1,425 @@
+{
+  "axisId": "geopolitica",
+  "items": {
+    "geopolitica_01": {
+      "q": "Ter forças armadas modernas e bem pagas é o jeito mais seguro de impedir ataques ao país.",
+      "plain": "A ideia é investir em um exército, marinha e aeronáutica bem equipados para tentar desanimar qualquer país de atacar.",
+      "analogy": "É como colocar boas trancas e alarme em casa para afastar ladrões antes de qualquer problema.",
+      "agree": "Você acha que defesa forte protege fronteiras, mares e riquezas do país quando acordos de paz falham.",
+      "disagree": "Você acha que gastar muito com armas gera medo nos vizinhos e tira verba da saúde e escola.",
+      "agreeEx": "Coreia do Sul, Finlândia e membros da OTAN mantêm gastos altos contra invasões.",
+      "disagreeEx": "Países como a Costa Rica vivem com gasto militar baixo e focam na diplomacia.",
+      "note": "A pergunta fala de força para evitar ataques, não de começar guerras contra outros países.",
+      "ctx": {
+        "brasil": "O Brasil gasta cerca de 1,1% do PIB com defesa, focando na Amazônia e no litoral, sem armas nucleares.",
+        "estados-unidos": "Os EUA têm o maior orçamento militar do mundo, com bases em vários continentes para conter rivais.",
+        "portugal": "Em Portugal, metas da OTAN de gastar perto de 2% do PIB em defesa disputam verba com saúde e moradia.",
+        "reino-unido": "O Reino Unido gasta mais de 2% do PIB em defesa e mantém submarinos nucleares como escudo principal.",
+        "europa": "Depois de 2022, vários países europeus subiram muito os gastos militares e voltaram a comprar armas pesadas.",
+        "america-latina": "A América Latina tem gastos militares baixos e mantém um acordo regional que proíbe armas nucleares.",
+        "global": "No mundo, os gastos militares bateram recorde nos últimos anos por causa de novas guerras e tensões."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_02": {
+      "q": "Governos devem cortar gastos com armas aos poucos e pôr esse dinheiro em saúde e escolas.",
+      "plain": "O dinheiro usado em quartéis e armas iria encolhendo. A verba iria para hospitais, escolas e estradas.",
+      "analogy": "É como uma família gastar menos com trancas caras para reformar a casa e pagar os estudos dos filhos.",
+      "agree": "Você acha que o dinheiro economizado com armas paga hospitais, ciência, água limpa e energia.",
+      "disagree": "Você acha que cortar defesa sozinho deixa o país exposto se uma crise grave surgir de repente.",
+      "agreeEx": "A Costa Rica fechou seu exército em 1948 e passou a verba para escola e saúde.",
+      "disagreeEx": "Países perto de zonas em conflito aumentaram compras de armas contra ameaças.",
+      "note": "Fala em reduzir aos poucos, não em desligar a defesa de um dia para o outro.",
+      "ctx": {
+        "brasil": "No Brasil, debates sobre as contas públicas discutem o peso das pensões militares frente a escolas e saúde.",
+        "estados-unidos": "Nos EUA, grupos pedem cortes na verba do Pentágono para ampliar saúde e obras civis.",
+        "portugal": "Em Portugal, sindicatos e partidos debatem se o dinheiro de novos caças devia ir para trens e saúde.",
+        "reino-unido": "No Reino Unido, cortes sociais aumentam a cobrança sobre o custo de renovar submarinos e armas.",
+        "europa": "A pressão por mais gastos militares na Europa divide governos preocupados em cortar auxílios sociais.",
+        "america-latina": "Costa Rica e Panamá vivem sem exército fixo e usam forças civis de polícia e socorro.",
+        "global": "Dados mundiais mostram que uma parte pequena do gasto com armas pagaria metas globais contra a fome."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_03": {
+      "q": "O treino militar obrigatório para jovens deixa o país mais preparado e unido para se defender.",
+      "plain": "Jovens adultos passariam por um tempo obrigatório de treino militar. Isso formaria reservas prontas para defender o país.",
+      "analogy": "É como todos os moradores de um prédio aprenderem primeiros socorros e combate a fogo para emergências.",
+      "agree": "Você acha que o treino obrigatório cria uma reserva grande e pronta, gastando menos que um exército pago.",
+      "disagree": "Você acha que obrigar jovens a servir tira sua liberdade de escolha e atrasa estudos e trabalho.",
+      "agreeEx": "Finlândia, Suíça e Coreia do Sul exigem serviço militar de seus jovens.",
+      "disagreeEx": "Reino Unido, Estados Unidos e Canadá têm forças armadas formadas só por voluntários.",
+      "note": "Vários países deixam quem é contra armas cumprir o tempo obrigatório em hospitais ou serviços civis.",
+      "ctx": {
+        "brasil": "No Brasil, o alistamento aos 18 anos é obrigatório para homens, mas a maioria é dispensada por falta de vagas.",
+        "estados-unidos": "Os EUA usam forças só voluntárias desde 1973, mas homens ainda fazem cadastro militar para emergências.",
+        "portugal": "Portugal tirou o serviço militar obrigatório em 2004. Hoje as tropas são só de carreira.",
+        "reino-unido": "O Reino Unido usa só militares pagos desde 1960. Hoje voltou a falar de serviço jovem.",
+        "europa": "Suécia, Letônia e Lituânia voltaram a adotar algum serviço obrigatório após tensões no leste europeu.",
+        "america-latina": "Brasil e Chile mantêm o alistamento obrigatório. Já na Argentina e no Uruguai entra só quem quer.",
+        "global": "Mais da metade dos países usa voluntários, mas novas tensões reabriram o debate do treino obrigatório."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_04": {
+      "q": "Brigas entre países devem ser resolvidas só na conversa e em tribunais internacionais neutros, longe de armas.",
+      "plain": "Disputas de terra ou poder iriam só para o diálogo e tribunais internacionais neutros. A força armada ficaria de fora.",
+      "analogy": "É como resolver uma briga de muro entre vizinhos com um mediador da cidade, em vez de pegar paus ou armas.",
+      "agree": "Você acha que resolver na conversa evita mortes em massa e troca a lei do mais forte por justiça.",
+      "disagree": "Você acha que agressores ignoram juízes e acordos quando veem que o outro lado evita reagir.",
+      "agreeEx": "Disputas de fronteira na América do Sul e Europa foram resolvidas em tribunais internacionais neutros.",
+      "disagreeEx": "Tribunais internacionais muitas vezes falham em fazer países fortes cumprir suas ordens.",
+      "note": "Mede se o diálogo deve ser o único caminho, excluindo até a pressão de ameaçar usar força.",
+      "ctx": {
+        "brasil": "A lei máxima do Brasil manda buscar a paz. O país fechou suas divisas por acordos.",
+        "estados-unidos": "Os EUA usam alianças e força naval para apoiar sua diplomacia em disputas no mar e no exterior.",
+        "portugal": "Portugal defende o papel da ONU e de cortes mundiais para resolver disputas no mar e em terras.",
+        "reino-unido": "O Reino Unido aceita cortes mundiais em muitos temas, mas mantém tropas e navios em pontos-chave.",
+        "europa": "A União Europeia nasceu para trocar antigas guerras entre vizinhos por acordos dentro de regras comuns.",
+        "america-latina": "Chile, Peru e Bolívia levaram disputas de fronteira e acesso ao mar à Corte de Haia.",
+        "global": "A Carta da ONU pede paz nas disputas, mas nem todo país aceita ordens de juízes de fora."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_05": {
+      "q": "O país deve investir na própria indústria de armas e defesa digital para não depender de fora numa crise.",
+      "plain": "Fazer armas, peças e defesa digital em casa evita cortes de fora. Ninguém trava o suprimento numa crise.",
+      "analogy": "É como ter gerador próprio de energia em casa, em vez de depender de um vizinho que pode cortar o fio.",
+      "agree": "Você acha que fornecedores de fora podem travar peças e munição bem na hora que o país precisa.",
+      "disagree": "Você acha que fábricas de armas pressionam governos a gastar mais e acabam vendendo para ditaduras.",
+      "agreeEx": "Suécia, França e Coreia do Sul mantêm fábricas próprias de caças, navios e radares.",
+      "disagreeEx": "Muitos países compram armas prontas de aliados para evitar manter fábricas caras.",
+      "note": "Não pede para atacar outros países. Fala de produzir defesa em casa para ter autonomia.",
+      "ctx": {
+        "brasil": "O Brasil produz aviões de carga, submarinos e blindados em casa para comprar menos peças de fora.",
+        "estados-unidos": "Os EUA produzem quase todo seu arsenal em firmas locais e controlam a venda de chips e armas.",
+        "portugal": "Portugal fabrica drones do mar e peças de avião, mas compra caças e navios de aliados.",
+        "reino-unido": "O Reino Unido mantém indústria própria de navios e mísseis, muitas vezes junto com países europeus.",
+        "europa": "Governos europeus lançaram planos juntos para fabricar munição e drones dentro do bloco.",
+        "america-latina": "Brasil, Argentina e Chile têm estaleiros e fábricas menores, mas compram armas avançadas de fora.",
+        "global": "Guerras recentes mostraram que países dependentes ficam logo sem munição quando rotas fecham."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_06": {
+      "q": "Todos os países devem assinar pactos checados para dar fim às bombas nucleares.",
+      "plain": "Bombas nucleares seriam proibidas e destruídas no mundo todo. Haveria equipes de fora checando cada país.",
+      "analogy": "É como todos os moradores tirarem botijões com vazamento do prédio para manter todo mundo seguro.",
+      "agree": "Você acha que um erro técnico ou briga fora de controle com bombas nucleares põe toda a terra em risco.",
+      "disagree": "Você acha que, se um país trapacear e esconder bombas, ele poderá chantagear quem se desarmou.",
+      "agreeEx": "Mais de noventa países assinaram o tratado da ONU que proíbe armas nucleares.",
+      "disagreeEx": "As nove potências nucleares mantêm bombas alegando que isso evita guerras entre elas.",
+      "note": "Fala de acordos com inspeção de verdade em todos os países, não de um país entregar suas defesas sozinho.",
+      "ctx": {
+        "brasil": "O Brasil proíbe armas nucleares na Constituição e assinou pactos que mantêm a região livre dessas bombas.",
+        "estados-unidos": "Os EUA têm um dos maiores estoques nucleares e aceitam cortes só se rivais aceitarem checagem igual.",
+        "portugal": "Portugal apoia o fim gradual das bombas nucleares, mas integra a OTAN, que usa escudo nuclear.",
+        "reino-unido": "O Reino Unido renova seus submarinos nucleares e ficou fora do tratado da ONU de proibição.",
+        "europa": "Áustria e Irlanda lideram o tratado de proibição, enquanto França e aliados da OTAN mantêm o escudo nuclear.",
+        "america-latina": "Pelo Tratado de Tlatelolco de 1967, a América Latina foi a primeira área habitada a banir bombas nucleares.",
+        "global": "Existem mais de doze mil ogivas no mundo, divididas entre nove países que recusam o fim total."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_07": {
+      "q": "Para proteger navios e seu povo lá fora, o país pode mandar tropas.",
+      "plain": "O governo poderia enviar navios ou tropas para o exterior para proteger rotas de comércio e resgatar cidadãos do país em perigo.",
+      "analogy": "É como mandar guardas junto com caminhões de comida na estrada. Assim a carga chega firme na cidade.",
+      "agree": "Você acha que proteger rotas no mar e cidadãos lá fora evita bloqueios, piratas e abandono.",
+      "disagree": "Você acha que mandar tropas para longe arrasta o país para guerras caras e gera revides.",
+      "agreeEx": "Vários países mandam navios para proteger rotas contra piratas no Mar Vermelho.",
+      "disagreeEx": "Países neutros evitam mandar tropas para fora, salvo em missões de paz da ONU.",
+      "note": "Fala de proteger rotas e cidadãos em apuros, não de invadir outros países para tomar terras.",
+      "ctx": {
+        "brasil": "A Marinha do Brasil vigia o Atlântico Sul e já enviou aviões para buscar brasileiros em áreas de guerra.",
+        "estados-unidos": "A Marinha americana mantém frotas pelos oceanos para vigiar estreitos por onde passa o comércio.",
+        "portugal": "Portugal participa de missões navais europeias de patrulha contra piratas no Atlântico e na África.",
+        "reino-unido": "O Reino Unido usa porta-aviões e navios de guerra em missões fora para proteger rotas no mar.",
+        "europa": "A União Europeia lançou missões conjuntas no mar para escoltar navios mercantes sob ataque de drones.",
+        "america-latina": "Países da região raramente mandam forças para longe, atuando mais em resgates aéreos e missões da ONU.",
+        "global": "Mais de oitenta por cento do comércio mundial viaja de navio, tornando rotas marítimas pontos tensos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_08": {
+      "q": "A lei deve proibir vender armas para zonas em guerra ou ditaduras.",
+      "plain": "Empresas do país ficariam proibidas por lei de vender armas para lugares em guerra ou governados por ditaduras.",
+      "analogy": "É como proibir uma loja de vender gasolina e facas para quem já está brigando na porta da rua.",
+      "agree": "Você acha que barrar vendas impede que armas do país alimentem guerras civis e ataques a civis.",
+      "disagree": "Você acha que, se o país parar de vender, concorrentes ocupam o lugar e empregos locais somem.",
+      "agreeEx": "Leis na Alemanha barram a venda de armas quando há risco contra direitos humanos.",
+      "disagreeEx": "Grandes vendedores mundiais mandam armas a aliados mesmo com críticas por abusos.",
+      "note": "Trata de proibir a venda para lugares em guerra ou sem liberdade, não de fechar fábricas para defesa própria.",
+      "ctx": {
+        "brasil": "O Brasil exporta munições e blindados, e grupos civis cobram transparência sobre quem compra essas armas.",
+        "estados-unidos": "Os EUA são o maior vendedor mundial de armas e debatem quando travar entregas a aliados em guerra.",
+        "portugal": "Portugal vende pouco armamento e segue regras europeias que checam risco de guerra antes de liberar.",
+        "reino-unido": "Tribunais e grupos civis britânicos contestam vendas de peças de caças para países acusados de atingir civis.",
+        "europa": "A União Europeia tem regras contra exportar armas para guerras, mas cada país aplica com rigor próprio.",
+        "america-latina": "A região compra bem mais armas do que vende, e pactos buscam frear o desvio para o crime.",
+        "global": "O tratado da ONU tenta barrar vendas usadas em crimes de guerra, mas grandes vendedores ficaram fora."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_09": {
+      "q": "Diante de ameaça grave e imediata de um rival, o país pode atacar primeiro para se defender antes do golpe.",
+      "plain": "Quando um rival mostra ameaça grave e imediata, o país usaria força militar antes de sofrer o primeiro ataque.",
+      "analogy": "É como desarmar alguém que já está apontando uma arma para sua casa, em vez de esperar o primeiro tiro.",
+      "agree": "Você acha que esperar um ataque moderno pode destruir a chance de o país se defender depois.",
+      "disagree": "Você acha que atacar antes abre porta para guerras injustas, feitas por erro ou por desculpa.",
+      "agreeEx": "Doutrinas de ataque prévio usadas por grandes potências em crises graves.",
+      "disagreeEx": "As regras da ONU só deixam usar força em resposta a um ataque que já começou.",
+      "note": "Posição forte do lado militar: agir antes quando há perigo real perto, em vez de esperar o golpe.",
+      "ctx": {
+        "brasil": "A política de defesa do Brasil rejeita ataques antes da hora e prevê uso militar só após agressão.",
+        "estados-unidos": "Os EUA já defenderam ataques prévios contra ameaças vistas como graves antes de sofrer agressão direta.",
+        "portugal": "Portugal segue a posição europeia de preferir pressão na economia e respeito às regras da ONU.",
+        "reino-unido": "O Reino Unido já participou de ações militares prévias junto a aliados diante de ameaças graves.",
+        "europa": "Muitos países da Europa evitam ataques militares antes da hora sem aval claro da ONU.",
+        "america-latina": "Países da região condenam ataques antes da hora. Eles defendem que ninguém invada outro país.",
+        "global": "A lei mundial proíbe atacar antes, salvo perigo imediato, mas potências nem sempre seguem esse limite."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_10": {
+      "q": "Investir em conversa, ajuda humana e comércio evita guerras melhor do que juntar armas.",
+      "plain": "Criar laços de comércio, mandar ajuda e conversar evita brigas. Isso vale mais do que comprar armas.",
+      "analogy": "É como manter boa amizade e troca justa com vizinhos para todos quererem viver em paz.",
+      "agree": "Você acha que emprego, escola e conversa reduzem a miséria e a raiva que dão origem às guerras.",
+      "disagree": "Você acha que boa vontade sozinha falha contra tanques quando um governo violento decide invadir.",
+      "agreeEx": "Países nórdicos e o Canadá investem forte em mediação de paz e ajuda externa.",
+      "disagreeEx": "Estratégias que põem força militar pesada como base principal da segurança.",
+      "note": "Não pede para zerar a defesa. Pergunta o que evita conflitos melhor no longo prazo.",
+      "ctx": {
+        "brasil": "O Brasil aposta na conversa, em trocas comerciais amplas e na ajuda agrícola e médica lá fora.",
+        "estados-unidos": "Nos EUA, diplomatas e militares disputam verba entre ajuda externa e compra de armamentos.",
+        "portugal": "Portugal usa a língua comum e parcerias na África e na Ásia para construir laços de paz.",
+        "reino-unido": "O Reino Unido cortou parte da ajuda externa nos últimos anos para reforçar gastos locais e de defesa.",
+        "europa": "A União Europeia é a maior doadora de ajuda humana, embora hoje também gaste mais com armas.",
+        "america-latina": "Com arsenais menores, países da região apostam em blocos comerciais e diálogo para manter a paz.",
+        "global": "Países que usam ajuda e diálogo ganham amigos sem dar tiros, mas enfrentam limites em guerras abertas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_11": {
+      "q": "A verba de defesa, salários dos militares e pesquisa militar deve ficar protegida mesmo quando o governo corta gastos.",
+      "plain": "Quando falta dinheiro nas contas do país, os cortes poupam a defesa. Salários dos militares e pesquisa ficam salvos.",
+      "analogy": "É como continuar pagando o seguro da casa e os cadeados mesmo no mês em que o dinheiro apertou.",
+      "agree": "Você acha que a defesa leva anos para ser montada e não se improvisa numa emergência.",
+      "disagree": "Você acha que blindar o dinheiro militar joga o peso dos cortes para escolas, saúde e idosos.",
+      "agreeEx": "Países da OTAN combinam gastar pelo menos 2% do PIB em defesa todo ano.",
+      "disagreeEx": "Governos que cortam também a defesa quando precisam equilibrar as contas.",
+      "note": "Não pede para subir impostos. Pergunta se a defesa tem prioridade na hora de cortar gastos.",
+      "ctx": {
+        "brasil": "No Brasil, verbas para novos equipamentos costumam cair em crises, enquanto salários ficam mais rígidos.",
+        "estados-unidos": "Nos EUA, a verba de defesa costuma ter apoio dos dois partidos mesmo com cortes sociais.",
+        "portugal": "Em Portugal, manter contas em dia dificulta subir o gasto militar até a meta combinada com aliados.",
+        "reino-unido": "O governo britânico prometeu proteger e subir o gasto de defesa mesmo com aperto nas contas.",
+        "europa": "Regras europeias sobre dívidas abriram debate para poupar gastos extras feitos em defesa.",
+        "america-latina": "Na América Latina, em crises econômicas, governos costumam cortar compras militares antes de gastos sociais.",
+        "global": "Metas fixas de gasto militar cresceram no mundo, pressionando países com dívidas altas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_12": {
+      "q": "Armas que escolhem e atacam alvos sozinhas, sem decisão humana direta, devem ser proibidas no mundo.",
+      "plain": "Acordos mundiais deveriam barrar drones e robôs de guerra que decidem quem matar por conta própria.",
+      "analogy": "É como exigir que toda máquina de tiro só dispare quando uma pessoa olhar e apertar o botão.",
+      "agree": "Você acha que só humanos respondem por uma morte e evitam erros de máquina em guerras.",
+      "disagree": "Você acha que, se rivais usarem robôs de guerra enquanto outros proíbem, quem proibiu fica para trás.",
+      "agreeEx": "ONU, Cruz Vermelha e dezenas de países pedem controle humano sobre armas.",
+      "disagreeEx": "Potências testam grupos de drones autônomos e evitam proibições rígidas antes da hora.",
+      "note": "Não proíbe drones guiados por pilotos. Proíbe a máquina escolher e atacar sozinha.",
+      "ctx": {
+        "brasil": "O Brasil apoia na ONU regras que mantenham sempre um humano decidindo ataques letais.",
+        "estados-unidos": "Os EUA criaram normas pedindo checagem humana, mas resistem a um tratado que proíba esses sistemas.",
+        "portugal": "Portugal segue a Europa ao pedir regras éticas. Quer sempre uma pessoa no controle de armas digitais.",
+        "reino-unido": "O Reino Unido diz que manterá comando humano nas tropas, mas evita assinar um tratado global rígido.",
+        "europa": "O Parlamento Europeu já pediu o fim de armas que atacam sozinhas. Quer sempre mão humana no comando.",
+        "america-latina": "Países da região lideram planos na ONU. Eles querem uma lei mundial que proíba robôs de ataque.",
+        "global": "A discussão na ONU tenta correr antes que sistemas de ataque sem piloto humano se espalhem."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_13": {
+      "q": "O respeito às forças armadas e o preparo para defesa devem ter lugar de destaque no país.",
+      "plain": "A defesa e os símbolos militares teriam destaque positivo na vida do país. Isso mostraria apoio às tropas.",
+      "analogy": "É como homenagear os guardiões e bombeiros da cidade nas festas da escola para mostrar respeito a quem protege.",
+      "agree": "Você acha justo valorizar quem arrisca a vida pelo país e ajuda o povo em grandes desastres.",
+      "disagree": "Você acha que exaltar muito o mundo militar alimenta o gosto por guerra e apaga valores civis.",
+      "agreeEx": "Países com serviço militar amplo dão destaque cívico forte às forças armadas.",
+      "disagreeEx": "Culturas voltadas para a paz evitam símbolos militares em escolas e festas.",
+      "note": "Fala de respeito e apoio à defesa do país. Não quer dizer militares mandando no governo.",
+      "ctx": {
+        "brasil": "No Brasil, desfiles do 7 de Setembro e o trabalho militar em enchentes dividem opiniões sobre esse papel.",
+        "estados-unidos": "Nos EUA, veteranos e militares recebem grande destaque público em feriados, jogos esportivos e escolas.",
+        "portugal": "Em Portugal, o Dia da Defesa Nacional leva jovens de 18 anos aos quartéis em tom cívico moderado.",
+        "reino-unido": "O Reino Unido respeita muito veteranos e desfiles reais. Mas separa isso da disputa de partidos.",
+        "europa": "Na Europa, a Finlândia tem grande orgulho da defesa nacional, enquanto a Alemanha é mais discreta.",
+        "america-latina": "Na região, lembranças de antigas ditaduras fazem parte do público ver símbolos militares com cautela.",
+        "global": "A imagem das forças armadas muda muito conforme a história de guerras ou golpes em cada região."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_14": {
+      "q": "Em qualquer ação militar, proteger civis e seguir regras humanas vale mais do que vencer rápido.",
+      "plain": "Leis humanas devem impedir ataques contra casas, escolas e civis. Essa regra vale mesmo que atrase a vitória.",
+      "analogy": "É como exigir que a polícia nunca atire em direção a uma escola cheia, mesmo que o ladrão fuja.",
+      "agree": "Você acha que poupar inocentes evita crimes de guerra e preserva a dignidade mesmo em momentos duros.",
+      "disagree": "Você acha que regras rígidas demais em cidades põem soldados em emboscadas contra inimigos sem lei.",
+      "agreeEx": "As Convenções de Genebra proíbem ataques contra civis, escolas e hospitais.",
+      "disagreeEx": "Doutrinas que soltam regras de tiro quando inimigos se escondem entre civis.",
+      "note": "Pergunta qual regra vence na hora difícil: poupar civis ou acelerar o resultado militar.",
+      "ctx": {
+        "brasil": "As forças armadas brasileiras seguem as Convenções de Genebra em treinos e em missões de paz.",
+        "estados-unidos": "Nos EUA, advogados revisam alvos antes de ataques, mas erros em cidades geram fortes críticas.",
+        "portugal": "Portugal defende o respeito total às leis humanas da guerra em missões da ONU e da OTAN.",
+        "reino-unido": "O Reino Unido apura denúncias contra tropas fora e cobra cumprimento firme das regras de Genebra.",
+        "europa": "Cortes europeias cobram de governos que evitem apoiar ações militares que causem muitas mortes civis.",
+        "america-latina": "Países da região apoiam com firmeza os tratados de Genebra e a proteção de civis em guerras.",
+        "global": "Guerras em grandes cidades desafiam as leis, subindo o número de moradores comuns entre as vítimas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_15": {
+      "q": "Só a força armada capaz de punir duro qualquer agressor garante uma paz duradoura de verdade.",
+      "plain": "A paz entre países viria do medo real de sofrer uma resposta pesada. A força garante o respeito aos acordos.",
+      "analogy": "É como uma rua onde ninguém tenta assaltar porque sabe na hora que a resposta será firme e imediata.",
+      "agree": "Você acha que a história mostra que países fracos e desarmados acabam invadidos por vizinhos maiores.",
+      "disagree": "Você acha que juntar poder de ataque cria medo em todos os lados e torna guerras piores.",
+      "agreeEx": "A ideia de paz pela força e poder militar pesado usada pelas grandes potências.",
+      "disagreeEx": "Modelos de segurança comum baseados em cortes mútuos de armas e confiança.",
+      "note": "Esta é uma visão forte do lado militar: a força de punir seria a base real da paz.",
+      "ctx": {
+        "brasil": "O Brasil foca na proteção da Amazônia e do mar. Tem longa história de evitar brigas armadas com vizinhos.",
+        "estados-unidos": "A doutrina americana de paz pela força aposta em manter vantagem militar clara sobre qualquer rival.",
+        "portugal": "Portugal é um país pequeno com defesa modesta. Por isso conta com a ajuda dos aliados da OTAN.",
+        "reino-unido": "O Reino Unido vê armas fortes como base para evitar ataques. Isso vale para sua ilha e a Europa.",
+        "europa": "Após décadas confiando na paz pelo comércio, países europeus voltaram a apostar em armas como garantia.",
+        "america-latina": "A região vive há décadas quase sem guerras entre países, mesmo com forças armadas modestas.",
+        "global": "O debate divide quem confia no equilíbrio do medo armado e quem vê nisso a raiz de novas guerras."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_16": {
+      "q": "No futuro, o mundo deve fechar exércitos de ataque e ficar só com defesa civil e diálogo.",
+      "plain": "No futuro, o mundo fecharia tropas feitas para invadir. Só ficariam guardas civis e conversas de paz.",
+      "analogy": "É como um condomínio tirar armas pesadas dos porteiros quando regras comuns e vigias civis já mantêm a paz.",
+      "agree": "Você acha que fechar exércitos de ataque corta a raiz das guerras e libera trilhões para saúde e clima.",
+      "disagree": "Você acha que um mundo sem exércitos é um sonho irreal enquanto houver governos violentos.",
+      "agreeEx": "Costa Rica e Islândia não mantêm forças militares ofensivas permanentes.",
+      "disagreeEx": "Quase todos os países mantêm exércitos fixos como seguro básico do território.",
+      "note": "Fala de um objetivo gradual para o futuro do mundo todo, não de um país se desarmar sozinho amanhã.",
+      "ctx": {
+        "brasil": "O Brasil rejeita guerras de conquista na Constituição, mas mantém forças fixas para vigiar fronteiras.",
+        "estados-unidos": "Nos EUA, a ideia de abolir exércitos é vista como irreal pela maioria diante das disputas globais.",
+        "portugal": "Em Portugal, a defesa existe dentro de alianças, e poucos defendem fechar totalmente as forças armadas.",
+        "reino-unido": "No Reino Unido, grupos de paz pedem cortes graduais, mas o consenso mantém forças permanentes.",
+        "europa": "A ideia de um mundo sem exércitos perdeu força na Europa após novas guerras no continente.",
+        "america-latina": "Costa Rica e Panamá mostram que países pequenos vivem sem exército por meio de acordos e polícia.",
+        "global": "Cerca de vinte países no mundo não têm forças armadas, quase todos pequenos ou protegidos por pactos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_17": {
+      "q": "Satélites, espiões e defesa digital ativa são vitais para barrar golpes de rivais.",
+      "plain": "O país gastaria pesado no espaço, em espiões e em ação na rede. Assim barra rivais antes.",
+      "analogy": "É como pôr sensores de chuva e bloquear invasões na rede de luz antes que a cidade fique no escuro.",
+      "agree": "Você acha que brigas modernas começam em redes de luz, internet e satélites antes de qualquer soldado agir.",
+      "disagree": "Você acha que armas digitais deixam a internet mais insegura e podem atingir hospitais e redes civis.",
+      "agreeEx": "Grandes potências criaram comandos espaciais e digitais ligados às forças armadas.",
+      "disagreeEx": "Acordos que pedem para manter o espaço e a rede civil longe de ataques.",
+      "note": "Trata da parte tecnológica e digital da defesa entre países, não de vigiar cidadãos comuns.",
+      "ctx": {
+        "brasil": "O Brasil criou equipe de defesa digital e usa satélites para vigiar divisas, matas e redes públicas.",
+        "estados-unidos": "Os EUA têm forças próprias para espaço e rede digital, prontas para responder a ataques externos.",
+        "portugal": "Portugal integra centros da OTAN contra ataques na rede e vigia cabos no fundo do mar.",
+        "reino-unido": "O Reino Unido mantém uma força digital nacional para defender redes e responder a ataques de fora.",
+        "europa": "Países da Europa protegem mais cabos no mar, satélites e luz. Temem ataques feitos pela rede.",
+        "america-latina": "Ataques digitais a hospitais e órgãos levaram países da região a criar equipes de defesa na rede.",
+        "global": "O espaço e a internet viraram frentes centrais de disputa entre potências, muitas vezes sem tiros."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_18": {
+      "q": "A força militar só se justifica para defender o próprio chão quando outro país invade.",
+      "plain": "Usar armas fora da defesa direta contra uma invasão real seria errado. Nenhuma guerra fora teria apoio.",
+      "analogy": "É como ter o direito de defender a porta de casa se alguém arrombar, mas nunca sair à rua para bater.",
+      "agree": "Você acha que ficar no próprio território evita guerras distantes e força governos a conversar antes.",
+      "disagree": "Você acha que ficar preso ao próprio chão deixa aliados e rotas vitais expostos a invasores.",
+      "agreeEx": "As leis do Japão desde 1947 deixam suas tropas agir só para defender o próprio chão.",
+      "disagreeEx": "Pactos de defesa mútua mandam aliados reagir quando um país parceiro é atacado.",
+      "note": "Aceita lutar se alguém invadir o país. Recusa mandar tropas para guerras lá fora.",
+      "ctx": {
+        "brasil": "A regra brasileira foca em defender o próprio chão e o mar perto, evitando mandar tropas para guerras fora.",
+        "estados-unidos": "Os EUA fazem o oposto: têm alianças que preveem lutar longe de casa para defender parceiros.",
+        "portugal": "Portugal atua em missões de paz e defesa de aliados, mas sua prioridade é o próprio chão e o mar.",
+        "reino-unido": "O Reino Unido defende que conter ameaças lá fora evita que conflitos cheguem perto da ilha.",
+        "europa": "Países neutros como Áustria e Irlanda focam só na própria defesa, enquanto membros da OTAN se ajudam.",
+        "america-latina": "Países da região têm forte tradição de evitar mandar soldados para fora, salvo em missões da ONU.",
+        "global": "Mesmo Japão e Alemanha, que só faziam autodefesa, hoje ampliam missões fora. O mundo ficou mais tenso."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_19": {
+      "q": "O país deve manter um exército enxuto focado na própria defesa, sem buscar armas de ataque longe de casa.",
+      "plain": "O país manteria forças armadas treinadas apenas para defesa do território, sem buscar armas pesadas de ataque.",
+      "analogy": "É como manter o carro revisado para viajar seguro, longe de alta velocidade e de brigas na estrada.",
+      "agree": "Você acha que forças defensivas enxutas protegem as fronteiras gastando menos e sem provocar vizinhos.",
+      "disagree": "Quem quer desarmamento total acha exército demais; quem quer força máxima acha defesa moderada fraca demais.",
+      "agreeEx": "Posturas defensivas equilibradas, como na Suíça neutra ou na Suécia histórica.",
+      "disagreeEx": "Exércitos zero, como na Costa Rica, ou busca de poder mundial por potências.",
+      "note": "Propõe manter forças capazes de defender o país, sem investir em armas para atacar longe do território.",
+      "ctx": {
+        "brasil": "O Brasil busca forças enxutas para vigiar divisas e o mar, evitando corridas por armas na região.",
+        "estados-unidos": "Nos EUA, parte do debate defende reduzir missões longe de casa e focar em defesa contida.",
+        "portugal": "Portugal mantém forças armadas pequenas e treinadas para defesa básica e missões com aliados.",
+        "reino-unido": "No Reino Unido, alguns defendem focar no essencial em vez de manter presença militar no mundo todo.",
+        "europa": "A Suíça une neutralidade e defesa treinada para guardar seu chão sem entrar em pactos de ataque.",
+        "america-latina": "Países da região mantêm defesa moderada e mostram gastos entre si para evitar medo nos vizinhos.",
+        "global": "Muitos países médios preferem defesa suficiente contra invasões, longe de disputas por poder mundial."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "geopolitica_20": {
+      "q": "A paz funciona melhor pondo conversa e acordos na frente, com uma defesa simples de apoio.",
+      "plain": "O país daria prioridade a acordos diplomáticos e regras de paz, mantendo apenas uma força mínima de reserva.",
+      "analogy": "É como resolver tudo na conversa e em contratos claros, guardando só um extintor simples para sustos raros.",
+      "agree": "Você acha que apostar primeiro na diplomacia reduz tensões e evita gastar muito com grandes exércitos.",
+      "disagree": "Quem quer paz total rejeita até reserva básica. Quem quer força pesada acha essa defesa fraca demais.",
+      "agreeEx": "Áustria e Canadá priorizam conversa e acordos de paz com defesa modesta.",
+      "disagreeEx": "Países sem forças armadas ou potências que apostam tudo em superioridade armada.",
+      "note": "Põe os acordos de paz na frente, mas ainda guarda uma defesa simples para casos raros.",
+      "ctx": {
+        "brasil": "O Brasil aposta primeiro em acordos na região e na ONU. A defesa foca no básico do território.",
+        "estados-unidos": "Nos EUA, defensores de cortes propõem priorizar tratados de paz e enxugar arsenais caros.",
+        "portugal": "Em Portugal, o consenso valoriza a diplomacia e missões de paz apoiadas por defesa enxuta.",
+        "reino-unido": "No Reino Unido, propostas moderadas mantêm defesa básica forte junto com ações de prevenção de crises.",
+        "europa": "A Áustria une neutralidade ativa e sede da ONU a uma defesa territorial modesta.",
+        "america-latina": "Países da região gastam pouco com armas. Eles preferem conversar e mediar crises entre vizinhos.",
+        "global": "Pactos de paz e controle de armas funcionam melhor com apoio. Uma defesa básica traz confiança."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}

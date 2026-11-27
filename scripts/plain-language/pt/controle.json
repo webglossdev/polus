@@ -1,0 +1,425 @@
+{
+  "axisId": "controle",
+  "items": {
+    "controle_01": {
+      "q": "Em crises graves, o governo deve poder fixar um preço máximo para comida, água e combustível.",
+      "plain": "Quando falta comida ou energia de repente, o governo impediria que os preços subissem além de um limite.",
+      "analogy": "É como proibir uma loja de cobrar dez vezes mais pela garrafa de água logo após uma enchente.",
+      "agree": "Você acha que isso impede abusos na crise e garante que famílias pobres comprem o básico.",
+      "disagree": "Você acha que preço travado desanima quem produz e faz os produtos sumirem das prateleiras rápido.",
+      "agreeEx": "Países da Europa puseram teto nas contas de luz e gás na crise de 2022.",
+      "disagreeEx": "Países que deixam o preço subir na falta para atrair oferta mais depressa.",
+      "note": "Fala só de emergências graves e itens básicos, não de tabelar preços no dia a dia comum.",
+      "ctx": {
+        "brasil": "No Brasil, tabelas nos anos 1980 causaram falta de produtos. Mesmo assim, crises trazem pedidos de limite de preço.",
+        "estados-unidos": "Nos EUA, leis estaduais proíbem altas abusivas após furacões, mas preços livres são a regra.",
+        "portugal": "Em Portugal, houve limites temporários de taxas em gás e luz na disparada de preços na Europa.",
+        "reino-unido": "No Reino Unido, o governo criou um teto na conta de luz das casas para segurar a crise de energia.",
+        "europa": "Na União Europeia, governos usaram tetos de energia em 2022, embora temessem falta de oferta.",
+        "america-latina": "Na região, países como a Argentina tabelaram alimentos, enquanto o Chile manteve preços livres.",
+        "global": "Em crises, governos escolhem entre travar preços para proteger o bolso ou deixá-los livres para manter oferta."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_02": {
+      "q": "Preços, salários e aluguéis vão melhor pelo acordo livre do que por tabelas do governo.",
+      "plain": "Quem compra, quem trabalha e quem vende combinaria valores direto, sem o governo fixar quanto cobrar.",
+      "analogy": "É como deixar a feira acertar o preço do tomate pela safra, sem um inspetor ditar a tabela.",
+      "agree": "Você acha que preços livres mostram quando há falta ou sobra de algo, sem precisar de papelada.",
+      "disagree": "Você acha que sem regras mínimas, grandes firmas impõem salários baixos e preços altos.",
+      "agreeEx": "Suíça e EUA quase não usam tabelas de preços fixadas pelo governo.",
+      "disagreeEx": "Cidades e países que fixam tetos para aluguéis e regras rígidas para tarifas.",
+      "note": "Fala do princípio geral de deixar o mercado ajustar valores, em vez de tabelas do governo.",
+      "ctx": {
+        "brasil": "No Brasil, quase todos os preços são livres, mas luz, remédios e o salário mínimo têm regras do governo.",
+        "estados-unidos": "Nos EUA, preços e quase todos os aluguéis são livres, com poucas cidades usando limites de aluguel.",
+        "portugal": "Em Portugal, os preços são livres nas lojas, mas o salário mínimo e parte dos aluguéis seguem regras públicas.",
+        "reino-unido": "No Reino Unido, preços e aluguéis são livres no mercado, enquanto luz e água têm tetos de tarifa.",
+        "europa": "Na Europa, mercados livres de bens convivem com pisos de salário e tetos de aluguel em várias capitais.",
+        "america-latina": "Na região, há forte contraste entre preços livres no Chile e controles na Venezuela e Argentina.",
+        "global": "O debate central opõe preços livres ajustados por oferta e procura contra valores fixados por lei."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_03": {
+      "q": "As leis devem fixar limite de horas, piso de salário forte e proteção contra demissão.",
+      "plain": "O governo definiria regras rígidas para proteger quem trabalha, em vez de deixar cada acordo livre.",
+      "analogy": "É como fixar preço mínimo e horário fechado para serviços no bairro, em vez de deixar cliente e prestador combinarem.",
+      "agree": "Você acha que quem trabalha tem menos força que o patrão e precisa da lei para ter dignidade.",
+      "disagree": "Você acha que regras duras demais encarecem contratar e empurram gente para trabalhos sem registro.",
+      "agreeEx": "França e Espanha têm leis rígidas de horas, salário mínimo e regras para demitir.",
+      "disagreeEx": "Nos EUA, muitas vagas permitem contratar e demitir rápido, com menos regras na lei.",
+      "note": "Não é proibir demissões por justa causa, mas exigir mais proteção e regras no contrato.",
+      "ctx": {
+        "brasil": "No Brasil, a lei garante jornada de 44 horas, salário mínimo e multa na demissão, com debate sobre flexibilizar.",
+        "estados-unidos": "Nos EUA, a regra geral permite demitir sem motivo prévio e a lei dá menos proteções que na Europa.",
+        "portugal": "Em Portugal, a lei dificulta demissões sem justa causa e define jornada máxima e salário mínimo.",
+        "reino-unido": "No Reino Unido, há salário mínimo nacional forte, mas regras mais ágeis para demitir do que na França.",
+        "europa": "França e Alemanha protegem forte o emprego. Já a Dinamarca facilita demitir, mas paga seguro alto.",
+        "america-latina": "Na região, leis rígidas convivem com muita gente trabalhando por conta ou sem carteira assinada.",
+        "global": "Países escolhem entre leis duras para proteger empregados ou regras livres para facilitar vagas."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_04": {
+      "q": "O governo deve cortar bem as licenças e papéis para abrir uma empresa.",
+      "plain": "Abrir um negócio ficaria muito mais rápido e simples, com menos permissões prévias e menos papelada.",
+      "analogy": "É como deixar alguém abrir uma lojinha hoje e só multar se fizer algo errado, sem pedir vinte carimbos.",
+      "agree": "Você acha que pequenos donos não têm advogados e cortar papelada ajuda negócios novos a competir.",
+      "disagree": "Você acha que tirar checagens antes da abertura facilita fraudes, acidentes e danos ao cliente.",
+      "agreeEx": "Na Nova Zelândia e na Estônia, abre-se uma empresa pela rede em poucos minutos.",
+      "disagreeEx": "Países que exigem várias vistorias e alvarás antes de um negócio poder abrir.",
+      "note": "Não é acabar com todas as leis, mas cortar exigências antes de o negócio começar.",
+      "ctx": {
+        "brasil": "No Brasil, leis tentaram facilitar abrir negócios de baixo risco, mas ainda há queixas de muita papelada.",
+        "estados-unidos": "Nos EUA, abrir uma firma costuma ser rápido e barato, com checagens focadas mais depois da abertura.",
+        "portugal": "Em Portugal, é possível registrar uma firma em um dia, mas alguns setores ainda pedem regras extras.",
+        "reino-unido": "No Reino Unido, abrir firma pela internet leva poucas horas e tem pouca burocracia prévia.",
+        "europa": "A Estônia lidera na rapidez digital, enquanto Itália e França mantêm mais exigências antes da abertura.",
+        "america-latina": "Na América Latina, o tempo e o custo de licenças ainda travam pequenos negócios em vários países.",
+        "global": "Governos decidem entre exigir vistorias antes de abrir ou simplificar a abertura e checar depois."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_05": {
+      "q": "O governo deve guiar crédito e apoios para as indústrias que julga mais importantes.",
+      "plain": "Em vez de deixar o mercado escolher só, o governo escolheria áreas como chips ou energia para impulsionar.",
+      "analogy": "É como o técnico escolher em quais posições o time vai treinar mais, em vez de cada um treinar só.",
+      "agree": "Você acha que grandes saltos na Ásia e na Europa vieram de planos guiados pelo governo com as fábricas.",
+      "disagree": "Você acha que políticos erram ao tentar prever o futuro e gastam verba pública em firmas fracas.",
+      "agreeEx": "Coreia do Sul e Japão usaram planos do governo para criar fortes fábricas de carros e chips.",
+      "disagreeEx": "Países liberais evitam escolher setores e deixam cada investidor decidir onde pôr dinheiro.",
+      "note": "Não é proibir outros setores, mas dar crédito e foco maiores aos escolhidos no plano.",
+      "ctx": {
+        "brasil": "No Brasil, planos tentam apoiar fábricas e energia limpa com crédito público, gerando debate sobre retorno.",
+        "estados-unidos": "Nos EUA, após décadas evitando planos, o governo passou a dar bilhões para fábricas de chips e baterias.",
+        "portugal": "Em Portugal, fundos vindos da União Europeia guiam verba para a rede digital, turismo e energia verde.",
+        "reino-unido": "No Reino Unido, governos alternam entre deixar o mercado escolher áreas ou criar planos próprios de indústria.",
+        "europa": "A União Europeia hoje apoia áreas como chips e baterias para competir com EUA e China.",
+        "america-latina": "Na região, planos para criar fábricas locais dividem quem confia no apoio público e quem prefere mercado livre.",
+        "global": "Países escolhem dois caminhos. Um usa crédito do governo em áreas-chave, e outro deixa quem investe decidir."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_06": {
+      "q": "O Banco Central deve decidir os juros com total autonomia, longe da pressão política.",
+      "plain": "Quem cuida da moeda e da inflação tomaria decisões técnicas, longe de pedidos de políticos no poder.",
+      "analogy": "É como deixar um piloto automático técnico controlar o avião para ninguém mexer por pressa.",
+      "agree": "Você acha que autonomia segura a inflação porque evita baixar juros só para ganhar votos.",
+      "disagree": "Você acha que juros mexem com milhões de empregos e não devem ficar longe de quem o povo elegeu.",
+      "agreeEx": "Nos EUA e na Europa, os bancos centrais decidem os juros sem ordem do governo.",
+      "disagreeEx": "Países em que o presidente ou ministro participa direto da decisão sobre juros.",
+      "note": "O Banco Central ainda segue metas criadas por lei, mas decide os juros do dia a dia sozinho.",
+      "ctx": {
+        "brasil": "No Brasil, o Banco Central ganhou autonomia em 2021, mas o nível dos juros ainda gera atritos com o governo.",
+        "estados-unidos": "Nos EUA, o banco central decide os juros livremente, mesmo quando presidentes criticam as taxas.",
+        "portugal": "Em Portugal, os juros do euro são fixados pelo Banco Central Europeu sem ordens dos governos.",
+        "reino-unido": "No Reino Unido, o Banco da Inglaterra recebeu poder autônomo para definir juros em 1997.",
+        "europa": "O Banco Central Europeu é muito autônomo e foca por lei em manter a inflação sob controle.",
+        "america-latina": "Na região, bancos autônomos no Chile e Peru contrastam com países onde governos mexeram nos juros.",
+        "global": "Quase todas as grandes economias usam bancos centrais autônomos, mas há debate sobre o peso político."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_07": {
+      "q": "A união de grandes bancos, lojas e sites deve passar por análise rigorosa do governo.",
+      "plain": "O governo analisaria e poderia barrar compras entre gigantes para evitar que poucas empresas dominem o mercado.",
+      "analogy": "É como impedir que uma única rede compre todos os mercados da cidade e passe a mandar nos preços.",
+      "agree": "Você acha que sem controle firme, grandes empresas engolem rivais e cobram caro de quem compra.",
+      "disagree": "Você acha que barrar uniões pune empresas boas e impede que ganhem tamanho para baixar custos.",
+      "agreeEx": "A União Europeia impõe regras duras e barra uniões entre gigantes digitais e aéreas.",
+      "disagreeEx": "Modelos livres que só agem depois, se provarem que os preços para o cliente subiram.",
+      "note": "Não é impedir empresas de crescer por conta própria, mas controlar quando elas compram rivais.",
+      "ctx": {
+        "brasil": "No Brasil, um órgão público analisa compras grandes de bancos e lojas para evitar domínio total de mercado.",
+        "estados-unidos": "Nos EUA, órgãos federais voltaram a barrar uniões de gigantes digitais, aéreas e redes de lojas.",
+        "portugal": "Em Portugal, um órgão local trabalha junto com a União Europeia para vigiar compras grandes de firmas.",
+        "reino-unido": "No Reino Unido, o órgão de concorrência ganhou fama por barrar compras grandes de tecnologia.",
+        "europa": "A União Europeia aplica multas altas e veta compras que possam tirar concorrentes do bloco europeu.",
+        "america-latina": "Na região, grandes bancos e operadoras dominam muitos mercados. Isso gera debates sobre regras de controle.",
+        "global": "Com gigantes digitais maiores, governos discutem quanto travar compras para proteger a disputa justa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_08": {
+      "q": "Empresas devem poder contratar por hora, temporada ou projeto com menos custos para abrir vagas.",
+      "plain": "Haveria contratos mais flexíveis além da vaga fixa mensal, com taxas menores sobre cada contratação.",
+      "analogy": "É como uma loja contratar reforço só para o Natal ou por hora, em vez de só vaga fixa.",
+      "agree": "Você acha que contratos flexíveis ajudam pequenos negócios a contratar e abrem portas para jovens.",
+      "disagree": "Você acha que vagas picadas tiram férias, segurança e renda estável de quem trabalha.",
+      "agreeEx": "Reino Unido e EUA permitem contratos por hora e tarefa curta com menos taxas.",
+      "disagreeEx": "Países que exigem contrato padrão completo e limitam vagas curtas para proteger o emprego.",
+      "note": "Não é acabar com o emprego fixo, mas liberar outros formatos mais curtos e baratos.",
+      "ctx": {
+        "brasil": "No Brasil, a reforma de 2017 liberou contratos por hora e terceiros, dividindo patrões e sindicatos.",
+        "estados-unidos": "Nos EUA, contratos por hora e vagas curtas são muito comuns e têm poucos encargos extras.",
+        "portugal": "Em Portugal, contratos a prazo são comuns entre jovens, mas a lei tenta limitar esse uso.",
+        "reino-unido": "No Reino Unido, contratos por hora sem jornada fixa deram flexibilidade, mas geraram queixas de insegurança.",
+        "europa": "Na Europa, a Holanda tem muitos contratos parciais, enquanto países do sul tentam frear vagas precárias.",
+        "america-latina": "Na região, muitos pedem contratos livres para tirar gente do trabalho sem registro.",
+        "global": "Países buscam equilibrar dois lados. Querem contratos livres para criar vagas, mas sem deixar a renda instável."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_09": {
+      "q": "O governo deve pôr regras duras em operações financeiras de alto risco para evitar crises bancárias.",
+      "plain": "Bancos e fundos teriam limites rígidos sobre quanto risco podem correr com compras e vendas muito rápidas.",
+      "analogy": "É como limitar quanto um jogador ou clube pode arriscar de uma vez para buscar ganho rápido, evitando quebrar o caixa.",
+      "agree": "Você acha que crises como a de 2008 mostram que bancos sem freio jogam a conta no povo depois.",
+      "disagree": "Você acha que regras pesadas nos bancos encarecem empréstimos e travam o dinheiro para empresas boas.",
+      "agreeEx": "Regras globais após 2008 exigem reservas maiores e freios para negócios de risco.",
+      "disagreeEx": "Mercados com poucas travas que liberam novos contratos de risco e trocas rápidas.",
+      "note": "Não é proibir bancos ou investimentos, mas limitar operações de risco alto no curto prazo.",
+      "ctx": {
+        "brasil": "No Brasil, o Banco Central impõe reservas firmes aos bancos, o que ajudou a evitar quebras em 2008.",
+        "estados-unidos": "Nos EUA, regras após 2008 apertaram grandes bancos, mas quebras em 2023 reabriram o debate.",
+        "portugal": "Em Portugal, bancos seguem normas rígidas europeias depois que resgates custaram bilhões ao país.",
+        "reino-unido": "No Reino Unido, Londres tenta equilibrar regras seguras sem perder negócios financeiros para Nova York.",
+        "europa": "A União Europeia impôs limites de bônus e reservas maiores aos bancos após a crise de 2008.",
+        "america-latina": "Na região, crises bancárias dos anos 1990 levaram vários países a criar freios mais firmes aos bancos.",
+        "global": "Após 2008, a maioria dos países apertou regras sobre bancos, mas ainda debate quanto liberar fundos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_10": {
+      "q": "Salários devem ser combinados direto em cada local, em vez de seguir um piso único nacional.",
+      "plain": "Cada empresa acertaria o salário pela realidade local. Assim não haveria um piso único no país.",
+      "analogy": "É como acertar salários pelo movimento real da loja do bairro, em vez de usar uma tabela única.",
+      "agree": "Você acha que empresas pequenas do interior não pagam igual a gigantes da capital e precisam dessa folga.",
+      "disagree": "Você acha que sem piso nacional forte, lugares pobres sofrem com salários muito baixos e pouca defesa.",
+      "agreeEx": "Suécia e Dinamarca não têm salário mínimo na lei. Tudo é fechado por acordo.",
+      "disagreeEx": "França e Reino Unido definem um salário mínimo nacional obrigatório por lei.",
+      "note": "Não é proibir acordos coletivos, mas tirar a regra de um valor mínimo único do governo.",
+      "ctx": {
+        "brasil": "No Brasil, existe um salário mínimo nacional igual no país todo, além de pisos próprios em alguns estados.",
+        "estados-unidos": "Nos EUA, o piso nacional é baixo. Cada estado e cidade fixa seu próprio mínimo pelo custo local.",
+        "portugal": "Em Portugal, o salário mínimo é nacional e atualizado todo ano pelo governo com empresas e sindicatos.",
+        "reino-unido": "No Reino Unido, o governo fixa um salário mínimo nacional obrigatório por faixa de idade.",
+        "europa": "Alemanha e França têm salário mínimo na lei. Já países nórdicos fecham tudo em acordos.",
+        "america-latina": "Na região, quase todo país tem salário mínimo na lei para tentar proteger a base da renda.",
+        "global": "Países escolhem entre um piso salarial único na lei ou salários combinados por região e empresa."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_11": {
+      "q": "Aplicativos de entrega e corrida devem seguir regras duras do governo sobre taxas, trabalho e dados.",
+      "plain": "O governo poria limites claros no que aplicativos podem cobrar, como tratam entregadores e como usam dados.",
+      "analogy": "É como criar regras de trânsito quando surgem patinetes elétricos na rua, em vez de deixá-los sem lei.",
+      "agree": "Você acha que isso evita bloqueios injustos por computador e dá transparência nas taxas cobradas.",
+      "disagree": "Você acha que regras duras tiram a liberdade de horários e deixam o serviço mais caro para o cliente.",
+      "agreeEx": "A União Europeia aprovou leis novas para proteger dados e direitos em aplicativos.",
+      "disagreeEx": "Países que deixam aplicativos agirem livres sob regras gerais do comércio.",
+      "note": "Não é proibir aplicativos, mas pôr limites públicos no jeito como eles funcionam.",
+      "ctx": {
+        "brasil": "No Brasil, motoristas, entregadores e governo debatem novas leis sobre ganho mínimo e regras dos aplicativos.",
+        "estados-unidos": "Nos EUA, estados como a Califórnia brigam na justiça sobre tratar motoristas de aplicativo como empregados.",
+        "portugal": "Em Portugal, uma lei passou a presumir vínculo de trabalho em certos casos para entregadores de aplicativos.",
+        "reino-unido": "No Reino Unido, a justiça decidiu que motoristas de aplicativo têm direito a salário mínimo e férias.",
+        "europa": "A União Europeia aprovou regras fortes para grandes sites e apps sobre dados, taxas e trabalho.",
+        "america-latina": "Na região, aplicativos viraram fonte rápida de renda. Agora se debate como dar direitos sem cortar vagas.",
+        "global": "Governos do mundo todo decidem quanto enquadrar aplicativos de entrega e corrida em leis de trabalho."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_12": {
+      "q": "O governo deve deixar grandes firmas falirem, em vez de usar dinheiro público para salvá-las.",
+      "plain": "Se uma grande firma privada tiver prejuízo e quebrar, o governo não entraria para pagar a conta.",
+      "analogy": "É como deixar um restaurante que dá prejuízo fechar e abrir espaço para outro melhor no ponto.",
+      "agree": "Você acha que quem fica com o lucro nos anos bons deve arcar com o prejuízo nos anos ruins.",
+      "disagree": "Você acha que deixar um grande banco ou fábrica fechar de vez destrói milhares de empregos inocentes.",
+      "agreeEx": "Na crise de 2008, a Islândia deixou grandes bancos quebrarem sem socorro com impostos.",
+      "disagreeEx": "EUA e países da Europa deram bilhões para salvar bancos e montadoras em 2008.",
+      "note": "Não impede donos privados de vender ou negociar dívidas, apenas evita socorro com dinheiro público.",
+      "ctx": {
+        "brasil": "No Brasil, governos já socorreram bancos nos anos 1990 e empresas aéreas na pandemia com crédito público.",
+        "estados-unidos": "Nos EUA, os resgates de bancos e montadoras em 2008 geraram revolta popular e leis contra novos socorros.",
+        "portugal": "Em Portugal, o governo injetou bilhões para salvar bancos e a companhia aérea TAP em crises recentes.",
+        "reino-unido": "No Reino Unido, o socorro a grandes bancos em 2008 deixou o governo dono temporário de parte deles.",
+        "europa": "A União Europeia criou regras para fazer sócios e credores pagarem perdas antes do dinheiro público.",
+        "america-latina": "Na região, firmas grandes ligadas ao governo costumam pedir socorro quando entram em crise financeira.",
+        "global": "Em crises graves, países enfrentam o dilema de deixar grandes empresas falirem ou salvá-las com verba pública."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_13": {
+      "q": "O governo deve guardar reservas de comida básica para segurar os preços quando faltar safra.",
+      "plain": "Quando a safra for boa, o governo guardaria comida para vender mais barato se houver seca ou alta.",
+      "analogy": "É como fazer uma despensa cheia em casa quando tudo está barato para passar bem se subir.",
+      "agree": "Você acha que preços estáveis protegem famílias pobres na crise e dão segurança a quem planta.",
+      "disagree": "Você acha que guardar comida custa caro, estraga estoques e impede os preços livres de avisarem o que plantar.",
+      "agreeEx": "Índia e Japão mantêm grandes estoques públicos de grãos e preços firmes ao produtor.",
+      "disagreeEx": "Na Nova Zelândia, o campo funciona sem estoques públicos, com contratos livres.",
+      "note": "Não é sobre o governo plantar tudo ou comprar toda a comida, e sim manter uma reserva básica.",
+      "ctx": {
+        "brasil": "No Brasil, a Conab já manteve grandes estoques de arroz e feijão, mas reduziu esse papel nos últimos anos.",
+        "estados-unidos": "Nos EUA, o governo prefere pagar seguros de safra e apoios em dinheiro em vez de guardar grandes estoques.",
+        "portugal": "Em Portugal, não há estoques públicos de comida. Os preços seguem o mercado aberto da União Europeia.",
+        "reino-unido": "No Reino Unido, mercados e contratos privados garantem a oferta de comida sem estoques do governo.",
+        "europa": "A Europa reduziu os estoques antigos de manteiga e grãos, usando mais pagamentos diretos aos produtores.",
+        "america-latina": "Na região, secas e alta nos preços da comida reabriram debates sobre retomar estoques públicos de grãos.",
+        "global": "Países asiáticos guardam grandes estoques de arroz e trigo, enquanto outros deixam tudo para o mercado."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_14": {
+      "q": "Motoristas, lojas e prestadores devem pôr preços e horários livres, sem limite de vagas ou licenças do governo.",
+      "plain": "Qualquer pessoa apta poderia trabalhar, abrir loja e combinar preços sem limite de vagas da prefeitura.",
+      "analogy": "É como deixar qualquer motorista habilitado fazer corridas pelo preço combinado, sem pagar por placa rara.",
+      "agree": "Você acha que acabar com limites fechados aumenta a oferta, derruba cartéis e baixa o preço ao cliente.",
+      "disagree": "Você acha que abrir tudo sem limite derruba os ganhos de quem trabalha e gera jornadas exaustivas.",
+      "agreeEx": "Nova Zelândia e muitas cidades dos EUA tiraram limites de horários de lojas e táxis.",
+      "disagreeEx": "Cidades da Europa ainda limitam o número de táxis e horários em que o comércio abre.",
+      "note": "Não tira regras básicas de trânsito ou higiene, mas tira limites de quantidade, preço e horário.",
+      "ctx": {
+        "brasil": "No Brasil, a chegada de aplicativos quebrou na prática a reserva de placas de táxi e ampliou horários das lojas.",
+        "estados-unidos": "Nos EUA, lojas abrem a qualquer hora em quase todo o país e apps competem livremente com táxis.",
+        "portugal": "Em Portugal, táxis têm placas contadas e tarifas fixas, enquanto apps atuam sem cota fechada de vagas.",
+        "reino-unido": "No Reino Unido, táxis têm testes duros e regras próprias, mas apps atuam com preços livres.",
+        "europa": "Na Alemanha e na França, lojas ainda fecham aos domingos por lei e táxis protegem cotas de licenças.",
+        "america-latina": "Na região, brigas entre taxistas com placas caras e apps mostram a disputa por cotas e preços livres.",
+        "global": "Cidades do mundo todo decidem entre manter vagas contadas e horários fixos ou abrir o mercado livre."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_15": {
+      "q": "Um plano econômico de vários anos feito pelo governo guia o país melhor que empresas soltas.",
+      "plain": "O governo traçaria metas ligando energia, fábricas e estradas por anos, em vez de cada empresa seguir só.",
+      "analogy": "É como fazer o desenho de água e luz da cidade inteira junto, em vez de cada casa puxar fio.",
+      "agree": "Você acha que alinhar escolas, estradas e fábricas num plano único faz o país dar saltos mais rápidos.",
+      "disagree": "Você acha que nenhum grupo no governo consegue prever o que milhões de pessoas vão querer em cinco anos.",
+      "agreeEx": "Coreia do Sul e França usaram planos de cinco anos para modernizar suas fábricas.",
+      "disagreeEx": "EUA e Reino Unido preferem que empresas e mercado guiem os rumos sem plano central.",
+      "note": "Não é sobre proibir empresas privadas, mas sobre ter metas nacionais guiadas pelo governo.",
+      "ctx": {
+        "brasil": "No Brasil, planos antigos do governo ergueram rodovias e energia, mas geraram dívidas e críticas sobre gastos.",
+        "estados-unidos": "Nos EUA, não existe plano econômico central de vários anos. Empresas privadas guiam a produção.",
+        "portugal": "Em Portugal, planos de longo prazo existem ligados a metas e fundos de verba da União Europeia.",
+        "reino-unido": "No Reino Unido, a economia segue decisões privadas de empresas, sem planos nacionais de produção.",
+        "europa": "A França usou planos após 1945 para erguer trens e energia. Hoje foca mais em metas verdes.",
+        "america-latina": "Na região, planos antigos do governo marcaram a criação de fábricas. Até hoje dividem opiniões.",
+        "global": "Países da Ásia mantêm planos longos do governo. Já países liberais confiam mais na iniciativa privada."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_16": {
+      "q": "Os juros de cartões e créditos devem seguir o risco real, sem teto na lei.",
+      "plain": "Bancos e lojas poderiam cobrar juros maiores de quem tem mais risco de atraso, sem um limite máximo fixo na lei.",
+      "analogy": "É como deixar a loja cobrar um depósito maior por algo frágil para novatos, sem um teto fixo no valor.",
+      "agree": "Você acha que se a lei travar os juros abaixo do risco, bancos param de emprestar para pequenos negócios.",
+      "disagree": "Você acha que juros livres na lei viram cobranças abusivas e prendem famílias em dívidas longas.",
+      "agreeEx": "Muitos estados dos EUA e o Reino Unido deixam os juros de cartões variarem livres.",
+      "disagreeEx": "França e vários países latinos põem um teto na lei contra juros abusivos.",
+      "note": "Fala de limites na lei para juros de bancos e cartões, não de proibir empréstimos.",
+      "ctx": {
+        "brasil": "No Brasil, juros muito altos do cartão levaram o governo a criar um limite para a dívida não dobrar.",
+        "estados-unidos": "Nos EUA, bancos podem cobrar juros altos no cartão sem teto federal único, variando pelo risco.",
+        "portugal": "Em Portugal, o Banco de Portugal fixa a cada três meses um teto para juros de cartões e crédito pessoal.",
+        "reino-unido": "No Reino Unido, juros de empréstimos são livres, mas créditos rápidos ganharam um teto máximo.",
+        "europa": "Na França e na Alemanha, leis antigas contra juros abusivos põem tetos ao que bancos podem cobrar.",
+        "america-latina": "Na Colômbia e no Chile, há tetos na lei para juros, mas críticos dizem que isso corta crédito de lojas menores.",
+        "global": "Os países escolhem entre deixar o risco definir os juros livres ou pôr tetos na lei contra abusos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_17": {
+      "q": "As leis devem exigir padrão alto, garantia longa e rótulos claros, mesmo subindo os preços.",
+      "plain": "O governo obrigaria fábricas a cumprir normas fortes de segurança e garantia, aceitando preços um pouco maiores.",
+      "analogy": "É como exigir freio seguro e lista de ingredientes em tudo na prateleira, em vez de confiar só na loja.",
+      "agree": "Você acha que pessoas comuns não têm como testar remédios, comida ou peças em casa para saber se são seguros.",
+      "disagree": "Você acha que exigências caras demais tiram do mercado opções baratas que atendiam bem famílias pobres.",
+      "agreeEx": "A União Europeia exige dois anos de garantia e rótulos rígidos em comida e aparelhos.",
+      "disagreeEx": "Países que apostam em regras mais leves, deixando o cliente processar se houver dano.",
+      "note": "O foco é o dilema entre mais segurança obrigatória por lei e preços menores nas lojas.",
+      "ctx": {
+        "brasil": "No Brasil, o código do consumidor e os rótulos de comida com alertas de açúcar e sal ficaram mais duros.",
+        "estados-unidos": "Nos EUA, há menos exigências prévias em alguns itens, apostando em multas pesadas na justiça se der problema.",
+        "portugal": "Em Portugal, regras europeias garantem três anos de garantia em produtos novos e rótulos detalhados.",
+        "reino-unido": "No Reino Unido, normas fortes de segurança convivem com tentativa de cortar regras após deixar a Europa.",
+        "europa": "A União Europeia dita algumas das regras mais duras do mundo em segurança de brinquedos, comida e eletrônicos.",
+        "america-latina": "Chile, México e Brasil adotaram selos grandes na frente dos pacotes para alertar sobre sal e açúcar.",
+        "global": "O mundo debate se normas rígidas de qualidade protegem bem o comprador ou encarecem demais itens básicos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_18": {
+      "q": "Empresas em disputa e selos privados corrigem falhas melhor do que órgãos do governo.",
+      "plain": "Reputação, notas de clientes e selos independentes dariam conta de manter a qualidade sem agências públicas.",
+      "analogy": "É como notas de hóspedes e selos independentes escolherem bons hotéis melhor do que inspetores lentos.",
+      "agree": "Você acha que empresas corrigem falhas rápido quando sabem que o cliente pode trocar de marca na hora.",
+      "disagree": "Você acha que órgãos públicos são vitais porque fraudes ocultas só aparecem quando há dano.",
+      "agreeEx": "Selos privados de qualidade e notas de clientes em sites funcionam sem inspetores públicos.",
+      "disagreeEx": "Agências públicas de voos, remédios e bancos que aplicam multas e fecham firmas.",
+      "note": "Não é acabar com leis contra crimes, mas trocar agências públicas por selos privados.",
+      "ctx": {
+        "brasil": "No Brasil, agências públicas vigiam remédios, luz, voos e bancos. Há debates sobre sua rapidez.",
+        "estados-unidos": "Nos EUA, agências fortes de remédios e voos convivem com vários selos privados de segurança.",
+        "portugal": "Em Portugal, órgãos próprios vigiam bancos, luz e telefonia. Eles seguem regras da Europa.",
+        "reino-unido": "No Reino Unido, órgãos próprios vigiam disputa, água e luz, mas recebem críticas quando falham.",
+        "europa": "Na Europa, agências públicas mantêm controle forte sobre comida, dados e remédios, aceitando poucos selos privados.",
+        "america-latina": "Na região, países oscilam entre reforçar agências contra abusos ou dar mais liberdade às firmas privadas.",
+        "global": "Cada setor divide o peso entre órgãos públicos e selos privados. Notas de clientes também ajudam."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_19": {
+      "q": "Sindicatos fortes que fecham salários por setor são vitais para o equilíbrio dos ganhos.",
+      "plain": "As leis fortaleceriam sindicatos para fecharem salários e regras para toda uma área, em vez de acordos isolados.",
+      "analogy": "É como todos os moradores negociarem juntos com o dono do prédio, em vez de cada um falar sozinho.",
+      "agree": "Você acha que negociar em grupo evita que empresas derrubem salários e melhora a divisão da renda.",
+      "disagree": "Você acha que sindicatos muito fortes travam mudanças úteis e esquecem quem está sem vaga fora da área.",
+      "agreeEx": "Na Suécia, Dinamarca e Alemanha, acordos de sindicatos cobrem quase todos os empregos.",
+      "disagreeEx": "Nos EUA, quase todo salário é combinado direto entre cada pessoa e a empresa.",
+      "note": "Fala do peso dos sindicatos na negociação salarial de cada área, não de filiação forçada.",
+      "ctx": {
+        "brasil": "No Brasil, sindicatos negociam pisos por área, mas a reforma de 2017 tirou o desconto obrigatório.",
+        "estados-unidos": "Nos EUA, a força sindical caiu por décadas, embora greves recentes em fábricas de carros tenham ganho força.",
+        "portugal": "Em Portugal, contratos coletivos por setor ainda cobrem boa parte das vagas em acordo com empresas.",
+        "reino-unido": "No Reino Unido, sindicatos perderam força nos anos 1980, mantendo peso maior em trens e escolas públicas.",
+        "europa": "Nos países nórdicos e na Alemanha, sindicatos fortes sentam com empresas para definir salários e mudanças.",
+        "america-latina": "Na região, sindicatos têm peso forte na Argentina e no Uruguai, e bem menor em países como o Chile.",
+        "global": "O peso dos sindicatos varia muito entre países de acordo coletivo forte e contratos individuais."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    },
+    "controle_20": {
+      "q": "Um mercado livre traz riqueza e liberdade mais rápido que um plano do governo.",
+      "plain": "Organizar a economia pelas trocas livres entre pessoas e empresas funcionaria melhor que um plano central público.",
+      "analogy": "É como uma cidade crescer com milhares de lojas livres criando ideias, em vez de um plano único.",
+      "agree": "Você acha que decisões livres e busca por eficiência criam avanços que nenhum plano central prevê.",
+      "disagree": "Você acha que mercados livres sem direção geram crises seguidas, danos ao ambiente e abandono social.",
+      "agreeEx": "Países no topo de liberdade de mercado, como Suíça, Singapura e Irlanda.",
+      "disagreeEx": "Economias em que o governo planeja metas, controla setores e dirige gastos.",
+      "note": "Resume a escolha geral do eixo entre deixar o mercado livre ou o governo planejar.",
+      "ctx": {
+        "brasil": "No Brasil, há debate contínuo entre abrir e simplificar o mercado ou manter planos e proteção do governo.",
+        "estados-unidos": "Nos EUA, a aposta no mercado livre é vista como motor de tecnologia e empresas globais, apesar das diferenças.",
+        "portugal": "Em Portugal, regras europeias buscam juntar liberdade de empresa com proteções sociais e ambientais.",
+        "reino-unido": "No Reino Unido, a economia aberta convive com debates sobre quanto o governo deve planejar luz e trens.",
+        "europa": "A União Europeia defende mercado interno livre com regras firmes de segurança, trabalho e meio ambiente.",
+        "america-latina": "Na região, países dividem-se entre mercados mais livres como o Chile e modelos com maior direção pública.",
+        "global": "Essa é a escolha central do eixo: deixar preços livres guiarem a economia ou o governo planejar os rumos."
+      },
+      "scopeChange": "",
+      "lowConfidence": []
+    }
+  }
+}
