@@ -2086,10 +2086,17 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-consent-actions .e-btn-ghost{padding:0 18px}
 .e-consent-exited .e-consent-actions{padding:16px 0 0;border-top:0;background:none;justify-content:flex-end}
 .e-consent-actions .e-btn{width:auto;min-width:156px}
-.e-consent-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:99980;display:flex;justify-content:center;pointer-events:none}
-.e-consent-bar-inner{pointer-events:auto;width:min(980px,100%);border-radius:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;background:rgba(10,12,18,.96);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(16px);box-shadow:0 24px 64px rgba(0,0,0,.85)}
-.e-consent-bar-inner p{margin:0;flex:1 1 320px;font-size:13.5px;line-height:1.5;color:#C8D2E3}
-.e-consent-bar-actions{display:flex;flex-wrap:wrap;gap:10px;flex:none}
+.e-consent-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:99980;display:flex;justify-content:center;pointer-events:none;font-family:var(--font-body)}
+.e-consent-bar-inner{pointer-events:auto;width:min(980px,100%);border-radius:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 18px;padding:14px 18px;background:rgba(10,12,18,.96);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(16px);box-shadow:0 24px 64px rgba(0,0,0,.85);color:#F5F7FA}
+.e-consent-bar-copy{flex:1 1 360px;min-width:0}
+.e-consent-bar-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:5px}
+.e-consent-bar-head .e-consent-brand{font-size:13.5px}
+.e-consent-bar-head .e-consent-brand svg{width:15px;height:15px}
+.e-consent-bar-copy p{margin:0;font-size:12.5px;line-height:1.45;color:#C8D2E3}
+.e-consent-bar-copy p.e-consent-bar-links{margin-top:6px;font-size:12px;color:#9EA6B6}
+.e-consent-bar-links a{color:#F5F7FA;text-decoration:underline;text-underline-offset:3px}
+.e-consent-bar-actions{display:flex;flex-wrap:wrap;gap:8px;flex:none}
+@media (max-width:720px){.e-consent-bar{left:10px;right:10px;bottom:10px}.e-consent-bar-inner{padding:12px 14px;gap:12px}.e-consent-bar-copy{flex:1 1 100%}.e-consent-bar-actions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}.e-consent-bar-actions .e-btn{width:100%;justify-content:center}}
 
 /* Legal pages (/privacy & /terms) */
 .e-legal{padding:44px 0 96px}

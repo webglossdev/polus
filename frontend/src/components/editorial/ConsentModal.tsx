@@ -102,57 +102,32 @@ export function ConsentModal({ onOpenPrivacy }: ConsentModalProps) {
   };
 
   return (
-    <div className="e-consent-backdrop">
-      <div
-        className="e-consent-card"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="consent-modal-title"
-      >
-        <div className="e-consent-meta">
-          <span className="e-consent-brand">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <polygon points="12,2.2 18.9,5.1 21.8,12 18.9,18.9 12,21.8 5.1,18.9 2.2,12 5.1,5.1" opacity=".48" />
-              <line x1="12" y1="3" x2="12" y2="21" />
-              <line x1="3" y1="12" x2="21" y2="12" />
-              <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" />
-            </svg>
-            <b>Polus · {isPt ? '13 eixos' : '13 axes'}</b>
-          </span>
-          <span className="e-consent-code">{isPt ? 'LGPD · LEI Nº 13.709/2018 · ART. 5º & 11º' : 'LGPD ART. 5, II · ART. 11, I'}</span>
-        </div>
-        <div className="e-consent-body">
-          <h2 id="consent-modal-title">
+    <div
+      className="e-consent-bar"
+      role="region"
+      aria-live="polite"
+      aria-labelledby="consent-modal-title"
+    >
+      <div className="e-consent-bar-inner">
+        <div className="e-consent-bar-copy">
+          <div className="e-consent-bar-head">
+            <span className="e-consent-brand">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="12,2.2 18.9,5.1 21.8,12 18.9,18.9 12,21.8 5.1,18.9 2.2,12 5.1,5.1" opacity=".48" />
+                <line x1="12" y1="3" x2="12" y2="21" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" />
+              </svg>
+              <b id="consent-modal-title">{isPt ? 'Polus · Privacidade & LGPD' : 'Polus · Privacy & LGPD'}</b>
+            </span>
+            <span className="e-consent-code">{isPt ? 'LEI Nº 13.709/2018 · ART. 5º & 11º' : 'LGPD ART. 5, II · ART. 11, I'}</span>
+          </div>
+          <p>
             {isPt
-              ? 'Antes de continuar: consentimento para dados políticos e telemetria'
-              : 'Before you continue: consent for political data & telemetry'}
-          </h2>
-          <p className="e-consent-desc">
-            {isPt
-              ? 'De acordo com a LGPD (Lei nº 13.709/2018, Art. 5º, II e Art. 11º, I), opiniões políticas são dados pessoais sensíveis. Para manter este projeto científico aberto, solicitamos seu consentimento explícito antes de coletar:'
-              : 'Under the Brazilian LGPD (Art. 5, II & Art. 11, I) and privacy laws, political opinion is sensitive data. With your explicit opt-in consent, we collect anonymized analytics:'}
+              ? 'Opiniões políticas são dados sensíveis. Nada é coletado antes do seu aceite. Ao aceitar, salvamos resultados estatísticos anônimos do quiz, formato, tempo, dispositivo e região aproximada (sem nome, e-mail, CPF ou GPS).'
+              : 'Political opinions are sensitive data. Nothing is collected before your consent. By accepting, we save anonymous quiz statistics, format, time, device info, and approximate region (no name, email, or GPS).'}
           </p>
-          <ul className="e-consent-list">
-            <li>
-              <strong>{isPt ? 'Dados coletados:' : 'Quiz telemetry:'}</strong>{' '}
-              {isPt
-                ? 'resultados estatísticos do quiz, autopercepção comparativa (quando usada), formato escolhido e tempo de resposta;'
-                : 'statistical quiz results, optional pre-quiz self-perception match, selected format, and completion time;'}
-            </li>
-            <li>
-              <strong>{isPt ? 'Dispositivo e contexto:' : 'Device & context:'}</strong>{' '}
-              {isPt
-                ? 'tipo de tela, sistema, navegador e localização aproximada (fuso horário/país de rede, sem GPS);'
-                : 'screen size, OS, browser, and approximate location (timezone/region header, never GPS);'}
-            </li>
-            <li>
-              <strong>{isPt ? 'Armazenamento local:' : 'Essential storage:'}</strong>{' '}
-              {isPt
-                ? 'cookies e chaves locais para registrar este aceite, idioma e progresso do teste (nenhum nome, e-mail ou CPF é pedido).'
-                : 'essential cookies and local keys for consent state, language, and quiz progress (zero name, email, or account).'}
-            </li>
-          </ul>
-          <p className="e-consent-policy-link">
+          <p className="e-consent-bar-links">
             <a
               href={privacyHref}
               onClick={(event) => {
@@ -163,9 +138,7 @@ export function ConsentModal({ onOpenPrivacy }: ConsentModalProps) {
                 }
               }}
             >
-              {isPt
-                ? 'Ler a Política de Privacidade completa (LGPD) →'
-                : 'Read full Privacy Policy (LGPD) →'}
+              {isPt ? 'Política de Privacidade →' : 'Privacy Policy →'}
             </a>
             {' · '}
             <a
@@ -182,11 +155,11 @@ export function ConsentModal({ onOpenPrivacy }: ConsentModalProps) {
             </a>
           </p>
         </div>
-        <div className="e-consent-actions">
-          <button type="button" className="e-btn e-btn-ghost" onClick={handleDecline}>
+        <div className="e-consent-bar-actions">
+          <button type="button" className="e-btn e-btn-ghost e-btn-sm" onClick={handleDecline}>
             {isPt ? 'Recusar e sair' : 'Decline & leave'}
           </button>
-          <button type="button" className="e-btn e-btn-primary" onClick={handleAccept}>
+          <button type="button" className="e-btn e-btn-primary e-btn-sm" onClick={handleAccept}>
             {isPt ? 'Aceitar e continuar' : 'Accept & continue'}
           </button>
         </div>

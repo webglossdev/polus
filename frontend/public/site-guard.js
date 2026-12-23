@@ -207,29 +207,31 @@
       return;
     }
 
+    var termsHref = (lang && lang !== 'pt' && /^(en|es|de|it|ru|fr)$/.test(lang) ? '/' + lang : '') + '/terms';
     var host = document.createElement('div');
     host.id = 'lgpd-consent-gate';
-    host.style.cssText = 'position:fixed;inset:0;z-index:99990;background:rgba(5,6,8,.86);backdrop-filter:blur(16px);display:grid;place-items:center;padding:20px;font-family:Manrope,system-ui,sans-serif';
+    host.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:99980;display:flex;justify-content:center;pointer-events:none;font-family:Manrope,system-ui,sans-serif';
     host.innerHTML =
-      '<div role="dialog" aria-modal="true" aria-labelledby="sg-consent-title" style="max-width:580px;width:100%;background:#090B11;border:1px solid rgba(255,255,255,.15);box-shadow:0 36px 96px rgba(0,0,0,.92);color:#F5F7FA">' +
-      '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 28px;border-bottom:1px solid rgba(255,255,255,.095);background:#0C0F17">' +
-      '<span style="font:700 10.5px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#F5F7FA">' + (isPt ? 'PRIVACIDADE, COOKIES & LGPD' : 'PRIVACY, COOKIES & LGPD') + '</span>' +
-      '<span style="font:500 10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;color:#8E9DB3">' + (isPt ? 'LEI Nº 13.709/2018 · ART. 5º & 11º' : 'LGPD ART. 5, II · ART. 11, I') + '</span>' +
+      '<div role="region" aria-live="polite" aria-labelledby="sg-consent-title" style="pointer-events:auto;max-width:980px;width:100%;background:rgba(10,12,18,.96);border:1px solid rgba(255,255,255,.18);border-radius:10px;backdrop-filter:blur(16px);box-shadow:0 24px 64px rgba(0,0,0,.85);color:#F5F7FA;padding:14px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px">' +
+      '<div style="flex:1 1 320px;min-width:0">' +
+      '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:5px">' +
+      '<b id="sg-consent-title" style="font-size:13.5px;color:#F5F7FA">' + (isPt ? 'Polus · Privacidade & LGPD' : 'Polus · Privacy & LGPD') + '</b>' +
+      '<span style="font:500 10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:#A6B5C9">' + (isPt ? 'LEI Nº 13.709/2018 · ART. 5º & 11º' : 'LGPD ART. 5, II · ART. 11, I') + '</span>' +
       '</div>' +
-      '<div style="padding:24px 28px 20px">' +
-      '<h2 id="sg-consent-title" style="margin:0 0 12px;font-size:24px;letter-spacing:-.025em;line-height:1.15">' + (isPt ? 'Antes de continuar: consentimento para dados políticos e telemetria' : 'Before you continue: consent for political data & telemetry') + '</h2>' +
-      '<p style="margin:0 0 14px;font-size:14px;color:#C2CCE0;line-height:1.58">' +
+      '<p style="margin:0 0 6px;font-size:12.5px;color:#C8D2E3;line-height:1.45">' +
       (isPt
-        ? 'Opinião política é dado pessoal sensível (LGPD Art. 5º, II e Art. 11º, I). Ao aceitar, coletamos resultados do quiz (sem nome, e-mail ou CPF), formato escolhido, tempo gasto, dispositivo/tela, localização aproximada (fuso/região de rede) e cookies essenciais.'
-        : 'Political opinion is sensitive personal data (LGPD Art. 5, II & Art. 11, I). If you accept, we collect anonymous quiz results, selected format, completion time, device metadata, approximate region/timezone, and essential cookies.') +
+        ? 'Opiniões políticas são dados sensíveis. Nada é coletado antes do seu aceite. Ao aceitar, salvamos resultados estatísticos anônimos do quiz, formato, tempo, dispositivo e região aproximada (sem nome, e-mail, CPF ou GPS).'
+        : 'Political opinions are sensitive data. Nothing is collected before your consent. By accepting, we save anonymous quiz statistics, format, time, device info, and approximate region (no name, email, or GPS).') +
       '</p>' +
-      '<p style="margin:0;font-size:13px;color:#9EA6B6"><a href="' + privacyHref + '" style="color:#F5F7FA;text-decoration:underline;text-underline-offset:3px">' +
-      (isPt ? 'Ler a Política de Privacidade completa (LGPD) antes de decidir →' : 'Read full Privacy Policy (LGPD) before deciding →') +
-      '</a></p>' +
+      '<p style="margin:0;font-size:12px;color:#9EA6B6">' +
+      '<a href="' + privacyHref + '" style="color:#F5F7FA;text-decoration:underline;text-underline-offset:3px">' + (isPt ? 'Política de Privacidade →' : 'Privacy Policy →') + '</a>' +
+      ' · ' +
+      '<a href="' + termsHref + '" style="color:#F5F7FA;text-decoration:underline;text-underline-offset:3px">' + (isPt ? 'Termos de Uso →' : 'Terms of Use →') + '</a>' +
+      '</p>' +
       '</div>' +
-      '<div style="display:grid;grid-template-columns:1fr 1.35fr;gap:12px;padding:16px 28px;border-top:1px solid rgba(255,255,255,.095);background:#07090E">' +
-      '<button id="sg-decline" type="button" style="cursor:pointer;padding:11px 18px;background:transparent;color:#C5CBD8;border:1px solid rgba(255,255,255,.22);border-radius:6px;font:600 14px inherit">' + (isPt ? 'Recusar e sair' : 'Decline & leave') + '</button>' +
-      '<button id="sg-accept" type="button" style="cursor:pointer;padding:11px 22px;background:#F5F7FA;color:#050608;border:1px solid #F5F7FA;border-radius:6px;font:700 14px inherit">' + (isPt ? 'Aceitar e continuar' : 'Accept & continue') + '</button>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:8px;flex:none">' +
+      '<button id="sg-decline" type="button" style="cursor:pointer;padding:9px 14px;background:transparent;color:#C5CBD8;border:1px solid rgba(255,255,255,.22);border-radius:6px;font:600 13px Manrope,system-ui,sans-serif">' + (isPt ? 'Recusar e sair' : 'Decline & leave') + '</button>' +
+      '<button id="sg-accept" type="button" style="cursor:pointer;padding:9px 16px;background:#F5F7FA;color:#050608;border:1px solid #F5F7FA;border-radius:6px;font:700 13px Manrope,system-ui,sans-serif">' + (isPt ? 'Aceitar e continuar' : 'Accept & continue') + '</button>' +
       '</div></div>';
     document.body.appendChild(host);
     document.getElementById('sg-accept').addEventListener('click', function () {
