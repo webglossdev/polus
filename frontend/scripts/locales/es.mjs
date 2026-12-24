@@ -56,8 +56,8 @@ export const ES = {
   home: {
 
     copyright: '© 2026 webglossdev · Open 12 Axes · GNU AGPLv3',
-    title: 'Test político gratis: ¿qué ideología política eres? | 12 Axes',
-    description: 'El test político gratis, rápido y preciso de 12 Axes. Descubre tu ideología, tu país y tu figura política compatibles en 13 ejes, con una brújula política.',
+    title: 'Polus · 13 Axes (12 Axes) — Test político gratis | 13axes',
+    description: 'Polus (13 Axes / 13axes, evolución de 12axes y 12 Axes): test político gratuito en 13 ejes con TRI Bayesiana, brújula política y fuentes académicas.',
     keywords: 'test político, test político gratis, qué ideología política soy, cuál es mi ideología política, test de ideología política online, test de ideología política, test de ideología, ideología política, descubre tu ideología, descubre tu ideología compatible, descubre tu país compatible, descubre tu figura política compatible, espectro político, brújula política, coordenadas políticas, test de la brújula política, test de brújula política, 13 ejes, test político de 13 ejes, 13 axes, 12axes, quiz político, izquierda, derecha, centro, liberalismo, conservadurismo, progresismo, libertarismo, socialismo, capitalismo',
     languageName: 'Spanish',
     ogLocale: 'es_ES',
@@ -609,7 +609,7 @@ export const ES = {
         ]],
         ['4. Tus derechos (LGPD Art. 18) y contacto', [
           'No recopilamos nombres, correos ni cuentas de usuario y nunca vendemos datos. Según el Art. 18 de la LGPD, puedes confirmar el tratamiento, revocar el consentimiento y borrar los datos locales en cualquier momento mediante el panel de control superior.',
-          `Para consultas o auditoría del código, contacta al mantenedor en ${c} o visita <a href="https://github.com/webglossdev/open-12axes" target="_blank" rel="noopener noreferrer">github.com/webglossdev/open-12axes</a>.`
+          `Para consultas o auditoría del código, contacta al mantenedor en ${c} o visita <a href="https://github.com/webglossdev/polus" target="_blank" rel="noopener noreferrer">github.com/webglossdev/polus</a>.`
         ]]
       ]
     }),
@@ -622,7 +622,7 @@ export const ES = {
         ]],
         ['2. Código abierto y atribución GNU AGPLv3', [
           'Mantenido por <a href="https://github.com/webglossdev" target="_blank" rel="noopener noreferrer">@webglossdev</a> como una modificación original de código abierto basada en <strong>Peacoke/twelve-axes</strong> y <strong>atsince/12axes</strong>.',
-          'Todo el código fuente y derivados en red se rigen por la <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">GNU Affero General Public License v3.0 (GNU AGPLv3)</a>, disponible en <a href="https://github.com/webglossdev/open-12axes" target="_blank" rel="noopener noreferrer">github.com/webglossdev/open-12axes</a>.'
+          'Todo el código fuente y derivados en red se rigen por la <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">GNU Affero General Public License v3.0 (GNU AGPLv3)</a>, disponible en <a href="https://github.com/webglossdev/polus" target="_blank" rel="noopener noreferrer">github.com/webglossdev/polus</a>.'
         ]],
         ['3. Carácter informativo', [
           'Los vectores y compatibilidades reflejan un modelado psicométrico comparativo basado en fuentes documentales. Los resultados son aproximaciones educativas y no constituyen asesoramiento electoral, jurídico ni partidario.'

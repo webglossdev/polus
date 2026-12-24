@@ -56,8 +56,8 @@ export const DE = {
   home: {
 
     copyright: '© 2026 webglossdev · Open 12 Axes · GNU AGPLv3',
-    title: 'Politischer Test kostenlos: Welche Ideologie bist du? | 12 Axes',
-    description: 'Der kostenlose, schnelle und genaue politische Test von 12 Axes. Finde deine passende Ideologie, dein passendes Land und deine passende politische Figur auf 13 Achsen heraus, mit politischem Kompass.',
+    title: 'Polus · 13 Axes (12 Axes) — Politischer Test kostenlos | 13axes',
+    description: 'Polus (13 Axes / 13axes, Nachfolger von 12axes & 12 Axes): kostenloser politischer Test mit 13 Achsen, bayesscher IRT und Kompass.',
     keywords: 'politischer Test, kostenloser politischer Test, welche politische Ideologie bin ich, was ist meine politische Ideologie, politischer Test online, Test zur politischen Ideologie, Ideologie-Test, politische Ideologie, finde deine Ideologie, finde deine passende Ideologie, finde dein passendes Land, finde deine passende politische Figur, politisches Spektrum, politischer Kompass, politische Koordinaten, Test zum politischen Kompass, 13 Achsen, politischer Test mit 13 Achsen, 13 axes, 12axes, politisches Quiz, links, rechts, Mitte, Liberalismus, Konservatismus, Progressivismus, Libertarismus, Sozialismus, Kapitalismus',
     languageName: 'German',
     ogLocale: 'de_DE',
@@ -68,7 +68,7 @@ export const DE = {
     appDescription: 'Ein kostenloser, schneller und umfassender politischer Test und Ideologie-Test, der deine Position auf 13 Achsen verortet und deine passende Ideologie, dein passendes Land und deine passende politische Figur zeigt, mit politischem Kompass und Spektrum.',
     featureList: [
       'Kostenloser politischer Test mit 39, 52 oder 260 Fragen',
-      'Ergebnis auf 12 politischen Achsen',
+      'Ergebnis auf 13 politischen Achsen',
       'Passende politische Ideologie',
       'Passendes Land und passendes historisches Regime',
       'Passende politische Figur',
@@ -609,7 +609,7 @@ export const DE = {
         ]],
         ['4. Deine Rechte (LGPD Art. 18) & Kontakt', [
           'Es ist kein Konto erforderlich; wir erheben keine Namen oder E-Mails und verkaufen niemals Daten. Gemäß LGPD Art. 18 kannst du die Verarbeitung bestätigen, deine Einwilligung widerrufen und gespeicherte Browserdaten jederzeit über das Bedienfeld oben löschen.',
-          `Für Fragen oder Quellcode-Prüfungen erreiche den Betreiber über ${c} oder unter <a href="https://github.com/webglossdev/open-12axes" target="_blank" rel="noopener noreferrer">github.com/webglossdev/open-12axes</a>.`
+          `Für Fragen oder Quellcode-Prüfungen erreiche den Betreiber über ${c} oder unter <a href="https://github.com/webglossdev/polus" target="_blank" rel="noopener noreferrer">github.com/webglossdev/polus</a>.`
         ]]
       ]
     }),
@@ -622,7 +622,7 @@ export const DE = {
         ]],
         ['2. Open-Source-Lizenz & Urheberangaben', [
           'Betrieben von <a href="https://github.com/webglossdev" target="_blank" rel="noopener noreferrer">@webglossdev</a> als originäre Open-Source-Weiterentwicklung basierend auf <strong>Peacoke/twelve-axes</strong> und <strong>atsince/12axes</strong>.',
-          'Der gesamte Quellcode sowie Netzwerk-Derivate unterliegen der <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">GNU Affero General Public License v3.0 (GNU AGPLv3)</a>, einsehbar unter <a href="https://github.com/webglossdev/open-12axes" target="_blank" rel="noopener noreferrer">github.com/webglossdev/open-12axes</a>.'
+          'Der gesamte Quellcode sowie Netzwerk-Derivate unterliegen der <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">GNU Affero General Public License v3.0 (GNU AGPLv3)</a>, einsehbar unter <a href="https://github.com/webglossdev/polus" target="_blank" rel="noopener noreferrer">github.com/webglossdev/polus</a>.'
         ]],
         ['3. Informations- und Methodenhinweis', [
           'Vektoren und Übereinstimmungswerte spiegeln vergleichende psychometrische Modelle auf Basis dokumentierter Quellen wider. Sie dienen Bildungszwecken und stellen keine Wahl-, Rechts- oder Parteiberatung dar.'

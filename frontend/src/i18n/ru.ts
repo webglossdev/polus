@@ -15,7 +15,7 @@ const points = (n: number): string => `${n} ${plural(n, 'пункт', 'пунк�
 
 export const ru: Strings = {
   htmlLang: 'ru',
-  docTitle: 'Polus · 12 Axes — Бесплатный политический тест: какова ваша политическая идеология?',
+  docTitle: 'Polus · 13 Axes (12 Axes) — Бесплатный политический тест | 13axes',
   loadingAnalysis: 'Загружаем политический анализ...',
   loadingQuiz: 'Загружаем тест...',
   loadingResult: 'Загружаем результаты...',

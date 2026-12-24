@@ -10,11 +10,11 @@ export function buildHowItWorksHtml(indexShellHtml, locale, axes) {
   const basePath = isPt ? '/como-funciona' : '/how-it-works';
   const canonical = isPt ? `${SITE}/como-funciona` : `${SITE}/${locale}/how-it-works`;
   const title = isPt
-    ? 'Como Funciona o Polus Engine v2.0 (13 Eixos & TRI) | Polus'
-    : 'How Polus Engine v2.0 Works (13 Axes & IRT) | Polus';
+    ? 'Como Funciona o Polus (13 Axes / 13axes & TRI) | vs. 12axes'
+    : 'How Polus Works (13 Axes / 13axes & IRT) | vs. 12axes';
   const description = isPt
-    ? 'Entenda a arquitetura psicométrica do Polus: 13 eixos ortogonais, TRI Bayesiana (Samejima GRM/GGUM), CAT adaptativo, Trade-Offs Conjoint, Índice de Pragmatismo e auditoria real (FGV, V-Dem, WVS 7).'
-    : 'Understand how Polus works under the hood: 13 orthogonal axes, Bayesian IRT (Samejima GRM/GGUM), adaptive CAT, Conjoint trade-offs, Pragmatism Index, and empirical practice audits.';
+    ? 'Entenda a arquitetura psicométrica do Polus (13 Axes / 13axes, evolução do 12axes): 13 eixos ortogonais, TRI Bayesiana (Samejima GRM/GGUM), CAT adaptativo, Trade-Offs Conjoint, Índice de Pragmatismo e auditoria real (FGV, V-Dem, WVS 7).'
+    : 'Understand how Polus (13 Axes / 13axes, evolution of 12axes) works: 13 orthogonal axes, Bayesian IRT (Samejima GRM/GGUM), adaptive CAT, Conjoint trade-offs, Pragmatism Index, and empirical practice audits.';
 
   const axesList = axes
     .map((a) => `<li><strong>${esc(a.label)}</strong> (${esc(a.leftPole)} ↔ ${esc(a.rightPole)})</li>`)

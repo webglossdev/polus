@@ -9,7 +9,7 @@ export const SITE_HEADER_CSS = readFileSync(fileURLToPath(new URL('./site-header
 
 export const MAINTAINER = 'webglossdev';
 export const MAINTAINER_URL = 'https://github.com/webglossdev';
-export const REPO_URL = 'https://github.com/webglossdev/open-12axes';
+export const REPO_URL = 'https://github.com/webglossdev/polus';
 export const LICENSE_URL = 'https://www.gnu.org/licenses/agpl-3.0.html';
 
 const CARET = '<svg class="sh-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';

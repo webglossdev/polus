@@ -1,7 +1,7 @@
 # Polus (12 Axes) — Legal Notice, Copyright, Trademark & GNU AGPLv3 Section 7 Terms
 
 **Official Project:** Polus · 12 Axes (`https://polus.webglossdev.tech` — official permanent redirect alias: `https://12axes.webglossdev.tech`)  
-**Maintainer & Author of the Modification:** `@webglossdev` (`https://github.com/webglossdev/open-12axes`)  
+**Maintainer & Author of the Modification:** `@webglossdev` (`https://github.com/webglossdev/polus`)  
 **Upstream Foundations:** Built upon public code/models from `Peacoke/twelve-axes` and `atsince/12axes`.
 
 ---

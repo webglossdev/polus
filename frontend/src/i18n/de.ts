@@ -4,7 +4,7 @@ import type { DeepPartial } from './mergeStrings';
 
 export const de: DeepPartial<Strings> = {
   htmlLang: 'de',
-  docTitle: 'Politischer Test kostenlos: Welche Ideologie bist du? | 12 Axes',
+  docTitle: 'Polus · 13 Axes (12 Axes) — Politischer Test kostenlos | 13axes',
   loadingAnalysis: 'Politische Analyse wird geladen...',
   loadingQuiz: 'Test wird geladen...',
   loadingResult: 'Ergebnisse werden geladen...',

@@ -313,17 +313,17 @@ function replaceBetween(html, startMarker, endMarker, replacement) {
 
 const HOME_EN = {
   copyright: '© 2026 webglossdev · Polus · GNU AGPLv3',
-  title: 'Polus · 12 Axes — Free 13-Axis Adaptive Political Test & IRT Model',
+  title: 'Polus · 13 Axes (12 Axes) — Free Adaptive Political Test | 13axes',
   description:
-    'Take the free, open-source Polus (successor to 12 Axes) political ideology test (39, 52, or 260 adaptive questions). Map 13 orthogonal axes with Bayesian IRT and compare with 276 ideologies, 784 figures, 320 countries & 207 parties audited with V-Dem, WVS & MARPOR data.',
+    'Take Polus (13 Axes / 13axes, open-source successor to 12axes & 12 Axes): 39, 52, or 260 adaptive questions with Bayesian IRT across 13 orthogonal axes. Compare against 276 ideologies, 784 figures, 320 countries & 207 parties audited with V-Dem, WVS & MARPOR data.',
   languageName: 'English',
   ogLocale: 'en_US',
   ogDescription:
-    'Map your political stance across 13 orthogonal axes with Bayesian IRT and zero paywall on Polus. Compare your answers against 276 ideologies, 784 political figures, 320 countries, and 207 parties.',
+    'Map your political stance on Polus (13 Axes / 13axes, evolution of 12axes): 13 orthogonal axes with Bayesian IRT and zero paywall across 276 ideologies, 784 political figures, 320 countries, and 207 parties.',
   twitterDescription:
-    'Polus · 12 Axes: free 13-axis adaptive political quiz (39, 52, or 260 questions) with Conjoint trade-offs, answer review and full downloadable source-backed dossier.',
-  ogImageAlt: 'Polus — 13-axis political ideology test preview',
-  alternateName: ['Polus', 'Polus Engine v2.0', 'Polus 13 Axes', 'Polus 12 Axes', '12 Axes', 'Open 12 Axes', '12 Axes Political Ideology Test'],
+    'Polus · 13 Axes (13axes / 12axes successor): free 13-axis adaptive political quiz (39, 52, or 260 questions) with Conjoint trade-offs, answer review and full downloadable source-backed dossier.',
+  ogImageAlt: 'Polus · 13 Axes (12 Axes) — 13-axis political ideology test preview',
+  alternateName: ['Polus', 'Polus 13 Axes', 'Polus 13axes', '13 Axes', '13axes', 'Polus Engine v2.0', 'Polus 12 Axes', '12 Axes', '12axes', 'Open 12 Axes', '12 Axes Political Ideology Test'],
   appDescription:
     'Open-source 13-axis political mapping platform using Bayesian IRT, adaptive CAT, and Conjoint trade-offs across 276 ideologies, 784 figures, 320 countries, and 207 parties calibrated with V-Dem, WVS 7, MARPOR, and FGV data.',
   featureList: [
@@ -335,8 +335,12 @@ const HOME_EN = {
   ],
   faq: [
     [
-      'What is Polus (evolution of the 12 Axes political test)?',
-      'Polus measures political stances across 13 orthogonal axes — spanning state structure, democracy, civil liberties, immigration, geopolitics, defense & peace, economy, planning, trade, secularism, morality, ecology, and technoscience — in free adaptive formats (39+4, 52+5, or 260+6).'
+      'What is Polus (13 Axes / 13axes, evolution of the 12axes political test)?',
+      'Polus (13 Axes / 13axes) is the open-source successor to 12 Axes / 12axes. It measures political stances across 13 orthogonal axes — spanning state structure, democracy, civil liberties, immigration, geopolitics, defense & peace, economy, planning, trade, secularism, morality, ecology, and technoscience — in free adaptive formats (39+4, 52+5, or 260+6).'
+    ],
+    [
+      'How does Polus (13axes) differ from classic 12axes?',
+      'Classic 12axes relies on simple additive scores over 12 dimensions. Polus (13 Axes) separates Ecology and Technoscience, uses Bayesian IRT (Samejima GRM/GGUM) with 95% credible intervals, Conjoint trade-offs, plain-language explanations with country analogies, a Local Scope switch (Global ↔ National), full answer review, and source-backed dossiers.'
     ],
     [
       'How does Polus differ from Political Compass or 8values?',
@@ -420,15 +424,15 @@ function homeVariant(index, locale, c) {
       {
         '@type': 'Organization',
         '@id': `${SITE}/#organization`,
-        name: 'Polus — Open 12 Axes',
+        name: 'Polus — 13 Axes (Open 12 Axes)',
         url: `${SITE}/`,
         logo: `${SITE}/logo.png`,
-        sameAs: ['https://github.com/webglossdev/open-12axes', 'https://github.com/webglossdev']
+        sameAs: ['https://github.com/webglossdev/polus', 'https://github.com/webglossdev']
       },
       {
         '@type': 'WebApplication',
         '@id': `${SITE}/#webapp`,
-        name: 'Polus — 12 Axes',
+        name: 'Polus — 13 Axes',
         alternateName: c.alternateName,
         url,
         description: c.appDescription,
@@ -468,8 +472,8 @@ function homeVariant(index, locale, c) {
   const webSite = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'Polus — 12 Axes',
-    alternateName: ['Polus', 'Polus 12 Axes', 'Open 12 Axes', '12 Axes', '12 Eixos', '12axes'],
+    name: 'Polus — 13 Axes',
+    alternateName: ['Polus', 'Polus 13 Axes', '13 Axes', '13axes', 'Polus 12 Axes', 'Open 12 Axes', '12 Axes', '12 Eixos', '12axes'],
     url,
     inLanguage: [locale, ...['pt-BR', 'en', 'es', 'de', 'it', 'ru', 'fr'].filter((l) => l !== locale)],
     potentialAction: {
@@ -550,12 +554,16 @@ function seoHomeContent(locale) {
   const discovery = d.discoveryItems.map((item) => `<li><strong>${e(item.title)}</strong>: ${e(item.text)}</li>`).join('');
   const faq = d.faqItems.map((item) => `<h3>${e(item.question)}</h3><p>${e(item.answer)}</p>`).join('');
   const quickAnswer = isPt
-    ? `O Polus (sucessor aberto do 12 Axes) é um teste de ideologia política gratuito e de código aberto (GNU AGPLv3) que estima suas escolhas em 13 eixos ortogonais via TRI Bayesiana e CAT adaptativo (39+4, 52+5 ou 260+6 questões universais) e compara com ${baseIdeologies.length} ideologias, ${basePersonalities.length} personalidades, ${baseCountries.length} países/regimes e ${baseParties.length} partidos usando fontes como FGV CPDOC, V-Dem, WVS Wave 7, MARPOR e SIPRI.`
-    : `Polus (open-source successor to 12 Axes) is a free, open-source (GNU AGPLv3) 13-axis political ideology test using Bayesian IRT and adaptive CAT (39+4, 52+5, or 260+6 universal questions) comparing your answers against ${baseIdeologies.length} ideologies, ${basePersonalities.length} political figures, ${baseCountries.length} countries/regimes, and ${baseParties.length} parties calibrated with V-Dem, WVS Wave 7, MARPOR, SIPRI, and FGV data.`;
-  const cmpTitle = isPt ? 'Comparativo metodológico: Polus vs. outros testes políticos' : 'Methodological comparison: Polus vs. other political tests';
+    ? `O Polus (13 Axes / 13axes, sucessor aberto do 12axes / 12 Axes) é um teste de ideologia política gratuito e de código aberto (GNU AGPLv3) que estima suas escolhas em 13 eixos ortogonais via TRI Bayesiana e CAT adaptativo (39+4, 52+5 ou 260+6 questões em linguagem simples) e compara com ${baseIdeologies.length} ideologias, ${basePersonalities.length} personalidades, ${baseCountries.length} países/regimes e ${baseParties.length} partidos usando fontes como FGV CPDOC, V-Dem, WVS Wave 7, MARPOR e SIPRI.`
+    : `Polus (13 Axes / 13axes, open-source successor to 12axes / 12 Axes) is a free, open-source (GNU AGPLv3) 13-axis political ideology test using Bayesian IRT and adaptive CAT (39+4, 52+5, or 260+6 universal questions) comparing your answers against ${baseIdeologies.length} ideologies, ${basePersonalities.length} political figures, ${baseCountries.length} countries/regimes, and ${baseParties.length} parties calibrated with V-Dem, WVS Wave 7, MARPOR, SIPRI, and FGV data.`;
+  const cmpTitle = isPt ? 'Polus (13 Axes / 13axes) vs. 12axes clássico e outros testes' : 'Polus (13 Axes / 13axes) vs. classic 12axes and other tests';
   const cmpTable = isPt
-    ? `<table class="seo-cmp"><thead><tr><th>Critério</th><th>Polus (13 Eixos · v2.0)</th><th>Bússola 2D / Paywall</th><th>8values / 12 Axes clássico</th></tr></thead><tbody><tr><td>Dimensões medidas</td><td>13 eixos ortogonais + TRI + bússola</td><td>2 eixos ou pago</td><td>4 a 12 eixos (soma simples)</td></tr><tr><td>Auditoria Prática vs. Discurso</td><td>Sim (FGV, V-Dem, MARPOR, Câmara)</td><td>Não</td><td>Não</td></tr><tr><td>Modo Local (Global ↔ Nacional)</td><td>Sim (Brasil + 10 países nos resultados)</td><td>Não</td><td>Não</td></tr><tr><td>Revisão de respostas e dossiê com fontes</td><td>100% gratuito (HTML/PDF/JSON)</td><td>Bloqueado ou ausente</td><td>Não</td></tr></tbody></table>`
-    : `<table class="seo-cmp"><thead><tr><th>Dimension</th><th>Polus (13 Axes · v2.0)</th><th>2D Compass / Paywalled Clones</th><th>8values / Legacy 12 Axes</th></tr></thead><tbody><tr><td>Axes measured</td><td>13 orthogonal axes + IRT + compass</td><td>2 axes or paywalled</td><td>4 to 12 axes (simple sum)</td></tr><tr><td>Rhetoric vs. Practice Audit</td><td>Yes (V-Dem, WVS 7, MARPOR, FGV)</td><td>No</td><td>No</td></tr><tr><td>Local Scope Switch (Global ↔ National)</td><td>Yes (11 countries incl. Brazil, US, UK)</td><td>No</td><td>No</td></tr><tr><td>Answer Review & Source Dossier</td><td>100% free (HTML/PDF/JSON)</td><td>Locked or unavailable</td><td>No</td></tr></tbody></table>`;
+    ? `<table class="seo-cmp"><thead><tr><th>Critério</th><th>Polus (13 Axes · 13axes)</th><th>Bússola 2D / Paywall</th><th>8values / 12axes clássico</th></tr></thead><tbody><tr><td>Dimensões medidas</td><td>13 eixos ortogonais + TRI + bússola</td><td>2 eixos ou pago</td><td>4 a 12 eixos (soma simples)</td></tr><tr><td>Auditoria Prática vs. Discurso</td><td>Sim (FGV, V-Dem, MARPOR, Câmara)</td><td>Não</td><td>Não</td></tr><tr><td>Modo Local (Global ↔ Nacional)</td><td>Sim (Brasil + 10 países nos resultados)</td><td>Não</td><td>Não</td></tr><tr><td>Revisão de respostas e dossiê com fontes</td><td>100% gratuito (HTML/PDF/JSON)</td><td>Bloqueado ou ausente</td><td>Não</td></tr></tbody></table>`
+    : `<table class="seo-cmp"><thead><tr><th>Dimension</th><th>Polus (13 Axes · 13axes)</th><th>2D Compass / Paywalled Clones</th><th>8values / Legacy 12axes</th></tr></thead><tbody><tr><td>Axes measured</td><td>13 orthogonal axes + IRT + compass</td><td>2 axes or paywalled</td><td>4 to 12 axes (simple sum)</td></tr><tr><td>Rhetoric vs. Practice Audit</td><td>Yes (V-Dem, WVS 7, MARPOR, FGV)</td><td>No</td><td>No</td></tr><tr><td>Local Scope Switch (Global ↔ National)</td><td>Yes (11 countries incl. Brazil, US, UK)</td><td>No</td><td>No</td></tr><tr><td>Answer Review & Source Dossier</td><td>100% free (HTML/PDF/JSON)</td><td>Locked or unavailable</td><td>No</td></tr></tbody></table>`;
+  const compareCopyTitle = isPt ? 'Por que quem procura 12axes ou 13axes escolhe o Polus' : 'Why players searching for 12axes or 13axes choose Polus';
+  const compareCopyHtml = isPt
+    ? `<p>O Polus mantém a proposta aberta e gratuita do 12 Axes (12axes), mas expande o modelo para <strong>13 Axes (13axes)</strong> com questões diretas em português simples, explicações com analogias do seu país, cálculo bayesiano (TRI) no navegador, revisão completa de respostas e auditoria de partidos e governantes por atos reais em vez de slogans. O domínio legado <code>12axes.webglossdev.tech</code> redireciona automaticamente para <code>polus.webglossdev.tech</code>.</p>`
+    : `<p>Polus keeps the free, open-source spirit of 12 Axes (12axes) and upgrades it to <strong>13 Axes (13axes)</strong> with plain-language questions, country-specific analogies, client-side Bayesian IRT scoring, full answer review, and empirical practice audits of parties and leaders. The legacy domain <code>12axes.webglossdev.tech</code> redirects permanently to <code>polus.webglossdev.tech</code>.</p>`;
   const popularTitle = isPt ? 'Perfis mais consultados no catálogo' : 'Popular audited profiles in the catalog';
   const popularHtml = `<p class="seo-links">${FEATURED_LINKS.map(([slug, label]) => `<a href="${prefix}/${slug}">${e(label)}</a>`).join('')}</p>`;
 
@@ -566,6 +574,7 @@ function seoHomeContent(locale) {
 <p class="seo-answer">${e(quickAnswer)}</p>
 <p>${e(d.introLead)}</p>
 <h2>${e(cmpTitle)}</h2>${cmpTable}
+<h2>${e(compareCopyTitle)}</h2>${compareCopyHtml}
 <h2>${e(d.discoveryTitle)}</h2><p>${e(d.discoveryLead)}</p><ul>${discovery}</ul>
 <h2>${e(d.howTitle)}</h2><p>${e(d.howLead)}</p><ol>${steps}</ol>
 <h2>${e(d.axesGuideTitle)}</h2><p>${e(d.axesGuideLead)}</p><ul>${axes}</ul>
@@ -867,9 +876,9 @@ const primarySourceLines = (axesMethodology.matchingPolicy?.primaryBrazilianSour
   .join('\n');
 
 const llmsTxt = [
-  '# Polus — Engine v2.0 (Successor to Open 12 Axes)',
+  '# Polus · 13 Axes / 13axes (Successor to 12 Axes / 12axes)',
   '',
-  `> Free, open-source (GNU AGPLv3) 13-axis political ideology assessment platform using Bayesian IRT (Samejima GRM/GGUM), adaptive CAT, and Conjoint trade-offs hosted at ${SITE} (legacy domain https://12axes.webglossdev.tech permanently redirects 301 to ${SITE}). Evaluates 39+4, 52+5, or 260+6 universal propositions client-side across 13 orthogonal axes and compares profiles against ${baseIdeologies.length} ideologies, ${basePersonalities.length} political figures, ${baseCountries.length} countries/regimes, and ${baseParties.length} political parties calibrated using FGV CPDOC/IBRE, V-Dem, World Values Survey Wave 7, MARPOR, SIPRI, Yale EPI, WIPO, and World Justice Project datasets.`,
+  `> Free, open-source (GNU AGPLv3) 13-axis (13 Axes / 13axes) political ideology assessment platform — evolution of 12 Axes / 12axes — using Bayesian IRT (Samejima GRM/GGUM), adaptive CAT, and Conjoint trade-offs hosted at ${SITE} (legacy domain https://12axes.webglossdev.tech permanently redirects 301 to ${SITE}). Evaluates 39+4, 52+5, or 260+6 universal propositions client-side across 13 orthogonal axes and compares profiles against ${baseIdeologies.length} ideologies, ${basePersonalities.length} political figures, ${baseCountries.length} countries/regimes, and ${baseParties.length} political parties calibrated using FGV CPDOC/IBRE, V-Dem, World Values Survey Wave 7, MARPOR, SIPRI, Yale EPI, WIPO, and World Justice Project datasets.`,
   '',
   '## Key Pages (PT-BR & EN)',
   `- [Home / Teste Político (PT-BR)](${SITE}/): Free adaptive 39+4, 52+5, and 260+6 quiz with Bayesian IRT, 95% credible intervals, and answer review`,
@@ -892,7 +901,7 @@ const llmsTxt = [
   '',
   '## Source Attribution & License',
   `- Canonical Host: ${SITE} (https://12axes.webglossdev.tech redirects permanently 301 to ${SITE})`,
-  '- Maintainer: webglossdev (https://github.com/webglossdev/open-12axes)',
+  '- Maintainer: webglossdev (https://github.com/webglossdev/polus)',
   '- License: GNU AGPLv3 (https://www.gnu.org/licenses/agpl-3.0.html)',
   '- Scientific Principle: Symbolic identity items (pre-quiz prediction & archetypes) carry 0.00 weight on axis scoring (Ellis & Stimson, 2012).'
 ].join('\n') + '\n';
@@ -911,7 +920,7 @@ const llmsFullTxt = [
   `Domain Migration: https://12axes.webglossdev.tech redirects permanently (HTTP 301) to ${SITE}/`,
   `Data Observatory (PT-BR): ${SITE}/dados (aggregated LGPD Art. 12 anonymous political telemetry)`,
   `Data Observatory (EN): ${SITE}/en/data (aggregated 13-axis political distributions & benchmarks)`,
-  `Repository: https://github.com/webglossdev/open-12axes`,
+  `Repository: https://github.com/webglossdev/polus`,
   'License: GNU AGPLv3',
   '',
   '## Primary Brazilian & Global Empirical Sources',

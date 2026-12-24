@@ -4,7 +4,7 @@ import type { Strings } from './index';
 
 export const en: Strings = {
   htmlLang: 'en',
-  docTitle: "Polus · 12 Axes — Free Political Test: What's Your Political Ideology?",
+  docTitle: 'Polus · 13 Axes (12 Axes) — Free Adaptive Political Test | 13axes',
   loadingAnalysis: 'Loading political analysis...',
   loadingQuiz: 'Loading quiz...',
   loadingResult: 'Loading results...',
