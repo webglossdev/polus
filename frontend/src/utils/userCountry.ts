@@ -170,7 +170,7 @@ export function saveUserCountry(id: UserCountryId, markManual = true): void {
     manuallyOverridden = true;
   }
   const opt = getUserCountryOption(id);
-  if (opt.nationalScopeId) {
+  if (opt.nationalScopeId && hasConsent()) {
     saveNationalCountry(opt.nationalScopeId);
   }
   if (typeof window !== 'undefined' && hasConsent()) {

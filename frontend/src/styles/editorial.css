@@ -1051,6 +1051,7 @@ body,#root{max-width:100%;overflow-x:clip}
 
 /* ── Bússola política (resultados) ───────────────────────────────────────── */
 .e-compass{position:relative}
+.e-compass-trigger{display:block;width:100%;margin:0;padding:0;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:inherit}
 .e-compass h2{margin-bottom:22px}
 .e-compass-sheet{width:min(640px,100%)}
 .e-compass-how{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
@@ -1274,10 +1275,10 @@ body,#root{max-width:100%;overflow-x:clip}
 .e-cmpp-results[aria-busy="true"]{opacity:.55}
 .e-cmpp h2:focus{outline:none}
 
-/* ── Editar respostas: os 12 eixos à esquerda, as perguntas do eixo como um baralho à direita ── */
+/* ── Editar respostas: os 13 eixos à esquerda, as perguntas do eixo como um baralho à direita ── */
 .e-axes-edit{display:flex;justify-content:flex-end;margin-top:20px}
 /* Lápis e texto, sem contorno de botão. */
-.e-axes-edit-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border:0;border-radius:10px;background:none;color:#4A5565;font:400 14px var(--font-body);cursor:pointer;transition:color .15s,background .15s}
+.e-axes-edit-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border:0;border-radius:10px;background:none;color:var(--texto-suave);font:400 14px var(--font-body);cursor:pointer;transition:color .15s,background .15s}
 .e-axes-edit-btn svg{flex:none;width:22px;height:22px}
 .e-axes-edit-btn:hover{color:var(--tinta);background:color-mix(in srgb,var(--tinta) 6%,transparent)}
 .e-axes-edit-btn:focus-visible{outline:3px solid var(--carmim);outline-offset:2px}
@@ -1287,11 +1288,11 @@ body,#root{max-width:100%;overflow-x:clip}
 .e-edit-count{margin-left:auto;font-size:13.5px;color:var(--texto-suave)}
 .e-edit-save{flex:none}
 .e-edit-layout{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:26px}
-/* Duas colunas de 6 linhas, preenchidas de cima para baixo; "Arquétipo e religião" ocupa a linha de baixo. */
-.e-edit-axes{align-self:start;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,auto);grid-auto-flow:column;gap:8px}
-.e-edit-axis{display:flex;align-items:center;justify-content:flex-start;gap:8px;min-width:0;text-align:left;padding:11px 11px;border:1.5px solid var(--borda);border-radius:14px;background:#fff;font:600 12.5px var(--font-body);color:var(--tinta);text-align:left;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
-.e-edit-axis[data-extra="archetype"]{grid-column:1;grid-row:7}
-.e-edit-axis[data-extra="religion"]{grid-column:2;grid-row:7}
+/* Duas colunas de 7 linhas preenchidas de cima para baixo (13 eixos); "Arquétipo e religião" ocupa a linha 8. */
+.e-edit-axes{align-self:start;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(7,auto);grid-auto-flow:column;gap:8px}
+.e-edit-axis{display:flex;align-items:center;justify-content:flex-start;gap:8px;min-width:0;text-align:left;padding:11px 11px;border:1.5px solid var(--borda);border-radius:14px;background:var(--neutro);font:600 12.5px var(--font-body);color:var(--tinta);text-align:left;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.e-edit-axis[data-extra="archetype"]{grid-column:1;grid-row:8}
+.e-edit-axis[data-extra="religion"]{grid-column:2;grid-row:8}
 .e-edit-axis>span:not(.e-edit-badge){min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .e-edit-axis-ico{flex:none;width:18px;height:18px;color:var(--texto-suave)}
 .e-edit-axis:hover{border-color:var(--tinta)}

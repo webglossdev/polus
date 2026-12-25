@@ -15,4 +15,5 @@ www.open-12axes.org
 *.open-12axes.org
 webglossdev.github.io
 polus.webglossdev.tech
+www.polus.webglossdev.tech
 12axes.webglossdev.tech

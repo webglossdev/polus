@@ -5,6 +5,7 @@
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import {
   aggregateTelemetryEvents,
   authorizeExportRequest,
@@ -12,6 +13,8 @@ import {
   parseNdjson,
   parseUrlSearchParams
 } from './_lib/telemetryCore.mjs';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const REDIS_KEY = 'polus:telemetry:events';
 
@@ -30,7 +33,8 @@ async function loadEvents() {
         Authorization: `Bearer ${redis.token}`,
         'Content-Type': 'application/json'
       },
-      body: JSON.stringify(['LRANGE', REDIS_KEY, '0', '-1'])
+      body: JSON.stringify(['LRANGE', REDIS_KEY, '0', '-1']),
+      signal: AbortSignal.timeout(4000)
     });
     if (!response.ok) {
       throw new Error(`Redis REST status ${response.status}`);
@@ -54,7 +58,7 @@ async function loadEvents() {
   }
 
   const candidates = [
-    path.resolve(import.meta.dirname, '../../data/telemetry/events.ndjson'),
+    path.resolve(__dirname, '../../data/telemetry/events.ndjson'),
     path.resolve(process.cwd(), '../data/telemetry/events.ndjson'),
     path.resolve(process.cwd(), 'data/telemetry/events.ndjson')
   ];
@@ -72,12 +76,13 @@ async function loadEvents() {
 
 export default async function handler(req, res) {
   if (req.method === 'OPTIONS') {
-    res.writeHead(204, { 'Cache-Control': 'no-store' });
+    res.writeHead(204, { Allow: 'GET, HEAD, OPTIONS', 'Cache-Control': 'no-store' });
     res.end();
     return;
   }
   if (req.method && req.method !== 'GET' && req.method !== 'HEAD') {
     res.writeHead(405, {
+      Allow: 'GET, HEAD, OPTIONS',
       'Content-Type': 'application/json; charset=utf-8',
       'Cache-Control': 'no-store'
     });

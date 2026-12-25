@@ -11,6 +11,7 @@ import {
   isTermsRoute,
   revokeConsent
 } from '../src/utils/consent';
+import { saveNationalCountry, NATIONAL_SCOPE_SESSION_KEY } from '../src/utils/localScope';
 
 function installMockBrowser(referrer = '') {
   const lsMap = new Map<string, string>();
@@ -121,6 +122,16 @@ describe('LGPD consent manager', () => {
     expect(isTermsRoute('/fr/terms')).toBe(true);
     expect(isTermsRoute('/de/terms.html')).toBe(true);
     expect(isTermsRoute('/it/terms/')).toBe(true);
+  });
+
+  it('ignores malformed consent cookies without throwing URIError and blocks pre-consent national-scope writes', () => {
+    const env = installMockBrowser();
+    document.cookie = `${CONSENT_COOKIE}=%E0%A4%A`;
+    expect(() => hasConsent()).not.toThrow();
+    expect(hasConsent()).toBe(false);
+
+    saveNationalCountry('brasil');
+    expect(env.ssMap.get(NATIONAL_SCOPE_SESSION_KEY)).toBeUndefined();
   });
 });
 
@@ -239,11 +250,13 @@ describe('public/site-guard.js legal route unblocking & host fallback', () => {
     vi.unstubAllGlobals();
   });
 
-  it('includes polus.webglossdev.tech in FALLBACK_HOSTS and allows it without HTTP 403 block', async () => {
-    const res = await runSiteGuard('/dados', 'polus.webglossdev.tech');
-    expect(res.scriptSource).toContain("'polus.webglossdev.tech'");
-    expect(res.elementsById.has('lgpd-consent-gate')).toBe(true);
-    expect(res.appended.some((el) => String(el.innerHTML).includes('HTTP 403'))).toBe(false);
+  it('includes polus.webglossdev.tech and www.polus.webglossdev.tech in FALLBACK_HOSTS without HTTP 403 block', async () => {
+    for (const host of ['polus.webglossdev.tech', 'www.polus.webglossdev.tech']) {
+      const res = await runSiteGuard('/dados', host);
+      expect(res.scriptSource).toContain(`'${host}'`);
+      expect(res.elementsById.has('lgpd-consent-gate')).toBe(true);
+      expect(res.appended.some((el) => String(el.innerHTML).includes('HTTP 403'))).toBe(false);
+    }
   });
 
   it('exempts privacy and terms routes across languages from #lgpd-consent-gate while keeping inline revoke controls', async () => {

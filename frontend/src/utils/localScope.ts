@@ -6,6 +6,7 @@
 import countriesPt from '../../../data/countries.json';
 import personalitiesPt from '../../../data/personalities.json';
 import personalitiesEvidenceRaw from '../../../data/personalities-evidence.json';
+import { hasConsent } from './consent';
 
 export type ResultScope = 'global' | 'national';
 
@@ -333,7 +334,7 @@ export function loadSavedNationalCountry(): NationalCountryId | null {
 }
 
 export function saveNationalCountry(countryId: NationalCountryId): void {
-  if (typeof window === 'undefined') return;
+  if (typeof window === 'undefined' || !hasConsent()) return;
   try {
     window.sessionStorage?.setItem(NATIONAL_SCOPE_SESSION_KEY, countryId);
   } catch {

@@ -93,6 +93,10 @@
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
     },
     {
+      "source": "/ne_50m_land.json",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }]
+    },
+    {
       "source": "/(ideologies|personalities|countries|parties|profile|books|policy).css",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600, must-revalidate" }]
     },

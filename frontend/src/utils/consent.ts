@@ -20,8 +20,13 @@ const NON_ESSENTIAL_LOCAL_KEYS = [
   '12axes-last-result',
   '12axes-answer-history-v1',
   '12axes:self-prediction',
-  '12axes:paywall'
+  '12axes:paywall',
+  '12axes-government-swaps',
+  '12axes-government-picks',
+  '12axes:buyer-email'
 ];
+
+const NON_ESSENTIAL_LOCAL_PREFIXES = ['12axes:entitlement:'];
 
 const NON_ESSENTIAL_SESSION_KEYS = [
   '12axes:telemetry-session',
@@ -38,7 +43,11 @@ function readCookie(name: string): string | null {
   for (const part of document.cookie.split(';')) {
     const trimmed = part.trim();
     if (trimmed.startsWith(prefix)) {
-      return decodeURIComponent(trimmed.slice(prefix.length));
+      try {
+        return decodeURIComponent(trimmed.slice(prefix.length));
+      } catch {
+        return null;
+      }
     }
   }
   return null;
@@ -119,6 +128,21 @@ export function clearNonEssentialStorage(): void {
       } catch {
         // ignora erro de acesso ao storage
       }
+    }
+    try {
+      const storage = window.localStorage;
+      if (storage && typeof storage.length === 'number' && typeof storage.key === 'function') {
+        const toRemove: string[] = [];
+        for (let i = 0; i < storage.length; i++) {
+          const k = storage.key(i);
+          if (k && NON_ESSENTIAL_LOCAL_PREFIXES.some((prefix) => k.startsWith(prefix))) {
+            toRemove.push(k);
+          }
+        }
+        for (const k of toRemove) storage.removeItem(k);
+      }
+    } catch {
+      // ignora erro de acesso ao storage
     }
     for (const key of NON_ESSENTIAL_SESSION_KEYS) {
       try {

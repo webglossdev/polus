@@ -18,7 +18,7 @@ import { useScrollReveal } from './hooks/useScrollReveal';
 import { useQuizTheme } from './hooks/useQuizTheme';
 import { loadLastResult, saveLastResult, type LastResult } from './utils/lastResult';
 import { loadAnswersForVector, saveAnswersForVector } from './utils/answerHistory';
-import { parseShortResult, SHORT_RESULT_PATH } from './utils/shortLinks';
+import { parseReligionCode, parseShortResult, SHORT_RESULT_PATH } from './utils/shortLinks';
 import { track } from './utils/analytics';
 import { isPrivacyRoute, isTermsRoute } from './utils/consent';
 import {
@@ -165,7 +165,7 @@ const SHARED_RESULT_VALUES = parseSharedResultUrl();
 // Link sem religion (ou com valor desconhecido) = ranking geral, sem filtro.
 const SHARED_RELIGION: Religion | null =
   SHARED_RESULT_VALUES && typeof window !== 'undefined'
-    ? parseReligion(new URLSearchParams(window.location.search).get('religion') ?? new URLSearchParams(window.location.search).get('r'))
+    ? parseReligionCode(new URLSearchParams(window.location.search).get('religion') ?? new URLSearchParams(window.location.search).get('r'))
     : null;
 
 function sharedResultUrl(result: QuizResult, religion: Religion | null = null): string {

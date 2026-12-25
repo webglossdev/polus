@@ -136,12 +136,12 @@ function createPolusApiMiddleware(rootDir: string): Connect.NextHandleFunction {
 
     if (reqPath === '/api/geo') {
       if (req.method === 'OPTIONS') {
-        res.writeHead(204, { 'Cache-Control': 'no-store' });
+        res.writeHead(204, { Allow: 'GET, HEAD, OPTIONS', 'Cache-Control': 'no-store' });
         res.end();
         return;
       }
       if (req.method !== 'GET' && req.method !== 'HEAD') {
-        res.writeHead(405, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+        res.writeHead(405, { Allow: 'GET, HEAD, OPTIONS', 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
         res.end(JSON.stringify({ error: 'Method not allowed' }));
         return;
       }
@@ -151,12 +151,12 @@ function createPolusApiMiddleware(rootDir: string): Connect.NextHandleFunction {
 
     if (reqPath === '/api/telemetry') {
       if (req.method === 'OPTIONS') {
-        res.writeHead(204, { 'Cache-Control': 'no-store' });
+        res.writeHead(204, { Allow: 'POST, OPTIONS', 'Cache-Control': 'no-store' });
         res.end();
         return;
       }
       if (req.method !== 'POST') {
-        res.writeHead(405, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+        res.writeHead(405, { Allow: 'POST, OPTIONS', 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
         res.end(JSON.stringify({ error: 'Method not allowed' }));
         return;
       }
@@ -166,12 +166,12 @@ function createPolusApiMiddleware(rootDir: string): Connect.NextHandleFunction {
 
     if (reqPath === '/api/telemetry-stats') {
       if (req.method === 'OPTIONS') {
-        res.writeHead(204, { 'Cache-Control': 'no-store' });
+        res.writeHead(204, { Allow: 'GET, HEAD, OPTIONS', 'Cache-Control': 'no-store' });
         res.end();
         return;
       }
       if (req.method !== 'GET' && req.method !== 'HEAD') {
-        res.writeHead(405, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+        res.writeHead(405, { Allow: 'GET, HEAD, OPTIONS', 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
         res.end(JSON.stringify({ error: 'Method not allowed' }));
         return;
       }
@@ -201,8 +201,10 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, cwd, '');
   const siteUrl = (env.SITE_URL || env.VITE_SITE_URL || 'https://polus.webglossdev.tech').trim().replace(/\/+$/, '');
   const proxyTarget = env.VITE_API_PROXY_TARGET || 'http://localhost:8080';
-  // Commit em build: VERCEL_GIT_COMMIT_SHA na Vercel, CF_PAGES_COMMIT_SHA no Cloudflare Pages.
-  const commitSha = (env.VERCEL_GIT_COMMIT_SHA || env.CF_PAGES_COMMIT_SHA || '').slice(0, 10);
+  const assetsCdn = (env.VITE_ASSETS_CDN || '').trim().replace(/\/+$/, '');
+  // Commit em build: só fixa SHA nos nomes quando VITE_ASSETS_CDN espelha Vercel + Cloudflare Pages;
+  // em build single-origin na Vercel o hash de conteúdo do Vite evita colisão de chunks e cache vencido.
+  const commitSha = assetsCdn ? (env.VERCEL_GIT_COMMIT_SHA || env.CF_PAGES_COMMIT_SHA || '').slice(0, 10) : '';
   const allowedHosts = resolveViteAllowedHosts(cwd);
 
   return {

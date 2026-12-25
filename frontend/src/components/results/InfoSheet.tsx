@@ -16,22 +16,31 @@ interface InfoSheetProps {
 // Renderiza no <body> para escapar de transforms das seções com data-reveal.
 export function InfoSheet({ titleId, style, className, onClose, children }: InfoSheetProps) {
   const closeRef = useRef<HTMLButtonElement>(null);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
 
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null;
     closeRef.current?.focus();
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
+      if (event.key === 'Escape') onCloseRef.current();
     };
     document.addEventListener('keydown', onKey);
     return () => {
       document.removeEventListener('keydown', onKey);
       previous?.focus();
     };
-  }, [onClose]);
+  }, []);
 
   return createPortal(
-    <div className="e-axis-sheet-backdrop" onClick={onClose}>
+    <div
+      className="e-axis-sheet-backdrop"
+      onClick={(event) => {
+        event.stopPropagation();
+        onClose();
+      }}
+      onKeyDown={(event) => event.stopPropagation()}
+    >
       <div
         className={className ? `e-axis-sheet ${className}` : 'e-axis-sheet'}
         role="dialog"

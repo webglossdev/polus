@@ -4,7 +4,7 @@ import '../../styles/observatory-results.css';
 import { ideologyColorByKey, resolveIdeologyColor, type IdeologyColorKey } from '../../utils/ideologyColors';
 import type { Axis } from '../../types/quiz';
 import { centerSide, compassNoteHint, compassRegion, socialLevel, type CompassPosition } from '../../utils/politicalCompass';
-import { clickableProps, InfoSheet } from './InfoSheet';
+import { InfoSheet } from './InfoSheet';
 
 // Tom de cada categoria na grade: o matiz vem da cor base da identidade; saturação e luminosidade
 // (0-100) ficam por conta de cada uma, para o resultado ser claro e saturado como a bússola clássica.
@@ -271,74 +271,73 @@ export function PoliticalCompassSection({ position, category, moralAxis, footer 
   );
 
   return (
-    <section
-      {...{ ...clickableProps(t.compassInfo.aria, () => setIsInfoOpen(true)), className: 'e-panel e-compass e-clickable' }}
-      id="bussola"
-      data-reveal
-    >
-      <p className="e-eyebrow">{isEn ? 'OBSIDIAN COORDINATE PLANE · 2D + MORAL AXIS' : 'PLANO DE COORDENADAS · 2D + EIXO MORAL'}</p>
-      <h2>{t.compassTitle}</h2>
-
-      <div className="e-compass-body">
-        <CompassChart
-          ariaLabel={t.compassAria(Math.round(right), Math.round(authoritarian), Math.round(traditional))}
-          markers={[{ key: 'you', left: right, top: 100 - authoritarian, color: markerColor }]}
-        />
-
-        <div className="e-compass-read">
-          <p className="e-compass-sentence">
-            {centerSideKey ? (
-              <>
-                <span className="e-compass-spectrum" style={{ color: ideologyColorByKey(centerSideKey).base }}>
-                  {centerLabel}
-                </span>{' '}
-                <span className="e-compass-conn">{t.compassWith}</span>{' '}
-              </>
-            ) : (
-              <>
-                <span className="e-compass-spectrum" style={{ color: spectrum.base }}>
-                  {t.compassSpectrumLabels[spectrum.key]}
-                </span>{' '}
-                <span className="e-compass-conn">{t.compassWith}</span>{' '}
-              </>
-            )}
-            <mark className="e-compass-mark" style={{ '--social-c': socialColor } as CSSProperties}>
-              {t.compassSocialLabels[social]}
-            </mark>
-            {t.compassSocialValues && (
-              <>
-                {' '}
-                <span className="e-compass-conn">{t.compassSocialValues}</span>
-              </>
-            )}
-          </p>
-
-          <SocialStrip cells={stripCells} markers={[{ key: 'you', left: traditional, color: socialColor }]} />
-        </div>
-      </div>
-
-      {noteHint && (
-        <aside
-          className="e-compass-note"
-          role="note"
-          style={{ '--note-bg': spectrum.bg, '--note-ink': spectrum.base, '--dot': region.base } as CSSProperties}
+    <>
+      <section className="e-panel e-compass" id="bussola" data-reveal>
+        <button
+          type="button"
+          className="e-compass-trigger e-clickable"
+          aria-haspopup="dialog"
+          aria-label={t.compassInfo.aria}
+          onClick={() => setIsInfoOpen(true)}
         >
-          <strong>
-            <i aria-hidden="true" />
-            {t.compassNote.label} {t.compassSpectrumLabels[region.key]}
-          </strong>
-          <span>{t.compassNote.hints[noteHint]}</span>
-        </aside>
-      )}
+          <p className="e-eyebrow">{isEn ? 'OBSIDIAN COORDINATE PLANE · 2D + MORAL AXIS' : 'PLANO DE COORDENADAS · 2D + EIXO MORAL'}</p>
+          <h2>{t.compassTitle}</h2>
 
-      {footer && (
-        <div
-          onClick={(event) => event.stopPropagation()}
-          onKeyDown={(event) => event.stopPropagation()}
-        >
-          {footer}
-        </div>
-      )}
+          <div className="e-compass-body">
+            <CompassChart
+              ariaLabel={t.compassAria(Math.round(right), Math.round(authoritarian), Math.round(traditional))}
+              markers={[{ key: 'you', left: right, top: 100 - authoritarian, color: markerColor }]}
+            />
+
+            <div className="e-compass-read">
+              <p className="e-compass-sentence">
+                {centerSideKey ? (
+                  <>
+                    <span className="e-compass-spectrum" style={{ color: ideologyColorByKey(centerSideKey).base }}>
+                      {centerLabel}
+                    </span>{' '}
+                    <span className="e-compass-conn">{t.compassWith}</span>{' '}
+                  </>
+                ) : (
+                  <>
+                    <span className="e-compass-spectrum" style={{ color: spectrum.base }}>
+                      {t.compassSpectrumLabels[spectrum.key]}
+                    </span>{' '}
+                    <span className="e-compass-conn">{t.compassWith}</span>{' '}
+                  </>
+                )}
+                <mark className="e-compass-mark" style={{ '--social-c': socialColor } as CSSProperties}>
+                  {t.compassSocialLabels[social]}
+                </mark>
+                {t.compassSocialValues && (
+                  <>
+                    {' '}
+                    <span className="e-compass-conn">{t.compassSocialValues}</span>
+                  </>
+                )}
+              </p>
+
+              <SocialStrip cells={stripCells} markers={[{ key: 'you', left: traditional, color: socialColor }]} />
+            </div>
+          </div>
+
+          {noteHint && (
+            <aside
+              className="e-compass-note"
+              role="note"
+              style={{ '--note-bg': spectrum.bg, '--note-ink': spectrum.base, '--dot': region.base } as CSSProperties}
+            >
+              <strong>
+                <i aria-hidden="true" />
+                {t.compassNote.label} {t.compassSpectrumLabels[region.key]}
+              </strong>
+              <span>{t.compassNote.hints[noteHint]}</span>
+            </aside>
+          )}
+        </button>
+
+        {footer && <div>{footer}</div>}
+      </section>
 
       {isInfoOpen && (
         <InfoSheet titleId="compass-info-title" className="e-compass-sheet" onClose={() => setIsInfoOpen(false)}>
@@ -357,6 +356,6 @@ export function PoliticalCompassSection({ position, category, moralAxis, footer 
           </ul>
         </InfoSheet>
       )}
-    </section>
+    </>
   );
 }

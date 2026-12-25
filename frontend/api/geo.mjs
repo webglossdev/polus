@@ -7,12 +7,13 @@ import { extractEdgeGeo } from './_lib/telemetryCore.mjs';
 
 export default async function handler(req, res) {
   if (req.method === 'OPTIONS') {
-    res.writeHead(204, { 'Cache-Control': 'no-store' });
+    res.writeHead(204, { Allow: 'GET, HEAD, OPTIONS', 'Cache-Control': 'no-store' });
     res.end();
     return;
   }
   if (req.method && req.method !== 'GET' && req.method !== 'HEAD') {
     res.writeHead(405, {
+      Allow: 'GET, HEAD, OPTIONS',
       'Content-Type': 'application/json; charset=utf-8',
       'Cache-Control': 'no-store'
     });

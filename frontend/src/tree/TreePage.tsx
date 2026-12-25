@@ -16,11 +16,15 @@ const STRINGS = {
     zoomIn: 'Ampliar mapa',
     zoomOut: 'Reduzir mapa',
     zoomReset: 'Ajustar à tela',
-    projNote: 'Projeção 2D de 12 eixos · arraste e dê zoom',
+    projNote: 'Projeção 2D de 13 eixos · arraste e dê zoom',
     start: 'Começar',
     closest: 'Mais próximas',
     viewProfile: 'Ver perfil completo',
     listView: 'Ver em lista',
+    viewModeAria: 'Modo de visualização',
+    listShort: 'Lista',
+    loadError: 'Não foi possível carregar a teia. Recarregue a página.',
+    menuLabel: 'Navegação',
     close: 'Fechar',
     loading: 'Montando a teia…',
     top: 'Autoritarismo',
@@ -48,11 +52,15 @@ const STRINGS = {
     zoomIn: 'Zoom in',
     zoomOut: 'Zoom out',
     zoomReset: 'Fit view',
-    projNote: '2D projection of 12 axes · drag & zoom',
+    projNote: '2D projection of 13 axes · drag & zoom',
     start: 'Start',
     closest: 'Closest',
     viewProfile: 'View full profile',
     listView: 'List view',
+    viewModeAria: 'View mode',
+    listShort: 'List',
+    loadError: 'Could not load the web. Reload the page.',
+    menuLabel: 'Navigation',
     close: 'Close',
     loading: 'Building the web…',
     top: 'Authoritarianism',
@@ -80,11 +88,15 @@ const STRINGS = {
     zoomIn: 'Acercar',
     zoomOut: 'Alejar',
     zoomReset: 'Ajustar',
-    projNote: 'Proyección 2D de 12 ejes · arrastra y haz zoom',
+    projNote: 'Proyección 2D de 13 ejes · arrastra y haz zoom',
     start: 'Empezar',
     closest: 'Más cercanos',
     viewProfile: 'Ver perfil completo',
     listView: 'Vista de lista',
+    viewModeAria: 'Modo de vista',
+    listShort: 'Lista',
+    loadError: 'No se pudo cargar la red. Recarga la página.',
+    menuLabel: 'Navegación',
     close: 'Cerrar',
     loading: 'Construyendo la red…',
     top: 'Autoritarismo',
@@ -112,11 +124,15 @@ const STRINGS = {
     zoomIn: 'Vergrößern',
     zoomOut: 'Verkleinern',
     zoomReset: 'Einpassen',
-    projNote: '2D-Projektion über 12 Achsen · ziehen & zoomen',
+    projNote: '2D-Projektion über 13 Achsen · ziehen & zoomen',
     start: 'Starten',
     closest: 'Am nächsten',
     viewProfile: 'Ganzes Profil ansehen',
     listView: 'Listenansicht',
+    viewModeAria: 'Ansichtsmodus',
+    listShort: 'Liste',
+    loadError: 'Netz konnte nicht geladen werden. Seite neu laden.',
+    menuLabel: 'Navigation',
     close: 'Schließen',
     loading: 'Netz wird aufgebaut…',
     top: 'Autoritarismus',
@@ -144,11 +160,15 @@ const STRINGS = {
     zoomIn: 'Ingrandisci',
     zoomOut: 'Riduci',
     zoomReset: 'Adatta',
-    projNote: 'Proiezione 2D a 12 assi · trascina e zooma',
+    projNote: 'Proiezione 2D a 13 assi · trascina e zooma',
     start: 'Inizia',
     closest: 'Più vicini',
     viewProfile: 'Vedi il profilo completo',
     listView: 'Vista a elenco',
+    viewModeAria: 'Modalità di visualizzazione',
+    listShort: 'Elenco',
+    loadError: 'Impossibile caricare la rete. Ricarica la pagina.',
+    menuLabel: 'Navigazione',
     close: 'Chiudi',
     loading: 'Costruzione della rete…',
     top: 'Autoritarismo',
@@ -176,11 +196,15 @@ const STRINGS = {
     zoomIn: 'Приблизить',
     zoomOut: 'Отдалить',
     zoomReset: 'По экрану',
-    projNote: '2D-проекция 12 осей · перетаскивание и зум',
+    projNote: '2D-проекция 13 осей · перетаскивание и зум',
     start: 'Начать',
     closest: 'Ближайшие',
     viewProfile: 'Открыть полный профиль',
     listView: 'Список',
+    viewModeAria: 'Режим просмотра',
+    listShort: 'Список',
+    loadError: 'Не удалось загрузить сеть. Перезагрузите страницу.',
+    menuLabel: 'Навигация',
     close: 'Закрыть',
     loading: 'Строим сеть…',
     top: 'Авторитаризм',
@@ -208,11 +232,15 @@ const STRINGS = {
     zoomIn: 'Zoomer',
     zoomOut: 'Dézoomer',
     zoomReset: 'Ajuster',
-    projNote: 'Projection 2D de 12 axes · glisser et zoomer',
+    projNote: 'Projection 2D de 13 axes · glisser et zoomer',
     start: 'Commencer',
     closest: 'Les plus proches',
     viewProfile: 'Voir le profil complet',
     listView: 'Vue en liste',
+    viewModeAria: 'Mode d’affichage',
+    listShort: 'Liste',
+    loadError: 'Impossible de charger le réseau. Rechargez la page.',
+    menuLabel: 'Navigation',
     close: 'Fermer',
     loading: 'Construction du réseau…',
     top: 'Autoritarisme',
@@ -346,7 +374,7 @@ export default function TreePage({ kind: initialKind, locale }: { kind: TreeKind
   useEffect(() => {
     const previousTitle = document.title;
     const previousLang = document.documentElement.lang;
-    document.title = `${s.title} · ${s.kinds[kind]} — 12 Axes`;
+    document.title = `${s.title} · ${s.kinds[kind]} — Polus · 13 Axes`;
     document.documentElement.lang = locale === 'pt' ? 'pt-BR' : locale;
     let meta = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
     const previousRobots = meta?.content ?? null;
@@ -373,7 +401,7 @@ export default function TreePage({ kind: initialKind, locale }: { kind: TreeKind
       ) : (
         <>
           <TreeHeader kind={kind} locale={locale} onNavigate={navigate} />
-          <p className="tree-loading">{failed ? 'Não foi possível carregar a teia. Recarregue a página.' : s.loading}</p>
+          <p className="tree-loading">{failed ? s.loadError : s.loading}</p>
         </>
       )}
     </div>
@@ -389,10 +417,38 @@ interface HeaderProps {
 function TreeHeader({ kind, locale, onNavigate }: HeaderProps) {
   const s = STRINGS[locale];
   const prefix = locale === 'pt' ? '' : `/${locale}`;
+  const langDetailsRef = useRef<HTMLDetailsElement>(null);
+  const mobileDetailsRef = useRef<HTMLDetailsElement>(null);
+
+  useEffect(() => {
+    const closeMenus = () => {
+      if (langDetailsRef.current) langDetailsRef.current.open = false;
+      if (mobileDetailsRef.current) mobileDetailsRef.current.open = false;
+    };
+    const onPointerDown = (event: MouseEvent) => {
+      const target = event.target as Node | null;
+      if (langDetailsRef.current && target && !langDetailsRef.current.contains(target)) {
+        langDetailsRef.current.open = false;
+      }
+      if (mobileDetailsRef.current && target && !mobileDetailsRef.current.contains(target)) {
+        mobileDetailsRef.current.open = false;
+      }
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') closeMenus();
+    };
+    document.addEventListener('mousedown', onPointerDown);
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', onPointerDown);
+      document.removeEventListener('keydown', onKeyDown);
+    };
+  }, [kind, locale]);
+
   return (
     <header className="sh tree-sh">
       <div className="sh-wrap">
-        <a className="sh-logo" href={prefix || '/'} aria-label="12 axes">
+        <a className="sh-logo" href={prefix || '/'} aria-label="Polus">
           <svg className="sh-logo-mark" viewBox="0 0 24 24" aria-hidden="true">
             <polygon points="12,2.2 18.9,5.1 21.8,12 18.9,18.9 12,21.8 5.1,18.9 2.2,12 5.1,5.1" opacity=".48" />
             <line x1="12" y1="3" x2="12" y2="21" />
@@ -401,8 +457,8 @@ function TreeHeader({ kind, locale, onNavigate }: HeaderProps) {
             <line x1="18.4" y1="5.6" x2="5.6" y2="18.4" opacity=".52" />
             <circle cx="12" cy="12" r="2.2" className="sh-logo-core" />
           </svg>
-          <b>12</b>
-          <span>axes</span>
+          <b>Polus</b>
+          <span>{locale === 'pt' ? '13 eixos' : '13 axes'}</span>
         </a>
         <nav className="sh-links" aria-label={s.title}>
           <a href={`${prefix}/books`}>{s.books}</a>
@@ -435,7 +491,7 @@ function TreeHeader({ kind, locale, onNavigate }: HeaderProps) {
             ];
             const current = options.find((option) => option.code === locale) ?? options[0];
             return (
-              <details className="sh-lang">
+              <details className="sh-lang" ref={langDetailsRef}>
                 <summary aria-label={current.label} title={current.label}>
                   <svg className="sh-lang-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <circle cx="12" cy="12" r="9" />
@@ -467,6 +523,42 @@ function TreeHeader({ kind, locale, onNavigate }: HeaderProps) {
               <path d="m13 6 6 6-6 6" />
             </svg>
           </a>
+          <details className="sh-mobile" ref={mobileDetailsRef}>
+            <summary aria-label={s.menuLabel}>
+              <svg className="sh-burger" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            </summary>
+            <div className="sh-mobile-menu" role="menu">
+              <a href={`${prefix}/compare`}>{s.compare}</a>
+              <div className="sh-mobile-group">
+                <span>{s.title}</span>
+                <a href={`${prefix}/books`}>{s.books}</a>
+                {TREE_KINDS.map((k) => (
+                  <a
+                    key={k}
+                    href={`${prefix}/tree/${k}`}
+                    aria-current={k === kind ? 'page' : undefined}
+                    onClick={(e) => {
+                      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                      e.preventDefault();
+                      if (mobileDetailsRef.current) mobileDetailsRef.current.open = false;
+                      onNavigate(k);
+                    }}
+                  >
+                    {s.kinds[k]}
+                  </a>
+                ))}
+              </div>
+              <a className="sh-mobile-cta" href={prefix || '/'}>
+                {s.start}{' '}
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m13 6 6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </details>
         </div>
       </div>
     </header>
@@ -1152,9 +1244,9 @@ function TreeView({
           </div>
         </div>
 
-        <nav className="tree-view-toggle" aria-label={locale === 'pt' ? 'Modo de visualização' : 'View mode'}>
+        <nav className="tree-view-toggle" aria-label={s.viewModeAria}>
           <a className="tvt-btn" href={`${prefix}/${kind}`}>
-            {locale === 'pt' ? 'Lista' : 'List'}
+            {s.listShort}
           </a>
           <span className="tvt-btn is-active">{s.title}</span>
         </nav>

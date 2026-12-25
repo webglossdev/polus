@@ -4,9 +4,6 @@ import { readFile } from 'node:fs/promises';
 import { join, resolve, sep } from 'node:path';
 import { promisify } from 'node:util';
 import type { Plugin } from 'vite';
-import { buildForbiddenHostHtml, isHostAllowed, loadAllowedHosts } from '../../scripts/hosts.mjs';
-import { handleGeoRequest } from '../../scripts/geo.mjs';
-import { handleTelemetryRequest } from '../../scripts/telemetry-store.mjs';
 
 const run = promisify(execFile);
 
@@ -53,42 +50,6 @@ export function catalogueDevPlugin(): Plugin {
 
       server.middlewares.use(async (req, res, next) => {
         const reqPath = (req.url ?? '/').split('?')[0].replace(/\/+$/, '') || '/';
-
-        if (existsSync(hostsFile)) {
-          const rules = loadAllowedHosts(hostsFile);
-          if (!isHostAllowed(req.headers.host, rules)) {
-            res.statusCode = 403;
-            if (reqPath.startsWith('/api/')) {
-              res.setHeader('Content-Type', 'application/json; charset=utf-8');
-              res.end(JSON.stringify({ error: 'Host not allowed' }));
-            } else {
-              res.setHeader('Content-Type', 'text/html; charset=utf-8');
-              res.end(buildForbiddenHostHtml(req.headers.host));
-            }
-            return;
-          }
-        }
-
-        if (reqPath === '/api/geo' && (req.method === 'GET' || req.method === 'HEAD')) {
-          handleGeoRequest(req, res);
-          return;
-        }
-
-        if (reqPath === '/api/telemetry') {
-          if (req.method === 'OPTIONS') {
-            res.statusCode = 204;
-            res.end();
-            return;
-          }
-          if (req.method !== 'POST') {
-            res.statusCode = 405;
-            res.setHeader('Content-Type', 'application/json; charset=utf-8');
-            res.end(JSON.stringify({ error: 'Method not allowed' }));
-            return;
-          }
-          await handleTelemetryRequest(req, res, telemetryFile);
-          return;
-        }
 
         if (reqPath === '/hosts.txt' && (req.method === 'GET' || req.method === 'HEAD')) {
           if (existsSync(hostsFile)) {

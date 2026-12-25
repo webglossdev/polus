@@ -30,7 +30,7 @@ const RELIGION_CODES: Record<Religion, string> = {
 };
 
 /** Aceita o código de uma letra ("c") e o nome inteiro ("catholic"), dos links já espalhados. */
-function parseReligionCode(raw: string | null): Religion | null {
+export function parseReligionCode(raw: string | null): Religion | null {
   const value = (raw ?? '').trim().toLowerCase();
   const byCode = (Object.keys(RELIGION_CODES) as Religion[]).find((religion) => RELIGION_CODES[religion] === value);
   return byCode ?? parseReligion(value);

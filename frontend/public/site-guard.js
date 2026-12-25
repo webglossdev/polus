@@ -10,20 +10,27 @@
     CONSENT_KEY,
     '12axes-progress',
     '12axes-last-result',
+    '12axes-answer-history-v1',
     '12axes:self-prediction',
     '12axes:paywall',
-    '12axes:telemetry-session'
+    '12axes:telemetry-session',
+    '12axes:national-country',
+    '12axes:user-country',
+    '12axes-government-swaps',
+    '12axes-government-picks',
+    '12axes:buyer-email'
   ];
   var FALLBACK_HOSTS = [
     'localhost',
     '127.0.0.1',
     '[::1]',
+    'polus.webglossdev.tech',
+    'www.polus.webglossdev.tech',
     'open-12axes.org',
     'www.open-12axes.org',
     '*.open-12axes.org',
     'webglossdev.github.io',
-    '12axes.webglossdev.tech',
-    'polus.webglossdev.tech'
+    '12axes.webglossdev.tech'
   ];
 
   function parseHosts(text) {
@@ -87,7 +94,12 @@
 
   function getCookie(name) {
     var m = document.cookie.match(new RegExp('(?:^|;\\s*)' + name + '=([^;]*)'));
-    return m ? decodeURIComponent(m[1]) : null;
+    if (!m) return null;
+    try {
+      return decodeURIComponent(m[1]);
+    } catch (e) {
+      return null;
+    }
   }
 
   function hasConsent() {
@@ -101,13 +113,33 @@
     return getCookie(CONSENT_COOKIE) === CONSENT_VERSION;
   }
 
+  function emitConsentChange() {
+    try {
+      if (typeof window.dispatchEvent === 'function' && typeof CustomEvent === 'function') {
+        window.dispatchEvent(new CustomEvent('12axes:consent-changed'));
+      }
+    } catch (e) {}
+  }
+
   function clearData() {
     NON_ESSENTIAL_KEYS.forEach(function (k) {
       try { window.localStorage.removeItem(k); } catch (e) {}
       try { window.sessionStorage.removeItem(k); } catch (e) {}
     });
+    try {
+      var ls = window.localStorage;
+      if (ls && typeof ls.length === 'number' && typeof ls.key === 'function') {
+        var extraKeys = [];
+        for (var i = 0; i < ls.length; i++) {
+          var key = ls.key(i);
+          if (key && key.indexOf('12axes:entitlement:') === 0) extraKeys.push(key);
+        }
+        extraKeys.forEach(function (k) { ls.removeItem(k); });
+      }
+    } catch (e) {}
     var sec = window.location.protocol === 'https:' ? '; Secure' : '';
     document.cookie = CONSENT_COOKIE + '=; Path=/; SameSite=Lax; Max-Age=0' + sec;
+    emitConsentChange();
   }
 
   function acceptConsent() {
@@ -115,6 +147,7 @@
     try { window.localStorage.setItem(CONSENT_KEY, JSON.stringify(rec)); } catch (e) {}
     var sec = window.location.protocol === 'https:' ? '; Secure' : '';
     document.cookie = CONSENT_COOKIE + '=' + encodeURIComponent(CONSENT_VERSION) + '; Path=/; SameSite=Lax; Max-Age=15552000' + sec;
+    emitConsentChange();
   }
 
   function declineAndExit() {

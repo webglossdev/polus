@@ -9,6 +9,7 @@ import {
   parseNdjson,
   sanitizeTelemetryPayload
 } from '../../scripts/telemetry-store.mjs';
+import telemetryHandler from '../api/telemetry.mjs';
 
 const CANONICAL_AXES = [
   'estrutura',
@@ -257,6 +258,48 @@ describe('Polus 13-Axis Telemetry Store, Aggregation, Export & Deploy Config', (
     expect(authorizeExportRequest({}, 'secret-123').status).toBe(401);
     expect(authorizeExportRequest({ authorization: 'Bearer wrong' }, 'secret-123').status).toBe(401);
     expect(authorizeExportRequest({ authorization: 'Bearer secret-123' }, 'secret-123').ok).toBe(true);
+
+    expect(
+      sanitizeTelemetryPayload({ event: 'session_start', consentAccepted: true, consentVersion: 'invalid-version' }, {}).status
+    ).toBe(403);
+  });
+
+  it('handles throwing req.body getters and drained streams in /api/telemetry without 500/504', async () => {
+    const runReq = async (req: Record<string, unknown>) => {
+      let status = 0;
+      let body = '';
+      const res = {
+        writableEnded: false,
+        writeHead(s: number) {
+          status = s;
+        },
+        end(chunk?: string) {
+          this.writableEnded = true;
+          if (chunk) body = chunk;
+        }
+      };
+      await telemetryHandler(req, res);
+      return { status, body };
+    };
+
+    const malformedReq = {
+      method: 'POST',
+      headers: { origin: 'https://polus.webglossdev.tech' },
+      get body() {
+        throw new SyntaxError('Unexpected token');
+      }
+    };
+    const r1 = await runReq(malformedReq);
+    expect(r1.status).toBe(400);
+
+    const drainedReq = {
+      method: 'POST',
+      headers: {},
+      readableEnded: true,
+      complete: true
+    };
+    const r2 = await runReq(drainedReq);
+    expect(r2.status).toBe(400);
   });
 
   it('configures vercel.json 301 redirect, /api/ rewrite exclusion, security headers, and hosts.txt allowlist', () => {

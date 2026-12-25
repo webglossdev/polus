@@ -1,7 +1,7 @@
 import jsQR from 'jsqr';
 import { describe, expect, it } from 'vitest';
 import { qrModules } from './qrMatrix';
-import { compactCompareUrl, parseShortResult, PUBLIC_ORIGIN, shortResultQuery, shortResultUrl } from './shortLinks';
+import { compactCompareUrl, parseReligionCode, parseShortResult, PUBLIC_ORIGIN, shortResultQuery, shortResultUrl } from './shortLinks';
 
 const VALUES = [88.8, 13.8, 50, 87.5, 68.8, 41.3, 20, 30.25, 40, 66, 27.6, 72.4, 88.9];
 
@@ -52,6 +52,9 @@ describe('link curto do resultado', () => {
     }
     expect(parseShortResult(`?v=${VALUES.join('-')}&r=protestant`)?.religion).toBe('protestant');
     expect(parseShortResult(`?v=${VALUES.join('-')}&r=z`)?.religion).toBeNull();
+    expect(parseReligionCode('c')).toBe('catholic');
+    expect(parseReligionCode('protestant')).toBe('protestant');
+    expect(parseReligionCode('z')).toBeNull();
   });
 
   it('recusa links incompletos ou com valores fora de 0 a 100', () => {

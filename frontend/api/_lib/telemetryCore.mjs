@@ -6,7 +6,10 @@
  * can bundle this module independently of files outside `frontend/`.
  */
 
+import crypto from 'node:crypto';
+
 export const MAX_BYTES = 16 * 1024;
+export const EXPECTED_CONSENT_VERSION = '2026-04-lgpd-v1';
 
 export const ALLOWED_EVENTS = new Set([
   'session_start',
@@ -187,7 +190,7 @@ export function sanitizeTelemetryPayload(raw, headers) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
     return { ok: false, status: 400, error: 'Invalid payload' };
   }
-  if (raw.consentAccepted !== true || typeof raw.consentVersion !== 'string' || !raw.consentVersion.trim()) {
+  if (raw.consentAccepted !== true || typeof raw.consentVersion !== 'string' || raw.consentVersion.trim() !== EXPECTED_CONSENT_VERSION) {
     return { ok: false, status: 403, error: 'Consent required before telemetry collection' };
   }
   const event = pickStr(raw.event, 48);
@@ -648,14 +651,12 @@ export function authorizeExportRequest(headers, adminToken) {
   }
   const match = auth.match(/^Bearer\s+(.+)$/i);
   const provided = match ? match[1].trim() : '';
-  if (!provided || provided.length !== expected.length) {
+  if (!provided) {
     return { ok: false, status: 401, error: 'Invalid admin token' };
   }
-  let diff = 0;
-  for (let i = 0; i < expected.length; i++) {
-    diff |= expected.charCodeAt(i) ^ provided.charCodeAt(i);
-  }
-  if (diff !== 0) {
+  const expectedDigest = crypto.createHash('sha256').update(expected, 'utf8').digest();
+  const providedDigest = crypto.createHash('sha256').update(provided, 'utf8').digest();
+  if (!crypto.timingSafeEqual(expectedDigest, providedDigest)) {
     return { ok: false, status: 401, error: 'Invalid admin token' };
   }
   return { ok: true };
