@@ -63,8 +63,8 @@ export const DE = {
     ogLocale: 'de_DE',
     ogDescription: 'Ein vollständiges, kostenloses politisches Quiz: Finde deine politische Ideologie, dein Land und deine politische Figur auf 13 Achsen heraus, mit politischem Kompass und vollem Spektrum.',
     twitterDescription: 'Ein kostenloser, schneller politischer Test: Finde deine passende Ideologie, dein passendes Land und deine passende politische Figur auf 13 Achsen heraus, mit politischem Kompass.',
-    ogImageAlt: '12-Axes-Logo — ein politischer Test mit 13 Achsen',
-    alternateName: ['12 Axes Politisches Quiz', '12 Axes Ideologie-Test', '12 Axes Politischer Test', '12 Axes Politischer Kompass', '12 Axes Test'],
+    ogImageAlt: 'Polus-Logo — ein politischer Test mit 13 Achsen',
+    alternateName: ['Polus Politisches Quiz', 'Polus 13 Axes', '13 Axes Politisches Quiz', '12 Axes Politisches Quiz', '12 Axes Test'],
     appDescription: 'Ein kostenloser, schneller und umfassender politischer Test und Ideologie-Test, der deine Position auf 13 Achsen verortet und deine passende Ideologie, dein passendes Land und deine passende politische Figur zeigt, mit politischem Kompass und Spektrum.',
     featureList: [
       'Kostenloser politischer Test mit 39, 52 oder 260 Fragen',
@@ -82,8 +82,8 @@ export const DE = {
       'Monarchie',
       'Bürgerliche Freiheiten',
       'Einwanderung',
-      'Diplomatie',
-      'Intervention',
+      'Geopolitik',
+      'Souveränität',
       'Wirtschaftspolitik',
       'Kapitalismus',
       'Sozialismus',
@@ -91,7 +91,8 @@ export const DE = {
       'Internationaler Handel',
       'Religion in der Politik',
       'Moral',
-      'Technologie',
+      'Ökologie',
+      'Technowissenschaft',
       'Liberalismus',
       'Konservatismus',
       'Progressivismus',
@@ -551,6 +552,7 @@ export const DE = {
     clearAll: 'Alle zurücksetzen',
     applyBtn: 'Ergebnisse ansehen',
     activeFiltersLabel: 'Aktive Filter:',
+    removeFilter: 'Filter entfernen',
     close: 'Panel schließen',
     foundCount: (n) => `${n} ${n === 1 ? 'Profil gefunden' : 'Profile gefunden'}`,
     allPoles: 'Beide Pole',
@@ -586,7 +588,7 @@ export const DE = {
   policyPages: {
     privacy: (c) => ({
       title: 'Datenschutz- und Cookie-Richtlinie',
-      lead: 'Volle Transparenz im Einklang mit dem brasilianischen Datenschutzgesetz (LGPD — Gesetz Nr. 13.709/2018) und dem Marco Civil da Internet.',
+      lead: 'Volle Transparenz im Einklang mit dem brasilianischen Datenschutzgesetz (LGPD — Gesetz Nr. 13.709/2018) und dem Marco Civil da Internet (Gesetz Nr. 12.965/2014).',
       sections: [
         ['1. Politische Meinung als sensible personenbezogene Daten (LGPD Art. 5 II & Art. 11 I)', [
           'Nach dem LGPD gelten politische Überzeugungen als <strong>sensible personenbezogene Daten</strong>. Daher werden vor deiner <strong>ausdrücklichen, spezifischen Einwilligung</strong> (Art. 11 I) keinerlei Telemetrie oder nicht essenzielle Speicherung aktiviert.',
@@ -597,9 +599,13 @@ export const DE = {
           '- <strong>Gewählte Quiz-Variante:</strong> ausgewähltes Format (39, 52 oder 260 Fragen).',
           '- <strong>Aktive Dauer:</strong> aktive Bearbeitungszeit in Sekunden (pausiert bei ausgeblendetem Tab).',
           '- <strong>Gerät, Betriebssystem, Browser & Bildschirm:</strong> Geräteklasse, Betriebssystemfamilie, Browserfamilie, Viewport-/Bildschirmauflösung, Touch-Unterstützung und Browsersprache.',
-          '- <strong>Ungefährer Standort:</strong> IANA-Zeitzone, Browsersprache und grobe Netzwerk-Regionsheader. <strong>Kein GPS</strong>, keine Speicherung vollständiger Roh-IP-Adressen und <strong>kein Name, keine E-Mail, keine Ausweisnummer</strong>.'
+          '- <strong>Ungefährer Standort:</strong> IANA-Zeitzone, Browsersprache und grobe Netzwerk-Regionsheader (Land/Region/ungefähre Stadt). <strong>Kein GPS</strong>, keine Speicherung vollständiger Roh-IP-Adressen und <strong>kein Name, keine E-Mail, keine Ausweisnummer</strong>.'
         ]],
-        ['3. Lokaler Speicher & Einwilligungs-Cookie (<code>open12axes_consent</code>)', [
+        ['3. Datenobservatorium, Anonymisierung (LGPD Art. 12) & kein Wahlbezug', [
+          'Öffentliche aggregierte Statistiken im <a href="/de/data">13D-Datenobservatorium</a> (<code>/de/data</code>) unterliegen statistischer Anonymisierung (LGPD Art. 12) ohne vollständige IP-Adresse, GPS oder Klarnamen.',
+          '<strong>Kein Wahlbarometer (Gesetz Nr. 9.504/1997, Art. 33 & 57-C):</strong> Polus ist ein unabhängiges wissenschaftliches Bildungsprojekt ohne Wahlerhebung, Parteizugehörigkeit oder Wahlwerbung.'
+        ]],
+        ['4. Lokaler Speicher & Einwilligungs-Cookie (<code>open12axes_consent</code>)', [
           '<div class="table-wrap"><table><thead><tr><th>Schlüssel / Cookie</th><th>Zweck</th><th>Speicherdauer</th></tr></thead><tbody>' +
           '<tr><td><code>open12axes_consent</code></td><td>Cookie und lokaler Nachweis der akzeptierten LGPD-Hinweisfassung (<code>2026-04-lgpd-v1</code>).</td><td>180 Tage oder bis Widerruf</td></tr>' +
           '<tr><td><code>12axes-progress</code></td><td>Speichert laufende Antworten beim Neuladen der Seite.</td><td>7 Tage (beim Abschluss gelöscht)</td></tr>' +
@@ -607,9 +613,9 @@ export const DE = {
           '<tr><td><code>12axes-lang</code> / <code>12axes:quiz-theme</code></td><td>Lokale Sprach- und Studio-Obsidian-Design-Einstellungen.</td><td>Lokal im Browser</td></tr>' +
           '</tbody></table></div>'
         ]],
-        ['4. Deine Rechte (LGPD Art. 18) & Kontakt', [
+        ['5. Deine Rechte (LGPD Art. 18), Datenschutzbeauftragter (Art. 41) & Kontakt', [
           'Es ist kein Konto erforderlich; wir erheben keine Namen oder E-Mails und verkaufen niemals Daten. Gemäß LGPD Art. 18 kannst du die Verarbeitung bestätigen, deine Einwilligung widerrufen und gespeicherte Browserdaten jederzeit über das Bedienfeld oben löschen.',
-          `Für Fragen oder Quellcode-Prüfungen erreiche den Betreiber über ${c} oder unter <a href="https://github.com/webglossdev/polus" target="_blank" rel="noopener noreferrer">github.com/webglossdev/polus</a>.`
+          `Öffentlicher DPO-/Kontaktkanal (Art. 41 LGPD) und Quellcode über ${c} oder <a href="https://github.com/webglossdev/polus" target="_blank" rel="noopener noreferrer">github.com/webglossdev/polus</a>.`
         ]]
       ]
     }),
@@ -618,18 +624,21 @@ export const DE = {
       lead: 'Unabhängiges, 100 % kostenloses Open-Source-Gemeinschaftsprojekt unter der GNU Affero General Public License v3.0 (GNU AGPLv3).',
       sections: [
         ['1. Kostenloser Zugang & gemeinnütziger Zweck', [
-          'Polus ist eine offene Bildungs- und Forschungsplattform für die politische Kartierung auf 13 Achsen. Alle Quizformate (39, 52 und 260 Fragen), vollständigen Analyseberichte, Exporte (PDF/XLSX/CSV) und Vergleichskataloge sind vollständig kostenlos — ohne Paywalls oder Abonnements.'
+          'Polus ist eine offene Bildungs- und Forschungsplattform für die politische Kartierung auf 13 Achsen. Alle Quizformate (39, 52 und 260 Fragen), vollständigen Analyseberichte, Exporte (PNG/PDF/XLSX/HTML/JSON) und Vergleichskataloge sind vollständig kostenlos — ohne Paywalls oder Abonnements.'
         ]],
         ['2. Open-Source-Lizenz & Urheberangaben', [
           'Betrieben von <a href="https://github.com/webglossdev" target="_blank" rel="noopener noreferrer">@webglossdev</a> als originäre Open-Source-Weiterentwicklung basierend auf <strong>Peacoke/twelve-axes</strong> und <strong>atsince/12axes</strong>.',
           'Der gesamte Quellcode sowie Netzwerk-Derivate unterliegen der <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">GNU Affero General Public License v3.0 (GNU AGPLv3)</a>, einsehbar unter <a href="https://github.com/webglossdev/polus" target="_blank" rel="noopener noreferrer">github.com/webglossdev/polus</a>.'
         ]],
-        ['3. Informations- und Methodenhinweis', [
-          'Vektoren und Übereinstimmungswerte spiegeln vergleichende psychometrische Modelle auf Basis dokumentierter Quellen wider. Sie dienen Bildungszwecken und stellen keine Wahl-, Rechts- oder Parteiberatung dar.'
+        ['3. Wissenschaftlicher und nicht-wahlbezogener Hinweis (Gesetz Nr. 9.504/1997)', [
+          'Vektoren und Übereinstimmungswerte spiegeln vergleichende psychometrische Modelle auf Basis dokumentierter Quellen wider. Sie dienen Bildungszwecken und stellen keine Wahlumfrage noch Wahl-, Rechts- oder Parteiberatung dar.'
         ]],
-        ['4. Autorisierte Hosts (hosts.txt) & Kontakt', [
-          'Zugelassene Hostnamen werden über die öffentliche Datei <code>hosts.txt</code> zum Schutz der Ursprungsintegrität durchgesetzt.',
+        ['4. Kanonische Domain, autorisierte Hosts (hosts.txt) & Kontakt', [
+          'Die offizielle Domain lautet <code>https://polus.webglossdev.tech</code> (mit <code>12axes.webglossdev.tech</code> als permanenter Weiterleitung). Zugelassene Hostnamen werden über <code>hosts.txt</code> durchgesetzt.',
           `Fragen oder Fehlermeldungen können über ${c} eingereicht werden.`
+        ]],
+        ['5. Marke „Polus“, Urheberrecht & GNU AGPLv3 Abschnitt 7', [
+          'Das 260-Fragen-Instrument über 13 Achsen, Erklärungen und das Design <em>Studio Obsidian</em> sind urheberrechtlich geschützt (brasilianische Gesetze 9.610/1998 & 9.609/1998). Gemäß Abschnitt 7 der GNU AGPLv3 verleiht die Lizenz kein Recht zur Nutzung der Marke „Polus“ oder zur Nachahmung des offiziellen Angebots.'
         ]]
       ]
     })

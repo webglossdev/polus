@@ -97,7 +97,7 @@ function buildSvg({ kicker, title, subtitle, metrics, bars, footer }) {
   <rect x="638" y="84" width="490" height="456" rx="22" fill="#0B0F1A" stroke="#FFFFFF" stroke-opacity="0.11"/>
   <text x="668" y="130" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.5" fill="#56D6C4">SCIENTIFIC AUDIT · FGV · V-DEM · WVS 7</text>
 
-  <!-- Stylized 12-axis octagon -->
+  <!-- Stylized 13-axis emblem -->
   <g transform="translate(883, 246)">
     <circle cx="0" cy="0" r="88" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
     <circle cx="0" cy="0" r="56" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>

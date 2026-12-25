@@ -1,11 +1,11 @@
 // Página /personalities (e /en/personalities): catálogo agrupado por área de
-// atuação, com busca, filtro por área, retrato e a "faixa" de 12 ícones de polo.
+// atuação, com busca, filtro por área, retrato e a "faixa" de 13 ícones de polo.
 // Reaproveita o CSS do catálogo de ideologias e soma os estilos do card com foto.
 import { buildCollectionJsonLd } from './evidence-html.mjs';
 import { pluralIndex } from './plural.mjs';
 import { renderCatalogHead, siteFooter, siteHeader } from './site-header.mjs';
 import { SITE_HOST } from './site-config.mjs';
-import { ARROW, IDEOLOGIES_CSS, dna, dnaLegend } from './ideologies-index.mjs';
+import { ARROW, IDEOLOGIES_CSS, INDEX_VIEW_STR, dna, dnaLegend } from './ideologies-index.mjs';
 import { poleSprite } from './pole-icons.mjs';
 import { buildCardPoles, renderFilterButton, renderFilterDrawer, renderClientFilterScript } from './catalogue-filters.mjs';
 import { ES } from './locales/es.mjs';
@@ -221,7 +221,7 @@ ${siteHeader({ L, basePath, current: 'personalities', webView: '/tree/personalit
     <input id="q" type="search" placeholder="${escapeHtml(t.searchPlaceholder)}" autocomplete="off"><kbd class="search-kbd" aria-hidden="true">/</kbd></label>
   ${renderFilterButton(locale)}
   <div class="chips" role="group" aria-label="${escapeHtml(t.filterAria)}">${chips}</div>
-  <nav class="view-toggle" aria-label="${escapeHtml(locale === 'pt' ? 'Modo de visualização' : 'View mode')}"><span class="vt-btn is-active">${escapeHtml(locale === 'pt' ? 'Lista' : 'List')}</span><a class="vt-btn" href="${prefix}/tree/personalities">${escapeHtml(locale === 'pt' ? 'Teia' : 'Web')}</a></nav>
+  <nav class="view-toggle" aria-label="${escapeHtml((INDEX_VIEW_STR[locale] ?? INDEX_VIEW_STR.en).viewMode)}"><span class="vt-btn is-active">${escapeHtml((INDEX_VIEW_STR[locale] ?? INDEX_VIEW_STR.en).list)}</span><a class="vt-btn" href="${prefix}/tree/personalities">${escapeHtml((INDEX_VIEW_STR[locale] ?? INDEX_VIEW_STR.en).web)}</a></nav>
 </div></div>
 ${drawerHtml}
 

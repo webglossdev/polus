@@ -1,5 +1,5 @@
 // Página /ideologies (e /en/ideologies): catálogo agrupado por espectro, com busca,
-// filtro por espectro e a "faixa" de 12 ícones de polo que resume o vetor de cada
+// filtro por espectro e a "faixa" de 13 ícones de polo que resume o vetor de cada
 // ideologia. Tem layout e CSS próprios (ideologies.css), separados do pages.css
 // das páginas de detalhe.
 import { buildCollectionJsonLd } from './evidence-html.mjs';
@@ -23,8 +23,18 @@ export const SPECTRUM = [
   { key: 'ext-direita', c: '#6366F1', cb: 'rgba(99,102,241,0.15)' },
   { key: 'terceira', c: '#C084FC', cb: 'rgba(192,132,252,0.14)' },
   { key: 'libertario', c: '#F5B951', cb: 'rgba(245,185,81,0.14)' },
-  { key: 'anarquismo', c: '#E2E8F0', cb: 'rgba(226,232,260,0.12)' }
+  { key: 'anarquismo', c: '#E2E8F0', cb: 'rgba(226,232,240,0.12)' }
 ];
+
+export const INDEX_VIEW_STR = {
+  pt: { viewMode: 'Modo de visualização', list: 'Lista', web: 'Teia', axisKey: 'Chave dos 13 eixos (ordem da assinatura)', searchIdeology: 'Buscar ideologia…' },
+  en: { viewMode: 'View mode', list: 'List', web: 'Web', axisKey: '13-axis key (signature column order)', searchIdeology: 'Search ideology…' },
+  es: { viewMode: 'Modo de vista', list: 'Lista', web: 'Red', axisKey: 'Clave de los 13 ejes (orden de la firma)', searchIdeology: 'Buscar ideología…' },
+  de: { viewMode: 'Ansichtsmodus', list: 'Liste', web: 'Netz', axisKey: '13-Achsen-Schlüssel (Signatur-Reihenfolge)', searchIdeology: 'Ideologie suchen…' },
+  it: { viewMode: 'Modalità di visualizzazione', list: 'Elenco', web: 'Rete', axisKey: 'Chiave dei 13 assi (ordine della firma)', searchIdeology: 'Cerca ideologia…' },
+  ru: { viewMode: 'Режим просмотра', list: 'Список', web: 'Сеть', axisKey: 'Ключ 13 осей (порядок подписи)', searchIdeology: 'Найти идеологию…' },
+  fr: { viewMode: 'Mode d’affichage', list: 'Liste', web: 'Réseau', axisKey: 'Clé des 13 axes (ordre de la signature)', searchIdeology: 'Rechercher une idéologie…' }
+};
 
 export const CATEGORY_KEY = {
   'esquerda radical': 'esq-radical',
@@ -277,6 +287,7 @@ export function ideologiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, pr
     items: L.ideologies.map((i) => ({ name: i.name, path: `/ideologies/${i.id}` }))
   });
   const scriptStrings = JSON.stringify({ found: t.found, clear: t.clear });
+  const view = INDEX_VIEW_STR[locale] ?? INDEX_VIEW_STR.en;
 
   const html = `<!doctype html>
 <html lang="${L.s.htmlLang}">
@@ -301,9 +312,9 @@ ${siteHeader({ L, basePath, current: 'ideologies', webView: '/tree/ideologies' }
 <div class="tools" role="search"><div class="wrap">
   <label class="search"><span class="sr">${escapeHtml(t.searchLabel)}</span>
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="${escapeHtml(locale === 'pt' ? 'Buscar ideologia…' : 'Search ideology…')}" autocomplete="off"><kbd class="search-kbd" aria-hidden="true">/</kbd></label>
+    <input id="q" type="search" placeholder="${escapeHtml(view.searchIdeology)}" autocomplete="off"><kbd class="search-kbd" aria-hidden="true">/</kbd></label>
   ${renderFilterButton(locale)}
-  <nav class="view-toggle" aria-label="${escapeHtml(locale === 'pt' ? 'Modo de visualização' : 'View mode')}"><span class="vt-btn is-active">${escapeHtml(locale === 'pt' ? 'Lista' : 'List')}</span><a class="vt-btn" href="${prefix}/tree/ideologies">${escapeHtml(locale === 'pt' ? 'Teia' : 'Web')}</a></nav>
+  <nav class="view-toggle" aria-label="${escapeHtml(view.viewMode)}"><span class="vt-btn is-active">${escapeHtml(view.list)}</span><a class="vt-btn" href="${prefix}/tree/ideologies">${escapeHtml(view.web)}</a></nav>
 </div></div>
 ${drawerHtml}
 
@@ -311,7 +322,7 @@ ${drawerHtml}
   ${activeFiltersBar}
   <p class="result-info" id="info" aria-live="polite"></p>
   <details class="legend-key">
-    <summary>${escapeHtml(locale === 'pt' ? 'Chave dos 13 eixos (ordem da assinatura)' : '13-axis key (signature column order)')} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <summary>${escapeHtml(view.axisKey)} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
     <div class="legend-key-body">
       <p class="dna-note">${t.dnaNote}</p>
       <ul class="legend" aria-label="${escapeHtml(t.legendAria)}">${legend}</ul>

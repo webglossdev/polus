@@ -136,10 +136,10 @@ export function renderCatalogHead(L, { site, basePath, title, description, ogTyp
  * @param {string} [o.current] books | ideologies | personalities | countries | parties
  * @param {string} [o.webView] caminho da teia sem prefixo (ex.: /tree/ideologies?id=anarquismo)
  */
-export function siteHeader({ L, basePath, current, webView }) {
+export function siteHeader({ L, basePath, current }) {
   const prefix = L.s.prefix;
   const home = prefix || '/';
-  const howHref = L.locale === 'en' ? '/en/how-it-works' : `${prefix}/como-funciona`;
+  const howHref = L.locale === 'pt' ? '/como-funciona' : `${prefix}/how-it-works`;
   const howLabel = L.locale === 'en' ? 'How it works' : L.locale === 'es' ? 'Cómo funciona' : L.locale === 'de' ? 'Wie es funktioniert' : L.locale === 'it' ? 'Come funziona' : L.locale === 'ru' ? 'Как это работает' : L.locale === 'fr' ? 'Comment ça marche' : 'Como funciona';
   const axesLabel = L.locale === 'pt' ? 'Eixos' : L.locale === 'es' ? 'Ejes' : L.locale === 'de' ? 'Achsen' : L.locale === 'it' ? 'Assi' : L.locale === 'ru' ? 'Оси' : 'Axes';
   const exploreLabel = L.locale === 'pt' || L.locale === 'es' ? 'Explorar' : L.locale === 'de' ? 'Entdecken' : L.locale === 'it' ? 'Esplora' : L.locale === 'fr' ? 'Explorer' : L.locale === 'ru' ? 'Каталог' : 'Explore';

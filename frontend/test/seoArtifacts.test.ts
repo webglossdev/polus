@@ -74,7 +74,17 @@ describe.skipIf(!hasDist)('SEO artifacts in dist/', () => {
     expect(read('r.html')).toContain('content="noindex, follow"');
     expect(read('260questions.html')).toContain('<div id="root">');
     expect(read('como-funciona.html')).toContain('Polus Engine v2.0');
-    expect(read('en/how-it-works.html')).toContain('Polus Engine v2.0');
+    const enHow = read('en/how-it-works.html');
+    expect(enHow).toContain('Polus Engine v2.0');
+    expect(enHow).toContain('og-cover-en.png');
+    expect(enHow.match(/application\/ld\+json/g)?.length).toBe(1);
+    expect(read('how-it-works.html')).toContain('<html lang="en">');
+    expect(read('es/how-it-works.html')).toContain(`rel="canonical" href="${SITE}/es/how-it-works"`);
+    expect(read('es/data.html')).toContain(`rel="canonical" href="${SITE}/es/data"`);
+    const esIdeologies = read('es/ideologies.html');
+    expect(esIdeologies).toContain('id="fd-match-count"');
+    expect(esIdeologies).toContain('href="/es/how-it-works"');
+    expect(esIdeologies).not.toContain('/es/como-funciona');
     const dadosPt = read('dados.html');
     expect(dadosPt).toContain(`rel="canonical" href="${SITE}/dados"`);
     expect(dadosPt).toContain('Observatório de Dados 13D — Polus');

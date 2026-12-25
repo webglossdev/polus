@@ -44,6 +44,116 @@ const AUDIT_LABELS = {
       party: (name, spectrum, topAxes) =>
         `${name} aligns with the ${spectrum} political family based on recorded legislative and historical behavior. Key measured positions: ${topAxes}.`
     }
+  },
+  es: {
+    eyebrow: 'Resumen analítico y auditoría científica',
+    title: 'Síntesis en los 13 ejes y fuentes primarias',
+    coherence: (s) => `Coherencia Discurso × Práctica: ${Math.round(s)}%`,
+    baselineBadge: 'Referencia metodológica verificada',
+    divTitle: 'Divergencias registradas entre retórica y práctica documentada',
+    axisCol: 'Eje',
+    rhetCol: 'Discurso / Previo',
+    pracCol: 'Práctica Auditada',
+    deltaCol: 'Desviación',
+    sourcesTitle: 'Fuentes primarias y bases científicas',
+    kindDesc: {
+      personality: (name, spectrum, topAxes) =>
+        `${name} se sitúa en el espectro ${spectrum} según calibración empírica en 13 ejes. Inclinaciones principales: ${topAxes}.`,
+      ideology: (name, spectrum, topAxes) =>
+        `${name} pertenece a la familia política ${spectrum} en el modelo Polus (13 Axes). Posiciones medidas: ${topAxes}.`,
+      country: (name, spectrum, topAxes) =>
+        `${name} muestra un perfil institucional predominantemente ${spectrum}. Rasgos medidos: ${topAxes}.`,
+      party: (name, spectrum, topAxes) =>
+        `${name} se alinea históricamente con el espectro ${spectrum}. Posiciones clave medidas: ${topAxes}.`
+    }
+  },
+  de: {
+    eyebrow: 'Analytische Zusammenfassung & wissenschaftliches Audit',
+    title: '13-Achsen-Synthese & Primärquellen',
+    coherence: (s) => `Kohärenz Rhetorik × Praxis: ${Math.round(s)}%`,
+    baselineBadge: 'Geprüfte methodische Grundlage',
+    divTitle: 'Abweichungen zwischen Rhetorik/Klischee und dokumentierter Praxis',
+    axisCol: 'Achse',
+    rhetCol: 'Rhetorik / Bisher',
+    pracCol: 'Geprüfte Praxis',
+    deltaCol: 'Abweichung',
+    sourcesTitle: 'Primärquellen & wissenschaftliche Datensätze',
+    kindDesc: {
+      personality: (name, spectrum, topAxes) =>
+        `${name} ordnet sich nach empirischer 13-Achsen-Kalibrierung im Spektrum ${spectrum} ein. Zentrale Tendenzen: ${topAxes}.`,
+      ideology: (name, spectrum, topAxes) =>
+        `${name} gehört zur politischen Familie ${spectrum} im Polus-13-Achsen-Modell. Zentrale Werte: ${topAxes}.`,
+      country: (name, spectrum, topAxes) =>
+        `${name} weist im Vergleich ein überwiegend ${spectrum}-geprägtes Institutionenprofil auf. Gemessene Merkmale: ${topAxes}.`,
+      party: (name, spectrum, topAxes) =>
+        `${name} steht auf Basis dokumentierter Abstimmungs- und Programmpraxis dem Spektrum ${spectrum} nahe. Zentrale Positionen: ${topAxes}.`
+    }
+  },
+  it: {
+    eyebrow: 'Sintesi analitica e audit scientifico',
+    title: 'Sintesi sui 13 assi e fonti primarie',
+    coherence: (s) => `Coerenza Retorica × Pratica: ${Math.round(s)}%`,
+    baselineBadge: 'Riferimento metodologico verificato',
+    divTitle: 'Divergenze registrate tra retorica e pratica documentata',
+    axisCol: 'Asse',
+    rhetCol: 'Retorica / Precedente',
+    pracCol: 'Pratica Verificata',
+    deltaCol: 'Scostamento',
+    sourcesTitle: 'Fonti primarie e database scientifici',
+    kindDesc: {
+      personality: (name, spectrum, topAxes) =>
+        `${name} si colloca nello spettro ${spectrum} secondo la calibrazione empirica sui 13 assi. Inclinazioni misurate: ${topAxes}.`,
+      ideology: (name, spectrum, topAxes) =>
+        `${name} appartiene alla famiglia politica ${spectrum} nel modello Polus (13 Axes). Posizioni centrali: ${topAxes}.`,
+      country: (name, spectrum, topAxes) =>
+        `${name} presenta un profilo istituzionale prevalentemente ${spectrum}. Tratti misurati: ${topAxes}.`,
+      party: (name, spectrum, topAxes) =>
+        `${name} si allinea allo spettro ${spectrum} sulla base dell’azione legislativa documentata. Posizioni chiave: ${topAxes}.`
+    }
+  },
+  ru: {
+    eyebrow: 'Аналитическое резюме и научный аудит',
+    title: 'Синтез по 13 осям и первоисточники',
+    coherence: (s) => `Согласованность риторики и практики: ${Math.round(s)}%`,
+    baselineBadge: 'Подтвержденная методологическая база',
+    divTitle: 'Расхождения между риторикой и документированной практикой',
+    axisCol: 'Ось',
+    rhetCol: 'Риторика / До аудита',
+    pracCol: 'Проверенная практика',
+    deltaCol: 'Сдвиг',
+    sourcesTitle: 'Первоисточники и научные базы данных',
+    kindDesc: {
+      personality: (name, spectrum, topAxes) =>
+        `${name} относится к спектру «${spectrum}» согласно эмпирической калибровке по 13 осям. Ключевые склонности: ${topAxes}.`,
+      ideology: (name, spectrum, topAxes) =>
+        `${name} входит в политическое семейство «${spectrum}» в модели Polus (13 Axes). Основные показатели: ${topAxes}.`,
+      country: (name, spectrum, topAxes) =>
+        `${name} демонстрирует преимущественно профиль «${spectrum}» в сравнительных базах данных. Ключевые черты: ${topAxes}.`,
+      party: (name, spectrum, topAxes) =>
+        `${name} исторически соответствует спектру «${spectrum}» по результатам голосований и программ. Ключевые позиции: ${topAxes}.`
+    }
+  },
+  fr: {
+    eyebrow: 'Synthèse analytique & audit scientifique',
+    title: 'Synthèse sur 13 axes & sources primaires',
+    coherence: (s) => `Cohérence Discours × Pratique : ${Math.round(s)}%`,
+    baselineBadge: 'Base méthodologique vérifiée',
+    divTitle: 'Écarts relevés entre rhétorique et pratique documentée',
+    axisCol: 'Axe',
+    rhetCol: 'Discours / Initial',
+    pracCol: 'Pratique Auditée',
+    deltaCol: 'Écart',
+    sourcesTitle: 'Sources primaires et jeux de données scientifiques',
+    kindDesc: {
+      personality: (name, spectrum, topAxes) =>
+        `${name} se situe dans le spectre ${spectrum} selon l’étalonnage empirique sur 13 axes. Tendances mesurées : ${topAxes}.`,
+      ideology: (name, spectrum, topAxes) =>
+        `${name} relève de la famille politique ${spectrum} dans le modèle Polus (13 Axes). Positions centrales : ${topAxes}.`,
+      country: (name, spectrum, topAxes) =>
+        `${name} présente un profil institutionnel majoritairement ${spectrum}. Traits principaux mesurés : ${topAxes}.`,
+      party: (name, spectrum, topAxes) =>
+        `${name} s’inscrit dans le spectre ${spectrum} d’après l’action parlementaire documentée. Positions clés : ${topAxes}.`
+    }
   }
 };
 
@@ -63,13 +173,14 @@ function topAxisSummary(vector, axes) {
 }
 
 export function renderEntityAuditSection({ kind, name, spectrumName, vector, evidenceRecord, axes, locale, esc }) {
-  const langKey = locale === 'pt' ? 'pt' : 'en';
-  const lbl = AUDIT_LABELS[langKey];
+  const uiLang = AUDIT_LABELS[locale] ? locale : 'en';
+  const evLang = locale === 'pt' ? 'pt' : 'en';
+  const lbl = AUDIT_LABELS[uiLang];
   const topAxes = topAxisSummary(vector, axes);
   const answerSummary = lbl.kindDesc[kind](name, spectrumName || 'Centro', topAxes);
   const axisMap = new Map(axes.map((a) => [a.id, a]));
 
-  const summaryText = evidenceRecord?.practiceSummary?.[langKey] || evidenceRecord?.practiceSummary?.pt || '';
+  const summaryText = evidenceRecord?.practiceSummary?.[evLang] || evidenceRecord?.practiceSummary?.pt || '';
   const coherence = evidenceRecord?.coherenceScore ?? 100;
   const divergent = evidenceRecord?.divergentAxes ?? [];
   const sources = evidenceRecord?.evidence ?? [];

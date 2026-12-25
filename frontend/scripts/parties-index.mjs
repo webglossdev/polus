@@ -5,7 +5,7 @@ import { buildCollectionJsonLd } from './evidence-html.mjs';
 import { pluralIndex } from './plural.mjs';
 import { siteFooter, siteHeader } from './site-header.mjs';
 import { SITE_HOST } from './site-config.mjs';
-import { ARROW, dna, dnaLegend } from './ideologies-index.mjs';
+import { ARROW, INDEX_VIEW_STR, dna, dnaLegend } from './ideologies-index.mjs';
 import { poleSprite } from './pole-icons.mjs';
 import { PERSONALITIES_CSS, catalogHead } from './personalities-index.mjs';
 import { buildCardPoles, renderFilterButton, renderFilterDrawer, renderClientFilterScript } from './catalogue-filters.mjs';
@@ -188,7 +188,7 @@ ${siteHeader({ L, basePath, current: 'parties', webView: '/tree/parties' })}
     <input id="q" type="search" placeholder="${escapeHtml(t.searchPlaceholder)}" autocomplete="off"><kbd class="search-kbd" aria-hidden="true">/</kbd></label>
   ${renderFilterButton(locale)}
   <div class="chips" role="group" aria-label="${escapeHtml(t.filterAria)}">${chips}</div>
-  <nav class="view-toggle" aria-label="${escapeHtml(locale === 'pt' ? 'Modo de visualização' : 'View mode')}"><span class="vt-btn is-active">${escapeHtml(locale === 'pt' ? 'Lista' : 'List')}</span><a class="vt-btn" href="${prefix}/tree/parties">${escapeHtml(locale === 'pt' ? 'Teia' : 'Web')}</a></nav>
+  <nav class="view-toggle" aria-label="${escapeHtml((INDEX_VIEW_STR[locale] ?? INDEX_VIEW_STR.en).viewMode)}"><span class="vt-btn is-active">${escapeHtml((INDEX_VIEW_STR[locale] ?? INDEX_VIEW_STR.en).list)}</span><a class="vt-btn" href="${prefix}/tree/parties">${escapeHtml((INDEX_VIEW_STR[locale] ?? INDEX_VIEW_STR.en).web)}</a></nav>
 </div></div>
 ${drawerHtml}
 

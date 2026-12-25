@@ -243,7 +243,7 @@ export function partyPage(L, party, ctx) {
       mainEntityOfPage: `${site}${prefix}${basePath}`,
       about: { '@type': orgType, name: title, description },
       ...(citations.length ? { citation: citations } : {}),
-      author: { '@type': 'Organization', name: 'Open 12 Axes', url: `${site}/` }
+      author: { '@type': 'Organization', name: 'Polus', url: `${site}/` }
     }
   ];
 

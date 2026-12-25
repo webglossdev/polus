@@ -38,7 +38,7 @@ const PAGES = {
           '- <strong>Formato do quiz escolhido:</strong> versão selecionada pelo participante (39, 52 ou 260 questões).',
           '- <strong>Duração ativa:</strong> tempo efetivo em segundos gasto respondendo ao questionário (pausado quando a aba não está visível).',
           '- <strong>Dispositivo, sistema, navegador e tela:</strong> classe do dispositivo (desktop, tablet ou celular), família de sistema operacional, navegador, dimensões de janela/tela, suporte a toque e idioma do navegador.',
-          '- <strong>Localização aproximada:</strong> fuso horário IANA, localidade do navegador e cabeçalhos regionais de rede (país/UF fornecidos pela borda de rede). <strong>Zero GPS</strong>, zero endereço IP bruto completo e <strong>zero nome, e-mail ou CPF</strong>, em estrita observância ao Marco Civil da Internet (Lei nº 12.965/2014, Art. 7º).'
+          '- <strong>Localização aproximada:</strong> fuso horário IANA, localidade do navegador e cabeçalhos regionais de rede (país/UF/cidade aproximada quando fornecidos pela borda). <strong>Zero GPS</strong>, zero endereço IP bruto completo e <strong>zero nome, e-mail ou CPF</strong>, em estrita observância ao Marco Civil da Internet (Lei nº 12.965/2014, Art. 7º).'
         ]],
         ['3. Observatório de Dados, Anonimização (LGPD Art. 12) e Escopo Não Eleitoral (TSE)', [
           'As estatísticas públicas agregadas exibidas no <a href="/dados">Observatório de Dados</a> (<code>/dados</code>) passam por processo irreversível de <strong>anonimização estatística</strong> (<strong>LGPD Art. 12</strong>), com irretroatividade técnica e aplicação de <strong>limiar mínimo de k-anonimato</strong>, sem armazenamento de IP bruto completo, GPS, nome, CPF ou e-mail — impossibilitando a reidentificação de qualquer participante.',
@@ -65,7 +65,7 @@ const PAGES = {
       lead: 'Projeto comunitário independente, 100% gratuito e licenciado sob a GNU Affero General Public License v3.0 (GNU AGPLv3).',
       sections: [
         ['1. Acesso gratuito e projeto sem fins lucrativos', [
-          'O Polus é uma plataforma educacional e científica aberta para mapeamento político multidimensional em 13 eixos. Todos os formatos de quiz (39, 52 e 260 questões), relatórios analíticos completos, exportações (PDF/HTML/JSON) e catálogos comparativos são integralmente gratuitos, sem paywalls, assinaturas, cobranças ou anúncios.'
+          'O Polus é uma plataforma educacional e científica aberta para mapeamento político multidimensional em 13 eixos. Todos os formatos de quiz (39, 52 e 260 questões), relatórios analíticos completos, exportações (PNG/PDF/XLSX/HTML/JSON) e catálogos comparativos são integralmente gratuitos, sem paywalls, assinaturas, cobranças ou anúncios.'
         ]],
         ['2. Código aberto, autoria e atribuição GNU AGPLv3', [
           `Este projeto é mantido por <a href="${MAINTAINER_URL}" target="_blank" rel="noopener noreferrer">@${MAINTAINER}</a> como uma modificação original de código aberto baseada nos projetos públicos <strong>Peacoke/twelve-axes</strong> e <strong>atsince/12axes</strong>.`,
@@ -102,7 +102,7 @@ const PAGES = {
           '- <strong>Selected quiz variant:</strong> chosen question set (39, 52, or 260 items).',
           '- <strong>Active completion duration:</strong> active seconds spent answering the quiz (paused when the tab is hidden).',
           '- <strong>Device, OS, browser & viewport:</strong> device class (desktop, tablet, mobile), OS family, browser family, viewport/screen resolution, touch capability, and browser language.',
-          '- <strong>Approximate location:</strong> browser IANA timezone, locale, and coarse edge network region headers (country/region when provided). <strong>Zero GPS</strong>, zero full raw IP storage, and <strong>zero name, email, or national ID</strong>, in full compliance with Brazil Marco Civil da Internet (Law No. 12.965/2014, Art. 7).'
+          '- <strong>Approximate location:</strong> browser IANA timezone, locale, and coarse edge network region headers (country/region/approximate city when provided by network edge). <strong>Zero GPS</strong>, zero full raw IP storage, and <strong>zero name, email, or national ID</strong>, in full compliance with Brazil Marco Civil da Internet (Law No. 12.965/2014, Art. 7).'
         ]],
         ['3. Data Observatory, Anonymization (LGPD Art. 12) & Non-Electoral Scope (TSE)', [
           'Public aggregated statistics displayed on the <a href="/en/data">Data Observatory</a> (<code>/en/data</code>) undergo irreversible <strong>statistical anonymization</strong> (<strong>LGPD Art. 12</strong>) with technical non-reversibility and a minimum <strong>k-anonymity threshold</strong>, storing zero full raw IP addresses, GPS, names, CPF, or emails — preventing re-identification of any participant.',
@@ -129,7 +129,7 @@ const PAGES = {
       lead: 'Independent, 100% free open-source community project distributed under the GNU Affero General Public License v3.0 (GNU AGPLv3).',
       sections: [
         ['1. Free access & non-commercial scope', [
-          'Polus is an open educational and comparative research platform for 13-axis political mapping. Every quiz format (39, 52, and 260 items), full analytical report, export (PDF/HTML/JSON), and comparative catalog is 100% free with zero paywalls, subscriptions, fees, or ads.'
+          'Polus is an open educational and comparative research platform for 13-axis political mapping. Every quiz format (39, 52, and 260 items), full analytical report, export (PNG/PDF/XLSX/HTML/JSON), and comparative catalog is 100% free with zero paywalls, subscriptions, fees, or ads.'
         ]],
         ['2. Open source license & upstream attribution', [
           `Maintained by <a href="${MAINTAINER_URL}" target="_blank" rel="noopener noreferrer">@${MAINTAINER}</a> as an original open-source modification built upon <strong>Peacoke/twelve-axes</strong> and <strong>atsince/12axes</strong>.`,

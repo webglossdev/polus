@@ -24,6 +24,7 @@ export const FILTER_STR = {
     clearAll: 'Limpar tudo',
     applyBtn: 'Ver resultados',
     activeFiltersLabel: 'Filtros ativos:',
+    removeFilter: 'Remover filtro',
     close: 'Fechar painel',
     foundCount: (n) => `${n} ${n === 1 ? 'perfil encontrado' : 'perfis encontrados'}`,
     allPoles: 'Ambos os polos',
@@ -61,6 +62,7 @@ export const FILTER_STR = {
     clearAll: 'Clear all',
     applyBtn: 'View results',
     activeFiltersLabel: 'Active filters:',
+    removeFilter: 'Remove filter',
     close: 'Close panel',
     foundCount: (n) => `${n} ${n === 1 ? 'profile found' : 'profiles found'}`,
     allPoles: 'Both poles',
@@ -211,7 +213,7 @@ export function renderFilterDrawer({ axes, locale, type = 'generic', escapeHtml 
       </div>
 
       <div class="fd-footer">
-        <span class="fd-count" id="fd-count"></span>
+        <span class="fd-count" id="fd-match-count"></span>
         <button type="button" class="btn fd-done-btn" id="fd-done-btn">${escapeHtml(t.applyBtn)}</button>
       </div>
     </div>
@@ -447,17 +449,17 @@ function applyFilters() {
       if (activeCat) {
         const ch = chips.find(c => c.dataset.cat === activeCat);
         const label = ch ? (ch.querySelector('b')?.textContent || ch.textContent.replace(/[0-9]/g, '')).trim() : activeCat;
-        pillsHtml += '<span class="af-pill"><span>' + esc(label) + '</span><button type="button" class="af-pill-remove" data-rm-cat="1" aria-label="Remover filtro">×</button></span>';
+        pillsHtml += '<span class="af-pill"><span>' + esc(label) + '</span><button type="button" class="af-pill-remove" data-rm-cat="1" aria-label="' + esc(F_STR.removeFilter) + '">×</button></span>';
       }
       for (const [axis, side] of poleKeys) {
         const btn = poleBtns.find(b => b.dataset.axis === axis && b.dataset.side === side);
         const label = btn ? btn.dataset.poleLabel : (axis + ' (' + side + ')');
-        pillsHtml += '<span class="af-pill"><span>' + esc(label) + '</span><button type="button" class="af-pill-remove" data-rm-axis="' + axis + '" aria-label="Remover filtro">×</button></span>';
+        pillsHtml += '<span class="af-pill"><span>' + esc(label) + '</span><button type="button" class="af-pill-remove" data-rm-axis="' + axis + '" aria-label="' + esc(F_STR.removeFilter) + '">×</button></span>';
       }
       for (const rel of activeReligions) {
         const btn = relBtns.find(b => b.dataset.rel === rel);
         const label = btn ? btn.dataset.relLabel : rel;
-        pillsHtml += '<span class="af-pill"><span>' + esc(label) + '</span><button type="button" class="af-pill-remove" data-rm-rel="' + rel + '" aria-label="Remover filtro">×</button></span>';
+        pillsHtml += '<span class="af-pill"><span>' + esc(label) + '</span><button type="button" class="af-pill-remove" data-rm-rel="' + rel + '" aria-label="' + esc(F_STR.removeFilter) + '">×</button></span>';
       }
       afPillsWrap.innerHTML = pillsHtml;
 

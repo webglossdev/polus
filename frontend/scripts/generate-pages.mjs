@@ -594,21 +594,86 @@ function stripSeoHome(html) {
   return html.replace(new RegExp(`${SEO_HOME_START}[\\s\\S]*?${SEO_HOME_END}`), '');
 }
 
+const DATA_COPY = {
+  pt: {
+    htmlLang: 'pt-BR',
+    langName: 'Portuguese',
+    ogLocale: 'pt_BR',
+    title: 'Observatório de Dados 13D — Polus',
+    description:
+      'Observatório público de telemetria política agregada e anônima em 13 eixos (LGPD Art. 12): distribuições ideológicas, médias comparadas e tendências coletivas do Polus sem identificação pessoal.',
+    cta: 'Fazer o teste em 13 eixos'
+  },
+  en: {
+    htmlLang: 'en',
+    langName: 'English',
+    ogLocale: 'en_US',
+    title: '13D Data Observatory — Polus',
+    description:
+      'Public observatory of aggregated, anonymized 13-axis political telemetry (LGPD Art. 12): ideological distributions, cross-country averages, and collective trends on Polus without personal identifiers.',
+    cta: 'Take the 13-axis test'
+  },
+  es: {
+    htmlLang: 'es',
+    langName: 'Spanish',
+    ogLocale: 'es_ES',
+    title: 'Observatorio de Datos 13D — Polus',
+    description:
+      'Observatorio público de telemetría política agregada y anónima en 13 ejes (LGPD Art. 12): distribuciones ideológicas, medias comparadas y tendencias colectivas en Polus sin datos personales.',
+    cta: 'Hacer el test de 13 ejes'
+  },
+  de: {
+    htmlLang: 'de',
+    langName: 'German',
+    ogLocale: 'de_DE',
+    title: '13D-Datenobservatorium — Polus',
+    description:
+      'Öffentliches Observatorium für aggregierte, anonymisierte politische Telemetrie auf 13 Achsen (LGPD Art. 12): ideologische Verteilungen, Ländervergleiche und kollektive Trends ohne Personenbezug.',
+    cta: '13-Achsen-Test starten'
+  },
+  it: {
+    htmlLang: 'it',
+    langName: 'Italian',
+    ogLocale: 'it_IT',
+    title: 'Osservatorio Dati 13D — Polus',
+    description:
+      'Osservatorio pubblico di telemetria politica aggregata e anonima su 13 assi (LGPD Art. 12): distribuzioni ideologiche, medie comparate e tendenze collettive su Polus senza dati personali.',
+    cta: 'Fai il test sui 13 assi'
+  },
+  ru: {
+    htmlLang: 'ru',
+    langName: 'Russian',
+    ogLocale: 'ru_RU',
+    title: 'Обсерватория данных 13D — Polus',
+    description:
+      'Публичная обсерватория агрегированной анонимной политической телеметрии по 13 осям (LGPD ст. 12): идеологические распределения, средние значения и тенденции в Polus без персональных данных.',
+    cta: 'Пройти тест по 13 осям'
+  },
+  fr: {
+    htmlLang: 'fr',
+    langName: 'French',
+    ogLocale: 'fr_FR',
+    title: 'Observatoire des données 13D — Polus',
+    description:
+      'Observatoire public de télémétrie politique agrégée et anonyme sur 13 axes (LGPD Art. 12) : distributions idéologiques, moyennes comparées et tendances collectives sur Polus sans identification.',
+    cta: 'Passer le test sur 13 axes'
+  }
+};
+
 function buildDataObservatoryHtml(indexShellHtml, locale) {
+  const copy = DATA_COPY[locale] ?? DATA_COPY.en;
   const isPt = locale === 'pt';
-  const htmlLang = isPt ? 'pt-BR' : 'en';
-  const ogLocale = isPt ? 'pt_BR' : 'en_US';
-  const canonical = isPt ? `${SITE}/dados` : `${SITE}/en/data`;
+  const htmlLang = copy.htmlLang;
+  const ogLocale = copy.ogLocale;
+  const canonical = isPt ? `${SITE}/dados` : `${SITE}/${locale}/data`;
   const ogImg = isPt ? `${SITE}/og-cover-pt.png` : `${SITE}/og-cover-en.png`;
-  const title = isPt
-    ? 'Observatório de Dados 13D — Polus'
-    : '13D Data Observatory — Polus';
-  const description = isPt
-    ? 'Observatório público de telemetria política agregada e anônima em 13 eixos (LGPD Art. 12): distribuições ideológicas, médias comparadas e tendências coletivas do Polus sem identificação pessoal.'
-    : 'Public observatory of aggregated, anonymized 13-axis political telemetry (LGPD Art. 12): ideological distributions, cross-country averages, and collective trends on Polus without personal identifiers.';
+  const title = copy.title;
+  const description = copy.description;
   const alternatesBlock = [
     `    <link rel="alternate" hreflang="pt-BR" href="${SITE}/dados" />`,
-    `    <link rel="alternate" hreflang="en" href="${SITE}/en/data" />`,
+    ...['en', 'es', 'de', 'it', 'ru', 'fr'].map(
+      (loc) => `    <link rel="alternate" hreflang="${loc}" href="${SITE}/${loc}/data" />`
+    ),
     `    <link rel="alternate" hreflang="x-default" href="${SITE}/en/data" />`
   ].join('\n');
 
@@ -627,7 +692,7 @@ function buildDataObservatoryHtml(indexShellHtml, locale) {
   const seoBody = `<main class="seo-home">
     <h1>${escapeHtml(title)}</h1>
     <p>${escapeHtml(description)}</p>
-    <p><a href="${isPt ? '/' : '/en'}">${escapeHtml(isPt ? 'Fazer o teste em 13 eixos' : 'Take the 13-axis test')}</a></p>
+    <p><a href="${isPt ? '/' : `/${locale}`}">${escapeHtml(copy.cta)}</a></p>
   </main>`;
 
   let ldPlaced = false;
@@ -635,7 +700,7 @@ function buildDataObservatoryHtml(indexShellHtml, locale) {
     .replace(/<html lang="[^"]*">/, `<html lang="${htmlLang}">`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(title)}</title>`)
     .replace(/<meta\s+name="description"[\s\S]*?\/>/, `<meta name="description" content="${escapeHtml(description)}" />`)
-    .replace(/<meta name="language"[^>]*>/, `<meta name="language" content="${isPt ? 'Portuguese' : 'English'}" />`)
+    .replace(/<meta name="language"[^>]*>/, `<meta name="language" content="${copy.langName}" />`)
     .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${canonical}" />`)
     .replace(/(?:[ \t]*<link rel="alternate" hreflang=[^\n]*\n)+/, `${alternatesBlock}\n`)
     .replace(/<meta property="og:locale"[^>]*>/, `<meta property="og:locale" content="${ogLocale}" />`)
@@ -662,14 +727,15 @@ function buildHomeVariants() {
   writeFileSync(join(DIST, 'br.html'), portugueseHome);
 
   // Rotas do app servidas como arquivos físicos: results.html e r.html recebem noindex para preservar crawl budget.
-  writeFileSync(join(DIST, '240questions.html'), index);
   writeFileSync(join(DIST, '260questions.html'), index);
-  writeFileSync(join(DIST, 'como-funciona.html'), buildHowItWorksHtml(index, 'pt', baseAxes));
-  writeFileSync(join(DIST, 'how-it-works.html'), buildHowItWorksHtml(index, 'pt', baseAxes));
+  writeFileSync(join(DIST, 'como-funciona.html'), cdnifyShareImage(buildHowItWorksHtml(index, 'pt', baseAxes)));
+  writeFileSync(join(DIST, 'how-it-works.html'), cdnifyShareImage(buildHowItWorksHtml(index, 'en', overlay(baseAxes, 'en', 'axes.json'))));
   writeFileSync(join(DIST, 'dados.html'), cdnifyShareImage(buildDataObservatoryHtml(index, 'pt')));
-  mkdirSync(join(DIST, 'en'), { recursive: true });
-  writeFileSync(join(DIST, 'en/how-it-works.html'), buildHowItWorksHtml(index, 'en', overlay(baseAxes, 'en', 'axes.json')));
-  writeFileSync(join(DIST, 'en/data.html'), cdnifyShareImage(buildDataObservatoryHtml(index, 'en')));
+  for (const loc of LOCALES.filter((l) => l !== 'pt')) {
+    mkdirSync(join(DIST, loc), { recursive: true });
+    writeFileSync(join(DIST, loc, 'how-it-works.html'), cdnifyShareImage(buildHowItWorksHtml(index, loc, overlay(baseAxes, loc, 'axes.json'))));
+    writeFileSync(join(DIST, loc, 'data.html'), cdnifyShareImage(buildDataObservatoryHtml(index, loc)));
+  }
   const results = index
     .replace(/<meta name="robots"[^>]*>/i, '<meta name="robots" content="noindex, follow" />')
     .replace(/^\s*<link rel="canonical"[^\n]*\n/m, '')
@@ -770,27 +836,25 @@ function renderUrlsetEntry(locale, basePath, priority = '0.7') {
 const sitemapsDir = join(DIST, 'sitemaps');
 mkdirSync(sitemapsDir, { recursive: true });
 
-function renderBilingualCoreEntries(ptPath, enPath, priority = '0.9') {
-  const ptUrl = `${SITE}${ptPath}`;
-  const enUrl = `${SITE}${enPath}`;
+function renderMultilingualCoreEntries(ptPath, nonPtSubpath, priority = '0.9') {
+  const pathOf = (locale) => (locale === 'pt' ? ptPath : `/${locale}${nonPtSubpath}`);
   const alternates = [
-    `    <xhtml:link rel="alternate" hreflang="pt-BR" href="${ptUrl}" />`,
-    `    <xhtml:link rel="alternate" hreflang="en" href="${enUrl}" />`,
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${enUrl}" />`
+    ...LOCALES.map((alt) => `    <xhtml:link rel="alternate" hreflang="${HREFLANG_LOCALE[alt]}" href="${SITE}${pathOf(alt)}" />`),
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/en${nonPtSubpath}" />`
   ].join('\n');
-  return [ptUrl, enUrl].map(
-    (loc) => `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${today}</lastmod>\n    <priority>${priority}</priority>\n${alternates}\n  </url>`
+  return LOCALES.map(
+    (loc) => `  <url>\n    <loc>${SITE}${pathOf(loc)}</loc>\n    <lastmod>${today}</lastmod>\n    <priority>${priority}</priority>\n${alternates}\n  </url>`
   );
 }
 
-// Core sitemap: homes, /como-funciona, /en/how-it-works, /dados, /en/data, /compare, indexes, policy pages
+// Core sitemap: homes, how-it-works, data, /compare, indexes, policy pages across all 7 locales
 const coreEntries = [];
 for (const locale of LOCALES) {
   coreEntries.push(renderUrlsetEntry(locale, '/', '1.0'));
   coreEntries.push(renderUrlsetEntry(locale, '/compare', '0.8'));
 }
-coreEntries.push(...renderBilingualCoreEntries('/como-funciona', '/en/how-it-works', '0.9'));
-coreEntries.push(...renderBilingualCoreEntries('/dados', '/en/data', '0.9'));
+coreEntries.push(...renderMultilingualCoreEntries('/como-funciona', '/how-it-works', '0.9'));
+coreEntries.push(...renderMultilingualCoreEntries('/dados', '/data', '0.9'));
 for (const item of sitemapGroups.get('core') ?? []) {
   coreEntries.push(renderUrlsetEntry(item.locale, item.basePath, '0.8'));
 }
