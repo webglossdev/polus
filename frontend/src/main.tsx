@@ -4,7 +4,7 @@ import App from './App';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { ConsentModal } from './components/editorial/ConsentModal';
 import { LANG, langPrefix } from './i18n';
-import { preloadLocaleData } from './services/localEngine';
+import { pickLocale } from './i18n/pickLocale';
 import { checkCurrentHost } from './utils/hostGuard';
 import { protectTranslatedText } from './utils/translationDom';
 import type { TreeKind, TreeLocale } from './tree/data';
@@ -75,17 +75,42 @@ function HostAndConsentGate({ children }: { children: ReactNode }) {
   }, []);
 
   if (hostStatus.checked && !hostStatus.allowed) {
-    const isPt = LANG === 'pt';
+    const blocked = pickLocale({
+      pt: {
+        title: 'Domínio não autorizado',
+        desc: `O endereço "${hostStatus.hostname}" não está autorizado na lista hosts.txt desta instância.`
+      },
+      en: {
+        title: 'Unauthorized host',
+        desc: `The hostname "${hostStatus.hostname}" is not listed in hosts.txt for this deployment.`
+      },
+      es: {
+        title: 'Dominio no autorizado',
+        desc: `El host "${hostStatus.hostname}" no figura en la lista hosts.txt de esta instancia.`
+      },
+      de: {
+        title: 'Nicht autorisierter Host',
+        desc: `Der Hostname "${hostStatus.hostname}" ist in der Datei hosts.txt dieser Instanz nicht freigegeben.`
+      },
+      it: {
+        title: 'Host non autorizzato',
+        desc: `L’indirizzo "${hostStatus.hostname}" non è elencato nel file hosts.txt di questa istanza.`
+      },
+      ru: {
+        title: 'Неавторизованный домен',
+        desc: `Домен «${hostStatus.hostname}» отсутствует в списке hosts.txt для этого развёртывания.`
+      },
+      fr: {
+        title: 'Domaine non autorisé',
+        desc: `Le nom d’hôte « ${hostStatus.hostname} » ne figure pas dans le fichier hosts.txt de cette instance.`
+      }
+    });
     return (
       <main className="e-host-blocked">
         <div className="e-consent-card">
           <p className="e-consent-tag">HTTP 403 · hosts.txt</p>
-          <h1>{isPt ? 'Domínio não autorizado' : 'Unauthorized host'}</h1>
-          <p className="e-consent-desc">
-            {isPt
-              ? `O endereço "${hostStatus.hostname}" não está autorizado na lista hosts.txt desta instância.`
-              : `The hostname "${hostStatus.hostname}" is not listed in hosts.txt for this deployment.`}
-          </p>
+          <h1>{blocked.title}</h1>
+          <p className="e-consent-desc">{blocked.desc}</p>
         </div>
       </main>
     );
@@ -111,7 +136,9 @@ function HostAndConsentGate({ children }: { children: ReactNode }) {
 
 const root = document.getElementById('root') as HTMLElement;
 protectTranslatedText(root);
-void preloadLocaleData(LANG);
+if (LANG !== 'pt' && LANG !== 'en' && !/^\/(?:en|es|de|it|ru|fr)\/?$/.test(window.location.pathname)) {
+  void import('./services/localEngine').then((mod) => mod.preloadLocaleData(LANG));
+}
 
 ReactDOM.createRoot(root).render(
   <React.StrictMode>

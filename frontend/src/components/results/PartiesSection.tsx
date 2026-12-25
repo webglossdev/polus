@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { LANG, t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type { Axis, AxisResult, PartyDimensionMatch, PartyMatch, PartyPracticeAudit, ProfileDimension } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { resolvePartyLogoSrc } from '../../utils/partyLogos';
@@ -40,9 +41,25 @@ function Logo({ match, className }: { match: PartyMatch; className: string }) {
   );
 }
 
-export function formatAxisPole(leftPercent: number, leftPole: string, rightPole: string, isEn: boolean): string {
+import { resolveLang7 } from '../../i18n/pickLocale';
+export function formatAxisPole(leftPercent: number, leftPole: string, rightPole: string, langOrIsEn: boolean | string): string {
+  const balancedWords = {
+    pt: 'Equilibrado',
+    en: 'Balanced',
+    es: 'Equilibrado',
+    de: 'Ausgewogen',
+    it: 'Equilibrato',
+    ru: 'Сбалансировано',
+    fr: 'Équilibré'
+  } as const;
   if (Math.abs(leftPercent - 50) <= 2.5) {
-    return `50% ${isEn ? 'Balanced' : 'Equilibrado'}`;
+    const word =
+      typeof langOrIsEn === 'string'
+        ? balancedWords[resolveLang7(langOrIsEn)]
+        : langOrIsEn
+          ? 'Balanced'
+          : 'Equilibrado';
+    return `50% ${word}`;
   }
   if (leftPercent > 50) {
     return `${Math.round(leftPercent)}% ${leftPole}`;
@@ -72,17 +89,68 @@ export function PartyPracticeAuditBox({
   rhetoricWordEn?: string;
 }) {
   if (!audit) return null;
-  const isEn = LANG === 'en';
-  const badgeText = audit.audited
-    ? isEn
-      ? `${badgePrefixEn}: ${audit.coherenceScore}%`
-      : `${badgePrefixPt}: ${audit.coherenceScore}%`
-    : isEn
-      ? fallbackBadgeEn
-      : fallbackBadgePt;
-  const deviationsTitle = isEn ? deviationsTitleEn : deviationsTitlePt;
-  const sourcesLabel = isEn ? 'Verifiable sources:' : 'Fontes verificáveis:';
-  const rhetoricWord = isEn ? rhetoricWordEn : rhetoricWordPt;
+  const ui = pickLocale({
+    pt: {
+      badgePrefix: badgePrefixPt,
+      fallbackBadge: fallbackBadgePt,
+      deviationsTitle: deviationsTitlePt,
+      sourcesLabel: 'Fontes verificáveis:',
+      rhetoricWord: rhetoricWordPt,
+      practiceWord: 'Prática'
+    },
+    en: {
+      badgePrefix: badgePrefixEn,
+      fallbackBadge: fallbackBadgeEn,
+      deviationsTitle: deviationsTitleEn,
+      sourcesLabel: 'Verifiable sources:',
+      rhetoricWord: rhetoricWordEn,
+      practiceWord: 'Practice'
+    },
+    es: {
+      badgePrefix: badgePrefixPt === 'Coerência Discurso × Prática' ? 'Coherencia Discurso × Práctica' : badgePrefixEn,
+      fallbackBadge: fallbackBadgeEn === 'Discourse–Practice Audit' ? 'Auditoría Discurso × Práctica' : fallbackBadgeEn,
+      deviationsTitle: deviationsTitleEn === 'Measured Discourse vs. Practice Gaps' ? 'Brechas medidas Discurso vs. Práctica' : deviationsTitleEn,
+      sourcesLabel: 'Fuentes verificables:',
+      rhetoricWord: rhetoricWordEn === 'Rhetoric' ? 'Discurso' : rhetoricWordEn,
+      practiceWord: 'Práctica'
+    },
+    de: {
+      badgePrefix: badgePrefixPt === 'Coerência Discurso × Prática' ? 'Kohärenz Rhetorik × Praxis' : badgePrefixEn,
+      fallbackBadge: fallbackBadgeEn === 'Discourse–Practice Audit' ? 'Rhetorik-Praxis-Prüfung' : fallbackBadgeEn,
+      deviationsTitle: deviationsTitleEn === 'Measured Discourse vs. Practice Gaps' ? 'Gemessene Lücken: Rhetorik vs. Praxis' : deviationsTitleEn,
+      sourcesLabel: 'Belegbare Quellen:',
+      rhetoricWord: rhetoricWordEn === 'Rhetoric' ? 'Rhetorik' : rhetoricWordEn,
+      practiceWord: 'Praxis'
+    },
+    it: {
+      badgePrefix: badgePrefixPt === 'Coerência Discurso × Prática' ? 'Coerenza Discorso × Pratica' : badgePrefixEn,
+      fallbackBadge: fallbackBadgeEn === 'Discourse–Practice Audit' ? 'Audit Discorso × Pratica' : fallbackBadgeEn,
+      deviationsTitle: deviationsTitleEn === 'Measured Discourse vs. Practice Gaps' ? 'Divari misurati Discorso vs. Pratica' : deviationsTitleEn,
+      sourcesLabel: 'Fonti verificabili:',
+      rhetoricWord: rhetoricWordEn === 'Rhetoric' ? 'Discorso' : rhetoricWordEn,
+      practiceWord: 'Pratica'
+    },
+    ru: {
+      badgePrefix: badgePrefixPt === 'Coerência Discurso × Prática' ? 'Согласованность риторики и практики' : badgePrefixEn,
+      fallbackBadge: fallbackBadgeEn === 'Discourse–Practice Audit' ? 'Аудит риторики и практики' : fallbackBadgeEn,
+      deviationsTitle: deviationsTitleEn === 'Measured Discourse vs. Practice Gaps' ? 'Измеренные расхождения: риторика и практика' : deviationsTitleEn,
+      sourcesLabel: 'Проверяемые источники:',
+      rhetoricWord: rhetoricWordEn === 'Rhetoric' ? 'Риторика' : rhetoricWordEn,
+      practiceWord: 'Практика'
+    },
+    fr: {
+      badgePrefix: badgePrefixPt === 'Coerência Discurso × Prática' ? 'Cohérence Discours × Pratique' : badgePrefixEn,
+      fallbackBadge: fallbackBadgeEn === 'Discourse–Practice Audit' ? 'Audit Discours × Pratique' : fallbackBadgeEn,
+      deviationsTitle: deviationsTitleEn === 'Measured Discourse vs. Practice Gaps' ? 'Écarts mesurés Discours vs Pratique' : deviationsTitleEn,
+      sourcesLabel: 'Sources vérifiables :',
+      rhetoricWord: rhetoricWordEn === 'Rhetoric' ? 'Discours' : rhetoricWordEn,
+      practiceWord: 'Pratique'
+    }
+  });
+  const badgeText = audit.audited ? `${ui.badgePrefix}: ${audit.coherenceScore}%` : ui.fallbackBadge;
+  const deviationsTitle = ui.deviationsTitle;
+  const sourcesLabel = ui.sourcesLabel;
+  const rhetoricWord = ui.rhetoricWord;
 
   return (
     <div
@@ -113,8 +181,8 @@ export function PartyPracticeAuditBox({
             {audit.divergentAxes.slice(0, 4).map((d) => (
               <li key={d.axisId}>
                 <strong>{d.axisLabel}:</strong>{' '}
-                {rhetoricWord} {formatAxisPole(d.rhetoricLeftPercent, d.leftPole, d.rightPole, isEn)} →{' '}
-                {isEn ? 'Practice' : 'Prática'} {formatAxisPole(d.practiceLeftPercent, d.leftPole, d.rightPole, isEn)} (Δ {d.delta} pts)
+                {rhetoricWord} {formatAxisPole(d.rhetoricLeftPercent, d.leftPole, d.rightPole, LANG)} →{' '}
+                {ui.practiceWord} {formatAxisPole(d.practiceLeftPercent, d.leftPole, d.rightPole, LANG)} (Δ {d.delta} pts)
               </li>
             ))}
           </ul>

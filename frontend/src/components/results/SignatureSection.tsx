@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type { Axis, AxisOutlier, AxisResult, AxisTension } from '../../types/quiz';
 
 interface SignatureSectionProps {
@@ -13,12 +14,20 @@ interface SignatureSectionProps {
 // Onde o perfil destoa do catalogo e onde ele se confunde com a media.
 // A regua mostra a distancia — que e o proprio dado — em vez de so citar o numero.
 export function SignatureSection({ unusual, common, tension, axes, results }: SignatureSectionProps) {
-  const isEn = LANG.startsWith('en');
+  const eyebrow = pickLocale({
+    pt: 'ASSINATURA DO PERFIL · DISTINÇÃO & TENSIONAMENTO',
+    en: 'PROFILE SIGNATURE · DISTINCTION & TENSION',
+    es: 'FIRMA DEL PERFIL · DISTINCIÓN Y TENSIÓN',
+    de: 'PROFILSIGNATUR · UNTERSCHEIDUNG & SPANNUNG',
+    it: 'FIRMA DEL PROFILO · DISTINZIONE & TENSIONE',
+    ru: 'ПОДПИСЬ ПРОФИЛЯ · ОТЛИЧИЕ И НАПРЯЖЕНИЕ',
+    fr: 'SIGNATURE DU PROFIL · DISTINCTION & TENSION'
+  });
   return (
     <section className="e-panel" id="assinatura" data-reveal>
       <div className="e-sec-head">
         <div>
-          <p className="e-eyebrow">{isEn ? 'PROFILE SIGNATURE · DISTINCTION & TENSION' : 'ASSINATURA DO PERFIL · DISTINÇÃO & TENSÃO'}</p>
+          <p className="e-eyebrow">{eyebrow}</p>
           <h2 className="e-sec-title">
             {t.signatureTitle}
           </h2>

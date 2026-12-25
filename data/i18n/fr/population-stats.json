@@ -1,0 +1,19 @@
+{
+  "brazilLabel": "Public Brésilien (WVS · LAPOP · FGV)",
+  "globalLabel": "Moyenne Mondiale (WVS Vague 7 · 90 pays)",
+  "findings": {
+    "estrutura": "Au Brésil (LAPOP N = 1 526 ; FGV CPDOC), les électeurs soutiennent l’autonomie locale des municipalités et États tout en attendant une coordination fédérale en santé et éducation (moyenne 56 % Fédéral).",
+    "representacao": "Selon LAPOP AmericasBarometer (N = 1 526) et WVS Vague 7 Brésil (N = 1 762), environ trois quarts plébiscitent démocratie et élections libres (moyenne 74 %), malgré une faible confiance dans les partis.",
+    "poder": "Face à l’insécurité urbaine, WVS Vague 7 Brésil (N = 1 762), LAPOP et FBSP relèvent une forte demande de fermeté policière et pénale (moyenne 66 % Sécurité contre 57 % dans le monde).",
+    "imigracao": "Dans WVS Vague 7 Brésil (N = 1 762), l’accueil culturel de la migration humanitaire s’accompagne d’attentes d’intégration par le travail (53 % Multiculturel / 47 % Assimilation), au-dessus de l’ouverture mondiale.",
+    "geopolitica": "D’après les estimations WVS Vague 7 + EVS Joint (2017–2023) et FGV CPDOC, le public brésilien privilégie diplomatie pacifique et défense territoriale sobre (34 % Militariste contre 41 % mondial).",
+    "soberania": "Les données WVS Vague 7 + EVS Joint (2017–2023) et LAPOP montrent un équilibre entre soutien aux accords mondiaux et défense ferme de la souveraineté constitutionnelle (56 % Souverainiste ; 58 % mondial).",
+    "economia": "Dans WVS Vague 7 Brésil (N = 1 762), LAPOP (N = 1 526) et FGV IBRE, une nette majorité soutient santé et école publiques gratuites, retraites et redistribution (61 % Public contre 55 % mondial).",
+    "controle": "Les données WVS Vague 7 Brésil (N = 1 762) et ISSP/FGV IBRE reflètent un soutien majoritaire aux protections du travail, à l’encadrement des tarifs essentiels et au pilotage public (63 % Planification).",
+    "comercio": "Selon Pew Research et FGV IBRE, tout en valorisant les exportations, le public tend à protéger l’industrie et l’emploi nationaux face aux importations (moyenne 58 % Protectionnisme).",
+    "religiao": "Dans WVS Vague 7 Brésil (N = 1 762) et Pew Research, plus des deux tiers accordent une forte place à la religion dans la vie civique tout en défendant la liberté de culte (66 % Confessionnel vs 52 % mondial).",
+    "moral": "Résultat classique de WVS Vague 7 (N = 1 762) et LAPOP : tout en soutenant l’État social économique, la majorité conserve des repères traditionnels sur famille, avortement et drogues (68 % Traditionaliste).",
+    "ecologia": "Les estimations WVS Vague 7 + EVS Joint (2017–2023) et FGV IBRE montrent un soutien majoritaire à la protection environnementale même avec un léger coût de croissance (61 % Préservation vs 59 % mondial).",
+    "tecnociencia": "Les données WVS Vague 7 + EVS Joint (2017–2023) et Pew Research indiquent un optimisme modéré pour les percées médicales (54 % Accélération ; 56 % mondial) associé à une forte exigence de garde-fous sur IA et génétique."
+  }
+}

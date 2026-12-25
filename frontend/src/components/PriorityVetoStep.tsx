@@ -1,4 +1,5 @@
-import { LANG, t } from '../i18n';
+import { t } from '../i18n';
+import { pickLocale } from '../i18n/pickLocale';
 import type { Axis } from '../types/quiz';
 import { AxisIcon } from './AxisIcon';
 
@@ -17,6 +18,93 @@ interface PriorityVetoStepProps {
 export const MAX_PRIORITIES = 3;
 export const MAX_VETOS = 2;
 
+const PRIO_COPY = {
+  pt: {
+    badge: 'Escolha opcional',
+    section: 'Prioridades e Limites',
+    title: 'Quais temas importam mais para você ou não têm acordo?',
+    sub: 'Sem marcar nada, todos os 13 temas têm o mesmo peso. Marque até 3 prioridades (valem quase o dobro) ou até 2 limites que você não aceita negociar. Se quiser, pule esta etapa.',
+    prioCount: (n: number) => `Prioridades: ${n}/${MAX_PRIORITIES}`,
+    vetoCount: (n: number) => `Inegociáveis: ${n}/${MAX_VETOS}`,
+    prioBtn: 'Prioridade',
+    vetoBtn: 'Inegociável',
+    skip: 'Pular etapa',
+    cont: 'Continuar'
+  },
+  en: {
+    badge: 'Optional calibration',
+    section: 'Salience & Veto Gates',
+    title: 'Which topics matter most to your vote—or are non-negotiable?',
+    sub: 'By default all 13 axes count proportionally. Mark up to 3 top priorities (×1.75 weight) or up to 2 deal-breakers (strong penalty for opposite candidates). Or skip cleanly.',
+    prioCount: (n: number) => `Priorities: ${n}/${MAX_PRIORITIES}`,
+    vetoCount: (n: number) => `Non-negotiables: ${n}/${MAX_VETOS}`,
+    prioBtn: 'Priority',
+    vetoBtn: 'Deal-breaker',
+    skip: 'Skip step',
+    cont: 'Continue'
+  },
+  es: {
+    badge: 'Calibración opcional',
+    section: 'Prioridades y Vetos',
+    title: '¿Qué temas pesan más en tu decisión — o no son negociables?',
+    sub: 'Por defecto todos los 13 ejes cuentan de forma proporcional. Marca hasta 3 prioridades (peso ×1,75) o hasta 2 límites innegociables. O salta este paso.',
+    prioCount: (n: number) => `Prioridades: ${n}/${MAX_PRIORITIES}`,
+    vetoCount: (n: number) => `Innegociables: ${n}/${MAX_VETOS}`,
+    prioBtn: 'Prioridad',
+    vetoBtn: 'Innegociable',
+    skip: 'Saltar paso',
+    cont: 'Continuar'
+  },
+  de: {
+    badge: 'Optionale Kalibrierung',
+    section: 'Prioritäten & Vetos',
+    title: 'Welche Themen sind für dich entscheidend — oder nicht verhandelbar?',
+    sub: 'Standardmäßig zählen alle 13 Achsen gleichgewichtig. Markiere bis zu 3 Prioritäten (×1,75 Gewicht) oder bis zu 2 Ausschlusskriterien (Veto). Oder überspringe diesen Schritt.',
+    prioCount: (n: number) => `Prioritäten: ${n}/${MAX_PRIORITIES}`,
+    vetoCount: (n: number) => `Unverhandelbar: ${n}/${MAX_VETOS}`,
+    prioBtn: 'Priorität',
+    vetoBtn: 'Ausschluss',
+    skip: 'Überspringen',
+    cont: 'Weiter'
+  },
+  it: {
+    badge: 'Calibrazione opzionale',
+    section: 'Priorità e Veti',
+    title: 'Quali temi contano di più per te — o non sono negoziabili?',
+    sub: 'Di base tutti i 13 assi pesano in modo proporzionale. Segna fino a 3 priorità (peso ×1,75) o fino a 2 punti non negoziabili. Oppure salta.',
+    prioCount: (n: number) => `Priorità: ${n}/${MAX_PRIORITIES}`,
+    vetoCount: (n: number) => `Non negoziabili: ${n}/${MAX_VETOS}`,
+    prioBtn: 'Priorità',
+    vetoBtn: 'Non negoziabile',
+    skip: 'Salta passaggio',
+    cont: 'Continua'
+  },
+  ru: {
+    badge: 'Необязательная настройка',
+    section: 'Приоритеты и вето',
+    title: 'Какие темы для вас важнее всего или не подлежат компромиссу?',
+    sub: 'По умолчанию все 13 осей учитываются пропорционально. Отметьте до 3 приоритетов (вес ×1,75) или до 2 принципиальных вето. Или пропустите шаг.',
+    prioCount: (n: number) => `Приоритеты: ${n}/${MAX_PRIORITIES}`,
+    vetoCount: (n: number) => `Неприемлемо: ${n}/${MAX_VETOS}`,
+    prioBtn: 'Приоритет',
+    vetoBtn: 'Вето',
+    skip: 'Пропустить',
+    cont: 'Продолжить'
+  },
+  fr: {
+    badge: 'Calibration optionnelle',
+    section: 'Priorités & Vetos',
+    title: 'Quels thèmes comptent le plus pour vous — ou sont non négociables ?',
+    sub: 'Par défaut, les 13 axes comptent de manière proportionnelle. Cochez jusqu’à 3 priorités (poids ×1,75) ou 2 lignes rouges non négociables. Ou passez cette étape.',
+    prioCount: (n: number) => `Priorités : ${n}/${MAX_PRIORITIES}`,
+    vetoCount: (n: number) => `Lignes rouges : ${n}/${MAX_VETOS}`,
+    prioBtn: 'Priorité',
+    vetoBtn: 'Ligne rouge',
+    skip: 'Passer',
+    cont: 'Continuer'
+  }
+} as const;
+
 export function PriorityVetoStep({
   axes,
   priorities,
@@ -28,7 +116,7 @@ export function PriorityVetoStep({
   onSkip,
   onBack
 }: PriorityVetoStepProps) {
-  const isEn = LANG === 'en';
+  const c = pickLocale(PRIO_COPY);
   const prioSet = new Set(priorities);
   const vetoSet = new Set(vetos);
 
@@ -38,32 +126,14 @@ export function PriorityVetoStep({
         <article className="question-card e-prio-card" aria-labelledby="prio-title">
           <header className="question-card-header">
             <p className="e-tradeoff-kicker">
-              <span className="e-tradeoff-badge">
-                {isEn ? 'Optional calibration' : 'Escolha opcional'}
-              </span>
-              <span>{isEn ? 'Salience & Veto Gates' : 'Prioridades e Limites'}</span>
+              <span className="e-tradeoff-badge">{c.badge}</span>
+              <span>{c.section}</span>
             </p>
-            <h2 id="prio-title">
-              {isEn
-                ? 'Which topics matter most to your vote—or are non-negotiable?'
-                : 'Quais temas importam mais para você ou não têm acordo?'}
-            </h2>
-            <p className="e-tradeoff-sub">
-              {isEn
-                ? 'By default all 13 axes count proportionally. Mark up to 3 top priorities (×1.75 weight) or up to 2 deal-breakers (strong penalty for opposite candidates). Or skip cleanly.'
-                : 'Sem marcar nada, todos os 13 temas têm o mesmo peso. Marque até 3 prioridades (valem quase o dobro) ou até 2 limites que você não aceita negociar. Se quiser, pule esta etapa.'}
-            </p>
+            <h2 id="prio-title">{c.title}</h2>
+            <p className="e-tradeoff-sub">{c.sub}</p>
             <div className="e-prio-counters" aria-live="polite">
-              <span className="e-prio-count is-prio">
-                {isEn
-                  ? `Priorities: ${priorities.length}/${MAX_PRIORITIES}`
-                  : `Prioridades: ${priorities.length}/${MAX_PRIORITIES}`}
-              </span>
-              <span className="e-prio-count is-veto">
-                {isEn
-                  ? `Non-negotiables: ${vetos.length}/${MAX_VETOS}`
-                  : `Inegociáveis: ${vetos.length}/${MAX_VETOS}`}
-              </span>
+              <span className="e-prio-count is-prio">{c.prioCount(priorities.length)}</span>
+              <span className="e-prio-count is-veto">{c.vetoCount(vetos.length)}</span>
             </div>
           </header>
 
@@ -96,7 +166,7 @@ export function PriorityVetoStep({
                       disabled={disabled || prioLimitHit}
                       onClick={() => onTogglePriority(ax.id)}
                     >
-                      {isEn ? 'Priority' : 'Prioridade'}
+                      {c.prioBtn}
                     </button>
                     <button
                       type="button"
@@ -105,7 +175,7 @@ export function PriorityVetoStep({
                       disabled={disabled || vetoLimitHit}
                       onClick={() => onToggleVeto(ax.id)}
                     >
-                      {isEn ? 'Deal-breaker' : 'Inegociável'}
+                      {c.vetoBtn}
                     </button>
                   </div>
                 </div>
@@ -124,10 +194,10 @@ export function PriorityVetoStep({
           {t.back}
         </button>
         <button className="secondary-button" type="button" onClick={onSkip} disabled={disabled}>
-          {isEn ? 'Skip step' : 'Pular etapa'}
+          {c.skip}
         </button>
         <button className="primary-button" type="button" onClick={onContinue} disabled={disabled}>
-          {isEn ? 'Continue' : 'Continuar'}
+          {c.cont}
           <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M5 12h14" />
             <path d="m13 6 6 6-6 6" />

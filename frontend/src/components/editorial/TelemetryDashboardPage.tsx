@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { HOME_AXES } from '../../data/homeAxes';
-import { INTL_LOCALE, LANG, langPrefix, t } from '../../i18n';
+import { INTL_LOCALE, LANG, langPrefix, t, type Lang } from '../../i18n';
+import { pickLocale, resolveLang7 } from '../../i18n/pickLocale';
 import { localFetchCompareCatalog } from '../../services/localEngine';
 import type { Axis, CompareItem, QuizVariant } from '../../types/quiz';
-import { AXIS_PILLARS, AXIS_SHORT_CODE } from '../../utils/axisPillars';
+import { AXIS_PILLARS, AXIS_SHORT_CODE, getPillarText } from '../../utils/axisPillars';
 import { resolveIdeologyColor } from '../../utils/ideologyColors';
 import { Radar13D } from './Radar13D';
 import { ArrowIcon, CsvIcon, DownloadIcon, RefreshIcon } from './primitives';
@@ -62,18 +63,18 @@ interface TelemetryDashboardPageProps {
 
 const API_URL = (import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '');
 
-const PERIOD_OPTIONS: Array<{ value: DaysFilter; pt: string; en: string }> = [
-  { value: '7', pt: '7 dias', en: '7 days' },
-  { value: '30', pt: '30 dias', en: '30 days' },
-  { value: '90', pt: '90 dias', en: '90 days' },
-  { value: 'all', pt: 'Tudo', en: 'All time' }
+const PERIOD_OPTIONS: Array<{ value: DaysFilter; labels: Record<Lang, string> }> = [
+  { value: '7', labels: { pt: '7 dias', en: '7 days', es: '7 días', de: '7 Tage', it: '7 giorni', ru: '7 дней', fr: '7 jours' } },
+  { value: '30', labels: { pt: '30 dias', en: '30 days', es: '30 días', de: '30 Tage', it: '30 giorni', ru: '30 дней', fr: '30 jours' } },
+  { value: '90', labels: { pt: '90 dias', en: '90 days', es: '90 días', de: '90 Tage', it: '90 giorni', ru: '90 дней', fr: '90 jours' } },
+  { value: 'all', labels: { pt: 'Tudo', en: 'All time', es: 'Todo', de: 'Gesamt', it: 'Tutto', ru: 'Всё время', fr: 'Tout' } }
 ];
 
-const VARIANT_OPTIONS: Array<{ value: VariantFilter; pt: string; en: string }> = [
-  { value: 'all', pt: 'Todos', en: 'All' },
-  { value: 'short', pt: '39+4', en: '39+4' },
-  { value: 'extended', pt: '52+5', en: '52+5' },
-  { value: 'extreme', pt: '260+6', en: '260+6' }
+const VARIANT_OPTIONS: Array<{ value: VariantFilter; labels: Record<Lang, string> }> = [
+  { value: 'all', labels: { pt: 'Todos', en: 'All', es: 'Todos', de: 'Alle', it: 'Tutti', ru: 'Все', fr: 'Tous' } },
+  { value: 'short', labels: { pt: '39+4', en: '39+4', es: '39+4', de: '39+4', it: '39+4', ru: '39+4', fr: '39+4' } },
+  { value: 'extended', labels: { pt: '52+5', en: '52+5', es: '52+5', de: '52+5', it: '52+5', ru: '52+5', fr: '52+5' } },
+  { value: 'extreme', labels: { pt: '260+6', en: '260+6', es: '260+6', de: '260+6', it: '260+6', ru: '260+6', fr: '260+6' } }
 ];
 
 function formatDuration(seconds: number): string {
@@ -190,46 +191,157 @@ function triggerDownload(blob: Blob, filename: string): void {
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-function storageBadgeLabel(source: TelemetryStorageSource | null, isPt: boolean): string {
+function storageBadgeLabel(source: TelemetryStorageSource | null, lang: Lang): string {
   if (source === 'redis') return 'Vercel KV';
   if (source === 'local-ndjson') return 'Local NDJSON';
-  if (source === 'empty') return isPt ? 'Sem registros' : 'Empty store';
-  return isPt ? 'Conectando...' : 'Connecting...';
+  if (source === 'empty') {
+    return pickLocale(
+      {
+        pt: 'Sem registros',
+        en: 'Empty store',
+        es: 'Sin registros',
+        de: 'Leer',
+        it: 'Nessun dato',
+        ru: 'Нет записей',
+        fr: 'Vide'
+      },
+      lang
+    );
+  }
+  return pickLocale(
+    {
+      pt: 'Conectando...',
+      en: 'Connecting...',
+      es: 'Conectando...',
+      de: 'Verbinde...',
+      it: 'Connessione...',
+      ru: 'Подключение...',
+      fr: 'Connexion...'
+    },
+    lang
+  );
 }
 
-function variantDisplayLabel(variant: 'short' | 'extended' | 'extreme', isPt: boolean): string {
-  if (variant === 'short') return isPt ? 'Rápido · 39+4' : 'Quick · 39+4';
-  if (variant === 'extended') return isPt ? 'Padrão · 52+5' : 'Standard · 52+5';
-  return isPt ? 'Auditoria · 260+6' : 'Full Audit · 260+6';
+function variantDisplayLabel(variant: 'short' | 'extended' | 'extreme', lang: Lang): string {
+  if (variant === 'short') {
+    return pickLocale(
+      {
+        pt: 'Rápido · 39+4',
+        en: 'Quick · 39+4',
+        es: 'Rápido · 39+4',
+        de: 'Schnell · 39+4',
+        it: 'Rapido · 39+4',
+        ru: 'Быстрый · 39+4',
+        fr: 'Rapide · 39+4'
+      },
+      lang
+    );
+  }
+  if (variant === 'extended') {
+    return pickLocale(
+      {
+        pt: 'Padrão · 52+5',
+        en: 'Standard · 52+5',
+        es: 'Estándar · 52+5',
+        de: 'Standard · 52+5',
+        it: 'Standard · 52+5',
+        ru: 'Стандарт · 52+5',
+        fr: 'Standard · 52+5'
+      },
+      lang
+    );
+  }
+  return pickLocale(
+    {
+      pt: 'Auditoria · 260+6',
+      en: 'Full Audit · 260+6',
+      es: 'Auditoría · 260+6',
+      de: 'Voll-Audit · 260+6',
+      it: 'Audit · 260+6',
+      ru: 'Аудит · 260+6',
+      fr: 'Audit complet · 260+6'
+    },
+    lang
+  );
 }
 
-function bucketLabel(raw: string, isPt: boolean): string {
+function bucketLabel(raw: string, lang: Lang): string {
   const norm = raw.trim().toLowerCase();
-  if (norm === 'other' || norm === 'outros' || norm === 'outras') return isPt ? 'Outros' : 'Other';
-  if (norm === 'suppressed' || norm === 'suprimido') return isPt ? 'Suprimido (k < 5)' : 'Suppressed (k < 5)';
-  if (norm === 'unknown' || norm === 'desconhecido') return isPt ? 'Desconhecido' : 'Unknown';
+  if (norm === 'other' || norm === 'outros' || norm === 'outras') {
+    return pickLocale({ pt: 'Outros', en: 'Other', es: 'Otros', de: 'Sonstige', it: 'Altro', ru: 'Другие', fr: 'Autres' }, lang);
+  }
+  if (norm === 'suppressed' || norm === 'suprimido') {
+    return pickLocale(
+      {
+        pt: 'Suprimido (k < 5)',
+        en: 'Suppressed (k < 5)',
+        es: 'Suprimido (k < 5)',
+        de: 'Unterdrückt (k < 5)',
+        it: 'Soppresso (k < 5)',
+        ru: 'Скрыто (k < 5)',
+        fr: 'Masqué (k < 5)'
+      },
+      lang
+    );
+  }
+  if (norm === 'unknown' || norm === 'desconhecido') {
+    return pickLocale({ pt: 'Desconhecido', en: 'Unknown', es: 'Desconocido', de: 'Unbekannt', it: 'Sconosciuto', ru: 'Неизвестно', fr: 'Inconnu' }, lang);
+  }
   if (norm === 'desktop') return 'Desktop';
-  if (norm === 'mobile') return isPt ? 'Celular' : 'Mobile';
+  if (norm === 'mobile') {
+    return pickLocale({ pt: 'Celular', en: 'Mobile', es: 'Móvil', de: 'Mobil', it: 'Mobile', ru: 'Смартфон', fr: 'Mobile' }, lang);
+  }
   if (norm === 'tablet') return 'Tablet';
-  if (norm === 'centro' || norm === 'center' || norm === 'centre') return isPt ? 'Centro' : 'Center';
-  if (norm === 'esquerda' || norm === 'left') return isPt ? 'Esquerda' : 'Left';
-  if (norm === 'direita' || norm === 'right') return isPt ? 'Direita' : 'Right';
-  if (norm === 'centro-esquerda' || norm === 'center-left') return isPt ? 'Centro-Esquerda' : 'Center-Left';
-  if (norm === 'centro-direita' || norm === 'center-right') return isPt ? 'Centro-Direita' : 'Center-Right';
+  if (norm === 'centro' || norm === 'center' || norm === 'centre') {
+    return pickLocale({ pt: 'Centro', en: 'Center', es: 'Centro', de: 'Mitte', it: 'Centro', ru: 'Центр', fr: 'Centre' }, lang);
+  }
+  if (norm === 'esquerda' || norm === 'left') {
+    return pickLocale({ pt: 'Esquerda', en: 'Left', es: 'Izquierda', de: 'Links', it: 'Sinistra', ru: 'Левые', fr: 'Gauche' }, lang);
+  }
+  if (norm === 'direita' || norm === 'right') {
+    return pickLocale({ pt: 'Direita', en: 'Right', es: 'Derecha', de: 'Rechts', it: 'Destra', ru: 'Правые', fr: 'Droite' }, lang);
+  }
+  if (norm === 'centro-esquerda' || norm === 'center-left') {
+    return pickLocale(
+      { pt: 'Centro-Esquerda', en: 'Center-Left', es: 'Centroizquierda', de: 'Mitte-Links', it: 'Centro-sinistra', ru: 'Левоцентристы', fr: 'Centre gauche' },
+      lang
+    );
+  }
+  if (norm === 'centro-direita' || norm === 'center-right') {
+    return pickLocale(
+      { pt: 'Centro-Direita', en: 'Center-Right', es: 'Centroderecha', de: 'Mitte-Rechts', it: 'Centro-destra', ru: 'Правоцентристы', fr: 'Centre droit' },
+      lang
+    );
+  }
   if (norm === 'esquerda radical' || norm === 'radical left' || norm === 'far-left') {
-    return isPt ? 'Esquerda Radical' : 'Radical Left';
+    return pickLocale(
+      { pt: 'Esquerda Radical', en: 'Radical Left', es: 'Izquierda radical', de: 'Radikale Linke', it: 'Sinistra radicale', ru: 'Радикальные левые', fr: 'Gauche radicale' },
+      lang
+    );
   }
   if (norm === 'extrema direita' || norm === 'far-right' || norm === 'far right') {
-    return isPt ? 'Extrema Direita' : 'Far-Right';
+    return pickLocale(
+      { pt: 'Extrema Direita', en: 'Far-Right', es: 'Extrema derecha', de: 'Rechtsaußen', it: 'Estrema destra', ru: 'Ультраправые', fr: 'Extrême droite' },
+      lang
+    );
   }
   if (norm === 'terceira posição' || norm === 'terceira posicao' || norm === 'third position') {
-    return isPt ? 'Terceira Posição' : 'Third Position';
+    return pickLocale(
+      { pt: 'Terceira Posição', en: 'Third Position', es: 'Tercera posición', de: 'Dritte Position', it: 'Terza posizione', ru: 'Третья позиция', fr: 'Troisième voie' },
+      lang
+    );
   }
   if (norm === 'libertário' || norm === 'libertario' || norm === 'libertarian') {
-    return isPt ? 'Libertário' : 'Libertarian';
+    return pickLocale(
+      { pt: 'Libertário', en: 'Libertarian', es: 'Libertario', de: 'Libertär', it: 'Libertario', ru: 'Либертарианцы', fr: 'Libertarien' },
+      lang
+    );
   }
   if (norm === 'anarquismo' || norm === 'anarchist' || norm === 'anarquista') {
-    return isPt ? 'Anarquismo' : 'Anarchism';
+    return pickLocale(
+      { pt: 'Anarquismo', en: 'Anarchism', es: 'Anarquismo', de: 'Anarchismus', it: 'Anarchismo', ru: 'Анархизм', fr: 'Anarchisme' },
+      lang
+    );
   }
   return raw;
 }
@@ -240,7 +352,7 @@ export function TelemetryDashboardPage({
   onNavigateLegal,
   onStartQuiz
 }: TelemetryDashboardPageProps) {
-  const isPt = LANG === 'pt';
+  const lang7 = resolveLang7(LANG);
   const base = langPrefix(LANG);
   const intlLocale = INTL_LOCALE[LANG] ?? 'en-US';
 
@@ -319,7 +431,20 @@ export function TelemetryDashboardPage({
       })
       .then((json) => {
         if (!json || !json.stats) {
-          throw new Error(isPt ? 'Resposta inválida do servidor.' : 'Invalid server response.');
+          throw new Error(
+            pickLocale(
+              {
+                pt: 'Resposta inválida do servidor.',
+                en: 'Invalid server response.',
+                es: 'Respuesta no válida del servidor.',
+                de: 'Ungültige Serverantwort.',
+                it: 'Risposta del server non valida.',
+                ru: 'Некорректный ответ сервера.',
+                fr: 'Réponse invalide du serveur.'
+              },
+              lang7
+            )
+          );
         }
         setPayload(json);
       })
@@ -328,9 +453,18 @@ export function TelemetryDashboardPage({
         const msg = err instanceof Error ? err.message : String(err);
         setError(
           msg ||
-            (isPt
-              ? 'Não foi possível carregar os agregados de telemetria.'
-              : 'Could not load telemetry aggregates.')
+            pickLocale(
+              {
+                pt: 'Não foi possível carregar os agregados de telemetria.',
+                en: 'Could not load telemetry aggregates.',
+                es: 'No se pudieron cargar los agregados de telemetría.',
+                de: 'Telemetrie-Aggregate konnten nicht geladen werden.',
+                it: 'Impossibile caricare gli aggregati di telemetria.',
+                ru: 'Не удалось загрузить агрегированные данные телеметрии.',
+                fr: 'Impossible de charger les agrégats de télémétrie.'
+              },
+              lang7
+            )
         );
       })
       .finally(() => {
@@ -340,7 +474,7 @@ export function TelemetryDashboardPage({
       });
 
     return () => controller.abort();
-  }, [days, variant, reloadTick, isPt]);
+  }, [days, variant, reloadTick, lang7]);
 
   const stats = payload?.stats ?? null;
   const source = payload?.source ?? null;
@@ -431,7 +565,18 @@ export function TelemetryDashboardPage({
       if (!token) {
         setAdminFeedback({
           tone: 'error',
-          message: isPt ? 'Informe o token Bearer administrativo.' : 'Enter the admin Bearer token.'
+          message: pickLocale(
+            {
+              pt: 'Informe o token Bearer administrativo.',
+              en: 'Enter the admin Bearer token.',
+              es: 'Ingresa el token Bearer de administrador.',
+              de: 'Admin-Bearer-Token eingeben.',
+              it: 'Inserisci il token Bearer amministrativo.',
+              ru: 'Введите административный Bearer-токен.',
+              fr: 'Saisissez le jeton Bearer administrateur.'
+            },
+            lang7
+          )
         });
         return;
       }
@@ -446,18 +591,36 @@ export function TelemetryDashboardPage({
         if (res.status === 401 || res.status === 403) {
           setAdminFeedback({
             tone: 'error',
-            message: isPt
-              ? `Não autorizado (${res.status}): token Bearer inválido ou sem permissão.`
-              : `Unauthorized (${res.status}): invalid or rejected Bearer token.`
+            message: pickLocale(
+              {
+                pt: `Não autorizado (${res.status}): token Bearer inválido ou sem permissão.`,
+                en: `Unauthorized (${res.status}): invalid or rejected Bearer token.`,
+                es: `No autorizado (${res.status}): token Bearer inválido o sin permiso.`,
+                de: `Nicht autorisiert (${res.status}): ungültiges Bearer-Token.`,
+                it: `Non autorizzato (${res.status}): token Bearer non valido.`,
+                ru: `Нет доступа (${res.status}): недействительный Bearer-токен.`,
+                fr: `Non autorisé (${res.status}) : jeton Bearer invalide ou refusé.`
+              },
+              lang7
+            )
           });
           return;
         }
         if (res.status === 503) {
           setAdminFeedback({
             tone: 'error',
-            message: isPt
-              ? 'Exportação bruta indisponível (503): token administrativo não configurado no servidor.'
-              : 'Raw export unavailable (503): admin token is not configured on the server.'
+            message: pickLocale(
+              {
+                pt: 'Exportação bruta indisponível (503): token administrativo não configurado no servidor.',
+                en: 'Raw export unavailable (503): admin token is not configured on the server.',
+                es: 'Exportación bruta no disponible (503): token de administrador no configurado.',
+                de: 'Rohdatenexport nicht verfügbar (503): Admin-Token nicht konfiguriert.',
+                it: 'Esportazione grezza non disponibile (503): token admin non configurato.',
+                ru: 'Сырой экспорт недоступен (503): токен администратора не настроен на сервере.',
+                fr: 'Export brut indisponible (503) : jeton administrateur non configuré.'
+              },
+              lang7
+            )
           });
           return;
         }
@@ -471,23 +634,46 @@ export function TelemetryDashboardPage({
         }
         const blob = await res.blob();
         triggerDownload(blob, `polus-telemetry-raw.${format}`);
+        const fmtUpper = format.toUpperCase();
         setAdminFeedback({
           tone: 'ok',
-          message: isPt
-            ? `Exportação ${format.toUpperCase()} concluída.`
-            : `${format.toUpperCase()} export downloaded.`
+          message: pickLocale(
+            {
+              pt: `Exportação ${fmtUpper} concluída.`,
+              en: `${fmtUpper} export downloaded.`,
+              es: `Exportación ${fmtUpper} descargada.`,
+              de: `${fmtUpper}-Export heruntergeladen.`,
+              it: `Esportazione ${fmtUpper} scaricata.`,
+              ru: `Экспорт ${fmtUpper} загружен.`,
+              fr: `Export ${fmtUpper} téléchargé.`
+            },
+            lang7
+          )
         });
       } catch (err) {
         const msg = err instanceof Error ? err.message : String(err);
         setAdminFeedback({
           tone: 'error',
-          message: msg || (isPt ? 'Falha de rede na exportação.' : 'Network error during export.')
+          message:
+            msg ||
+            pickLocale(
+              {
+                pt: 'Falha de rede na exportação.',
+                en: 'Network error during export.',
+                es: 'Error de red durante la exportación.',
+                de: 'Netzwerkfehler beim Export.',
+                it: 'Errore di rete durante l’esportazione.',
+                ru: 'Сетевая ошибка при экспорте.',
+                fr: 'Erreur réseau lors de l’export.'
+              },
+              lang7
+            )
         });
       } finally {
         setAdminBusy(null);
       }
     },
-    [adminToken, isPt]
+    [adminToken, lang7]
   );
 
   const formattedUpdatedAt = useMemo(() => {
@@ -519,58 +705,183 @@ export function TelemetryDashboardPage({
           <div className="e-crumb-row">
             <nav className="e-crumb" aria-label="Breadcrumb">
               <button type="button" onClick={onBackHome}>
-                {BREADCRUMB_HOME[LANG]}
+                {BREADCRUMB_HOME[lang7]}
               </button>
               <span aria-hidden="true">/</span>
-              <span>{isPt ? 'Observatório de Dados' : 'Data Observatory'}</span>
+              <span>
+                {pickLocale(
+                  {
+                    pt: 'Observatório de Dados',
+                    en: 'Data Observatory',
+                    es: 'Observatorio de Datos',
+                    de: 'Daten-Observatorium',
+                    it: 'Osservatorio Dati',
+                    ru: 'Обсерватория данных',
+                    fr: 'Observatoire des données'
+                  },
+                  lang7
+                )}
+              </span>
             </nav>
             <div className="e-obs-dash-badges">
               <span className="e-crumb-tag">
-                {isPt ? 'LGPD ART. 12 · ANÔNIMO' : 'LGPD ART. 12 · ANONYMOUS'}
+                {pickLocale(
+                  {
+                    pt: 'LGPD ART. 12 · ANÔNIMO',
+                    en: 'LGPD ART. 12 · ANONYMOUS',
+                    es: 'LGPD ART. 12 · ANÓNIMO',
+                    de: 'LGPD ART. 12 · ANONYM',
+                    it: 'LGPD ART. 12 · ANONIMO',
+                    ru: 'LGPD СТ. 12 · АНОНИМНО',
+                    fr: 'LGPD ART. 12 · ANONYME'
+                  },
+                  lang7
+                )}
               </span>
               <span
                 className={`e-obs-source-badge ${source === 'redis' ? 'is-kv' : source === 'local-ndjson' ? 'is-ndjson' : 'is-empty'}`}
               >
                 <span className="e-obs-source-dot" aria-hidden="true" />
-                {storageBadgeLabel(source, isPt)}
+                {storageBadgeLabel(source, lang7)}
               </span>
             </div>
           </div>
 
-          <h1>{isPt ? 'Observatório Público de Dados 13D' : '13D Public Data Observatory'}</h1>
+          <h1>
+            {pickLocale(
+              {
+                pt: 'Observatório Público de Dados 13D',
+                en: '13D Public Data Observatory',
+                es: 'Observatorio Público de Datos 13D',
+                de: 'Öffentliches 13D-Datenobservatorium',
+                it: 'Osservatorio Pubblico Dati 13D',
+                ru: 'Публичная обсерватория данных 13D',
+                fr: 'Observatoire public de données 13D'
+              },
+              lang7
+            )}
+          </h1>
           <p className="e-obs-dash-lead">
-            {isPt ? (
-              <>
-                Agregados estatísticos anônimos e públicos de sessões consentidas nos 13 eixos ortogonais do Polus —
-                sem identificadores pessoais, em conformidade com a{' '}
-                <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
-                  Política de Privacidade (LGPD)
-                </a>{' '}
-                e os{' '}
-                <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
-                  Termos de Uso
-                </a>
-                .
-              </>
-            ) : (
-              <>
-                Public anonymous statistical aggregates from opted-in sessions across the 13 orthogonal Polus axes —
-                zero personal identifiers, governed by our{' '}
-                <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
-                  Privacy Policy (LGPD)
-                </a>{' '}
-                and{' '}
-                <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
-                  Terms of Use
-                </a>
-                .
-              </>
+            {pickLocale(
+              {
+                pt: (
+                  <>
+                    Agregados estatísticos anônimos e públicos de sessões consentidas nos 13 eixos ortogonais do Polus —
+                    sem identificadores pessoais, em conformidade com a{' '}
+                    <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
+                      Política de Privacidade (LGPD)
+                    </a>{' '}
+                    e os{' '}
+                    <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
+                      Termos de Uso
+                    </a>
+                    .
+                  </>
+                ),
+                en: (
+                  <>
+                    Public anonymous statistical aggregates from opted-in sessions across the 13 orthogonal Polus axes —
+                    zero personal identifiers, governed by our{' '}
+                    <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
+                      Privacy Policy (LGPD)
+                    </a>{' '}
+                    and{' '}
+                    <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
+                      Terms of Use
+                    </a>
+                    .
+                  </>
+                ),
+                es: (
+                  <>
+                    Agregados estadísticos anónimos y públicos de sesiones con consentimiento en los 13 ejes ortogonales de Polus —
+                    sin identificadores personales, conforme a nuestra{' '}
+                    <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
+                      Política de Privacidad (LGPD)
+                    </a>{' '}
+                    y los{' '}
+                    <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
+                      Términos de Uso
+                    </a>
+                    .
+                  </>
+                ),
+                de: (
+                  <>
+                    Öffentliche anonyme Statistik-Aggregate aus freigegebenen Sitzungen über die 13 orthogonalen Polus-Achsen —
+                    ohne Personenkennungen, gemäß unserer{' '}
+                    <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
+                      Datenschutzrichtlinie (LGPD)
+                    </a>{' '}
+                    und den{' '}
+                    <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
+                      Nutzungsbedingungen
+                    </a>
+                    .
+                  </>
+                ),
+                it: (
+                  <>
+                    Aggregati statistici anonimi e pubblici di sessioni autorizzate sui 13 assi ortogonali Polus —
+                    zero identificatori personali, regolati dalla{' '}
+                    <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
+                      Privacy Policy (LGPD)
+                    </a>{' '}
+                    e dai{' '}
+                    <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
+                      Termini di Servizio
+                    </a>
+                    .
+                  </>
+                ),
+                ru: (
+                  <>
+                    Публичная анонимная статистика по добровольным сессиям на 13 ортогональных осях Polus —
+                    без персональных идентификаторов, согласно{' '}
+                    <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
+                      Политике конфиденциальности (LGPD)
+                    </a>{' '}
+                    и{' '}
+                    <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
+                      Условиям использования
+                    </a>
+                    .
+                  </>
+                ),
+                fr: (
+                  <>
+                    Agrégats statistiques anonymes et publics issus de sessions consenties sur les 13 axes orthogonaux Polus —
+                    sans identifiants personnels, régis par la{' '}
+                    <a href={`${base}/privacy`} onClick={(e) => handleLegalClick(e, 'privacy')}>
+                      Politique de confidentialité (LGPD)
+                    </a>{' '}
+                    et les{' '}
+                    <a href={`${base}/terms`} onClick={(e) => handleLegalClick(e, 'terms')}>
+                      Conditions d’utilisation
+                    </a>
+                    .
+                  </>
+                )
+              },
+              lang7
             )}
           </p>
 
           {formattedUpdatedAt && (
             <p className="e-obs-dash-updated">
-              {isPt ? 'Última agregação:' : 'Last aggregated:'} <time dateTime={stats?.updatedAt}>{formattedUpdatedAt}</time>
+              {pickLocale(
+                {
+                  pt: 'Última agregação:',
+                  en: 'Last aggregated:',
+                  es: 'Última agregación:',
+                  de: 'Zuletzt aggregiert:',
+                  it: 'Ultimo aggiornamento:',
+                  ru: 'Последняя агрегация:',
+                  fr: 'Dernière agrégation :'
+                },
+                lang7
+              )}{' '}
+              <time dateTime={stats?.updatedAt}>{formattedUpdatedAt}</time>
             </p>
           )}
         </header>
@@ -579,21 +890,74 @@ export function TelemetryDashboardPage({
         <aside
           className={`e-obs-notice ${stats?.lowSampleNotice || axisInsights?.hasSparseAxes ? 'has-warning' : ''}`}
           role="note"
-          aria-label={isPt ? 'Aviso metodológico e LGPD' : 'Methodological and LGPD notice'}
+          aria-label={pickLocale(
+            {
+              pt: 'Aviso metodológico e LGPD',
+              en: 'Methodological and LGPD notice',
+              es: 'Aviso metodológico y LGPD',
+              de: 'Methodischer und LGPD-Hinweis',
+              it: 'Avviso metodologico e LGPD',
+              ru: 'Методологическое уведомление и LGPD',
+              fr: 'Notice méthodologique et LGPD'
+            },
+            lang7
+          )}
         >
           <div className="e-obs-notice-main">
             <span className="e-obs-notice-kicker">
-              {isPt ? 'TRANSPARÊNCIA ESTATÍSTICA · LEI Nº 9.504/1997 & LGPD ART. 12' : 'STATISTICAL NOTICE · LGPD ART. 12'}
+              {pickLocale(
+                {
+                  pt: 'TRANSPARÊNCIA ESTATÍSTICA · LEI Nº 9.504/1997 & LGPD ART. 12',
+                  en: 'STATISTICAL NOTICE · LGPD ART. 12',
+                  es: 'TRANSPARENCIA ESTADÍSTICA · LEY BR. 9.504/1997 & LGPD ART. 12',
+                  de: 'STATISTISCHER HINWEIS · LGPD ART. 12',
+                  it: 'TRASPARENZA STATISTICA · LGPD ART. 12',
+                  ru: 'СТАТИСТИЧЕСКАЯ ПРОЗРАЧНОСТЬ · LGPD СТ. 12',
+                  fr: 'TRANSPARENCE STATISTIQUE · LGPD ART. 12'
+                },
+                lang7
+              )}
             </span>
             <p>
-              {isPt ? (
-                <>
-                  Amostra voluntária e autoselecionada de participantes que aceitaram a telemetria. NÃO constitui pesquisa eleitoral (Lei nº 9.504/1997, art. 33). Dados irreversivelmente anonimizados sem identificadores diretos (LGPD Art. 12), com referência mínima de <span className="e-obs-nowrap">k&#8209;anonimato</span> (k ≥ {stats?.kAnonymityThreshold ?? 5}).
-                </>
-              ) : (
-                <>
-                  Voluntary, self-selected sample of opted-in respondents. NOT an electoral poll (Brazilian Law No. 9.504/1997, Art. 33). Irreversibly anonymized aggregates with zero direct identifiers (LGPD Art. 12) and <span className="e-obs-nowrap">k&#8209;anonymity</span> reliability threshold (k ≥ {stats?.kAnonymityThreshold ?? 5}).
-                </>
+              {pickLocale(
+                {
+                  pt: (
+                    <>
+                      Amostra voluntária e autoselecionada de participantes que aceitaram a telemetria. NÃO constitui pesquisa eleitoral (Lei nº 9.504/1997, art. 33). Dados irreversivelmente anonimizados sem identificadores diretos (LGPD Art. 12), com referência mínima de <span className="e-obs-nowrap">k&#8209;anonimato</span> (k ≥ {stats?.kAnonymityThreshold ?? 5}).
+                    </>
+                  ),
+                  en: (
+                    <>
+                      Voluntary, self-selected sample of opted-in respondents. NOT an electoral poll (Brazilian Law No. 9.504/1997, Art. 33). Irreversibly anonymized aggregates with zero direct identifiers (LGPD Art. 12) and <span className="e-obs-nowrap">k&#8209;anonymity</span> reliability threshold (k ≥ {stats?.kAnonymityThreshold ?? 5}).
+                    </>
+                  ),
+                  es: (
+                    <>
+                      Muestra voluntaria y autoseleccionada de participantes con consentimiento. NO es una encuesta electoral (Ley brasileña nº 9.504/1997, art. 33). Agregados anonimizados de forma irreversible sin identificadores directos (LGPD Art. 12) y umbral de <span className="e-obs-nowrap">k&#8209;anonimato</span> (k ≥ {stats?.kAnonymityThreshold ?? 5}).
+                    </>
+                  ),
+                  de: (
+                    <>
+                      Freiwillige, selbstselektierte Stichprobe teilnehmender Personen. KEINE Wahlumfrage (bras. Gesetz Nr. 9.504/1997, Art. 33). Irreversibel anonymisierte Aggregate ohne direkte Kennungen (LGPD Art. 12) mit <span className="e-obs-nowrap">k&#8209;Anonymität</span> (k ≥ {stats?.kAnonymityThreshold ?? 5}).
+                    </>
+                  ),
+                  it: (
+                    <>
+                      Campione volontario e autoselezionato di partecipanti consenzienti. NON è un sondaggio elettorale (Legge br. 9.504/1997, art. 33). Aggregati anonimizzati irreversibilmente senza identificatori diretti (LGPD Art. 12) e soglia di <span className="e-obs-nowrap">k&#8209;anonimato</span> (k ≥ {stats?.kAnonymityThreshold ?? 5}).
+                    </>
+                  ),
+                  ru: (
+                    <>
+                      Добровольная самоотборная выборка участников. НЕ является предвыборным опросом (Закон Бразилии № 9.504/1997, ст. 33). Необратимо анонимизированные агрегаты без прямых идентификаторов (LGPD ст. 12) с порогом <span className="e-obs-nowrap">k&#8209;анонимности</span> (k ≥ {stats?.kAnonymityThreshold ?? 5}).
+                    </>
+                  ),
+                  fr: (
+                    <>
+                      Échantillon volontaire et autosélectionné de répondants consentants. N’EST PAS un sondage électoral (Loi br. nº 9.504/1997, art. 33). Agrégats irréversiblement anonymisés sans identifiants directs (LGPD Art. 12) avec seuil de <span className="e-obs-nowrap">k&#8209;anonymat</span> (k ≥ {stats?.kAnonymityThreshold ?? 5}).
+                    </>
+                  )
+                },
+                lang7
               )}
             </p>
           </div>
@@ -601,20 +965,52 @@ export function TelemetryDashboardPage({
             <div className="e-obs-low-sample" role="status">
               <span className="e-obs-low-dot" aria-hidden="true" />
               <span>
-                {isPt
-                  ? `Baixa amostra (n < ${stats?.kAnonymityThreshold ?? 5}) detectada em parte dos recortes nesta janela — interprete distribuições pequenas com cautela.`
-                  : `Low sample size (n < ${stats?.kAnonymityThreshold ?? 5}) detected in some slices of this filter — interpret small counts with caution.`}
+                {(() => {
+                  const k = stats?.kAnonymityThreshold ?? 5;
+                  return pickLocale(
+                    {
+                      pt: `Baixa amostra (n < ${k}) detectada em parte dos recortes nesta janela — interprete distribuições pequenas com cautela.`,
+                      en: `Low sample size (n < ${k}) detected in some slices of this filter — interpret small counts with caution.`,
+                      es: `Muestra baja (n < ${k}) detectada en algunos segmentos — interpreta los conteos pequeños con cautela.`,
+                      de: `Geringe Stichprobe (n < ${k}) in einigen Teilmengen — kleine Zahlen vorsichtig interpretieren.`,
+                      it: `Campione ridotto (n < ${k}) in alcune sezioni — interpretare i conteggi bassi con cautela.`,
+                      ru: `Малая выборка (n < ${k}) в отдельных срезах — интерпретируйте малые значения осторожно.`,
+                      fr: `Faible échantillon (n < ${k}) détecté sur certains segments — interprétez les petits effectifs avec prudence.`
+                    },
+                    lang7
+                  );
+                })()}
               </span>
             </div>
           )}
         </aside>
 
         {/* Controls Toolbar */}
-        <section className="e-obs-toolbar" aria-label={isPt ? 'Filtros e exportação' : 'Filters and exports'}>
+        <section
+          className="e-obs-toolbar"
+          aria-label={pickLocale(
+            {
+              pt: 'Filtros e exportação',
+              en: 'Filters and exports',
+              es: 'Filtros y exportación',
+              de: 'Filter & Export',
+              it: 'Filtri ed esportazione',
+              ru: 'Фильтры и экспорт',
+              fr: 'Filtres et exports'
+            },
+            lang7
+          )}
+        >
           <div className="e-obs-filter-groups">
             <div className="e-obs-filter-group">
-              <span className="e-obs-filter-label">{isPt ? 'Período' : 'Period'}</span>
-              <div className="e-obs-pills" role="group" aria-label={isPt ? 'Período' : 'Period'}>
+              <span className="e-obs-filter-label">
+                {pickLocale({ pt: 'Período', en: 'Period', es: 'Período', de: 'Zeitraum', it: 'Periodo', ru: 'Период', fr: 'Période' }, lang7)}
+              </span>
+              <div
+                className="e-obs-pills"
+                role="group"
+                aria-label={pickLocale({ pt: 'Período', en: 'Period', es: 'Período', de: 'Zeitraum', it: 'Periodo', ru: 'Период', fr: 'Période' }, lang7)}
+              >
                 {PERIOD_OPTIONS.map((opt) => (
                   <button
                     key={opt.value}
@@ -623,15 +1019,21 @@ export function TelemetryDashboardPage({
                     aria-pressed={days === opt.value}
                     onClick={() => setDays(opt.value)}
                   >
-                    {isPt ? opt.pt : opt.en}
+                    {opt.labels[lang7]}
                   </button>
                 ))}
               </div>
             </div>
 
             <div className="e-obs-filter-group">
-              <span className="e-obs-filter-label">{isPt ? 'Formato' : 'Format'}</span>
-              <div className="e-obs-pills" role="group" aria-label={isPt ? 'Formato' : 'Format'}>
+              <span className="e-obs-filter-label">
+                {pickLocale({ pt: 'Formato', en: 'Format', es: 'Formato', de: 'Format', it: 'Formato', ru: 'Формат', fr: 'Format' }, lang7)}
+              </span>
+              <div
+                className="e-obs-pills"
+                role="group"
+                aria-label={pickLocale({ pt: 'Formato', en: 'Format', es: 'Formato', de: 'Format', it: 'Formato', ru: 'Формат', fr: 'Format' }, lang7)}
+              >
                 {VARIANT_OPTIONS.map((opt) => (
                   <button
                     key={opt.value}
@@ -640,7 +1042,7 @@ export function TelemetryDashboardPage({
                     aria-pressed={variant === opt.value}
                     onClick={() => setVariant(opt.value)}
                   >
-                    {isPt ? opt.pt : opt.en}
+                    {opt.labels[lang7]}
                   </button>
                 ))}
               </div>
@@ -655,7 +1057,9 @@ export function TelemetryDashboardPage({
               disabled={loading}
             >
               <RefreshIcon />
-              <span>{isPt ? 'Atualizar' : 'Refresh'}</span>
+              <span>
+                {pickLocale({ pt: 'Atualizar', en: 'Refresh', es: 'Actualizar', de: 'Aktualisieren', it: 'Aggiorna', ru: 'Обновить', fr: 'Actualiser' }, lang7)}
+              </span>
             </button>
             <button
               type="button"
@@ -664,7 +1068,9 @@ export function TelemetryDashboardPage({
               disabled={!payload || loading}
             >
               <DownloadIcon />
-              <span>{isPt ? 'Baixar JSON' : 'Download JSON'}</span>
+              <span>
+                {pickLocale({ pt: 'Baixar JSON', en: 'Download JSON', es: 'Descargar JSON', de: 'JSON laden', it: 'Scarica JSON', ru: 'Скачать JSON', fr: 'Télécharger JSON' }, lang7)}
+              </span>
             </button>
             <button
               type="button"
@@ -673,7 +1079,9 @@ export function TelemetryDashboardPage({
               disabled={!stats || loading}
             >
               <CsvIcon />
-              <span>{isPt ? 'Baixar CSV' : 'Download CSV'}</span>
+              <span>
+                {pickLocale({ pt: 'Baixar CSV', en: 'Download CSV', es: 'Descargar CSV', de: 'CSV laden', it: 'Scarica CSV', ru: 'Скачать CSV', fr: 'Télécharger CSV' }, lang7)}
+              </span>
             </button>
             <button
               type="button"
@@ -681,7 +1089,18 @@ export function TelemetryDashboardPage({
               aria-expanded={adminOpen}
               onClick={() => setAdminOpen((open) => !open)}
             >
-              {isPt ? 'Exportação Admin (Bruto)' : 'Admin Export (Raw)'}
+              {pickLocale(
+                {
+                  pt: 'Exportação Admin (Bruto)',
+                  en: 'Admin Export (Raw)',
+                  es: 'Exportar Admin (Bruto)',
+                  de: 'Admin-Export (Rohdaten)',
+                  it: 'Export Admin (Grezzo)',
+                  ru: 'Экспорт админа (сырые)',
+                  fr: 'Export Admin (Brut)'
+                },
+                lang7
+              )}
             </button>
           </div>
 
@@ -689,7 +1108,18 @@ export function TelemetryDashboardPage({
             <div className="e-obs-admin-drawer">
               <div className="e-obs-admin-fields">
                 <label className="e-obs-admin-label" htmlFor="obs-admin-token">
-                  {isPt ? 'Token Bearer Administrativo' : 'Admin Bearer Token'}
+                  {pickLocale(
+                    {
+                      pt: 'Token Bearer Administrativo',
+                      en: 'Admin Bearer Token',
+                      es: 'Token Bearer de Administrador',
+                      de: 'Admin-Bearer-Token',
+                      it: 'Token Bearer Amministrativo',
+                      ru: 'Административный Bearer-токен',
+                      fr: 'Jeton Bearer administrateur'
+                    },
+                    lang7
+                  )}
                 </label>
                 <div className="e-obs-admin-row">
                   <input
@@ -697,7 +1127,18 @@ export function TelemetryDashboardPage({
                     type="password"
                     autoComplete="off"
                     className="e-obs-admin-input"
-                    placeholder={isPt ? 'Cole o POLUS_ADMIN_TOKEN...' : 'Paste POLUS_ADMIN_TOKEN...'}
+                    placeholder={pickLocale(
+                      {
+                        pt: 'Cole o POLUS_ADMIN_TOKEN...',
+                        en: 'Paste POLUS_ADMIN_TOKEN...',
+                        es: 'Pega POLUS_ADMIN_TOKEN...',
+                        de: 'POLUS_ADMIN_TOKEN einfügen...',
+                        it: 'Incolla POLUS_ADMIN_TOKEN...',
+                        ru: 'Вставьте POLUS_ADMIN_TOKEN...',
+                        fr: 'Collez POLUS_ADMIN_TOKEN...'
+                      },
+                      lang7
+                    )}
                     value={adminToken}
                     onChange={(e) => setAdminToken(e.target.value)}
                   />
@@ -735,7 +1176,20 @@ export function TelemetryDashboardPage({
         {error && !loading && (
           <section className="e-obs-error" role="alert">
             <div>
-              <h2>{isPt ? 'Falha ao consultar agregados' : 'Failed to load aggregates'}</h2>
+              <h2>
+                {pickLocale(
+                  {
+                    pt: 'Falha ao consultar agregados',
+                    en: 'Failed to load aggregates',
+                    es: 'Error al consultar los agregados',
+                    de: 'Aggregate konnten nicht geladen werden',
+                    it: 'Errore nel caricamento degli aggregati',
+                    ru: 'Не удалось загрузить агрегированные данные',
+                    fr: 'Échec du chargement des agrégats'
+                  },
+                  lang7
+                )}
+              </h2>
               <p>{error}</p>
             </div>
             <button
@@ -744,7 +1198,20 @@ export function TelemetryDashboardPage({
               onClick={() => setReloadTick((n) => n + 1)}
             >
               <RefreshIcon />
-              <span>{isPt ? 'Tentar novamente' : 'Retry'}</span>
+              <span>
+                {pickLocale(
+                  {
+                    pt: 'Tentar novamente',
+                    en: 'Retry',
+                    es: 'Reintentar',
+                    de: 'Erneut versuchen',
+                    it: 'Riprova',
+                    ru: 'Повторить',
+                    fr: 'Réessayer'
+                  },
+                  lang7
+                )}
+              </span>
             </button>
           </section>
         )}
@@ -753,7 +1220,18 @@ export function TelemetryDashboardPage({
         {loading && (
           <div className="e-obs-skeleton" aria-busy="true" aria-live="polite">
             <span className="sr-only">
-              {isPt ? 'Carregando dados do observatório...' : 'Loading observatory data...'}
+              {pickLocale(
+                {
+                  pt: 'Carregando dados do observatório...',
+                  en: 'Loading observatory data...',
+                  es: 'Cargando datos del observatorio...',
+                  de: 'Observatoriumsdaten werden geladen...',
+                  it: 'Caricamento dei dati dell’osservatorio...',
+                  ru: 'Загрузка данных обсерватории...',
+                  fr: 'Chargement des données de l’observatoire...'
+                },
+                lang7
+              )}
             </span>
             <div className="e-obs-kpi-grid">
               {Array.from({ length: 5 }).map((_, i) => (
@@ -774,16 +1252,47 @@ export function TelemetryDashboardPage({
         {/* Empty State */}
         {!loading && !error && stats && stats.totalEvents === 0 && (
           <section className="e-obs-empty">
-            <p className="e-eyebrow">{isPt ? 'SEM REGISTROS NO PERÍODO' : 'NO RECORDS IN WINDOW'}</p>
+            <p className="e-eyebrow">
+              {pickLocale(
+                {
+                  pt: 'SEM REGISTROS NO PERÍODO',
+                  en: 'NO RECORDS IN WINDOW',
+                  es: 'SIN REGISTROS EN EL PERÍODO',
+                  de: 'KEINE EINTRÄGE IM ZEITRAUM',
+                  it: 'NESSUN DATO NEL PERIODO',
+                  ru: 'НЕТ ЗАПИСЕЙ ЗА ПЕРИОД',
+                  fr: 'AUCUN ENREGISTREMENT SUR LA PÉRIODE'
+                },
+                lang7
+              )}
+            </p>
             <h2>
-              {isPt
-                ? 'Nenhum evento consentido encontrado para este filtro.'
-                : 'No consented telemetry events match this filter yet.'}
+              {pickLocale(
+                {
+                  pt: 'Nenhum evento consentido encontrado para este filtro.',
+                  en: 'No consented telemetry events match this filter yet.',
+                  es: 'No hay eventos con consentimiento para este filtro todavía.',
+                  de: 'Noch keine freigegebenen Telemetrie-Ereignisse für diesen Filter.',
+                  it: 'Nessun evento autorizzato trovato per questo filtro.',
+                  ru: 'По этому фильтру пока нет событий с согласием.',
+                  fr: 'Aucun événement consenti trouvé pour ce filtre.'
+                },
+                lang7
+              )}
             </h2>
             <p>
-              {isPt
-                ? 'Tente ampliar o período para "Tudo" ou realize o teste com telemetria anônima habilitada para contribuir com os primeiros registros públicos.'
-                : 'Try expanding the period filter to "All time", or complete the quiz with anonymous telemetry enabled to contribute the first public records.'}
+              {pickLocale(
+                {
+                  pt: 'Tente ampliar o período para "Tudo" ou realize o teste com telemetria anônima habilitada para contribuir com os primeiros registros públicos.',
+                  en: 'Try expanding the period filter to "All time", or complete the quiz with anonymous telemetry enabled to contribute the first public records.',
+                  es: 'Prueba ampliar el período a "Todo" o completa el cuestionario con telemetría anónima habilitada para aportar los primeros registros.',
+                  de: 'Erweitern Sie den Zeitraum auf „Gesamt“ oder schließen Sie das Quiz mit anonymer Telemetrie ab.',
+                  it: 'Prova ad ampliare il periodo a "Tutto" o completa il test con la telemetria anonima attiva.',
+                  ru: 'Расширьте фильтр периода до «Всё время» или пройдите тест с анонимной телеметрией.',
+                  fr: 'Essayez d’élargir la période à « Tout » ou terminez le quiz avec la télémétrie anonyme activée.'
+                },
+                lang7
+              )}
             </p>
             <div className="e-obs-empty-actions">
               {days !== 'all' || variant !== 'all' ? (
@@ -795,11 +1304,35 @@ export function TelemetryDashboardPage({
                     setVariant('all');
                   }}
                 >
-                  {isPt ? 'Ver todo o histórico' : 'View all time'}
+                  {pickLocale(
+                    {
+                      pt: 'Ver todo o histórico',
+                      en: 'View all time',
+                      es: 'Ver todo el historial',
+                      de: 'Gesamten Verlauf',
+                      it: 'Vedi tutto lo storico',
+                      ru: 'Показать всё время',
+                      fr: 'Voir tout l’historique'
+                    },
+                    lang7
+                  )}
                 </button>
               ) : null}
               <VenomButton className="e-btn e-btn-primary e-btn-sm" size={38} onClick={onStartQuiz}>
-                <span>{isPt ? 'Fazer o teste agora' : 'Take the test'}</span>
+                <span>
+                  {pickLocale(
+                    {
+                      pt: 'Fazer o teste agora',
+                      en: 'Take the test',
+                      es: 'Hacer el test ahora',
+                      de: 'Test jetzt starten',
+                      it: 'Fai il test ora',
+                      ru: 'Пройти тест сейчас',
+                      fr: 'Passer le test'
+                    },
+                    lang7
+                  )}
+                </span>
                 <ArrowIcon />
               </VenomButton>
             </div>
@@ -810,48 +1343,154 @@ export function TelemetryDashboardPage({
         {!loading && !error && stats && stats.totalEvents > 0 && (
           <>
             {/* KPI Strip (5 cards) */}
-            <section className="e-obs-kpi-grid" aria-label={isPt ? 'Indicadores principais' : 'Key telemetry metrics'}>
+            <section
+              className="e-obs-kpi-grid"
+              aria-label={pickLocale(
+                {
+                  pt: 'Indicadores principais',
+                  en: 'Key telemetry metrics',
+                  es: 'Indicadores principales',
+                  de: 'Wichtigste Telemetrie-Kennzahlen',
+                  it: 'Indicatori principali',
+                  ru: 'Ключевые показатели',
+                  fr: 'Indicateurs clés'
+                },
+                lang7
+              )}
+            >
               <article className="e-obs-kpi-card">
-                <span className="e-obs-kpi-label">{isPt ? 'Eventos Consentidos' : 'Consented Events'}</span>
+                <span className="e-obs-kpi-label">
+                  {pickLocale(
+                    {
+                      pt: 'Eventos Consentidos',
+                      en: 'Consented Events',
+                      es: 'Eventos Consentidos',
+                      de: 'Freigegebene Events',
+                      it: 'Eventi Autorizzati',
+                      ru: 'Событий с согласием',
+                      fr: 'Événements consentis'
+                    },
+                    lang7
+                  )}
+                </span>
                 <strong className="e-obs-kpi-val">{intFmt.format(stats.totalEvents)}</strong>
                 <span className="e-obs-kpi-sub">
-                  {intFmt.format(stats.consents)} {isPt ? 'aceites' : 'consents'} · {intFmt.format(stats.sessions)}{' '}
-                  {isPt ? 'sessões' : 'sessions'}
+                  {intFmt.format(stats.consents)}{' '}
+                  {pickLocale({ pt: 'aceites', en: 'consents', es: 'aceptaciones', de: 'Einwilligungen', it: 'consensi', ru: 'согласий', fr: 'consentements' }, lang7)} ·{' '}
+                  {intFmt.format(stats.sessions)}{' '}
+                  {pickLocale({ pt: 'sessões', en: 'sessions', es: 'sesiones', de: 'Sitzungen', it: 'sessioni', ru: 'сессий', fr: 'sessions' }, lang7)}
                 </span>
               </article>
 
               <article className="e-obs-kpi-card">
-                <span className="e-obs-kpi-label">{isPt ? 'Testes Concluídos' : 'Completed Quizzes'}</span>
+                <span className="e-obs-kpi-label">
+                  {pickLocale(
+                    {
+                      pt: 'Testes Concluídos',
+                      en: 'Completed Quizzes',
+                      es: 'Tests Completados',
+                      de: 'Abgeschlossene Tests',
+                      it: 'Test Completati',
+                      ru: 'Завершённые тесты',
+                      fr: 'Tests terminés'
+                    },
+                    lang7
+                  )}
+                </span>
                 <strong className="e-obs-kpi-val is-emerald">{intFmt.format(stats.quizCompletes)}</strong>
                 <span className="e-obs-kpi-sub">
-                  {intFmt.format(stats.quizStarts)} {isPt ? 'iniciados' : 'started'}
+                  {intFmt.format(stats.quizStarts)}{' '}
+                  {pickLocale({ pt: 'iniciados', en: 'started', es: 'iniciados', de: 'gestartet', it: 'avviati', ru: 'начато', fr: 'lancés' }, lang7)}
                 </span>
               </article>
 
               <article className="e-obs-kpi-card">
-                <span className="e-obs-kpi-label">{isPt ? 'Taxa de Conclusão' : 'Completion Rate'}</span>
+                <span className="e-obs-kpi-label">
+                  {pickLocale(
+                    {
+                      pt: 'Taxa de Conclusão',
+                      en: 'Completion Rate',
+                      es: 'Tasa de Finalización',
+                      de: 'Abschlussrate',
+                      it: 'Tasso di Completamento',
+                      ru: 'Доля завершений',
+                      fr: 'Taux d’achèvement'
+                    },
+                    lang7
+                  )}
+                </span>
                 <strong className="e-obs-kpi-val">{pctFmt.format(stats.completionRatePct)}%</strong>
                 <span className="e-obs-kpi-sub">
-                  {isPt ? 'concluídos / iniciados' : 'completes / starts'}
+                  {pickLocale(
+                    {
+                      pt: 'concluídos / iniciados',
+                      en: 'completes / starts',
+                      es: 'completados / iniciados',
+                      de: 'abgeschlossen / gestartet',
+                      it: 'completati / avviati',
+                      ru: 'завершено / начато',
+                      fr: 'terminés / lancés'
+                    },
+                    lang7
+                  )}
                 </span>
               </article>
 
               <article className="e-obs-kpi-card">
-                <span className="e-obs-kpi-label">{isPt ? 'Duração Mediana' : 'Median Duration'}</span>
+                <span className="e-obs-kpi-label">
+                  {pickLocale(
+                    {
+                      pt: 'Duração Mediana',
+                      en: 'Median Duration',
+                      es: 'Duración Mediana',
+                      de: 'Mediandauer',
+                      it: 'Durata Mediana',
+                      ru: 'Медианная длительность',
+                      fr: 'Durée médiane'
+                    },
+                    lang7
+                  )}
+                </span>
                 <strong className="e-obs-kpi-val">{formatDuration(stats.medianDurationSeconds)}</strong>
                 <span className="e-obs-kpi-sub">
-                  {isPt ? 'média' : 'mean'} {formatDuration(stats.meanDurationSeconds)}
+                  {pickLocale({ pt: 'média', en: 'mean', es: 'media', de: 'Schnitt', it: 'media', ru: 'средн.', fr: 'moy.' }, lang7)}{' '}
+                  {formatDuration(stats.meanDurationSeconds)}
                 </span>
               </article>
 
               <article className="e-obs-kpi-card">
-                <span className="e-obs-kpi-label">{isPt ? 'Autopercepção' : 'Self-Prediction'}</span>
+                <span className="e-obs-kpi-label">
+                  {pickLocale(
+                    {
+                      pt: 'Autopercepção',
+                      en: 'Self-Prediction',
+                      es: 'Autopercepción',
+                      de: 'Selbsteinschätzung',
+                      it: 'Autopercezione',
+                      ru: 'Самооценка',
+                      fr: 'Auto-perception'
+                    },
+                    lang7
+                  )}
+                </span>
                 <strong className="e-obs-kpi-val is-amber">
                   {pctFmt.format(stats.selfPrediction.avgCompatibility)}%
                 </strong>
                 <span className="e-obs-kpi-sub">
-                  {pctFmt.format(stats.selfPrediction.exactMatchPct)}% {isPt ? 'acerto exato' : 'exact match'} · n=
-                  {intFmt.format(stats.selfPrediction.count)}
+                  {pctFmt.format(stats.selfPrediction.exactMatchPct)}%{' '}
+                  {pickLocale(
+                    {
+                      pt: 'acerto exato',
+                      en: 'exact match',
+                      es: 'acierto exacto',
+                      de: 'Volltreffer',
+                      it: 'corrispondenza esatta',
+                      ru: 'точное совпадение',
+                      fr: 'correspondance exacte'
+                    },
+                    lang7
+                  )}{' '}
+                  · n={intFmt.format(stats.selfPrediction.count)}
                 </span>
               </article>
             </section>
@@ -859,20 +1498,83 @@ export function TelemetryDashboardPage({
             {/* Population 13D Cartography Grid */}
             <section
               className="e-obs-carto-grid"
-              aria-label={isPt ? 'Cartografia média da população em 13 eixos' : 'Population 13-axis cartography'}
+              aria-label={pickLocale(
+                {
+                  pt: 'Cartografia média da população em 13 eixos',
+                  en: 'Population 13-axis cartography',
+                  es: 'Cartografía media de la población en 13 ejes',
+                  de: '13-Achsen-Populationskartographie',
+                  it: 'Cartografia media della popolazione su 13 assi',
+                  ru: 'Средняя 13-мерная картография выборки',
+                  fr: 'Cartographie moyenne sur 13 axes'
+                },
+                lang7
+              )}
             >
               {/* Left: Live Radar13D */}
               <div className="e-obs-panel e-obs-radar-panel">
                 <div className="e-obs-panel-head">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'ASSINATURA MÉDIA 13D' : '13D MEAN SIGNATURE'}</p>
-                    <h2>{isPt ? 'Perfil Médio vs. Centro Neutro' : 'Population Mean vs. 50% Neutral'}</h2>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        {
+                          pt: 'ASSINATURA MÉDIA 13D',
+                          en: '13D MEAN SIGNATURE',
+                          es: 'FIRMA MEDIA 13D',
+                          de: '13D-MITTELWERTPROFIL',
+                          it: 'FIRMA MEDIA 13D',
+                          ru: 'СРЕДНЯЯ СИГНАТУРА 13D',
+                          fr: 'SIGNATURE MOYENNE 13D'
+                        },
+                        lang7
+                      )}
+                    </p>
+                    <h2>
+                      {pickLocale(
+                        {
+                          pt: 'Perfil Médio vs. Centro Neutro',
+                          en: 'Population Mean vs. 50% Neutral',
+                          es: 'Perfil Medio vs. Centro Neutro',
+                          de: 'Populationsmittel vs. 50 % Neutral',
+                          it: 'Profilo Medio vs. Centro Neutro',
+                          ru: 'Средний профиль vs. 50% нейтрали',
+                          fr: 'Profil moyen vs. Neutre 50 %'
+                        },
+                        lang7
+                      )}
+                    </h2>
                   </div>
                 </div>
 
                 <div className="e-obs-radar-legend">
-                  <span className="is-mean">{isPt ? 'Média observada' : 'Observed mean'}</span>
-                  <span className="is-neutral">{isPt ? 'Referência neutra (50%)' : 'Neutral datum (50%)'}</span>
+                  <span className="is-mean">
+                    {pickLocale(
+                      {
+                        pt: 'Média observada',
+                        en: 'Observed mean',
+                        es: 'Media observada',
+                        de: 'Beobachteter Mittelwert',
+                        it: 'Media osservata',
+                        ru: 'Наблюдаемое среднее',
+                        fr: 'Moyenne observée'
+                      },
+                      lang7
+                    )}
+                  </span>
+                  <span className="is-neutral">
+                    {pickLocale(
+                      {
+                        pt: 'Referência neutra (50%)',
+                        en: 'Neutral datum (50%)',
+                        es: 'Referencia neutra (50%)',
+                        de: 'Neutralreferenz (50 %)',
+                        it: 'Riferimento neutro (50%)',
+                        ru: 'Нейтральный уровень (50%)',
+                        fr: 'Référence neutre (50 %)'
+                      },
+                      lang7
+                    )}
+                  </span>
                 </div>
 
                 <div className="e-obs-radar-stage">
@@ -882,10 +1584,10 @@ export function TelemetryDashboardPage({
                     axes={mergedAxes}
                     activeAxisIds={selectedAxisId ? [selectedAxisId] : []}
                     onSelectSpoke={(_idx, axisId) => setSelectedAxisId((prev) => (prev === axisId ? null : axisId))}
-                    isPt={isPt}
+                    lang={lang7}
                     labelMode="code"
-                    primaryLabel={isPt ? 'Média' : 'Mean'}
-                    compareLabel={isPt ? 'Neutro' : 'Neutral'}
+                    primaryLabel={pickLocale({ pt: 'Média', en: 'Mean', es: 'Media', de: 'Schnitt', it: 'Media', ru: 'Среднее', fr: 'Moyenne' }, lang7)}
+                    compareLabel={pickLocale({ pt: 'Neutro', en: 'Neutral', es: 'Neutro', de: 'Neutral', it: 'Neutro', ru: 'Нейтрал.', fr: 'Neutre' }, lang7)}
                   />
                 </div>
 
@@ -895,27 +1597,74 @@ export function TelemetryDashboardPage({
                         const ax = axesById.get(selectedAxisId);
                         const stat = axesMeanMap.get(selectedAxisId);
                         if (!stat || stat.count === 0) {
-                          return `${ax?.label ?? selectedAxisId}: ${isPt ? 'Sem amostras registradas neste período (n=0).' : 'No samples recorded in this window (n=0).'}`;
+                          return `${ax?.label ?? selectedAxisId}: ${pickLocale(
+                            {
+                              pt: 'Sem amostras registradas neste período (n=0).',
+                              en: 'No samples recorded in this window (n=0).',
+                              es: 'Sin muestras registradas en este período (n=0).',
+                              de: 'Keine Stichproben in diesem Zeitraum (n=0).',
+                              it: 'Nessun campione registrato in questo periodo (n=0).',
+                              ru: 'Нет записей за этот период (n=0).',
+                              fr: 'Aucun échantillon enregistré sur cette période (n=0).'
+                            },
+                            lang7
+                          )}`;
                         }
                         const meanVal = pctFmt.format(stat.meanLeftPercent);
                         const sdVal = pctFmt.format(stat.stdDev);
                         return `${ax?.label ?? selectedAxisId}: ${meanVal}% ${ax?.leftPole ?? ''} · σ ±${sdVal} pp (n=${intFmt.format(stat.count)})`;
                       })()
-                    : isPt
-                      ? 'Clique em qualquer sigla do radar para inspecionar o eixo nos 4 macro-pilares.'
-                      : 'Click any radar code to highlight that axis across the 4 macro-pillars.'}
+                    : pickLocale(
+                        {
+                          pt: 'Clique em qualquer sigla do radar para inspecionar o eixo nos 4 macro-pilares.',
+                          en: 'Click any radar code to highlight that axis across the 4 macro-pillars.',
+                          es: 'Haz clic en cualquier sigla del radar para inspeccionar el eje en los 4 macro-pilares.',
+                          de: 'Klicken Sie auf ein Radarkürzel, um die Achse in den 4 Makro-Säulen hervorzuheben.',
+                          it: 'Clicca su una sigla del radar per evidenziare l’asse nei 4 macro-pilastri.',
+                          ru: 'Нажмите на код на радаре, чтобы выделить ось в 4 макро-опорах.',
+                          fr: 'Cliquez sur un code du radar pour inspecter l’axe dans les 4 macro-piliers.'
+                        },
+                        lang7
+                      )}
                 </p>
 
                 {axisInsights && (
                   <div className="e-obs-radar-insights">
                     <div className="e-obs-insight-item">
-                      <span>{isPt ? 'Cobertura 13D' : '13D Coverage'}</span>
+                      <span>
+                        {pickLocale(
+                          {
+                            pt: 'Cobertura 13D',
+                            en: '13D Coverage',
+                            es: 'Cobertura 13D',
+                            de: '13D-Abdeckung',
+                            it: 'Copertura 13D',
+                            ru: 'Покрытие 13D',
+                            fr: 'Couverture 13D'
+                          },
+                          lang7
+                        )}
+                      </span>
                       <strong>
-                        {axisInsights.populatedCount}/{axisInsights.totalAxes} {isPt ? 'eixos' : 'axes'}
+                        {axisInsights.populatedCount}/{axisInsights.totalAxes}{' '}
+                        {pickLocale({ pt: 'eixos', en: 'axes', es: 'ejes', de: 'Achsen', it: 'assi', ru: 'осей', fr: 'axes' }, lang7)}
                       </strong>
                     </div>
                     <div className="e-obs-insight-item">
-                      <span>{isPt ? 'Maior dispersão (σ)' : 'Highest spread (σ)'}</span>
+                      <span>
+                        {pickLocale(
+                          {
+                            pt: 'Maior dispersão (σ)',
+                            en: 'Highest spread (σ)',
+                            es: 'Mayor dispersión (σ)',
+                            de: 'Größte Streuung (σ)',
+                            it: 'Dispersione massima (σ)',
+                            ru: 'Макс. разброс (σ)',
+                            fr: 'Plus forte dispersion (σ)'
+                          },
+                          lang7
+                        )}
+                      </span>
                       <strong>
                         {axisInsights.mostPolarized
                           ? `${axisInsights.mostPolarized.label} (±${pctFmt.format(axisInsights.mostPolarized.stdDev)})`
@@ -923,7 +1672,20 @@ export function TelemetryDashboardPage({
                       </strong>
                     </div>
                     <div className="e-obs-insight-item">
-                      <span>{isPt ? 'Maior consenso' : 'Tightest consensus'}</span>
+                      <span>
+                        {pickLocale(
+                          {
+                            pt: 'Maior consenso',
+                            en: 'Tightest consensus',
+                            es: 'Mayor consenso',
+                            de: 'Stärkster Konsens',
+                            it: 'Consenso più stretto',
+                            ru: 'Наибольший консенсус',
+                            fr: 'Plus fort consensus'
+                          },
+                          lang7
+                        )}
+                      </span>
                       <strong>
                         {axisInsights.mostConsensual
                           ? `${axisInsights.mostConsensual.label} (±${pctFmt.format(axisInsights.mostConsensual.stdDev)})`
@@ -938,8 +1700,34 @@ export function TelemetryDashboardPage({
               <div className="e-obs-panel e-obs-pillars-panel">
                 <div className="e-obs-panel-head">
                   <div>
-                    <p className="e-eyebrow">{isPt ? '4 MACRO-PILARES · 13 EIXOS' : '4 MACRO-PILLARS · 13 AXES'}</p>
-                    <h2>{isPt ? 'Médias e Dispersão por Eixo' : 'Axis Means & Dispersion (σ)'}</h2>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        {
+                          pt: '4 MACRO-PILARES · 13 EIXOS',
+                          en: '4 MACRO-PILLARS · 13 AXES',
+                          es: '4 MACRO-PILARES · 13 EJES',
+                          de: '4 MAKRO-SÄULEN · 13 ACHSEN',
+                          it: '4 MACRO-PILASTRI · 13 ASSI',
+                          ru: '4 МАКРО-ОПОРЫ · 13 ОСЕЙ',
+                          fr: '4 MACRO-PILIERS · 13 AXES'
+                        },
+                        lang7
+                      )}
+                    </p>
+                    <h2>
+                      {pickLocale(
+                        {
+                          pt: 'Médias e Dispersão por Eixo',
+                          en: 'Axis Means & Dispersion (σ)',
+                          es: 'Medias y Dispersión por Eje (σ)',
+                          de: 'Achsenmittel & Streuung (σ)',
+                          it: 'Medie e Dispersione per Asse (σ)',
+                          ru: 'Средние и разброс по осям (σ)',
+                          fr: 'Moyennes et dispersion par axe (σ)'
+                        },
+                        lang7
+                      )}
+                    </h2>
                   </div>
                 </div>
 
@@ -948,7 +1736,7 @@ export function TelemetryDashboardPage({
                     <div className="e-obs-pillar-card" key={pillar.id}>
                       <div className="e-obs-pillar-head">
                         <span className="e-obs-pillar-roman">{pillar.roman}</span>
-                        <h3>{isPt ? pillar.labelPt : pillar.labelEn}</h3>
+                        <h3>{getPillarText(pillar, lang7).label}</h3>
                       </div>
 
                       <div className="e-obs-axis-list">
@@ -986,14 +1774,40 @@ export function TelemetryDashboardPage({
                                       <b className={leftWins ? 'is-left' : 'is-right'}>
                                         {pctFmt.format(leftWins ? meanLeft : meanRight)}%
                                       </b>
-                                      <small title={isPt ? 'Desvio padrão' : 'Standard deviation'}>
+                                      <small
+                                        title={pickLocale(
+                                          {
+                                            pt: 'Desvio padrão',
+                                            en: 'Standard deviation',
+                                            es: 'Desviación estándar',
+                                            de: 'Standardabweichung',
+                                            it: 'Deviazione standard',
+                                            ru: 'Стандартное отклонение',
+                                            fr: 'Écart-type'
+                                          },
+                                          lang7
+                                        )}
+                                      >
                                         σ ±{pctFmt.format(stdDev)}
                                       </small>
                                     </>
                                   ) : (
                                     <>
                                       <b className="is-muted">—</b>
-                                      <small>{isPt ? 'sem dados' : 'no data'}</small>
+                                      <small>
+                                        {pickLocale(
+                                          {
+                                            pt: 'sem dados',
+                                            en: 'no data',
+                                            es: 'sin datos',
+                                            de: 'keine Daten',
+                                            it: 'nessun dato',
+                                            ru: 'нет данных',
+                                            fr: 'aucune donnée'
+                                          },
+                                          lang7
+                                        )}
+                                      </small>
                                     </>
                                   )}
                                 </span>
@@ -1022,7 +1836,7 @@ export function TelemetryDashboardPage({
                                 </span>
                                 <span className={`e-obs-axis-n ${isLowSample ? 'is-low' : ''}`}>
                                   {isLowSample
-                                    ? `n=${intFmt.format(count)} · ${isPt ? 'baixa' : 'low'}`
+                                    ? `n=${intFmt.format(count)} · ${pickLocale({ pt: 'baixa', en: 'low', es: 'baja', de: 'gering', it: 'bassa', ru: 'мало', fr: 'faible' }, lang7)}`
                                     : `n=${intFmt.format(count)}`}
                                 </span>
                                 <span className={hasData && !leftWins ? 'is-win' : undefined}>
@@ -1042,23 +1856,62 @@ export function TelemetryDashboardPage({
             {/* Distributions Grid */}
             <section
               className="e-obs-dist-grid"
-              aria-label={isPt ? 'Distribuições e atividade' : 'Distributions and activity'}
+              aria-label={pickLocale(
+                {
+                  pt: 'Distribuições e atividade',
+                  en: 'Distributions and activity',
+                  es: 'Distribuciones y actividad',
+                  de: 'Verteilungen und Aktivität',
+                  it: 'Distribuzioni e attività',
+                  ru: 'Распределения и активность',
+                  fr: 'Distributions et activité'
+                },
+                lang7
+              )}
             >
               {/* Top Ideologies */}
               <article className="e-obs-panel">
                 <div className="e-obs-panel-head">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'RESULTADOS FREQUENTES' : 'TOP MATCHES'}</p>
-                    <h3>{isPt ? 'Ideologias Mais Frequentes' : 'Most Frequent Ideologies'}</h3>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        {
+                          pt: 'RESULTADOS FREQUENTES',
+                          en: 'TOP MATCHES',
+                          es: 'RESULTADOS FRECUENTES',
+                          de: 'HÄUFIGSTE TREFFER',
+                          it: 'RISULTATI FREQUENTI',
+                          ru: 'ЧАСТЫЕ РЕЗУЛЬТАТЫ',
+                          fr: 'RÉSULTATS FRÉQUENTS'
+                        },
+                        lang7
+                      )}
+                    </p>
+                    <h3>
+                      {pickLocale(
+                        {
+                          pt: 'Ideologias Mais Frequentes',
+                          en: 'Most Frequent Ideologies',
+                          es: 'Ideologías Más Frecuentes',
+                          de: 'Häufigste Ideologien',
+                          it: 'Ideologie Più Frequenti',
+                          ru: 'Самые частые идеологии',
+                          fr: 'Idéologies les plus fréquentes'
+                        },
+                        lang7
+                      )}
+                    </h3>
                   </div>
                 </div>
                 {stats.topIdeologies.length === 0 ? (
-                  <p className="e-obs-card-empty">{isPt ? 'Sem dados suficientes.' : 'Insufficient data.'}</p>
+                  <p className="e-obs-card-empty">
+                    {pickLocale({ pt: 'Sem dados suficientes.', en: 'Insufficient data.', es: 'Datos insuficientes.', de: 'Unzureichende Daten.', it: 'Dati insufficienti.', ru: 'Недостаточно данных.', fr: 'Données insuffisantes.' }, lang7)}
+                  </p>
                 ) : (
                   <ul className="e-obs-meter-list">
                     {stats.topIdeologies.map((item) => {
                       const entry = catalogMaps.ideologies.get(item.id);
-                      const displayName = entry?.name ?? (item.id === 'other' ? bucketLabel(item.id, isPt) : prettifySlug(item.id));
+                      const displayName = entry?.name ?? (item.id === 'other' ? bucketLabel(item.id, lang7) : prettifySlug(item.id));
                       const color = entry ? resolveIdeologyColor(entry.category).base : '#2DD4BF';
                       const widthPct = Math.max(3, Math.min(100, item.pct));
                       return (
@@ -1091,12 +1944,40 @@ export function TelemetryDashboardPage({
               <article className="e-obs-panel">
                 <div className="e-obs-panel-head">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'ESPECTRO POLÍTICO' : 'POLITICAL SPECTRUM'}</p>
-                    <h3>{isPt ? 'Distribuição por Espectro' : 'Distribution by Spectrum'}</h3>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        {
+                          pt: 'ESPECTRO POLÍTICO',
+                          en: 'POLITICAL SPECTRUM',
+                          es: 'ESPECTRO POLÍTICO',
+                          de: 'POLITISCHES SPEKTRUM',
+                          it: 'SPETTRO POLITICO',
+                          ru: 'ПОЛИТИЧЕСКИЙ СПЕКТР',
+                          fr: 'SPECTRE POLITIQUE'
+                        },
+                        lang7
+                      )}
+                    </p>
+                    <h3>
+                      {pickLocale(
+                        {
+                          pt: 'Distribuição por Espectro',
+                          en: 'Distribution by Spectrum',
+                          es: 'Distribución por Espectro',
+                          de: 'Verteilung nach Spektrum',
+                          it: 'Distribuzione per Spettro',
+                          ru: 'Распределение по спектру',
+                          fr: 'Distribution par spectre'
+                        },
+                        lang7
+                      )}
+                    </h3>
                   </div>
                 </div>
                 {stats.spectra.length === 0 ? (
-                  <p className="e-obs-card-empty">{isPt ? 'Sem dados suficientes.' : 'Insufficient data.'}</p>
+                  <p className="e-obs-card-empty">
+                    {pickLocale({ pt: 'Sem dados suficientes.', en: 'Insufficient data.', es: 'Datos insuficientes.', de: 'Unzureichende Daten.', it: 'Dati insufficienti.', ru: 'Недостаточно данных.', fr: 'Données insuffisantes.' }, lang7)}
+                  </p>
                 ) : (
                   <ul className="e-obs-meter-list">
                     {stats.spectra.map((item) => {
@@ -1107,7 +1988,7 @@ export function TelemetryDashboardPage({
                           <div className="e-obs-meter-top">
                             <span className="e-obs-meter-name">
                               <span className="e-obs-dot" style={{ background: color }} aria-hidden="true" />
-                              <span>{bucketLabel(item.category, isPt)}</span>
+                              <span>{bucketLabel(item.category, lang7)}</span>
                             </span>
                             <span className="e-obs-meter-stat">
                               <b>{pctFmt.format(item.pct)}%</b>
@@ -1128,17 +2009,45 @@ export function TelemetryDashboardPage({
               <article className="e-obs-panel">
                 <div className="e-obs-panel-head">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'REFERÊNCIAS EMPÍRICAS' : 'EMPIRICAL REFERENCES'}</p>
-                    <h3>{isPt ? 'Países Mais Compatíveis' : 'Top Compatible Countries'}</h3>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        {
+                          pt: 'REFERÊNCIAS EMPÍRICAS',
+                          en: 'EMPIRICAL REFERENCES',
+                          es: 'REFERENCIAS EMPÍRICAS',
+                          de: 'EMPIRISCHE REFERENZEN',
+                          it: 'RIFERIMENTI EMPIRICI',
+                          ru: 'ЭМПИРИЧЕСКИЕ ОРИЕНТИРЫ',
+                          fr: 'RÉFÉRENCES EMPIRIQUES'
+                        },
+                        lang7
+                      )}
+                    </p>
+                    <h3>
+                      {pickLocale(
+                        {
+                          pt: 'Países Mais Compatíveis',
+                          en: 'Top Compatible Countries',
+                          es: 'Países Más Compatibles',
+                          de: 'Kompatibelste Länder',
+                          it: 'Paesi Più Compatibili',
+                          ru: 'Наиболее близкие страны',
+                          fr: 'Pays les plus compatibles'
+                        },
+                        lang7
+                      )}
+                    </h3>
                   </div>
                 </div>
                 {stats.topCountries.length === 0 ? (
-                  <p className="e-obs-card-empty">{isPt ? 'Sem dados suficientes.' : 'Insufficient data.'}</p>
+                  <p className="e-obs-card-empty">
+                    {pickLocale({ pt: 'Sem dados suficientes.', en: 'Insufficient data.', es: 'Datos insuficientes.', de: 'Unzureichende Daten.', it: 'Dati insufficienti.', ru: 'Недостаточно данных.', fr: 'Données insuffisantes.' }, lang7)}
+                  </p>
                 ) : (
                   <ul className="e-obs-meter-list">
                     {stats.topCountries.map((item) => {
                       const entry = catalogMaps.countries.get(item.id);
-                      const displayName = entry?.name ?? (item.id === 'other' ? bucketLabel(item.id, isPt) : prettifySlug(item.id));
+                      const displayName = entry?.name ?? (item.id === 'other' ? bucketLabel(item.id, lang7) : prettifySlug(item.id));
                       return (
                         <li className="e-obs-meter-item" key={item.id}>
                           <div className="e-obs-meter-top">
@@ -1167,17 +2076,45 @@ export function TelemetryDashboardPage({
               <article className="e-obs-panel">
                 <div className="e-obs-panel-head">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'FIGURAS HISTÓRICAS & ATUAIS' : 'HISTORICAL & CURRENT FIGURES'}</p>
-                    <h3>{isPt ? 'Personalidades Mais Compatíveis' : 'Top Compatible Personalities'}</h3>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        {
+                          pt: 'FIGURAS HISTÓRICAS & ATUAIS',
+                          en: 'HISTORICAL & CURRENT FIGURES',
+                          es: 'FIGURAS HISTÓRICAS Y ACTUALES',
+                          de: 'HISTORISCHE & AKTUELLE FIGUREN',
+                          it: 'FIGURE STORICHE E ATTUALI',
+                          ru: 'ИСТОРИЧЕСКИЕ И СОВРЕМЕННЫЕ ФИГУРЫ',
+                          fr: 'FIGURES HISTORIQUES & ACTUELLES'
+                        },
+                        lang7
+                      )}
+                    </p>
+                    <h3>
+                      {pickLocale(
+                        {
+                          pt: 'Personalidades Mais Compatíveis',
+                          en: 'Top Compatible Personalities',
+                          es: 'Personalidades Más Compatibles',
+                          de: 'Kompatibelste Persönlichkeiten',
+                          it: 'Personalità Più Compatibili',
+                          ru: 'Наиболее близкие деятели',
+                          fr: 'Personnalités les plus compatibles'
+                        },
+                        lang7
+                      )}
+                    </h3>
                   </div>
                 </div>
                 {stats.topPersonalities.length === 0 ? (
-                  <p className="e-obs-card-empty">{isPt ? 'Sem dados suficientes.' : 'Insufficient data.'}</p>
+                  <p className="e-obs-card-empty">
+                    {pickLocale({ pt: 'Sem dados suficientes.', en: 'Insufficient data.', es: 'Datos insuficientes.', de: 'Unzureichende Daten.', it: 'Dati insufficienti.', ru: 'Недостаточно данных.', fr: 'Données insuffisantes.' }, lang7)}
+                  </p>
                 ) : (
                   <ul className="e-obs-meter-list">
                     {stats.topPersonalities.map((item) => {
                       const entry = catalogMaps.personalities.get(item.id);
-                      const displayName = entry?.name ?? (item.id === 'other' ? bucketLabel(item.id, isPt) : prettifySlug(item.id));
+                      const displayName = entry?.name ?? (item.id === 'other' ? bucketLabel(item.id, lang7) : prettifySlug(item.id));
                       return (
                         <li className="e-obs-meter-item" key={item.id}>
                           <div className="e-obs-meter-top">
@@ -1207,27 +2144,69 @@ export function TelemetryDashboardPage({
               <article className="e-obs-panel e-obs-panel-wide">
                 <div className="e-obs-panel-head e-obs-panel-head--row">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'SÉRIE TEMPORAL' : 'TIME SERIES'}</p>
-                    <h3>{isPt ? 'Atividade Diária (Inícios vs. Conclusões)' : 'Daily Activity (Starts vs. Completes)'}</h3>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        { pt: 'SÉRIE TEMPORAL', en: 'TIME SERIES', es: 'SERIE TEMPORAL', de: 'ZEITREIHE', it: 'SERIE TEMPORALE', ru: 'ВРЕМЕННОЙ РЯД', fr: 'SÉRIE TEMPORELLE' },
+                        lang7
+                      )}
+                    </p>
+                    <h3>
+                      {pickLocale(
+                        {
+                          pt: 'Atividade Diária (Inícios vs. Conclusões)',
+                          en: 'Daily Activity (Starts vs. Completes)',
+                          es: 'Actividad Diaria (Inicios vs. Finalizaciones)',
+                          de: 'Tägliche Aktivität (Starts vs. Abschlüsse)',
+                          it: 'Attività Giornaliera (Avvii vs. Completamenti)',
+                          ru: 'Активность по дням (Начато vs. Завершено)',
+                          fr: 'Activité quotidienne (Lancements vs. Fins)'
+                        },
+                        lang7
+                      )}
+                    </h3>
                   </div>
                   <div className="e-obs-chart-legend">
-                    <span className="is-starts">{isPt ? 'Inícios' : 'Starts'}</span>
-                    <span className="is-completes">{isPt ? 'Conclusões' : 'Completes'}</span>
+                    <span className="is-starts">
+                      {pickLocale({ pt: 'Inícios', en: 'Starts', es: 'Inicios', de: 'Starts', it: 'Avvii', ru: 'Начато', fr: 'Lancements' }, lang7)}
+                    </span>
+                    <span className="is-completes">
+                      {pickLocale({ pt: 'Conclusões', en: 'Completes', es: 'Finalizaciones', de: 'Abschlüsse', it: 'Completamenti', ru: 'Завершено', fr: 'Fins' }, lang7)}
+                    </span>
                   </div>
                 </div>
 
                 {stats.dailySeries.length === 0 ? (
-                  <p className="e-obs-card-empty">{isPt ? 'Sem série diária disponível.' : 'No daily series available.'}</p>
+                  <p className="e-obs-card-empty">
+                    {pickLocale(
+                      {
+                        pt: 'Sem série diária disponível.',
+                        en: 'No daily series available.',
+                        es: 'No hay serie diaria disponible.',
+                        de: 'Keine tägliche Zeitreihe verfügbar.',
+                        it: 'Nessuna serie giornaliera disponibile.',
+                        ru: 'Дневной ряд недоступен.',
+                        fr: 'Aucune série quotidienne disponible.'
+                      },
+                      lang7
+                    )}
+                  </p>
                 ) : (
                   <div className="e-obs-daily-wrap">
                     <div
                       className="e-obs-daily-bars"
                       role="group"
-                      aria-label={
-                        isPt
-                          ? 'Gráfico de barras diário comparando testes iniciados e concluídos'
-                          : 'Daily bar chart comparing quiz starts and completions'
-                      }
+                      aria-label={pickLocale(
+                        {
+                          pt: 'Gráfico de barras diário comparando testes iniciados e concluídos',
+                          en: 'Daily bar chart comparing quiz starts and completions',
+                          es: 'Gráfico diario comparando cuestionarios iniciados y completados',
+                          de: 'Tägliches Balkendiagramm: gestartete vs. abgeschlossene Tests',
+                          it: 'Grafico giornaliero tra test avviati e completati',
+                          ru: 'Дневная диаграмма начатых и завершённых тестов',
+                          fr: 'Graphique quotidien des tests lancés et terminés'
+                        },
+                        lang7
+                      )}
                     >
                       {stats.dailySeries.map((day, idx) => {
                         const startsH = Math.max(day.starts > 0 ? 6 : 0, Math.round((day.starts / dailyMax) * 100));
@@ -1240,7 +2219,9 @@ export function TelemetryDashboardPage({
                           idx === 0 ||
                           idx === stats.dailySeries.length - 1 ||
                           idx % Math.ceil(stats.dailySeries.length / 7) === 0;
-                        const labelText = `${day.date} · ${isPt ? 'Inícios' : 'Starts'}: ${day.starts} · ${isPt ? 'Conclusões' : 'Completes'}: ${day.completes}`;
+                        const startsLbl = pickLocale({ pt: 'Inícios', en: 'Starts', es: 'Inicios', de: 'Starts', it: 'Avvii', ru: 'Начато', fr: 'Lancements' }, lang7);
+                        const completesLbl = pickLocale({ pt: 'Conclusões', en: 'Completes', es: 'Finalizaciones', de: 'Abschlüsse', it: 'Completamenti', ru: 'Завершено', fr: 'Fins' }, lang7);
+                        const labelText = `${day.date} · ${startsLbl}: ${day.starts} · ${completesLbl}: ${day.completes}`;
                         return (
                           <button
                             type="button"
@@ -1266,18 +2247,24 @@ export function TelemetryDashboardPage({
               <article className="e-obs-panel">
                 <div className="e-obs-panel-head">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'CALIBRAÇÃO' : 'CALIBRATION'}</p>
-                    <h3>{isPt ? 'Formatos Escolhidos' : 'Quiz Formats'}</h3>
+                    <p className="e-eyebrow">
+                      {pickLocale({ pt: 'CALIBRAÇÃO', en: 'CALIBRATION', es: 'CALIBRACIÓN', de: 'KALIBRIERUNG', it: 'CALIBRAZIONE', ru: 'КАЛИБРОВКА', fr: 'CALIBRATION' }, lang7)}
+                    </p>
+                    <h3>
+                      {pickLocale({ pt: 'Formatos Escolhidos', en: 'Quiz Formats', es: 'Formatos Elegidos', de: 'Gewählte Formate', it: 'Formati Scelti', ru: 'Выбранные форматы', fr: 'Formats choisis' }, lang7)}
+                    </h3>
                   </div>
                 </div>
                 {stats.variants.length === 0 ? (
-                  <p className="e-obs-card-empty">{isPt ? 'Sem dados suficientes.' : 'Insufficient data.'}</p>
+                  <p className="e-obs-card-empty">
+                    {pickLocale({ pt: 'Sem dados suficientes.', en: 'Insufficient data.', es: 'Datos insuficientes.', de: 'Unzureichende Daten.', it: 'Dati insufficienti.', ru: 'Недостаточно данных.', fr: 'Données insuffisantes.' }, lang7)}
+                  </p>
                 ) : (
                   <ul className="e-obs-meter-list">
                     {stats.variants.map((item) => (
                       <li className="e-obs-meter-item" key={item.variant}>
                         <div className="e-obs-meter-top">
-                          <span className="e-obs-meter-name">{variantDisplayLabel(item.variant, isPt)}</span>
+                          <span className="e-obs-meter-name">{variantDisplayLabel(item.variant, lang7)}</span>
                           <span className="e-obs-meter-stat">
                             <b>{pctFmt.format(item.pct)}%</b>
                             <small>({intFmt.format(item.count)})</small>
@@ -1296,15 +2283,32 @@ export function TelemetryDashboardPage({
               <article className="e-obs-panel">
                 <div className="e-obs-panel-head e-obs-panel-head--row">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'TELEMETRIA TÉCNICA' : 'CLIENT ENVIRONMENT'}</p>
-                    <h3>{isPt ? 'Dispositivos & Navegadores' : 'Devices & Browsers'}</h3>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        { pt: 'TELEMETRIA TÉCNICA', en: 'CLIENT ENVIRONMENT', es: 'ENTORNO DEL CLIENTE', de: 'CLIENT-UMGEBUNG', it: 'AMBIENTE CLIENT', ru: 'КЛИЕНТСКАЯ СРЕДА', fr: 'ENVIRONNEMENT CLIENT' },
+                        lang7
+                      )}
+                    </p>
+                    <h3>
+                      {pickLocale(
+                        { pt: 'Dispositivos & Navegadores', en: 'Devices & Browsers', es: 'Dispositivos y Navegadores', de: 'Geräte & Browser', it: 'Dispositivi e Browser', ru: 'Устройства и браузеры', fr: 'Appareils & Navigateurs' },
+                        lang7
+                      )}
+                    </h3>
                   </div>
-                  <div className="e-obs-subtabs" role="tablist" aria-label={isPt ? 'Dimensão técnica' : 'Device dimension'}>
+                  <div
+                    className="e-obs-subtabs"
+                    role="tablist"
+                    aria-label={pickLocale(
+                      { pt: 'Dimensão técnica', en: 'Device dimension', es: 'Dimensión técnica', de: 'Technische Dimension', it: 'Dimensione tecnica', ru: 'Технический срез', fr: 'Dimension technique' },
+                      lang7
+                    )}
+                  >
                     {(
                       [
-                        ['type', isPt ? 'Tipo' : 'Type'],
+                        ['type', pickLocale({ pt: 'Tipo', en: 'Type', es: 'Tipo', de: 'Typ', it: 'Tipo', ru: 'Тип', fr: 'Type' }, lang7)],
                         ['os', 'OS'],
-                        ['browser', isPt ? 'Nav.' : 'Browser']
+                        ['browser', pickLocale({ pt: 'Nav.', en: 'Browser', es: 'Nav.', de: 'Browser', it: 'Browser', ru: 'Браузер', fr: 'Nav.' }, lang7)]
                       ] as const
                     ).map(([key, label]) => (
                       <button
@@ -1322,13 +2326,15 @@ export function TelemetryDashboardPage({
                 </div>
 
                 {activeDevices.length === 0 ? (
-                  <p className="e-obs-card-empty">{isPt ? 'Sem dados suficientes.' : 'Insufficient data.'}</p>
+                  <p className="e-obs-card-empty">
+                    {pickLocale({ pt: 'Sem dados suficientes.', en: 'Insufficient data.', es: 'Datos insuficientes.', de: 'Unzureichende Daten.', it: 'Dati insufficienti.', ru: 'Недостаточно данных.', fr: 'Données insuffisantes.' }, lang7)}
+                  </p>
                 ) : (
                   <ul className="e-obs-meter-list">
                     {activeDevices.map((item) => (
                       <li className="e-obs-meter-item" key={item.label}>
                         <div className="e-obs-meter-top">
-                          <span className="e-obs-meter-name">{bucketLabel(item.label, isPt)}</span>
+                          <span className="e-obs-meter-name">{bucketLabel(item.label, lang7)}</span>
                           <span className="e-obs-meter-stat">
                             <b>{pctFmt.format(item.pct)}%</b>
                             <small>({intFmt.format(item.count)})</small>
@@ -1347,14 +2353,31 @@ export function TelemetryDashboardPage({
               <article className="e-obs-panel">
                 <div className="e-obs-panel-head e-obs-panel-head--row">
                   <div>
-                    <p className="e-eyebrow">{isPt ? 'ORIGEM AGREGADA' : 'AGGREGATED ORIGIN'}</p>
-                    <h3>{isPt ? 'Regiões & Idiomas' : 'Regions & Languages'}</h3>
+                    <p className="e-eyebrow">
+                      {pickLocale(
+                        { pt: 'ORIGEM AGREGADA', en: 'AGGREGATED ORIGIN', es: 'ORIGEN AGREGADO', de: 'AGGREGIERTE HERKUNFT', it: 'ORIGINE AGGREGATA', ru: 'ГЕОГРАФИЯ И ЯЗЫКИ', fr: 'ORIGINE AGRÉGÉE' },
+                        lang7
+                      )}
+                    </p>
+                    <h3>
+                      {pickLocale(
+                        { pt: 'Regiões & Idiomas', en: 'Regions & Languages', es: 'Regiones e Idiomas', de: 'Regionen & Sprachen', it: 'Regioni e Lingue', ru: 'Регионы и языки', fr: 'Régions & Langues' },
+                        lang7
+                      )}
+                    </h3>
                   </div>
-                  <div className="e-obs-subtabs" role="tablist" aria-label={isPt ? 'Dimensão regional' : 'Region dimension'}>
+                  <div
+                    className="e-obs-subtabs"
+                    role="tablist"
+                    aria-label={pickLocale(
+                      { pt: 'Dimensão regional', en: 'Region dimension', es: 'Dimensión regional', de: 'Regionale Dimension', it: 'Dimensione regionale', ru: 'Региональный срез', fr: 'Dimension régionale' },
+                      lang7
+                    )}
+                  >
                     {(
                       [
-                        ['countries', isPt ? 'Países' : 'Countries'],
-                        ['languages', isPt ? 'Idiomas' : 'Languages']
+                        ['countries', pickLocale({ pt: 'Países', en: 'Countries', es: 'Países', de: 'Länder', it: 'Paesi', ru: 'Страны', fr: 'Pays' }, lang7)],
+                        ['languages', pickLocale({ pt: 'Idiomas', en: 'Languages', es: 'Idiomas', de: 'Sprachen', it: 'Lingue', ru: 'Языки', fr: 'Langues' }, lang7)]
                       ] as const
                     ).map(([key, label]) => (
                       <button
@@ -1372,13 +2395,15 @@ export function TelemetryDashboardPage({
                 </div>
 
                 {activeRegions.length === 0 ? (
-                  <p className="e-obs-card-empty">{isPt ? 'Sem dados suficientes.' : 'Insufficient data.'}</p>
+                  <p className="e-obs-card-empty">
+                    {pickLocale({ pt: 'Sem dados suficientes.', en: 'Insufficient data.', es: 'Datos insuficientes.', de: 'Unzureichende Daten.', it: 'Dati insufficienti.', ru: 'Недостаточно данных.', fr: 'Données insuffisantes.' }, lang7)}
+                  </p>
                 ) : (
                   <ul className="e-obs-meter-list">
                     {activeRegions.map((item) => (
                       <li className="e-obs-meter-item" key={item.label}>
                         <div className="e-obs-meter-top">
-                          <span className="e-obs-meter-name">{bucketLabel(item.label, isPt)}</span>
+                          <span className="e-obs-meter-name">{bucketLabel(item.label, lang7)}</span>
                           <span className="e-obs-meter-stat">
                             <b>{pctFmt.format(item.pct)}%</b>
                             <small>({intFmt.format(item.count)})</small>

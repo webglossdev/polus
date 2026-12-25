@@ -12,15 +12,8 @@ import type {
 } from '../types/quiz';
 import { serializeCompareItems, type CompareRef } from '../utils/compareUrl';
 import { ApiError } from './apiError';
-import {
-  getLocalQuizPayload,
-  localFetchCompare,
-  localFetchCompareCatalog,
-  localFetchCompareProfiles,
-  localFetchSharedResult,
-  localSubmitResults,
-  preloadLocaleData
-} from './localEngine';
+
+const loadEngine = () => import('./localEngine');
 
 export { ApiError } from './apiError';
 
@@ -70,8 +63,9 @@ function formatApiError(message: string, status: number): string {
 }
 
 export async function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
-  await preloadLocaleData(LANG);
-  return getLocalQuizPayload(variant, LANG);
+  const engine = await loadEngine();
+  await engine.preloadLocaleData(LANG);
+  return engine.getLocalQuizPayload(variant, LANG);
 }
 
 export async function submitResults(
@@ -81,8 +75,9 @@ export async function submitResults(
   religion: string | null = null,
   prefs?: QuizV2Preferences
 ): Promise<QuizResult> {
-  await preloadLocaleData(LANG);
-  return localSubmitResults(variant, answers, archetype, LANG, religion, prefs);
+  const engine = await loadEngine();
+  await engine.preloadLocaleData(LANG);
+  return engine.localSubmitResults(variant, answers, archetype, LANG, religion, prefs);
 }
 
 // Versão do contrato local de resultados (v4 = Polus 2.0: 13 eixos, CAT/TRI, Trade-Offs, IC 95%).
@@ -93,31 +88,35 @@ export async function fetchSharedResult(
   religion: string | null = null,
   prefs?: Pick<QuizV2Preferences, 'priorities' | 'vetos'> & { stdErrors?: Record<string, number> }
 ): Promise<QuizResult> {
-  await preloadLocaleData(LANG);
-  return localFetchSharedResult(leftPercents, LANG, religion, prefs);
+  const engine = await loadEngine();
+  await engine.preloadLocaleData(LANG);
+  return engine.localFetchSharedResult(leftPercents, LANG, religion, prefs);
 }
 
 
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome
 // de um perfil (Distributismo, que é só para cristãos nos rankings) quer encontrá-lo.
 export async function fetchCompareCatalog(_religion: string | null = null): Promise<CompareItem[]> {
-  await preloadLocaleData(LANG);
-  return localFetchCompareCatalog(LANG);
+  const engine = await loadEngine();
+  await engine.preloadLocaleData(LANG);
+  return engine.localFetchCompareCatalog(LANG);
 }
 
 export async function fetchCompare(type: CompareType, id: string, leftPercents: number[]): Promise<CompareDetail> {
-  await preloadLocaleData(LANG);
+  const engine = await loadEngine();
+  await engine.preloadLocaleData(LANG);
   try {
-    return localFetchCompare(type, id, leftPercents, LANG);
+    return engine.localFetchCompare(type, id, leftPercents, LANG);
   } catch (err) {
     throw err instanceof ApiError ? err : new ApiError(String(err), 404);
   }
 }
 
 export async function fetchCompareProfiles(refs: CompareRef[]): Promise<CompareProfiles> {
-  await preloadLocaleData(LANG);
+  const engine = await loadEngine();
+  await engine.preloadLocaleData(LANG);
   try {
-    return localFetchCompareProfiles(refs, LANG);
+    return engine.localFetchCompareProfiles(refs, LANG);
   } catch (err) {
     throw err instanceof ApiError ? err : new ApiError(String(err), 404);
   }

@@ -1,4 +1,5 @@
 import axesMethodology from '../../../data/axes-methodology.json';
+import { pickLocale, resolveLang7 } from '../i18n/pickLocale';
 import { getLocalQuizPayload } from '../services/localEngine';
 import type {
   Axis,
@@ -269,14 +270,15 @@ export function buildCompleteDossier({
   const topParty = PARTIES_ENABLED ? result.topPartyMatch ?? topParties[0] ?? null : null;
   const historicalParty = PARTIES_ENABLED ? result.topHistoricalPartyMatch ?? null : null;
 
-  const isEn = !lang.toLowerCase().startsWith('pt');
+  const lang7 = resolveLang7(lang);
+  const c = DOSSIER_COPY[lang7];
   const bibMap = new Map<string, DossierBibliographyEntry>();
   for (const src of axesMethodology.matchingPolicy.primaryBrazilianSources) {
     addBibEntry(bibMap, {
       institution: src.institution,
       title: src.name,
       url: src.url,
-      context: isEn ? 'Brazilian methodological protocol' : 'Protocolo metodológico brasileiro'
+      context: c.bibMethodContext
     });
   }
   for (const ax of axisDetails) {
@@ -285,7 +287,7 @@ export function buildCompleteDossier({
         institution: src.institution,
         title: src.dataset,
         url: src.url,
-        context: isEn ? `Axis calibration: ${ax.label}` : `Calibração do eixo ${ax.label}`
+        context: `${c.bibAxisPrefix}: ${ax.label}`
       });
     }
   }
@@ -295,33 +297,33 @@ export function buildCompleteDossier({
       institution: 'Cambridge University Press',
       title: `${ref.citation} — ${ref.note}`,
       url: ref.url,
-      context: isEn ? 'Symbolic vs. operational comparison' : 'Espelho simbólico vs. operacional'
+      context: c.bibSymbolicContext
     });
   }
   for (const popAx of result.populationComparison?.axes ?? []) {
-    collectEvidenceList(bibMap, popAx.sources, isEn ? `Population benchmark (${popAx.axisLabel})` : `Comparação populacional (${popAx.axisLabel})`);
+    collectEvidenceList(bibMap, popAx.sources, `${c.bibPopPrefix} (${popAx.axisLabel})`);
   }
 
   for (const idMatch of [result.topMatch, ...result.matches.slice(0, 6), result.bottomIdeologyMatch]) {
-    collectEvidenceList(bibMap, idMatch.practiceAudit?.evidence, `${isEn ? 'Ideology' : 'Ideologia'}: ${idMatch.name}`);
+    collectEvidenceList(bibMap, idMatch.practiceAudit?.evidence, `${c.ideologyWord}: ${idMatch.name}`);
   }
   for (const pers of result.personalityMatches.slice(0, 8)) {
-    collectEvidenceList(bibMap, pers.practiceAudit?.evidence, `${isEn ? 'Personality' : 'Personalidade'}: ${pers.name}`);
+    collectEvidenceList(bibMap, pers.practiceAudit?.evidence, `${c.personalityWord}: ${pers.name}`);
   }
   for (const dimPers of result.dimensionMatches ?? []) {
-    collectEvidenceList(bibMap, dimPers.match.practiceAudit?.evidence, `${isEn ? 'Personality' : 'Personalidade'} (${dimPers.dimension}): ${dimPers.match.name}`);
+    collectEvidenceList(bibMap, dimPers.match.practiceAudit?.evidence, `${c.personalityWord} (${dimPers.dimension}): ${dimPers.match.name}`);
   }
   for (const cty of [result.topCountryMatch, ...result.topCountryMatches.slice(0, 6), result.topHistoricalCountryMatch]) {
     if (!cty) continue;
-    collectEvidenceList(bibMap, cty.practiceAudit?.evidence, `${isEn ? 'Country/Regime' : 'País/Regime'}: ${cty.name}`);
+    collectEvidenceList(bibMap, cty.practiceAudit?.evidence, `${c.countryWord}: ${cty.name}`);
   }
   for (const party of [topParty, ...topParties.slice(0, 6), historicalParty]) {
     if (!party) continue;
-    collectEvidenceList(bibMap, party.practiceAudit?.evidence, `${isEn ? 'Party' : 'Partido'}: ${party.name}`);
+    collectEvidenceList(bibMap, party.practiceAudit?.evidence, `${c.partyWord}: ${party.name}`);
   }
   for (const item of answerReview?.items ?? []) {
     if (item.help?.sources) {
-      collectEvidenceList(bibMap, item.help.sources, `${isEn ? 'Question' : 'Pergunta'} ${item.questionId}`);
+      collectEvidenceList(bibMap, item.help.sources, `${c.questionWord} ${item.questionId}`);
     }
   }
 
@@ -382,7 +384,675 @@ export function buildCompleteDossier({
   };
 }
 
-function renderEvidenceLinksHtml(evidence: readonly EvidenceSource[] | undefined, isEn: boolean): string {
+type DossierCopy = {
+  intlTag: string;
+  bibMethodContext: string;
+  bibAxisPrefix: string;
+  bibSymbolicContext: string;
+  bibPopPrefix: string;
+  ideologyWord: string;
+  personalityWord: string;
+  countryWord: string;
+  partyWord: string;
+  questionWord: string;
+  verifiedSources: string;
+  divergences: string;
+  rhetoric: string;
+  practice: string;
+  coherence: string;
+  highestImpact: string;
+  priority: string;
+  veto: string;
+  ci95: string;
+  strengths: string;
+  critiques: string;
+  opDef: string;
+  topIdeology: string;
+  topPersonality: string;
+  topCountry: string;
+  topParty: string;
+  closestIdeologies: string;
+  distantIdeology: string;
+  closestPersonalities: string;
+  closestCountries: string;
+  historicalCountry: string;
+  closestParties: string;
+  historicalParty: string;
+  pragmatismTitle: string;
+  tradeOffElasticity: string;
+  gradualism: string;
+  intensityCalibration: string;
+  vetoRestraint: string;
+  mfqTitle: string;
+  dualTitle: string;
+  psychometricsHeading: string;
+  selfPredHeading: string;
+  declIdeoLabel: string;
+  compatRank: (r: number, total: number) => string;
+  measuredTop: string;
+  admiredFiguresHeading: string;
+  bestAlign: string;
+  biggestGap: string;
+  symbolicMirrorHeading: string;
+  popHeading: string;
+  thAxis: string;
+  thYou: string;
+  thBrazil: string;
+  thGlobal: string;
+  thPercentile: string;
+  thFinding: string;
+  answersHeading: (n: number) => string;
+  neutralImpact: string;
+  agree: string;
+  disagree: string;
+  note: string;
+  archetypesHeading: string;
+  bibHeading: string;
+  docTitleSuffix: string;
+  axesCount: string;
+  printBtn: string;
+  coverKicker: string;
+  compatTitle: string;
+  generated: string;
+  countryShort: string;
+  personalityShort: string;
+  answersWord: string;
+  tocAxes: string;
+  tocMatches: string;
+  tocPsychometrics: string;
+  tocSelfPred: string;
+  tocPop: string;
+  tocAnswers: string;
+  tocBib: string;
+  axesSecHeading: string;
+  matchesSecHeading: string;
+};
+
+const DOSSIER_COPY: Record<'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr', DossierCopy> = {
+  pt: {
+    intlTag: 'pt-BR',
+    bibMethodContext: 'Protocolo metodológico brasileiro',
+    bibAxisPrefix: 'Calibração do eixo',
+    bibSymbolicContext: 'Espelho simbólico vs. operacional',
+    bibPopPrefix: 'Comparação populacional',
+    ideologyWord: 'Ideologia',
+    personalityWord: 'Personalidade',
+    countryWord: 'País/Regime',
+    partyWord: 'Partido',
+    questionWord: 'Pergunta',
+    verifiedSources: 'Fontes verificadas',
+    divergences: 'Divergências Discurso vs. Prática',
+    rhetoric: 'discurso',
+    practice: 'prática',
+    coherence: 'Coerência Discurso × Prática Real',
+    highestImpact: 'Afirmações de maior impacto neste eixo',
+    priority: 'Prioridade ×1,75',
+    veto: 'Inegociável (Veto)',
+    ci95: 'IC 95%',
+    strengths: 'Argumentos favoráveis / ênfase',
+    critiques: 'Críticas frequentes / trade-offs',
+    opDef: 'Definição operacional',
+    topIdeology: 'Ideologia mais compatível',
+    topPersonality: 'Personalidade mais compatível',
+    topCountry: 'País / Sistema mais compatível',
+    topParty: 'Partido / Movimento mais compatível',
+    closestIdeologies: 'Ideologias mais próximas',
+    distantIdeology: 'Ideologia mais distante',
+    closestPersonalities: 'Personalidades mais próximas',
+    closestCountries: 'Países mais próximos',
+    historicalCountry: 'Estado histórico mais compatível',
+    closestParties: 'Partidos mais próximos (Prática Real)',
+    historicalParty: 'Partido/movimento histórico',
+    pragmatismTitle: 'Índice de Pragmatismo & Realpolitik (Π)',
+    tradeOffElasticity: 'Elasticidade em dilemas',
+    gradualism: 'Gradualismo',
+    intensityCalibration: 'Calibração de intensidade',
+    vetoRestraint: 'Parcimônia em vetos',
+    mfqTitle: 'Fundamentos Morais (MFQ-2)',
+    dualTitle: 'Perfil Dual-Process (Duckitt)',
+    psychometricsHeading: 'Meta-Perfil Psicométrico & Moral (Polus v2.0)',
+    selfPredHeading: 'Autopercepção Pré-Quiz & Espelho Simbólico vs. Operacional',
+    declIdeoLabel: 'Ideologia declarada antes do quiz',
+    compatRank: (r, total) => `de compatibilidade medida, posição #${r}/${total}`,
+    measuredTop: 'Resultado medido',
+    admiredFiguresHeading: 'Figuras declaradas antes do quiz vs. resultado',
+    bestAlign: 'Maior sintonia',
+    biggestGap: 'Maior divergência',
+    symbolicMirrorHeading: 'Espelho Simbólico vs. Operacional',
+    popHeading: 'Comparação com a População Real (Brasil & Mundo · WVS 7 / LAPOP / FGV IBRE)',
+    thAxis: 'Eixo',
+    thYou: 'Você',
+    thBrazil: 'Média Brasil',
+    thGlobal: 'Média Global',
+    thPercentile: 'Percentil BR',
+    thFinding: 'Achado empírico',
+    answersHeading: (n) => `Apêndice Completo: Todas as ${n} Perguntas Respondidas`,
+    neutralImpact: 'Neutro (0 pp)',
+    agree: 'Concordar',
+    disagree: 'Discordar',
+    note: 'Obs.',
+    archetypesHeading: 'Arquétipos Simbólicos & Religião (peso 0% nos eixos)',
+    bibHeading: 'Bibliografia Científica & Fontes Primárias Auditadas',
+    docTitleSuffix: 'Dossiê Completo Polus · 13 Eixos',
+    axesCount: '13 Eixos',
+    printBtn: 'Imprimir / Salvar PDF',
+    coverKicker: 'Dossiê Ideológico Completo & Auditado',
+    compatTitle: 'de Compatibilidade',
+    generated: 'Gerado em',
+    countryShort: 'País',
+    personalityShort: 'Personalidade',
+    answersWord: 'respostas',
+    tocAxes: '13 Eixos & Fontes',
+    tocMatches: 'Correspondências Auditadas',
+    tocPsychometrics: 'Meta-Perfil Psicométrico',
+    tocSelfPred: 'Autopercepção',
+    tocPop: 'População',
+    tocAnswers: 'Todas as Respostas',
+    tocBib: 'Bibliografia',
+    axesSecHeading: 'Os 13 Eixos Políticos, Análise & Fontes de Calibração',
+    matchesSecHeading: 'Correspondências Principais — Auditoria Discurso × Prática Real'
+  },
+  en: {
+    intlTag: 'en-US',
+    bibMethodContext: 'Brazilian methodological protocol',
+    bibAxisPrefix: 'Axis calibration',
+    bibSymbolicContext: 'Symbolic vs. operational comparison',
+    bibPopPrefix: 'Population benchmark',
+    ideologyWord: 'Ideology',
+    personalityWord: 'Personality',
+    countryWord: 'Country/Regime',
+    partyWord: 'Party',
+    questionWord: 'Question',
+    verifiedSources: 'Verified sources',
+    divergences: 'Rhetoric vs. Practice divergences',
+    rhetoric: 'rhetoric',
+    practice: 'practice',
+    coherence: 'Discourse–Practice Coherence',
+    highestImpact: 'Highest-impact statements',
+    priority: 'Priority ×1.75',
+    veto: 'Deal-breaker Veto',
+    ci95: '95% CI',
+    strengths: 'Strengths / Arguments in favor',
+    critiques: 'Critiques / Trade-offs',
+    opDef: 'Operational definition',
+    topIdeology: 'Ideology Match',
+    topPersonality: 'Top Personality',
+    topCountry: 'Top Country / System',
+    topParty: 'Top Party / Movement',
+    closestIdeologies: 'Closest Ideologies',
+    distantIdeology: 'Most distant ideology',
+    closestPersonalities: 'Closest Personalities',
+    closestCountries: 'Closest Countries',
+    historicalCountry: 'Historical state match',
+    closestParties: 'Closest Parties (Real Practice)',
+    historicalParty: 'Historical party/movement',
+    pragmatismTitle: 'Pragmatism & Realpolitik Index (Π)',
+    tradeOffElasticity: 'Trade-off elasticity',
+    gradualism: 'Gradualism',
+    intensityCalibration: 'Intensity calibration',
+    vetoRestraint: 'Veto restraint',
+    mfqTitle: 'Moral Foundations (MFQ-2)',
+    dualTitle: 'Dual-Process Attitude Profile (Duckitt)',
+    psychometricsHeading: 'Psychometric & Moral Meta-Profile (Polus v2.0)',
+    selfPredHeading: 'Self-Perception & Symbolic Mirror',
+    declIdeoLabel: 'Declared ideology before test',
+    compatRank: (r, total) => `measured compatibility, rank #${r}/${total}`,
+    measuredTop: 'Measured top',
+    admiredFiguresHeading: 'Admired figures vs. measured vector',
+    bestAlign: 'Strongest alignment',
+    biggestGap: 'Biggest gap',
+    symbolicMirrorHeading: 'Symbolic vs. Operational Mirror',
+    popHeading: 'Population Benchmark (Brazil & Global)',
+    thAxis: 'Axis',
+    thYou: 'Your score',
+    thBrazil: 'Brazil mean',
+    thGlobal: 'Global mean',
+    thPercentile: 'BR Percentile',
+    thFinding: 'Finding',
+    answersHeading: (n) => `Complete Appendix: All ${n} Answered Questions`,
+    neutralImpact: 'Neutral (0 pp)',
+    agree: 'Agree',
+    disagree: 'Disagree',
+    note: 'Note',
+    archetypesHeading: 'Symbolic Archetypes & Religion (0% axis weight)',
+    bibHeading: 'Primary Academic Sources & Audit Bibliography',
+    docTitleSuffix: 'Complete Polus 13-Axis Dossier',
+    axesCount: '13 Axes',
+    printBtn: 'Print / Save PDF',
+    coverKicker: 'Complete Audited Ideological Dossier',
+    compatTitle: 'Compatibility',
+    generated: 'Generated',
+    countryShort: 'Country',
+    personalityShort: 'Personality',
+    answersWord: 'answers',
+    tocAxes: '13 Axes & Sources',
+    tocMatches: 'Audited Matches',
+    tocPsychometrics: 'Psychometric Profile',
+    tocSelfPred: 'Self-Perception',
+    tocPop: 'Population Benchmark',
+    tocAnswers: 'All Answered Questions',
+    tocBib: 'Bibliography',
+    axesSecHeading: 'The 13 Political Axes, Analysis & Calibration Sources',
+    matchesSecHeading: 'Top Matches — Discourse vs. Practice Audit'
+  },
+  es: {
+    intlTag: 'es-ES',
+    bibMethodContext: 'Protocolo metodológico de referencia',
+    bibAxisPrefix: 'Calibración del eje',
+    bibSymbolicContext: 'Espejo simbólico vs. operativo',
+    bibPopPrefix: 'Referencia poblacional',
+    ideologyWord: 'Ideología',
+    personalityWord: 'Personalidad',
+    countryWord: 'País/Régimen',
+    partyWord: 'Partido',
+    questionWord: 'Pregunta',
+    verifiedSources: 'Fuentes verificadas',
+    divergences: 'Divergencias Discurso vs. Práctica',
+    rhetoric: 'discurso',
+    practice: 'práctica',
+    coherence: 'Coherencia Discurso × Práctica Real',
+    highestImpact: 'Afirmaciones de mayor impacto en este eje',
+    priority: 'Prioridad ×1,75',
+    veto: 'Veto innegociable',
+    ci95: 'IC 95%',
+    strengths: 'Argumentos a favor / énfasis',
+    critiques: 'Críticas frecuentes / concesiones',
+    opDef: 'Definición operativa',
+    topIdeology: 'Ideología más compatible',
+    topPersonality: 'Personalidad más compatible',
+    topCountry: 'País / Sistema más compatible',
+    topParty: 'Partido / Movimiento más compatible',
+    closestIdeologies: 'Ideologías más cercanas',
+    distantIdeology: 'Ideología más distante',
+    closestPersonalities: 'Personalidades más cercanas',
+    closestCountries: 'Países más cercanos',
+    historicalCountry: 'Estado histórico más compatible',
+    closestParties: 'Partidos más cercanos (Práctica Real)',
+    historicalParty: 'Partido/movimiento histórico',
+    pragmatismTitle: 'Índice de Pragmatismo y Realpolitik (Π)',
+    tradeOffElasticity: 'Elasticidad en dilemas',
+    gradualism: 'Gradualismo',
+    intensityCalibration: 'Calibración de intensidad',
+    vetoRestraint: 'Moderación en vetos',
+    mfqTitle: 'Fundamentos Morales (MFQ-2)',
+    dualTitle: 'Perfil Dual-Process (Duckitt)',
+    psychometricsHeading: 'Metaperfil Psicométrico y Moral (Polus v2.0)',
+    selfPredHeading: 'Autopercepción Previa y Espejo Simbólico',
+    declIdeoLabel: 'Ideología declarada antes del test',
+    compatRank: (r, total) => `de compatibilidad medida, puesto #${r}/${total}`,
+    measuredTop: 'Resultado medido',
+    admiredFiguresHeading: 'Figuras declaradas vs. vector medido',
+    bestAlign: 'Mayor sintonía',
+    biggestGap: 'Mayor divergencia',
+    symbolicMirrorHeading: 'Espejo Simbólico vs. Operativo',
+    popHeading: 'Comparación con la Población Real (Brasil y Global)',
+    thAxis: 'Eje',
+    thYou: 'Tu puntuación',
+    thBrazil: 'Media Brasil',
+    thGlobal: 'Media Global',
+    thPercentile: 'Percentil BR',
+    thFinding: 'Hallazgo empírico',
+    answersHeading: (n) => `Apéndice Completo: Todas las ${n} Preguntas Respondidas`,
+    neutralImpact: 'Neutro (0 pp)',
+    agree: 'A favor',
+    disagree: 'En contra',
+    note: 'Nota',
+    archetypesHeading: 'Arquetipos Simbólicos y Religión (0% peso en ejes)',
+    bibHeading: 'Bibliografía Científica y Fuentes Primarias Auditadas',
+    docTitleSuffix: 'Dosier Completo Polus · 13 Ejes',
+    axesCount: '13 Ejes',
+    printBtn: 'Imprimir / Guardar PDF',
+    coverKicker: 'Dosier Ideológico Completo y Auditado',
+    compatTitle: 'de Compatibilidad',
+    generated: 'Generado',
+    countryShort: 'País',
+    personalityShort: 'Personalidad',
+    answersWord: 'respuestas',
+    tocAxes: '13 Ejes y Fuentes',
+    tocMatches: 'Coincidencias Auditadas',
+    tocPsychometrics: 'Perfil Psicométrico',
+    tocSelfPred: 'Autopercepción',
+    tocPop: 'Población',
+    tocAnswers: 'Todas las Respuestas',
+    tocBib: 'Bibliografía',
+    axesSecHeading: 'Los 13 Ejes Políticos, Análisis y Fuentes',
+    matchesSecHeading: 'Principales Coincidencias — Auditoría Discurso × Práctica'
+  },
+  de: {
+    intlTag: 'de-DE',
+    bibMethodContext: 'Methodisches Referenzprotokoll',
+    bibAxisPrefix: 'Achsenkalibrierung',
+    bibSymbolicContext: 'Symbolischer vs. operativer Spiegel',
+    bibPopPrefix: 'Bevölkerungsvergleich',
+    ideologyWord: 'Ideologie',
+    personalityWord: 'Persönlichkeit',
+    countryWord: 'Land/Regime',
+    partyWord: 'Partei',
+    questionWord: 'Frage',
+    verifiedSources: 'Belegte Quellen',
+    divergences: 'Unterschiede Rhetorik vs. Praxis',
+    rhetoric: 'Rhetorik',
+    practice: 'Praxis',
+    coherence: 'Kohärenz Rhetorik × Reale Praxis',
+    highestImpact: 'Aussagen mit größtem Einfluss auf diese Achse',
+    priority: 'Priorität ×1,75',
+    veto: 'Veto (Ausschlusskriterium)',
+    ci95: '95%-KI',
+    strengths: 'Argumente / Schwerpunkt',
+    critiques: 'Häufige Kritik / Zielkonflikte',
+    opDef: 'Operationale Definition',
+    topIdeology: 'Passendste Ideologie',
+    topPersonality: 'Passendste Persönlichkeit',
+    topCountry: 'Passendstes Land / System',
+    topParty: 'Passendste Partei / Bewegung',
+    closestIdeologies: 'Nächstgelegene Ideologien',
+    distantIdeology: 'Entfernteste Ideologie',
+    closestPersonalities: 'Nächstgelegene Persönlichkeiten',
+    closestCountries: 'Nächstgelegene Länder',
+    historicalCountry: 'Passendstes historisches System',
+    closestParties: 'Nächstgelegene Parteien (Reale Praxis)',
+    historicalParty: 'Historische Partei/Bewegung',
+    pragmatismTitle: 'Pragmatismus- & Realpolitik-Index (Π)',
+    tradeOffElasticity: 'Elastizität bei Zielkonflikten',
+    gradualism: 'Gradualismus',
+    intensityCalibration: 'Intensitätskalibrierung',
+    vetoRestraint: 'Veto-Zurückhaltung',
+    mfqTitle: 'Moralische Fundamente (MFQ-2)',
+    dualTitle: 'Dual-Process-Profil (Duckitt)',
+    psychometricsHeading: 'Psychometrisches & Moralisches Metaprofil (Polus v2.0)',
+    selfPredHeading: 'Selbsteinschätzung & Symbolischer Spiegel',
+    declIdeoLabel: 'Vorab gewählte Ideologie',
+    compatRank: (r, total) => `gemessene Übereinstimmung, Rang #${r}/${total}`,
+    measuredTop: 'Gemessenes Top-Ergebnis',
+    admiredFiguresHeading: 'Vorab genannte Vorbilder vs. Messvektor',
+    bestAlign: 'Stärkste Übereinstimmung',
+    biggestGap: 'Größte Abweichung',
+    symbolicMirrorHeading: 'Symbolischer vs. Operativer Spiegel',
+    popHeading: 'Bevölkerungsvergleich (Brasilien & Global)',
+    thAxis: 'Achse',
+    thYou: 'Ihr Wert',
+    thBrazil: 'Mittel Brasilien',
+    thGlobal: 'Mittel Global',
+    thPercentile: 'BR-Perzentil',
+    thFinding: 'Empirischer Befund',
+    answersHeading: (n) => `Vollständiger Anhang: Alle ${n} beantworteten Fragen`,
+    neutralImpact: 'Neutral (0 Pkt.)',
+    agree: 'Zustimmung',
+    disagree: 'Ablehnung',
+    note: 'Hinweis',
+    archetypesHeading: 'Symbolische Archetypen & Religion (0 % Achsengewicht)',
+    bibHeading: 'Wissenschaftliche Quellen & Geprüfte Bibliografie',
+    docTitleSuffix: 'Vollständiges Polus-13-Achsen-Dossier',
+    axesCount: '13 Achsen',
+    printBtn: 'Drucken / Als PDF speichern',
+    coverKicker: 'Vollständiges Geprüftes Ideologie-Dossier',
+    compatTitle: 'Übereinstimmung',
+    generated: 'Erstellt am',
+    countryShort: 'Land',
+    personalityShort: 'Persönlichkeit',
+    answersWord: 'Antworten',
+    tocAxes: '13 Achsen & Quellen',
+    tocMatches: 'Geprüfte Treffer',
+    tocPsychometrics: 'Psychometrie',
+    tocSelfPred: 'Selbstbild',
+    tocPop: 'Bevölkerung',
+    tocAnswers: 'Alle Antworten',
+    tocBib: 'Bibliografie',
+    axesSecHeading: 'Die 13 Politischen Achsen, Analyse & Quellen',
+    matchesSecHeading: 'Top-Treffer — Prüfung Rhetorik × Reale Praxis'
+  },
+  it: {
+    intlTag: 'it-IT',
+    bibMethodContext: 'Protocollo metodologico di riferimento',
+    bibAxisPrefix: 'Calibrazione dell’asse',
+    bibSymbolicContext: 'Specchio simbolico vs. operativo',
+    bibPopPrefix: 'Confronto con la popolazione',
+    ideologyWord: 'Ideologia',
+    personalityWord: 'Personalità',
+    countryWord: 'Paese/Regime',
+    partyWord: 'Partito',
+    questionWord: 'Domanda',
+    verifiedSources: 'Fonti verificate',
+    divergences: 'Divergenze Discorso vs. Pratica',
+    rhetoric: 'retorica',
+    practice: 'pratica',
+    coherence: 'Coerenza Discorso × Pratica Reale',
+    highestImpact: 'Affermazioni di maggiore impatto su questo asse',
+    priority: 'Priorità ×1,75',
+    veto: 'Veto irrinunciabile',
+    ci95: 'IC 95%',
+    strengths: 'Punti di forza / argomenti',
+    critiques: 'Critiche frequenti / compromessi',
+    opDef: 'Definizione operativa',
+    topIdeology: 'Ideologia più compatibile',
+    topPersonality: 'Personalità più compatibile',
+    topCountry: 'Paese / Sistema più compatibile',
+    topParty: 'Partito / Movimento più compatibile',
+    closestIdeologies: 'Ideologie più vicine',
+    distantIdeology: 'Ideologia più distante',
+    closestPersonalities: 'Personalità più vicine',
+    closestCountries: 'Paesi più vicini',
+    historicalCountry: 'Stato storico più compatibile',
+    closestParties: 'Partiti più vicini (Pratica Reale)',
+    historicalParty: 'Partito/movimento storico',
+    pragmatismTitle: 'Indice di Pragmatismo e Realpolitik (Π)',
+    tradeOffElasticity: 'Elasticità nei dilemmi',
+    gradualism: 'Gradualismo',
+    intensityCalibration: 'Calibrazione dell’intensità',
+    vetoRestraint: 'Moderazione nei veti',
+    mfqTitle: 'Fondamenti Morali (MFQ-2)',
+    dualTitle: 'Profilo Dual-Process (Duckitt)',
+    psychometricsHeading: 'Meta-Profilo Psicometrico e Morale (Polus v2.0)',
+    selfPredHeading: 'Autopercezione e Specchio Simbolico',
+    declIdeoLabel: 'Ideologia dichiarata prima del test',
+    compatRank: (r, total) => `di compatibilità misurata, pos. #${r}/${total}`,
+    measuredTop: 'Risultato misurato',
+    admiredFiguresHeading: 'Figure dichiarate vs. vettore misurato',
+    bestAlign: 'Maggiore sintonia',
+    biggestGap: 'Maggiore divergenza',
+    symbolicMirrorHeading: 'Specchio Simbolico vs. Operativo',
+    popHeading: 'Confronto con la Popolazione Reale (Brasile e Globale)',
+    thAxis: 'Asse',
+    thYou: 'Tu',
+    thBrazil: 'Media Brasile',
+    thGlobal: 'Media Globale',
+    thPercentile: 'Percentile BR',
+    thFinding: 'Riscontro empirico',
+    answersHeading: (n) => `Appendice Completa: Tutte le ${n} Domande`,
+    neutralImpact: 'Neutro (0 pt)',
+    agree: 'D’accordo',
+    disagree: 'In disaccordo',
+    note: 'Nota',
+    archetypesHeading: 'Archetipi Simbolici e Religione (peso 0% sugli assi)',
+    bibHeading: 'Bibliografia Scientifica e Fonti Primarie Verificate',
+    docTitleSuffix: 'Dossier Completo Polus · 13 Assi',
+    axesCount: '13 Assi',
+    printBtn: 'Stampa / Salva PDF',
+    coverKicker: 'Dossier Ideologico Completo e Verificato',
+    compatTitle: 'di Compatibilità',
+    generated: 'Generato il',
+    countryShort: 'Paese',
+    personalityShort: 'Personalità',
+    answersWord: 'risposte',
+    tocAxes: '13 Assi e Fonti',
+    tocMatches: 'Corrispondenze Verificate',
+    tocPsychometrics: 'Profilo Psicometrico',
+    tocSelfPred: 'Autopercezione',
+    tocPop: 'Popolazione',
+    tocAnswers: 'Tutte le Risposte',
+    tocBib: 'Bibliografia',
+    axesSecHeading: 'I 13 Assi Politici, Analisi e Fonti',
+    matchesSecHeading: 'Principali Corrispondenze — Audit Discorso × Pratica'
+  },
+  ru: {
+    intlTag: 'ru-RU',
+    bibMethodContext: 'Базовый методологический протокол',
+    bibAxisPrefix: 'Калибровка оси',
+    bibSymbolicContext: 'Символическое vs. операциональное зеркало',
+    bibPopPrefix: 'Сравнение с населением',
+    ideologyWord: 'Идеология',
+    personalityWord: 'Деятель',
+    countryWord: 'Страна/Режим',
+    partyWord: 'Партия',
+    questionWord: 'Вопрос',
+    verifiedSources: 'Проверенные источники',
+    divergences: 'Расхождения риторики и практики',
+    rhetoric: 'риторика',
+    practice: 'практика',
+    coherence: 'Согласованность риторики и реальной практики',
+    highestImpact: 'Утверждения с наибольшим вкладом по этой оси',
+    priority: 'Приоритет ×1,75',
+    veto: 'Принципиальное вето',
+    ci95: '95% ДИ',
+    strengths: 'Аргументы за / акценты',
+    critiques: 'Частая критика / компромиссы',
+    opDef: 'Операциональное определение',
+    topIdeology: 'Наиболее близкая идеология',
+    topPersonality: 'Наиболее близкий деятель',
+    topCountry: 'Наиболее близкая страна / система',
+    topParty: 'Наиболее близкая партия / движение',
+    closestIdeologies: 'Ближайшие идеологии',
+    distantIdeology: 'Самая далёкая идеология',
+    closestPersonalities: 'Ближайшие деятели',
+    closestCountries: 'Ближайшие страны',
+    historicalCountry: 'Ближайшее историческое государство',
+    closestParties: 'Ближайшие партии (реальная практика)',
+    historicalParty: 'Историческая партия/движение',
+    pragmatismTitle: 'Индекс прагматизма и Realpolitik (Π)',
+    tradeOffElasticity: 'Гибкость в дилеммах',
+    gradualism: 'Градуализм',
+    intensityCalibration: 'Тонкость оценок',
+    vetoRestraint: 'Умеренность в вето',
+    mfqTitle: 'Моральные основания (MFQ-2)',
+    dualTitle: 'Двухпроцессный профиль (Duckitt)',
+    psychometricsHeading: 'Психометрический и моральный мета-профиль (Polus v2.0)',
+    selfPredHeading: 'Самооценка до теста и символическое зеркало',
+    declIdeoLabel: 'Идеология, указанная до теста',
+    compatRank: (r, total) => `совместимости, место #${r}/${total}`,
+    measuredTop: 'Измеренный лидер',
+    admiredFiguresHeading: 'Указанные деятели vs. измеренный вектор',
+    bestAlign: 'Максимальное совпадение',
+    biggestGap: 'Наибольшее расхождение',
+    symbolicMirrorHeading: 'Символическое vs. операциональное зеркало',
+    popHeading: 'Сравнение с реальным населением (Бразилия и мир)',
+    thAxis: 'Ось',
+    thYou: 'Вы',
+    thBrazil: 'Среднее Бразилия',
+    thGlobal: 'Среднее мир',
+    thPercentile: 'Перцентиль BR',
+    thFinding: 'Эмпирический факт',
+    answersHeading: (n) => `Полное приложение: все ${n} вопросов с ответами`,
+    neutralImpact: 'Нейтрально (0 п.)',
+    agree: 'Согласие',
+    disagree: 'Несогласие',
+    note: 'Прим.',
+    archetypesHeading: 'Символические архетипы и религия (вес 0%)',
+    bibHeading: 'Научная библиография и первоисточники',
+    docTitleSuffix: 'Полное досье Polus · 13 осей',
+    axesCount: '13 осей',
+    printBtn: 'Печать / Сохранить PDF',
+    coverKicker: 'Полное верифицированное идеологическое досье',
+    compatTitle: 'совместимости',
+    generated: 'Создано',
+    countryShort: 'Страна',
+    personalityShort: 'Деятель',
+    answersWord: 'ответов',
+    tocAxes: '13 осей и источники',
+    tocMatches: 'Аудит совпадений',
+    tocPsychometrics: 'Психометрия',
+    tocSelfPred: 'Самооценка',
+    tocPop: 'Население',
+    tocAnswers: 'Все ответы',
+    tocBib: 'Библиография',
+    axesSecHeading: '13 политических осей, анализ и источники калибровки',
+    matchesSecHeading: 'Главные совпадения — аудит риторики и практики'
+  },
+  fr: {
+    intlTag: 'fr-FR',
+    bibMethodContext: 'Protocole méthodologique de référence',
+    bibAxisPrefix: 'Calibration de l’axe',
+    bibSymbolicContext: 'Miroir symbolique vs. opérationnel',
+    bibPopPrefix: 'Référence démographique',
+    ideologyWord: 'Idéologie',
+    personalityWord: 'Personnalité',
+    countryWord: 'Pays/Régime',
+    partyWord: 'Parti',
+    questionWord: 'Question',
+    verifiedSources: 'Sources vérifiées',
+    divergences: 'Divergences Discours vs. Pratique',
+    rhetoric: 'discours',
+    practice: 'pratique',
+    coherence: 'Cohérence Discours × Pratique Réelle',
+    highestImpact: 'Affirmations au plus fort impact sur cet axe',
+    priority: 'Priorité ×1,75',
+    veto: 'Veto rédhibitoire',
+    ci95: 'IC 95 %',
+    strengths: 'Arguments favorables / points forts',
+    critiques: 'Critiques fréquentes / arbitrages',
+    opDef: 'Définition opérationnelle',
+    topIdeology: 'Idéologie la plus proche',
+    topPersonality: 'Personnalité la plus proche',
+    topCountry: 'Pays / Système le plus proche',
+    topParty: 'Parti / Mouvement le plus proche',
+    closestIdeologies: 'Idéologies les plus proches',
+    distantIdeology: 'Idéologie la plus éloignée',
+    closestPersonalities: 'Personnalités les plus proches',
+    closestCountries: 'Pays les plus proches',
+    historicalCountry: 'État historique le plus proche',
+    closestParties: 'Partis les plus proches (Pratique Réelle)',
+    historicalParty: 'Parti/mouvement historique',
+    pragmatismTitle: 'Indice de Pragmatisme & Realpolitik (Π)',
+    tradeOffElasticity: 'Élasticité face aux dilemmes',
+    gradualism: 'Gradualisme',
+    intensityCalibration: 'Calibration de l’intensité',
+    vetoRestraint: 'Retenue sur les vetos',
+    mfqTitle: 'Fondements Moraux (MFQ-2)',
+    dualTitle: 'Profil Dual-Process (Duckitt)',
+    psychometricsHeading: 'Méta-Profil Psychométrique & Moral (Polus v2.0)',
+    selfPredHeading: 'Autoperception & Miroir Symbolique',
+    declIdeoLabel: 'Idéologie déclarée avant le test',
+    compatRank: (r, total) => `de compatibilité mesurée, rang #${r}/${total}`,
+    measuredTop: 'Résultat mesuré',
+    admiredFiguresHeading: 'Figures déclarées vs. vecteur mesuré',
+    bestAlign: 'Meilleur accord',
+    biggestGap: 'Plus grand écart',
+    symbolicMirrorHeading: 'Miroir Symbolique vs. Opérationnel',
+    popHeading: 'Comparaison à la Population Réelle (Brésil & Monde)',
+    thAxis: 'Axe',
+    thYou: 'Votre score',
+    thBrazil: 'Moy. Brésil',
+    thGlobal: 'Moy. Monde',
+    thPercentile: 'Centile BR',
+    thFinding: 'Constat empirique',
+    answersHeading: (n) => `Annexe Complète : L’ensemble des ${n} Réponses`,
+    neutralImpact: 'Neutre (0 pp)',
+    agree: 'Pour',
+    disagree: 'Contre',
+    note: 'Note',
+    archetypesHeading: 'Archétypes Symboliques & Religion (poids 0 %)',
+    bibHeading: 'Sources Académiques Primaires & Bibliographie',
+    docTitleSuffix: 'Dossier Complet Polus · 13 Axes',
+    axesCount: '13 Axes',
+    printBtn: 'Imprimer / Enregistrer PDF',
+    coverKicker: 'Dossier Idéologique Complet & Audité',
+    compatTitle: 'de Compatibilité',
+    generated: 'Généré le',
+    countryShort: 'Pays',
+    personalityShort: 'Personnalité',
+    answersWord: 'réponses',
+    tocAxes: '13 Axes & Sources',
+    tocMatches: 'Correspondances Auditées',
+    tocPsychometrics: 'Profil Psychométrique',
+    tocSelfPred: 'Autoperception',
+    tocPop: 'Population',
+    tocAnswers: 'Toutes les Réponses',
+    tocBib: 'Bibliographie',
+    axesSecHeading: 'Les 13 Axes Politiques, Analyse & Sources',
+    matchesSecHeading: 'Meilleures Correspondances — Audit Discours × Pratique'
+  }
+};
+
+function renderEvidenceLinksHtml(evidence: readonly EvidenceSource[] | undefined, c: DossierCopy): string {
   if (!evidence || evidence.length === 0) return '';
   const items = evidence
     .map((src) => {
@@ -393,7 +1063,7 @@ function renderEvidenceLinksHtml(evidence: readonly EvidenceSource[] | undefined
         : `<li>${label}</li>`;
     })
     .join('');
-  return `<div class="ev-box"><strong>${isEn ? 'Verified sources' : 'Fontes verificadas'}:</strong><ul>${items}</ul></div>`;
+  return `<div class="ev-box"><strong>${c.verifiedSources}:</strong><ul>${items}</ul></div>`;
 }
 
 function renderAuditBlockHtml(
@@ -411,29 +1081,29 @@ function renderAuditBlockHtml(
     }>;
     evidence: EvidenceSource[];
   } | undefined,
-  isEn: boolean
+  c: DossierCopy
 ): string {
   if (!audit) return '';
   const divs =
     audit.divergentAxes && audit.divergentAxes.length > 0
-      ? `<p class="muted"><strong>${isEn ? 'Rhetoric vs. Practice divergences' : 'Divergências Discurso vs. Prática'}:</strong> ${audit.divergentAxes
+      ? `<p class="muted"><strong>${c.divergences}:</strong> ${audit.divergentAxes
           .map(
             (d) =>
-              `${escapeHtml(d.axisLabel)} (${escapeHtml(d.leftPole)}/${escapeHtml(d.rightPole)}: ${isEn ? 'rhetoric' : 'discurso'} ${Math.round(d.rhetoricLeftPercent)}% vs. ${isEn ? 'practice' : 'prática'} ${Math.round(d.practiceLeftPercent)}%)`
+              `${escapeHtml(d.axisLabel)} (${escapeHtml(d.leftPole)}/${escapeHtml(d.rightPole)}: ${c.rhetoric} ${Math.round(d.rhetoricLeftPercent)}% vs. ${c.practice} ${Math.round(d.practiceLeftPercent)}%)`
           )
           .join(' · ')}</p>`
       : '';
   return `<div class="audit">
-    <p class="audit-score">${isEn ? 'Discourse–Practice Coherence' : 'Coerência Discurso × Prática Real'}: <strong>${Math.round(audit.coherenceScore)}%</strong></p>
+    <p class="audit-score">${c.coherence}: <strong>${Math.round(audit.coherenceScore)}%</strong></p>
     <p>${escapeHtml(audit.practiceSummary)}</p>
     ${divs}
-    ${renderEvidenceLinksHtml(audit.evidence, isEn)}
+    ${renderEvidenceLinksHtml(audit.evidence, c)}
   </div>`;
 }
 
 export function renderCompleteDossierHtml(data: CompleteDossierData): string {
-  const isEn = !data.metadata.lang.toLowerCase().startsWith('pt');
-  const dateLabel = new Date(data.metadata.generatedAtIso).toLocaleDateString(isEn ? 'en-US' : 'pt-BR', {
+  const c = DOSSIER_COPY[resolveLang7(data.metadata.lang)];
+  const dateLabel = new Date(data.metadata.generatedAtIso).toLocaleDateString(c.intlTag, {
     day: '2-digit',
     month: 'long',
     year: 'numeric'
@@ -445,7 +1115,7 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
       const analysis = ax.analysis;
       const impactsHtml =
         analysis && analysis.impacts.length > 0
-          ? `<div class="impacts"><strong>${isEn ? 'Highest-impact statements' : 'Afirmações de maior impacto neste eixo'}:</strong><ul>${analysis.impacts
+          ? `<div class="impacts"><strong>${c.highestImpact}:</strong><ul>${analysis.impacts
               .map(
                 (imp) =>
                   `<li><span>${imp.impact > 0 ? `+${imp.impact}` : imp.impact} pp</span> ${escapeHtml(imp.question)}</li>`
@@ -464,10 +1134,10 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
           : '';
 
       const flags = [
-        ax.isPriority ? `<span class="ans-choice">${isEn ? 'Priority ×1.75' : 'Prioridade ×1,75'}</span>` : '',
-        ax.isVeto ? `<span class="ans-choice">${isEn ? 'Deal-breaker Veto' : 'Inegociável (Veto)'}</span>` : '',
+        ax.isPriority ? `<span class="ans-choice">${c.priority}</span>` : '',
+        ax.isVeto ? `<span class="ans-choice">${c.veto}</span>` : '',
         typeof ax.ciLow === 'number' && typeof ax.ciHigh === 'number'
-          ? `<span class="mono muted">${isEn ? '95% CI' : 'IC 95%'}: ${Math.round(ax.ciLow)}%–${Math.round(ax.ciHigh)}%</span>`
+          ? `<span class="mono muted">${c.ci95}: ${Math.round(ax.ciLow)}%–${Math.round(ax.ciHigh)}%</span>`
           : ''
       ]
         .filter(Boolean)
@@ -486,8 +1156,8 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
           <div class="bar-fill" style="width:${Math.max(0, Math.min(100, ax.leftPercent))}%"></div>
         </div>
         ${analysis?.text ? `<p>${escapeHtml(analysis.text)}</p>` : ''}
-        ${(analysis?.pros || analysis?.cons) ? `<div class="pros-cons">${analysis?.pros ? `<p><strong>${isEn ? 'Strengths / Arguments in favor' : 'Argumentos favoráveis / ênfase'}:</strong> ${escapeHtml(analysis.pros)}</p>` : ''}${analysis?.cons ? `<p><strong>${isEn ? 'Critiques / Trade-offs' : 'Críticas frequentes / trade-offs'}:</strong> ${escapeHtml(analysis.cons)}</p>` : ''}</div>` : ''}
-        ${ax.operationalDefinition ? `<p class="muted"><strong>${isEn ? 'Operational definition' : 'Definição operacional'}:</strong> ${escapeHtml(ax.operationalDefinition)}</p>` : ''}
+        ${(analysis?.pros || analysis?.cons) ? `<div class="pros-cons">${analysis?.pros ? `<p><strong>${c.strengths}:</strong> ${escapeHtml(analysis.pros)}</p>` : ''}${analysis?.cons ? `<p><strong>${c.critiques}:</strong> ${escapeHtml(analysis.cons)}</p>` : ''}</div>` : ''}
+        ${ax.operationalDefinition ? `<p class="muted"><strong>${c.opDef}:</strong> ${escapeHtml(ax.operationalDefinition)}</p>` : ''}
         ${impactsHtml}
         ${sourcesHtml}
       </article>`;
@@ -496,58 +1166,58 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
 
   const matchCardsHtml = [
     `<article class="card">
-      <div class="card-head"><div><span class="kicker">${isEn ? 'Ideology Match' : 'Ideologia mais compatível'} · ${escapeHtml(top.category)}</span><h3>${escapeHtml(top.name)}</h3></div><div class="score-big">${Math.round(top.compatibility)}%</div></div>
+      <div class="card-head"><div><span class="kicker">${c.topIdeology} · ${escapeHtml(top.category)}</span><h3>${escapeHtml(top.name)}</h3></div><div class="score-big">${Math.round(top.compatibility)}%</div></div>
       <p>${escapeHtml(top.longDescription || top.description)}</p>
-      ${renderAuditBlockHtml(top.practiceAudit, isEn)}
+      ${renderAuditBlockHtml(top.practiceAudit, c)}
     </article>`,
     `<article class="card">
-      <div class="card-head"><div><span class="kicker">${isEn ? 'Top Personality' : 'Personalidade mais compatível'} · ${escapeHtml(data.matches.topPersonality.role)} (${escapeHtml(data.matches.topPersonality.lifespan)})</span><h3>${escapeHtml(data.matches.topPersonality.name)}</h3></div><div class="score-big">${Math.round(data.matches.topPersonality.compatibility)}%</div></div>
+      <div class="card-head"><div><span class="kicker">${c.topPersonality} · ${escapeHtml(data.matches.topPersonality.role)} (${escapeHtml(data.matches.topPersonality.lifespan)})</span><h3>${escapeHtml(data.matches.topPersonality.name)}</h3></div><div class="score-big">${Math.round(data.matches.topPersonality.compatibility)}%</div></div>
       <p>${escapeHtml(data.matches.topPersonality.description)}</p>
-      ${renderAuditBlockHtml(data.matches.topPersonality.practiceAudit, isEn)}
+      ${renderAuditBlockHtml(data.matches.topPersonality.practiceAudit, c)}
     </article>`,
     `<article class="card">
-      <div class="card-head"><div><span class="kicker">${isEn ? 'Top Country / System' : 'País / Sistema mais compatível'} · ${escapeHtml(data.matches.topCountry.period)}</span><h3>${escapeHtml(data.matches.topCountry.name)}</h3></div><div class="score-big">${Math.round(data.matches.topCountry.compatibility)}%</div></div>
+      <div class="card-head"><div><span class="kicker">${c.topCountry} · ${escapeHtml(data.matches.topCountry.period)}</span><h3>${escapeHtml(data.matches.topCountry.name)}</h3></div><div class="score-big">${Math.round(data.matches.topCountry.compatibility)}%</div></div>
       <p>${escapeHtml(data.matches.topCountry.description)}</p>
-      ${renderAuditBlockHtml(data.matches.topCountry.practiceAudit, isEn)}
+      ${renderAuditBlockHtml(data.matches.topCountry.practiceAudit, c)}
     </article>`,
     data.matches.topParty
       ? `<article class="card">
-          <div class="card-head"><div><span class="kicker">${isEn ? 'Top Party / Movement' : 'Partido / Movimento mais compatível'} · ${escapeHtml(data.matches.topParty.countryName)} (${escapeHtml(data.matches.topParty.period)})</span><h3>${escapeHtml(data.matches.topParty.name)}</h3></div><div class="score-big">${Math.round(data.matches.topParty.compatibility)}%</div></div>
+          <div class="card-head"><div><span class="kicker">${c.topParty} · ${escapeHtml(data.matches.topParty.countryName)} (${escapeHtml(data.matches.topParty.period)})</span><h3>${escapeHtml(data.matches.topParty.name)}</h3></div><div class="score-big">${Math.round(data.matches.topParty.compatibility)}%</div></div>
           <p>${escapeHtml(data.matches.topParty.description)}</p>
-          ${renderAuditBlockHtml(data.matches.topParty.practiceAudit, isEn)}
+          ${renderAuditBlockHtml(data.matches.topParty.practiceAudit, c)}
         </article>`
       : ''
   ].join('');
 
   const topIdeologiesTable = `<div class="grid-2">
     <div class="card">
-      <h3>${isEn ? 'Closest Ideologies' : 'Ideologias mais próximas'}</h3>
+      <h3>${c.closestIdeologies}</h3>
       <ol class="rank-list">${data.matches.topIdeologies
         .map((m) => `<li><span>${escapeHtml(m.name)} <small class="muted">(${escapeHtml(m.category)})</small></span><strong>${Math.round(m.compatibility)}%</strong></li>`)
         .join('')}</ol>
-      <p class="muted"><strong>${isEn ? 'Most distant ideology' : 'Ideologia mais distante'}:</strong> ${escapeHtml(data.matches.distantIdeology.name)} (${Math.round(data.matches.distantIdeology.compatibility)}%)</p>
+      <p class="muted"><strong>${c.distantIdeology}:</strong> ${escapeHtml(data.matches.distantIdeology.name)} (${Math.round(data.matches.distantIdeology.compatibility)}%)</p>
     </div>
     <div class="card">
-      <h3>${isEn ? 'Closest Personalities' : 'Personalidades mais próximas'}</h3>
+      <h3>${c.closestPersonalities}</h3>
       <ol class="rank-list">${data.matches.topPersonalities
         .map((m) => `<li><span>${escapeHtml(m.name)} <small class="muted">· ${escapeHtml(m.role)}</small></span><strong>${Math.round(m.compatibility)}%</strong></li>`)
         .join('')}</ol>
     </div>
     <div class="card">
-      <h3>${isEn ? 'Closest Countries' : 'Países mais próximos'}</h3>
+      <h3>${c.closestCountries}</h3>
       <ol class="rank-list">${data.matches.topCountries
         .map((m) => `<li><span>${escapeHtml(m.name)} <small class="muted">· ${escapeHtml(m.period)}</small></span><strong>${Math.round(m.compatibility)}%</strong></li>`)
         .join('')}</ol>
-      ${data.matches.historicalCountry ? `<p class="muted"><strong>${isEn ? 'Historical state match' : 'Estado histórico mais compatível'}:</strong> ${escapeHtml(data.matches.historicalCountry.name)} (${Math.round(data.matches.historicalCountry.compatibility)}%)</p>` : ''}
+      ${data.matches.historicalCountry ? `<p class="muted"><strong>${c.historicalCountry}:</strong> ${escapeHtml(data.matches.historicalCountry.name)} (${Math.round(data.matches.historicalCountry.compatibility)}%)</p>` : ''}
     </div>
     ${
       data.matches.topParties.length > 0
         ? `<div class="card">
-            <h3>${isEn ? 'Closest Parties (Real Practice)' : 'Partidos mais próximos (Prática Real)'}</h3>
+            <h3>${c.closestParties}</h3>
             <ol class="rank-list">${data.matches.topParties
               .map((m) => `<li><span>${escapeHtml(m.name)} <small class="muted">· ${escapeHtml(m.countryName)}</small></span><strong>${Math.round(m.compatibility)}%</strong></li>`)
               .join('')}</ol>
-            ${data.matches.historicalParty ? `<p class="muted"><strong>${isEn ? 'Historical party/movement' : 'Partido/movimento histórico'}:</strong> ${escapeHtml(data.matches.historicalParty.name)} (${Math.round(data.matches.historicalParty.compatibility)}%)</p>` : ''}
+            ${data.matches.historicalParty ? `<p class="muted"><strong>${c.historicalParty}:</strong> ${escapeHtml(data.matches.historicalParty.name)} (${Math.round(data.matches.historicalParty.compatibility)}%)</p>` : ''}
           </div>`
         : ''
     }
@@ -558,29 +1228,29 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
     const { pragmatism, moralFoundations, dualProcess } = data.psychometrics;
     const pragBlock = pragmatism
       ? `<div class="card">
-          <h3>${isEn ? 'Pragmatism & Realpolitik Index (Π)' : 'Índice de Pragmatismo & Realpolitik (Π)'}: <strong>${Math.round(pragmatism.score)}/100</strong> (${escapeHtml(pragmatism.label)})</h3>
+          <h3>${c.pragmatismTitle}: <strong>${Math.round(pragmatism.score)}/100</strong> (${escapeHtml(pragmatism.label)})</h3>
           ${pragmatism.summary ? `<p>${escapeHtml(pragmatism.summary)}</p>` : ''}
-          <p class="muted">${isEn ? 'Trade-off elasticity' : 'Elasticidade em dilemas'}: ${Math.round(pragmatism.components.tradeOffElasticity)} · ${isEn ? 'Gradualism' : 'Gradualismo'}: ${Math.round(pragmatism.components.gradualism)} · ${isEn ? 'Intensity calibration' : 'Calibração de intensidade'}: ${Math.round(pragmatism.components.intensityCalibration)} · ${isEn ? 'Veto restraint' : 'Parcimônia em vetos'}: ${Math.round(pragmatism.components.vetoRestraint)}</p>
+          <p class="muted">${c.tradeOffElasticity}: ${Math.round(pragmatism.components.tradeOffElasticity)} · ${c.gradualism}: ${Math.round(pragmatism.components.gradualism)} · ${c.intensityCalibration}: ${Math.round(pragmatism.components.intensityCalibration)} · ${c.vetoRestraint}: ${Math.round(pragmatism.components.vetoRestraint)}</p>
         </div>`
       : '';
     const mfqBlock =
       moralFoundations && moralFoundations.foundations.length > 0
         ? `<div class="card">
-            <h3>${isEn ? 'Moral Foundations (MFQ-2)' : 'Fundamentos Morais (MFQ-2)'}</h3>
+            <h3>${c.mfqTitle}</h3>
             <p class="muted">${moralFoundations.foundations.map((f) => `${escapeHtml(f.label)}: ${Math.round(f.score)}%`).join(' · ')}</p>
             <p class="muted">${escapeHtml(moralFoundations.citation)}</p>
           </div>`
         : '';
     const dualBlock = dualProcess
       ? `<div class="card">
-          <h3>${isEn ? 'Dual-Process Attitude Profile (Duckitt)' : 'Perfil Dual-Process (Duckitt)'}</h3>
+          <h3>${c.dualTitle}</h3>
           <p>RWA: <strong>${Math.round(dualProcess.rwaScore)}%</strong> · SDO: <strong>${Math.round(dualProcess.sdoScore)}%</strong></p>
           ${dualProcess.summary ? `<p class="muted">${escapeHtml(dualProcess.summary)} (${escapeHtml(dualProcess.citation)})</p>` : ''}
         </div>`
       : '';
     if (pragBlock || mfqBlock || dualBlock) {
       psychometricsHtml = `<section id="sec-psicometria" class="sec">
-        <h2>${isEn ? 'Psychometric & Moral Meta-Profile (Polus v2.0)' : 'Meta-Perfil Psicométrico & Moral (Polus v2.0)'}</h2>
+        <h2>${c.psychometricsHeading}</h2>
         ${pragBlock}${mfqBlock}${dualBlock}
       </section>`;
     }
@@ -591,10 +1261,10 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
     const decl = data.selfPerception.declared;
     const sym = data.selfPerception.symbolicOperational;
     selfPredHtml = `<section id="sec-autopercepcao" class="sec">
-      <h2>${isEn ? 'Self-Perception & Symbolic Mirror' : 'Autopercepção Pré-Quiz & Espelho Simbólico vs. Operacional'}</h2>
-      ${decl.ideologyComparison ? `<div class="card"><p><strong>${isEn ? 'Declared ideology before test' : 'Ideologia declarada antes do quiz'}:</strong> ${escapeHtml(decl.ideologyComparison.declaredName)} (${Math.round(decl.ideologyComparison.compatibility)}% ${isEn ? 'measured compatibility, rank #' : 'de compatibilidade medida, posição #'}${decl.ideologyComparison.rank}/${decl.ideologyComparison.totalIdeologies}). <strong>${isEn ? 'Measured top' : 'Resultado medido'}:</strong> ${escapeHtml(decl.ideologyComparison.actualTopIdeology.name)} (${Math.round(decl.ideologyComparison.actualTopIdeology.compatibility)}%).</p></div>` : ''}
-      ${decl.personalityComparisons.length > 0 ? `<div class="card"><h3>${isEn ? 'Admired figures vs. measured vector' : 'Figuras declaradas antes do quiz vs. resultado'}</h3><ul class="src-inline">${decl.personalityComparisons.map((p) => `<li><strong>${escapeHtml(p.name)}</strong> (${escapeHtml(p.role)}): <strong>${Math.round(p.compatibility)}%</strong> · ${isEn ? 'Strongest alignment' : 'Maior sintonia'}: ${escapeHtml(p.bestAxis.axisLabel)} · ${isEn ? 'Biggest gap' : 'Maior divergência'}: ${escapeHtml(p.sharpestClash.axisLabel)} (${Math.round(p.sharpestClash.gap)} pp)</li>`).join('')}</ul></div>` : ''}
-      ${sym ? `<div class="card"><h3>${isEn ? 'Symbolic vs. Operational Mirror' : 'Espelho Simbólico vs. Operacional'} (${Math.round(sym.alignmentScore)}%)</h3><p>${escapeHtml(sym.summary)}</p><p class="muted">${escapeHtml(sym.scientificReference.citation)} — ${escapeHtml(sym.scientificReference.note)}</p></div>` : ''}
+      <h2>${c.selfPredHeading}</h2>
+      ${decl.ideologyComparison ? `<div class="card"><p><strong>${c.declIdeoLabel}:</strong> ${escapeHtml(decl.ideologyComparison.declaredName)} (${Math.round(decl.ideologyComparison.compatibility)}% ${c.compatRank(decl.ideologyComparison.rank, decl.ideologyComparison.totalIdeologies)}). <strong>${c.measuredTop}:</strong> ${escapeHtml(decl.ideologyComparison.actualTopIdeology.name)} (${Math.round(decl.ideologyComparison.actualTopIdeology.compatibility)}%).</p></div>` : ''}
+      ${decl.personalityComparisons.length > 0 ? `<div class="card"><h3>${c.admiredFiguresHeading}</h3><ul class="src-inline">${decl.personalityComparisons.map((p) => `<li><strong>${escapeHtml(p.name)}</strong> (${escapeHtml(p.role)}): <strong>${Math.round(p.compatibility)}%</strong> · ${c.bestAlign}: ${escapeHtml(p.bestAxis.axisLabel)} · ${c.biggestGap}: ${escapeHtml(p.sharpestClash.axisLabel)} (${Math.round(p.sharpestClash.gap)} pp)</li>`).join('')}</ul></div>` : ''}
+      ${sym ? `<div class="card"><h3>${c.symbolicMirrorHeading} (${Math.round(sym.alignmentScore)}%)</h3><p>${escapeHtml(sym.summary)}</p><p class="muted">${escapeHtml(sym.scientificReference.citation)} — ${escapeHtml(sym.scientificReference.note)}</p></div>` : ''}
     </section>`;
   }
 
@@ -602,11 +1272,11 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
   if (data.populationComparison) {
     const pop = data.populationComparison;
     popHtml = `<section id="sec-populacao" class="sec">
-      <h2>${isEn ? 'Population Benchmark (Brazil & Global)' : 'Comparação com a População Real (Brasil & Mundo · WVS 7 / LAPOP / FGV IBRE)'}</h2>
+      <h2>${c.popHeading}</h2>
       <p class="lead">${escapeHtml(pop.quadrantLabel)} — ${escapeHtml(pop.quadrantSummary)}</p>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>${isEn ? 'Axis' : 'Eixo'}</th><th>${isEn ? 'Your score' : 'Você'}</th><th>${isEn ? 'Brazil mean' : 'Média Brasil'}</th><th>${isEn ? 'Global mean' : 'Média Global'}</th><th>${isEn ? 'BR Percentile' : 'Percentil BR'}</th><th>${isEn ? 'Finding' : 'Achado empírico'}</th></tr></thead>
+          <thead><tr><th>${c.thAxis}</th><th>${c.thYou}</th><th>${c.thBrazil}</th><th>${c.thGlobal}</th><th>${c.thPercentile}</th><th>${c.thFinding}</th></tr></thead>
           <tbody>${pop.axes
             .map(
               (a) =>
@@ -623,7 +1293,7 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
     const rev = data.answerReview;
     const grouped = groupReviewedAnswersByAxis(rev.items, data.axes);
     answersHtml = `<section id="sec-respostas" class="sec page-break">
-      <h2>${isEn ? `Complete Appendix: All ${rev.totalAnswered} Answered Questions` : `Apêndice Completo: Todas as ${rev.totalAnswered} Perguntas Respondidas`}</h2>
+      <h2>${c.answersHeading(rev.totalAnswered)}</h2>
       <p class="lead">${escapeHtml(rev.variantLabel)} · STRONGLY_AGREE: ${rev.counts.STRONGLY_AGREE} · AGREE: ${rev.counts.AGREE} · NEUTRAL: ${rev.counts.NEUTRAL} · DISAGREE: ${rev.counts.DISAGREE} · STRONGLY_DISAGREE: ${rev.counts.STRONGLY_DISAGREE}</p>
       ${grouped
         .map(
@@ -633,9 +1303,7 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
               .map((item) => {
                 const impactDesc =
                   item.pushedSide === 'neutral' || !item.pushedPole
-                    ? isEn
-                      ? 'Neutral (0 pp)'
-                      : 'Neutro (0 pp)'
+                    ? c.neutralImpact
                     : `+${item.absImpactPercent.toFixed(1)} pp → ${escapeHtml(item.pushedPole)}`;
                 return `<li>
                   <div class="ans-top">
@@ -644,7 +1312,7 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
                     <span class="mono muted">${impactDesc}</span>
                   </div>
                   <p class="ans-q">${escapeHtml(item.text)}</p>
-                  ${item.help ? `<p class="muted ans-help">${item.help.agree ? `<strong>${isEn ? 'Agree' : 'Concordar'}:</strong> ${escapeHtml(item.help.agree)} ` : ''}${item.help.disagree ? `<strong>${isEn ? 'Disagree' : 'Discordar'}:</strong> ${escapeHtml(item.help.disagree)} ` : ''}${item.help.note ? `<strong>${isEn ? 'Note' : 'Obs.'}:</strong> ${escapeHtml(item.help.note)}` : ''}</p>` : ''}
+                  ${item.help ? `<p class="muted ans-help">${item.help.agree ? `<strong>${c.agree}:</strong> ${escapeHtml(item.help.agree)} ` : ''}${item.help.disagree ? `<strong>${c.disagree}:</strong> ${escapeHtml(item.help.disagree)} ` : ''}${item.help.note ? `<strong>${c.note}:</strong> ${escapeHtml(item.help.note)}` : ''}</p>` : ''}
                 </li>`;
               })
               .join('')}</ol>
@@ -653,7 +1321,7 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
         .join('')}
       ${
         rev.archetypes.length > 0
-          ? `<div class="card"><h3>${isEn ? 'Symbolic Archetypes & Religion (0% axis weight)' : 'Arquétipos Simbólicos & Religião (peso 0% nos eixos)'}</h3><ul class="src-inline">${rev.archetypes
+          ? `<div class="card"><h3>${c.archetypesHeading}</h3><ul class="src-inline">${rev.archetypes
               .map((a) => `<li><strong>${escapeHtml(a.label)}:</strong> ${escapeHtml(a.chosenText)} <span class="muted">(${escapeHtml(a.weightNote)})</span></li>`)
               .join('')}</ul></div>`
           : ''
@@ -662,7 +1330,7 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
   }
 
   const bibHtml = `<section id="sec-fontes" class="sec page-break">
-    <h2>${isEn ? 'Primary Academic Sources & Audit Bibliography' : 'Bibliografia Científica & Fontes Primárias Auditadas'}</h2>
+    <h2>${c.bibHeading}</h2>
     <p class="lead">${escapeHtml(data.metadata.framework)} · ${escapeHtml(data.metadata.archetypePolicy.scientificBasis)}</p>
     <ol class="bib-list">${data.bibliography
       .map((b) => {
@@ -679,7 +1347,7 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>${escapeHtml(top.name)} (${Math.round(top.compatibility)}%) — ${isEn ? 'Complete Polus 13-Axis Dossier' : 'Dossiê Completo Polus · 13 Eixos'}</title>
+<title>${escapeHtml(top.name)} (${Math.round(top.compatibility)}%) — ${c.docTitleSuffix}</title>
 <style>
   :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--line:#cbd5e1;--accent:#0d9488;--accent-bg:#f0fdfa}
   *{box-sizing:border-box}
@@ -736,43 +1404,43 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
 </head>
 <body>
   <div class="toolbar no-print">
-    <span><strong>Polus · ${isEn ? '13 Axes' : '13 Eixos'}</strong> · ${escapeHtml(data.metadata.domainHost)}</span>
+    <span><strong>Polus · ${c.axesCount}</strong> · ${escapeHtml(data.metadata.domainHost)}</span>
     <div>
       <a href="${escapeHtml(domainHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(data.metadata.domainHost)}</a>
       &nbsp;&nbsp;
-      <button type="button" onclick="window.print()">${isEn ? 'Print / Save PDF' : 'Imprimir / Salvar PDF'}</button>
+      <button type="button" onclick="window.print()">${c.printBtn}</button>
     </div>
   </div>
   <main class="wrap">
     <header class="cover">
-      <div class="kicker">${isEn ? 'Complete Audited Ideological Dossier' : 'Dossiê Ideológico Completo & Auditado'} · Polus Engine v2.0</div>
-      <h1>${escapeHtml(top.name)} — ${Math.round(top.compatibility)}% ${isEn ? 'Compatibility' : 'de Compatibilidade'}</h1>
+      <div class="kicker">${c.coverKicker} · Polus Engine v2.0</div>
+      <h1>${escapeHtml(top.name)} — ${Math.round(top.compatibility)}% ${c.compatTitle}</h1>
       <p>${escapeHtml(top.longDescription || top.description)}</p>
       <div class="meta-row">
-        <span>${isEn ? 'Generated' : 'Gerado em'}: ${escapeHtml(dateLabel)}</span>
-        <span>${isEn ? 'Country' : 'País'}: ${escapeHtml(data.matches.topCountry.name)} (${Math.round(data.matches.topCountry.compatibility)}%)</span>
-        <span>${isEn ? 'Personality' : 'Personalidade'}: ${escapeHtml(data.matches.topPersonality.name)} (${Math.round(data.matches.topPersonality.compatibility)}%)</span>
-        ${data.answerReview ? `<span>${escapeHtml(data.answerReview.variantLabel)} · ${data.answerReview.totalAnswered} ${isEn ? 'answers' : 'respostas'}</span>` : ''}
+        <span>${c.generated}: ${escapeHtml(dateLabel)}</span>
+        <span>${c.countryShort}: ${escapeHtml(data.matches.topCountry.name)} (${Math.round(data.matches.topCountry.compatibility)}%)</span>
+        <span>${c.personalityShort}: ${escapeHtml(data.matches.topPersonality.name)} (${Math.round(data.matches.topPersonality.compatibility)}%)</span>
+        ${data.answerReview ? `<span>${escapeHtml(data.answerReview.variantLabel)} · ${data.answerReview.totalAnswered} ${c.answersWord}</span>` : ''}
       </div>
     </header>
 
     <nav class="toc no-print">
-      <a href="#sec-eixos">${isEn ? '13 Axes & Sources' : '13 Eixos & Fontes'}</a>
-      <a href="#sec-matches">${isEn ? 'Audited Matches' : 'Correspondências Auditadas'}</a>
-      ${psychometricsHtml ? `<a href="#sec-psicometria">${isEn ? 'Psychometric Profile' : 'Meta-Perfil Psicométrico'}</a>` : ''}
-      ${selfPredHtml ? `<a href="#sec-autopercepcao">${isEn ? 'Self-Perception' : 'Autopercepção'}</a>` : ''}
-      ${popHtml ? `<a href="#sec-populacao">${isEn ? 'Population Benchmark' : 'População'}</a>` : ''}
-      ${answersHtml ? `<a href="#sec-respostas">${isEn ? 'All Answered Questions' : 'Todas as Respostas'}</a>` : ''}
-      <a href="#sec-fontes">${isEn ? 'Bibliography' : 'Bibliografia'}</a>
+      <a href="#sec-eixos">${c.tocAxes}</a>
+      <a href="#sec-matches">${c.tocMatches}</a>
+      ${psychometricsHtml ? `<a href="#sec-psicometria">${c.tocPsychometrics}</a>` : ''}
+      ${selfPredHtml ? `<a href="#sec-autopercepcao">${c.tocSelfPred}</a>` : ''}
+      ${popHtml ? `<a href="#sec-populacao">${c.tocPop}</a>` : ''}
+      ${answersHtml ? `<a href="#sec-respostas">${c.tocAnswers}</a>` : ''}
+      <a href="#sec-fontes">${c.tocBib}</a>
     </nav>
 
     <section id="sec-eixos" class="sec">
-      <h2>${isEn ? 'The 13 Political Axes, Analysis & Calibration Sources' : 'Os 13 Eixos Políticos, Análise & Fontes de Calibração'}</h2>
+      <h2>${c.axesSecHeading}</h2>
       ${axisRowsHtml}
     </section>
 
     <section id="sec-matches" class="sec">
-      <h2>${isEn ? 'Top Matches — Discourse vs. Practice Audit' : 'Correspondências Principais — Auditoria Discurso × Prática Real'}</h2>
+      <h2>${c.matchesSecHeading}</h2>
       ${matchCardsHtml}
       ${topIdeologiesTable}
     </section>

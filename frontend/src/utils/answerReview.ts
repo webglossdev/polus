@@ -1,3 +1,4 @@
+import { pickLocale } from '../i18n/pickLocale';
 import { getLocalQuizPayload } from '../services/localEngine';
 import type { AnswerValue, Axis, AxisResult, Pole, Question, QuestionHelp, QuizVariant } from '../types/quiz';
 import type { SavedAnswers } from './quizProgress';
@@ -71,38 +72,79 @@ function resolveReligionLabel(
   archetypeChoices: Record<string, string>,
   lang: string
 ): string | null {
-  const isEn = lang.startsWith('en');
-  if (religion === 'catholic') return isEn ? 'Catholic (Christianity)' : 'Católica (Cristianismo)';
-  if (religion === 'protestant') return isEn ? 'Protestant (Christianity)' : 'Protestante (Cristianismo)';
-  if (religion === 'orthodox') return isEn ? 'Orthodox (Christianity)' : 'Ortodoxa (Cristianismo)';
-  if (religion === 'judaism') return isEn ? 'Judaism' : 'Judaísmo';
-  if (religion === 'islam') return isEn ? 'Islam' : 'Islamismo';
-  if (religion === 'buddhism') return isEn ? 'Buddhism' : 'Budismo';
-  if (religion === 'hinduism') return isEn ? 'Hinduism' : 'Hinduísmo';
-  if (religion === 'other') return isEn ? 'Other religion' : 'Outra religião';
+  const labels = pickLocale(
+    {
+      pt: {
+        catholic: 'Católica (Cristianismo)', protestant: 'Protestante (Cristianismo)', orthodox: 'Ortodoxa (Cristianismo)',
+        christianity: 'Cristianismo', judaism: 'Judaísmo', islam: 'Islamismo', buddhism: 'Budismo', hinduism: 'Hinduísmo',
+        other: 'Outra religião', none: 'Sem religião, agnóstico ou ateu'
+      },
+      en: {
+        catholic: 'Catholic (Christianity)', protestant: 'Protestant (Christianity)', orthodox: 'Orthodox (Christianity)',
+        christianity: 'Christianity', judaism: 'Judaism', islam: 'Islam', buddhism: 'Buddhism', hinduism: 'Hinduism',
+        other: 'Other religion', none: 'No religion, agnostic or atheist'
+      },
+      es: {
+        catholic: 'Católica (Cristianismo)', protestant: 'Protestante (Cristianismo)', orthodox: 'Ortodoxa (Cristianismo)',
+        christianity: 'Cristianismo', judaism: 'Judaísmo', islam: 'Islam', buddhism: 'Budismo', hinduism: 'Hinduismo',
+        other: 'Otra religión', none: 'Sin religión, agnóstico o ateo'
+      },
+      de: {
+        catholic: 'Katholisch (Christentum)', protestant: 'Protestantisch (Christentum)', orthodox: 'Orthodox (Christentum)',
+        christianity: 'Christentum', judaism: 'Judentum', islam: 'Islam', buddhism: 'Buddhismus', hinduism: 'Hinduismus',
+        other: 'Andere Religion', none: 'Keine Religion, agnostisch oder atheistisch'
+      },
+      it: {
+        catholic: 'Cattolica (Cristianesimo)', protestant: 'Protestante (Cristianesimo)', orthodox: 'Ortodossa (Cristianesimo)',
+        christianity: 'Cristianesimo', judaism: 'Ebraismo', islam: 'Islam', buddhism: 'Buddhismo', hinduism: 'Induismo',
+        other: 'Altra religione', none: 'Nessuna religione, agnostico o ateo'
+      },
+      ru: {
+        catholic: 'Католичество (христианство)', protestant: 'Протестантизм (христианство)', orthodox: 'Православие (христианство)',
+        christianity: 'Христианство', judaism: 'Иудаизм', islam: 'Ислам', buddhism: 'Буддизм', hinduism: 'Индуизм',
+        other: 'Другая религия', none: 'Без религии, агностик или атеист'
+      },
+      fr: {
+        catholic: 'Catholique (Christianisme)', protestant: 'Protestante (Christianisme)', orthodox: 'Orthodoxe (Christianisme)',
+        christianity: 'Christianisme', judaism: 'Judaïsme', islam: 'Islam', buddhism: 'Bouddhisme', hinduism: 'Hindouisme',
+        other: 'Autre religion', none: 'Sans religion, agnostique ou athée'
+      }
+    },
+    lang
+  );
+  if (religion && religion in labels) return labels[religion as keyof typeof labels];
 
   const relChoice = archetypeChoices.religiao;
   const denChoice = archetypeChoices.denominacao;
-  if (relChoice === 'F') return isEn ? 'No religion, agnostic or atheist' : 'Sem religião, agnóstico ou ateu';
-  if (relChoice === 'G') return isEn ? 'Other religion' : 'Outra religião';
-  if (relChoice === 'B') return isEn ? 'Judaism' : 'Judaísmo';
-  if (relChoice === 'C') return isEn ? 'Islam' : 'Islamismo';
-  if (relChoice === 'D') return isEn ? 'Buddhism' : 'Budismo';
-  if (relChoice === 'E') return isEn ? 'Hinduism' : 'Hinduísmo';
+  if (relChoice === 'F') return labels.none;
+  if (relChoice === 'G') return labels.other;
+  if (relChoice === 'B') return labels.judaism;
+  if (relChoice === 'C') return labels.islam;
+  if (relChoice === 'D') return labels.buddhism;
+  if (relChoice === 'E') return labels.hinduism;
   if (relChoice === 'A') {
-    if (denChoice === 'A') return isEn ? 'Catholic (Christianity)' : 'Católica (Cristianismo)';
-    if (denChoice === 'B') return isEn ? 'Protestant (Christianity)' : 'Protestante (Cristianismo)';
-    if (denChoice === 'C') return isEn ? 'Orthodox (Christianity)' : 'Ortodoxa (Cristianismo)';
-    return isEn ? 'Christianity' : 'Cristianismo';
+    if (denChoice === 'A') return labels.catholic;
+    if (denChoice === 'B') return labels.protestant;
+    if (denChoice === 'C') return labels.orthodox;
+    return labels.christianity;
   }
   return null;
 }
 
 function resolveVariantLabel(variant: QuizVariant, lang: string): string {
-  const isEn = lang.startsWith('en');
-  if (variant === 'short') return isEn ? 'Quick Adaptive (39 questions + 4 trade-offs)' : 'Rápido Adaptativo (39 questões + 4 trade-offs)';
-  if (variant === 'extreme') return isEn ? 'Complete Audit (260 questions + 6 trade-offs)' : 'Auditoria Completa (260 questões + 6 trade-offs)';
-  return isEn ? 'Scientific Standard (52 questions + 5 trade-offs)' : 'Padrão Científico (52 questões + 5 trade-offs)';
+  const names = pickLocale(
+    {
+      pt: { short: 'Rápido Adaptativo (39 questões + 4 trade-offs)', extended: 'Padrão Científico (52 questões + 5 trade-offs)', extreme: 'Auditoria Completa (260 questões + 6 trade-offs)' },
+      en: { short: 'Quick Adaptive (39 questions + 4 trade-offs)', extended: 'Scientific Standard (52 questions + 5 trade-offs)', extreme: 'Complete Audit (260 questions + 6 trade-offs)' },
+      es: { short: 'Rápido Adaptativo (39 preguntas + 4 dilemas)', extended: 'Estándar Científico (52 preguntas + 5 dilemas)', extreme: 'Auditoría Completa (260 preguntas + 6 dilemas)' },
+      de: { short: 'Adaptiver Schnelltest (39 Fragen + 4 Zielkonflikte)', extended: 'Wissenschaftlicher Standard (52 Fragen + 5 Zielkonflikte)', extreme: 'Vollständiges Audit (260 Fragen + 6 Zielkonflikte)' },
+      it: { short: 'Rapido Adattivo (39 domande + 4 dilemmi)', extended: 'Standard Scientifico (52 domande + 5 dilemmi)', extreme: 'Audit Completo (260 domande + 6 dilemmi)' },
+      ru: { short: 'Быстрый адаптивный (39 вопросов + 4 дилеммы)', extended: 'Научный стандарт (52 вопроса + 5 дилемм)', extreme: 'Полный аудит (260 вопросов + 6 дилемм)' },
+      fr: { short: 'Rapide Adaptatif (39 questions + 4 arbitrages)', extended: 'Standard Scientifique (52 questions + 5 arbitrages)', extreme: 'Audit Complet (260 questions + 6 arbitrages)' }
+    },
+    lang
+  );
+  return names[variant === 'short' ? 'short' : variant === 'extreme' ? 'extreme' : 'extended'];
 }
 
 export function buildAnswerReview(
@@ -198,7 +240,18 @@ export function buildAnswerReview(
 
   const axesPresent = payload.axes.filter((ax) => axisTotalWeights.has(ax.id));
 
-  const zeroWeightLabel = lang.startsWith('en') ? '0% axis weight (symbolic mirror only)' : '0% nos eixos (espelho simbólico)';
+  const zeroWeightLabel = pickLocale(
+    {
+      pt: '0% nos eixos (espelho simbólico)',
+      en: '0% axis weight (symbolic mirror only)',
+      es: '0% en los ejes (espejo simbólico)',
+      de: '0 % Achsengewicht (nur symbolischer Spiegel)',
+      it: '0% sugli assi (solo specchio simbolico)',
+      ru: '0% веса на осях (только символическое зеркало)',
+      fr: '0 % de poids sur les axes (miroir symbolique)',
+    },
+    lang
+  );
   const archetypes: ReviewedArchetypeItem[] = [];
   for (const aq of payload.archetypeQuestions ?? []) {
     const chosenId = saved.archetypeChoices[aq.id];
@@ -218,8 +271,30 @@ export function buildAnswerReview(
   if (relDisplay) {
     archetypes.push({
       questionId: 'religiao',
-      label: lang.startsWith('en') ? 'Religion / Tradition' : 'Religião / Vertente',
-      questionText: lang.startsWith('en') ? 'Do you follow a religion? We only use this to tailor your recommendations.' : 'Você segue alguma religião? Usamos isso só para ajustar as recomendações.',
+      label: pickLocale(
+        {
+          pt: 'Religião / Vertente',
+          en: 'Religion / Tradition',
+          es: 'Religión / Vertiente',
+          de: 'Religion / Strömung',
+          it: 'Religione / Tradizione',
+          ru: 'Религия / Традиция',
+          fr: 'Religion / Tradition',
+        },
+        lang
+      ),
+      questionText: pickLocale(
+        {
+          pt: 'Você segue alguma religião? Usamos isso só para ajustar as recomendações.',
+          en: 'Do you follow a religion? We only use this to tailor your recommendations.',
+          es: '¿Sigues alguna religión? Lo usamos solo para ajustar tus recomendaciones.',
+          de: 'Folgen Sie einer Religion? Wir nutzen dies nur zur Anpassung Ihrer Empfehlungen.',
+          it: 'Segui qualche religione? La usiamo solo per adattare i tuoi consigli.',
+          ru: 'Вы придерживаетесь какой-либо религии? Мы используем это только для настройки рекомендаций.',
+          fr: 'Suivez-vous une religion ? Nous utilisons cela uniquement pour ajuster vos recommandations.',
+        },
+        lang
+      ),
       chosenId: religion ?? saved.archetypeChoices.religiao ?? '',
       chosenText: relDisplay,
       weightNote: zeroWeightLabel

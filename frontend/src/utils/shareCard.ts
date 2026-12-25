@@ -264,7 +264,13 @@ export function buildShareHeader(label: string = t.shareResultLabel, theme: Shar
   const brand = header.firstChild as HTMLElement;
   brand.append(
     el('span', {}, 'Polus'),
-    el('span', { fontFamily: SHARE_FONT_BODY, fontWeight: '400' }, t.htmlLang.startsWith('en') ? '13 axes' : '13 eixos')
+    el(
+      'span',
+      { fontFamily: SHARE_FONT_BODY, fontWeight: '400' },
+      { pt: '13 eixos', en: '13 axes', es: '13 ejes', de: '13 Achsen', it: '13 assi', ru: '13 осей', fr: '13 axes' }[
+        t.htmlLang.toLowerCase().slice(0, 2) as 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr'
+      ] ?? '13 axes'
+    )
   );
   return header;
 }

@@ -1,3 +1,5 @@
+import { LANG, type Lang } from '../../i18n';
+import { pickLocale, resolveLang7 } from '../../i18n/pickLocale';
 import type { Axis, AxisResult } from '../../types/quiz';
 import { AXIS_SHORT_CODE } from '../../utils/axisPillars';
 
@@ -17,36 +19,112 @@ export const RADAR_AXIS_ORDER = [
   'tecnociencia'
 ] as const;
 
-const LABEL_PT: Record<string, string> = {
-  estrutura: 'Estrutura',
-  representacao: 'Representação',
-  poder: 'Poder',
-  imigracao: 'Imigração',
-  geopolitica: 'Geopolítica',
-  soberania: 'Soberania',
-  economia: 'Economia',
-  controle: 'Controle',
-  comercio: 'Comércio',
-  religiao: 'Religião',
-  moral: 'Moral',
-  ecologia: 'Ecologia',
-  tecnociencia: 'Tecnociência'
-};
-
-const LABEL_EN: Record<string, string> = {
-  estrutura: 'Structure',
-  representacao: 'Representation',
-  poder: 'Power',
-  imigracao: 'Immigration',
-  geopolitica: 'Geopolitics',
-  soberania: 'Sovereignty',
-  economia: 'Economy',
-  controle: 'Control',
-  comercio: 'Trade',
-  religiao: 'Religion',
-  moral: 'Morality',
-  ecologia: 'Ecology',
-  tecnociencia: 'Technoscience'
+const AXIS_LABELS_7: Record<Lang, Record<string, string>> = {
+  pt: {
+    estrutura: 'Estrutura',
+    representacao: 'Representação',
+    poder: 'Poder',
+    imigracao: 'Imigração',
+    geopolitica: 'Geopolítica',
+    soberania: 'Soberania',
+    economia: 'Economia',
+    controle: 'Controle',
+    comercio: 'Comércio',
+    religiao: 'Religião',
+    moral: 'Moral',
+    ecologia: 'Ecologia',
+    tecnociencia: 'Tecnociência'
+  },
+  en: {
+    estrutura: 'Structure',
+    representacao: 'Representation',
+    poder: 'Power',
+    imigracao: 'Immigration',
+    geopolitica: 'Geopolitics',
+    soberania: 'Sovereignty',
+    economia: 'Economy',
+    controle: 'Control',
+    comercio: 'Trade',
+    religiao: 'Religion',
+    moral: 'Morality',
+    ecologia: 'Ecology',
+    tecnociencia: 'Technoscience'
+  },
+  es: {
+    estrutura: 'Estructura',
+    representacao: 'Representación',
+    poder: 'Poder',
+    imigracao: 'Inmigración',
+    geopolitica: 'Geopolítica',
+    soberania: 'Soberanía',
+    economia: 'Economía',
+    controle: 'Control',
+    comercio: 'Comercio',
+    religiao: 'Religión',
+    moral: 'Moral',
+    ecologia: 'Ecología',
+    tecnociencia: 'Tecnociencia'
+  },
+  de: {
+    estrutura: 'Struktur',
+    representacao: 'Repräsentation',
+    poder: 'Macht',
+    imigracao: 'Einwanderung',
+    geopolitica: 'Geopolitik',
+    soberania: 'Souveränität',
+    economia: 'Wirtschaft',
+    controle: 'Kontrolle',
+    comercio: 'Handel',
+    religiao: 'Religion',
+    moral: 'Moral',
+    ecologia: 'Ökologie',
+    tecnociencia: 'Technowissenschaft'
+  },
+  it: {
+    estrutura: 'Struttura',
+    representacao: 'Rappresentanza',
+    poder: 'Potere',
+    imigracao: 'Immigrazione',
+    geopolitica: 'Geopolitica',
+    soberania: 'Sovranità',
+    economia: 'Economia',
+    controle: 'Controllo',
+    comercio: 'Commercio',
+    religiao: 'Religione',
+    moral: 'Morale',
+    ecologia: 'Ecologia',
+    tecnociencia: 'Tecnoscienza'
+  },
+  ru: {
+    estrutura: 'Структура',
+    representacao: 'Представительство',
+    poder: 'Власть',
+    imigracao: 'Иммиграция',
+    geopolitica: 'Геополитика',
+    soberania: 'Суверенитет',
+    economia: 'Экономика',
+    controle: 'Контроль',
+    comercio: 'Торговля',
+    religiao: 'Религия',
+    moral: 'Мораль',
+    ecologia: 'Экология',
+    tecnociencia: 'Технонаука'
+  },
+  fr: {
+    estrutura: 'Structure',
+    representacao: 'Représentation',
+    poder: 'Pouvoir',
+    imigracao: 'Immigration',
+    geopolitica: 'Géopolitique',
+    soberania: 'Souveraineté',
+    economia: 'Économie',
+    controle: 'Contrôle',
+    comercio: 'Commerce',
+    religiao: 'Religion',
+    moral: 'Morale',
+    ecologia: 'Écologie',
+    tecnociencia: 'Technoscience'
+  }
 };
 
 interface Radar13DProps {
@@ -60,7 +138,8 @@ interface Radar13DProps {
   axes: Axis[];
   activeAxisIds?: string[];
   onSelectSpoke?: (axisIndex: number, axisId: string) => void;
-  isPt: boolean;
+  isPt?: boolean;
+  lang?: string;
   /** 'code' mostra siglas EST/REP/POD de alta legibilidade em cartões compactos; 'full' mostra nomes completos */
   labelMode?: 'code' | 'full';
   compact?: boolean;
@@ -78,12 +157,19 @@ export function Radar13D({
   activeAxisIds = [],
   onSelectSpoke,
   isPt,
+  lang,
   labelMode = 'code',
   compact = false,
   primaryLabel,
   compareLabel,
   thirdLabel
 }: Radar13DProps) {
+  const effectiveLang: Lang = lang
+    ? resolveLang7(lang)
+    : isPt === false && LANG === 'pt'
+      ? 'en'
+      : resolveLang7(LANG);
+  const labelMap = AXIS_LABELS_7[effectiveLang];
   const vbW = compact ? 360 : 420;
   const vbH = compact ? 276 : 316;
   const cx = vbW / 2;
@@ -108,7 +194,7 @@ export function Radar13D({
     const anchor: 'start' | 'middle' | 'end' =
       Math.abs(cosA) < 0.2 ? 'middle' : cosA > 0 ? 'start' : 'end';
     const xBoost = Math.abs(cosA) > 0.2 ? cosA * 6 : 0;
-    const fullLabel = (isPt ? LABEL_PT[axisId] : LABEL_EN[axisId]) ?? axisMap.get(axisId)?.label ?? axisId;
+    const fullLabel = labelMap[axisId] ?? axisMap.get(axisId)?.label ?? axisId;
     const codeLabel = AXIS_SHORT_CODE[axisId] ?? fullLabel.slice(0, 3).toUpperCase();
 
     return {
@@ -154,7 +240,18 @@ export function Radar13D({
       className={compact ? 'e-radar-13d is-compact' : 'e-radar-13d'}
       viewBox={`0 0 ${vbW} ${vbH}`}
       role="img"
-      aria-label={isPt ? 'Assinatura cartográfica em 13 eixos' : '13-axis cartographic signature'}
+      aria-label={pickLocale(
+        {
+          pt: 'Assinatura cartográfica em 13 eixos',
+          en: '13-axis cartographic signature',
+          es: 'Firma cartográfica de 13 ejes',
+          de: 'Kartografische 13-Achsen-Signatur',
+          it: 'Firma cartografica a 13 assi',
+          ru: 'Картографическая подпись по 13 осям',
+          fr: 'Signature cartographique sur 13 axes'
+        },
+        effectiveLang
+      )}
     >
       <circle cx={cx} cy={cy} r={maxR * 0.25} className="e-radar-ring" />
       <circle cx={cx} cy={cy} r={maxR * 0.5} className="e-radar-ring is-datum" strokeDasharray="3 3" />

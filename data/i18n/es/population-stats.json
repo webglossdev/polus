@@ -1,0 +1,19 @@
+{
+  "brazilLabel": "Público Brasileño (WVS · LAPOP · FGV)",
+  "globalLabel": "Media Global (WVS Onda 7 · 90 países)",
+  "findings": {
+    "estrutura": "En Brasil (LAPOP N = 1.526; FGV CPDOC), el electorado apoya mayor autonomía municipal y estatal para servicios locales, pero espera coordinación nacional en salud y educación, resultando en una media federal moderada (56 % Federal).",
+    "representacao": "Según LAPOP AmericasBarometer (N = 1.526) y WVS Onda 7 Brasil (N = 1.762), cerca de tres cuartos respaldan la democracia y elecciones libres como sistema preferente (media 74 % Democracia), pese a la baja confianza en los partidos tradicionales.",
+    "poder": "Ante la inseguridad urbana, WVS Onda 7 Brasil (N = 1.762), LAPOP y el FBSP registran fuerte demanda de policía ostensiva y penas más severas (media 66 % Seguridad), superior a la media global (57 %).",
+    "imigracao": "En WVS Onda 7 Brasil (N = 1.762), la opinión pública combina apertura cultural ante migración humanitaria con expectativas de integración laboral y control documental (53 % Multicultural / 47 % Asimilación), más abierta que el promedio global (53 % Asimilación).",
+    "geopolitica": "Según mapeo por proxy de actitudes del WVS Onda 7 + EVS Joint (2017–2023) y FGV CPDOC, el público brasileño prefiere diplomacia pacífica y defensa territorial moderada frente al promedio global (34 % Militarista en Brasil vs. 41 % global).",
+    "soberania": "El mapeo del WVS Onda 7 + EVS Joint (2017–2023) y LAPOP muestra equilibrio entre respaldo a acuerdos globales y protección firme de la soberanía constitucional interna (56 % Soberanista en Brasil; 58 % global).",
+    "economia": "En WVS Onda 7 Brasil (N = 1.762), LAPOP (N = 1.526) y estudios de FGV IBRE, una clara mayoría favorece salud y educación públicas gratuitas, pensiones y redistribución (media 61 % Público), por encima del promedio global (55 %).",
+    "controle": "Datos de WVS Onda 7 Brasil (N = 1.762) e ISSP/FGV IBRE señalan apoyo mayoritario a la protección laboral legal, regulación de servicios básicos y rol económico estatal activo (media 63 % Planificación).",
+    "comercio": "Encuestas de Pew Research Global Attitudes y FGV IBRE muestran que, aun valorando exportaciones, el público brasileño tiende a proteger la industria nacional y el empleo frente a importaciones (media 58 % Proteccionismo).",
+    "religiao": "En WVS Onda 7 Brasil (N = 1.762) y Pew Research, más de dos tercios otorgan alta importancia a la religión y valores cristianos en la vida cívica junto con libertad religiosa (media 66 % Confesional frente al 52 % global).",
+    "moral": "Un hallazgo clásico de WVS Onda 7 Brasil (N = 1.762) y LAPOP: aunque apoya el Estado social en economía, la mayoría mantiene posturas tradicionales en familia, aborto y drogas (media 68 % Tradicionalista).",
+    "ecologia": "Estimaciones de WVS Onda 7 + EVS Joint (2017–2023) y FGV IBRE indican que la mayoría respalda la protección ambiental incluso con cierto costo al crecimiento inmediato (61 % Preservación en Brasil vs. 59 % global).",
+    "tecnociencia": "El mapeo del WVS Onda 7 + EVS Joint (2017–2023) y Pew Research muestra optimismo moderado ante avances médicos y científicos (54 % Aceleración en Brasil; 56 % global) unido a fuerte demanda de salvaguardas sobre IA y genética."
+  }
+}

@@ -1,5 +1,6 @@
 import { useEffect, useState, type CSSProperties, type Ref } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import '../../styles/observatory-results.css';
 import { mixHex } from '../../utils/shareCard';
 import { ShareImageIcon } from '../editorial/primitives';
@@ -93,9 +94,72 @@ interface SharePhoneStageProps {
   sectionRef?: Ref<HTMLElement>;
 }
 
-/** Polus Export Studio: prévia 9:16 em moldura Obsidian com telemetria de exportação e ação direta. */
 export function SharePhoneStage({ id, title, colors, src, isSharing, onShare, sectionRef }: SharePhoneStageProps) {
-  const isEn = LANG.startsWith('en');
+  const ui = pickLocale({
+    pt: {
+      eyebrow: 'ESTÚDIO DE EXPORTAÇÃO · ARTEFATO 9:16',
+      lead: 'Cartão de síntese em PNG de alta resolução (1080×1920) calibrado para compartilhamento vertical, com link verificável e telemetria dos eixos.',
+      format: 'FORMATO',
+      aspect: 'PROPORÇÃO',
+      status: 'ESTADO',
+      ready: 'Pronto',
+      rendering: 'Gerando...'
+    },
+    en: {
+      eyebrow: 'POLUS EXPORT STUDIO · 9:16 ARTIFACT',
+      lead: 'High-resolution 1080×1920 PNG summary card calibrated for vertical sharing, including scannable result link and axis telemetry.',
+      format: 'FORMAT',
+      aspect: 'ASPECT',
+      status: 'STATUS',
+      ready: 'Ready',
+      rendering: 'Rendering...'
+    },
+    es: {
+      eyebrow: 'ESTUDIO DE EXPORTACIÓN POLUS · ARTEFACTO 9:16',
+      lead: 'Tarjeta resumen PNG de alta resolución (1080×1920) calibrada para compartir en vertical, con enlace verificable y telemetría de ejes.',
+      format: 'FORMATO',
+      aspect: 'PROPORCIÓN',
+      status: 'ESTADO',
+      ready: 'Listo',
+      rendering: 'Generando...'
+    },
+    de: {
+      eyebrow: 'POLUS EXPORT STUDIO · 9:16 ARTEFAKT',
+      lead: 'Hochauflösende 1080×1920-PNG-Übersichtskarte für vertikales Teilen mit prüfbarem Link und Achsen-Telemetrie.',
+      format: 'FORMAT',
+      aspect: 'FORMATVERHÄLTNIS',
+      status: 'STATUS',
+      ready: 'Bereit',
+      rendering: 'Wird erzeugt...'
+    },
+    it: {
+      eyebrow: 'POLUS EXPORT STUDIO · ARTEFATTO 9:16',
+      lead: 'Scheda di sintesi PNG ad alta risoluzione (1080×1920) calibrata per la condivisione verticale, con link verificabile e telemetria degli assi.',
+      format: 'FORMATO',
+      aspect: 'PROPORZIONE',
+      status: 'STATO',
+      ready: 'Pronto',
+      rendering: 'Generazione...'
+    },
+    ru: {
+      eyebrow: 'СТУДИЯ ЭКСПОРТА POLUS · ФОРМАТ 9:16',
+      lead: 'Итоговая PNG-карточка высокого разрешения (1080×1920) для вертикального шеринга со ссылкой и телеметрией по осям.',
+      format: 'ФОРМАТ',
+      aspect: 'ПРОПОРЦИЯ',
+      status: 'СТАТУС',
+      ready: 'Готово',
+      rendering: 'Создание...'
+    },
+    fr: {
+      eyebrow: 'STUDIO D’EXPORT POLUS · ARTEFACT 9:16',
+      lead: 'Carte de synthèse PNG haute résolution (1080×1920) calibrée pour le partage vertical, avec lien vérifiable et télémétrie des axes.',
+      format: 'FORMAT',
+      aspect: 'PROPORTION',
+      status: 'STATUT',
+      ready: 'Prêt',
+      rendering: 'Génération...'
+    }
+  });
 
   return (
     <section
@@ -148,26 +212,22 @@ export function SharePhoneStage({ id, title, colors, src, isSharing, onShare, se
         </div>
 
         <div className="e-export-meta">
-          <p className="e-eyebrow">{isEn ? 'POLUS EXPORT STUDIO · 9:16 ARTIFACT' : 'ESTÚDIO DE EXPORTAÇÃO · ARTEFATO 9:16'}</p>
+          <p className="e-eyebrow">{ui.eyebrow}</p>
           <h2>{title}</h2>
-          <p className="e-export-lead">
-            {isEn
-              ? 'High-resolution 1080×1920 PNG summary card calibrated for vertical sharing, including scannable result link and axis telemetry.'
-              : 'Cartão de síntese em PNG de alta resolução (1080×1920) calibrado para compartilhamento vertical, com link verificável e telemetria dos eixos.'}
-          </p>
+          <p className="e-export-lead">{ui.lead}</p>
           <dl className="e-export-telemetry">
             <div>
-              <dt>{isEn ? 'FORMAT' : 'FORMATO'}</dt>
+              <dt>{ui.format}</dt>
               <dd>PNG · 1080×1920</dd>
             </div>
             <div>
-              <dt>{isEn ? 'ASPECT' : 'PROPORÇÃO'}</dt>
+              <dt>{ui.aspect}</dt>
               <dd>9 : 16</dd>
             </div>
             <div>
-              <dt>{isEn ? 'STATUS' : 'ESTADO'}</dt>
+              <dt>{ui.status}</dt>
               <dd className={src ? 'is-ready' : undefined}>
-                {src ? (isEn ? 'Ready' : 'Pronto') : isEn ? 'Rendering...' : 'Gerando...'}
+                {src ? ui.ready : ui.rendering}
               </dd>
             </div>
           </dl>

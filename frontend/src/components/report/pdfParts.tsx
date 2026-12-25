@@ -1,11 +1,21 @@
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import { personalityInitials } from '../../utils/personalityImage';
 
 // Peças compartilhadas pelas páginas do relatório em PDF (as grátis e as do Relatório completo).
 export function Logo() {
+  const label = pickLocale({
+    pt: '13 eixos',
+    en: '13 axes',
+    es: '13 ejes',
+    de: '13 Achsen',
+    it: '13 assi',
+    ru: '13 осей',
+    fr: '13 axes'
+  });
   return (
     <span className="logo">
-      <b>Polus</b> {LANG.startsWith('en') ? '13 axes' : '13 eixos'}
+      <b>Polus</b> {label}
     </span>
   );
 }

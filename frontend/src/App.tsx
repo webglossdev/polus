@@ -5,13 +5,10 @@ import { AXIS_IDS_V2, upgradeLegacy12VectorTo13 } from './utils/spatialMatcher';
 import { HOME_AXES } from './data/homeAxes';
 import type { ExampleResult } from './data/exampleResult';
 import { LANG, langPrefix, t } from './i18n';
+import { pickLocale } from './i18n/pickLocale';
 import { fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
 import type { AnswerValue, ArchetypeQuestion, QuizPayload, QuizResult, QuizVariant, SubmittedAnswer, SubmittedTradeOff } from './types/quiz';
 import { HomeScreen } from './components/editorial/HomeScreen';
-import { HowItWorksPage } from './components/editorial/HowItWorksPage';
-import { LegalPage } from './components/editorial/LegalPage';
-import { PreQuizPredictionStep } from './components/editorial/PreQuizPredictionStep';
-import { VariantScreen } from './components/editorial/VariantScreen';
 import { ArrowIcon, Logo, SiteFooter } from './components/editorial/primitives';
 import { AtlasDropdown, getHowItWorksHref, LangToggle, MenuButton, NavLinks } from './components/editorial/SiteNav';
 import { useScrollReveal } from './hooks/useScrollReveal';
@@ -23,11 +20,10 @@ import { track } from './utils/analytics';
 import { isPrivacyRoute, isTermsRoute } from './utils/consent';
 import {
   clearSelfPrediction,
-  evaluateSelfPrediction,
   loadSelfPrediction,
   saveSelfPrediction,
   type SelfPrediction
-} from './utils/selfPrediction';
+} from './utils/selfPredictionStorage';
 import { sendTelemetryEvent } from './utils/telemetry';
 import {
   detectUserCountryFromIp,
@@ -49,11 +45,36 @@ import {
 } from './utils/quizProgress';
 import { InfoSheet } from './components/results/InfoSheet';
 import { RELIGION_ICONS, RELIGION_QUESTION_ICON } from './data/religionIcons';
-import { TradeOffStep } from './components/TradeOffStep';
-import { MAX_PRIORITIES, MAX_VETOS, PriorityVetoStep } from './components/PriorityVetoStep';
 import { InteractiveLines } from './components/InteractiveLines';
 
+const MAX_PRIORITIES = 3;
+const MAX_VETOS = 2;
+
 type Screen = 'home' | 'how' | 'data' | 'variant' | 'predict' | 'quiz' | 'tradeoff' | 'priorities' | 'archetype' | 'results' | 'privacy' | 'terms';
+
+const HowItWorksPage = lazy(() =>
+  import('./components/editorial/HowItWorksPage').then((module) => ({ default: module.HowItWorksPage }))
+);
+
+const LegalPage = lazy(() =>
+  import('./components/editorial/LegalPage').then((module) => ({ default: module.LegalPage }))
+);
+
+const PreQuizPredictionStep = lazy(() =>
+  import('./components/editorial/PreQuizPredictionStep').then((module) => ({ default: module.PreQuizPredictionStep }))
+);
+
+const VariantScreen = lazy(() =>
+  import('./components/editorial/VariantScreen').then((module) => ({ default: module.VariantScreen }))
+);
+
+const TradeOffStep = lazy(() =>
+  import('./components/TradeOffStep').then((module) => ({ default: module.TradeOffStep }))
+);
+
+const PriorityVetoStep = lazy(() =>
+  import('./components/PriorityVetoStep').then((module) => ({ default: module.PriorityVetoStep }))
+);
 
 const TelemetryDashboardPage = lazy(() =>
   import('./components/editorial/TelemetryDashboardPage').then((module) => ({ default: module.TelemetryDashboardPage }))
@@ -73,7 +94,9 @@ const EditAnswersSheet = lazy(() =>
 const ProgressHeader = lazy(() =>
   import('./components/ProgressHeader').then((module) => ({ default: module.ProgressHeader }))
 );
-import { ArchetypeCard } from './components/ArchetypeCard';
+const ArchetypeCard = lazy(() =>
+  import('./components/ArchetypeCard').then((module) => ({ default: module.ArchetypeCard }))
+);
 
 const QuestionCard = lazy(() =>
   import('./components/QuestionCard').then((module) => ({ default: module.QuestionCard }))
@@ -613,71 +636,95 @@ function MainApp() {
 
   useEffect(() => {
     const initial = initialHeadRef.current;
-    const isPt = LANG === 'pt';
     const baseTitle = initial?.title || t.docTitle;
     const baseDesc = initial?.description || '';
+    const totalQ = quiz?.questionCount ?? 52;
+    const topPct = result ? Math.round(result.topMatch.compatibility) : 0;
+    const topName = result?.topMatch.name ?? '';
+
+    const headByScreen = pickLocale({
+      pt: {
+        variant: ['Escolher Formato do Teste (39, 52 ou 260 Perguntas) | Polus · 13 Eixos', 'Escolha entre a versão Rápido Adaptativo (39 + 4 trade-offs), Padrão Científico (52 + 5) ou Auditoria Completa (260 + 6) no motor Polus (evolução do 12 Axes).'],
+        predict: ['Autopercepção Política Antes do Quiz | Polus', 'Declare antes do teste quais ideologias e figuras públicas você admira para comparar sua autopercepção com o resultado real.'],
+        quiz: [`Quiz Político em Andamento (${totalQ} Perguntas) | Polus`, 'Responda às afirmações adaptativas e dilemas de troca nos 13 eixos ortogonais do modelo Polus.'],
+        results: [`${topName} (${topPct}%) — Meu Resultado | Polus`, `Perfil político de 13 eixos: ${topName} (${topPct}%). Veja intervalo de confiança 95%, personalidades, países, partidos e todas as respostas com fontes.`],
+        how: ['Como Funciona o Polus Engine v2.0 (13 Eixos & TRI) | Polus', 'Entenda como o Polus funciona por dentro: 13 eixos ortogonais, TRI Bayesiana (GRM/GGUM), CAT adaptativo, Trade-Offs Conjoint, Índice de Pragmatismo e auditoria real.'],
+        data: ['Observatório Público de Dados 13D | Polus', 'Estatísticas públicas anônimas (LGPD Art. 12) do modelo Polus de 13 eixos: perfil médio, distribuição ideológica, formatos e atividade.'],
+        privacy: ['Política de Privacidade, Cookies e LGPD | Polus', 'Transparência LGPD do Polus: funcionamento offline dos resultados, consentimento explícito e coleta opcional anônima.'],
+        terms: ['Termos de Uso, Marca & Licença GNU AGPLv3 | Polus', 'Termos de uso, licença livre GNU AGPLv3 Seção 7, marca Polus e créditos científicos do projeto.']
+      },
+      en: {
+        variant: ['Choose Test Length (39, 52 or 260 Questions) | Polus · 13 Axes', 'Choose between Quick Adaptive (39 + 4 trade-offs), Scientific Standard (52 + 5), or Complete Audit (260 + 6) on the Polus 13-axis engine (successor to 12 Axes).'],
+        predict: ['Political Self-Perception Before Quiz | Polus', 'Declare your political stance and admired figures before the quiz to compare your self-perception against measured results.'],
+        quiz: [`Political Quiz in Progress (${totalQ} Questions) | Polus`, 'Answer adaptive political statements and policy trade-offs across the 13 orthogonal axes of Polus.'],
+        results: [`${topName} (${topPct}%) — My Result | Polus`, `13-axis political profile: ${topName} (${topPct}%). Explore 95% confidence bands, personalities, countries, parties and full sourced breakdown.`],
+        how: ['How Polus Engine v2.0 Works (13 Axes & IRT) | Polus', 'Understand how Polus works under the hood: 13 orthogonal axes, Bayesian IRT (GRM/GGUM), adaptive CAT, Conjoint trade-offs, Pragmatism Index, and empirical practice audits.'],
+        data: ['13D Public Data Observatory | Polus', 'Anonymous public statistics (LGPD Art. 12) from the Polus 13-axis model: population mean profile, ideological distribution, formats, and activity.'],
+        privacy: ['Privacy Policy, Cookies & Data Protection | Polus', 'Polus privacy & consent documentation: client-side scoring, zero forced tracking and explicit opt-in analytics.'],
+        terms: ['Terms of Use, Brand & GNU AGPLv3 License | Polus', 'Terms of use, GNU AGPLv3 Section 7 license, Polus brand notice and academic methodology credits.']
+      },
+      es: {
+        variant: ['Elegir Formato del Test (39, 52 o 260 Preguntas) | Polus · 13 Ejes', 'Elige entre Test Rápido Adaptativo (39 + 4 dilemas), Estándar Científico (52 + 5) o Auditoría Completa (260 + 6) en el motor Polus.'],
+        predict: ['Autopercepción Política Antes del Test | Polus', 'Declara tu postura e figuras admiradas antes del test para comparar tu autopercepción con el resultado medido.'],
+        quiz: [`Test Político en Curso (${totalQ} Preguntas) | Polus`, 'Responde a afirmaciones adaptativas y dilemas de concesión en los 13 ejes ortogonales de Polus.'],
+        results: [`${topName} (${topPct}%) — Mi Resultado | Polus`, `Perfil político en 13 ejes: ${topName} (${topPct}%). Explora intervalos del 95%, personalidades, países, partidos y respuestas con fuentes.`],
+        how: ['Cómo Funciona Polus Engine v2.0 (13 Ejes y TRI) | Polus', 'Descubre cómo funciona Polus por dentro: 13 ejes ortogonales, TRI bayesiana (GRM/GGUM), CAT adaptativo y dilemas conjoint.'],
+        data: ['Observatorio Público de Datos 13D | Polus', 'Estadísticas públicas anónimas (LGPD Art. 12) del modelo Polus de 13 ejes: perfil medio, distribución ideológica y formatos.'],
+        privacy: ['Política de Privacidad y Cookies | Polus', 'Documentación de privacidad de Polus: cálculo en el cliente, sin rastreo obligatorio y consentimiento explícito.'],
+        terms: ['Términos de Uso y Licencia GNU AGPLv3 | Polus', 'Términos de uso, licencia libre GNU AGPLv3 Sección 7, marca Polus y créditos científicos.']
+      },
+      de: {
+        variant: ['Testumfang Wählen (39, 52 oder 260 Fragen) | Polus · 13 Achsen', 'Wähle zwischen Schnell-Adaptiv (39 + 4 Zielkonflikte), Wissenschaftlichem Standard (52 + 5) oder Vollprüfung (260 + 6) in Polus.'],
+        predict: ['Politisches Selbstbild vor dem Test | Polus', 'Halte vor dem Test deine Selbsteinschätzung und Vorbilder fest, um sie mit den gemessenen Ergebnissen zu vergleichen.'],
+        quiz: [`Politischer Test läuft (${totalQ} Fragen) | Polus`, 'Beantworte adaptive Aussagen und Zielkonflikte entlang der 13 orthogonalen Achsen von Polus.'],
+        results: [`${topName} (${topPct}%) — Mein Ergebnis | Polus`, `Politisches 13-Achsen-Profil: ${topName} (${topPct}%). Mit 95%-KI-Spannen, Persönlichkeiten, Ländern, Parteien und Quellen.`],
+        how: ['Wie Polus Engine v2.0 funktioniert (13 Achsen & IRT) | Polus', 'So arbeitet Polus unter der Haube: 13 orthogonale Achsen, bayessche IRT (GRM/GGUM), adaptives CAT und Conjoint-Abwägungen.'],
+        data: ['Öffentliches 13D-Datenobservatorium | Polus', 'Anonyme öffentliche Statistiken des 13-Achsen-Modells Polus: Durchschnittsprofil, ideologische Verteilung und Aktivität.'],
+        privacy: ['Datenschutzrichtlinie & Cookies | Polus', 'Datenschutz und Einwilligung bei Polus: Berechnung im Browser ohne Tracking-Zwang und klares Opt-in.'],
+        terms: ['Nutzungsbedingungen & GNU-AGPLv3-Lizenz | Polus', 'Nutzungsbedingungen, GNU AGPLv3 Abschnitt 7, Marke Polus und wissenschaftliche Quellenangaben.']
+      },
+      it: {
+        variant: ['Scegli Lunghezza del Test (39, 52 o 260 Domande) | Polus · 13 Assi', 'Scegli tra Rapido Adattivo (39 + 4 dilemmi), Standard Scientifico (52 + 5) o Audit Completo (260 + 6) sul motore Polus.'],
+        predict: ['Autopercezione Politica Prima del Test | Polus', 'Dichiara prima del test la tua collocazione e le figure ammirate per confrontarle con i risultati misurati.'],
+        quiz: [`Test Politico in Corso (${totalQ} Domande) | Polus`, 'Rispondi alle affermazioni adattive e ai dilemmi sui 13 assi ortogonali di Polus.'],
+        results: [`${topName} (${topPct}%) — Il Mio Risultato | Polus`, `Profilo politico a 13 assi: ${topName} (${topPct}%). Bande di confidenza 95%, personalità, paesi, partiti e risposte con fonti.`],
+        how: ['Come Funziona Polus Engine v2.0 (13 Assi & IRT) | Polus', 'Scopri come funziona Polus: 13 assi ortogonali, IRT bayesiana (GRM/GGUM), CAT adattivo e trade-off conjoint.'],
+        data: ['Osservatorio Pubblico Dati 13D | Polus', 'Statistiche pubbliche anonime del modello Polus a 13 assi: profilo medio, distribuzione ideologica e formati.'],
+        privacy: ['Informativa sulla Privacy e Cookie | Polus', 'Trasparenza sulla privacy di Polus: calcolo sul client, zero tracciamento forzato e consenso esplicito.'],
+        terms: ['Termini d’Uso e Licenza GNU AGPLv3 | Polus', 'Termini d’uso, licenza libera GNU AGPLv3 Sezione 7, marchio Polus e crediti scientifici.']
+      },
+      ru: {
+        variant: ['Выбор формата теста (39, 52 или 260 вопросов) | Polus · 13 осей', 'Выберите быстрый адаптивный тест (39 + 4 дилеммы), научный стандарт (52 + 5) или полный аудит (260 + 6) в движке Polus.'],
+        predict: ['Политическая самооценка до теста | Polus', 'Укажите до начала теста ваши взгляды и близких деятелей, чтобы сравнить самооценку с измеренным результатом.'],
+        quiz: [`Идёт политический тест (${totalQ} вопросов) | Polus`, 'Отвечайте на адаптивные утверждения и дилеммы по 13 ортогональным осям Polus.'],
+        results: [`${topName} (${topPct}%) — Мой результат | Polus`, `Политический профиль по 13 осям: ${topName} (${topPct}%). Доверительные интервалы 95%, персоналии, страны, партии и источники.`],
+        how: ['Как работает Polus Engine v2.0 (13 осей и IRT) | Polus', 'Устройство Polus изнутри: 13 ортогональных осей, байесовская IRT (GRM/GGUM), адаптивный CAT и конджойнт-дилеммы.'],
+        data: ['Публичная обсерватория данных 13D | Polus', 'Анонимная открытая статистика 13-осевой модели Polus: средний профиль, идеологическое распределение и активность.'],
+        privacy: ['Политика конфиденциальности и cookies | Polus', 'Прозрачность Polus: расчёт на стороне клиента, без обязательного трекинга и с явным согласием.'],
+        terms: ['Условия использования и лицензия GNU AGPLv3 | Polus', 'Условия использования, лицензия GNU AGPLv3 Раздел 7, бренд Polus и научная методология.']
+      },
+      fr: {
+        variant: ['Choisir la Durée du Test (39, 52 ou 260 Questions) | Polus · 13 Axes', 'Choisissez entre Rapide Adaptatif (39 + 4 dilemmes), Standard Scientifique (52 + 5) ou Audit Complet (260 + 6) sur le moteur Polus.'],
+        predict: ['Autoperception Politique Avant le Test | Polus', 'Déclarez votre orientation et vos figures admirées avant le test pour comparer votre perception aux résultats mesurés.'],
+        quiz: [`Test Politique en Cours (${totalQ} Questions) | Polus`, 'Répondez aux affirmations adaptatives et aux arbitrages sur les 13 axes orthogonaux de Polus.'],
+        results: [`${topName} (${topPct}%) — Mon Résultat | Polus`, `Profil politique sur 13 axes : ${topName} (${topPct}%). Intervalles à 95 %, personnalités, pays, partis et réponses sourcées.`],
+        how: ['Comment Fonctionne Polus Engine v2.0 (13 Axes & TRI) | Polus', 'Découvrez les rouages de Polus : 13 axes orthogonaux, TRI bayésienne (GRM/GGUM), CAT adaptatif et arbitrages conjoints.'],
+        data: ['Observatoire Public des Données 13D | Polus', 'Statistiques publiques anonymes du modèle Polus à 13 axes : profil moyen, distribution idéologique et formats.'],
+        privacy: ['Politique de Confidentialité et Cookies | Polus', 'Documentation confidentialité de Polus : calcul côté client, aucun suivi imposé et consentement explicite.'],
+        terms: ['Conditions d’Utilisation et Licence GNU AGPLv3 | Polus', 'Conditions d’utilisation, licence GNU AGPLv3 Section 7, marque Polus et crédits scientifiques.']
+      }
+    });
+
     let nextTitle = baseTitle;
     let nextDesc = baseDesc;
-
-    if (screen === 'variant') {
-      nextTitle = isPt
-        ? 'Escolher Formato do Teste (39, 52 ou 260 Perguntas) | Polus · 13 Eixos'
-        : 'Choose Test Length (39, 52 or 260 Questions) | Polus · 13 Axes';
-      nextDesc = isPt
-        ? 'Escolha entre a versão Rápido Adaptativo (39 + 4 trade-offs), Padrão Científico (52 + 5) ou Auditoria Completa (260 + 6) no motor Polus (evolução do 12 Axes).'
-        : 'Choose between Quick Adaptive (39 + 4 trade-offs), Scientific Standard (52 + 5), or Complete Audit (260 + 6) on the Polus 13-axis engine (successor to 12 Axes).';
-    } else if (screen === 'predict') {
-      nextTitle = isPt
-        ? 'Autopercepção Política Antes do Quiz | Polus'
-        : 'Political Self-Perception Before Quiz | Polus';
-      nextDesc = isPt
-        ? 'Declare antes do teste quais ideologias e figuras públicas você admira para comparar sua autopercepção com o resultado real.'
-        : 'Declare your political stance and admired figures before the quiz to compare your self-perception against measured results.';
-    } else if (screen === 'quiz' || screen === 'tradeoff' || screen === 'priorities' || screen === 'archetype') {
-      const totalQ = quiz?.questionCount ?? 52;
-      nextTitle = isPt
-        ? `Quiz Político em Andamento (${totalQ} Perguntas) | Polus`
-        : `Political Quiz in Progress (${totalQ} Questions) | Polus`;
-      nextDesc = isPt
-        ? 'Responda às afirmações adaptativas e dilemas de troca nos 13 eixos ortogonais do modelo Polus.'
-        : 'Answer adaptive political statements and policy trade-offs across the 13 orthogonal axes of Polus.';
-    } else if (screen === 'results' && result) {
-      const topPct = Math.round(result.topMatch.compatibility);
-      nextTitle = isPt
-        ? `${result.topMatch.name} (${topPct}%) — Meu Resultado | Polus`
-        : `${result.topMatch.name} (${topPct}%) — My Result | Polus`;
-      nextDesc = isPt
-        ? `Perfil político de 13 eixos: ${result.topMatch.name} (${topPct}%). Veja intervalo de confiança 95%, personalidades, países, partidos e todas as respostas com fontes.`
-        : `13-axis political profile: ${result.topMatch.name} (${topPct}%). Explore 95% confidence bands, personalities, countries, parties and full sourced breakdown.`;
-    } else if (screen === 'how') {
-      nextTitle = isPt
-        ? 'Como Funciona o Polus Engine v2.0 (13 Eixos & TRI) | Polus'
-        : 'How Polus Engine v2.0 Works (13 Axes & IRT) | Polus';
-      nextDesc = isPt
-        ? 'Entenda como o Polus funciona por dentro: 13 eixos ortogonais, TRI Bayesiana (GRM/GGUM), CAT adaptativo, Trade-Offs Conjoint, Índice de Pragmatismo e auditoria real.'
-        : 'Understand how Polus works under the hood: 13 orthogonal axes, Bayesian IRT (GRM/GGUM), adaptive CAT, Conjoint trade-offs, Pragmatism Index, and empirical practice audits.';
-    } else if (screen === 'data') {
-      nextTitle = isPt
-        ? 'Observatório Público de Dados 13D | Polus'
-        : '13D Public Data Observatory | Polus';
-      nextDesc = isPt
-        ? 'Estatísticas públicas anônimas (LGPD Art. 12) do modelo Polus de 13 eixos: perfil médio, distribuição ideológica, formatos e atividade.'
-        : 'Anonymous public statistics (LGPD Art. 12) from the Polus 13-axis model: population mean profile, ideological distribution, formats, and activity.';
-    } else if (screen === 'privacy') {
-      nextTitle = isPt
-        ? 'Política de Privacidade, Cookies e LGPD | Polus'
-        : 'Privacy Policy, Cookies & Data Protection | Polus';
-      nextDesc = isPt
-        ? 'Transparência LGPD do Polus: funcionamento offline dos resultados, consentimento explícito e coleta opcional anônima.'
-        : 'Polus privacy & consent documentation: client-side scoring, zero forced tracking and explicit opt-in analytics.';
-    } else if (screen === 'terms') {
-      nextTitle = isPt
-        ? 'Termos de Uso, Marca & Licença GNU AGPLv3 | Polus'
-        : 'Terms of Use, Brand & GNU AGPLv3 License | Polus';
-      nextDesc = isPt
-        ? 'Termos de uso, licença livre GNU AGPLv3 Seção 7, marca Polus e créditos científicos do projeto.'
-        : 'Terms of use, GNU AGPLv3 Section 7 license, Polus brand notice and academic methodology credits.';
-    }
+    if (screen === 'variant') [nextTitle, nextDesc] = headByScreen.variant;
+    else if (screen === 'predict') [nextTitle, nextDesc] = headByScreen.predict;
+    else if (screen === 'quiz' || screen === 'tradeoff' || screen === 'priorities' || screen === 'archetype') [nextTitle, nextDesc] = headByScreen.quiz;
+    else if (screen === 'results' && result) [nextTitle, nextDesc] = headByScreen.results;
+    else if (screen === 'how') [nextTitle, nextDesc] = headByScreen.how;
+    else if (screen === 'data') [nextTitle, nextDesc] = headByScreen.data;
+    else if (screen === 'privacy') [nextTitle, nextDesc] = headByScreen.privacy;
+    else if (screen === 'terms') [nextTitle, nextDesc] = headByScreen.terms;
 
     document.title = nextTitle;
     const descEl = document.querySelector('meta[name="description"]');
@@ -1274,6 +1321,7 @@ function MainApp() {
       flushActiveQuizMs();
       const durationSeconds = Math.max(1, Math.round(quizElapsedMsRef.current / 1000));
       const activeVariant = quiz.variant ?? selectedVariant;
+      const { evaluateSelfPrediction } = await import('./utils/selfPrediction');
       const predictionEval = evaluateSelfPrediction(selfPrediction, nextResult, homeAxes, LANG);
       showFinishedResult(nextResult, chosenReligion, {
         variant: activeVariant,
@@ -1421,7 +1469,7 @@ function MainApp() {
               <div className="e-nav-bar">
                 <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
                   <a href="#como-funciona">{t.navHow}</a>
-                  <a href="#guia-eixos">{LANG === 'pt' ? 'Eixos' : 'Axes'}</a>
+                  <a href="#guia-eixos">{pickLocale({ pt: 'Eixos', en: 'Axes', es: 'Ejes', de: 'Achsen', it: 'Assi', ru: 'Оси', fr: 'Axes' })}</a>
                   <a href={`${langPrefix(LANG)}/compare`}>{t.navCompare}</a>
                   <AtlasDropdown showCompare={false} />
                 </NavLinks>
@@ -1445,7 +1493,19 @@ function MainApp() {
                 onClick={screen === 'predict' ? openVariantChooser : goHome}
               >
                 <ArrowIcon />
-                <span>{screen === 'predict' ? (LANG === 'pt' ? 'Trocar formato' : 'Change format') : t.backToStart}</span>
+                <span>
+                  {screen === 'predict'
+                    ? pickLocale({
+                        pt: 'Trocar formato',
+                        en: 'Change format',
+                        es: 'Cambiar formato',
+                        de: 'Format ändern',
+                        it: 'Cambia formato',
+                        ru: 'Сменить формат',
+                        fr: 'Changer de format'
+                      })
+                    : t.backToStart}
+                </span>
               </button>
               <LangToggle />
             </div>
@@ -1454,7 +1514,7 @@ function MainApp() {
             <>
               <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
                 <a href={getHowItWorksHref(LANG)} aria-current={screen === 'how' ? 'page' : undefined}>{t.navHow}</a>
-                <a href={`${langPrefix(LANG)}/#guia-eixos`}>{LANG === 'pt' ? 'Eixos' : 'Axes'}</a>
+                <a href={`${langPrefix(LANG)}/#guia-eixos`}>{pickLocale({ pt: 'Eixos', en: 'Axes', es: 'Ejes', de: 'Achsen', it: 'Assi', ru: 'Оси', fr: 'Axes' })}</a>
                 <a href={`${langPrefix(LANG)}/compare`}>{t.navCompare}</a>
                 <AtlasDropdown showCompare={false} />
               </NavLinks>
@@ -1477,7 +1537,9 @@ function MainApp() {
                 onClick={() => void startQuiz(selectedVariant)}
               >
                 <span className="e-nav-label-full">{t.restartQuiz}</span>
-                <span className="e-nav-label-short">{LANG === 'pt' ? 'Reiniciar' : 'Restart'}</span>
+                <span className="e-nav-label-short">
+                  {pickLocale({ pt: 'Reiniciar', en: 'Restart', es: 'Reiniciar', de: 'Neu', it: 'Ricomincia', ru: 'Сначала', fr: 'Recommencer' })}
+                </span>
                 <ArrowIcon />
               </button>
             </div>
@@ -1486,7 +1548,7 @@ function MainApp() {
             <>
               <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
                 <a href={getHowItWorksHref(LANG)}>{t.navHow}</a>
-                <a href={`${langPrefix(LANG)}/#guia-eixos`}>{LANG === 'pt' ? 'Eixos' : 'Axes'}</a>
+                <a href={`${langPrefix(LANG)}/#guia-eixos`}>{pickLocale({ pt: 'Eixos', en: 'Axes', es: 'Ejes', de: 'Achsen', it: 'Assi', ru: 'Оси', fr: 'Axes' })}</a>
                 <a href={`${langPrefix(LANG)}/compare`}>{t.navCompare}</a>
                 <AtlasDropdown showCompare={false} />
               </NavLinks>
@@ -1571,43 +1633,49 @@ function MainApp() {
       )}
 
       {screen === 'variant' && (
-        <VariantScreen
-          error={error}
-          userCountry={userCountry}
-          countryAutoDetected={countryAutoDetected}
-          onUserCountryChange={handleUserCountryChange}
-          onBackHome={goHome}
-          onStart={(variant) => openPredictionStep(variant)}
-        />
+        <Suspense fallback={<QuizSkeleton message={t.loadingQuiz} />}>
+          <VariantScreen
+            error={error}
+            userCountry={userCountry}
+            countryAutoDetected={countryAutoDetected}
+            onUserCountryChange={handleUserCountryChange}
+            onBackHome={goHome}
+            onStart={(variant) => openPredictionStep(variant)}
+          />
+        </Suspense>
       )}
 
       {screen === 'predict' && (
-        <PreQuizPredictionStep
-          variant={selectedVariant}
-          initialPrediction={selfPrediction}
-          userCountry={userCountry}
-          onUserCountryChange={handleUserCountryChange}
-          onBackHome={goHome}
-          onBackVariants={openVariantChooser}
-          onContinue={(nextPrediction) => {
-            if (nextPrediction) {
-              saveSelfPrediction(nextPrediction);
-              setSelfPrediction(nextPrediction);
-            } else {
-              clearSelfPrediction();
-              setSelfPrediction(null);
-            }
-            void startQuiz(selectedVariant);
-          }}
-        />
+        <Suspense fallback={<QuizSkeleton message={t.loadingQuiz} />}>
+          <PreQuizPredictionStep
+            variant={selectedVariant}
+            initialPrediction={selfPrediction}
+            userCountry={userCountry}
+            onUserCountryChange={handleUserCountryChange}
+            onBackHome={goHome}
+            onBackVariants={openVariantChooser}
+            onContinue={(nextPrediction) => {
+              if (nextPrediction) {
+                saveSelfPrediction(nextPrediction);
+                setSelfPrediction(nextPrediction);
+              } else {
+                clearSelfPrediction();
+                setSelfPrediction(null);
+              }
+              void startQuiz(selectedVariant);
+            }}
+          />
+        </Suspense>
       )}
 
       {screen === 'how' && (
-        <HowItWorksPage
-          axes={homeAxes}
-          onStartQuiz={openVariantChooser}
-          onBackHome={goHome}
-        />
+        <Suspense fallback={<QuizSkeleton message={t.loadingQuiz} />}>
+          <HowItWorksPage
+            axes={homeAxes}
+            onStartQuiz={openVariantChooser}
+            onBackHome={goHome}
+          />
+        </Suspense>
       )}
 
       {screen === 'data' && (
@@ -1615,7 +1683,17 @@ function MainApp() {
           fallback={(
             <main className="ed e-obs-dash" id="conteudo-principal">
               <div className="e-wrap">
-                <QuizSkeleton message={LANG === 'pt' ? 'Carregando observatório de dados...' : 'Loading data observatory...'} />
+                <QuizSkeleton
+                  message={pickLocale({
+                    pt: 'Carregando observatório de dados...',
+                    en: 'Loading data observatory...',
+                    es: 'Cargando observatorio de datos...',
+                    de: 'Datenobservatorium wird geladen...',
+                    it: 'Caricamento osservatorio dati...',
+                    ru: 'Загрузка обсерватории данных...',
+                    fr: 'Chargement de l’observatoire de données...'
+                  })}
+                />
               </div>
             </main>
           )}
@@ -1630,11 +1708,13 @@ function MainApp() {
       )}
 
       {(screen === 'privacy' || screen === 'terms') && (
-        <LegalPage
-          kind={screen}
-          onBackHome={goHome}
-          onSwitchKind={(next) => navigateLegal(next)}
-        />
+        <Suspense fallback={<QuizSkeleton message={t.loadingQuiz} />}>
+          <LegalPage
+            kind={screen}
+            onBackHome={goHome}
+            onSwitchKind={(next) => navigateLegal(next)}
+          />
+        </Suspense>
       )}
 
       {(screen === 'quiz' || screen === 'tradeoff' || screen === 'priorities' || screen === 'archetype') && (

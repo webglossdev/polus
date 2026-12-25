@@ -15,7 +15,7 @@ const points = (n: number): string => `${n} ${plural(n, 'пункт', 'пунк�
 
 export const ru: Strings = {
   htmlLang: 'ru',
-  docTitle: 'Polus · 13 Axes (12 Axes) — Бесплатный политический тест | 13axes',
+  docTitle: 'Polus · 13 Axes (12 Axes) — Бесплатный политический тест | Polus',
   loadingAnalysis: 'Загружаем политический анализ...',
   loadingQuiz: 'Загружаем тест...',
   loadingResult: 'Загружаем результаты...',
@@ -158,8 +158,8 @@ export const ru: Strings = {
       representacao: { left: 'поддержку демократии и свободных выборов', right: 'поддержку власти, сосредоточенной в руках лидера или группы' },
       poder: { left: 'приоритет безопасности и порядка', right: 'приоритет личных свобод' },
       imigracao: { left: 'предпочтение ассимиляции в национальную культуру', right: 'поддержку сосуществования нескольких культур бок о бок' },
-      geopolitica: { left: 'доверие к многосторонним союзам и международным институтам', right: 'приоритет национального суверенитета и многополярной автономии' },
-      soberania: { left: 'доверие к военному сдерживанию и оборонной готовности', right: 'предпочтение превентивной дипломатии и мирного урегулирования' },
+      geopolitica: { left: 'доверие к военному сдерживанию и оборонной готовности', right: 'предпочтение превентивной дипломатии и мирного урегулирования' },
+      soberania: { left: 'приоритет национального суверенитета и многополярной автономии', right: 'доверие к многосторонним союзам и международным институтам' },
       economia: { left: 'упор на общественную собственность и услуги', right: 'упор на частную собственность и предпринимательство' },
       controle: { left: 'предпочтение плановой, регулируемой экономики', right: 'предпочтение свободных рынков и легкого регулирования' },
       comercio: { left: 'поддержку защиты национальной промышленности', right: 'поддержку открытой международной свободной торговли' },
@@ -188,6 +188,8 @@ export const ru: Strings = {
     geopolitica: 'геополитически',
     soberania: 'стратегически',
     economia: 'экономически',
+    comercio: 'в торговле',
+    religiao: 'религиозно',
     moral: 'нравственно',
     ecologia: 'экологически',
     tecnociencia: 'технологически'
@@ -265,7 +267,7 @@ export const ru: Strings = {
   peopleShare: 'Поделиться сравнением',
   shareCompareLabel: 'СРАВНЕНИЕ',
   shareCompareFilePrefix: 'polus-comparison',
-  shareCompareTitle: (percent) => `Наша политическая совместимость: ${percent}% | 12axes.webglossdev.tech`,
+  shareCompareTitle: (percent) => `Наша политическая совместимость: ${percent}% | polus.webglossdev.tech`,
   shareCompareMessage: (other, percent, mine, theirs, url) =>
     `Я сравнил(а) свой политический профиль с профилем: ${other} в политическом тесте Polus!\n\n` +
     `🤝 Наша совместимость: ${percent}%\n\n` +
@@ -305,9 +307,9 @@ export const ru: Strings = {
     imigracao:
       'Смотрит, цените ли вы культурную ассимиляцию, язык и национальную идентичность или мультикультурализм, открытую миграцию и многообразие обычаев.',
     geopolitica:
-      'Измеряет ориентацию между многосторонними союзами и международным правом и стратегическим национальным суверенитетом.',
-    soberania:
       'Анализирует баланс между военным сдерживанием и оборонной готовностью и превентивной дипломатией.',
+    soberania:
+      'Измеряет ориентацию между стратегическим национальным суверенитетом и многосторонними союзами и международным правом.',
     economia:
       'Сравнивает предпочтение общественной собственности, государственных компаний и коллективных услуг с частной собственностью, приватизацией и лидерством бизнеса.',
     controle:
@@ -328,8 +330,8 @@ export const ru: Strings = {
     representacao: { label: 'Представительство', leftPole: 'Демократия', rightPole: 'Автократия' },
     poder: { label: 'Власть', leftPole: 'Безопасность', rightPole: 'Свобода' },
     imigracao: { label: 'Иммиграция', leftPole: 'Ассимиляция', rightPole: 'Мультикультура' },
-    geopolitica: { label: 'Геополитика', leftPole: 'Мультилатерализм', rightPole: 'Суверенитет' },
-    soberania: { label: 'Оборона и мир', leftPole: 'Сдерживание', rightPole: 'Дипломатия' },
+    geopolitica: { label: 'Геополитика', leftPole: 'Милитаризм', rightPole: 'Пацифизм' },
+    soberania: { label: 'Суверенитет', leftPole: 'Суверенизм', rightPole: 'Мультилатерализм' },
     economia: { label: 'Экономика', leftPole: 'Государство', rightPole: 'Частное' },
     controle: { label: 'Контроль', leftPole: 'Планирование', rightPole: 'Рынок' },
     comercio: { label: 'Торговля', leftPole: 'Протекционизм', rightPole: 'Свободная торговля' },
@@ -803,12 +805,12 @@ export const ru: Strings = {
   },
   shareFilePrefix: 'polus-profile',
   shareCountriesFilePrefix: 'polus-countries',
-  shareCountriesTitle: 'Страны, ближайшие к моему профилю | 12axes.webglossdev.tech',
+  shareCountriesTitle: 'Страны, ближайшие к моему профилю | polus.webglossdev.tech',
   shareCountriesMessage: (country, percent) =>
     `Посмотрите страны, ближайшие к моему политическому профилю, в политическом тесте Polus!\n\n` +
     `🌎 Наиболее совместимая современная страна:\n` +
     `${country} — совместимость ${percent}%\n\n` +
-    `👉 Пройдите тест и узнайте свою:\nhttps://12axes.webglossdev.tech/ru`,
+    `👉 Пройдите тест и узнайте свою:\nhttps://polus.webglossdev.tech/ru`,
   shareCountriesCta: 'Поделиться ближайшими странами',
   sharePersonalitiesCta: 'Поделиться ближайшими личностями',
   sharePartiesCta: 'Поделиться ближайшими партиями',
@@ -821,46 +823,46 @@ export const ru: Strings = {
   shareLiving: 'СТРАНЫ ДЛЯ ЖИЗНИ',
   shareBestEra: 'НАИБОЛЕЕ СОВМЕСТИМАЯ ЭПОХА',
   shareGovernmentFilePrefix: 'polus-ideal-government',
-  shareGovernmentTitle: 'Мое идеальное правительство | 12axes.webglossdev.tech',
+  shareGovernmentTitle: 'Мое идеальное правительство | polus.webglossdev.tech',
   shareGovernmentMessage: (leader) =>
     `Посмотрите мое идеальное правительство в политическом тесте Polus!\n\n` +
     `🏛️ Политический лидер:\n${leader}\n\n` +
-    `👉 Пройдите тест и составьте свое:\nhttps://12axes.webglossdev.tech/ru`,
+    `👉 Пройдите тест и составьте свое:\nhttps://polus.webglossdev.tech/ru`,
   shareTimelineFilePrefix: 'polus-timeline',
-  shareTimelineTitle: 'Моя идеологическая хронология | 12axes.webglossdev.tech',
+  shareTimelineTitle: 'Моя идеологическая хронология | polus.webglossdev.tech',
   shareTimelineMessage: (era) =>
     `Посмотрите мою идеологическую хронологию в политическом тесте Polus!\n\n` +
     `⏳ Наиболее совместимая эпоха:\n${era}\n\n` +
-    `👉 Пройдите тест и узнайте свою:\nhttps://12axes.webglossdev.tech/ru`,
+    `👉 Пройдите тест и узнайте свою:\nhttps://polus.webglossdev.tech/ru`,
   shareLivingFilePrefix: 'polus-countries-to-live-in',
-  shareLivingTitle: 'Страны, где я бы жил(а) | 12axes.webglossdev.tech',
+  shareLivingTitle: 'Страны, где я бы жил(а) | polus.webglossdev.tech',
   shareLivingMessage: (country, percent) =>
     `Посмотрите страны, где мне было бы комфортно, по версии политического теста Polus!\n\n` +
     `🌎 Наиболее совместимая:\n${country} — совместимость ${percent}%\n\n` +
-    `👉 Пройдите тест и узнайте свои:\nhttps://12axes.webglossdev.tech/ru`,
+    `👉 Пройдите тест и узнайте свои:\nhttps://polus.webglossdev.tech/ru`,
   shareNearbyPersonalities: 'БЛИЖАЙШИЕ ЛИЧНОСТИ',
   shareNearbyParties: 'БЛИЖАЙШИЕ ПАРТИИ',
   shareValuesCompass: 'ЦЕННОСТИ И КОМПАС',
   sharePersonalitiesFilePrefix: 'polus-personalities',
-  sharePersonalitiesTitle: 'Личности, ближайшие к моему профилю | 12axes.webglossdev.tech',
+  sharePersonalitiesTitle: 'Личности, ближайшие к моему профилю | polus.webglossdev.tech',
   sharePersonalitiesMessage: (name, percent) =>
     `Посмотрите личности, ближайшие к моему политическому профилю, в политическом тесте Polus!\n\n` +
     `👤 Наиболее совместимая личность:\n` +
     `${name} — совместимость ${percent}%\n\n` +
-    `👉 Пройдите тест и узнайте свою:\nhttps://12axes.webglossdev.tech/ru`,
+    `👉 Пройдите тест и узнайте свою:\nhttps://polus.webglossdev.tech/ru`,
   sharePartiesFilePrefix: 'polus-parties',
-  sharePartiesTitle: 'Партии, ближайшие к моему профилю | 12axes.webglossdev.tech',
+  sharePartiesTitle: 'Партии, ближайшие к моему профилю | polus.webglossdev.tech',
   sharePartiesMessage: (name, percent) =>
     `Посмотрите партии, ближайшие к моему политическому профилю, в политическом тесте Polus!\n\n` +
     `🏛️ Наиболее совместимая современная партия:\n` +
     `${name} — совместимость ${percent}%\n\n` +
-    `👉 Пройдите тест и узнайте свою:\nhttps://12axes.webglossdev.tech/ru`,
+    `👉 Пройдите тест и узнайте свою:\nhttps://polus.webglossdev.tech/ru`,
   shareCompassFilePrefix: 'polus-compass',
-  shareCompassTitle: 'Мои ценности и мой политический компас | 12axes.webglossdev.tech',
+  shareCompassTitle: 'Мои ценности и мой политический компас | polus.webglossdev.tech',
   shareCompassMessage: (ideology) =>
     `Посмотрите мои ценности и мой политический компас в политическом тесте Polus!\n\n` +
     `💡 Моя идеология:\n${ideology}\n\n` +
-    `👉 Пройдите тест и узнайте свою:\nhttps://12axes.webglossdev.tech/ru`,
+    `👉 Пройдите тест и узнайте свою:\nhttps://polus.webglossdev.tech/ru`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Я узнал(а) свой идеологический профиль в политическом тесте Polus!\n\n` +
     `💡 Наиболее совместимая идеология:\n` +
@@ -869,7 +871,7 @@ export const ru: Strings = {
     `${country} — совместимость ${countryPct}%\n\n` +
     `👤 Наиболее совместимая личность:\n` +
     `${personality} — совместимость ${personalityPct}%\n\n` +
-    `👉 Пройдите тест и поделитесь своим результатом:\nhttps://12axes.webglossdev.tech/ru`,
+    `👉 Пройдите тест и поделитесь своим результатом:\nhttps://polus.webglossdev.tech/ru`,
   progress: (current, total) => `Вопрос ${current} из ${total}`,
   progressDone: (percent) => `Выполнено: ${percent}%`,
   archetypeHeader: 'Определяем ваш архетип',
@@ -894,7 +896,7 @@ export const ru: Strings = {
     low: 'Низкая совместимость',
     veryLow: 'Очень низкая совместимость'
   },
-  shareTitle: 'Мой идеологический профиль | 12axes.webglossdev.tech',
+  shareTitle: 'Мой идеологический профиль | polus.webglossdev.tech',
   shareTopMatch: 'Лучшее совпадение',
   shareCountry: 'Наиболее совместимая страна',
   sharePersonality: 'Личность',
@@ -904,7 +906,7 @@ export const ru: Strings = {
   shareOtherPersonalities: 'ДРУГИЕ ЛИЧНОСТИ',
   shareNearbyCountries: 'БЛИЖАЙШИЕ СТРАНЫ',
   shareFooterCta: 'УЗНАЙТЕ СВОЙ ПРОФИЛЬ',
-  shareFooterUrl: '12AXES.WEBGLOSSDEV.TECH',
+  shareFooterUrl: 'POLUS.WEBGLOSSDEV.TECH',
   supportEyebrow: 'Поддержите проект',
   supportTitle: '',
   ossEyebrow: 'Открытый код',
@@ -918,7 +920,7 @@ export const ru: Strings = {
   ],
   ossBarText: 'Читайте код, проверяйте данные и вносите вклад на GitHub.',
   ossGithubCta: 'Открыть на GitHub',
-  footerRights: '© 2026 webglossdev · Polus (Open 12 Axes) · GNU AGPLv3 (§7)',
+  footerRights: '© 2026 webglossdev · Polus · GNU AGPLv3 (§7)',
   footerUpstream: 'Модификация оригинальных проектов Peacoke/twelve-axes и atsince/12axes',
   footerGithub: 'GitHub (@webglossdev)',
   footerProject: 'Проект',

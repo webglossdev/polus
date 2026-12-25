@@ -1,8 +1,19 @@
 import { useState, type CSSProperties } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type { IdeologyMatch } from '../../types/quiz';
 import { localCatStyle, resolveIdeologyColor } from '../../utils/ideologyColors';
 import { IdeologyAuditBox } from './PhraseSection';
+
+const IDEO_EYEBROW = {
+  pt: 'ESPECTRO COMPARATIVO · ALTERNATIVAS',
+  en: 'COMPARATIVE SPECTRUM · RUNNERS-UP',
+  es: 'ESPECTRO COMPARATIVO · ALTERNATIVAS',
+  de: 'VERGLEICHSSPEKTRUM · ALTERNATIVEN',
+  it: 'SPETTRO COMPARATIVO · ALTERNATIVE',
+  ru: 'СРАВНИТЕЛЬНЫЙ СПЕКТР · АЛЬТЕРНАТИВЫ',
+  fr: 'SPECTRE COMPARATIF · ALTERNATIVES'
+} as const;
 
 interface IdeologiesSectionProps {
   others: IdeologyMatch[];
@@ -14,11 +25,10 @@ export function IdeologiesSection({ others, distant }: IdeologiesSectionProps) {
   const distantColor = resolveIdeologyColor(distant.category);
   const [openId, setOpenId] = useState<string | null>(null);
   const selectedMatch = others.find((match) => match.ideologyId === openId) ?? null;
-  const isEn = LANG.startsWith('en');
 
   return (
     <section className="e-panel" id="ideologias" data-reveal>
-      <p className="e-eyebrow">{isEn ? 'COMPARATIVE SPECTRUM · RUNNERS-UP' : 'ESPECTRO COMPARATIVO · ALTERNATIVAS'}</p>
+      <p className="e-eyebrow">{pickLocale(IDEO_EYEBROW)}</p>
       <h2>{t.otherMatches}</h2>
       <ul className="e-others">
         {others.map((match) => {

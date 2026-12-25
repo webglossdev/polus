@@ -1,0 +1,239 @@
+[
+  {
+    "id": "tradeoff_fiscal_welfare",
+    "category": "Bilancio e Stato",
+    "prompt": "Di fronte a un deficit pubblico crescente, il governo deve decidere come riequilibrare i conti nei prossimi dieci anni.",
+    "options": [
+      {
+        "id": "A",
+        "title": "Proteggere servizi universali con imposte progressive",
+        "benefit": "Mantiene gratuiti sanità, scuola e pensioni pubbliche riducendo le disuguaglianze.",
+        "cost": "Alza tasse su alti redditi, profitti e patrimoni rischiando meno investimenti privati.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "economia": 10,
+          "controle": 6
+        }
+      },
+      {
+        "id": "B",
+        "title": "Tagliare spesa pubblica e privatizzare imprese statali",
+        "benefit": "Riduce il debito pubblico, contiene tasse generali e lascia più spazio alle imprese.",
+        "cost": "Richiede tariffe o copertura privata per servizi universali e taglia trasferimenti.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "economia": -10,
+          "controle": -6
+        }
+      },
+      {
+        "id": "C",
+        "title": "Riforma mista tra reti mirate ed efficienza della spesa",
+        "benefit": "Tutela le famiglie fragili stabilizzando il debito con obiettivi misurabili.",
+        "cost": "Richiede costosi controlli ISEE e alleggerisce le tasse più lentamente.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "economia": 0,
+          "controle": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_security_liberty",
+    "category": "Sicurezza e Libertà Civili",
+    "prompt": "Nelle città colpite da criminalità organizzata e frodi digitali, quale strategia di sicurezza deve prevalere?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Estendere telecamere biometriche, tracciamento e fermo preventivo",
+        "benefit": "Accelera gli interventi su strada e dissuade rapidamente i clan.",
+        "cost": "Riduce l’anonimato urbano ed estende l’accesso statale alle comunicazioni.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "poder": 10,
+          "representacao": -4
+        }
+      },
+      {
+        "id": "B",
+        "title": "Imporre mandati rigorosi, crittografia forte e privacy",
+        "benefit": "Protegge gli innocenti da errori giudiziari e sorveglianza di massa.",
+        "cost": "Rallenta le piste investigative e limita controlli preventivi rapidi.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "poder": -10,
+          "representacao": 4
+        }
+      },
+      {
+        "id": "C",
+        "title": "Colpire i flussi finanziari con giudici rapidi e bodycam obbligatorie",
+        "benefit": "Colpisce le casse criminali mantenendo responsabilità di polizia e privacy base.",
+        "cost": "Richiede costoso coordinamento tra magistratura e forze senza reti invasive.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "poder": 1,
+          "representacao": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_climate_energy",
+    "category": "Clima, Energia e Innovazione",
+    "prompt": "Per tagliare nettamente le emissioni entro il 2040 senza blackout né bollette insostenibili per le famiglie:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Fermare subito nuove estrazioni fossili e introdurre alte carbon tax",
+        "benefit": "Taglia subito le emissioni tutelando foreste, fiumi e fauna.",
+        "cost": "Alza bollette elettriche, riscaldamento, trasporti e cibo nel breve periodo.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "ecologia": 10,
+          "controle": 4
+        }
+      },
+      {
+        "id": "B",
+        "title": "Dare priorità a energia convenzionale economica e rinviare vincoli rigidi",
+        "benefit": "Mantiene basse le bollette familiari e sostiene subito l’occupazione industriale.",
+        "cost": "Aggrava riscaldamento climatico, siccità e danni ambientali futuri.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "ecologia": -10,
+          "economia": -3
+        }
+      },
+      {
+        "id": "C",
+        "title": "Abbinare nucleare moderno, cattura del carbonio e transizione graduale",
+        "benefit": "Riduce carbonio con elettricità stabile 24/7 proteggendo gli ecosistemi.",
+        "cost": "Richiede forti capitali nucleari, gestione scorie e tagli iniziali più lenti.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "ecologia": 4,
+          "tecnociencia": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_trade_sovereignty",
+    "category": "Commercio e Sovranità",
+    "prompt": "Con filiere globali concentrate su semiconduttori, farmaci e componenti strategici:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Eliminare i dazi e aprire i mercati alla concorrenza globale",
+        "benefit": "Abbassa i prezzi al consumo e diffonde in fretta beni tecnologici avanzati.",
+        "cost": "Espone le fabbriche locali a chiusure lasciando forniture dipendenti dall’estero.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "comercio": -10,
+          "soberania": -7
+        }
+      },
+      {
+        "id": "B",
+        "title": "Imporre dazi elevati e ampi vincoli di produzione nazionale",
+        "benefit": "Difende i posti industriali locali assicurando capacità produttiva interna.",
+        "cost": "Alza i prezzi al dettaglio e attira ritorsioni contro le esportazioni.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "comercio": 10,
+          "soberania": 8
+        }
+      },
+      {
+        "id": "C",
+        "title": "Commercio aperto ai consumi con riserve strategiche in difesa e sanità",
+        "benefit": "Mantiene accessibili i beni quotidiani garantendo scorte sovrane in crisi.",
+        "cost": "Comporta costi fiscali continui di scorte lasciando aperta l’industria non strategica.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "comercio": -2,
+          "soberania": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_ai_work",
+    "category": "Tecnoscienza e Lavoro",
+    "prompt": "Mentre l’IA di frontiera automatizza uffici, triage sanitario e servizi:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Semplificare le regole per guidare la produttività globale",
+        "benefit": "Accelera cure mediche, software e investimenti ad alta tecnologia.",
+        "cost": "Sostituisce lavori più in fretta della riqualificazione con meno controlli preventivi.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "tecnociencia": 10,
+          "controle": -5
+        }
+      },
+      {
+        "id": "B",
+        "title": "Introdurre pause precauzionali e alte tasse sull’automazione",
+        "benefit": "Protegge l’occupazione tradizionale nel breve termine limitando scosse opache.",
+        "cost": "Rallenta innovazione clinica e scientifica mentre altri paesi corrono.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "tecnociencia": -10,
+          "controle": 6
+        }
+      },
+      {
+        "id": "C",
+        "title": "Audit mirati ad alto rischio insieme a rapida riqualificazione",
+        "benefit": "Coglie i vantaggi medici ed economici mantenendo supervisione umana chiave.",
+        "cost": "Richiede investimenti pubblici continui in formazione e regole aggiornate.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "tecnociencia": 3,
+          "controle": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_federalism_standards",
+    "category": "Struttura Territoriale",
+    "prompt": "Regioni diverse esprimono scelte opposte su scuole, imposte e polizia:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Dare massima autonomia fiscale e legislativa a regioni e città",
+        "benefit": "Avvicina le leggi ai cittadini locali favorendo soluzioni diverse.",
+        "cost": "Allarga i divari tra regioni su fondi scolastici, sanità e standard.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "estrutura": 10
+        }
+      },
+      {
+        "id": "B",
+        "title": "Unificare gli standard nazionali e accentrare le risorse fiscali",
+        "benefit": "Garantisce servizi pubblici, fondi e diritti uniformi in tutto il paese.",
+        "cost": "Sovrascrive le preferenze locali con regole centrali distanti.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "estrutura": -10
+        }
+      },
+      {
+        "id": "C",
+        "title": "Fissare livelli minimi nazionali con ampia flessibilità fiscale regionale",
+        "benefit": "Tutela diritti base comuni senza soffocare sperimentazione e autogoverno.",
+        "cost": "Produce negoziati continui tra livelli di governo sui fondi condivisi.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "estrutura": 2
+        }
+      }
+    ]
+  }
+]

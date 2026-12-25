@@ -240,15 +240,64 @@ export default defineConfig(({ mode }) => {
       // sai diferente em cada um: o HTML da Vercel pedia à CDN arquivos que só existiam na própria Vercel, o pedido falhava
       // e todo o JS voltava a ser servido (e cobrado) pela Vercel. Com o SHA do commit no nome, JS e CSS têm o mesmo nome
       // nos dois lugares. Sem SHA (build local), vale o hash de sempre.
-      rollupOptions: commitSha
-        ? {
-            output: {
-              entryFileNames: `assets/[name]-${commitSha}.js`,
-              chunkFileNames: `assets/[name]-${commitSha}.js`,
-              assetFileNames: (info) => (info.name?.endsWith('.css') ? `assets/[name]-${commitSha}[extname]` : 'assets/[name]-[hash][extname]')
+      rollupOptions: {
+        output: {
+          manualChunks(id: string) {
+            const norm = id.replace(/\\/g, '/');
+            if (norm.includes('/node_modules/three/')) return 'vendor-three';
+            if (norm.includes('/node_modules/d3-')) return 'vendor-geo';
+            if (
+              norm.includes('/node_modules/react/') ||
+              norm.includes('/node_modules/react-dom/') ||
+              norm.includes('/node_modules/scheduler/')
+            ) {
+              return 'vendor-react';
             }
-          }
-        : {}
+            if (norm.endsWith('/data/personalities-evidence.json')) return 'data-evidence-personalities';
+            if (norm.endsWith('/data/countries-evidence.json')) return 'data-evidence-countries';
+            if (norm.endsWith('/data/ideologies-evidence.json')) return 'data-evidence-ideologies';
+            if (norm.endsWith('/data/parties-evidence.json')) return 'data-evidence-parties';
+            if (norm.endsWith('/data/question-help.json')) return 'data-help-pt';
+            if (norm.endsWith('/data/i18n/en/question-help.json')) return 'data-help-en';
+            if (norm.endsWith('/data/personalities.json')) return 'data-pers-pt';
+            if (norm.endsWith('/data/i18n/en/personalities.json')) return 'data-pers-en';
+            if (norm.endsWith('/data/personality-profiles.json')) return 'data-pers-profiles';
+            if (norm.endsWith('/data/countries-profiles.json')) return 'data-country-profiles';
+            if (norm.endsWith('/data/ideology-profiles.json')) return 'data-ideology-profiles';
+            if (norm.endsWith('/data/countries.json') || norm.endsWith('/data/i18n/en/countries.json')) {
+              return 'data-catalog-countries';
+            }
+            if (norm.endsWith('/data/ideologies.json') || norm.endsWith('/data/i18n/en/ideologies.json')) {
+              return 'data-catalog-ideologies';
+            }
+            if (
+              norm.endsWith('/data/parties.json') ||
+              norm.endsWith('/data/i18n/en/parties.json') ||
+              norm.endsWith('/data/parties-profiles.json')
+            ) {
+              return 'data-catalog-parties';
+            }
+            if (norm.endsWith('/data/books.json')) return 'data-books';
+            if (
+              norm.endsWith('/data/questions-pool.json') ||
+              norm.endsWith('/data/i18n/en/questions.json') ||
+              norm.endsWith('/data/questions-irt-params.json') ||
+              norm.endsWith('/data/archetype-questions.json')
+            ) {
+              return 'data-questions';
+            }
+            return undefined;
+          },
+          ...(commitSha
+            ? {
+                entryFileNames: `assets/[name]-${commitSha}.js`,
+                chunkFileNames: `assets/[name]-${commitSha}.js`,
+                assetFileNames: (info: { name?: string }) =>
+                  info.name?.endsWith('.css') ? `assets/[name]-${commitSha}[extname]` : 'assets/[name]-[hash][extname]'
+              }
+            : {})
+        }
+      }
     },
     test: {
       environment: 'node',

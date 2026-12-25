@@ -1,31 +1,44 @@
 import { useEffect, useRef, useState } from 'react';
-import { LANG, t } from '../../i18n';
+import { t, type Lang } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import { LockIcon } from './LockIcon';
 
 interface NavSectionDef {
   id: string;
-  labelPt: string;
-  labelEn: string;
+  labels: Record<Lang, string>;
 }
 
 const SECTIONS: NavSectionDef[] = [
-  { id: 'resumo-perfil', labelPt: 'Resumo', labelEn: 'Summary' },
-  { id: 'eixos-resultado', labelPt: 'Matriz 13D', labelEn: '13D Matrix' },
-  { id: 'perfil-psicometrico', labelPt: 'Psicometria', labelEn: 'Psychometrics' },
-  { id: 'autopercepcao', labelPt: 'Autopercepção', labelEn: 'Self-Perception' },
-  { id: 'paises', labelPt: 'Catálogos', labelEn: 'Catalogs' }
+  {
+    id: 'resumo-perfil',
+    labels: { pt: 'Resumo', en: 'Summary', es: 'Resumen', de: 'Überblick', it: 'Sintesi', ru: 'Сводка', fr: 'Synthèse' }
+  },
+  {
+    id: 'eixos-resultado',
+    labels: { pt: 'Matriz 13D', en: '13D Matrix', es: 'Matriz 13D', de: '13D-Matrix', it: 'Matrice 13D', ru: 'Матрица 13D', fr: 'Matrice 13D' }
+  },
+  {
+    id: 'perfil-psicometrico',
+    labels: { pt: 'Psicometria', en: 'Psychometrics', es: 'Psicometría', de: 'Psychometrie', it: 'Psicometria', ru: 'Психометрия', fr: 'Psychométrie' }
+  },
+  {
+    id: 'autopercepcao',
+    labels: { pt: 'Autopercepção', en: 'Self-Perception', es: 'Autopercepción', de: 'Selbstbild', it: 'Autopercezione', ru: 'Самооценка', fr: 'Autoperception' }
+  },
+  {
+    id: 'paises',
+    labels: { pt: 'Catálogos', en: 'Catalogs', es: 'Catálogos', de: 'Kataloge', it: 'Cataloghi', ru: 'Каталоги', fr: 'Catalogues' }
+  }
 ];
 
 const REPORT_SECTION: NavSectionDef = {
   id: 'premium-eixos',
-  labelPt: 'Relatório',
-  labelEn: 'Report'
+  labels: { pt: 'Relatório', en: 'Report', es: 'Informe', de: 'Bericht', it: 'Report', ru: 'Отчёт', fr: 'Rapport' }
 };
 
 const ANSWERS_SECTION: NavSectionDef = {
   id: 'suas-respostas',
-  labelPt: 'Respostas',
-  labelEn: 'Answers'
+  labels: { pt: 'Respostas', en: 'Answers', es: 'Respuestas', de: 'Antworten', it: 'Risposte', ru: 'Ответы', fr: 'Réponses' }
 };
 
 interface ResultsNavProps {
@@ -47,11 +60,10 @@ export function ResultsNav({
   premium = false,
   premiumTarget = null
 }: ResultsNavProps) {
-  const isPt = LANG === 'pt';
   const reportEntry: NavSectionDef[] = premium
     ? [REPORT_SECTION]
     : premiumTarget !== null
-      ? [{ id: premiumTarget, labelPt: REPORT_SECTION.labelPt, labelEn: REPORT_SECTION.labelEn }]
+      ? [{ id: premiumTarget, labels: REPORT_SECTION.labels }]
       : [];
   const sections: NavSectionDef[] = [...SECTIONS, ...reportEntry, ANSWERS_SECTION];
 
@@ -108,7 +120,7 @@ export function ResultsNav({
   return (
     <nav ref={navRef} className="e-res-subnav" aria-label={t.navOnThisPage}>
       <div ref={trackRef} className="e-wrap e-res-subnav-inner">
-        {sections.map(({ id, labelPt, labelEn }, index) => {
+        {sections.map(({ id, labels }, index) => {
           const isLocked = !premium && id === premiumTarget;
           const isActive = active === id;
           return (
@@ -125,7 +137,7 @@ export function ResultsNav({
               aria-current={isActive ? 'location' : undefined}
             >
               <span className="e-res-subnav-num">{String(index + 1).padStart(2, '0')}</span>
-              <span>{isPt ? labelPt : labelEn}</span>
+              <span>{pickLocale(labels)}</span>
               {isLocked && <LockIcon className="e-toc-lock" />}
             </a>
           );

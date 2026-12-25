@@ -4799,5 +4799,285 @@
     "role": "Промышленник",
     "lifespan": "1873–1951",
     "description": "Немецкий стальной магнат (Vereinigte Stahlwerke) и набожный католик. Финансировал НСДАП с 1920-х годов; порвал с Гитлером в 1939 году из-за войны и преследования Церкви, бежал, содержался в концентрационных лагерях и позднее был оштрафован при денацификации."
+  },
+  {
+    "id": "dilma-rousseff",
+    "name": "Dilma Rousseff",
+    "role": "36-й президент Бразилии и глава НБР БРИКС",
+    "lifespan": "1947–",
+    "description": "Бразильский экономист и политик (ПТ), первая женщина — избранный президент Бразилии (2011–2016) и глава Нового банка развития (БРИКС). Проводила неодевелопменталистский курс, расширяя социальные программы и госинфраструктуру.",
+    "imageNote": "Проверенный профиль: Dilma Rousseff (FGV CPDOC — Biografia Política de Dilma Rousseff)."
+  },
+  {
+    "id": "marina-silva",
+    "name": "Marina Silva",
+    "role": "Министр окружающей среды и экополитический лидер",
+    "lifespan": "1958–",
+    "description": "Бразильский историк, эколог, бывший сенатор и министр окружающей среды и изменения климата, основательница Rede Sustentabilidade. Мировой авторитет в охране Амазонии и климатической политике.",
+    "imageNote": "Проверенный профиль: Marina Silva (Senado Federal / Câmara dos Deputados — Atuação Parlamentar de Marina Silva)."
+  },
+  {
+    "id": "luiza-erundina",
+    "name": "Luiza Erundina",
+    "role": "Федеральный депутат и экс-мэр Сан-Паулу",
+    "lifespan": "1934–",
+    "description": "Бразильский социальный работник и депутат семи созывов (PSOL), первая женщина-мэр Сан-Паулу (1989–1992). Исторический сторонник демократического социализма, инициативного бюджетирования и прав человека.",
+    "imageNote": "Проверенный профиль: Luiza Erundina (Câmara dos Deputados — Votações e Proposições de Luiza Erundina)."
+  },
+  {
+    "id": "marielle-franco",
+    "name": "Marielle Franco",
+    "role": "Социолог и депутат горсовета Рио-де-Жанейро",
+    "lifespan": "1979–2018",
+    "description": "Бразильский социолог и муниципальный депутат Рио-де-Жанейро (PSOL) из комплекса Маре. Известна исследованиями полицейского насилия, демилитаризации полиции и защитой прав жителей фавел и женщин.",
+    "imageNote": "Проверенный профиль: Marielle Franco (Dissertação de Mestrado UFF (2014) — UPP: A redução da favela a três letras)."
+  },
+  {
+    "id": "erika-hilton",
+    "name": "Erika Hilton",
+    "role": "Федеральный депутат и правозащитница",
+    "lifespan": "1992–",
+    "description": "Бразильский политик и активистка за гражданские права (PSOL), федеральный депутат и лидер фракции. Выступает за сокращение рабочей недели, прогрессивное налогообложение и гражданские свободы.",
+    "imageNote": "Проверенный профиль: Erika Hilton (Câmara dos Deputados — Perfil e Votações Nominais de Erika Hilton)."
+  },
+  {
+    "id": "tabata-amaral",
+    "name": "Tabata Amaral",
+    "role": "Федеральный депутат и политолог",
+    "lifespan": "1993–",
+    "description": "Выпускница Гарварда, политолог и федеральный депутат от Сан-Паулу (PSB). Представляет прагматичный социал-либерализм, сочетающий доказательную образовательную политику с бюджетной ответственностью и рыночными реформами.",
+    "imageNote": "Проверенный профиль: Tabata Amaral (Câmara dos Deputados — Votações Nominais de Tabata Amaral)."
+  },
+  {
+    "id": "simone-tebet",
+    "name": "Simone Tebet",
+    "role": "Министр планирования и экс-сенатор",
+    "lifespan": "1970–",
+    "description": "Бразильский юрист, бывший сенатор (MDB) и министр планирования и бюджета. Занимает позицию демократического центра, отстаивая бюджетный баланс, налоговую реформу, сдержки и противовесы и адресные социальные инвестиции.",
+    "imageNote": "Проверенный профиль: Simone Tebet (Senado Federal — Histórico Legislativo de Simone Tebet)."
+  },
+  {
+    "id": "sonia-guajajara",
+    "name": "Sonia Guajajara",
+    "role": "Первый министр по делам коренных народов Бразилии",
+    "lifespan": "1974–",
+    "description": "Лидер коренного народа гуажажара, федеральный депутат и первый министр по делам коренных народов Бразилии. Защищает демаркацию земель, самоопределение общин, климатическую справедливость и охрану природы.",
+    "imageNote": "Проверенный профиль: Sonia Guajajara (Câmara dos Deputados — Perfil Parlamentar de Sonia Guajajara)."
+  },
+  {
+    "id": "tereza-cristina",
+    "name": "Tereza Cristina",
+    "role": "Сенатор и экс-министр сельского хозяйства",
+    "lifespan": "1954–",
+    "description": "Агроном, сенатор от Мату-Гросу-ду-Сул (PP) и экс-министр сельского хозяйства (2019–2022). Лидер аграрного лобби, защищает частную собственность на землю, экспорт, дерегулирование и консервативные ценности.",
+    "imageNote": "Проверенный профиль: Tereza Cristina (Senado Federal — Votações e Atuação de Tereza Cristina)."
+  },
+  {
+    "id": "damares-alves",
+    "name": "Damares Alves",
+    "role": "Сенатор и экс-министр по делам семьи",
+    "lifespan": "1964–",
+    "description": "Бразильский евангельский пастор, юрист, сенатор (Republicanos) и бывший министр по делам семьи и прав человека. Представляет христианский консерватизм с акцентом на традиционную семью и религиозную этику.",
+    "imageNote": "Проверенный профиль: Damares Alves (Senado Federal — Perfil e Votações de Damares Alves)."
+  },
+  {
+    "id": "sueli-carneiro",
+    "name": "Sueli Carneiro",
+    "role": "Философ и основательница института Geledés",
+    "lifespan": "1950–",
+    "description": "Бразильский философ, доктор USP и основательница института Geledés. Ведущий теоретик чёрного феминизма Латинской Америки, изучающая расиализацию, эпистемицид и перераспределительную справедливость.",
+    "imageNote": "Проверенный профиль: Sueli Carneiro (Tese de Doutorado USP (2005) — A Construção do Outro como Não-Ser)."
+  },
+  {
+    "id": "lelia-gonzalez",
+    "name": "Lélia Gonzalez",
+    "role": "Антрополог и теоретик амефриканства",
+    "lifespan": "1935–1994",
+    "description": "Бразильский философ и антрополог, профессор PUC-Rio и сооснователь Объединённого чёрного движения (MNU). Создала концепцию амефриканства и интерсекциональный анализ расы, класса и гендера.",
+    "imageNote": "Проверенный профиль: Lélia Gonzalez (Acervo Lélia Gonzalez / Projeto Memória)."
+  },
+  {
+    "id": "bertha-lutz",
+    "name": "Bertha Lutz",
+    "role": "Учёный, дипломат и лидер суфражисток",
+    "lifespan": "1894–1976",
+    "description": "Бразильский биолог, юрист, федеральный депутат и дипломат. Возглавила борьбу за избирательное право женщин в Бразилии (1932) и добилась закрепления равенства полов в Уставе ООН в 1945 году.",
+    "imageNote": "Проверенный профиль: Bertha Lutz (Arquivo Nacional / Senado Federal — Bertha Lutz e a Carta da ONU)."
+  },
+  {
+    "id": "maria-da-conceicao-tavares",
+    "name": "Maria da Conceição Tavares",
+    "role": "Экономист-структуралист и экс-депутат",
+    "lifespan": "1930–2024",
+    "description": "Португало-бразильский экономист, профессор Unicamp и UFRJ, исследователь ЭКЛАК и федеральный депутат. Ключевой теоретик латиноамериканского структурализма и перераспределения доходов.",
+    "imageNote": "Проверенный профиль: Maria da Conceição Tavares (CEPAL / Unicamp — Obra Econômica de Maria da Conceição Tavares)."
+  },
+  {
+    "id": "rosa-luxemburgo",
+    "name": "Rosa Luxemburg",
+    "role": "Марксистский теоретик и сооснователь «Спартака»",
+    "lifespan": "1871–1919",
+    "description": "Польско-немецкий марксистский теоретик и экономист, сооснователь Союза Спартака. Отстаивала революционный социализм и рабочие советы, критикуя как реформизм, так и большевистский централизм.",
+    "imageNote": "Проверенный профиль: Rosa Luxemburg (Marxists Internet Archive — Rosa Luxemburg Collected Works)."
+  },
+  {
+    "id": "hannah-arendt",
+    "name": "Hannah Arendt",
+    "role": "Политический философ и исследователь тоталитаризма",
+    "lifespan": "1906–1975",
+    "description": "Один из крупнейших политических философов XX века. Исследовала истоки нацистского и сталинского тоталитаризма, человеческую множественность и гражданский республиканизм.",
+    "imageNote": "Проверенный профиль: Hannah Arendt (Stanford Encyclopedia of Philosophy — Hannah Arendt)."
+  },
+  {
+    "id": "simone-de-beauvoir",
+    "name": "Simone de Beauvoir",
+    "role": "Экзистенциалистский философ, автор «Второго пола»",
+    "lifespan": "1908–1986",
+    "description": "Французский философ-экзистенциалист и писательница. Её труд «Второй пол» (1949) заложил основы современной феминистской философии в связи с экзистенциальной свободой и социализмом.",
+    "imageNote": "Проверенный профиль: Simone de Beauvoir (Stanford Encyclopedia of Philosophy — Simone de Beauvoir)."
+  },
+  {
+    "id": "emma-goldman",
+    "name": "Emma Goldman",
+    "role": "Анархо-коммунистический теоретик и активистка",
+    "lifespan": "1869–1940",
+    "description": "Философ и активистка анархо-коммунизма. Объединяла анархизм, эмансипацию женщин, свободу слова, антимилитаризм и критику как капитализма, так и большевистского этатизма.",
+    "imageNote": "Проверенный профиль: Emma Goldman (UC Berkeley Emma Goldman Papers Project & Anarchist Archive)."
+  },
+  {
+    "id": "ayn-rand",
+    "name": "Ayn Rand",
+    "role": "Философ и основательница объективизма",
+    "lifespan": "1905–1982",
+    "description": "Русско-американский философ и писательница, создательница объективизма. Отстаивала разумный эгоизм, нерушимую частную собственность, светский рационализм и чистый капитализм laissez-faire при государстве «ночного сторожа».",
+    "imageNote": "Проверенный профиль: Ayn Rand (Stanford Encyclopedia of Philosophy — Ayn Rand)."
+  },
+  {
+    "id": "margaret-thatcher",
+    "name": "Margaret Thatcher",
+    "role": "Премьер-министр Великобритании (1979–1990)",
+    "lifespan": "1925–2013",
+    "description": "Британский консервативный государственный деятель, первая женщина на посту премьер-министра. Воплотила тэтчеризм: приватизацию, дерегулирование, ограничение профсоюзов, монетаризм, традиционную мораль и евроскептицизм.",
+    "imageNote": "Проверенный профиль: Margaret Thatcher (Margaret Thatcher Foundation — Complete Public Speeches & Archive)."
+  },
+  {
+    "id": "angela-merkel",
+    "name": "Angela Merkel",
+    "role": "Канцлер Германии (2005–2021)",
+    "lifespan": "1954–",
+    "description": "Немецкий физик и лидер ХДС, федеральный канцлер в 2005–2021 годах. Проводила центристский прагматичный курс социальной рыночной экономики, евроинтеграции, бюджетной дисциплины и многосторонней дипломатии.",
+    "imageNote": "Проверенный профиль: Angela Merkel (MARPOR & Chapel Hill Expert Survey — German CDU under Merkel)."
+  },
+  {
+    "id": "elinor-ostrom",
+    "name": "Elinor Ostrom",
+    "role": "Первая женщина — Нобелевский лауреат по экономике",
+    "lifespan": "1933–2012",
+    "description": "Американский политэконом, первая женщина — лауреат Нобелевской премии по экономике (2009). Эмпирически доказала эффективность полицентрического самоуправления общими ресурсами помимо госконтроля и приватизации.",
+    "imageNote": "Проверенный профиль: Elinor Ostrom (Nobel Prize Lecture (2009) — Beyond Markets and States: Polycentric Governance)."
+  },
+  {
+    "id": "joan-robinson",
+    "name": "Joan Robinson",
+    "role": "Кембриджский экономист-посткейнсианец",
+    "lifespan": "1903–1983",
+    "description": "Британский экономист Кембриджа и пионер посткейнсианства. Создала теорию несовершенной конкуренции и монопсонии труда, участвовала в споре двух Кембриджей и отстаивала полную занятость.",
+    "imageNote": "Проверенный профиль: Joan Robinson (HET / Cambridge Economics Archive — Joan Violet Robinson)."
+  },
+  {
+    "id": "mariana-mazzucato",
+    "name": "Mariana Mazzucato",
+    "role": "Экономист и автор концепции предпринимательского государства",
+    "lifespan": "1968–",
+    "description": "Итало-американский экономист, профессор UCL. Показала роль рискованных госинвестиций в создании прорывных технологий и чистой энергетики, продвигая миссионную промышленную политику.",
+    "imageNote": "Проверенный профиль: Mariana Mazzucato (UCL Institute for Innovation and Public Purpose (IIPP))."
+  },
+  {
+    "id": "claudia-goldin",
+    "name": "Claudia Goldin",
+    "role": "Экономист Гарварда и лауреат Нобелевской премии 2023",
+    "lifespan": "1946–",
+    "description": "Историк экономики, профессор Гарварда, лауреат Нобелевской премии по экономике 2023 года. Раскрыла исторические факторы женской занятости и структурные причины гендерного разрыва в оплате.",
+    "imageNote": "Проверенный профиль: Claudia Goldin (Nobel Prize in Economic Sciences 2023 — Claudia Goldin Research Summary)."
+  },
+  {
+    "id": "indira-gandhi",
+    "name": "Indira Gandhi",
+    "role": "Премьер-министр Индии (1966–77, 1980–84)",
+    "lifespan": "1917–1984",
+    "description": "Индийский государственный деятель и премьер-министр. Национализировала крупные банки, провела Зелёную революцию, поддержала независимость Бангладеш в 1971 году и сосредоточила власть в период ЧП 1975–1977 годов.",
+    "imageNote": "Проверенный профиль: Indira Gandhi (V-Dem Historical India Dataset (1966–1984))."
+  },
+  {
+    "id": "golda-meir",
+    "name": "Golda Meir",
+    "role": "Премьер-министр Израиля (1969–1974)",
+    "lifespan": "1898–1978",
+    "description": "Политик рабочего сионизма, подписавшая Декларацию независимости Израиля, 4-й премьер-министр. Сочетала кооперативное государство благосостояния с жёстким военным сдерживанием.",
+    "imageNote": "Проверенный профиль: Golda Meir (Knesset Official Archive — Golda Meir Parliamentary Record)."
+  },
+  {
+    "id": "jacinda-ardern",
+    "name": "Jacinda Ardern",
+    "role": "Премьер-министр Новой Зеландии (2017–2023)",
+    "lifespan": "1980–",
+    "description": "Политик Лейбористской партии, 40-й премьер-министр Новой Зеландии. Проводила прогрессивный социал-демократический курс, ввела «бюджет благополучия», жёсткий контроль над оружием и закон о нулевых выбросах.",
+    "imageNote": "Проверенный профиль: Jacinda Ardern (MARPOR New Zealand Labour Party Dataset (2017–2020))."
+  },
+  {
+    "id": "giorgia-meloni",
+    "name": "Giorgia Meloni",
+    "role": "Премьер-министр Италии (2022–)",
+    "lifespan": "1977–",
+    "description": "Итальянский политик, лидер «Братьев Италии» (FdI) и первая женщина-премьер Италии. Сочетает культурный национал-консерватизм и жёсткий контроль границ с пронатовским атлантизмом и прагматичной фискальной политикой в ЕС.",
+    "imageNote": "Проверенный профиль: Giorgia Meloni (Chapel Hill Expert Survey (CHES) — Fratelli d'Italia Profile)."
+  },
+  {
+    "id": "alexandria-ocasio-cortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "role": "Член Палаты представителей США и сторонница «Зелёного нового курса»",
+    "lifespan": "1989–",
+    "description": "Конгрессвумен от Нью-Йорка (Демократическая партия / DSA), яркий голос американского демократического социализма. Продвигает всеобщую медицину, «Зелёный новый курс», прогрессивный налог на богатство и реформу правосудия.",
+    "imageNote": "Проверенный профиль: Alexandria Ocasio-Cortez (Voteview / U.S. Congress Roll-Call Record — Alexandria Ocasio-Cortez)."
+  },
+  {
+    "id": "michelle-bachelet",
+    "name": "Michelle Bachelet",
+    "role": "Президент Чили и Верховный комиссар ООН по правам человека",
+    "lifespan": "1951–",
+    "description": "Чилийский врач и социалистический государственный деятель, дважды президент Чили и бывший Верховный комиссар ООН по правам человека. Отстаивала пенсионную солидарность, бесплатное высшее образование, гендерное равенство и права человека.",
+    "imageNote": "Проверенный профиль: Michelle Bachelet (Biblioteca del Congreso Nacional de Chile — Reseña Biográfica de Michelle Bachelet)."
+  },
+  {
+    "id": "cristina-kirchner",
+    "name": "Cristina Fernández de Kirchner",
+    "role": "Президент Аргентины (2007–2015)",
+    "lifespan": "1953–",
+    "description": "Аргентинский юрист и перонистский политик, президент (2007–2015) и вице-президент (2019–2023) Аргентины. Возглавила киршнеризм, вернув государству YPF и пенсионные фонды, расширяя соцвыплаты и прогрессивные гражданские права.",
+    "imageNote": "Проверенный профиль: Cristina Fernández de Kirchner (V-Dem & MARPOR Argentina Frente para la Victoria Dataset)."
+  },
+  {
+    "id": "ellen-johnson-sirleaf",
+    "name": "Ellen Johnson Sirleaf",
+    "role": "Президент Либерии и лауреат Нобелевской премии мира 2011",
+    "lifespan": "1938–",
+    "description": "Либерийский экономист (Гарвард) и государственный деятель, первая избранная женщина-президент в Африке (2006–2018) и лауреат Нобелевской премии мира 2011 года. Возглавила послевоенное восстановление и списание долгов.",
+    "imageNote": "Проверенный профиль: Ellen Johnson Sirleaf (Nobel Peace Prize 2011 — Ellen Johnson Sirleaf Biographical & Policy Record)."
+  },
+  {
+    "id": "mary-wollstonecraft",
+    "name": "Mary Wollstonecraft",
+    "role": "Философ Просвещения и пионер феминизма",
+    "lifespan": "1759–1797",
+    "description": "Британский философ и писательница эпохи Просвещения. В трактате «В защиту прав женщин» (1792) раскритиковала наследственную аристократию и монархию, отстаивая гражданский республиканизм, всеобщее образование и равенство полов.",
+    "imageNote": "Проверенный профиль: Mary Wollstonecraft (Stanford Encyclopedia of Philosophy — Mary Wollstonecraft)."
+  },
+  {
+    "id": "angela-davis",
+    "name": "Angela Davis",
+    "role": "Философ и теоретик тюремного аболиционизма",
+    "lifespan": "1944–",
+    "description": "Американский философ-марксист, заслуженный профессор Калифорнийского университета в Санта-Крузе и правозащитница. Исследовала пересечение расы, гендера и класса и разработала фундаментальную критику тюремно-промышленного комплекса.",
+    "imageNote": "Проверенный профиль: Angela Davis (UC Santa Cruz Feminist Studies & History of Consciousness Archive)."
   }
 ]

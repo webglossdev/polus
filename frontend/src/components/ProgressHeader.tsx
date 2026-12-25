@@ -1,4 +1,5 @@
-import { LANG, t } from '../i18n';
+import { t } from '../i18n';
+import { pickLocale } from '../i18n/pickLocale';
 
 interface ProgressHeaderProps {
   current: number;
@@ -13,8 +14,18 @@ interface ProgressHeaderProps {
   extraCurrent?: number;
 }
 
+const PHASES = {
+  pt: ['FASE 01 · BASE DOS TEMAS', 'FASE 02 · APROFUNDAMENTO', 'FASE 03 · ESCOLHAS FINAIS'],
+  en: ['PHASE 01 · 1L+1R ANCHORS', 'PHASE 02 · BAYESIAN CAT', 'PHASE 03 · CALIBRATION'],
+  es: ['FASE 01 · ANCLAJES 1L+1R', 'FASE 02 · CAT BAYESIANO', 'FASE 03 · CALIBRACIÓN'],
+  de: ['PHASE 01 · BASISANKER', 'PHASE 02 · BAYESSCHES CAT', 'PHASE 03 · KALIBRIERUNG'],
+  it: ['FASE 01 · ANCORE 1L+1R', 'FASE 02 · CAT BAYESIANO', 'FASE 03 · CALIBRAZIONE'],
+  ru: ['ЭТАП 01 · БАЗОВЫЕ ОСИ', 'ЭТАП 02 · АДАПТИВНЫЙ CAT', 'ЭТАП 03 · КАЛИБРОВКА'],
+  fr: ['PHASE 01 · ANCRAGES 1G+1D', 'PHASE 02 · CAT BAYÉSIEN', 'PHASE 03 · CALIBRATION']
+} as const;
+
 export function ProgressHeader({ current, total, axisCount, extraCount = 0, extraCurrent }: ProgressHeaderProps) {
-  const isPt = LANG === 'pt';
+  const phases = pickLocale(PHASES);
   const inExtra = extraCurrent !== undefined && extraCount > 0;
   const grandTotal = total + extraCount;
 
@@ -23,17 +34,7 @@ export function ProgressHeader({ current, total, axisCount, extraCount = 0, extr
   const answered = inExtra ? total + extraCurrent - 1 : Math.max(0, current - 1);
   const percent = grandTotal === 0 ? 0 : Math.round((answered / grandTotal) * 100);
 
-  const phaseLabel = inExtra
-    ? isPt
-      ? 'FASE 03 · ESCOLHAS FINAIS'
-      : 'PHASE 03 · CALIBRATION'
-    : current <= 26
-      ? isPt
-        ? 'FASE 01 · BASE DOS TEMAS'
-        : 'PHASE 01 · 1L+1R ANCHORS'
-      : isPt
-        ? 'FASE 02 · APROFUNDAMENTO'
-        : 'PHASE 02 · BAYESIAN CAT';
+  const phaseLabel = inExtra ? phases[2] : current <= 26 ? phases[0] : phases[1];
 
   const activeNum = inExtra ? extraCurrent : current;
   const activeDen = inExtra ? extraCount : total;

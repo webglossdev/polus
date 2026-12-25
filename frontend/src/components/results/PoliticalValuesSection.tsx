@@ -1,11 +1,22 @@
 import { useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type { PoliticalValue } from '../../types/quiz';
 import { catStyle } from '../../utils/ideologyColors';
 import type { Religion } from '../../utils/religion';
 import { InfoSheet } from './InfoSheet';
 import { DimRow } from './parts';
 import { ValueCoin } from './ValueCoin';
+
+const VALUES_EYEBROW = {
+  pt: 'SÍNTESE AXIOLÓGICA · VALORES CENTRAIS',
+  en: 'AXIOLOGICAL SYNTHESIS · CORE VALUES',
+  es: 'SÍNTESIS AXIOLÓGICA · VALORES CENTRALES',
+  de: 'AXIOLOGISCHE SYNTHESE · KERNWERTE',
+  it: 'SINTESI ASSIOLOGICA · VALORI CENTRALI',
+  ru: 'АКСИОЛОГИЧЕСКИЙ СИНТЕЗ · ЦЕННОСТИ',
+  fr: 'SYNTHÈSE AXIOLOGIQUE · VALEURS CENTRALES'
+} as const;
 
 interface PoliticalValuesSectionProps {
   values: PoliticalValue[];
@@ -56,11 +67,9 @@ export function PoliticalValuesSection({ values, category, religion, title, id, 
     return null;
   }
 
-  const isEn = LANG.startsWith('en');
-
   return (
     <section className="e-panel e-values" id={id ?? 'valores'} data-reveal>
-      <p className="e-eyebrow">{isEn ? 'AXIOLOGICAL SYNTHESIS · CORE VALUES' : 'SÍNTESE AXIOLÓGICA · VALORES CENTRAIS'}</p>
+      <p className="e-eyebrow">{pickLocale(VALUES_EYEBROW)}</p>
       <h2>{title ?? t.valuesSectionTitle}</h2>
       {header}
 

@@ -1,7 +1,9 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 import { LANG, t } from '../i18n';
+import { pickLocale } from '../i18n/pickLocale';
 import type { AnswerOption, AnswerValue, Axis, Question, QuestionHelp } from '../types/quiz';
 import {
+  getUserCountryLabel,
   loadUserCountry,
   resolveHelpContextForCountry,
   saveUserCountry,
@@ -161,9 +163,15 @@ export function QuestionCard({
                 <kbd className="answer-key" aria-hidden="true">6</kbd>
               </button>
               <p className="answer-no-opinion-hint">
-                {LANG === 'en'
-                  ? 'Neutral = real balance between poles · No opinion = skip without dragging this axis toward 50%.'
-                  : 'Neutro = meio-termo real · Sem opinião = pular sem mudar sua nota neste tema.'}
+                {pickLocale({
+                  pt: 'Neutro = meio-termo real · Sem opinião = pular sem mudar sua nota neste tema.',
+                  en: 'Neutral = real balance between poles · No opinion = skip without dragging this axis toward 50%.',
+                  es: 'Neutral = punto medio real · Sin opinión = saltar sin arrastrar este eje hacia el 50 %.',
+                  de: 'Neutral = echte Mittelposition · Keine Meinung = überspringen, ohne diese Achse zur Mitte zu ziehen.',
+                  it: 'Neutrale = reale punto di equilibrio · Nessuna opinione = salta senza spostare questo asse verso il 50%.',
+                  ru: 'Нейтрально = реальный баланс между полюсами · Нет мнения = пропустить без сдвига оси к 50%.',
+                  fr: 'Neutre = juste milieu réel · Sans opinion = passer sans tirer cet axe vers 50 %.'
+                })}
               </p>
             </div>
           );
@@ -211,7 +219,6 @@ function QuestionHelpContent({
   countryId: UserCountryId;
   onCountryChange: (id: UserCountryId) => void;
 }) {
-  const isPt = LANG === 'pt';
   const resolvedContext = resolveHelpContextForCountry(help, countryId, LANG);
   const sides = [
     { key: 'agree', label: t.questionHelpAgree, text: help.agree, example: help.agreeExample },
@@ -248,7 +255,7 @@ function QuestionHelpContent({
                 >
                   {USER_COUNTRIES.map((country) => (
                     <option key={country.id} value={country.id}>
-                      {isPt ? country.labelPt : country.labelEn}
+                      {getUserCountryLabel(country.id, LANG)}
                     </option>
                   ))}
                 </select>
@@ -282,7 +289,17 @@ function QuestionHelpContent({
       )}
       {help.sources && help.sources.length > 0 && (
         <p className="e-question-note e-question-sources">
-          <strong>{LANG === 'en' ? 'Empirical & institutional sources:' : 'Fontes e base empírica:'}</strong>{' '}
+          <strong>
+            {pickLocale({
+              pt: 'Fontes e base empírica:',
+              en: 'Empirical & institutional sources:',
+              es: 'Fuentes y base empírica:',
+              de: 'Quellen & empirische Basis:',
+              it: 'Fonti e base empirica:',
+              ru: 'Эмпирические источники:',
+              fr: 'Sources et base empirique :'
+            })}
+          </strong>{' '}
           {help.sources.map((src, idx) => (
             <span key={src.url + idx}>
               {idx > 0 ? ' · ' : ''}

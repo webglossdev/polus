@@ -147,8 +147,8 @@ export const pt: Strings = {
       representacao: { left: 'defesa da democracia e das eleições livres', right: 'defesa de um poder concentrado em um líder ou grupo' },
       poder: { left: 'prioridade para a segurança e a ordem', right: 'prioridade para as liberdades individuais' },
       imigracao: { left: 'preferência pela assimilação à cultura do país', right: 'defesa da convivência entre várias culturas' },
-      geopolitica: { left: 'confiança em alianças multilaterais e cooperação internacional', right: 'prioridade à soberania e aos interesses estratégicos nacionais' },
-      soberania: { left: 'confiança na dissuasão militar e projeção de segurança', right: 'preferência pela resolução diplomática e desmilitarização' },
+      geopolitica: { left: 'confiança na dissuasão militar e segurança estratégica', right: 'preferência pela resolução diplomática e desmilitarização' },
+      soberania: { left: 'prioridade à soberania e à autonomia decisória nacional', right: 'confiança em alianças multilaterais e tratados internacionais' },
       economia: { left: 'ênfase na propriedade e nos serviços públicos', right: 'ênfase na propriedade e na iniciativa privada' },
       controle: { left: 'preferência por uma economia planejada e regulada', right: 'preferência pelo livre mercado e por pouca regulação' },
       comercio: { left: 'defesa da proteção à indústria nacional', right: 'defesa da abertura ao comércio internacional' },
@@ -296,9 +296,9 @@ export const pt: Strings = {
     imigracao:
       'Observa se você prefere que quem chega adote o idioma e os costumes do país ou a convivência livre de várias culturas diferentes.',
     geopolitica:
-      'Mede se você prefere acordos globais e alianças entre países ou decisões próprias focadas nos interesses do próprio país.',
+      'Analisa se você prefere forças armadas fortes e dissuasão estratégica ou diplomacia preventiva, acordos de paz e menos armas.',
     soberania:
-      'Analisa se você prefere forças armadas fortes para evitar ataques ou diálogo, acordos de paz e menos armas.',
+      'Mede se você prioriza a soberania constitucional e decisões próprias ou acordos multilaterais e regras internacionais compartilhadas.',
     economia:
       'Compara preferência por empresas públicas e serviços coletivos do governo com empresas privadas e negócios particulares.',
     controle:
@@ -803,7 +803,7 @@ export const pt: Strings = {
     `Veja os países mais próximos do meu perfil político no Polus!\n\n` +
     `🌎 País atual mais compatível:\n` +
     `${country} - ${percent}% de compatibilidade\n\n` +
-    `👉 Faça o teste e descubra os seus:\nhttps://12axes.webglossdev.tech/`,
+    `👉 Faça o teste e descubra os seus:\nhttps://polus.webglossdev.tech/`,
   shareCountriesCta: 'Compartilhar países próximos',
   sharePersonalitiesCta: 'Compartilhar personalidades próximas',
   sharePartiesCta: 'Compartilhar partidos próximos',
@@ -820,19 +820,19 @@ export const pt: Strings = {
   shareGovernmentMessage: (leader) =>
     `Veja o meu governo ideal no Polus!\n\n` +
     `🏛️ Líder político:\n${leader}\n\n` +
-    `👉 Faça o teste e monte o seu:\nhttps://12axes.webglossdev.tech/`,
+    `👉 Faça o teste e monte o seu:\nhttps://polus.webglossdev.tech/`,
   shareTimelineFilePrefix: 'polus-linha-do-tempo',
   shareTimelineTitle: 'Minha linha do tempo ideológica | Polus',
   shareTimelineMessage: (era) =>
     `Veja a minha linha do tempo ideológica no Polus!\n\n` +
     `⏳ Época mais compatível:\n${era}\n\n` +
-    `👉 Faça o teste e descubra a sua:\nhttps://12axes.webglossdev.tech/`,
+    `👉 Faça o teste e descubra a sua:\nhttps://polus.webglossdev.tech/`,
   shareLivingFilePrefix: 'polus-paises-para-viver',
   shareLivingTitle: 'Os países onde eu viveria | Polus',
   shareLivingMessage: (country, percent) =>
     `Veja os países onde eu me sentiria em casa, segundo o Polus!\n\n` +
     `🌎 Mais compatível:\n${country} - ${percent}% de compatibilidade\n\n` +
-    `👉 Faça o teste e descubra os seus:\nhttps://12axes.webglossdev.tech/`,
+    `👉 Faça o teste e descubra os seus:\nhttps://polus.webglossdev.tech/`,
   shareNearbyPersonalities: 'PERSONALIDADES PRÓXIMAS',
   shareNearbyParties: 'PARTIDOS PRÓXIMOS',
   shareValuesCompass: 'VALORES E BÚSSOLA',
@@ -842,20 +842,20 @@ export const pt: Strings = {
     `Veja as personalidades mais próximas do meu perfil político no Polus!\n\n` +
     `👤 Personalidade mais compatível:\n` +
     `${name} - ${percent}% de compatibilidade\n\n` +
-    `👉 Faça o teste e descubra as suas:\nhttps://12axes.webglossdev.tech/`,
+    `👉 Faça o teste e descubra as suas:\nhttps://polus.webglossdev.tech/`,
   sharePartiesFilePrefix: 'polus-partidos',
   sharePartiesTitle: 'Os partidos mais próximos do meu perfil | Polus',
   sharePartiesMessage: (name, percent) =>
     `Veja os partidos mais próximos do meu perfil político no Polus!\n\n` +
     `🏛️ Partido atual mais compatível:\n` +
     `${name} - ${percent}% de compatibilidade\n\n` +
-    `👉 Faça o teste e descubra os seus:\nhttps://12axes.webglossdev.tech/`,
+    `👉 Faça o teste e descubra os seus:\nhttps://polus.webglossdev.tech/`,
   shareCompassFilePrefix: 'polus-bussola',
   shareCompassTitle: 'Meus valores e minha bússola política | Polus',
   shareCompassMessage: (ideology) =>
     `Veja meus valores e minha bússola política no Polus!\n\n` +
     `💡 Minha ideologia:\n${ideology}\n\n` +
-    `👉 Faça o teste e descubra os seus:\nhttps://12axes.webglossdev.tech/`,
+    `👉 Faça o teste e descubra os seus:\nhttps://polus.webglossdev.tech/`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Descobri meu perfil ideológico no Polus!\n\n` +
     `💡 Ideologia mais compatível:\n` +
@@ -864,7 +864,7 @@ export const pt: Strings = {
     `${country} - ${countryPct}% de compatibilidade\n\n` +
     `👤 Personalidade mais compatível:\n` +
     `${personality} - ${personalityPct}% de compatibilidade\n\n` +
-    `👉 Faça o teste e compartilhe seu resultado:\nhttps://12axes.webglossdev.tech/`,
+    `👉 Faça o teste e compartilhe seu resultado:\nhttps://polus.webglossdev.tech/`,
   progress: (current, total) => `Pergunta ${current} de ${total}`,
   progressDone: (percent) => `${percent}% concluído`,
   archetypeHeader: 'Como você se define',
@@ -899,7 +899,7 @@ export const pt: Strings = {
   shareOtherPersonalities: 'OUTRAS PERSONALIDADES',
   shareNearbyCountries: 'PAÍSES PRÓXIMOS',
   shareFooterCta: 'DESCUBRA SEU PERFIL',
-  shareFooterUrl: '12AXES.WEBGLOSSDEV.TECH',
+  shareFooterUrl: 'POLUS.WEBGLOSSDEV.TECH',
   supportEyebrow: 'Apoie o projeto',
   supportTitle: '',
   ossEyebrow: 'Código aberto',

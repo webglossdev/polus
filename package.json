@@ -1,7 +1,7 @@
 {
-  "name": "open-12axes",
-  "version": "1.0.0",
-  "description": "Open 12 Axes — 100% Free & Open-Source Multidimensional Political Spectrum Observatory (GNU AGPLv3, Rust/WebAssembly + ES2024)",
+  "name": "polus",
+  "version": "2.0.0",
+  "description": "Polus v2.0 — 100% Free & Open-Source 13-Axis Multidimensional Political Observatory (GNU AGPLv3, TypeScript + Bayesian IRT)",
   "license": "AGPL-3.0-or-later",
   "type": "module",
   "scripts": {

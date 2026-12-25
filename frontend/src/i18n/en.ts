@@ -4,7 +4,7 @@ import type { Strings } from './index';
 
 export const en: Strings = {
   htmlLang: 'en',
-  docTitle: 'Polus · 13 Axes (12 Axes) — Free Adaptive Political Test | 13axes',
+  docTitle: 'Polus · 13 Axes (12 Axes) — Free Adaptive Political Test | Polus',
   loadingAnalysis: 'Loading political analysis...',
   loadingQuiz: 'Loading quiz...',
   loadingResult: 'Loading results...',
@@ -147,8 +147,8 @@ export const en: Strings = {
       representacao: { left: 'support for democracy and free elections', right: 'support for power concentrated in a leader or group' },
       poder: { left: 'a priority on security and order', right: 'a priority on individual liberties' },
       imigracao: { left: 'a preference for assimilation into the national culture', right: 'support for several cultures living side by side' },
-      geopolitica: { left: 'trust in multilateral alliances and international institutions', right: 'priority on strategic national sovereignty and multipolar autonomy' },
-      soberania: { left: 'confidence in military deterrence and strategic security readiness', right: 'a preference for preventive diplomacy and peaceful resolution' },
+      geopolitica: { left: 'confidence in military deterrence and strategic security readiness', right: 'a preference for preventive diplomacy and peaceful resolution' },
+      soberania: { left: 'priority on strategic national sovereignty and multipolar autonomy', right: 'trust in multilateral alliances and international institutions' },
       economia: { left: 'an emphasis on public ownership and services', right: 'an emphasis on private property and enterprise' },
       controle: { left: 'a preference for a planned, regulated economy', right: 'a preference for free markets and light regulation' },
       comercio: { left: 'support for protecting national industry', right: 'support for open international free trade' },
@@ -296,9 +296,9 @@ export const en: Strings = {
     imigracao:
       'Looks at whether you value cultural assimilation, language, and national identity or multiculturalism, open migration, and plurality of customs.',
     geopolitica:
-      'Measures alignment between multilateral alliances and international law versus strategic national sovereignty and multipolar autonomy.',
-    soberania:
       'Analyzes your stance between military deterrence and security readiness versus preventive diplomacy and peaceful conflict resolution.',
+    soberania:
+      'Measures alignment between strategic national sovereignty and multipolar autonomy versus multilateral alliances and international law.',
     economia:
       'Compares a preference for public ownership, state companies, and collective services with private property, privatization, and business leadership.',
     controle:
@@ -319,8 +319,8 @@ export const en: Strings = {
     representacao: { label: 'Representation', leftPole: 'Democracy', rightPole: 'Autocracy' },
     poder: { label: 'Power', leftPole: 'Security', rightPole: 'Liberty' },
     imigracao: { label: 'Immigration', leftPole: 'Assimilation', rightPole: 'Multiculturalism' },
-    geopolitica: { label: 'Geopolitics', leftPole: 'Multilateralism', rightPole: 'Sovereignty' },
-    soberania: { label: 'Defense & Peace', leftPole: 'Deterrence', rightPole: 'Diplomacy' },
+    geopolitica: { label: 'Geopolitics', leftPole: 'Militarist', rightPole: 'Pacifist' },
+    soberania: { label: 'Sovereignty', leftPole: 'Sovereigntist', rightPole: 'Multilateralist' },
     economia: { label: 'Economy', leftPole: 'Public', rightPole: 'Private' },
     controle: { label: 'Control', leftPole: 'Planning', rightPole: 'Free market' },
     comercio: { label: 'Trade', leftPole: 'Protectionism', rightPole: 'Free trade' },
@@ -803,7 +803,7 @@ export const en: Strings = {
     `See the countries closest to my political profile on Polus!\n\n` +
     `🌎 Most compatible present-day country:\n` +
     `${country} - ${percent}% compatibility\n\n` +
-    `👉 Take the test and find yours:\nhttps://12axes.webglossdev.tech/en`,
+    `👉 Take the test and find yours:\nhttps://polus.webglossdev.tech/en`,
   shareCountriesCta: 'Share nearby countries',
   sharePersonalitiesCta: 'Share nearby personalities',
   sharePartiesCta: 'Share nearby parties',
@@ -820,19 +820,19 @@ export const en: Strings = {
   shareGovernmentMessage: (leader) =>
     `See my ideal government on Polus!\n\n` +
     `🏛️ Political leader:\n${leader}\n\n` +
-    `👉 Take the test and build yours:\nhttps://12axes.webglossdev.tech/en`,
+    `👉 Take the test and build yours:\nhttps://polus.webglossdev.tech/en`,
   shareTimelineFilePrefix: 'polus-timeline',
   shareTimelineTitle: 'My ideological timeline | Polus',
   shareTimelineMessage: (era) =>
     `See my ideological timeline on Polus!\n\n` +
     `⏳ Most compatible era:\n${era}\n\n` +
-    `👉 Take the test and find yours:\nhttps://12axes.webglossdev.tech/en`,
+    `👉 Take the test and find yours:\nhttps://polus.webglossdev.tech/en`,
   shareLivingFilePrefix: 'polus-countries-to-live-in',
   shareLivingTitle: 'The countries where I would live | Polus',
   shareLivingMessage: (country, percent) =>
     `See the countries where I would feel at home, according to Polus!\n\n` +
     `🌎 Most compatible:\n${country} - ${percent}% compatibility\n\n` +
-    `👉 Take the test and find yours:\nhttps://12axes.webglossdev.tech/en`,
+    `👉 Take the test and find yours:\nhttps://polus.webglossdev.tech/en`,
   shareNearbyPersonalities: 'NEARBY PERSONALITIES',
   shareNearbyParties: 'NEARBY PARTIES',
   shareValuesCompass: 'VALUES AND COMPASS',
@@ -842,20 +842,20 @@ export const en: Strings = {
     `See the personalities closest to my political profile on Polus!\n\n` +
     `👤 Most compatible personality:\n` +
     `${name} - ${percent}% compatibility\n\n` +
-    `👉 Take the test and find yours:\nhttps://12axes.webglossdev.tech/en`,
+    `👉 Take the test and find yours:\nhttps://polus.webglossdev.tech/en`,
   sharePartiesFilePrefix: 'polus-parties',
   sharePartiesTitle: 'The parties closest to my profile | Polus',
   sharePartiesMessage: (name, percent) =>
     `See the parties closest to my political profile on Polus!\n\n` +
     `🏛️ Most compatible present-day party:\n` +
     `${name} - ${percent}% compatibility\n\n` +
-    `👉 Take the test and find yours:\nhttps://12axes.webglossdev.tech/en`,
+    `👉 Take the test and find yours:\nhttps://polus.webglossdev.tech/en`,
   shareCompassFilePrefix: 'polus-compass',
   shareCompassTitle: 'My values and my political compass | Polus',
   shareCompassMessage: (ideology) =>
     `See my values and my political compass on Polus!\n\n` +
     `💡 My ideology:\n${ideology}\n\n` +
-    `👉 Take the test and find yours:\nhttps://12axes.webglossdev.tech/en`,
+    `👉 Take the test and find yours:\nhttps://polus.webglossdev.tech/en`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `I discovered my ideological profile on Polus!\n\n` +
     `💡 Most compatible ideology:\n` +
@@ -864,7 +864,7 @@ export const en: Strings = {
     `${country} - ${countryPct}% compatibility\n\n` +
     `👤 Most compatible personality:\n` +
     `${personality} - ${personalityPct}% compatibility\n\n` +
-    `👉 Take the test and share your result:\nhttps://12axes.webglossdev.tech/en`,
+    `👉 Take the test and share your result:\nhttps://polus.webglossdev.tech/en`,
   progress: (current, total) => `Question ${current} of ${total}`,
   progressDone: (percent) => `${percent}% complete`,
   archetypeHeader: 'Identifying your archetype',
@@ -899,7 +899,7 @@ export const en: Strings = {
   shareOtherPersonalities: 'OTHER PERSONALITIES',
   shareNearbyCountries: 'NEARBY COUNTRIES',
   shareFooterCta: 'DISCOVER YOUR PROFILE',
-  shareFooterUrl: '12AXES.WEBGLOSSDEV.TECH',
+  shareFooterUrl: 'POLUS.WEBGLOSSDEV.TECH',
   supportEyebrow: 'Support the project',
   supportTitle: '',
   ossEyebrow: 'Open source',

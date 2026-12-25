@@ -1,5 +1,6 @@
-import { useMemo, useState, type CSSProperties, type KeyboardEvent } from 'react';
-import { LANG, langPrefix, t } from '../../i18n';
+import { lazy, Suspense, useMemo, useState, type CSSProperties, type KeyboardEvent } from 'react';
+import { LANG, langPrefix, t, type Lang } from '../../i18n';
+import { pickLocale, resolveLang7 } from '../../i18n/pickLocale';
 import countriesProfiles from '../../../../data/countries-profiles.json';
 import ideologyProfiles from '../../../../data/ideology-profiles.json';
 import type { ExampleResult } from '../../data/exampleResult';
@@ -8,10 +9,12 @@ import { AxisIcon, PoleIcon } from '../AxisIcon';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import { catStyle, localCatStyle, resolveIdeologyColor } from '../../utils/ideologyColors';
-import { AXIS_PILLARS, AXIS_SHORT_CODE, findPillarForAxis, type AxisPillarId } from '../../utils/axisPillars';
+import { AXIS_PILLARS, AXIS_SHORT_CODE, findPillarForAxis, getPillarText, type AxisPillarId } from '../../utils/axisPillars';
 import { QUIZ_FORMATS } from './formats';
-import { CalibrationFormatColumn } from './VariantScreen';
-import Globe, { type GlobeArc, type GlobeMarker, type GlobeRegionAffinity } from './Globe';
+import { CalibrationFormatColumn } from './CalibrationFormatColumn';
+import { getHowItWorksHref } from './SiteNav';
+import type { GlobeArc, GlobeMarker, GlobeRegionAffinity } from './Globe';
+const Globe = lazy(() => import('./Globe'));
 import { Radar13D, RADAR_AXIS_ORDER } from './Radar13D';
 import { ArrowIcon, pct, SafeImg } from './primitives';
 import { VenomButton } from './VenomButton';
@@ -31,75 +34,177 @@ const COUNTRY_COORDS: Record<
   {
     lat: number;
     lng: number;
-    coordLabelPt: string;
-    coordLabelEn: string;
-    displayNameEn: string;
-    displayNamePt: string;
+    coordLabel: Record<Lang, string>;
+    displayName: Record<Lang, string>;
   }
 > = {
   'eua-new-hampshire': {
     lat: 43.21,
     lng: -71.54,
-    coordLabelPt: '43.2°N · 71.5°O · CONCORD, EUA',
-    coordLabelEn: '43.2°N · 71.5°W · CONCORD, US',
-    displayNameEn: 'New Hampshire, US',
-    displayNamePt: 'New Hampshire, EUA'
+    coordLabel: {
+      pt: '43.2°N · 71.5°O · CONCORD, EUA',
+      en: '43.2°N · 71.5°W · CONCORD, US',
+      es: '43.2°N · 71.5°O · CONCORD, EE. UU.',
+      de: '43.2°N · 71.5°W · CONCORD, US',
+      it: '43.2°N · 71.5°O · CONCORD, USA',
+      ru: '43.2°N · 71.5°W · КОНКОРД, США',
+      fr: '43.2°N · 71.5°O · CONCORD, É.-U.'
+    },
+    displayName: {
+      pt: 'New Hampshire, EUA',
+      en: 'New Hampshire, US',
+      es: 'Nuevo Hampshire, EE. UU.',
+      de: 'New Hampshire, US',
+      it: 'New Hampshire, USA',
+      ru: 'Нью-Гэмпшир, США',
+      fr: 'New Hampshire, É.-U.'
+    }
   },
   'eua-nova-york': {
     lat: 40.71,
     lng: -74.01,
-    coordLabelPt: '40.7°N · 74.0°O · NOVA YORK, EUA',
-    coordLabelEn: '40.7°N · 74.0°W · NEW YORK, US',
-    displayNameEn: 'New York, US',
-    displayNamePt: 'Nova York, EUA'
+    coordLabel: {
+      pt: '40.7°N · 74.0°O · NOVA YORK, EUA',
+      en: '40.7°N · 74.0°W · NEW YORK, US',
+      es: '40.7°N · 74.0°O · NUEVA YORK, EE. UU.',
+      de: '40.7°N · 74.0°W · NEW YORK, US',
+      it: '40.7°N · 74.0°O · NEW YORK, USA',
+      ru: '40.7°N · 74.0°W · НЬЮ-ЙОРК, США',
+      fr: '40.7°N · 74.0°O · NEW YORK, É.-U.'
+    },
+    displayName: {
+      pt: 'Nova York, EUA',
+      en: 'New York, US',
+      es: 'Nueva York, EE. UU.',
+      de: 'New York, US',
+      it: 'New York, USA',
+      ru: 'Нью-Йорк, США',
+      fr: 'New York, É.-U.'
+    }
   },
   cuba: {
     lat: 23.13,
     lng: -82.36,
-    coordLabelPt: '23.1°N · 82.4°O · HAVANA, CU',
-    coordLabelEn: '23.1°N · 82.4°W · HAVANA, CU',
-    displayNameEn: 'Cuba',
-    displayNamePt: 'Cuba'
+    coordLabel: {
+      pt: '23.1°N · 82.4°O · HAVANA, CU',
+      en: '23.1°N · 82.4°W · HAVANA, CU',
+      es: '23.1°N · 82.4°O · LA HABANA, CU',
+      de: '23.1°N · 82.4°W · HAVANNA, CU',
+      it: '23.1°N · 82.4°O · L’AVANA, CU',
+      ru: '23.1°N · 82.4°W · ГАВАНА, CU',
+      fr: '23.1°N · 82.4°O · LA HAVANE, CU'
+    },
+    displayName: { pt: 'Cuba', en: 'Cuba', es: 'Cuba', de: 'Kuba', it: 'Cuba', ru: 'Куба', fr: 'Cuba' }
   },
   inglaterra: {
     lat: 51.51,
     lng: -0.13,
-    coordLabelPt: '51.5°N · 0.1°O · LONDRES, RU',
-    coordLabelEn: '51.5°N · 0.1°W · LONDON, UK',
-    displayNameEn: 'United Kingdom',
-    displayNamePt: 'Reino Unido'
+    coordLabel: {
+      pt: '51.5°N · 0.1°O · LONDRES, RU',
+      en: '51.5°N · 0.1°W · LONDON, UK',
+      es: '51.5°N · 0.1°O · LONDRES, RU',
+      de: '51.5°N · 0.1°W · LONDON, UK',
+      it: '51.5°N · 0.1°O · LONDRA, UK',
+      ru: '51.5°N · 0.1°W · ЛОНДОН, UK',
+      fr: '51.5°N · 0.1°O · LONDRES, R.-U.'
+    },
+    displayName: {
+      pt: 'Reino Unido',
+      en: 'United Kingdom',
+      es: 'Reino Unido',
+      de: 'Vereinigtes Königreich',
+      it: 'Regno Unito',
+      ru: 'Великобритания',
+      fr: 'Royaume-Uni'
+    }
   },
   hungria: {
     lat: 47.5,
     lng: 19.04,
-    coordLabelPt: '47.5°N · 19.0°L · BUDAPESTE, HU',
-    coordLabelEn: '47.5°N · 19.0°E · BUDAPEST, HU',
-    displayNameEn: 'Hungary',
-    displayNamePt: 'Hungria'
+    coordLabel: {
+      pt: '47.5°N · 19.0°L · BUDAPESTE, HU',
+      en: '47.5°N · 19.0°E · BUDAPEST, HU',
+      es: '47.5°N · 19.0°E · BUDAPEST, HU',
+      de: '47.5°N · 19.0°O · BUDAPEST, HU',
+      it: '47.5°N · 19.0°E · BUDAPEST, HU',
+      ru: '47.5°N · 19.0°E · БУДАПЕШТ, HU',
+      fr: '47.5°N · 19.0°E · BUDAPEST, HU'
+    },
+    displayName: {
+      pt: 'Hungria',
+      en: 'Hungary',
+      es: 'Hungría',
+      de: 'Ungarn',
+      it: 'Ungheria',
+      ru: 'Венгрия',
+      fr: 'Hongrie'
+    }
   },
   'hong-kong': {
     lat: 22.32,
     lng: 114.17,
-    coordLabelPt: '22.3°N · 114.2°L · HONG KONG',
-    coordLabelEn: '22.3°N · 114.2°E · HONG KONG',
-    displayNameEn: 'Hong Kong',
-    displayNamePt: 'Hong Kong'
+    coordLabel: {
+      pt: '22.3°N · 114.2°L · HONG KONG',
+      en: '22.3°N · 114.2°E · HONG KONG',
+      es: '22.3°N · 114.2°E · HONG KONG',
+      de: '22.3°N · 114.2°O · HONGKONG',
+      it: '22.3°N · 114.2°E · HONG KONG',
+      ru: '22.3°N · 114.2°E · ГОНКОНГ',
+      fr: '22.3°N · 114.2°E · HONG KONG'
+    },
+    displayName: {
+      pt: 'Hong Kong',
+      en: 'Hong Kong',
+      es: 'Hong Kong',
+      de: 'Hongkong',
+      it: 'Hong Kong',
+      ru: 'Гонконг',
+      fr: 'Hong Kong'
+    }
   },
   'burkina-faso': {
     lat: 12.37,
     lng: -1.52,
-    coordLabelPt: '12.4°N · 1.5°O · UAGADUGU, BF',
-    coordLabelEn: '12.4°N · 1.5°W · OUAGADOUGOU, BF',
-    displayNameEn: 'Burkina Faso',
-    displayNamePt: 'Burkina Faso'
+    coordLabel: {
+      pt: '12.4°N · 1.5°O · UAGADUGU, BF',
+      en: '12.4°N · 1.5°W · OUAGADOUGOU, BF',
+      es: '12.4°N · 1.5°O · UAGADUGÚ, BF',
+      de: '12.4°N · 1.5°W · OUAGADOUGOU, BF',
+      it: '12.4°N · 1.5°O · OUAGADOUGOU, BF',
+      ru: '12.4°N · 1.5°W · УАГАДУГУ, BF',
+      fr: '12.4°N · 1.5°O · OUAGADOUGOU, BF'
+    },
+    displayName: {
+      pt: 'Burkina Faso',
+      en: 'Burkina Faso',
+      es: 'Burkina Faso',
+      de: 'Burkina Faso',
+      it: 'Burkina Faso',
+      ru: 'Буркина-Фасо',
+      fr: 'Burkina Faso'
+    }
   },
   rojava: {
     lat: 37.05,
     lng: 41.22,
-    coordLabelPt: '37.1°N · 41.2°L · QAMISHLI, SY',
-    coordLabelEn: '37.1°N · 41.2°E · QAMISHLI, SY',
-    displayNameEn: 'Rojava, Syria',
-    displayNamePt: 'Rojava, Síria'
+    coordLabel: {
+      pt: '37.1°N · 41.2°L · QAMISHLI, SY',
+      en: '37.1°N · 41.2°E · QAMISHLI, SY',
+      es: '37.1°N · 41.2°E · QAMISHLI, SY',
+      de: '37.1°N · 41.2°O · KAMISCHLI, SY',
+      it: '37.1°N · 41.2°E · QAMISHLI, SY',
+      ru: '37.1°N · 41.2°E · КАМЫШЛЫ, SY',
+      fr: '37.1°N · 41.2°E · QAMICHLI, SY'
+    },
+    displayName: {
+      pt: 'Rojava, Síria',
+      en: 'Rojava, Syria',
+      es: 'Rojava, Siria',
+      de: 'Rojava, Syrien',
+      it: 'Rojava, Siria',
+      ru: 'Рожава, Сирия',
+      fr: 'Rojava, Syrie'
+    }
   }
 };
 
@@ -160,76 +265,6 @@ const PROFILE_13D_MAP = new Map(
 
 export const RADAR_ORDER = RADAR_AXIS_ORDER;
 
-const RADAR_POLE_EN: Record<string, string> = {
-  estrutura: 'Structure',
-  representacao: 'Representation',
-  poder: 'Power',
-  imigracao: 'Immigration',
-  geopolitica: 'Geopolitics',
-  soberania: 'Sovereignty',
-  economia: 'Economy',
-  controle: 'Control',
-  comercio: 'Trade',
-  religiao: 'Religion',
-  moral: 'Morality',
-  ecologia: 'Ecology',
-  tecnociencia: 'Technoscience'
-};
-
-const RADAR_POLE_PT: Record<string, string> = {
-  estrutura: 'Estrutura',
-  representacao: 'Representação',
-  poder: 'Poder',
-  imigracao: 'Imigração',
-  geopolitica: 'Geopolítica',
-  soberania: 'Soberania',
-  economia: 'Economia',
-  controle: 'Controle',
-  comercio: 'Comércio',
-  religiao: 'Religião',
-  moral: 'Moral',
-  ecologia: 'Ecologia',
-  tecnociencia: 'Tecnociência'
-};
-
-const AXIS_POLE_EN: Record<string, { leftPole: string; rightPole: string }> = {
-  estrutura: { leftPole: 'Federal', rightPole: 'Unitary' },
-  representacao: { leftPole: 'Democracy', rightPole: 'Autocracy' },
-  poder: { leftPole: 'Security', rightPole: 'Liberty' },
-  imigracao: { leftPole: 'Assimilation', rightPole: 'Multiculturalism' },
-  geopolitica: { leftPole: 'Militarist', rightPole: 'Pacifist' },
-  soberania: { leftPole: 'Sovereigntist', rightPole: 'Multilateralist' },
-  economia: { leftPole: 'Public', rightPole: 'Private' },
-  controle: { leftPole: 'Planning', rightPole: 'Free market' },
-  comercio: { leftPole: 'Protectionism', rightPole: 'Free trade' },
-  religiao: { leftPole: 'Secular', rightPole: 'Religious' },
-  moral: { leftPole: 'Progressive', rightPole: 'Traditionalist' },
-  ecologia: { leftPole: 'Conservation', rightPole: 'Productivism' },
-  tecnociencia: { leftPole: 'Acceleration', rightPole: 'Precaution' }
-};
-
-const AXIS_EXPLANATION_V2_PT: Record<string, string> = {
-  geopolitica:
-    'Analisa postura estratégica entre dissuasão militar, investimento em defesa e projeção armada contra pacifismo, diplomacia preventiva e desarmamento.',
-  soberania:
-    'Mede a prioridade dada à soberania nacional e decisão autônoma contra multilateralismo, governança supranacional e integração institucional entre Estados.',
-  ecologia:
-    'Avalia preservação ambiental, transição climática e limites biofísicos contra produtivismo extrativo, crescimento industrial irrestrito e exploração intensiva.',
-  tecnociencia:
-    'Compara aceleração tecnológica, IA, biotecnologia e inovação produtiva com princípio da precaução, moratórias regulatórias e controle ético-social.'
-};
-
-const AXIS_EXPLANATION_V2_EN: Record<string, string> = {
-  geopolitica:
-    'Measures strategic posture between military deterrence, defense capacity, and hard power versus pacifism, preventive diplomacy, and disarmament.',
-  soberania:
-    'Evaluates priority given to national sovereignty and autonomous decision-making versus multilateralism, supranational treaties, and institutional integration.',
-  ecologia:
-    'Balances ecological conservation, climate transition, and biophysical limits against productivism, resource extraction, and unconstrained industrial output.',
-  tecnociencia:
-    'Compares technological acceleration in AI, biotech, and automation with the precautionary principle, regulatory safeguards, and socio-ethical restraint.'
-};
-
 const AXIS_SOURCE_TAGS: Record<string, string> = {
   estrutura: 'V-Dem · OECD Fiscal',
   representacao: 'V-Dem Electoral · Freedom House',
@@ -276,7 +311,6 @@ function mergeVector13(sample: ExampleResult | null): Record<string, number> {
 function buildAll13Axes(
   sample: ExampleResult | null,
   axes: Axis[],
-  isPt: boolean,
   vec13: Record<string, number>
 ): AxisResult[] {
   const featuredById = new Map((sample?.axes ?? []).map((ax) => [ax.axisId, ax]));
@@ -284,27 +318,22 @@ function buildAll13Axes(
   const ordered: AxisResult[] = [];
   for (const axisId of RADAR_ORDER) {
     const existing = featuredById.get(axisId);
-    const enPoles = !isPt ? AXIS_POLE_EN[axisId] : undefined;
+    const meta = axisMap.get(axisId);
+    const i18nAxis = t.homeAxes[axisId];
+    const label = i18nAxis?.label ?? meta?.label ?? existing?.label ?? axisId;
+    const leftPole = i18nAxis?.leftPole ?? meta?.leftPole ?? existing?.leftPole ?? '';
+    const rightPole = i18nAxis?.rightPole ?? meta?.rightPole ?? existing?.rightPole ?? '';
     if (existing) {
-      ordered.push(
-        enPoles
-          ? {
-              ...existing,
-              label: RADAR_POLE_EN[axisId] ?? existing.label,
-              leftPole: enPoles.leftPole,
-              rightPole: enPoles.rightPole,
-              dominantPole: existing.leftPercent >= existing.rightPercent ? enPoles.leftPole : enPoles.rightPole
-            }
-          : existing
-      );
+      const leftWins = existing.leftPercent >= existing.rightPercent;
+      ordered.push({
+        ...existing,
+        label,
+        leftPole,
+        rightPole,
+        dominantPole: leftWins ? leftPole : rightPole
+      });
       continue;
     }
-    const meta = axisMap.get(axisId);
-    const label = isPt
-      ? (meta?.label ?? RADAR_POLE_PT[axisId] ?? axisId)
-      : (RADAR_POLE_EN[axisId] ?? meta?.label ?? axisId);
-    const leftPole = enPoles?.leftPole ?? meta?.leftPole ?? '';
-    const rightPole = enPoles?.rightPole ?? meta?.rightPole ?? '';
     const leftPercent = Math.round(vec13[axisId] ?? 50);
     const rightPercent = 100 - leftPercent;
     const leftWins = leftPercent >= rightPercent;
@@ -360,29 +389,63 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
   const activeSample = pool[activeIndex % Math.max(1, pool.length)] ?? example ?? null;
 
   const style = (activeSample ? catStyle(activeSample.ideology.category) : undefined) as CSSProperties | undefined;
-  const isPt = LANG === 'pt';
+  const lang7 = resolveLang7(LANG);
   const prefix = langPrefix(LANG);
 
-  const metrics = isPt
-    ? [
+  const metrics = pickLocale(
+    {
+      pt: [
         { value: '276', label: 'Ideologias mapeadas', href: `${prefix}/ideologies` },
         { value: '784', label: 'Figuras históricas', href: `${prefix}/personalities` },
         { value: '320', label: 'Países e regimes', href: `${prefix}/countries` },
         { value: '207', label: 'Partidos reais', href: `${prefix}/parties` }
-      ]
-    : [
+      ],
+      en: [
         { value: '276', label: 'Mapped ideologies', href: `${prefix}/ideologies` },
         { value: '784', label: 'Political figures', href: `${prefix}/personalities` },
         { value: '320', label: 'Countries & regimes', href: `${prefix}/countries` },
         { value: '207', label: 'Audited parties', href: `${prefix}/parties` }
-      ];
+      ],
+      es: [
+        { value: '276', label: 'Ideologías mapeadas', href: `${prefix}/ideologies` },
+        { value: '784', label: 'Figuras históricas', href: `${prefix}/personalities` },
+        { value: '320', label: 'Países y regímenes', href: `${prefix}/countries` },
+        { value: '207', label: 'Partidos auditados', href: `${prefix}/parties` }
+      ],
+      de: [
+        { value: '276', label: 'Kartierte Ideologien', href: `${prefix}/ideologies` },
+        { value: '784', label: 'Politische Figuren', href: `${prefix}/personalities` },
+        { value: '320', label: 'Länder & Regime', href: `${prefix}/countries` },
+        { value: '207', label: 'Geprüfte Parteien', href: `${prefix}/parties` }
+      ],
+      it: [
+        { value: '276', label: 'Ideologie mappate', href: `${prefix}/ideologies` },
+        { value: '784', label: 'Figure storiche', href: `${prefix}/personalities` },
+        { value: '320', label: 'Paesi e regimi', href: `${prefix}/countries` },
+        { value: '207', label: 'Partiti verificati', href: `${prefix}/parties` }
+      ],
+      ru: [
+        { value: '276', label: 'Идеологий в базе', href: `${prefix}/ideologies` },
+        { value: '784', label: 'Исторических фигур', href: `${prefix}/personalities` },
+        { value: '320', label: 'Стран и режимов', href: `${prefix}/countries` },
+        { value: '207', label: 'Реальных партий', href: `${prefix}/parties` }
+      ],
+      fr: [
+        { value: '276', label: 'Idéologies cartographiées', href: `${prefix}/ideologies` },
+        { value: '784', label: 'Figures politiques', href: `${prefix}/personalities` },
+        { value: '320', label: 'Pays & régimes', href: `${prefix}/countries` },
+        { value: '207', label: 'Partis audités', href: `${prefix}/parties` }
+      ]
+    },
+    lang7
+  );
 
-  const howItWorksHref = prefix === '/en' ? '/en/how-it-works' : '/como-funciona';
+  const howItWorksHref = getHowItWorksHref(lang7);
 
   const mergedVec13 = useMemo(() => mergeVector13(activeSample), [activeSample]);
   const all13Axes = useMemo(
-    () => buildAll13Axes(activeSample, axes, isPt, mergedVec13),
-    [activeSample, axes, isPt, mergedVec13]
+    () => buildAll13Axes(activeSample, axes, mergedVec13),
+    [activeSample, axes, mergedVec13]
   );
 
   const activePillar = useMemo(
@@ -436,8 +499,8 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
 
   const specimenVec13 = useMemo(() => mergeVector13(activeSpecimen), [activeSpecimen]);
   const specimenAxes13 = useMemo(
-    () => buildAll13Axes(activeSpecimen, axes, isPt, specimenVec13),
-    [activeSpecimen, axes, isPt, specimenVec13]
+    () => buildAll13Axes(activeSpecimen, axes, specimenVec13),
+    [activeSpecimen, axes, specimenVec13]
   );
   const specimenExtremes = useMemo(
     () =>
@@ -453,12 +516,10 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
     const rawMap = new Map(axes.map((ax) => [ax.id, ax]));
     RADAR_ORDER.forEach((axisId, idx) => {
       const meta = rawMap.get(axisId);
-      const enPoles = !isPt ? AXIS_POLE_EN[axisId] : undefined;
-      const label = isPt
-        ? (meta?.label ?? RADAR_POLE_PT[axisId] ?? axisId)
-        : (RADAR_POLE_EN[axisId] ?? meta?.label ?? axisId);
-      const leftPole = enPoles?.leftPole ?? meta?.leftPole ?? '';
-      const rightPole = enPoles?.rightPole ?? meta?.rightPole ?? '';
+      const i18nAxis = t.homeAxes[axisId];
+      const label = i18nAxis?.label ?? meta?.label ?? axisId;
+      const leftPole = i18nAxis?.leftPole ?? meta?.leftPole ?? '';
+      const rightPole = i18nAxis?.rightPole ?? meta?.rightPole ?? '';
       map.set(axisId, {
         index: idx + 1,
         axis: {
@@ -474,27 +535,42 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
       });
     });
     return map;
-  }, [axes, isPt]);
+  }, [axes]);
 
   const selectedGuideEntry = guideAxesMap.get(selectedGuideAxisId) ?? guideAxesMap.get('estrutura')!;
   const selectedGuidePillar = findPillarForAxis(selectedGuideEntry.axis.axisId);
-  const selectedGuideExplanation =
-    (isPt
-      ? AXIS_EXPLANATION_V2_PT[selectedGuideEntry.axis.axisId]
-      : AXIS_EXPLANATION_V2_EN[selectedGuideEntry.axis.axisId]) ??
-    t.axisExplanations[selectedGuideEntry.axis.axisId] ??
-    '';
+  const selectedGuideExplanation = t.axisExplanations[selectedGuideEntry.axis.axisId] ?? '';
 
-  const activeGeo = (activeSample && COUNTRY_COORDS[activeSample.country.countryId]) ?? {
-    lat: 51.51,
-    lng: -0.13,
-    coordLabelPt: '51.5°N · 0.1°O · LONDRES, RU',
-    coordLabelEn: '51.5°N · 0.1°W · LONDON, UK',
-    displayNameEn: activeSample?.country.name ?? 'United Kingdom',
-    displayNamePt: activeSample?.country.name ?? 'Reino Unido'
-  };
-  const displayCountry = isPt ? activeGeo.displayNamePt : activeGeo.displayNameEn;
-  const activeCoordLabel = isPt ? activeGeo.coordLabelPt : activeGeo.coordLabelEn;
+  const fallbackCoordLabel = pickLocale(
+    {
+      pt: '51.5°N · 0.1°O · LONDRES, RU',
+      en: '51.5°N · 0.1°W · LONDON, UK',
+      es: '51.5°N · 0.1°O · LONDRES, RU',
+      de: '51.5°N · 0.1°W · LONDON, UK',
+      it: '51.5°N · 0.1°O · LONDRA, UK',
+      ru: '51.5°N · 0.1°W · ЛОНДОН, UK',
+      fr: '51.5°N · 0.1°O · LONDRES, R.-U.'
+    },
+    lang7
+  );
+  const fallbackCountryName = pickLocale(
+    {
+      pt: 'Reino Unido',
+      en: 'United Kingdom',
+      es: 'Reino Unido',
+      de: 'Vereinigtes Königreich',
+      it: 'Regno Unito',
+      ru: 'Великобритания',
+      fr: 'Royaume-Uni'
+    },
+    lang7
+  );
+  const activeGeoEntry = activeSample ? COUNTRY_COORDS[activeSample.country.countryId] : undefined;
+  const displayCountry = activeGeoEntry
+    ? activeGeoEntry.displayName[lang7]
+    : (activeSample?.country.name ?? fallbackCountryName);
+  const activeCoordLabel = activeGeoEntry ? activeGeoEntry.coordLabel[lang7] : fallbackCoordLabel;
+  const activeGeo = activeGeoEntry ?? { lat: 51.51, lng: -0.13 };
   const specimenNum = String((activeIndex % Math.max(1, pool.length)) + 1).padStart(2, '0');
   const specimenTotal = String(Math.max(1, pool.length)).padStart(2, '0');
 
@@ -567,8 +643,9 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
     setManualIdx((activeIndex + delta + pool.length) % pool.length);
   };
 
-  const whyCardsV2 = isPt
-    ? [
+  const whyCardsV2 = pickLocale(
+    {
+      pt: [
         {
           tag: 'TRI POLITÔMICA · GRM + GGUM',
           title: 'Samejima GRM + itens dobrados (unfolding)',
@@ -599,8 +676,8 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
           title: 'Relatório integral aberto e privacidade LGPD',
           text: 'Fundações Morais MFQ-2, RWA/SDO, Pragmatismo Π, governo ideal e exportação HTML/PDF/JSON rodam localmente sem cadastro ou paywall.'
         }
-      ]
-    : [
+      ],
+      en: [
         {
           tag: 'POLYTOMOUS IRT · GRM + GGUM',
           title: 'Samejima GRM + unfolding ideal-point items',
@@ -631,10 +708,174 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
           title: 'Full analytical report & LGPD privacy by design',
           text: '6-factor MFQ-2, RWA/SDO, Pragmatism Π, Ideal Government, and HTML/PDF/JSON exports run locally with zero login or paywall.'
         }
-      ];
+      ],
+      es: [
+        {
+          tag: 'TRI POLITÓMICA · GRM + GGUM',
+          title: 'Samejima GRM + ítems unfolding de punto ideal',
+          text: 'Distingue moderación genuina de ruptura extrema con cuadratura bayesiana en 81 puntos, corregida por estilos de respuesta (ARS/ERS).'
+        },
+        {
+          tag: 'FIN DE LA TRAMPA DEL CENTRO',
+          title: '"Sin opinión" separado de Neutral',
+          text: 'Las omisiones reales no inflan artificialmente el punto medio 50%; cada eje mide su tasa de omisión y ajusta la certeza.'
+        },
+        {
+          tag: 'CAT BAYESIANO + TRADE-OFFS',
+          title: '26 anclas + dilemas Conjoint y vetos',
+          text: 'La Fase 2 selecciona preguntas por información de Fisher y las combina con dilemas de beneficio vs. costo, prioridades (×1,75) y veto.'
+        },
+        {
+          tag: 'PRÁCTICA REAL VS. DISCURSO',
+          title: 'Entidades auditadas por actos, no eslóganes',
+          text: 'Partidos, líderes y Estados se calibran con V-Dem, WVS 7, MARPOR y FGV CPDOC/IBRE, exponiendo brechas entre discurso y gestión.'
+        },
+        {
+          tag: 'HALTON QMC · IC 95% Y EMPATE',
+          title: 'Ledoit–Wolf (λ = 0,35) e incertidumbre propagada',
+          text: 'Reduce la colinealidad (κ 198,5 → 11,6), garantiza simetría especular exacta y propaga 48 muestras Halton para IC 95% y Empate Técnico.'
+        },
+        {
+          tag: 'CERO PAYWALL · GNU AGPLv3',
+          title: 'Informe completo abierto y privacidad LGPD',
+          text: 'Fundamentos Morales MFQ-2, RWA/SDO, Pragmatismo Π, gobierno ideal y exportaciones HTML/PDF/JSON operan localmente sin registro.'
+        }
+      ],
+      de: [
+        {
+          tag: 'POLYTOME IRT · GRM + GGUM',
+          title: 'Samejima GRM + Unfolding-Idealpunkt-Items',
+          text: 'Trennt echte Mäßigung von extremer Ruptur über ein 81-Punkte-Bayes-Gitter, korrigiert um ARS/ERS-Antwortstile.'
+        },
+        {
+          tag: 'KEINE MITTE-FALLE',
+          title: '„Keine Meinung“ getrennt von Neutral',
+          text: 'Fehlende Meinungen verzerren keinen 50-%-Mittelwert; jede Achse erfasst Auslassungen und skaliert die Gewissheit.'
+        },
+        {
+          tag: 'BAYES-CAT + TRADE-OFFS',
+          title: '26 Anker-Items + Conjoint-Dilemmata & Vetos',
+          text: 'Phase 2 wählt Fragen per Fisher-Information auf unsicheren Achsen, ergänzt um Kosten-Nutzen-Abwägungen, Prioritäten (×1,75) und Veto.'
+        },
+        {
+          tag: 'PRAXIS VS. RHETORIK',
+          title: 'Audit nach Abstimmungs- und Regierungspraxis',
+          text: 'Parteien, Staatschefs und Länder stützen sich auf V-Dem, WVS 7, MARPOR und FGV CPDOC/IBRE und zeigen Abweichungen zur Rhetorik.'
+        },
+        {
+          tag: 'HALTON QMC · 95-%-KI & PATT',
+          title: 'Ledoit–Wolf (λ = 0,35) + Unsicherheitsbänder',
+          text: 'Senkt Kollinearität (κ 198,5 → 11,6), erzwingt Spiegelsymmetrie und zieht 48 Halton-QMC-Stichproben für 95-%-Konfidenzintervalle.'
+        },
+        {
+          tag: 'KEINE PAYWALL · GNU AGPLv3',
+          title: 'Vollständiger Bericht & lokaler LGPD-Datenschutz',
+          text: 'MFQ-2, RWA/SDO, Pragmatismus Π, ideale Regierung sowie HTML/PDF/JSON-Exporte laufen lokal ohne Login oder Paywall.'
+        }
+      ],
+      it: [
+        {
+          tag: 'IRT POLITOMICA · GRM + GGUM',
+          title: 'Samejima GRM + item unfolding a punto ideale',
+          text: 'Distingue moderazione genuina e rottura estrema con quadratura bayesiana a 81 punti, corretta per stili di risposta ARS/ERS.'
+        },
+        {
+          tag: 'FINE DELLA TRAPPOLA DEL CENTRO',
+          title: '"Nessuna opinione" separata da Neutro',
+          text: 'Le non-risposte non gonfiano artificialmente il 50% centrale; ogni asse misura il tasso di omissione e regola la certezza.'
+        },
+        {
+          tag: 'CAT BAYESIANO + TRADE-OFF',
+          title: '26 ancore + dilemmi Conjoint e veti',
+          text: 'La Fase 2 seleziona item tramite informazione di Fisher sugli assi incerti, unendo trade-off reali, priorità (×1,75) e veto.'
+        },
+        {
+          tag: 'PRATICA REALE VS. DISCORSO',
+          title: 'Profili verificati su atti reali, non slogan',
+          text: 'Partiti, leader e Stati sono calibrati su V-Dem, WVS 7, MARPOR e FGV CPDOC/IBRE, evidenziando scarti tra retorica e governo.'
+        },
+        {
+          tag: 'HALTON QMC · IC 95% & PARITÀ',
+          title: 'Ledoit–Wolf (λ = 0,35) + bande di incertezza',
+          text: 'Riduce la collinearità (κ 198,5 → 11,6), garantisce simmetria speculare esatta ed esegue 48 estrazioni Halton per IC 95% e Pareggio Tecnico.'
+        },
+        {
+          tag: 'ZERO PAYWALL · GNU AGPLv3',
+          title: 'Dossier completo aperto e privacy LGPD locale',
+          text: 'MFQ-2, RWA/SDO, Pragmatismo Π, governo ideale ed export HTML/PDF/JSON girano localmente senza account né paywall.'
+        }
+      ],
+      ru: [
+        {
+          tag: 'ПОЛИТОМИЧЕСКАЯ IRT · GRM + GGUM',
+          title: 'GRM Самеджимы + модели развёртывания (unfolding)',
+          text: 'Отличает подлинную умеренность от радикального разрыва по 81-точечной байесовской сетке с коррекцией стилей ответа (ARS/ERS).'
+        },
+        {
+          tag: 'БЕЗ ЛОВУШКИ ЦЕНТРА',
+          title: '«Нет мнения» отделено от «Нейтрально»',
+          text: 'Пропуски не завышают искусственно центральные 50%; каждая ось отдельно учитывает долю пропусков и снижает уверенность.'
+        },
+        {
+          tag: 'БАЙЕСОВСКИЙ CAT + TRADE-OFFS',
+          title: '26 якорей + дилеммы Conjoint и вето',
+          text: 'Фаза 2 подбирает вопросы по информации Фишера для неточных осей, дополняя их дилеммами выбора, приоритетами (×1,75) и вето.'
+        },
+        {
+          tag: 'ПРАКТИКА ПРОТИВ ЛОЗУНГОВ',
+          title: 'Аудит по реальным голосованиям и делам',
+          text: 'Партии, лидеры и государства калиброваны по V-Dem, WVS 7, MARPOR и FGV CPDOC/IBRE с выявлением расхождений риторики и практики.'
+        },
+        {
+          tag: 'HALTON QMC · ДИ 95% И НИЧЬЯ',
+          title: 'Ledoit–Wolf (λ = 0,35) и доверительные интервалы',
+          text: 'Снижает коллинеарность (κ 198,5 → 11,6), даёт точную зеркальную симметрию и 48 выборок Холтона для ДИ 95% и технической ничьей.'
+        },
+        {
+          tag: 'БЕЗ PAYWALL · GNU AGPLv3',
+          title: 'Полный аналитический отчёт и приватность LGPD',
+          text: 'MFQ-2, RWA/SDO, Прагматизм Π, идеальное правительство и экспорт HTML/PDF/JSON работают локально без регистрации и оплаты.'
+        }
+      ],
+      fr: [
+        {
+          tag: 'TRI POLYTOMIQUE · GRM + GGUM',
+          title: 'GRM de Samejima + items unfolding à point idéal',
+          text: 'Distingue la modération authentique de la rupture extrême sur une grille bayésienne à 81 points, corrigée des styles ARS/ERS.'
+        },
+        {
+          tag: 'FIN DU PIÈGE DU CENTRE',
+          title: '« Sans opinion » séparé de Neutre',
+          text: 'Les abstentions réelles ne gonflent jamais le seuil central de 50 % ; chaque axe mesure son taux d’omission et ajuste la certitude.'
+        },
+        {
+          tag: 'CAT BAYÉSIEN + COMPROMIS',
+          title: '26 ancres + dilemmes Conjoint et vetos',
+          text: 'La Phase 2 choisit les questions par information de Fisher là où l’incertitude demeure, puis applique compromis, priorités (×1,75) et veto.'
+        },
+        {
+          tag: 'PRATIQUE VS. DISCOURS',
+          title: 'Entités auditées sur les actes, non les slogans',
+          text: 'Partis, dirigeants et États sont codés d’après V-Dem, WVS 7, MARPOR et FGV CPDOC/IBRE, exposant les écarts avec la rhétorique.'
+        },
+        {
+          tag: 'HALTON QMC · IC 95 % & ÉGALITÉ',
+          title: 'Ledoit–Wolf (λ = 0,35) et bandes d’incertitude',
+          text: 'Réduit la colinéarité (κ 198,5 → 11,6), garantit la symétrie miroir exacte et exécute 48 tirages Halton pour IC 95 % et Égalité Technique.'
+        },
+        {
+          tag: 'ZÉRO PAYWALL · GNU AGPLv3',
+          title: 'Rapport complet ouvert et confidentialité LGPD',
+          text: 'MFQ-2, RWA/SDO, Pragmatisme Π, gouvernement idéal et exports HTML/PDF/JSON s’exécutent localement sans compte ni paywall.'
+        }
+      ]
+    },
+    lang7
+  );
 
-  const whyMatrixV2 = isPt
-    ? {
+  const whyMatrixV2 = pickLocale(
+    {
+      pt: {
         cols: ['Critério', 'Polus v2.0', 'Testes 12-eixos tradicionais', 'Testes 2D / 8values'],
         rows: [
           {
@@ -680,8 +921,8 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
             simple: 'Gratuito, sem dossiê científico'
           }
         ]
-      }
-    : {
+      },
+      en: {
         cols: ['Capability', 'Polus v2.0', 'Legacy 12-axis tests', '2D / 8values Tests'],
         rows: [
           {
@@ -727,7 +968,245 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
             simple: 'Free, no scientific dossier'
           }
         ]
-      };
+      },
+      es: {
+        cols: ['Criterio', 'Polus v2.0', 'Tests tradicionales de 12 ejes', 'Tests 2D / 8values'],
+        rows: [
+          {
+            label: 'Espacio dimensional',
+            ours: '13 ejes ortogonales (Ecología ≠ Tecnociencia)',
+            legacy: '12 ejes colineales (sin separar Ecología/Tecnología)',
+            simple: '2 a 8 ejes planos'
+          },
+          {
+            label: 'Motor psicométrico',
+            ours: 'CAT Bayesiano + Samejima GRM + GGUM + ARS/ERS',
+            legacy: 'Suma lineal fija sin calibración de ítems',
+            simple: 'Suma aritmética simple'
+          },
+          {
+            label: 'Neutral vs. Sin opinión',
+            ours: 'Separados (NO_OPINION ajusta certeza sin inflar centro)',
+            legacy: 'Mezclados al centro (trampa del 50%)',
+            simple: 'Mezclados en el centro'
+          },
+          {
+            label: 'Trade-offs y Vetos',
+            ours: 'Dilemas Conjoint + Prioridades (×1,75) + Veto',
+            legacy: 'Peso uniforme para todas las respuestas',
+            simple: 'Ausente'
+          },
+          {
+            label: 'Incertidumbre y Empate',
+            ours: 'Halton QMC (48 muestras) → IC 95% + Empate Técnico',
+            legacy: 'Puntuación determinista única sin margen',
+            simple: 'Puntuación sin margen de error'
+          },
+          {
+            label: 'Práctica vs. Discurso',
+            ours: 'Auditoría empírica (V-Dem, WVS 7, MARPOR, FGV)',
+            legacy: 'Perfiles sin auditoría práctica',
+            simple: 'Sin entidades reales auditadas'
+          },
+          {
+            label: 'Acceso y Licencia',
+            ours: '100% gratuito · GNU AGPLv3 · LGPD local',
+            legacy: 'Clones cerrados o informes de pago',
+            simple: 'Gratuito, sin dosier científico'
+          }
+        ]
+      },
+      de: {
+        cols: ['Kriterium', 'Polus v2.0', 'Klassische 12-Achsen-Tests', '2D- / 8values-Tests'],
+        rows: [
+          {
+            label: 'Dimensionsraum',
+            ours: '13 orthogonale Achsen (Ökologie ≠ Technowissenschaft)',
+            legacy: '12 kollineare Achsen (Ökologie/Tech vereint)',
+            simple: '2 bis 8 flache Achsen'
+          },
+          {
+            label: 'Psychometrie-Engine',
+            ours: 'Bayes-CAT + Samejima GRM + GGUM + ARS/ERS',
+            legacy: 'Feste lineare Summe ohne Item-Kalibrierung',
+            simple: 'Einfache arithmetische Summe'
+          },
+          {
+            label: 'Neutral vs. Keine Meinung',
+            ours: 'Getrennt (NO_OPINION skaliert Sicherheit, keine Mitte-Falle)',
+            legacy: 'Auf 50-%-Mitte zusammengemischt',
+            simple: 'In der Mitte vermischt'
+          },
+          {
+            label: 'Trade-offs & Vetos',
+            ours: 'Conjoint-Dilemmata + Prioritäten (×1,75) + Veto',
+            legacy: 'Einheitliches Gewicht für alle Items',
+            simple: 'Nicht vorhanden'
+          },
+          {
+            label: 'Unsicherheit & Patt',
+            ours: 'Halton QMC (48 Ziehungen) → 95-%-KI + Technisches Patt',
+            legacy: 'Deterministischer Punktwert ohne Fehlerband',
+            simple: 'Punktwert ohne Fehlerband'
+          },
+          {
+            label: 'Praxis vs. Rhetorik',
+            ours: 'Empirisches Audit (V-Dem, WVS 7, MARPOR, FGV)',
+            legacy: 'Unkalibrierte Profile ohne Praxisprüfung',
+            simple: 'Keine geprüften Real-Entitäten'
+          },
+          {
+            label: 'Zugang & Lizenz',
+            ours: '100 % kostenlos · GNU AGPLv3 · lokaler LGPD-Schutz',
+            legacy: 'Geschlossene Klone oder Berichte mit Paywall',
+            simple: 'Kostenlos, kein Wissenschaftsdossier'
+          }
+        ]
+      },
+      it: {
+        cols: ['Criterio', 'Polus v2.0', 'Test classici a 12 assi', 'Test 2D / 8values'],
+        rows: [
+          {
+            label: 'Spazio dimensionale',
+            ours: '13 assi ortogonali (Ecologia ≠ Tecnoscienza)',
+            legacy: '12 assi collineari (Ecologia/Tech fusi)',
+            simple: 'Da 2 a 8 assi piatti'
+          },
+          {
+            label: 'Motore psicometrico',
+            ours: 'CAT Bayesiano + Samejima GRM + GGUM + ARS/ERS',
+            legacy: 'Somma lineare fissa senza calibrazione item',
+            simple: 'Somma aritmetica semplice'
+          },
+          {
+            label: 'Neutro vs. Nessuna opinione',
+            ours: 'Separati (NO_OPINION regola la certezza, zero trappola)',
+            legacy: 'Confusi sul 50% centrale',
+            simple: 'Confusi al centro'
+          },
+          {
+            label: 'Trade-off & Veti',
+            ours: 'Dilemmi Conjoint + Priorità (×1,75) + Veto',
+            legacy: 'Peso uniforme per tutte le risposte',
+            simple: 'Assente'
+          },
+          {
+            label: 'Incertezza & Pareggio',
+            ours: 'Halton QMC (48 estrazioni) → IC 95% + Pareggio Tecnico',
+            legacy: 'Punteggio deterministico senza margine',
+            simple: 'Punteggio senza fascia di errore'
+          },
+          {
+            label: 'Pratica vs. Discorso',
+            ours: 'Audit empirico (V-Dem, WVS 7, MARPOR, FGV)',
+            legacy: 'Profili non calibrati senza audit pratico',
+            simple: 'Nessuna entità reale verificata'
+          },
+          {
+            label: 'Accesso & Licenza',
+            ours: '100% gratuito · GNU AGPLv3 · LGPD locale',
+            legacy: 'Cloni chiusi o report a pagamento',
+            simple: 'Gratuito, senza dossier scientifico'
+          }
+        ]
+      },
+      ru: {
+        cols: ['Критерий', 'Polus v2.0', 'Классические 12-осевые тесты', 'Тесты 2D / 8values'],
+        rows: [
+          {
+            label: 'Пространство измерений',
+            ours: '13 ортогональных осей (Экология ≠ Технонаука)',
+            legacy: '12 коллинеарных осей (Экология и Тех слиты)',
+            simple: 'От 2 до 8 плоских осей'
+          },
+          {
+            label: 'Психометрическое ядро',
+            ours: 'Байесовский CAT + Samejima GRM + GGUM + ARS/ERS',
+            legacy: 'Линейная сумма без калибровки пунктов',
+            simple: 'Простая арифметическая сумма'
+          },
+          {
+            label: 'Нейтрально vs. Нет мнения',
+            ours: 'Разделены (NO_OPINION влияет на уверенность, без сдвига к 50%)',
+            legacy: 'Смешаны в 50% центре',
+            simple: 'Смешаны в центре'
+          },
+          {
+            label: 'Компромиссы и Вето',
+            ours: 'Дилеммы Conjoint + Приоритеты (×1,75) + Вето',
+            legacy: 'Одинаковый вес всех вопросов',
+            simple: 'Отсутствуют'
+          },
+          {
+            label: 'Неопределённость и ничья',
+            ours: 'Halton QMC (48 выборок) → ДИ 95% + Техническая ничья',
+            legacy: 'Точечная оценка без доверительного интервала',
+            simple: 'Оценка без погрешности'
+          },
+          {
+            label: 'Практика vs. Риторика',
+            ours: 'Эмпирический аудит (V-Dem, WVS 7, MARPOR, FGV)',
+            legacy: 'Некалиброванные профили без проверки дел',
+            simple: 'Нет реальных аудированных субъектов'
+          },
+          {
+            label: 'Доступ и лицензия',
+            ours: '100% бесплатно · GNU AGPLv3 · локальная LGPD',
+            legacy: 'Закрытые клоны или платные отчёты',
+            simple: 'Бесплатно, без научного досье'
+          }
+        ]
+      },
+      fr: {
+        cols: ['Critère', 'Polus v2.0', 'Tests 12-axes classiques', 'Tests 2D / 8values'],
+        rows: [
+          {
+            label: 'Espace dimensionnel',
+            ours: '13 axes orthogonaux (Écologie ≠ Technoscience)',
+            legacy: '12 axes colinéaires (Écologie/Tech fusionnés)',
+            simple: '2 à 8 axes plats'
+          },
+          {
+            label: 'Moteur psychométrique',
+            ours: 'CAT Bayésien + GRM Samejima + GGUM + ARS/ERS',
+            legacy: 'Somme linéaire fixe sans étalonnage',
+            simple: 'Somme arithmétique simple'
+          },
+          {
+            label: 'Neutre vs. Sans opinion',
+            ours: 'Séparés (NO_OPINION ajuste la certitude, zéro piège central)',
+            legacy: 'Confondus à 50 % au centre',
+            simple: 'Confondus au centre'
+          },
+          {
+            label: 'Compromis & Vetos',
+            ours: 'Dilemmes Conjoint + Priorités (×1,75) + Veto',
+            legacy: 'Poids uniforme pour chaque question',
+            simple: 'Absent'
+          },
+          {
+            label: 'Incertitude & Égalité',
+            ours: 'Halton QMC (48 tirages) → IC 95 % + Égalité Technique',
+            legacy: 'Score déterministe sans marge d’erreur',
+            simple: 'Score sans bande d’incertitude'
+          },
+          {
+            label: 'Pratique vs. Discours',
+            ours: 'Audit empirique (V-Dem, WVS 7, MARPOR, FGV)',
+            legacy: 'Profils non étalonnés sans audit pratique',
+            simple: 'Aucune entité réelle auditée'
+          },
+          {
+            label: 'Accès & Licence',
+            ours: '100 % gratuit · GNU AGPLv3 · LGPD locale',
+            legacy: 'Clones fermés ou rapports payants',
+            simple: 'Gratuit, sans dossier scientifique'
+          }
+        ]
+      }
+    },
+    lang7
+  );
 
   const activeFamily =
     t.spectrumItems.find((item) => item.id === activeFamilyId) ?? t.spectrumItems[0];
@@ -754,7 +1233,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
             <div className="e-hero-left">
               <div className="e-hero-copy">
                 <p className="e-hero-kicker">
-                  {isPt ? 'Observatório Político · 13 Dimensões · Engine v2.0' : 'Political Observatory · 13 Dimensions · Engine v2.0'}
+                  {pickLocale(
+                    {
+                      pt: 'Observatório Político · 13 Dimensões · Engine v2.0',
+                      en: 'Political Observatory · 13 Dimensions · Engine v2.0',
+                      es: 'Observatorio Político · 13 Dimensiones · Motor v2.0',
+                      de: 'Politisches Observatorium · 13 Dimensionen · Engine v2.0',
+                      it: 'Osservatorio Politico · 13 Dimensioni · Motore v2.0',
+                      ru: 'Политическая обсерватория · 13 измерений · Engine v2.0',
+                      fr: 'Observatoire politique · 13 dimensions · Moteur v2.0'
+                    },
+                    lang7
+                  )}
                 </p>
                 <h1>
                   {t.h1Pre}
@@ -767,12 +1257,38 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                     {t.startQuiz} <ArrowIcon />
                   </VenomButton>
                   <a className="e-btn e-btn-ghost" href={howItWorksHref}>
-                    <span>{isPt ? 'Como funciona' : 'How it works'}</span>
+                    <span>{t.navHow}</span>
                   </a>
                 </div>
                 <ul className="e-hero-meta-strip">
-                  <li>{isPt ? '39 · 52 · 260 questões' : '39 · 52 · 260 items'}</li>
-                  <li>{isPt ? 'CAT Bayesiano + Trade-Offs' : 'Bayesian CAT + Trade-Offs'}</li>
+                  <li>
+                    {pickLocale(
+                      {
+                        pt: '39 · 52 · 260 questões',
+                        en: '39 · 52 · 260 items',
+                        es: '39 · 52 · 260 ítems',
+                        de: '39 · 52 · 260 Fragen',
+                        it: '39 · 52 · 260 quesiti',
+                        ru: '39 · 52 · 260 вопросов',
+                        fr: '39 · 52 · 260 questions'
+                      },
+                      lang7
+                    )}
+                  </li>
+                  <li>
+                    {pickLocale(
+                      {
+                        pt: 'CAT Bayesiano + Trade-Offs',
+                        en: 'Bayesian CAT + Trade-Offs',
+                        es: 'CAT Bayesiano + Trade-Offs',
+                        de: 'Bayes-CAT + Trade-Offs',
+                        it: 'CAT Bayesiano + Trade-Off',
+                        ru: 'Байесовский CAT + Trade-Offs',
+                        fr: 'CAT bayésien + Compromis'
+                      },
+                      lang7
+                    )}
+                  </li>
                   <li>GNU AGPLv3</li>
                 </ul>
               </div>
@@ -780,24 +1296,81 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
               <div className="e-hero-specs">
                 <dl className="e-hero-spec-cols">
                   <div>
-                    <dt>{isPt ? 'METODOLOGIA' : 'METHODOLOGY'}</dt>
+                    <dt>
+                      {pickLocale(
+                        {
+                          pt: 'METODOLOGIA',
+                          en: 'METHODOLOGY',
+                          es: 'METODOLOGÍA',
+                          de: 'METHODIK',
+                          it: 'METODOLOGIA',
+                          ru: 'МЕТОДОЛОГИЯ',
+                          fr: 'MÉTHODOLOGIE'
+                        },
+                        lang7
+                      )}
+                    </dt>
                     <dd>
                       <strong>V-Dem · WVS 7 · MARPOR</strong>
                       <span>
-                        {isPt
-                          ? '13 eixos ortogonais · TRI + Ledoit–Wolf'
-                          : '13 orthogonal axes · IRT + Ledoit–Wolf'}
+                        {pickLocale(
+                          {
+                            pt: '13 eixos ortogonais · TRI + Ledoit–Wolf',
+                            en: '13 orthogonal axes · IRT + Ledoit–Wolf',
+                            es: '13 ejes ortogonales · TRI + Ledoit–Wolf',
+                            de: '13 orthogonale Achsen · IRT + Ledoit–Wolf',
+                            it: '13 assi ortogonali · IRT + Ledoit–Wolf',
+                            ru: '13 ортогональных осей · IRT + Ledoit–Wolf',
+                            fr: '13 axes orthogonaux · TRI + Ledoit–Wolf'
+                          },
+                          lang7
+                        )}
                       </span>
                     </dd>
                   </div>
                   <div>
-                    <dt>{isPt ? 'AUTOPERCEPÇÃO' : 'SELF-PERCEPTION'}</dt>
+                    <dt>
+                      {pickLocale(
+                        {
+                          pt: 'AUTOPERCEPÇÃO',
+                          en: 'SELF-PERCEPTION',
+                          es: 'AUTOPERCEPCIÓN',
+                          de: 'SELBSTEINSCHÄTZUNG',
+                          it: 'AUTOPERCEZIONE',
+                          ru: 'САМООЦЕНКА',
+                          fr: 'AUTO-PERCEPTION'
+                        },
+                        lang7
+                      )}
+                    </dt>
                     <dd>
-                      <strong>{isPt ? '0% viés de rotulagem' : '0% labeling bias'}</strong>
+                      <strong>
+                        {pickLocale(
+                          {
+                            pt: '0% viés de rotulagem',
+                            en: '0% labeling bias',
+                            es: '0% sesgo de etiquetado',
+                            de: '0 % Etikettierungsverzerrung',
+                            it: '0% bias di etichettatura',
+                            ru: '0% смещения от ярлыков',
+                            fr: '0 % biais d’étiquetage'
+                          },
+                          lang7
+                        )}
+                      </strong>
                       <span>
-                        {isPt
-                          ? 'Expectativa registrada antes sem afetar o cálculo'
-                          : 'Declared stance logged upfront with zero score weight'}
+                        {pickLocale(
+                          {
+                            pt: 'Expectativa registrada antes sem afetar o cálculo',
+                            en: 'Declared stance logged upfront with zero score weight',
+                            es: 'Expectativa registrada antes sin afectar el cálculo',
+                            de: 'Vorab erfasste Erwartung ohne Einfluss auf das Ergebnis',
+                            it: 'Aspettativa registrata prima senza peso sul punteggio',
+                            ru: 'Ожидание фиксируется заранее без влияния на расчёт',
+                            fr: 'Attente déclarée au départ sans aucun poids dans le score'
+                          },
+                          lang7
+                        )}
                       </span>
                     </dd>
                   </div>
@@ -814,13 +1387,35 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                 {pool.length > 1 && (
                   <div className="e-inst-switcher">
                     <span className="e-obs-spec">
-                      {isPt ? `EXEMPLO ${specimenNum} / ${specimenTotal}` : `SPECIMEN ${specimenNum} / ${specimenTotal}`}
+                      {pickLocale(
+                        {
+                          pt: `EXEMPLO ${specimenNum} / ${specimenTotal}`,
+                          en: `SPECIMEN ${specimenNum} / ${specimenTotal}`,
+                          es: `EJEMPLO ${specimenNum} / ${specimenTotal}`,
+                          de: `BEISPIEL ${specimenNum} / ${specimenTotal}`,
+                          it: `ESEMPIO ${specimenNum} / ${specimenTotal}`,
+                          ru: `ОБРАЗЕЦ ${specimenNum} / ${specimenTotal}`,
+                          fr: `SPÉCIMEN ${specimenNum} / ${specimenTotal}`
+                        },
+                        lang7
+                      )}
                     </span>
                     <div className="e-inst-nav">
                       <button
                         type="button"
                         className="e-hud-step"
-                        aria-label={isPt ? 'Exemplo anterior' : 'Previous profile'}
+                        aria-label={pickLocale(
+                          {
+                            pt: 'Exemplo anterior',
+                            en: 'Previous profile',
+                            es: 'Perfil anterior',
+                            de: 'Vorheriges Profil',
+                            it: 'Profilo precedente',
+                            ru: 'Предыдущий профиль',
+                            fr: 'Profil précédent'
+                          },
+                          lang7
+                        )}
                         onClick={() => stepSample(-1)}
                       >
                         ‹
@@ -828,7 +1423,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                       <button
                         type="button"
                         className="e-hud-step"
-                        aria-label={isPt ? 'Próximo exemplo' : 'Next profile'}
+                        aria-label={pickLocale(
+                          {
+                            pt: 'Próximo exemplo',
+                            en: 'Next profile',
+                            es: 'Siguiente perfil',
+                            de: 'Nächstes Profil',
+                            it: 'Profilo successivo',
+                            ru: 'Следующий профиль',
+                            fr: 'Profil suivant'
+                          },
+                          lang7
+                        )}
                         onClick={() => stepSample(1)}
                       >
                         ›
@@ -840,21 +1446,34 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
 
               <div className="e-obs-globe-bay">
                 <div className="e-obs-canvas-wrap">
-                  <Globe
-                    speed={0.08}
-                    scale={8.3}
-                    focusCoords={{ lat: activeGeo.lat, lng: activeGeo.lng }}
-                    markers={globeMarkers}
-                    arcs={globeArcs}
-                    regions={globeRegions}
-                  />
+                  <Suspense fallback={null}>
+                    <Globe
+                      speed={0.08}
+                      scale={8.3}
+                      focusCoords={{ lat: activeGeo.lat, lng: activeGeo.lng }}
+                      markers={globeMarkers}
+                      arcs={globeArcs}
+                      regions={globeRegions}
+                    />
+                  </Suspense>
                 </div>
 
                 {activeSample && (
                   <>
                     <div className="e-obs-corner-tl">
                       <span className="e-inst-kicker">
-                        {isPt ? 'EXEMPLAR · CENTROIDE 13D' : 'EXEMPLAR · 13D CENTROID'}
+                        {pickLocale(
+                          {
+                            pt: 'EXEMPLAR · CENTROIDE 13D',
+                            en: 'EXEMPLAR · 13D CENTROID',
+                            es: 'EJEMPLAR · CENTROIDE 13D',
+                            de: 'EXEMPLAR · 13D-ZENTROID',
+                            it: 'ESEMPLARE · CENTROIDE 13D',
+                            ru: 'ЭТАЛОН · ЦЕНТРОИД 13D',
+                            fr: 'MODÈLE · CENTROÏDE 13D'
+                          },
+                          lang7
+                        )}
                       </span>
                       <strong className="e-globe-hud-title">{activeSample.ideology.name}</strong>
                       <span className="e-inst-cat">{activeSample.ideology.category}</span>
@@ -863,13 +1482,39 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                     <div className="e-obs-corner-tr">
                       <dl className="e-obs-neighbors">
                         <div>
-                          <dt>{isPt ? 'PAÍS MAIS PRÓXIMO' : 'CLOSEST COUNTRY'}</dt>
+                          <dt>
+                            {pickLocale(
+                              {
+                                pt: 'PAÍS MAIS PRÓXIMO',
+                                en: 'CLOSEST COUNTRY',
+                                es: 'PAÍS MÁS CERCANO',
+                                de: 'NÄCHSTES LAND',
+                                it: 'PAESE PIÙ VICINO',
+                                ru: 'БЛИЖАЙШАЯ СТРАНА',
+                                fr: 'PAYS LE PLUS PROCHE'
+                              },
+                              lang7
+                            )}
+                          </dt>
                           <dd>
                             {displayCountry} <em>{pct(activeSample.country.compatibility)}%</em>
                           </dd>
                         </div>
                         <div>
-                          <dt>{isPt ? 'LÍDER MAIS PRÓXIMO' : 'CLOSEST FIGURE'}</dt>
+                          <dt>
+                            {pickLocale(
+                              {
+                                pt: 'LÍDER MAIS PRÓXIMO',
+                                en: 'CLOSEST FIGURE',
+                                es: 'LÍDER MÁS CERCANO',
+                                de: 'NÄCHSTE PERSON',
+                                it: 'LEADER PIÙ VICINO',
+                                ru: 'БЛИЖАЙШИЙ ЛИДЕР',
+                                fr: 'FIGURE LA PLUS PROCHE'
+                              },
+                              lang7
+                            )}
+                          </dt>
                           <dd>
                             {activeSample.personality.name} <em>{pct(activeSample.personality.compatibility)}%</em>
                           </dd>
@@ -880,9 +1525,48 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                 )}
 
                 <div className="e-globe-legend">
-                  <span className="is-near">{isPt ? 'Alta proximidade 13D' : 'High 13D similarity'}</span>
-                  <span className="is-mid">{isPt ? 'Intermediário' : 'Intermediate'}</span>
-                  <span className="is-far">{isPt ? 'Distante' : 'Distant'}</span>
+                  <span className="is-near">
+                    {pickLocale(
+                      {
+                        pt: 'Alta proximidade 13D',
+                        en: 'High 13D similarity',
+                        es: 'Alta similitud 13D',
+                        de: 'Hohe 13D-Ähnlichkeit',
+                        it: 'Alta somiglianza 13D',
+                        ru: 'Высокое сходство 13D',
+                        fr: 'Forte proximité 13D'
+                      },
+                      lang7
+                    )}
+                  </span>
+                  <span className="is-mid">
+                    {pickLocale(
+                      {
+                        pt: 'Intermediário',
+                        en: 'Intermediate',
+                        es: 'Intermedio',
+                        de: 'Mittel',
+                        it: 'Intermedio',
+                        ru: 'Среднее',
+                        fr: 'Intermédiaire'
+                      },
+                      lang7
+                    )}
+                  </span>
+                  <span className="is-far">
+                    {pickLocale(
+                      {
+                        pt: 'Distante',
+                        en: 'Distant',
+                        es: 'Distante',
+                        de: 'Entfernt',
+                        it: 'Distante',
+                        ru: 'Далёкое',
+                        fr: 'Éloigné'
+                      },
+                      lang7
+                    )}
+                  </span>
                 </div>
               </div>
 
@@ -891,10 +1575,32 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                   <div className="e-obs-radar-cell">
                     <div className="e-obs-cell-top">
                       <span className="e-obs-cell-head">
-                        {isPt ? 'ASSINATURA 13D' : '13D SIGNATURE'}
+                        {pickLocale(
+                          {
+                            pt: 'ASSINATURA 13D',
+                            en: '13D SIGNATURE',
+                            es: 'FIRMA 13D',
+                            de: '13D-SIGNATUR',
+                            it: 'FIRMA 13D',
+                            ru: 'СИГНАТУРА 13D',
+                            fr: 'SIGNATURE 13D'
+                          },
+                          lang7
+                        )}
                       </span>
                       <span className="e-obs-cell-key">
-                        {isPt ? '50% = NEUTRO' : '50% = NEUTRAL'}
+                        {pickLocale(
+                          {
+                            pt: '50% = NEUTRO',
+                            en: '50% = NEUTRAL',
+                            es: '50% = NEUTRAL',
+                            de: '50% = NEUTRAL',
+                            it: '50% = NEUTRO',
+                            ru: '50% = НЕЙТРАЛ.',
+                            fr: '50 % = NEUTRE'
+                          },
+                          lang7
+                        )}
                       </span>
                     </div>
                     <Radar13D
@@ -904,7 +1610,7 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                       onSelectSpoke={(_idx, axisId) => {
                         setActivePillarId(findPillarForAxis(axisId).id);
                       }}
-                      isPt={isPt}
+                      lang={lang7}
                       labelMode="code"
                     />
                   </div>
@@ -912,12 +1618,23 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                   <div className="e-obs-axes-cell">
                     <div className="e-obs-cell-top">
                       <span className="e-obs-cell-head">
-                        {isPt ? `PILAR ${activePillar.roman}` : `PILLAR ${activePillar.roman}`}
+                        {`${pickLocale({ pt: 'PILAR', en: 'PILLAR', es: 'PILAR', de: 'SÄULE', it: 'PILASTRO', ru: 'ОПОРА', fr: 'PILIER' }, lang7)} ${activePillar.roman}`}
                       </span>
                       <div
                         className="e-pillar-tabs"
                         role="tablist"
-                        aria-label={isPt ? 'Pilares dimensionais' : 'Dimensional pillars'}
+                        aria-label={pickLocale(
+                          {
+                            pt: 'Pilares dimensionais',
+                            en: 'Dimensional pillars',
+                            es: 'Pilares dimensionales',
+                            de: 'Dimensionale Säulen',
+                            it: 'Pilastri dimensionali',
+                            ru: 'Опорные измерения',
+                            fr: 'Piliers dimensionnels'
+                          },
+                          lang7
+                        )}
                       >
                         {AXIS_PILLARS.map((pillar, idx) => (
                           <button
@@ -931,7 +1648,7 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                             onClick={() => setActivePillarId(pillar.id)}
                             onKeyDown={(e) => handlePillarTabKeyDown(e, idx)}
                           >
-                            {isPt ? pillar.shortPt : pillar.shortEn}
+                            {getPillarText(pillar, lang7).short}
                           </button>
                         ))}
                       </div>
@@ -982,7 +1699,21 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
             </div>
           </div>
 
-          <nav className="e-atlas-ledger" aria-label={isPt ? 'Catálogos de referência' : 'Reference catalogs'}>
+          <nav
+            className="e-atlas-ledger"
+            aria-label={pickLocale(
+              {
+                pt: 'Catálogos de referência',
+                en: 'Reference catalogs',
+                es: 'Catálogos de referencia',
+                de: 'Referenzkataloge',
+                it: 'Cataloghi di riferimento',
+                ru: 'Справочные каталоги',
+                fr: 'Catalogues de référence'
+              },
+              lang7
+            )}
+          >
             {metrics.map((m) => (
               <a className="e-rail-cell" key={m.label} href={m.href}>
                 <div className="e-rail-top">
@@ -1003,7 +1734,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
               <div className="e-spec-obs-head">
                 <div className="e-sec-head">
                   <p className="e-eyebrow">
-                    {isPt ? 'Observatório de Espécimes' : 'Specimen Observatory'}
+                    {pickLocale(
+                      {
+                        pt: 'Observatório de Espécimes',
+                        en: 'Specimen Observatory',
+                        es: 'Observatorio de Especímenes',
+                        de: 'Profil-Observatorium',
+                        it: 'Osservatorio di Esemplari',
+                        ru: 'Обсерватория профилей',
+                        fr: 'Observatoire des spécimens'
+                      },
+                      lang7
+                    )}
                   </p>
                   <h2>{t.exampleTitle}</h2>
                 </div>
@@ -1011,7 +1753,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                   <div
                     className="e-spec-tabs"
                     role="tablist"
-                    aria-label={isPt ? 'Selecionar arquétipo de exemplo' : 'Select specimen archetype'}
+                    aria-label={pickLocale(
+                      {
+                        pt: 'Selecionar arquétipo de exemplo',
+                        en: 'Select specimen archetype',
+                        es: 'Seleccionar arquetipo de ejemplo',
+                        de: 'Beispiel-Archetyp wählen',
+                        it: 'Seleziona archetipo di esempio',
+                        ru: 'Выберите пример архетипа',
+                        fr: 'Sélectionner un archétype'
+                      },
+                      lang7
+                    )}
                   >
                     {featuredSpecimens.map((sp, spIdx) => {
                       const isSel = activeSpecimen?.ideology.ideologyId === sp.ideology.ideologyId;
@@ -1064,17 +1817,39 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                     <div className="e-spec-obs-radar">
                       <div className="e-spec-obs-radar-head">
                         <span className="e-obs-cell-head">
-                          {isPt ? 'VETOR CARTOGRÁFICO 13D' : '13D CARTOGRAPHIC VECTOR'}
+                          {pickLocale(
+                            {
+                              pt: 'VETOR CARTOGRÁFICO 13D',
+                              en: '13D CARTOGRAPHIC VECTOR',
+                              es: 'VECTOR CARTOGRÁFICO 13D',
+                              de: 'KARTOGRAFISCHER 13D-VEKTOR',
+                              it: 'VETTORE CARTOGRAFICO 13D',
+                              ru: 'КАРТОГРАФИЧЕСКИЙ 13D-ВЕКТОР',
+                              fr: 'VECTEUR CARTOGRAPHIQUE 13D'
+                            },
+                            lang7
+                          )}
                         </span>
                         <span className="e-obs-cell-key">
-                          {isPt ? '3 EXTREMOS EM DESTAQUE' : 'TOP 3 EXTREMES HIGHLIGHTED'}
+                          {pickLocale(
+                            {
+                              pt: '3 EXTREMOS EM DESTAQUE',
+                              en: 'TOP 3 EXTREMES HIGHLIGHTED',
+                              es: 'TOP 3 EXTREMOS DESTACADOS',
+                              de: 'TOP 3 EXTREME MARKIERT',
+                              it: 'TOP 3 ESTREMI IN EVIDENZA',
+                              ru: '3 КЛЮЧЕВЫХ ЭКСТРЕМУМА',
+                              fr: '3 EXTRÊMES DOMINANTS'
+                            },
+                            lang7
+                          )}
                         </span>
                       </div>
                       <Radar13D
                         vector={specimenVec13}
                         axes={axes}
                         activeAxisIds={specimenExtremes.map((ax) => ax.axisId)}
-                        isPt={isPt}
+                        lang={lang7}
                         labelMode="code"
                       />
                     </div>
@@ -1084,7 +1859,7 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                         <div className="e-spec-pillar-strip" key={pillar.id}>
                           <div className="e-spec-pillar-head">
                             <span className="e-spec-pillar-name">
-                              {isPt ? pillar.labelPt : pillar.labelEn}
+                              {getPillarText(pillar, lang7).label}
                             </span>
                             <span className="e-spec-pillar-roman">{pillar.roman}</span>
                           </div>
@@ -1116,7 +1891,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                       <div className="e-spec-obs-compat">
                         <div className="e-spec-obs-compat-row">
                           <span className="e-spec-obs-compat-lbl">
-                            {isPt ? 'COMPATIBILIDADE MODELO' : 'MODEL COMPATIBILITY'}
+                            {pickLocale(
+                              {
+                                pt: 'COMPATIBILIDADE MODELO',
+                                en: 'MODEL COMPATIBILITY',
+                                es: 'COMPATIBILIDAD MODELO',
+                                de: 'MODELL-KOMPATIBILITÄT',
+                                it: 'COMPATIBILITÀ MODELLO',
+                                ru: 'СОВМЕСТИМОСТЬ С МОДЕЛЬЮ',
+                                fr: 'COMPATIBILITÉ MODÈLE'
+                              },
+                              lang7
+                            )}
                           </span>
                           <span className="e-spec-obs-compat-val">
                             {pct(activeSpecimen.ideology.compatibility)}%
@@ -1186,7 +1972,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
 
                     <div className="e-spec-obs-extremes">
                       <span className="e-obs-cell-key">
-                        {isPt ? 'EXTREMOS AXIAIS DOMINANTES' : 'DOMINANT AXIAL EXTREMES'}
+                        {pickLocale(
+                          {
+                            pt: 'EXTREMOS AXIAIS DOMINANTES',
+                            en: 'DOMINANT AXIAL EXTREMES',
+                            es: 'EXTREMOS AXIALES DOMINANTES',
+                            de: 'DOMINANTE ACHSENEXTREME',
+                            it: 'ESTREMI ASSIALI DOMINANTI',
+                            ru: 'ДОМИНИРУЮЩИЕ ЭКСТРЕМУМЫ ОСЕЙ',
+                            fr: 'EXTRÊMES AXIAUX DOMINANTS'
+                          },
+                          lang7
+                        )}
                       </span>
                       <div className="e-spec-obs-extremes-grid">
                         {specimenExtremes.map((ax) => {
@@ -1225,18 +2022,47 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
               <div className="e-split-head">
                 <div>
                   <p className="e-eyebrow">
-                    {isPt ? 'Engenharia & Rigor Científico' : 'Engineering & Scientific Rigor'}
+                    {pickLocale(
+                      {
+                        pt: 'Engenharia & Rigor Científico',
+                        en: 'Engineering & Scientific Rigor',
+                        es: 'Ingeniería y Rigor Científico',
+                        de: 'Technik & Wissenschaftliche Präzision',
+                        it: 'Ingegneria & Rigore Scientifico',
+                        ru: 'Инженерия и научная точность',
+                        fr: 'Ingénierie & Rigueur scientifique'
+                      },
+                      lang7
+                    )}
                   </p>
                   <h2 id="por-que-polus-title">
-                    {isPt
-                      ? 'Por que o Polus v2.0 supera testes políticos comuns'
-                      : 'Why Polus v2.0 stands in a league of its own'}
+                    {pickLocale(
+                      {
+                        pt: 'Por que o Polus v2.0 supera testes políticos comuns',
+                        en: 'Why Polus v2.0 stands in a league of its own',
+                        es: 'Por qué Polus v2.0 supera a los tests políticos comunes',
+                        de: 'Warum Polus v2.0 gewöhnliche Politiktests übertrifft',
+                        it: 'Perché Polus v2.0 supera i comuni test politici',
+                        ru: 'Почему Polus v2.0 превосходит обычные тесты',
+                        fr: 'Pourquoi Polus v2.0 dépasse les tests politiques classiques'
+                      },
+                      lang7
+                    )}
                   </h2>
                 </div>
                 <p className="e-lead">
-                  {isPt
-                    ? 'Testes 2D achatam posições reais e testes 12-eixos tradicionais confundem centro com omissão. O Polus v2.0 combina 13 eixos ortogonais, TRI politômica, trade-offs reais e auditoria empírica sem paywall.'
-                    : '2D tests flatten real policy positions, while legacy 12-axis clones confuse center scores with non-attitude. Polus v2.0 pairs 13 orthogonal axes, polytomous IRT, real trade-offs, and empirical audits with zero paywall.'}
+                  {pickLocale(
+                    {
+                      pt: 'Testes 2D achatam posições reais e testes 12-eixos tradicionais confundem centro com omissão. O Polus v2.0 combina 13 eixos ortogonais, TRI politômica, trade-offs reais e auditoria empírica sem paywall.',
+                      en: '2D tests flatten real policy positions, while legacy 12-axis clones confuse center scores with non-attitude. Polus v2.0 pairs 13 orthogonal axes, polytomous IRT, real trade-offs, and empirical audits with zero paywall.',
+                      es: 'Los tests 2D aplanan posiciones reales y los de 12 ejes confunden centro con omisión. Polus v2.0 une 13 ejes ortogonales, TRI politómica, dilemas reales y auditoría empírica sin paywall.',
+                      de: '2D-Tests verflachen Positionen und klassische 12-Achsen-Klone verwechseln Mitte mit Enthaltung. Polus v2.0 vereint 13 orthogonale Achsen, polytome IRT, echte Trade-offs und Audits ohne Paywall.',
+                      it: 'I test 2D appiattiscono le posizioni reali e i 12-assi classici confondono centro e astensione. Polus v2.0 unisce 13 assi ortogonali, IRT politomica, trade-off reali e audit empirici senza paywall.',
+                      ru: '2D-тесты упрощают взгляды, а старые 12-осевые смешивают центр с отсутствием мнения. Polus v2.0 объединяет 13 ортогональных осей, IRT, компромиссы и аудит без paywall.',
+                      fr: 'Les tests 2D aplatissent les positions et les tests 12-axes confondent centre et abstention. Polus v2.0 réunit 13 axes orthogonaux, TRI polytomique, compromis réels et audit empirique sans paywall.'
+                    },
+                    lang7
+                  )}
                 </p>
               </div>
 
@@ -1256,13 +2082,33 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
               <div className="e-why-matrix-panel">
                 <div className="e-why-matrix-head">
                   <h3>
-                    {isPt
-                      ? 'Comparativo direto de engenharia e transparência'
-                      : 'Direct methodology & transparency comparison'}
+                    {pickLocale(
+                      {
+                        pt: 'Comparativo direto de engenharia e transparência',
+                        en: 'Direct methodology & transparency comparison',
+                        es: 'Comparativa directa de ingeniería y transparencia',
+                        de: 'Direkter Vergleich von Methodik & Transparenz',
+                        it: 'Confronto diretto di metodologia e trasparenza',
+                        ru: 'Прямое сравнение методологии и прозрачности',
+                        fr: 'Comparatif direct d’ingénierie et de transparence'
+                      },
+                      lang7
+                    )}
                   </h3>
                   <div className="e-why-matrix-actions">
                     <a className="e-btn e-btn-subtle" href={howItWorksHref}>
-                      {isPt ? 'Metodologia completa' : 'Full methodology'}
+                      {pickLocale(
+                        {
+                          pt: 'Metodologia completa',
+                          en: 'Full methodology',
+                          es: 'Metodología completa',
+                          de: 'Vollständige Methodik',
+                          it: 'Metodologia completa',
+                          ru: 'Полная методология',
+                          fr: 'Méthodologie complète'
+                        },
+                        lang7
+                      )}
                     </a>
                     <VenomButton className="e-btn e-btn-primary" onClick={onOpenChooser}>
                       {t.whySection.cta} <ArrowIcon />
@@ -1273,7 +2119,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                   className="e-why-table-scroll"
                   tabIndex={0}
                   role="region"
-                  aria-label={isPt ? 'Tabela comparativa de metodologias' : 'Methodology comparison table'}
+                  aria-label={pickLocale(
+                    {
+                      pt: 'Tabela comparativa de metodologias',
+                      en: 'Methodology comparison table',
+                      es: 'Tabla comparativa de metodologías',
+                      de: 'Methodik-Vergleichstabelle',
+                      it: 'Tabella comparativa delle metodologie',
+                      ru: 'Таблица сравнения методологий',
+                      fr: 'Tableau comparatif des méthodologies'
+                    },
+                    lang7
+                  )}
                 >
                   <table className="e-why-table">
                     <thead>
@@ -1309,7 +2166,19 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                   <p className="e-lead">{t.howLead}</p>
                 </div>
                 <a className="e-btn e-btn-subtle" href={howItWorksHref}>
-                  {isPt ? 'Ler arquitetura v2.0 completa' : 'Read full v2.0 architecture'} <ArrowIcon />
+                  {pickLocale(
+                    {
+                      pt: 'Ler arquitetura v2.0 completa',
+                      en: 'Read full v2.0 architecture',
+                      es: 'Leer arquitectura v2.0 completa',
+                      de: 'Komplette v2.0-Architektur lesen',
+                      it: 'Leggi l’architettura v2.0 completa',
+                      ru: 'Читать полную архитектуру v2.0',
+                      fr: 'Lire l’architecture v2.0 complète'
+                    },
+                    lang7
+                  )}{' '}
+                  <ArrowIcon />
                 </a>
               </div>
               <ol className="e-steps">
@@ -1329,7 +2198,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
               <div className="e-split-head">
                 <div>
                   <p className="e-eyebrow">
-                    {isPt ? 'Cartografia dos 13 Eixos' : '13-Axis Cartography'}
+                    {pickLocale(
+                      {
+                        pt: 'Cartografia dos 13 Eixos',
+                        en: '13-Axis Cartography',
+                        es: 'Cartografía de los 13 Ejes',
+                        de: '13-Achsen-Kartographie',
+                        it: 'Cartografia dei 13 Assi',
+                        ru: 'Картография 13 осей',
+                        fr: 'Cartographie des 13 Axes'
+                      },
+                      lang7
+                    )}
                   </p>
                   <h2>{t.axesGuideTitle}</h2>
                 </div>
@@ -1337,13 +2217,27 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
               </div>
 
               <div className="e-carto-grid">
-                <div className="e-carto-rail" role="region" aria-label={isPt ? 'Lista dos 13 eixos por pilar' : '13 axes grouped by pillar'}>
+                <div
+                  className="e-carto-rail"
+                  role="region"
+                  aria-label={pickLocale(
+                    {
+                      pt: 'Lista dos 13 eixos por pilar',
+                      en: '13 axes grouped by pillar',
+                      es: '13 ejes agrupados por pilar',
+                      de: '13 Achsen nach Säule gruppiert',
+                      it: '13 assi raggruppati per pilastro',
+                      ru: '13 осей по опорам',
+                      fr: '13 axes regroupés par pilier'
+                    },
+                    lang7
+                  )}
+                >
                   {AXIS_PILLARS.map((pillar) => (
                     <div className="e-carto-group" key={pillar.id}>
                       <div className="e-carto-group-head">
                         <span>
-                          {isPt ? `PILAR ${pillar.roman}` : `PILLAR ${pillar.roman}`} ·{' '}
-                          {isPt ? pillar.labelPt : pillar.labelEn}
+                          {`${pickLocale({ pt: 'PILAR', en: 'PILLAR', es: 'PILAR', de: 'SÄULE', it: 'PILASTRO', ru: 'ОПОРА', fr: 'PILIER' }, lang7)} ${pillar.roman} · ${getPillarText(pillar, lang7).label}`}
                         </span>
                         <span>{pillar.axisIds.length}</span>
                       </div>
@@ -1380,8 +2274,7 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                 <article className="e-carto-stage" aria-live="polite">
                   <div className="e-carto-stage-top">
                     <span className="e-carto-stage-pillar">
-                      {isPt ? `PILAR ${selectedGuidePillar.roman}` : `PILLAR ${selectedGuidePillar.roman}`} ·{' '}
-                      {isPt ? selectedGuidePillar.labelPt : selectedGuidePillar.labelEn}
+                      {`${pickLocale({ pt: 'PILAR', en: 'PILLAR', es: 'PILAR', de: 'SÄULE', it: 'PILASTRO', ru: 'ОПОРА', fr: 'PILIER' }, lang7)} ${selectedGuidePillar.roman} · ${getPillarText(selectedGuidePillar, lang7).label}`}
                     </span>
                     <span className="e-carto-stage-source">
                       {AXIS_SOURCE_TAGS[selectedGuideEntry.axis.axisId] ?? 'V-Dem · WVS 7'}
@@ -1422,7 +2315,7 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                   <p className="e-carto-desc">{selectedGuideExplanation}</p>
 
                   <p className="e-carto-pillar-note">
-                    {isPt ? selectedGuidePillar.descPt : selectedGuidePillar.descEn}
+                    {getPillarText(selectedGuidePillar, lang7).desc}
                   </p>
                 </article>
               </div>
@@ -1433,7 +2326,18 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
             <div className="e-wrap" data-reveal>
               <div className="e-sec-head">
                 <p className="e-eyebrow">
-                  {isPt ? 'Topografia Ideológica' : 'Ideological Topography'}
+                  {pickLocale(
+                    {
+                      pt: 'Topografia Ideológica',
+                      en: 'Ideological Topography',
+                      es: 'Topografía Ideológica',
+                      de: 'Ideologische Topographie',
+                      it: 'Topografia Ideologica',
+                      ru: 'Идеологическая топография',
+                      fr: 'Topographie idéologique'
+                    },
+                    lang7
+                  )}
                 </p>
                 <h2>{t.spectrumTitle}</h2>
                 <p className="e-lead">{t.spectrumLead}</p>
@@ -1443,10 +2347,32 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                 <div className="e-topo-map-panel">
                   <div className="e-topo-map-head">
                     <span className="e-obs-cell-head">
-                      {isPt ? 'PLANO TOPOGRÁFICO 2D' : '2D TOPOGRAPHIC PLANE'}
+                      {pickLocale(
+                        {
+                          pt: 'PLANO TOPOGRÁFICO 2D',
+                          en: '2D TOPOGRAPHIC PLANE',
+                          es: 'PLANO TOPOGRÁFICO 2D',
+                          de: '2D-TOPOGRAPHIEEBENE',
+                          it: 'PIANO TOPOGRAFICO 2D',
+                          ru: '2D ТОПОГРАФИЧЕСКАЯ ПЛОСКОСТЬ',
+                          fr: 'PLAN TOPOGRAPHIQUE 2D'
+                        },
+                        lang7
+                      )}
                     </span>
                     <span className="e-obs-cell-key">
-                      {isPt ? 'CLIQUE OU PASSE O CURSOR NOS NÓS' : 'HOVER OR CLICK NODES'}
+                      {pickLocale(
+                        {
+                          pt: 'CLIQUE OU PASSE O CURSOR NOS NÓS',
+                          en: 'HOVER OR CLICK NODES',
+                          es: 'HAZ CLIC O PASA SOBRE LOS NODOS',
+                          de: 'KNOTEN ANWÄHLEN ODER KLICKEN',
+                          it: 'CLICCA O PASSA SUI NODI',
+                          ru: 'НАВЕДИТЕ ИЛИ НАЖМИТЕ НА УЗЛЫ',
+                          fr: 'SURVOLEZ OU CLIQUEZ LES NŒUDS'
+                        },
+                        lang7
+                      )}
                     </span>
                   </div>
 
@@ -1478,16 +2404,38 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                     ))}
 
                     <text x={(plotLeft + plotRight) / 2} y={18} textAnchor="middle" className="e-topo-axis-lbl">
-                      {isPt ? '↑ EMANCIPAÇÃO / AUTONOMIA' : '↑ EMANCIPATION / AUTONOMY'}
+                      {pickLocale(
+                        {
+                          pt: '↑ EMANCIPAÇÃO / AUTONOMIA',
+                          en: '↑ EMANCIPATION / AUTONOMY',
+                          es: '↑ EMANCIPACIÓN / AUTONOMÍA',
+                          de: '↑ EMANZIPATION / AUTONOMIE',
+                          it: '↑ EMANCIPAZIONE / AUTONOMIA',
+                          ru: '↑ ЭМАНСИПАЦИЯ / АВТОНОМИЯ',
+                          fr: '↑ ÉMANCIPATION / AUTONOMIE'
+                        },
+                        lang7
+                      )}
                     </text>
                     <text x={(plotLeft + plotRight) / 2} y={322} textAnchor="middle" className="e-topo-axis-lbl">
-                      {isPt ? '↓ INSTITUCIONAL / AUTORIDADE' : '↓ INSTITUTIONAL / AUTHORITY'}
+                      {pickLocale(
+                        {
+                          pt: '↓ INSTITUCIONAL / AUTORIDADE',
+                          en: '↓ INSTITUTIONAL / AUTHORITY',
+                          es: '↓ INSTITUCIONAL / AUTORIDAD',
+                          de: '↓ INSTITUTIONELL / AUTORITÄT',
+                          it: '↓ ISTITUZIONALE / AUTORITÀ',
+                          ru: '↓ ИНСТИТУТЫ / АВТОРИТЕТ',
+                          fr: '↓ INSTITUTIONNEL / AUTORITÉ'
+                        },
+                        lang7
+                      )}
                     </text>
                     <text x={plotLeft - 22} y={(plotTop + plotBottom) / 2} textAnchor="middle" transform={`rotate(-90 ${plotLeft - 22} ${(plotTop + plotBottom) / 2})`} className="e-topo-axis-lbl">
-                      {isPt ? '← ESTADO' : '← STATE'}
+                      {pickLocale({ pt: '← ESTADO', en: '← STATE', es: '← ESTADO', de: '← STAAT', it: '← STATO', ru: '← ГОСУДАРСТВО', fr: '← ÉTAT' }, lang7)}
                     </text>
                     <text x={plotRight + 22} y={(plotTop + plotBottom) / 2} textAnchor="middle" transform={`rotate(90 ${plotRight + 22} ${(plotTop + plotBottom) / 2})`} className="e-topo-axis-lbl">
-                      {isPt ? 'MERCADO →' : 'MARKET →'}
+                      {pickLocale({ pt: 'MERCADO →', en: 'MARKET →', es: 'MERCADO →', de: 'MARKT →', it: 'MERCATO →', ru: 'РЫНОК →', fr: 'MARCHÉ →' }, lang7)}
                     </text>
 
                     <line
@@ -1559,7 +2507,22 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                   </div>
                 </div>
 
-                <div className="e-topo-ledger" role="region" aria-label={isPt ? 'Famílias ideológicas' : 'Ideological families'}>
+                <div
+                  className="e-topo-ledger"
+                  role="region"
+                  aria-label={pickLocale(
+                    {
+                      pt: 'Famílias ideológicas',
+                      en: 'Ideological families',
+                      es: 'Familias ideológicas',
+                      de: 'Ideologische Familien',
+                      it: 'Famiglie ideologiche',
+                      ru: 'Идеологические семьи',
+                      fr: 'Familles idéologiques'
+                    },
+                    lang7
+                  )}
+                >
                   {t.spectrumItems.map((item) => {
                     const isActive = activeFamily.id === item.id;
                     const coords = TOPOGRAPHY_COORDS[item.id] ?? { x: 50, y: 50 };
@@ -1620,10 +2583,30 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
                       onClick={() => setShowAllFaq((prev) => !prev)}
                     >
                       {showAllFaq
-                        ? (isPt ? 'Mostrar menos perguntas' : 'Show fewer questions')
-                        : (isPt
-                            ? `Mostrar todas as ${t.faqItems.length} perguntas`
-                            : `Show all ${t.faqItems.length} questions`)}
+                        ? pickLocale(
+                            {
+                              pt: 'Mostrar menos perguntas',
+                              en: 'Show fewer questions',
+                              es: 'Mostrar menos preguntas',
+                              de: 'Weniger Fragen anzeigen',
+                              it: 'Mostra meno domande',
+                              ru: 'Скрыть часть вопросов',
+                              fr: 'Afficher moins de questions'
+                            },
+                            lang7
+                          )
+                        : pickLocale(
+                            {
+                              pt: `Mostrar todas as ${t.faqItems.length} perguntas`,
+                              en: `Show all ${t.faqItems.length} questions`,
+                              es: `Mostrar las ${t.faqItems.length} preguntas`,
+                              de: `Alle ${t.faqItems.length} Fragen anzeigen`,
+                              it: `Mostra tutte le ${t.faqItems.length} domande`,
+                              ru: `Показать все ${t.faqItems.length} вопросов`,
+                              fr: `Afficher les ${t.faqItems.length} questions`
+                            },
+                            lang7
+                          )}
                     </button>
                   </div>
                 )}

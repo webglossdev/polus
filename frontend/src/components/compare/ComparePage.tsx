@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { HOME_AXES } from '../../data/homeAxes';
-import { LANG, langPrefix, t } from '../../i18n';
+import { LANG, langPrefix, t, type Lang } from '../../i18n';
+import { pickLocale, resolveLang7 } from '../../i18n/pickLocale';
 import { ApiError, fetchCompareCatalog, fetchCompareProfiles } from '../../services/quizApi';
 import type { CompareItem, CompareProfiles } from '../../types/quiz';
 import {
@@ -16,7 +17,7 @@ import {
 import { compassPoints } from '../../utils/politicalCompass';
 import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
 import { Radar13D } from '../editorial/Radar13D';
-import { AXIS_PILLARS } from '../../utils/axisPillars';
+import { AXIS_PILLARS, getPillarText } from '../../utils/axisPillars';
 import { AtlasDropdown, BREADCRUMB_HOME, HowItWorksLink, LangToggle, MenuButton, NavLinks } from '../editorial/SiteNav';
 import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { CompassChart, SocialStrip, compassOutlines, socialStripCells } from '../results/PoliticalCompassSection';
@@ -33,34 +34,98 @@ const INITIAL = typeof window === 'undefined' ? { refs: [], religion: null } : p
 
 type ComparePreset = {
   id: string;
-  label: { pt: string; en: string };
-  title: { pt: string; en: string };
+  label: Record<Lang, string>;
+  title: Record<Lang, string>;
   refs: CompareRef[];
 };
 
 const COMPARE_PRESETS: ComparePreset[] = [
   {
     id: 'marx-hayek',
-    label: { pt: 'Personalidades', en: 'Figures' },
-    title: { pt: 'Karl Marx × Friedrich Hayek', en: 'Karl Marx × Friedrich Hayek' },
+    label: {
+      pt: 'Personalidades',
+      en: 'Figures',
+      es: 'Figuras',
+      de: 'Persönlichkeiten',
+      it: 'Figure',
+      ru: 'Личности',
+      fr: 'Figures'
+    },
+    title: {
+      pt: 'Karl Marx × Friedrich Hayek',
+      en: 'Karl Marx × Friedrich Hayek',
+      es: 'Karl Marx × Friedrich Hayek',
+      de: 'Karl Marx × Friedrich Hayek',
+      it: 'Karl Marx × Friedrich Hayek',
+      ru: 'Карл Маркс × Фридрих Хайек',
+      fr: 'Karl Marx × Friedrich Hayek'
+    },
     refs: [{ type: 'personality', id: 'karl-marx' }, { type: 'personality', id: 'hayek' }]
   },
   {
     id: 'socdem-libclass',
-    label: { pt: 'Ideologias', en: 'Ideologies' },
-    title: { pt: 'Social-Democracia × Liberalismo Clássico', en: 'Social Democracy × Classical Liberalism' },
+    label: {
+      pt: 'Ideologias',
+      en: 'Ideologies',
+      es: 'Ideologías',
+      de: 'Ideologien',
+      it: 'Ideologie',
+      ru: 'Идеологии',
+      fr: 'Idéologies'
+    },
+    title: {
+      pt: 'Social-Democracia × Liberalismo Clássico',
+      en: 'Social Democracy × Classical Liberalism',
+      es: 'Socialdemocracia × Liberalismo Clásico',
+      de: 'Sozialdemokratie × Klassischer Liberalismus',
+      it: 'Socialdemocrazia × Liberalismo Classico',
+      ru: 'Социал-демократия × Классический либерализм',
+      fr: 'Social-démocratie × Libéralisme classique'
+    },
     refs: [{ type: 'ideology', id: 'social-democracia' }, { type: 'ideology', id: 'liberalismo-classico' }]
   },
   {
     id: 'br-se',
-    label: { pt: 'Países', en: 'Countries' },
-    title: { pt: 'Brasil × Suécia', en: 'Brazil × Sweden' },
+    label: {
+      pt: 'Países',
+      en: 'Countries',
+      es: 'Países',
+      de: 'Länder',
+      it: 'Paesi',
+      ru: 'Страны',
+      fr: 'Pays'
+    },
+    title: {
+      pt: 'Brasil × Suécia',
+      en: 'Brazil × Sweden',
+      es: 'Brasil × Suecia',
+      de: 'Brasilien × Schweden',
+      it: 'Brasile × Svezia',
+      ru: 'Бразилия × Швеция',
+      fr: 'Brésil × Suède'
+    },
     refs: [{ type: 'country', id: 'brasil' }, { type: 'country', id: 'suecia' }]
   },
   {
     id: 'locke-rousseau',
-    label: { pt: 'Filosofia Política', en: 'Political Philosophy' },
-    title: { pt: 'John Locke × Jean-Jacques Rousseau', en: 'John Locke × Jean-Jacques Rousseau' },
+    label: {
+      pt: 'Filosofia Política',
+      en: 'Political Philosophy',
+      es: 'Filosofía Política',
+      de: 'Politische Philosophie',
+      it: 'Filosofia Politica',
+      ru: 'Политическая философия',
+      fr: 'Philosophie politique'
+    },
+    title: {
+      pt: 'John Locke × Jean-Jacques Rousseau',
+      en: 'John Locke × Jean-Jacques Rousseau',
+      es: 'John Locke × Jean-Jacques Rousseau',
+      de: 'John Locke × Jean-Jacques Rousseau',
+      it: 'John Locke × Jean-Jacques Rousseau',
+      ru: 'Джон Локк × Жан-Жак Руссо',
+      fr: 'John Locke × Jean-Jacques Rousseau'
+    },
     refs: [{ type: 'personality', id: 'john-locke' }, { type: 'personality', id: 'rousseau' }]
   }
 ];
@@ -99,9 +164,15 @@ export function ComparePage() {
     if (desc) {
       desc.setAttribute(
         'content',
-        LANG === 'pt'
-          ? 'Compare 2 ou 3 ideologias, personalidades políticas, países ou partidos lado a lado nos 13 eixos e na bússola política.'
-          : 'Compare 2 or 3 political ideologies, figures, countries, or parties side by side across 13 axes and the political compass.'
+        pickLocale({
+          pt: 'Compare 2 ou 3 ideologias, personalidades políticas, países ou partidos lado a lado nos 13 eixos e na bússola política.',
+          en: 'Compare 2 or 3 political ideologies, figures, countries, or parties side by side across 13 axes and the political compass.',
+          es: 'Compara 2 o 3 ideologías, figuras políticas, países o partidos lado a lado en los 13 ejes y la brújula política.',
+          de: 'Vergleiche 2 oder 3 Ideologien, Persönlichkeiten, Länder oder Parteien entlang aller 13 Achsen und im Kompass.',
+          it: 'Confronta 2 o 3 ideologie, figure politiche, paesi o partiti fianco a fianco sui 13 assi e nella bussola politica.',
+          ru: 'Сравните 2 или 3 идеологии, политиков, страны или партии по 13 осям и на политическом компасе.',
+          fr: 'Comparez 2 ou 3 idéologies, figures politiques, pays ou partis côte à côte sur 13 axes et la boussole.'
+        })
       );
     }
   }, []);
@@ -224,6 +295,166 @@ export function ComparePage() {
   };
 
   const home = langPrefix(LANG) || '/';
+  const lang7 = resolveLang7(LANG);
+  const ui = pickLocale(
+    {
+      pt: {
+        axesNav: 'Eixos',
+        matrixTag: 'MATRIZ 13D',
+        quickAria: 'Comparações rápidas',
+        profileA: '01 / PERFIL A',
+        pickA: 'Selecione o primeiro perfil na busca',
+        profileB: 'PERFIL B',
+        pickB: 'Adicione um segundo perfil para cruzar 13 eixos',
+        c1Head: '01 · 13 EIXOS',
+        c1Title: 'Barras espelhadas',
+        c1Desc: 'Distância exata por dimensão política.',
+        c2Head: '02 · AFINIDADE',
+        c2Title: 'Convergência global',
+        c2Desc: 'Compatibilidade vetorial combinada.',
+        c3Head: '03 · CONTRASTE',
+        c3Title: 'Maiores divergências',
+        c3Desc: 'Onde os dois perfis mais se afastam.',
+        c4Head: '04 · CATÁLOGO',
+        c4Title: 'Perfis cruzados',
+        c4Desc: 'Ideologias, países, líderes e partidos.',
+        presetsLabel: 'EXEMPLOS PRONTOS · CLIQUE PARA COMPARAR'
+      },
+      en: {
+        axesNav: 'Axes',
+        matrixTag: '13D MATRIX',
+        quickAria: 'Quick comparisons',
+        profileA: '01 / PROFILE A',
+        pickA: 'Pick first profile above',
+        profileB: 'PROFILE B',
+        pickB: 'Add a second profile to intersect all 13 axes',
+        c1Head: '01 · 13 AXES',
+        c1Title: 'Mirrored axis bars',
+        c1Desc: 'Exact distance on each dimension.',
+        c2Head: '02 · OVERLAP',
+        c2Title: 'Global convergence',
+        c2Desc: 'Combined vector compatibility.',
+        c3Head: '03 · GAPS',
+        c3Title: 'Largest divergences',
+        c3Desc: 'Where both profiles diverge most.',
+        c4Head: '04 · CROSS-TYPE',
+        c4Title: 'Cross-catalog',
+        c4Desc: 'Ideologies, nations, figures & parties.',
+        presetsLabel: 'READY COMPARISONS · ONE CLICK TO LOAD'
+      },
+      es: {
+        axesNav: 'Ejes',
+        matrixTag: 'MATRIZ 13D',
+        quickAria: 'Comparaciones rápidas',
+        profileA: '01 / PERFIL A',
+        pickA: 'Elige el primer perfil arriba',
+        profileB: 'PERFIL B',
+        pickB: 'Añade un segundo perfil para cruzar 13 ejes',
+        c1Head: '01 · 13 EJES',
+        c1Title: 'Barras enfrentadas',
+        c1Desc: 'Distancia exacta por dimensión política.',
+        c2Head: '02 · AFINIDAD',
+        c2Title: 'Convergencia global',
+        c2Desc: 'Compatibilidad vectorial combinada.',
+        c3Head: '03 · CONTRASTE',
+        c3Title: 'Mayores divergencias',
+        c3Desc: 'Donde ambos perfiles más se alejan.',
+        c4Head: '04 · CATÁLOGO',
+        c4Title: 'Cruce entre tipos',
+        c4Desc: 'Ideologías, países, figuras y partidos.',
+        presetsLabel: 'EJEMPLOS LISTOS · CLIC PARA COMPARAR'
+      },
+      de: {
+        axesNav: 'Achsen',
+        matrixTag: '13D-MATRIX',
+        quickAria: 'Schnellvergleiche',
+        profileA: '01 / PROFIL A',
+        pickA: 'Erstes Profil oben auswählen',
+        profileB: 'PROFIL B',
+        pickB: 'Zweites Profil für 13-Achsen-Vergleich wählen',
+        c1Head: '01 · 13 ACHSEN',
+        c1Title: 'Gespiegelte Balken',
+        c1Desc: 'Exakte Distanz pro Dimension.',
+        c2Head: '02 · AFFINITÄT',
+        c2Title: 'Globale Konvergenz',
+        c2Desc: 'Kombinierte Vektor-Kompatibilität.',
+        c3Head: '03 · KONTRAST',
+        c3Title: 'Größte Gegensätze',
+        c3Desc: 'Wo beide Profile am weitesten auseinanderliegen.',
+        c4Head: '04 · KATALOG',
+        c4Title: 'Katalogübergreifend',
+        c4Desc: 'Ideologien, Länder, Personen & Parteien.',
+        presetsLabel: 'BEISPIELE · MIT EINEM KLICK LADEN'
+      },
+      it: {
+        axesNav: 'Assi',
+        matrixTag: 'MATRICE 13D',
+        quickAria: 'Confronti rapidi',
+        profileA: '01 / PROFILO A',
+        pickA: 'Seleziona il primo profilo qui sopra',
+        profileB: 'PROFILO B',
+        pickB: 'Aggiungi un secondo profilo su 13 assi',
+        c1Head: '01 · 13 ASSI',
+        c1Title: 'Barre specchiate',
+        c1Desc: 'Distanza esatta su ogni dimensione.',
+        c2Head: '02 · AFFINITÀ',
+        c2Title: 'Convergenza globale',
+        c2Desc: 'Compatibilità vettoriale combinata.',
+        c3Head: '03 · CONTRASTO',
+        c3Title: 'Maggiori divergenze',
+        c3Desc: 'Dove i due profili divergono di più.',
+        c4Head: '04 · CATALOGO',
+        c4Title: 'Confronto incrociato',
+        c4Desc: 'Ideologie, paesi, figure e partiti.',
+        presetsLabel: 'ESEMPI PRONTI · CLICCA PER CONFRONTARE'
+      },
+      ru: {
+        axesNav: 'Оси',
+        matrixTag: 'МАТРИЦА 13D',
+        quickAria: 'Быстрые сравнения',
+        profileA: '01 / ПРОФИЛЬ A',
+        pickA: 'Выберите первый профиль выше',
+        profileB: 'ПРОФИЛЬ B',
+        pickB: 'Добавьте второй профиль для сравнения по 13 осям',
+        c1Head: '01 · 13 ОСЕЙ',
+        c1Title: 'Зеркальные шкалы',
+        c1Desc: 'Точная дистанция по каждому измерению.',
+        c2Head: '02 · БЛИЗОСТЬ',
+        c2Title: 'Общее сближение',
+        c2Desc: 'Совокупная векторная совместимость.',
+        c3Head: '03 · КОНТРАСТ',
+        c3Title: 'Главные расхождения',
+        c3Desc: 'Где профили расходятся сильнее всего.',
+        c4Head: '04 · КАТАЛОГ',
+        c4Title: 'Сквозной каталог',
+        c4Desc: 'Идеологии, страны, деятели и партии.',
+        presetsLabel: 'ГОТОВЫЕ ПРИМЕРЫ · НАЖМИТЕ ДЛЯ СРАВНЕНИЯ'
+      },
+      fr: {
+        axesNav: 'Axes',
+        matrixTag: 'MATRICE 13D',
+        quickAria: 'Comparaisons rapides',
+        profileA: '01 / PROFIL A',
+        pickA: 'Choisissez le premier profil ci-dessus',
+        profileB: 'PROFIL B',
+        pickB: 'Ajoutez un second profil pour croiser les 13 axes',
+        c1Head: '01 · 13 AXES',
+        c1Title: 'Barres en miroir',
+        c1Desc: 'Distance exacte sur chaque dimension.',
+        c2Head: '02 · AFFINITÉ',
+        c2Title: 'Convergence globale',
+        c2Desc: 'Compatibilité vectorielle combinée.',
+        c3Head: '03 · CONTRASTE',
+        c3Title: 'Plus grands écarts',
+        c3Desc: 'Là où les deux profils s’éloignent le plus.',
+        c4Head: '04 · CATALOGUE',
+        c4Title: 'Profils croisés',
+        c4Desc: 'Idéologies, pays, figures et partis.',
+        presetsLabel: 'EXEMPLES PRÊTS · CLIQUEZ POUR COMPARER'
+      }
+    },
+    lang7
+  );
 
   return (
     <div className="app-shell" data-screen="compare">
@@ -235,7 +466,7 @@ export function ComparePage() {
           <Logo href={home} />
           <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
             <HowItWorksLink />
-            <a href={`${home}#guia-eixos`}>{LANG === 'pt' ? 'Eixos' : 'Axes'}</a>
+            <a href={`${home}#guia-eixos`}>{ui.axesNav}</a>
             <a aria-current="page">{t.navCompare}</a>
             <AtlasDropdown showCompare={false} />
           </NavLinks>
@@ -259,7 +490,7 @@ export function ComparePage() {
                   <span aria-hidden="true">/</span>
                   <span>{t.navCompare}</span>
                 </nav>
-                <span className="e-crumb-tag">{LANG === 'pt' ? 'MATRIZ 13D' : '13D MATRIX'}</span>
+                <span className="e-crumb-tag">{ui.matrixTag}</span>
               </div>
               <div className="e-cmp-head-row">
                 <h1>{t.comparePageTitle}</h1>
@@ -327,7 +558,7 @@ export function ComparePage() {
                   </div>
                 </div>
               )}
-              <div className="e-cmp-quick-presets" aria-label={LANG === 'pt' ? 'Comparações rápidas' : 'Quick comparisons'}>
+              <div className="e-cmp-quick-presets" aria-label={ui.quickAria}>
                 {COMPARE_PRESETS.map((preset) => {
                   const isActive = serializeCompareItems(preset.refs) === key;
                   return (
@@ -340,8 +571,8 @@ export function ComparePage() {
                         setRefs(preset.refs);
                       }}
                     >
-                      <span>{LANG === 'pt' ? preset.label.pt : preset.label.en}</span>
-                      <strong>{LANG === 'pt' ? preset.title.pt : preset.title.en}</strong>
+                      <span>{preset.label[lang7]}</span>
+                      <strong>{preset.title[lang7]}</strong>
                     </button>
                   );
                 })}
@@ -350,40 +581,38 @@ export function ComparePage() {
                 <div className="e-cmp-workbench">
                   <div className="e-cmp-slots" aria-hidden="true">
                     <div className={refs[0] ? 'e-cmp-slot is-filled' : 'e-cmp-slot'}>
-                      <span>{refs[0] ? `01 / ${t.compareTypeLabels[refs[0].type].toUpperCase()}` : (LANG === 'pt' ? '01 / PERFIL A' : '01 / PROFILE A')}</span>
-                      <b>{refs[0] ? (itemFor(refs[0])?.name ?? refs[0].id) : (LANG === 'pt' ? 'Selecione o primeiro perfil na busca' : 'Pick first profile above')}</b>
+                      <span>{refs[0] ? `01 / ${t.compareTypeLabels[refs[0].type].toUpperCase()}` : ui.profileA}</span>
+                      <b>{refs[0] ? (itemFor(refs[0])?.name ?? refs[0].id) : ui.pickA}</b>
                     </div>
                     <div className="e-cmp-vs">VS</div>
                     <div className="e-cmp-slot">
-                      <span>02 / {LANG === 'pt' ? 'PERFIL B' : 'PROFILE B'}</span>
-                      <b>{LANG === 'pt' ? 'Adicione um segundo perfil para cruzar 13 eixos' : 'Add a second profile to intersect all 13 axes'}</b>
+                      <span>02 / {ui.profileB}</span>
+                      <b>{ui.pickB}</b>
                     </div>
                   </div>
                   <div className="e-cmp-empty-grid" aria-hidden="true">
                     <div className="e-cmp-empty-cell">
-                      <span>{LANG === 'pt' ? '01 · 13 EIXOS' : '01 · 13 AXES'}</span>
-                      <strong>{LANG === 'pt' ? 'Barras espelhadas' : 'Mirrored axis bars'}</strong>
-                      <small>{LANG === 'pt' ? 'Distância exata por dimensão política.' : 'Exact distance on each dimension.'}</small>
+                      <span>{ui.c1Head}</span>
+                      <strong>{ui.c1Title}</strong>
+                      <small>{ui.c1Desc}</small>
                     </div>
                     <div className="e-cmp-empty-cell">
-                      <span>{LANG === 'pt' ? '02 · AFINIDADE' : '02 · OVERLAP'}</span>
-                      <strong>{LANG === 'pt' ? 'Convergência global' : 'Global convergence'}</strong>
-                      <small>{LANG === 'pt' ? 'Compatibilidade vetorial combinada.' : 'Combined vector compatibility.'}</small>
+                      <span>{ui.c2Head}</span>
+                      <strong>{ui.c2Title}</strong>
+                      <small>{ui.c2Desc}</small>
                     </div>
                     <div className="e-cmp-empty-cell">
-                      <span>{LANG === 'pt' ? '03 · CONTRASTE' : '03 · GAPS'}</span>
-                      <strong>{LANG === 'pt' ? 'Maiores divergências' : 'Largest divergences'}</strong>
-                      <small>{LANG === 'pt' ? 'Onde os dois perfis mais se afastam.' : 'Where both profiles diverge most.'}</small>
+                      <span>{ui.c3Head}</span>
+                      <strong>{ui.c3Title}</strong>
+                      <small>{ui.c3Desc}</small>
                     </div>
                     <div className="e-cmp-empty-cell">
-                      <span>{LANG === 'pt' ? '04 · CATÁLOGO' : '04 · CROSS-TYPE'}</span>
-                      <strong>{LANG === 'pt' ? 'Perfis cruzados' : 'Cross-catalog'}</strong>
-                      <small>{LANG === 'pt' ? 'Ideologias, países, líderes e partidos.' : 'Ideologies, nations, figures & parties.'}</small>
+                      <span>{ui.c4Head}</span>
+                      <strong>{ui.c4Title}</strong>
+                      <small>{ui.c4Desc}</small>
                     </div>
                   </div>
-                  <p className="e-cmp-presets-label">
-                    {LANG === 'pt' ? 'EXEMPLOS PRONTOS · CLIQUE PARA COMPARAR' : 'READY COMPARISONS · ONE CLICK TO LOAD'}
-                  </p>
+                  <p className="e-cmp-presets-label">{ui.presetsLabel}</p>
                   <div className="e-cmp-presets">
                     {COMPARE_PRESETS.map((preset) => (
                       <button
@@ -395,8 +624,8 @@ export function ComparePage() {
                           setRefs(preset.refs);
                         }}
                       >
-                        <span className="e-cmp-preset-kind">{LANG === 'pt' ? preset.label.pt : preset.label.en}</span>
-                        <strong>{LANG === 'pt' ? preset.title.pt : preset.title.en}</strong>
+                        <span className="e-cmp-preset-kind">{preset.label[lang7]}</span>
+                        <strong>{preset.title[lang7]}</strong>
                       </button>
                     ))}
                   </div>
@@ -490,6 +719,7 @@ export function CompareNav({ data, middle }: { data: CompareProfiles | null; mid
 }
 
 export function CompareResults({ profiles: { profiles, pairs, commonIdeology = null }, axes, nearby, pairsTitle, people = false, tags = people }: { profiles: CompareProfiles; axes: typeof HOME_AXES; nearby?: ReactNode; pairsTitle?: string; people?: boolean; tags?: boolean }) {
+  const lang7 = resolveLang7(LANG);
   const moralAxis = axes.find((axis) => axis.id === 'moral');
   const itemByKey = new Map(profiles.map((profile) => [refKey(profile.item), profile.item]));
   const points = compassPoints(
@@ -516,8 +746,34 @@ export function CompareResults({ profiles: { profiles, pairs, commonIdeology = n
           <div className="e-cmp-radar-grid">
             <div className="e-cmp-radar-viz">
               <div className="e-cmp-radar-head">
-                <p className="e-eyebrow">{LANG === 'pt' ? 'SOBREPOSIÇÃO VETORIAL · 13D' : 'VECTOR OVERLAY · 13D'}</p>
-                <h2>{LANG === 'pt' ? 'Radar Cartográfico Comparado' : 'Comparative 13D Radar'}</h2>
+                <p className="e-eyebrow">
+                  {pickLocale(
+                    {
+                      pt: 'SOBREPOSIÇÃO VETORIAL · 13D',
+                      en: 'VECTOR OVERLAY · 13D',
+                      es: 'SUPERPOSICIÓN VECTORIAL · 13D',
+                      de: 'VEKTOR-ÜBERLAGERUNG · 13D',
+                      it: 'SOVRAPPOSIZIONE VETTORIALE · 13D',
+                      ru: 'ВЕКТОРНОЕ НАЛОЖЕНИЕ · 13D',
+                      fr: 'SUPERPOSITION VECTORIELLE · 13D'
+                    },
+                    lang7
+                  )}
+                </p>
+                <h2>
+                  {pickLocale(
+                    {
+                      pt: 'Radar Cartográfico Comparado',
+                      en: 'Comparative 13D Radar',
+                      es: 'Radar Cartográfico Comparado',
+                      de: 'Vergleichendes 13D-Radar',
+                      it: 'Radar Cartografico Comparato',
+                      ru: 'Сравнительный радар 13D',
+                      fr: 'Radar Cartographique Comparé'
+                    },
+                    lang7
+                  )}
+                </h2>
                 <div className="e-cmp-radar-legend">
                   {profiles.map((prof, idx) => (
                     <span key={`${prof.item.type}:${prof.item.id}`} className={`is-p${idx + 1}`}>
@@ -531,7 +787,7 @@ export function CompareResults({ profiles: { profiles, pairs, commonIdeology = n
                 compareVector={profiles[1].vector}
                 thirdVector={profiles[2]?.vector}
                 axes={axes}
-                isPt={LANG === 'pt'}
+                lang={lang7}
                 labelMode="code"
                 primaryLabel={profiles[0].item.name}
                 compareLabel={profiles[1].item.name}
@@ -539,7 +795,20 @@ export function CompareResults({ profiles: { profiles, pairs, commonIdeology = n
               />
             </div>
             <div className="e-cmp-pillar-deltas">
-              <h3>{LANG === 'pt' ? 'Convergência por Macro-Pilar' : 'Macro-Pillar Convergence'}</h3>
+              <h3>
+                {pickLocale(
+                  {
+                    pt: 'Convergência por Macro-Pilar',
+                    en: 'Macro-Pillar Convergence',
+                    es: 'Convergencia por Macro-Pilar',
+                    de: 'Konvergenz nach Makro-Säule',
+                    it: 'Convergenza per Macro-Pilastro',
+                    ru: 'Сближение по макроопорам',
+                    fr: 'Convergence par Macro-Pilier'
+                  },
+                  lang7
+                )}
+              </h3>
               <ul className="e-cmp-pillar-list">
                 {AXIS_PILLARS.map((pillar) => {
                   const meanGap =
@@ -551,7 +820,7 @@ export function CompareResults({ profiles: { profiles, pairs, commonIdeology = n
                   return (
                     <li key={pillar.id} className="e-cmp-pillar-row">
                       <div className="e-cmp-pillar-top">
-                        <span>{`${pillar.roman}. ${LANG === 'pt' ? pillar.labelPt : pillar.labelEn}`}</span>
+                        <span>{`${pillar.roman}. ${getPillarText(pillar, lang7).label}`}</span>
                         <b>{affinity}%</b>
                       </div>
                       <div className="e-cmp-pillar-track" aria-hidden="true">

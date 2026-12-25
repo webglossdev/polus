@@ -238,10 +238,25 @@ export function getNationalCountryOption(countryId: NationalCountryId, _lang: st
   return NATIONAL_COUNTRIES.find((c) => c.id === countryId) ?? NATIONAL_COUNTRIES[0];
 }
 
+const COUNTRY_LABELS_7: Record<NationalCountryId, Record<'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr', string>> = {
+  brasil: { pt: 'Brasil', en: 'Brazil', es: 'Brasil', de: 'Brasilien', it: 'Brasile', ru: 'Бразилия', fr: 'Brésil' },
+  'estados-unidos': { pt: 'Estados Unidos', en: 'United States', es: 'Estados Unidos', de: 'Vereinigte Staaten', it: 'Stati Uniti', ru: 'США', fr: 'États-Unis' },
+  portugal: { pt: 'Portugal', en: 'Portugal', es: 'Portugal', de: 'Portugal', it: 'Portogallo', ru: 'Португалия', fr: 'Portugal' },
+  'reino-unido': { pt: 'Reino Unido', en: 'United Kingdom', es: 'Reino Unido', de: 'Vereinigtes Königreich', it: 'Regno Unito', ru: 'Великобритания', fr: 'Royaume-Uni' },
+  franca: { pt: 'França', en: 'France', es: 'Francia', de: 'Frankreich', it: 'Francia', ru: 'Франция', fr: 'France' },
+  alemanha: { pt: 'Alemanha', en: 'Germany', es: 'Alemania', de: 'Deutschland', it: 'Germania', ru: 'Германия', fr: 'Allemagne' },
+  espanha: { pt: 'Espanha', en: 'Spain', es: 'España', de: 'Spanien', it: 'Spagna', ru: 'Испания', fr: 'Espagne' },
+  italia: { pt: 'Itália', en: 'Italy', es: 'Italia', de: 'Italien', it: 'Italia', ru: 'Италия', fr: 'Italie' },
+  argentina: { pt: 'Argentina', en: 'Argentina', es: 'Argentina', de: 'Argentinien', it: 'Argentina', ru: 'Аргентина', fr: 'Argentine' },
+  russia: { pt: 'Rússia', en: 'Russia', es: 'Rusia', de: 'Russland', it: 'Russia', ru: 'Россия', fr: 'Russie' },
+  china: { pt: 'China', en: 'China', es: 'China', de: 'China', it: 'Cina', ru: 'Китай', fr: 'Chine' }
+};
+
 export function getNationalCountryLabel(countryId: NationalCountryId, lang: string): string {
-  const found = NATIONAL_COUNTRIES.find((c) => c.id === countryId);
-  if (!found) return countryId;
-  return lang.toLowerCase().startsWith('pt') ? found.labelPt : found.labelEn;
+  const row = COUNTRY_LABELS_7[countryId];
+  if (!row) return countryId;
+  const norm = lang.toLowerCase().slice(0, 2) as keyof typeof row;
+  return row[norm] ?? row.en;
 }
 
 export function isPersonalityInNationalScope(personalityId: string, countryId: NationalCountryId): boolean {

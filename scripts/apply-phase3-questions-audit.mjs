@@ -32,8 +32,23 @@ function loadPlainPtOverlays() {
   return overlays;
 }
 
-const writeJson = (dir, file, data) =>
-  fs.writeFileSync(path.join(dir, file), JSON.stringify(data, null, 2) + '\n', 'utf8');
+const checkMode = process.argv.includes('--check');
+
+const writeJson = (dir, file, data) => {
+  const targetPath = path.join(dir, file);
+  const next = JSON.stringify(data, null, 2) + '\n';
+  if (checkMode) {
+    const current = fs.existsSync(targetPath)
+      ? fs.readFileSync(targetPath, 'utf8').replace(/\r\n/g, '\n')
+      : null;
+    if (current !== next) {
+      console.error(`Drift detected in ${path.relative(path.resolve(__dirname, '..'), targetPath)}`);
+      process.exitCode = 1;
+    }
+    return;
+  }
+  fs.writeFileSync(targetPath, next, 'utf8');
+};
 
 const AXIS_ORDER = [
   'estrutura',
@@ -210,6 +225,17 @@ function main() {
   writeJson(DATA_DIR, 'question-help.json', helpPt);
   writeJson(DATA_DIR, 'i18n/en/question-help.json', helpEn);
   writeJson(DATA_DIR, 'questions-irt-params.json', irtParams);
+
+  if (checkMode) {
+    if (process.exitCode && process.exitCode !== 0) {
+      console.error('Polus v2 Corpus drift check failed.');
+      process.exit(process.exitCode);
+    }
+    console.log(
+      `Polus v2 Corpus check OK: ${poolPt.length} questões universais (13x20 PT/EN), ${helpPt.length} explicações pedagógicas e ${irtParams.length} calibrações TRI.`
+    );
+    return;
+  }
 
   console.log(
     `Polus v2 Corpus aplicado: ${poolPt.length} questões universais (13x20 PT/EN), ${helpPt.length} explicações pedagógicas e ${irtParams.length} calibrações TRI geradas.`

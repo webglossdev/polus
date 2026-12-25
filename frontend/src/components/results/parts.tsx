@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import { CountUpValue } from './CountUpValue';
 import { clickableProps } from './InfoSheet';
 
@@ -31,7 +32,43 @@ export function MatchHero({
   kickerPrefix
 }: MatchHeroProps) {
   const caption = tags.join(' · ');
-  const isEn = LANG.startsWith('en');
+  const ui = pickLocale({
+    pt: {
+      tie: 'Empate técnico',
+      ci: 'IC 95%',
+      practiceRhetoric: (p: number, r: number) => `Prática ${p}% · Discurso ${r}%`
+    },
+    en: {
+      tie: 'Technical tie',
+      ci: '95% CI',
+      practiceRhetoric: (p: number, r: number) => `Practice ${p}% · Rhetoric ${r}%`
+    },
+    es: {
+      tie: 'Empate técnico',
+      ci: 'IC 95%',
+      practiceRhetoric: (p: number, r: number) => `Práctica ${p}% · Discurso ${r}%`
+    },
+    de: {
+      tie: 'Technisches Unentschieden',
+      ci: '95%-KI',
+      practiceRhetoric: (p: number, r: number) => `Praxis ${p}% · Rhetorik ${r}%`
+    },
+    it: {
+      tie: 'Pareggio tecnico',
+      ci: 'IC 95%',
+      practiceRhetoric: (p: number, r: number) => `Pratica ${p}% · Retorica ${r}%`
+    },
+    ru: {
+      tie: 'Техническая ничья',
+      ci: '95% ДИ',
+      practiceRhetoric: (p: number, r: number) => `Практика ${p}% · Риторика ${r}%`
+    },
+    fr: {
+      tie: 'Égalité technique',
+      ci: 'IC 95 %',
+      practiceRhetoric: (p: number, r: number) => `Pratique ${p}% · Rhétorique ${r}%`
+    }
+  });
   const pctRounded = Math.max(0, Math.min(100, Math.round(compatibility)));
   const hasCi = typeof compatLow95 === 'number' && typeof compatHigh95 === 'number' && compatHigh95 > compatLow95;
   const ciLow = hasCi ? Math.max(0, Math.min(100, Math.round(compatLow95!))) : pctRounded;
@@ -51,7 +88,7 @@ export function MatchHero({
             </span>
             {technicalTie && (
               <span className="e-tag e-tag-neutral e-tie-badge">
-                {isEn ? 'Technical tie' : 'Empate técnico'}
+                {ui.tie}
               </span>
             )}
           </div>
@@ -69,7 +106,7 @@ export function MatchHero({
           <div
             className="e-match-telemetry-track"
             role="img"
-            aria-label={`${pctRounded}% ${t.matchWord}${hasCi ? ` (${isEn ? '95% CI' : 'IC 95%'} ${ciLow}–${ciHigh}%)` : ''}`}
+            aria-label={`${pctRounded}% ${t.matchWord}${hasCi ? ` (${ui.ci} ${ciLow}–${ciHigh}%)` : ''}`}
           >
             {hasCi && (
               <span
@@ -84,14 +121,12 @@ export function MatchHero({
             <div className="e-match-telemetry-meta">
               {hasCi && (
                 <span className="e-match-telemetry-ci-pill">
-                  {isEn ? '95% CI' : 'IC 95%'} {ciLow}–{ciHigh}%
+                  {ui.ci} {ciLow}–{ciHigh}%
                 </span>
               )}
               {showRhetoric && (
                 <span className="e-match-telemetry-rhetoric">
-                  {isEn
-                    ? `Practice ${pctRounded}% · Rhetoric ${Math.round(rhetoricCompatibility!)}%`
-                    : `Prática ${pctRounded}% · Discurso ${Math.round(rhetoricCompatibility!)}%`}
+                  {ui.practiceRhetoric(pctRounded, Math.round(rhetoricCompatibility!))}
                 </span>
               )}
             </div>

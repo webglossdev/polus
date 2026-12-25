@@ -1,7 +1,18 @@
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type { BookRecommendation } from '../../types/quiz';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import { SafeImg } from '../editorial/primitives';
+
+const BOOKS_EYEBROW = {
+  pt: 'BIBLIOGRAFIA CURADA · FONTES PRIMÁRIAS',
+  en: 'CURATED READING · PRIMARY SOURCES',
+  es: 'BIBLIOGRAFÍA SELECCIONADA · FUENTES PRIMARIAS',
+  de: 'KURATIERTE LEKTÜRE · PRIMÄRQUELLEN',
+  it: 'BIBLIOGRAFIA CURATA · FONTI PRIMARIE',
+  ru: 'ИЗБРАННЫЕ КНИГИ · ПЕРВОИСТОЧНИКИ',
+  fr: 'BIBLIOGRAPHIE SÉLECTIONNÉE · SOURCES PRIMAIRES'
+} as const;
 
 /**
  * Livros das personalidades mais compatíveis; link e tag de afiliado vêm prontos do backend.
@@ -12,13 +23,11 @@ export function BooksSection({ books }: { books?: BookRecommendation[] }) {
     return null;
   }
 
-  const isEn = LANG.startsWith('en');
-
   return (
     <section className="e-panel e-read" id="livros" aria-labelledby="livros-titulo" data-reveal>
       <header className="e-read-head">
         <div>
-          <p className="e-eyebrow">{isEn ? 'CURATED READING · PRIMARY SOURCES' : 'BIBLIOGRAFIA CURADA · FONTES PRIMÁRIAS'}</p>
+          <p className="e-eyebrow">{pickLocale(BOOKS_EYEBROW)}</p>
           <h2 id="livros-titulo">{t.booksTitle}</h2>
           <p className="e-read-lead">{t.booksLead}</p>
         </div>

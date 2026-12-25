@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type CSSProperties, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import { LANG, t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type { Axis, AxisResult, PersonalityMatch, PremiumReport, QuizPayload, QuizResult } from '../../types/quiz';
 import { catStyle } from '../../utils/ideologyColors';
 import { PdfReport } from '../report/PdfReport';
@@ -279,11 +280,131 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   );
 
   const homeHref = LANG === 'pt' ? '/' : `/${LANG}`;
-  const isPt = LANG === 'pt';
+  const ui = pickLocale({
+    pt: {
+      country1: 'País #1',
+      leader1: 'Líder #1',
+      party1: 'Partido #1',
+      regime1: 'Regime #1',
+      localScope: (c: string) => `Escopo Local · ${c}`,
+      globalScope: 'Escopo Global · 13D',
+      compat13d: 'COMPATIBILIDADE 13D',
+      ci95: 'IC 95%',
+      tie: 'Empate técnico',
+      radarHead: 'ASSINATURA CARTOGRÁFICA 13D',
+      ciHalo: 'HALO IC 95%',
+      anchorsAria: 'Âncoras de compatibilidade',
+      exportAria: 'Exportar e compartilhar resultado',
+      exportShare: 'EXPORTAR & COMPARTILHAR',
+      dossierArchive: 'ARQUIVO DO DOSSIÊ · EXPORTAÇÃO'
+    },
+    en: {
+      country1: 'Country #1',
+      leader1: 'Leader #1',
+      party1: 'Party #1',
+      regime1: 'Regime #1',
+      localScope: (c: string) => `Local Scope · ${c}`,
+      globalScope: 'Global Scope · 13D',
+      compat13d: '13D COMPATIBILITY',
+      ci95: '95% CI',
+      tie: 'Technical tie',
+      radarHead: '13D CARTOGRAPHIC SIGNATURE',
+      ciHalo: '95% CI HALO',
+      anchorsAria: 'Compatibility anchors',
+      exportAria: 'Export and share result',
+      exportShare: 'EXPORT & SHARE',
+      dossierArchive: 'DOSSIER ARCHIVE · EXPORT'
+    },
+    es: {
+      country1: 'País #1',
+      leader1: 'Líder #1',
+      party1: 'Partido #1',
+      regime1: 'Régimen #1',
+      localScope: (c: string) => `Ámbito Local · ${c}`,
+      globalScope: 'Ámbito Global · 13D',
+      compat13d: 'COMPATIBILIDAD 13D',
+      ci95: 'IC 95%',
+      tie: 'Empate técnico',
+      radarHead: 'FIRMA CARTOGRÁFICA 13D',
+      ciHalo: 'HALO IC 95%',
+      anchorsAria: 'Anclas de compatibilidad',
+      exportAria: 'Exportar y compartir resultado',
+      exportShare: 'EXPORTAR Y COMPARTIR',
+      dossierArchive: 'ARCHIVO DEL DOSIER · EXPORTAR'
+    },
+    de: {
+      country1: 'Land #1',
+      leader1: 'Persönlichkeit #1',
+      party1: 'Partei #1',
+      regime1: 'System #1',
+      localScope: (c: string) => `Lokaler Fokus · ${c}`,
+      globalScope: 'Globaler Fokus · 13D',
+      compat13d: '13D-KOMPATIBILITÄT',
+      ci95: '95%-KI',
+      tie: 'Technisches Unentschieden',
+      radarHead: 'KARTOGRAFISCHE 13D-SIGNATUR',
+      ciHalo: '95%-KI-HALO',
+      anchorsAria: 'Kompatibilitätsanker',
+      exportAria: 'Ergebnis exportieren und teilen',
+      exportShare: 'EXPORTIEREN & TEILEN',
+      dossierArchive: 'DOSSIER-ARCHIV · EXPORT'
+    },
+    it: {
+      country1: 'Paese #1',
+      leader1: 'Leader #1',
+      party1: 'Partito #1',
+      regime1: 'Regime #1',
+      localScope: (c: string) => `Ambito Locale · ${c}`,
+      globalScope: 'Ambito Globale · 13D',
+      compat13d: 'COMPATIBILITÀ 13D',
+      ci95: 'IC 95%',
+      tie: 'Pareggio tecnico',
+      radarHead: 'FIRMA CARTOGRAFICA 13D',
+      ciHalo: 'ALONE IC 95%',
+      anchorsAria: 'Ancore di compatibilità',
+      exportAria: 'Esporta e condividi risultato',
+      exportShare: 'ESPORTA & CONDIVIDI',
+      dossierArchive: 'ARCHIVIO DOSSIER · EXPORT'
+    },
+    ru: {
+      country1: 'Страна #1',
+      leader1: 'Лидер #1',
+      party1: 'Партия #1',
+      regime1: 'Режим #1',
+      localScope: (c: string) => `Локальный фокус · ${c}`,
+      globalScope: 'Глобальный фокус · 13D',
+      compat13d: 'СОВМЕСТИМОСТЬ 13D',
+      ci95: '95% ДИ',
+      tie: 'Техническая ничья',
+      radarHead: 'КАРТОГРАФИЧЕСКАЯ ПОДПИСЬ 13D',
+      ciHalo: 'ОРЕОЛ 95% ДИ',
+      anchorsAria: 'Ключевые ориентиры совместимости',
+      exportAria: 'Экспортировать и поделиться',
+      exportShare: 'ЭКСПОРТ И ШЕРИНГ',
+      dossierArchive: 'АРХИВ ДОСЬЕ · ЭКСПОРТ'
+    },
+    fr: {
+      country1: 'Pays #1',
+      leader1: 'Figure #1',
+      party1: 'Parti #1',
+      regime1: 'Régime #1',
+      localScope: (c: string) => `Portée Locale · ${c}`,
+      globalScope: 'Portée Globale · 13D',
+      compat13d: 'COMPATIBILITÉ 13D',
+      ci95: 'IC 95 %',
+      tie: 'Égalité technique',
+      radarHead: 'SIGNATURE CARTOGRAPHIQUE 13D',
+      ciHalo: 'HALO IC 95 %',
+      anchorsAria: 'Ancres de compatibilité',
+      exportAria: 'Exporter et partager le résultat',
+      exportShare: 'EXPORTER & PARTAGER',
+      dossierArchive: 'ARCHIVE DU DOSSIER · EXPORT'
+    }
+  });
   const anchorItems = [
     {
       key: 'country',
-      kicker: isPt ? 'País #1' : 'Country #1',
+      kicker: ui.country1,
       name: scopedResult.topCountryMatch.name,
       pct: Math.round(scopedResult.topCountryMatch.compatibility),
       href: '#paises',
@@ -298,7 +419,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     },
     {
       key: 'leader',
-      kicker: isPt ? 'Líder #1' : 'Leader #1',
+      kicker: ui.leader1,
       name: scopedResult.topPersonalityMatch.name,
       pct: Math.round(scopedResult.topPersonalityMatch.compatibility),
       href: '#personalidades',
@@ -315,7 +436,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       ? [
           {
             key: 'party',
-            kicker: isPt ? 'Partido #1' : 'Party #1',
+            kicker: ui.party1,
             name: scopedResult.topPartyMatch.name,
             pct: Math.round(scopedResult.topPartyMatch.compatibility),
             href: '#partidos',
@@ -332,7 +453,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       : [
           {
             key: 'historical',
-            kicker: isPt ? 'Regime #1' : 'Regime #1',
+            kicker: ui.regime1,
             name: scopedResult.topHistoricalCountryMatch.name,
             pct: Math.round(scopedResult.topHistoricalCountryMatch.compatibility),
             href: '#paises',
@@ -410,7 +531,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
                   >
                     {NATIONAL_COUNTRIES.map((country) => (
                       <option key={country.id} value={country.id}>
-                        {LANG === 'pt' ? country.labelPt : country.labelEn}
+                        {getNationalCountryLabel(country.id, LANG)}
                       </option>
                     ))}
                   </select>
@@ -444,19 +565,13 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
                   <span className="e-spec-badge"><i aria-hidden="true" />{top.category}</span>
                   <span className="e-top-scope-pill">
                     {scope === 'national'
-                      ? isPt
-                        ? `Escopo Local · ${getNationalCountryLabel(nationalCountry, LANG)}`
-                        : `Local Scope · ${getNationalCountryLabel(nationalCountry, LANG)}`
-                      : isPt
-                        ? 'Escopo Global · 13D'
-                        : 'Global Scope · 13D'}
+                      ? ui.localScope(getNationalCountryLabel(nationalCountry, LANG))
+                      : ui.globalScope}
                   </span>
                 </div>
                 <h2 className={top.name.length >= 18 ? 'e-long-name' : undefined}>{top.name}</h2>
                 <div className="e-top-metric">
-                  <span className="e-top-metric-lbl">
-                    {isPt ? 'COMPATIBILIDADE 13D' : '13D COMPATIBILITY'}
-                  </span>
+                  <span className="e-top-metric-lbl">{ui.compat13d}</span>
                   <div className="e-top-metric-row">
                     <strong>
                       {Math.round(top.compatibility)}
@@ -464,8 +579,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
                     </strong>
                     {typeof top.compatLow95 === 'number' && typeof top.compatHigh95 === 'number' && top.compatHigh95 > top.compatLow95 && (
                       <span className="e-top-ci">
-                        {isPt ? 'IC 95%' : '95% CI'} {Math.round(top.compatLow95)}–{Math.round(top.compatHigh95)}%
-                        {top.technicalTie ? ` · ${isPt ? 'Empate técnico' : 'Technical tie'}` : ''}
+                        {ui.ci95} {Math.round(top.compatLow95)}–{Math.round(top.compatHigh95)}%
+                        {top.technicalTie ? ` · ${ui.tie}` : ''}
                       </span>
                     )}
                   </div>
@@ -474,13 +589,13 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               </div>
               <div className="e-top-right">
                 <div className="e-top-radar-head">
-                  <span>{isPt ? 'ASSINATURA CARTOGRÁFICA 13D' : '13D CARTOGRAPHIC SIGNATURE'}</span>
-                  <span>{isPt ? 'HALO IC 95%' : '95% CI HALO'}</span>
+                  <span>{ui.radarHead}</span>
+                  <span>{ui.ciHalo}</span>
                 </div>
                 <div className="e-top-radar-wrap">
-                  <Radar13D axisResults={axisResults} axes={axes} isPt={isPt} labelMode="code" />
+                  <Radar13D axisResults={axisResults} axes={axes} lang={LANG} labelMode="code" />
                 </div>
-                <ul className="e-anchor-readout" aria-label={isPt ? 'Âncoras de compatibilidade' : 'Compatibility anchors'}>
+                <ul className="e-anchor-readout" aria-label={ui.anchorsAria}>
                   {anchorItems.map((item) => (
                     <li key={item.key}>
                       <a href={item.href} className="e-anchor-row">
@@ -504,12 +619,10 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           <div
             className="e-export-bar is-top"
             role="region"
-            aria-label={isPt ? 'Exportar e compartilhar resultado' : 'Export and share result'}
+            aria-label={ui.exportAria}
           >
             <div className="e-export-bar-head">
-              <span className="e-export-bar-kicker">
-                {isPt ? 'EXPORTAR & COMPARTILHAR' : 'EXPORT & SHARE'}
-              </span>
+              <span className="e-export-bar-kicker">{ui.exportShare}</span>
               <span className="e-export-bar-meta">
                 PNG · PDF · HTML · JSON{shownReport ? ' · XLSX' : ''}
               </span>
@@ -632,12 +745,10 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           <div
             className="e-export-bar is-bottom"
             role="region"
-            aria-label={isPt ? 'Exportar e compartilhar resultado' : 'Export and share result'}
+            aria-label={ui.exportAria}
           >
             <div className="e-export-bar-head">
-              <span className="e-export-bar-kicker">
-                {isPt ? 'ARQUIVO DO DOSSIÊ · EXPORTAÇÃO' : 'DOSSIER ARCHIVE · EXPORT'}
-              </span>
+              <span className="e-export-bar-kicker">{ui.dossierArchive}</span>
               <span className="e-export-bar-meta">
                 PNG · PDF · HTML · JSON{shownReport ? ' · XLSX' : ''}
               </span>

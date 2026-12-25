@@ -1,5 +1,6 @@
 import { useState, type CSSProperties, type ReactNode } from 'react';
 import { LANG, langPrefix, t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import { LICENSE_URL, MAINTAINER, MAINTAINER_URL, NEW_ISSUE_URL, REPO_URL } from '../../data/repo';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
 import { localAssetUrl, retryLocalAsset } from '../../utils/assetUrl';
@@ -16,7 +17,17 @@ export function Logo({ onClick, href }: { onClick?: () => void; href?: string })
         <circle cx="12" cy="12" r="2.2" className="e-logo-core" />
       </svg>
       <b>Polus</b>
-      <span>{LANG === 'en' ? '13 axes' : '13 eixos'}</span>
+      <span>
+        {pickLocale({
+          pt: '13 eixos',
+          en: '13 axes',
+          es: '13 ejes',
+          de: '13 Achsen',
+          it: '13 assi',
+          ru: '13 осей',
+          fr: '13 axes'
+        })}
+      </span>
     </>
   );
   if (href) {

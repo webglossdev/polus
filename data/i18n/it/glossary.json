@@ -28,7 +28,10 @@
     "id": "quilombolas",
     "term": "Quilombolas",
     "definition": "Discendenti di persone schiavizzate che formarono proprie comunità, chiamate quilombos, e conservano le loro terre e tradizioni.",
-    "match": []
+    "match": [
+      "quilombola",
+      "quilombolas"
+    ]
   },
   {
     "id": "anular",
@@ -43,7 +46,10 @@
     "id": "stf",
     "term": "Corte suprema",
     "definition": "Il tribunale più alto di un Paese. Decide se le leggi e gli atti del governo rispettano la costituzione.",
-    "match": []
+    "match": [
+      "corte suprema",
+      "corte costituzionale"
+    ]
   },
   {
     "id": "referendo",
@@ -332,7 +338,10 @@
     "id": "bolsa_familia",
     "term": "Bolsa Família",
     "definition": "Un programma federale brasiliano che versa un importo mensile alle famiglie a basso reddito.",
-    "match": []
+    "match": [
+      "bolsa família",
+      "bolsa familia"
+    ]
   },
   {
     "id": "estabilidade_servidores",
@@ -379,7 +388,10 @@
     "id": "carga_tributaria",
     "term": "Pressione fiscale",
     "definition": "Il totale delle tasse che persone e aziende pagano, rispetto alla dimensione dell'economia.",
-    "match": []
+    "match": [
+      "pressione fiscale",
+      "carico fiscale"
+    ]
   },
   {
     "id": "arrecadacao",

@@ -100,6 +100,8 @@ import type { CompareRef } from '../utils/compareUrl';
 import { ApiError } from './apiError';
 import { computeAxisPosteriors, type AxisPosteriorEstimate } from '../utils/irtEngine';
 import { computePragmatismProfile, computePsychologicalProfiles } from '../utils/psychometricsProfile';
+import { resolveLang7, pickLocale } from '../i18n/pickLocale';
+import { INTL_LOCALE } from '../i18n';
 import {
   evaluateRankingConfidence,
   scoreVectorsPolusV2,
@@ -144,13 +146,15 @@ interface LocaleOverlayPack {
   personalities: Map<string, Record<string, unknown>>;
   politicalValues: Map<string, { label?: string; name?: string; description?: string }>;
   axisAnalysis: Record<string, string>;
+  tradeOffDilemmas: TradeOffDilemma[] | null;
+  populationFindings: Record<string, string>;
 }
 
 const extraLocaleCache = new Map<string, LocaleOverlayPack>();
 const extraLocalePromises = new Map<string, Promise<void>>();
 
 const I18N_EXTRA_GLOB = import.meta.glob<unknown>(
-  '../../../data/i18n/{es,de,it,ru,fr}/{axes,axis-analysis,countries,ideologies,parties,personalities,political-values}.json'
+  '../../../data/i18n/{es,de,it,ru,fr}/{axes,axis-analysis,countries,ideologies,parties,personalities,political-values,tradeoff-dilemmas,population-stats}.json'
 );
 
 export async function preloadLocaleData(lang: string): Promise<void> {
@@ -167,14 +171,16 @@ export async function preloadLocaleData(lang: string): Promise<void> {
       return (mod && typeof mod === 'object' && 'default' in mod ? (mod as { default: T }).default : mod) as T;
     };
 
-    const [axesArr, ideoArr, ctyArr, partyArr, persArr, pvArr, aaObj] = await Promise.all([
+    const [axesArr, ideoArr, ctyArr, partyArr, persArr, pvArr, aaObj, tdArr, popObj] = await Promise.all([
       loadFile<Array<Partial<Axis> & { id: string }>>('axes.json'),
       loadFile<Array<Record<string, unknown> & { id: string }>>('ideologies.json'),
       loadFile<Array<Record<string, unknown> & { id: string }>>('countries.json'),
       loadFile<Array<Record<string, unknown> & { id: string }>>('parties.json'),
       loadFile<Array<Record<string, unknown> & { id: string }>>('personalities.json'),
       loadFile<Array<{ id: string; label?: string; name?: string; description?: string }>>('political-values.json'),
-      loadFile<Record<string, string>>('axis-analysis.json')
+      loadFile<Record<string, string>>('axis-analysis.json'),
+      loadFile<TradeOffDilemma[]>('tradeoff-dilemmas.json'),
+      loadFile<{ findings?: Record<string, string> }>('population-stats.json')
     ]);
 
     extraLocaleCache.set(loc, {
@@ -184,7 +190,9 @@ export async function preloadLocaleData(lang: string): Promise<void> {
       parties: new Map((partyArr ?? []).map((x) => [x.id, x])),
       personalities: new Map((persArr ?? []).map((x) => [x.id, x])),
       politicalValues: new Map((pvArr ?? []).map((x) => [x.id, x])),
-      axisAnalysis: aaObj ?? {}
+      axisAnalysis: aaObj ?? {},
+      tradeOffDilemmas: Array.isArray(tdArr) && tdArr.length > 0 ? tdArr : null,
+      populationFindings: popObj?.findings ?? {}
     });
   })().finally(() => {
     extraLocalePromises.delete(loc);
@@ -470,26 +478,28 @@ export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPay
   }
   const targetCount = variant === 'extreme' ? orderedPool.length : perAxis * axes.length;
 
-  const answerOptions: AnswerOption[] =
-    l === 'en'
-      ? [
-          { id: 'STRONGLY_AGREE', label: 'Strongly Agree', scoreTowardAgreement: 1.0 },
-          { id: 'AGREE', label: 'Agree', scoreTowardAgreement: 0.75 },
-          { id: 'NEUTRAL', label: 'Neutral', scoreTowardAgreement: 0.5 },
-          { id: 'DISAGREE', label: 'Disagree', scoreTowardAgreement: 0.25 },
-          { id: 'STRONGLY_DISAGREE', label: 'Strongly Disagree', scoreTowardAgreement: 0.0 },
-          { id: 'NO_OPINION', label: 'No formed opinion', scoreTowardAgreement: 0.5 }
-        ]
-      : [
-          { id: 'STRONGLY_AGREE', label: 'Concordo totalmente', scoreTowardAgreement: 1.0 },
-          { id: 'AGREE', label: 'Concordo', scoreTowardAgreement: 0.75 },
-          { id: 'NEUTRAL', label: 'Neutro', scoreTowardAgreement: 0.5 },
-          { id: 'DISAGREE', label: 'Discordo', scoreTowardAgreement: 0.25 },
-          { id: 'STRONGLY_DISAGREE', label: 'Discordo totalmente', scoreTowardAgreement: 0.0 },
-          { id: 'NO_OPINION', label: 'Não tenho opinião formada', scoreTowardAgreement: 0.5 }
-        ];
-
   const loc = resolveLocale(lang);
+  const answerLabels = pickLocale(
+    {
+      pt: ['Concordo totalmente', 'Concordo', 'Neutro', 'Discordo', 'Discordo totalmente', 'Não tenho opinião formada'],
+      en: ['Strongly Agree', 'Agree', 'Neutral', 'Disagree', 'Strongly Disagree', 'No formed opinion'],
+      es: ['Totalmente de acuerdo', 'De acuerdo', 'Neutral', 'En desacuerdo', 'Totalmente en desacuerdo', 'Sin opinión formada'],
+      de: ['Stimme voll zu', 'Stimme zu', 'Neutral', 'Stimme nicht zu', 'Stimme überhaupt nicht zu', 'Keine feste Meinung'],
+      it: ['Assolutamente d’accordo', 'D’accordo', 'Neutrale', 'In disaccordo', 'Assolutamente in disaccordo', 'Nessuna opinione formata'],
+      ru: ['Полностью согласен', 'Согласен', 'Нейтрально', 'Не согласен', 'Категорически не согласен', 'Нет сформированного мнения'],
+      fr: ['Tout à fait d’accord', 'D’accord', 'Neutre', 'Pas d’accord', 'Pas du tout d’accord', 'Sans opinion tranchée']
+    },
+    lang
+  );
+  const answerOptions: AnswerOption[] = [
+    { id: 'STRONGLY_AGREE', label: answerLabels[0], scoreTowardAgreement: 1.0 },
+    { id: 'AGREE', label: answerLabels[1], scoreTowardAgreement: 0.75 },
+    { id: 'NEUTRAL', label: answerLabels[2], scoreTowardAgreement: 0.5 },
+    { id: 'DISAGREE', label: answerLabels[3], scoreTowardAgreement: 0.25 },
+    { id: 'STRONGLY_DISAGREE', label: answerLabels[4], scoreTowardAgreement: 0.0 },
+    { id: 'NO_OPINION', label: answerLabels[5], scoreTowardAgreement: 0.5 }
+  ];
+
   const archetypeQuestions: ArchetypeQuestion[] = (
     archetypeRaw as Array<{
       id: string;
@@ -507,11 +517,25 @@ export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPay
     }))
   }));
 
-  const tradeOffDilemmas = (l === 'en' ? tradeOffDilemmasEn : tradeOffDilemmasPt) as TradeOffDilemma[];
+  const extra = extraLocaleCache.get(loc);
+  const tradeOffDilemmas = (extra?.tradeOffDilemmas ?? (l === 'en' ? tradeOffDilemmasEn : tradeOffDilemmasPt)) as TradeOffDilemma[];
+
+  const payloadDesc = pickLocale(
+    {
+      pt: '13 dimensões políticas ortogonais',
+      en: '13 orthogonal political dimensions',
+      es: '13 dimensiones políticas ortogonales',
+      de: '13 orthogonale politische Dimensionen',
+      it: '13 dimensioni politiche ortogonali',
+      ru: '13 ортогональных политических осей',
+      fr: '13 dimensions politiques orthogonales'
+    },
+    lang
+  );
 
   return {
     title: 'Polus',
-    description: l === 'en' ? '13 orthogonal political dimensions' : '13 dimensões políticas ortogonais',
+    description: payloadDesc,
     variant,
     questionCount: targetCount,
     questionsPerAxis: perAxis,
@@ -532,33 +556,29 @@ function scoreFromLeftPercents(
   posteriors?: Record<string, AxisPosteriorEstimate>,
   prefs?: QuizV2Preferences
 ): AxisResult[] {
-  const l = normLang(lang);
   const axes = getAxes(lang);
   const prioSet = new Set(prefs?.priorities ?? []);
   const vetoSet = new Set(prefs?.vetos ?? []);
+  const intensityWords = pickLocale(
+    {
+      pt: ['Equilibrado', 'Inclinado', 'Forte', 'Muito forte'],
+      en: ['Balanced', 'Leaning', 'Strong', 'Very strong'],
+      es: ['Equilibrado', 'Inclinado', 'Fuerte', 'Muy fuerte'],
+      de: ['Ausgewogen', 'Tendierend', 'Stark', 'Sehr stark'],
+      it: ['Equilibrato', 'Orientato', 'Forte', 'Molto forte'],
+      ru: ['Сбалансировано', 'Склонность', 'Сильно', 'Очень сильно'],
+      fr: ['Équilibré', 'Incliné', 'Fort', 'Très fort']
+    },
+    lang
+  );
   return axes.map((ax, idx) => {
     const post = posteriors?.[ax.id];
     const leftPercent = round1(clamp(post ? post.mean : (leftPercents[idx] ?? 50), 0, 100));
     const rightPercent = round1(100 - leftPercent);
     const dist = Math.abs(leftPercent - 50);
-    const dominantPole =
-      dist < 7.5 ? (l === 'en' ? 'Balanced' : 'Equilibrado') : leftPercent > 50 ? ax.leftPole : ax.rightPole;
+    const dominantPole = dist < 7.5 ? intensityWords[0] : leftPercent > 50 ? ax.leftPole : ax.rightPole;
     const intensity =
-      dist < 7.5
-        ? l === 'en'
-          ? 'Balanced'
-          : 'Equilibrado'
-        : dist < 22.5
-          ? l === 'en'
-            ? 'Leaning'
-            : 'Inclinado'
-          : dist < 37.5
-            ? l === 'en'
-              ? 'Strong'
-              : 'Forte'
-            : l === 'en'
-              ? 'Very strong'
-              : 'Muito forte';
+      dist < 7.5 ? intensityWords[0] : dist < 22.5 ? intensityWords[1] : dist < 37.5 ? intensityWords[2] : intensityWords[3];
     return {
       axisId: ax.id,
       label: ax.label,
@@ -682,17 +702,33 @@ export function computeSymbolicComparison(
   const alignmentScore = round1(clamp(100 - avgDelta, 0, 100));
   const alignedCount = dimensions.filter((d) => d.aligned).length;
 
-  const summary =
-    l === 'en'
-      ? `The 5 final self-description items had zero weight on your 13-axis scores. Compared side-by-side against your concrete policy answers, your symbolic self-identification matches your operational positions in ${alignedCount} of ${dimensions.length} dimensions (${alignmentScore}% overall coherence).`
-      : `As 5 perguntas amplas do final tiveram peso zero na nota dos seus 13 eixos. Comparando sua autopercepção simbólica com suas respostas concretas de políticas públicas, há alinhamento direto em ${alignedCount} de ${dimensions.length} dimensões (coerência global de ${alignmentScore}%).`;
+  const summary = pickLocale(
+    {
+      pt: `As 5 perguntas amplas do final tiveram peso zero na nota dos seus 13 eixos. Comparando sua autopercepção simbólica com suas respostas concretas de políticas públicas, há alinhamento direto em ${alignedCount} de ${dimensions.length} dimensões (coerência global de ${alignmentScore}%).`,
+      en: `The 5 final self-description items had zero weight on your 13-axis scores. Compared side-by-side against your concrete policy answers, your symbolic self-identification matches your operational positions in ${alignedCount} of ${dimensions.length} dimensions (${alignmentScore}% overall coherence).`,
+      es: `Las 5 preguntas simbólicas del final tuvieron peso cero en tus 13 ejes. Al comparar tu autoidentificación con tus respuestas concretas sobre políticas públicas, hay coincidencia directa en ${alignedCount} de ${dimensions.length} dimensiones (coherencia global del ${alignmentScore}%).`,
+      de: `Die 5 abschließenden Selbsteinschätzungsfragen hatten null Gewicht auf deinen 13 Achsen. Im Abgleich mit deinen konkreten Politik-Antworten stimmt dein Selbstbild in ${alignedCount} von ${dimensions.length} Dimensionen überein (${alignmentScore}% Gesamtkohärenz).`,
+      it: `Le 5 domande finali di autodescrizione hanno avuto peso zero sui 13 assi. Confrontando la tua autoidentificazione con le risposte operative, c’è allineamento diretto in ${alignedCount} dimensioni su ${dimensions.length} (coerenza globale ${alignmentScore}%).`,
+      ru: `5 финальных вопросов о самоопределении имели нулевой вес на ваших 13 осях. При сравнении с конкретными политическими ответами ваша символическая позиция совпадает с операционной в ${alignedCount} из ${dimensions.length} измерений (общая согласованность ${alignmentScore}%).`,
+      fr: `Les 5 questions finales d’autodescription ont eu un poids nul sur vos 13 axes. En comparant votre étiquette symbolique à vos choix concrets, il y a alignement sur ${alignedCount} dimensions sur ${dimensions.length} (cohérence globale de ${alignmentScore} %).`
+    },
+    lang
+  );
 
   const scientificReference = {
     citation: 'Ellis, C. & Stimson, J. A. (2012). Ideology in America. Cambridge University Press.',
-    note:
-      l === 'en'
-        ? 'Political science distinguishes symbolic ideology (broad identity labels) from operational ideology (concrete policy choices). Keeping them separate prevents self-labeling bias from distorting measurement.'
-        : 'A ciência política distingue ideologia simbólica (rótulos gerais com os quais nos identificamos) de ideologia operacional (escolhas concretas sobre políticas públicas). Separá-las evita que o rótulo distorça a medição real.',
+    note: pickLocale(
+      {
+        pt: 'A ciência política distingue ideologia simbólica (rótulos gerais com os quais nos identificamos) de ideologia operacional (escolhas concretas sobre políticas públicas). Separá-las evita que o rótulo distorça a medição real.',
+        en: 'Political science distinguishes symbolic ideology (broad identity labels) from operational ideology (concrete policy choices). Keeping them separate prevents self-labeling bias from distorting measurement.',
+        es: 'La ciencia política distingue entre ideología simbólica (etiquetas generales) e ideología operativa (elecciones concretas de políticas). Separarlas evita que la etiqueta distorsione la medición.',
+        de: 'Die Politikwissenschaft trennt symbolische Ideologie (allgemeine Etiketten) von operativer Ideologie (konkreten Policy-Entscheidungen), damit Selbstetikettierung die Messung nicht verzerrt.',
+        it: 'La scienza politica distingue ideologia simbolica (etichette generali) e ideologia operativa (scelte concrete), evitando che l’etichetta distorca la misurazione.',
+        ru: 'Политическая наука разделяет символическую идеологию (общие ярлыки) и операционную идеологию (конкретный выбор мер), чтобы самоидентификация не искажала измерение.',
+        fr: 'La science politique distingue idéologie symbolique (étiquettes générales) et idéologie opérationnelle (choix concrets), évitant que l’auto-étiquetage ne biaise la mesure.'
+      },
+      lang
+    ),
     url: 'https://doi.org/10.1017/CBO9781139094009'
   };
 
@@ -842,6 +878,43 @@ const countryPtNameById = new Map(
   (countriesPt as Array<{ id: string; name: string }>).map((c) => [c.id, c.name])
 );
 
+function resolveAuditLangFallback(lang: string, fallbackPt: string, fallbackEn: string): string {
+  const loc = resolveLang7(lang);
+  if (loc === 'pt') return fallbackPt;
+  if (loc === 'en') return fallbackEn;
+  const localizedFallbacks: Record<string, Record<string, string>> = {
+    'Perfil calibrado em biografia histórica, atos de ofício ou obra publicada.': {
+      es: 'Perfil calibrado a partir de biografía histórica, actos de gobierno u obra publicada.',
+      de: 'Profil kalibriert anhand historischer Biografie, Amtsführung oder veröffentlichter Werke.',
+      it: 'Profilo calibrato su biografia storica, atti ufficiali o opere pubblicate.',
+      ru: 'Профиль откалиброван по исторической биографии, реальным решениям или опубликованным трудам.',
+      fr: 'Profil calibré d’après la biographie historique, les actes officiels ou l’œuvre publiée.'
+    },
+    'Perfil calibrado em indicadores institucionais e econômicos comparados.': {
+      es: 'Perfil calibrado con indicadores institucionales y económicos comparados.',
+      de: 'Profil kalibriert anhand vergleichender institutioneller und wirtschaftlicher Indikatoren.',
+      it: 'Profilo calibrato su indicatori istituzionali ed economici comparati.',
+      ru: 'Профиль откалиброван по сравнительным институциональным и экономическим показателям.',
+      fr: 'Profil calibré selon des indicateurs institutionnels et économiques comparés.'
+    },
+    'Vetor calibrado com base na atuação documentada e em séries comparadas.': {
+      es: 'Vector calibrado con base en actuaciones documentadas y series comparadas.',
+      de: 'Vektor kalibriert auf Basis dokumentierten Handelns und vergleichender Datensätze.',
+      it: 'Vettore calibrato su base di azioni documentate e serie storiche comparate.',
+      ru: 'Вектор откалиброван на основе задокументированных голосований и сравнительных баз данных.',
+      fr: 'Vecteur calibré sur les votes documentés et des séries empiriques comparées.'
+    },
+    'Ideologia calibrada segundo a literatura acadêmica de Ciência Política e Filosofia Política.': {
+      es: 'Ideología calibrada según la literatura académica de Ciencia Política y Filosofía Política.',
+      de: 'Ideologie kalibriert nach der Fachliteratur der Politikwissenschaft und Politischen Philosophie.',
+      it: 'Ideologia calibrata secondo la letteratura di Scienza Politica e Filosofia Politica.',
+      ru: 'Идеология откалибрована по академической литературе по политологии и политической философии.',
+      fr: 'Idéologie calibrée selon la littérature académique de science politique et philosophie politique.'
+    }
+  };
+  return localizedFallbacks[fallbackPt]?.[loc] ?? fallbackEn;
+}
+
 function buildEntityAudit(
   raw: RawEntityEvidence | undefined,
   practiceVec: Record<string, number>,
@@ -857,7 +930,7 @@ function buildEntityAudit(
       audited: false,
       coherenceScore: 100,
       rhetoricVector: practiceVec,
-      practiceSummary: l === 'en' ? fallbackEn : fallbackPt,
+      practiceSummary: resolveAuditLangFallback(lang, fallbackPt, fallbackEn),
       divergentAxes: [],
       evidence: []
     };
@@ -1236,6 +1309,8 @@ const populationStatsMap = new Map(
 
 export function computePopulationComparison(axisResults: AxisResult[], lang: string): PopulationComparison {
   const l = normLang(lang);
+  const loc = resolveLang7(lang);
+  const extraPopFindings = extraLocaleCache.get(loc)?.populationFindings;
   const axesMeta = getAxes(lang);
   const metaMap = new Map(axesMeta.map((a) => [a.id, a]));
   const axisVec: Record<string, number> = {};
@@ -1268,16 +1343,17 @@ export function computePopulationComparison(axisResults: AxisResult[], lang: str
       globalPercentile,
       sampleSizeBrazil: stat?.sampleSizeBrazil ?? 1762,
       sampleSizeGlobal: stat?.sampleSizeGlobal ?? 129850,
-      surveyFinding: l === 'en' ? (stat?.surveyFinding.en ?? '') : (stat?.surveyFinding.pt ?? ''),
+      surveyFinding: extraPopFindings?.[ar.axisId] ?? (l === 'en' ? (stat?.surveyFinding.en ?? '') : (stat?.surveyFinding.pt ?? '')),
       sources: stat?.sources ?? []
     };
   });
 
+  const cmpLocale = INTL_LOCALE[loc];
   const sortedByBrazil = [...comparedAxes].sort(
-    (a, b) => Math.abs(b.diffFromBrazil) - Math.abs(a.diffFromBrazil) || a.axisLabel.localeCompare(b.axisLabel)
+    (a, b) => Math.abs(b.diffFromBrazil) - Math.abs(a.diffFromBrazil) || a.axisLabel.localeCompare(b.axisLabel, cmpLocale)
   );
   const sortedByGlobal = [...comparedAxes].sort(
-    (a, b) => Math.abs(b.diffFromGlobal) - Math.abs(a.diffFromGlobal) || a.axisLabel.localeCompare(b.axisLabel)
+    (a, b) => Math.abs(b.diffFromGlobal) - Math.abs(a.diffFromGlobal) || a.axisLabel.localeCompare(b.axisLabel, cmpLocale)
   );
 
   const meanAbsDiffBrazil = round1(
@@ -1290,54 +1366,72 @@ export function computePopulationComparison(axisResults: AxisResult[], lang: str
   const econLeft = ((axisVec.economia ?? 50) + (axisVec.controle ?? 50)) / 2;
   const socioProg = ((axisVec.moral ?? 50) + (axisVec.religiao ?? 50) + (100 - (axisVec.poder ?? 50))) / 3;
 
-  let quadrantLabel: string;
-  let quadrantSummary: string;
-  if (econLeft >= 55 && socioProg < 45) {
-    quadrantLabel =
-      l === 'en'
-        ? 'Social-State Economy + Moral Traditionalism (Modal Brazilian Electorate)'
-        : 'Estatismo Social + Tradicionalismo Moral (Quadrante Modal Brasileiro)';
-    quadrantSummary =
-      l === 'en'
-        ? 'Your profile matches the largest empirical cluster in Brazilian survey data (WVS Wave 7 / LAPOP / FGV IBRE): strong support for universal public services and labor protection paired with traditional moral norms and tough public security.'
-        : 'Seu perfil coincide com o maior agrupamento empírico do eleitorado brasileiro no WVS Onda 7, LAPOP e FGV IBRE: apoio a serviços públicos universais, proteção trabalhista e redistribuição combinado a valores morais tradicionais e demanda por segurança pública.';
-  } else if (econLeft >= 55 && socioProg >= 55) {
-    quadrantLabel =
-      l === 'en'
-        ? 'Economic & Sociocultural Progressivism'
-        : 'Progressismo Econômico e Sociocultural';
-    quadrantSummary =
-      l === 'en'
-        ? 'You align with Brazil’s public majority on welfare and state economic coordination (~62% Public/Regulated in WVS Brazil), while diverging sharply from median voters on moral, religious, and civil-liberty axes.'
-        : 'Você acompanha a maioria brasileira na defesa do Estado social e da coordenação pública (~62% Público/Planejamento no WVS Brasil), mas diverge fortemente da média popular nos eixos moral, religioso e de liberdades civis.';
-  } else if (econLeft < 45 && socioProg < 45) {
-    quadrantLabel =
-      l === 'en'
-        ? 'Free-Market Economy + Social Conservatism'
-        : 'Liberalismo Econômico + Conservadorismo nos Costumes';
-    quadrantSummary =
-      l === 'en'
-        ? 'You converge with the Brazilian public majority on traditional moral values and strict public order (~67% Traditionalist/Security), while advocating far more market deregulation and privatization than WVS/LAPOP median respondents.'
-        : 'Você converge com a maioria populacional brasileira nos costumes tradicionais e na demanda por segurança (~67% Tradicionalista/Segurança), mas defende desregulamentação e privatização bem acima da média medida pelo WVS e LAPOP.';
-  } else if (econLeft < 45 && socioProg >= 55) {
-    quadrantLabel =
-      l === 'en'
-        ? 'Classical / Cosmopolitan Liberalism (Market Openness + Civil Liberties)'
-        : 'Liberalismo Clássico / Cosmopolita (Livre Mercado + Liberdades Civis)';
-    quadrantSummary =
-      l === 'en'
-        ? 'Combining economic liberalization with secular, progressive civil autonomy is a statistically rare quadrant in Brazilian mass surveys (WVS Wave 7 / LAPOP), appearing more often among metropolitan university-educated cohorts and OECD democracies.'
-        : 'Combinar abertura de mercado e menor intervenção econômica com autonomia moral e laicidade forma um quadrante minoritário nas pesquisas populacionais brasileiras (WVS Onda 7 / LAPOP), mais comum em estratos urbanos de maior renda/escolaridade e democracias da OCDE.';
-  } else {
-    quadrantLabel =
-      l === 'en'
-        ? 'Empirical Median / Cross-Cutting Profile'
-        : 'Centro Empírico / Perfil Transversal';
-    quadrantSummary =
-      l === 'en'
-        ? 'Your scores sit near intermediate empirical ranges between state welfare and market incentives or between social tradition and progressive autonomy, avoiding rigid partisan polarization.'
-        : 'Suas respostas ocupam faixas intermediárias entre coordenação estatal e incentivos de mercado ou entre tradição e autonomia moral, evitando o alinhamento automático aos polos mais rígidos das elites partidárias.';
-  }
+  const qKey =
+    econLeft >= 55 && socioProg < 45
+      ? 'modal'
+      : econLeft >= 55 && socioProg >= 55
+        ? 'progBoth'
+        : econLeft < 45 && socioProg < 45
+          ? 'rightTrad'
+          : econLeft < 45 && socioProg >= 55
+            ? 'classicalLib'
+            : 'median';
+
+  const QUADRANT_COPY = pickLocale(
+    {
+      pt: {
+        modal: ['Estatismo Social + Tradicionalismo Moral (Quadrante Modal Brasileiro)', 'Seu perfil coincide com o maior agrupamento empírico do eleitorado brasileiro no WVS Onda 7, LAPOP e FGV IBRE: apoio a serviços públicos universais, proteção trabalhista e redistribuição combinado a valores morais tradicionais e demanda por segurança pública.'],
+        progBoth: ['Progressismo Econômico e Sociocultural', 'Você acompanha a maioria brasileira na defesa do Estado social e da coordenação pública (~62% Público/Planejamento no WVS Brasil), mas diverge fortemente da média popular nos eixos moral, religioso e de liberdades civis.'],
+        rightTrad: ['Liberalismo Econômico + Conservadorismo nos Costumes', 'Você converge com a maioria populacional brasileira nos costumes tradicionais e na demanda por segurança (~67% Tradicionalista/Segurança), mas defende desregulamentação e privatização bem acima da média medida pelo WVS e LAPOP.'],
+        classicalLib: ['Liberalismo Clássico / Cosmopolita (Livre Mercado + Liberdades Civis)', 'Combinar abertura de mercado e menor intervenção econômica com autonomia moral e laicidade forma um quadrante minoritário nas pesquisas populacionais brasileiras (WVS Onda 7 / LAPOP), mais comum em estratos urbanos de maior renda/escolaridade e democracias da OCDE.'],
+        median: ['Centro Empírico / Perfil Transversal', 'Suas respostas ocupam faixas intermediárias entre coordenação estatal e incentivos de mercado ou entre tradição e autonomia moral, evitando o alinhamento automático aos polos mais rígidos das elites partidárias.']
+      },
+      en: {
+        modal: ['Social-State Economy + Moral Traditionalism (Modal Brazilian Electorate)', 'Your profile matches the largest empirical cluster in Brazilian survey data (WVS Wave 7 / LAPOP / FGV IBRE): strong support for universal public services and labor protection paired with traditional moral norms and tough public security.'],
+        progBoth: ['Economic & Sociocultural Progressivism', 'You align with Brazil’s public majority on welfare and state economic coordination (~62% Public/Regulated in WVS Brazil), while diverging sharply from median voters on moral, religious, and civil-liberty axes.'],
+        rightTrad: ['Free-Market Economy + Social Conservatism', 'You converge with the Brazilian public majority on traditional moral values and strict public order (~67% Traditionalist/Security), while advocating far more market deregulation and privatization than WVS/LAPOP median respondents.'],
+        classicalLib: ['Classical / Cosmopolitan Liberalism (Market Openness + Civil Liberties)', 'Combining economic liberalization with secular, progressive civil autonomy is a statistically rare quadrant in Brazilian mass surveys (WVS Wave 7 / LAPOP), appearing more often among metropolitan university-educated cohorts and OECD democracies.'],
+        median: ['Empirical Median / Cross-Cutting Profile', 'Your scores sit near intermediate empirical ranges between state welfare and market incentives or between social tradition and progressive autonomy, avoiding rigid partisan polarization.']
+      },
+      es: {
+        modal: ['Estado Social + Tradicionalismo Moral (Cuadrante Modal Brasileño)', 'Tu perfil coincide con el mayor grupo empírico del electorado brasileño (WVS Onda 7 / LAPOP / FGV IBRE): firme apoyo a servicios públicos universales y protección laboral combinado con valores morales tradicionales y orden público.'],
+        progBoth: ['Progresismo Económico y Sociocultural', 'Coincides con la mayoría social en bienestar y coordinación estatal (~62 % Público/Regulado en WVS Brasil), pero te alejas de la mediana popular en moral, religión y libertades civiles.'],
+        rightTrad: ['Libre Mercado + Conservadurismo Social', 'Converges con la mayoría poblacional en costumbres tradicionales y demanda de seguridad (~67 % Tradicionalista/Seguridad), pero impulsas mayor desregulación y privatización que la mediana de WVS y LAPOP.'],
+        classicalLib: ['Liberalismo Clásico / Cosmopolita (Mercado Abierto + Libertades Civiles)', 'Combinar apertura económica con autonomía moral laica es un cuadrante minoritario en encuestas masivas brasileñas (WVS Onda 7 / LAPOP), más frecuente en cohortes urbanas y democracias de la OCDE.'],
+        median: ['Centro Empírico / Perfil Transversal', 'Tus resultados se sitúan en franjas intermedias entre coordinación estatal e incentivos de mercado, o entre tradición y autonomía moral, evitando la polarización partidaria rígida.']
+      },
+      de: {
+        modal: ['Sozialstaatliche Wirtschaft + Moralischer Traditionalismus (Modalfeld)', 'Dein Profil entspricht dem größten empirischen Cluster in brasilianischen Umfragen (WVS Welle 7 / LAPOP / FGV IBRE): Unterstützung für öffentliche Daseinsvorsorge und Arbeitsschutz gepaart mit traditioneller Moral und Sicherheit.'],
+        progBoth: ['Wirtschaftlicher & gesellschaftlicher Progressivismus', 'Du teilst die Mehrheitspräferenz für Wohlfahrtsstaat und Steuerung (~62 % Öffentlich im WVS Brasilien), weichst aber bei Moral, Religion und Bürgerrechten deutlich vom Median ab.'],
+        rightTrad: ['Freie Marktwirtschaft + Gesellschaftskonservatismus', 'Du teilst die breite Präferenz für traditionelle Werte und Sicherheit (~67 % Traditionalistisch/Sicherheit), vertrittst aber weit stärkere Deregulierung und Privatisierung als der WVS/LAPOP-Median.'],
+        classicalLib: ['Klassischer / Kosmopolitischer Liberalismus (Offene Märkte + Bürgerrechte)', 'Wirtschaftliche Liberalisierung mit säkularer, progressiver Autonomie ist in Massenumfragen (WVS / LAPOP) statistisch selten und eher in Großstädten und OECD-Staaten verbreitet.'],
+        median: ['Empirische Mitte / Querschnittsprofil', 'Deine Werte liegen zwischen staatlicher Steuerung und Marktanreizen bzw. Tradition und individueller Autonomie jenseits starrer Lagerpolarität.']
+      },
+      it: {
+        modal: ['Economia Sociale + Tradizionalismo Morale (Quadrante Modale Brasiliano)', 'Il tuo profilo coincide con il principale cluster empirico nei sondaggi brasiliani (WVS Ondata 7 / LAPOP / FGV IBRE): sostegno a servizi pubblici universali e tutele del lavoro unito a norme tradizionali e sicurezza.'],
+        progBoth: ['Progressismo Economico e Socioculturale', 'Condividi l’orientamento maggioritario verso Stato sociale e regolazione (~62 % Pubblico nel WVS Brasile), ma divergi nettamente dalla mediana popolare su morale, religione e libertà civili.'],
+        rightTrad: ['Libero Mercato + Conservatorismo Sociale', 'Convergi con la maggioranza sui valori tradizionali e ordine pubblico (~67 % Tradizionalista/Sicurezza), sostenendo però molta più deregolamentazione e privatizzazione rispetto alla mediana WVS/LAPOP.'],
+        classicalLib: ['Liberalismo Classico / Cosmopolita (Mercati Aperti + Libertà Civili)', 'Unire liberalizzazione economica e autonomia morale laica è un quadrante raro nei sondaggi di massa brasiliani (WVS / LAPOP), più diffuso nelle aree urbane e nelle democrazie OCSE.'],
+        median: ['Mediana Empirica / Profilo Trasversale', 'I tuoi punteggi si collocano in fasce intermedie tra welfare pubblico e incentivi di mercato, o tra tradizione e autonomia progressista, evitando rigide polarizzazioni.']
+      },
+      ru: {
+        modal: ['Социальное государство + моральный традиционализм (модальный кластер)', 'Ваш профиль совпадает с крупнейшим эмпирическим кластером в опросах Бразилии (WVS Волна 7 / LAPOP / FGV IBRE): поддержка всеобщих госуслуг и защиты труда в сочетании с традиционной моралью и запросом на порядок.'],
+        progBoth: ['Экономический и социокультурный прогрессизм', 'Вы совпадаете с большинством в поддержке социального государства и регулирования (~62 % Госсектор в WVS Бразилия), но заметно расходитесь с медианным избирателем по морали, религии и гражданским свободам.'],
+        rightTrad: ['Свободный рынок + социальный консерватизм', 'Вы разделяете стремление большинства к традиционным нормам и безопасности (~67 % Традиционализм/Безопасность), но выступаете за гораздо большее дерегулирование и приватизацию, чем медиана WVS/LAPOP.'],
+        classicalLib: ['Классический / космополитический либерализм (открытый рынок + свободы)', 'Сочетание экономической свободы со светской прогрессивной автономией статистически редко в массовых опросах Бразилии (WVS / LAPOP) и чаще встречается в крупных городах и странах ОЭСР.'],
+        median: ['Эмпирическая медиана / смешанный профиль', 'Ваши оценки лежат в промежуточных диапазонах между госперераспределением и рыночными стимулами, без жёсткой партийной поляризации.']
+      },
+      fr: {
+        modal: ['État social + Traditionalisme moral (Quadrant modal brésilien)', 'Votre profil correspond au plus grand groupe empirique des enquêtes brésiliennes (WVS Vague 7 / LAPOP / FGV IBRE) : soutien fort aux services publics universels et au droit du travail allié aux repères moraux traditionnels et à la sécurité.'],
+        progBoth: ['Progressisme économique et socioculturel', 'Vous rejoignez la majorité sur l’État social et la régulation économique (~62 % Public dans WVS Brésil), mais divergez fortement des électeurs médians sur morale, religion et libertés civiles.'],
+        rightTrad: ['Libre marché + Conservatisme social', 'Vous convergez avec la majorité sur les valeurs traditionnelles et l’ordre public (~67 % Traditionaliste/Sécurité), tout en prônant bien plus de dérégulation et privatisations que la médiane WVS/LAPOP.'],
+        classicalLib: ['Libéralisme classique / cosmopolite (Marché ouvert + Libertés civiles)', 'Associer libéralisation économique et autonomie morale laïque reste rare dans les enquêtes de masse brésiliennes (WVS / LAPOP), apparaissant surtout dans les métropoles et démocraties de l’OCDE.'],
+        median: ['Médiane empirique / Profil transversal', 'Vos scores se situent entre coordination publique et incitations de marché, ou entre tradition et autonomie morale, loin des pôles partisans rigides.']
+      }
+    },
+    lang
+  );
+  const [quadrantLabel, quadrantSummary] = QUADRANT_COPY[qKey];
 
   return {
     quadrantLabel,
@@ -1551,9 +1645,9 @@ export function localSubmitResults(
     vetos,
     style,
     axisResults,
-    lang: l
+    lang
   });
-  const { moralFoundations, dualProcess } = computePsychologicalProfiles(axisResults, l);
+  const { moralFoundations, dualProcess } = computePsychologicalProfiles(axisResults, lang);
   const skippedCount = answers.filter((a) => a.answer === 'NO_OPINION').length;
 
   return {
@@ -1607,13 +1701,12 @@ export function localFetchSharedResult(
   religion: string | null,
   prefs?: QuizV2Preferences
 ): QuizResult {
-  const l = normLang(lang);
   const axes = getAxes(lang);
   const normalizedPercents = normalizeVector13(leftPercents, axes);
   const axisResults = scoreFromLeftPercents(normalizedPercents, lang, undefined, prefs);
   const scoringOpts = extractScoringOptions(axisResults, prefs);
   const baseResult = buildResultFromAxes(axisResults, lang, religion, null, scoringOpts);
-  const { moralFoundations, dualProcess } = computePsychologicalProfiles(axisResults, l);
+  const { moralFoundations, dualProcess } = computePsychologicalProfiles(axisResults, lang);
   return {
     ...baseResult,
     moralFoundations,

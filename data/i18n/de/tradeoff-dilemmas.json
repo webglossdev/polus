@@ -1,0 +1,239 @@
+[
+  {
+    "id": "tradeoff_fiscal_welfare",
+    "category": "Haushalt & Staat",
+    "prompt": "Angesichts steigender Staatsdefizite muss die Regierung entscheiden, wie der Haushalt in den nächsten zehn Jahren ausgeglichen werden soll.",
+    "options": [
+      {
+        "id": "A",
+        "title": "Universelle Dienste durch progressive Steuern schützen",
+        "benefit": "Sichert kostenlose Gesundheit, Bildung und Renten für alle und dämpft Ungleichheit.",
+        "cost": "Erhöht Steuern auf hohe Einkommen, Gewinne und Vermögen mit Risiko für weniger Privatinvestitionen.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "economia": 10,
+          "controle": 6
+        }
+      },
+      {
+        "id": "B",
+        "title": "Staatsausgaben kürzen und Staatsbetriebe privatisieren",
+        "benefit": "Senkt Staatsschulden, hält allgemeine Steuern niedrig und stärkt private Unternehmen.",
+        "cost": "Führt Gebühren oder private Vorsorge ein und kürzt breite Sozialleistungen.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "economia": -10,
+          "controle": -6
+        }
+      },
+      {
+        "id": "C",
+        "title": "Mischreform mit gezielter Sicherung und Ausgabeneffizienz",
+        "benefit": "Schützt Bedürftige und stabilisiert Schulden durch messbare Haushaltsregeln.",
+        "cost": "Erfordert aufwendige Bedürftigkeitsprüfung und senkt Steuern langsamer als harte Einschnitte.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "economia": 0,
+          "controle": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_security_liberty",
+    "category": "Sicherheit & Bürgerrechte",
+    "prompt": "In Städten mit organisierter Bandenkriminalität und Digitalbetrug — welche Polizeistrategie soll Vorrang haben?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Biometrische Kameras, Digitalüberwachung und Präventivhaft ausweiten",
+        "benefit": "Beschleunigt Zugriffe auf der Straße und schreckt Banden rasch ab.",
+        "cost": "Schmälert Anonymität im öffentlichen Raum und erweitert staatliche Datenzugriffe.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "poder": 10,
+          "representacao": -4
+        }
+      },
+      {
+        "id": "B",
+        "title": "Strenge Richtervorbehalte, starke Verschlüsselung und Datenschutz sichern",
+        "benefit": "Schützt Unschuldige vor Fehlverhaftungen und Massenüberwachung.",
+        "cost": "Verlangsamt Ermittlungen und begrenzt rasche präventive Überwachung.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "poder": -10,
+          "representacao": 4
+        }
+      },
+      {
+        "id": "C",
+        "title": "Finanzermittlungen mit schnellen Richtern und Pflicht-Bodycams",
+        "benefit": "Trifft kriminelle Geldströme bei voller Polizeikontrolle und Grundrechten.",
+        "cost": "Kostet aufwendige Abstimmung zwischen Justiz und Polizei ohne Pauschalzugriff.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "poder": 1,
+          "representacao": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_climate_energy",
+    "category": "Klima, Energie & Innovation",
+    "prompt": "Um Emissionen bis 2040 stark zu senken, ohne Stromausfälle oder unbezahlbare Haushaltsrechnungen:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Fossile Förderung sofort stoppen und hohe CO2-Steuern erheben",
+        "benefit": "Senkt Emissionen sofort und schützt Wälder, Flüsse und Artenvielfalt.",
+        "cost": "Verteuert kurzfristig Strom, Heizung, Logistik und Lebensmittel.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "ecologia": 10,
+          "controle": 4
+        }
+      },
+      {
+        "id": "B",
+        "title": "Günstige konventionelle Energie priorisieren und strenge Klimaziele vertagen",
+        "benefit": "Hält Haushaltskosten niedrig und stützt sofort industrielle Arbeitsplätze.",
+        "cost": "Verschärft Erderwärmung, Dürren und langfristige Umweltschäden.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "ecologia": -10,
+          "economia": -3
+        }
+      },
+      {
+        "id": "C",
+        "title": "Moderne Kernkraft, CO2-Abscheidung und schrittweise Dekarbonisierung verbinden",
+        "benefit": "Senkt Emissionen stetig bei sicherer 24/7-Versorgung und Ökosystemschutz.",
+        "cost": "Erfordert hohe Kernkraft-Investitionen, Endlagerung und senkt anfangs langsamer.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "ecologia": 4,
+          "tecnociencia": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_trade_sovereignty",
+    "category": "Handel & Souveränität",
+    "prompt": "Angesichts global konzentrierter Lieferketten für Chips, Medikamente und Schlüsseltechnik:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Zölle abbauen und Heimatmärkte weltweiter Konkurrenz öffnen",
+        "benefit": "Senkt Verbraucherpreise und bringt Spitzentechnik rasch ins Land.",
+        "cost": "Gefährdet heimische Fabriken und erhält Krisenabhängigkeit vom Ausland.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "comercio": -10,
+          "soberania": -7
+        }
+      },
+      {
+        "id": "B",
+        "title": "Hohe Schutzzölle und breite Vorgaben für Inlandsproduktion",
+        "benefit": "Schützt Industriearbeitsplätze und sichert breite heimische Fertigung.",
+        "cost": "Erhöht Endkundenpreise und provoziert Gegenmaßnahmen gegen eigene Exporte.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "comercio": 10,
+          "soberania": 8
+        }
+      },
+      {
+        "id": "C",
+        "title": "Offener Konsumhandel plus strategische Reserven für Verteidigung und Medizin",
+        "benefit": "Hält Alltagsgüter günstig und sichert souveräne Krisenvorräte.",
+        "cost": "Verursacht laufende Reservekosten bei offenem Wettbewerb in übrigen Branchen.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "comercio": -2,
+          "soberania": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_ai_work",
+    "category": "Technowissenschaft & Arbeit",
+    "prompt": "Während Spitzen-KI Verwaltung, medizinische Triage und Dienstleistungen rasant automatisiert:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Hürden abbauen, um global bei Produktivität voranzugehen",
+        "benefit": "Beschleunigt medizinische Therapien, Software und Hochtechnologie-Investitionen.",
+        "cost": "Verdrängt Jobs schneller als Umschulung greift, bei schwächerer Vorabkontrolle.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "tecnociencia": 10,
+          "controle": -5
+        }
+      },
+      {
+        "id": "B",
+        "title": "Vorsorgestopps und hohe Automatisierungssteuern verhängen",
+        "benefit": "Schützt klassische Beschäftigung kurzfristig und bremst intransparente Umbrüche.",
+        "cost": "Verlangsamt medizinisch-wissenschaftlichen Fortschritt gegenüber dem Ausland.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "tecnociencia": -10,
+          "controle": 6
+        }
+      },
+      {
+        "id": "C",
+        "title": "Gezielte Hochrisiko-Audits mit zügiger Weiterbildung verbinden",
+        "benefit": "Nutzt KI-Fortschritte und sichert menschliche Aufsicht bei sensiblen Entscheidungen.",
+        "cost": "Erfordert dauerhafte staatliche Bildungsausgaben und agile Regulierungsupdates.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "tecnociencia": 3,
+          "controle": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_federalism_standards",
+    "category": "Staatsaufbau",
+    "prompt": "Regionen haben unterschiedliche Wünsche bei Schulen, Steuern und Polizei:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Maximale Finanz- und Gesetzgebungsautonomie für Regionen und Städte",
+        "benefit": "Hält Entscheidungen bürgernah und ermöglicht politischen Wettbewerb vor Ort.",
+        "cost": "Vergrößert Unterschiede bei Schulfinanzierung, Gesundheit und Rechtsstandards.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "estrutura": 10
+        }
+      },
+      {
+        "id": "B",
+        "title": "Einheitliche nationale Standards und zentrale Mittelbündelung",
+        "benefit": "Sichert gleichwertige öffentliche Dienste, Finanzen und Rechte im ganzen Land.",
+        "cost": "Übergeht lokale Präferenzen durch ferne Einheitsvorgaben.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "estrutura": -10
+        }
+      },
+      {
+        "id": "C",
+        "title": "Nationale Mindeststandards bei breiter regionaler Steuer- und Regelungsfreiheit",
+        "benefit": "Sichert Grundschutz überall ohne regionale Eigenverantwortung zu ersticken.",
+        "cost": "Führt zu ständigen Aushandlungen über geteilte Finanzierungspflichten.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "estrutura": 2
+        }
+      }
+    ]
+  }
+]

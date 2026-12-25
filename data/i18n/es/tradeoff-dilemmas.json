@@ -1,0 +1,239 @@
+[
+  {
+    "id": "tradeoff_fiscal_welfare",
+    "category": "Presupuesto y Estado",
+    "prompt": "Ante un déficit público creciente, el gobierno debe decidir cómo equilibrar las cuentas nacionales en los próximos diez años.",
+    "options": [
+      {
+        "id": "A",
+        "title": "Proteger servicios universales con impuestos progresivos",
+        "benefit": "Mantiene gratuitos la salud, educación y pensiones públicas y reduce la desigualdad.",
+        "cost": "Eleva impuestos a altos ingresos, beneficios y patrimonios, arriesgando menor inversión privada.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "economia": 10,
+          "controle": 6
+        }
+      },
+      {
+        "id": "B",
+        "title": "Recortar gasto público y privatizar empresas estatales",
+        "benefit": "Reduce la deuda pública, contiene impuestos generales y da mayor espacio a la empresa privada.",
+        "cost": "Introduce tarifas o cobertura privada para servicios antes universales y recorta transferencias amplias.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "economia": -10,
+          "controle": -6
+        }
+      },
+      {
+        "id": "C",
+        "title": "Reforma mixta con redes focalizadas y eficiencia del gasto",
+        "benefit": "Protege a los hogares vulnerables mientras estabiliza la deuda con reglas medibles.",
+        "cost": "Exige burocracia de verificación de ingresos y alivia impuestos más lento que recortes drásticos.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "economia": 0,
+          "controle": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_security_liberty",
+    "category": "Seguridad y Libertades Civiles",
+    "prompt": "En ciudades golpeadas por redes criminales violentas y fraude digital, ¿qué estrategia policial debe prevalecer?",
+    "options": [
+      {
+        "id": "A",
+        "title": "Ampliar cámaras biométricas, rastreo digital y prisión preventiva",
+        "benefit": "Acelera la acción policial en las calles y disuade con rapidez a bandas organizadas.",
+        "cost": "Reduce el anonimato urbano y amplía el acceso estatal a comunicaciones antes de juicio.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "poder": 10,
+          "representacao": -4
+        }
+      },
+      {
+        "id": "B",
+        "title": "Exigir órdenes judiciales estrictas, cifrado fuerte y privacidad",
+        "benefit": "Protege a inocentes frente a detenciones erróneas y vigilancia estatal masiva.",
+        "cost": "Vuelve más lentas las pesquisas y limita herramientas rápidas de monitoreo preventivo.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "poder": -10,
+          "representacao": 4
+        }
+      },
+      {
+        "id": "C",
+        "title": "Inteligencia financiera con control judicial ágil y cámaras en uniformes",
+        "benefit": "Ataca las finanzas del crimen organizado manteniendo control policial y privacidad básica.",
+        "cost": "Exige coordinación costosa entre jueces y fiscales sin redes masivas instantáneas.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "poder": 1,
+          "representacao": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_climate_energy",
+    "category": "Clima, Energía e Innovación",
+    "prompt": "Para reducir drásticamente las emisiones hacia 2040 sin apagones ni tarifas impagables para los hogares:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Frenar nueva extracción fósil ya y aplicar altos impuestos al carbono",
+        "benefit": "Logra recortes inmediatos de emisiones y protege bosques, ríos y fauna.",
+        "cost": "Encarece electricidad, calefacción, transporte y alimentos durante la transición cercana.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "ecologia": 10,
+          "controle": 4
+        }
+      },
+      {
+        "id": "B",
+        "title": "Priorizar energía convencional barata y posponer límites climáticos duros",
+        "benefit": "Mantiene bajas las facturas domésticas y protege empleos industriales hoy.",
+        "cost": "Profundiza riesgos de calentamiento severo, sequías y daños ecológicos duraderos.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "ecologia": -10,
+          "economia": -3
+        }
+      },
+      {
+        "id": "C",
+        "title": "Combinar nuclear moderna, captura de carbono y descarbonización gradual",
+        "benefit": "Reduce carbono de forma estable garantizando electricidad 24/7 y protegiendo biomas clave.",
+        "cost": "Requiere fuerte capital nuclear inicial, gestión de residuos y reduce menos al inicio.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "ecologia": 4,
+          "tecnociencia": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_trade_sovereignty",
+    "category": "Comercio y Soberanía",
+    "prompt": "Con cadenas globales concentradas en semiconductores, medicinas y equipos estratégicos:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Eliminar aranceles y abrir mercados a la competencia global",
+        "benefit": "Abarata precios al consumidor y difunde rápido bienes tecnológicos de punta.",
+        "cost": "Expone fábricas locales a cierres y mantiene suministros dependientes del exterior en crisis.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "comercio": -10,
+          "soberania": -7
+        }
+      },
+      {
+        "id": "B",
+        "title": "Imponer aranceles altos y amplias cuotas de contenido nacional",
+        "benefit": "Resguarda empleos industriales locales y asegura amplia capacidad productiva interna.",
+        "cost": "Eleva precios minoristas para familias y provoca represalias contra exportaciones propias.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "comercio": 10,
+          "soberania": 8
+        }
+      },
+      {
+        "id": "C",
+        "title": "Comercio abierto al consumo con reservas estratégicas en defensa y salud",
+        "benefit": "Mantiene bienes diarios accesibles mientras asegura suministros soberanos de crisis.",
+        "cost": "Genera costos fiscales continuos de reservas y deja expuesta la industria no estratégica.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "comercio": -2,
+          "soberania": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_ai_work",
+    "category": "Tecnociencia y Trabajo",
+    "prompt": "A medida que la IA de frontera automatiza tareas administrativas, médicas y de servicios:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Despejar trabas regulatorias para liderar la productividad global",
+        "benefit": "Acelera curas médicas, software e inversión de alta tecnología.",
+        "cost": "Desplaza empleos más rápido que la reconversión y debilita controles previos ante fallos.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "tecnociencia": 10,
+          "controle": -5
+        }
+      },
+      {
+        "id": "B",
+        "title": "Decretar pausas precautorias e impuestos altos a la automatización",
+        "benefit": "Amortigua el empleo tradicional a corto plazo y limita disrupciones opacas.",
+        "cost": "Frena innovación clínica y científica mientras competidores avanzan en el exterior.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "tecnociencia": -10,
+          "controle": 6
+        }
+      },
+      {
+        "id": "C",
+        "title": "Auditorías focalizadas de alto riesgo junto con reconversión laboral rápida",
+        "benefit": "Aprovecha avances médicos y productivos de la IA manteniendo supervisión humana clave.",
+        "cost": "Exige inversión pública sostenida en capacitación y actualización regulatoria ágil.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "tecnociencia": 3,
+          "controle": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "tradeoff_federalism_standards",
+    "category": "Estructura Territorial",
+    "prompt": "Distintas regiones sostienen preferencias fiscales y sociales opuestas en escuelas, impuestos y policía:",
+    "options": [
+      {
+        "id": "A",
+        "title": "Otorgar máxima autonomía fiscal y legislativa a cada región y ciudad",
+        "benefit": "Acerca las leyes al votante local y permite probar soluciones diversas.",
+        "cost": "Amplía brechas en inversión escolar, salud y estándares legales entre regiones.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "estrutura": 10
+        }
+      },
+      {
+        "id": "B",
+        "title": "Unificar estándares nacionales y centralizar recursos fiscales",
+        "benefit": "Garantiza servicios públicos, financiación y derechos equivalentes en todo el país.",
+        "cost": "Anula preferencias locales mediante normas uniformes alejadas de cada municipio.",
+        "pragmatismDelta": 0.45,
+        "effects": {
+          "estrutura": -10
+        }
+      },
+      {
+        "id": "C",
+        "title": "Fijar pisos mínimos nacionales con amplia flexibilidad fiscal regional",
+        "benefit": "Asegura protecciones básicas comunes sin ahogar la innovación ni el autogobierno regional.",
+        "cost": "Genera negociación constante entre niveles de gobierno sobre competencias y fondos.",
+        "pragmatismDelta": 1,
+        "effects": {
+          "estrutura": 2
+        }
+      }
+    ]
+  }
+]

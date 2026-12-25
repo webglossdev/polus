@@ -1,0 +1,19 @@
+{
+  "brazilLabel": "Brasilianische Öffentlichkeit (WVS · LAPOP · FGV)",
+  "globalLabel": "Globaler Durchschnitt (WVS Welle 7 · 90 Länder)",
+  "findings": {
+    "estrutura": "In Brasilien (LAPOP N = 1.526; FGV CPDOC) befürworten Wähler stärkere kommunale und föderale Autonomie vor Ort, erwarten aber nationale Koordination in Gesundheit und Bildung — ein moderat föderaler Mittelwert (56 % Föderal).",
+    "representacao": "Laut LAPOP AmericasBarometer (N = 1.526) und WVS Welle 7 Brasilien (N = 1.762) unterstützen rund drei Viertel Demokratie und freie Wahlen (Ø 74 % Demokratie), trotz geringen Vertrauens in etablierte Parteien.",
+    "poder": "Angesichts hoher Stadtkriminalität dokumentieren WVS Welle 7 Brasilien (N = 1.762), LAPOP und FBSP starke Nachfrage nach mehr Polizeipräsenz und härteren Strafen (Ø 66 % Sicherheit gegenüber 57 % weltweit).",
+    "imigracao": "Im WVS Welle 7 Brasilien (N = 1.762) verbindet sich kulturelle Offenheit gegenüber humanitärer Migration mit der Erwartung von Arbeitsmarktintegration (53 % Multikultur / 47 % Assimilation) — offener als der globale Schnitt (53 % Assimilation).",
+    "geopolitica": "Proxy-Daten aus WVS Welle 7 + EVS Joint (2017–2023) und FGV CPDOC zeigen in Brasilien eine starke Präferenz für friedliche Diplomatie und schlanke Landesverteidigung (34 % Militaristisch vs. 41 % global).",
+    "soberania": "Auswertungen aus WVS Welle 7 + EVS Joint (2017–2023) und LAPOP zeigen ein Gleichgewicht zwischen Unterstützung globaler Abkommen und Schutz nationaler Verfassungssouveränität (56 % Souveränistisch in Brasilien; 58 % global).",
+    "economia": "Im WVS Welle 7 Brasilien (N = 1.762), LAPOP (N = 1.526) und bei FGV IBRE befürwortet eine klare Mehrheit kostenlose öffentliche Gesundheit und Bildung, Renten und Umverteilung (Ø 61 % Öffentlich vs. 55 % global).",
+    "controle": "Daten aus WVS Welle 7 Brasilien (N = 1.762) und ISSP/FGV IBRE belegen mehrheitliche Unterstützung für gesetzlichen Arbeitsschutz, Preisregulierung in der Daseinsvorsorge und aktive Wirtschaftssteuerung (Ø 63 % Planung).",
+    "comercio": "Umfragen von Pew Research und FGV IBRE zeigen, dass trotz Wertschätzung für Exporte der Schutz heimischer Industrie und Arbeitsplätze vor Importkonkurrenz überwiegt (Ø 58 % Protektionismus).",
+    "religiao": "Im WVS Welle 7 Brasilien (N = 1.762) und bei Pew Research messen über zwei Drittel der Religion hohe Bedeutung im öffentlichen Leben bei — bei Religionsfreiheit (Ø 66 % Konfessionell gegenüber 52 % global).",
+    "moral": "Ein klassischer Befund von WVS Welle 7 (N = 1.762) und LAPOP: Trotz sozialstaatlicher Wirtschaftspositionen vertritt die Mehrheit in Brasilien traditionelle Moralnormen bei Familie, Abtreibung und Drogen (Ø 68 % Traditionalistisch).",
+    "ecologia": "Schätzungen aus WVS Welle 7 + EVS Joint (2017–2023) und FGV IBRE zeigen mehrheitliche Unterstützung für Umweltschutz auch bei begrenzten Wachstumskosten (61 % Naturschutz in Brasilien vs. 59 % global).",
+    "tecnociencia": "Auswertungen von WVS Welle 7 + EVS Joint (2017–2023) und Pew Research ergeben moderaten Optimismus bei medizinischem Fortschritt (54 % Beschleunigung; 56 % global) bei starker Nachfrage nach Leitplanken für KI und Genetik."
+  }
+}

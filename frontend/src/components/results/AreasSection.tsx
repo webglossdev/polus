@@ -1,11 +1,22 @@
 import { useState } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import { LockIcon, UnlockIcon } from './LockIcon';
 import type { Axis, AxisResult, PersonalityMatch } from '../../types/quiz';
 import { CountUpValue } from './CountUpValue';
 import { clickableProps } from './InfoSheet';
 import { PersonalityInfoSheet, Portrait } from './PersonalitiesSection';
 import { Tabs } from './parts';
+
+const AREAS_EYEBROW = {
+  pt: 'RANKING DE COMPATIBILIDADE · POR ÁREA',
+  en: 'RANKED ALIGNMENT · BY FIELD',
+  es: 'CLASIFICACIÓN DE AFINIDAD · POR ÁREA',
+  de: 'KOMPATIBILITÄTS-RANKING · NACH BEREICH',
+  it: 'CLASSIFICA DI AFFINITÀ · PER AMBITO',
+  ru: 'РЕЙТИНГ СОВМЕСТИМОСТИ · ПО СФЕРАМ',
+  fr: 'CLASSEMENT D’AFFINITÉ · PAR DOMAINE'
+} as const;
 
 // Linhas do fundo desfocado da aba bloqueada.
 const DECOY_ROWS = [0, 1, 2, 3, 4, 5, 6, 7];
@@ -24,7 +35,6 @@ interface AreasSectionProps {
 export function AreasSection({ generalMatches, areaMatches, axes, results, areaLocked = false, onUnlock }: AreasSectionProps) {
   const [chosenTab, setTab] = useState<'general' | 'area'>('general');
   const [info, setInfo] = useState<PersonalityMatch | null>(null);
-  const isEn = LANG.startsWith('en');
   // Sem acesso e sem como comprar (a compra está desligada), a aba de áreas não tem o que mostrar: some, e fica só a lista geral.
   const showAreaTab = !areaLocked || onUnlock !== undefined;
   const tab = showAreaTab ? chosenTab : 'general';
@@ -37,7 +47,7 @@ export function AreasSection({ generalMatches, areaMatches, axes, results, areaL
 
   return (
     <section className="e-panel" id="areas" data-reveal>
-      <p className="e-eyebrow">{isEn ? 'RANKED ALIGNMENT · BY FIELD' : 'RANKING DE COMPATIBILIDADE · POR ÁREA'}</p>
+      <p className="e-eyebrow">{pickLocale(AREAS_EYEBROW)}</p>
       <h2>{tab === 'general' ? t.areasGeneralTitle : t.areasSectionTitle}</h2>
       {showAreaTab && (
         <Tabs

@@ -176,10 +176,10 @@ describe('Fase 3 — Reconstrução Psicométrica de Perguntas e Explicações C
       '../../data/i18n/en/question-help.json'
     ].map((p) => fileURLToPath(new URL(p, import.meta.url)));
 
-    execFileSync('node', [scriptPath], { stdio: 'pipe' });
+    execFileSync('node', [scriptPath, '--check'], { stdio: 'pipe' });
     const hashes1 = files.map((f) => createHash('sha256').update(readFileSync(f)).digest('hex'));
 
-    execFileSync('node', [scriptPath], { stdio: 'pipe' });
+    execFileSync('node', [scriptPath, '--check'], { stdio: 'pipe' });
     const hashes2 = files.map((f) => createHash('sha256').update(readFileSync(f)).digest('hex'));
 
     expect(hashes2).toEqual(hashes1);

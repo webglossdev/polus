@@ -29,7 +29,10 @@
     "id": "quilombolas",
     "term": "Quilombolas",
     "definition": "Nachfahren versklavter Menschen, die eigene Gemeinschaften, sogenannte Quilombos, gründeten und ihr Land und ihre Traditionen bewahren.",
-    "match": []
+    "match": [
+      "quilombola",
+      "quilombolas"
+    ]
   },
   {
     "id": "anular",
@@ -43,7 +46,10 @@
     "id": "stf",
     "term": "Oberstes Gericht",
     "definition": "Das höchste Gericht eines Landes. Es entscheidet, ob Gesetze und Regierungshandeln die Verfassung respektieren.",
-    "match": []
+    "match": [
+      "oberstes gericht",
+      "verfassungsgericht"
+    ]
   },
   {
     "id": "referendo",
@@ -334,7 +340,10 @@
     "id": "bolsa_familia",
     "term": "Bolsa Família",
     "definition": "Ein brasilianisches Bundesprogramm, das Familien mit niedrigem Einkommen einen monatlichen Betrag zahlt.",
-    "match": []
+    "match": [
+      "bolsa família",
+      "bolsa familia"
+    ]
   },
   {
     "id": "estabilidade_servidores",
@@ -380,7 +389,10 @@
     "id": "carga_tributaria",
     "term": "Steuerlast",
     "definition": "Die gesamten Steuern, die Menschen und Unternehmen zahlen, im Verhältnis zur Größe der Wirtschaft.",
-    "match": []
+    "match": [
+      "steuerlast",
+      "abgabenlast"
+    ]
   },
   {
     "id": "arrecadacao",

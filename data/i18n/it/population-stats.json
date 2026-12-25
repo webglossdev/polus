@@ -1,0 +1,19 @@
+{
+  "brazilLabel": "Pubblico Brasiliano (WVS · LAPOP · FGV)",
+  "globalLabel": "Media Globale (WVS Ondata 7 · 90 paesi)",
+  "findings": {
+    "estrutura": "In Brasile (LAPOP N = 1.526; FGV CPDOC) gli elettori sostengono maggiore autonomia di comuni e Stati sui servizi locali ma attendono coordinamento federale in sanità e scuola (media 56 % Federale).",
+    "representacao": "Secondo LAPOP AmericasBarometer (N = 1.526) e WVS Ondata 7 Brasile (N = 1.762), circa tre quarti sostengono democrazia e libere elezioni (media 74 % Democrazia), pur con scarsa fiducia nei partiti.",
+    "poder": "Di fronte alla criminalità urbana, WVS Ondata 7 Brasile (N = 1.762), LAPOP e FBSP registrano forte domanda di sicurezza e pene più severe (media 66 % Sicurezza contro 57 % globale).",
+    "imigracao": "Nel WVS Ondata 7 Brasile (N = 1.762), l’opinione pubblica unisce apertura culturale ai migranti umanitari e richiesta di integrazione lavorativa (53 % Multiculturale / 47 % Assimilazione), più aperta della media globale.",
+    "geopolitica": "In base a stime WVS Ondata 7 + EVS Joint (2017–2023) e FGV CPDOC, il pubblico brasiliano preferisce diplomazia pacifica e difesa contenuta (34 % Militarista contro 41 % globale).",
+    "soberania": "Dati proxy WVS Ondata 7 + EVS Joint (2017–2023) e LAPOP mostrano equilibrio tra accordi globali e salda tutela della sovranità costituzionale nazionale (56 % Sovranista in Brasile; 58 % globale).",
+    "economia": "Nel WVS Ondata 7 Brasile (N = 1.762), LAPOP (N = 1.526) e FGV IBRE, un’ampia maggioranza sostiene sanità e istruzione pubbliche gratuite, pensioni e redistribuzione (media 61 % Pubblico vs. 55 % globale).",
+    "controle": "Dati WVS Ondata 7 Brasile (N = 1.762) e ISSP/FGV IBRE indicano sostegno maggioritario a tutele del lavoro, regolazione delle tariffe essenziali e ruolo economico attivo dello Stato (media 63 % Pianificazione).",
+    "comercio": "Indagini Pew Research e FGV IBRE mostrano che, pur apprezzando le esportazioni, il pubblico tende a proteggere industria nazionale e occupazione dalla concorrenza estera (media 58 % Protezionismo).",
+    "religiao": "Nel WVS Ondata 7 Brasile (N = 1.762) e Pew Research oltre due terzi attribuiscono forte rilievo alla religione nella vita civica insieme alla libertà religiosa (media 66 % Confessionale vs. 52 % globale).",
+    "moral": "Risultato classico di WVS Ondata 7 (N = 1.762) e LAPOP: accanto allo Stato sociale in economia, la maggioranza mantiene posizioni tradizionali su famiglia, aborto e droghe (media 68 % Tradizionalista).",
+    "ecologia": "Stime WVS Ondata 7 + EVS Joint (2017–2023) e FGV IBRE indicano maggioranze favorevoli alla tutela ambientale anche con moderati costi di crescita (61 % Conservazione in Brasile vs. 59 % globale).",
+    "tecnociencia": "Analisi WVS Ondata 7 + EVS Joint (2017–2023) e Pew Research evidenziano moderato ottimismo per le scoperte mediche (54 % Accelerazione; 56 % globale) insieme a forte domanda di garanzie su IA e genetica."
+  }
+}

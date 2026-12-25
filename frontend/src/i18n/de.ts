@@ -4,7 +4,7 @@ import type { DeepPartial } from './mergeStrings';
 
 export const de: DeepPartial<Strings> = {
   htmlLang: 'de',
-  docTitle: 'Polus · 13 Axes (12 Axes) — Politischer Test kostenlos | 13axes',
+  docTitle: 'Polus · 13 Axes (12 Axes) — Politischer Test kostenlos | Polus',
   loadingAnalysis: 'Politische Analyse wird geladen...',
   loadingQuiz: 'Test wird geladen...',
   loadingResult: 'Ergebnisse werden geladen...',
@@ -110,10 +110,21 @@ export const de: DeepPartial<Strings> = {
   themeToDarkAria: 'Zum dunklen Modus wechseln',
   themeToLightAria: 'Zum hellen Modus wechseln',
   questionHelpTitle: 'Zu dieser Frage',
+  questionHelpPlain: 'In einfachen Worten',
+  questionHelpAnalogy: 'Alltagsvergleich',
+  questionHelpCountryContext: (countryName) => `Praxisbezug: ${countryName}`,
   questionHelpAgree: 'Wenn du zustimmst',
   questionHelpDisagree: 'Wenn du nicht zustimmst',
   questionHelpNote: 'Gut zu wissen',
   questionHelpExample: 'Beispiel',
+  userCountry: {
+    kickerAuto: 'REFERENZLAND · VORAUSGEWÄHLT NACH REGION/SPRACHE',
+    kickerManual: 'REFERENZLAND · VON DIR GEWÄHLT',
+    label: 'Dein Land (für Beispiele in den Erklärungen & National-Modus)',
+    selectAria: 'Referenzland auswählen',
+    note: 'Alle 260 Fragen sind länderübergreifend universell. Die Landeswahl passt nur Beispiele in der Hilfe (?) und die Voreinstellung des National-Modus an — 0 % Gewicht bei der Wertung.',
+    compactLabel: 'Land:'
+  },
   closeLabel: 'Schließen',
   personalityInfoAria: (name) => `Details zu ${name} ansehen`,
   closenessTitle: 'Was euch näherbringt',
@@ -136,8 +147,8 @@ export const de: DeepPartial<Strings> = {
       representacao: { left: 'Unterstützung für Demokratie und freie Wahlen', right: 'Unterstützung für Macht in der Hand eines Anführers oder einer Gruppe' },
       poder: { left: 'Vorrang für Sicherheit und Ordnung', right: 'Vorrang für individuelle Freiheiten' },
       imigracao: { left: 'eine Präferenz für Assimilation in die nationale Kultur', right: 'Unterstützung für das Nebeneinander mehrerer Kulturen' },
-      geopolitica: { left: 'Vertrauen in multilaterale Bündnisse und internationales Recht', right: 'Vorrang für strategische Souveränität und multipolare Autonomie' },
-      soberania: { left: 'Vertrauen in militärische Abschreckung und Verteidigungsbereitschaft', right: 'eine Präferenz für präventive Diplomatie und friedliche Lösung' },
+      geopolitica: { left: 'Vertrauen in militärische Abschreckung und Verteidigungsbereitschaft', right: 'eine Präferenz für präventive Diplomatie und friedliche Lösung' },
+      soberania: { left: 'Vorrang für strategische Souveränität und multipolare Autonomie', right: 'Vertrauen in multilaterale Bündnisse und internationales Recht' },
       economia: { left: 'den Schwerpunkt auf öffentlichem Eigentum und öffentlichen Diensten', right: 'den Schwerpunkt auf Privateigentum und Unternehmertum' },
       controle: { left: 'eine Präferenz für eine geplante, regulierte Wirtschaft', right: 'eine Präferenz für freie Märkte und wenig Regulierung' },
       comercio: { left: 'Unterstützung für den Schutz der nationalen Industrie', right: 'Unterstützung für offenen internationalen Freihandel' },
@@ -166,6 +177,8 @@ export const de: DeepPartial<Strings> = {
     geopolitica: 'geopolitisch',
     soberania: 'strategisch',
     economia: 'wirtschaftlich',
+    comercio: 'handelspolitisch',
+    religiao: 'religiös',
     moral: 'moralisch',
     ecologia: 'ökologisch',
     tecnociencia: 'technologisch'
@@ -243,7 +256,7 @@ export const de: DeepPartial<Strings> = {
   peopleShare: 'Vergleich teilen',
   shareCompareLabel: 'VERGLEICH',
   shareCompareFilePrefix: 'polus-comparison',
-  shareCompareTitle: (percent) => `Unsere politische Übereinstimmung: ${percent}% | 12axes.webglossdev.tech`,
+  shareCompareTitle: (percent) => `Unsere politische Übereinstimmung: ${percent}% | polus.webglossdev.tech`,
   shareCompareMessage: (other, percent, mine, theirs, url) =>
     `Ich habe mein politisches Profil Polus mit dem von ${other} verglichen!\n\n` +
     `🤝 Übereinstimmung zwischen uns: ${percent}%\n\n` +
@@ -283,9 +296,9 @@ export const de: DeepPartial<Strings> = {
     imigracao:
       'Untersucht, ob du kulturelle Assimilation, Sprache und nationale Identität wertschätzt oder Multikulturalismus, offene Migration und Vielfalt der Sitten.',
     geopolitica:
-      'Misst die Orientierung zwischen multilateralen Bündnissen und Völkerrecht gegenüber strategischer nationaler Souveränität und multipolarer Autonomie.',
-    soberania:
       'Analysiert deine Haltung zwischen militärischer Abschreckung und Verteidigungsbereitschaft gegenüber präventiver Diplomatie und friedlicher Konfliktlösung.',
+    soberania:
+      'Misst die Orientierung zwischen strategischer nationaler Souveränität und multipolarer Autonomie gegenüber multilateralen Bündnissen und Völkerrecht.',
     economia:
       'Vergleicht eine Präferenz für öffentliches Eigentum, Staatsbetriebe und kollektive Dienste mit Privateigentum, Privatisierung und unternehmerischer Führung.',
     controle:
@@ -306,8 +319,8 @@ export const de: DeepPartial<Strings> = {
     representacao: { label: 'Repräsentation', leftPole: 'Demokratisch', rightPole: 'Autokratisch' },
     poder: { label: 'Macht', leftPole: 'Sicherheitsorientiert', rightPole: 'Freiheitlich' },
     imigracao: { label: 'Einwanderung', leftPole: 'Assimilierend', rightPole: 'Multikulturell' },
-    geopolitica: { label: 'Geopolitik', leftPole: 'Multilateral', rightPole: 'Souveränistisch' },
-    soberania: { label: 'Verteidigung & Frieden', leftPole: 'Abschreckung', rightPole: 'Diplomatie' },
+    geopolitica: { label: 'Geopolitik', leftPole: 'Militaristisch', rightPole: 'Pazifistisch' },
+    soberania: { label: 'Souveränität', leftPole: 'Souveränistisch', rightPole: 'Multilateralistisch' },
     economia: { label: 'Wirtschaft', leftPole: 'Staatlich', rightPole: 'Privat' },
     controle: { label: 'Kontrolle', leftPole: 'Planwirtschaftlich', rightPole: 'Marktwirtschaftlich' },
     comercio: { label: 'Handel', leftPole: 'Protektionistisch', rightPole: 'Freihandel' },
@@ -781,12 +794,12 @@ export const de: DeepPartial<Strings> = {
   },
   shareFilePrefix: 'polus-profile',
   shareCountriesFilePrefix: 'polus-countries',
-  shareCountriesTitle: 'Die Länder, die meinem Profil am nächsten sind | 12axes.webglossdev.tech',
+  shareCountriesTitle: 'Die Länder, die meinem Profil am nächsten sind | polus.webglossdev.tech',
   shareCountriesMessage: (country, percent) =>
     `Sieh dir die Länder an, die meinem politischen Profil am nächsten sind, Polus!\n\n` +
     `🌎 Am besten passendes heutiges Land:\n` +
     `${country} - ${percent}% Übereinstimmung\n\n` +
-    `👉 Mach den Test und finde deine heraus:\nhttps://12axes.webglossdev.tech/de`,
+    `👉 Mach den Test und finde deine heraus:\nhttps://polus.webglossdev.tech/de`,
   shareCountriesCta: 'Nahe Länder teilen',
   sharePersonalitiesCta: 'Nahe Persönlichkeiten teilen',
   sharePartiesCta: 'Nahe Parteien teilen',
@@ -799,46 +812,46 @@ export const de: DeepPartial<Strings> = {
   shareLiving: 'LÄNDER ZUM LEBEN',
   shareBestEra: 'AM BESTEN PASSENDE EPOCHE',
   shareGovernmentFilePrefix: 'polus-ideal-government',
-  shareGovernmentTitle: 'Meine Idealregierung | 12axes.webglossdev.tech',
+  shareGovernmentTitle: 'Meine Idealregierung | polus.webglossdev.tech',
   shareGovernmentMessage: (leader) =>
     `Sieh dir meine Idealregierung Polus an!\n\n` +
     `🏛️ Politischer Anführer:\n${leader}\n\n` +
-    `👉 Mach den Test und stelle deine zusammen:\nhttps://12axes.webglossdev.tech/de`,
+    `👉 Mach den Test und stelle deine zusammen:\nhttps://polus.webglossdev.tech/de`,
   shareTimelineFilePrefix: 'polus-timeline',
-  shareTimelineTitle: 'Meine ideologische Zeitleiste | 12axes.webglossdev.tech',
+  shareTimelineTitle: 'Meine ideologische Zeitleiste | polus.webglossdev.tech',
   shareTimelineMessage: (era) =>
     `Sieh dir meine ideologische Zeitleiste Polus an!\n\n` +
     `⏳ Am besten passende Epoche:\n${era}\n\n` +
-    `👉 Mach den Test und finde deine heraus:\nhttps://12axes.webglossdev.tech/de`,
+    `👉 Mach den Test und finde deine heraus:\nhttps://polus.webglossdev.tech/de`,
   shareLivingFilePrefix: 'polus-countries-to-live-in',
-  shareLivingTitle: 'Die Länder, in denen ich leben würde | 12axes.webglossdev.tech',
+  shareLivingTitle: 'Die Länder, in denen ich leben würde | polus.webglossdev.tech',
   shareLivingMessage: (country, percent) =>
     `Sieh dir die Länder an, in denen ich mich laut dem Polus Politiktest zu Hause fühlen würde!\n\n` +
     `🌎 Am besten passend:\n${country} - ${percent}% Übereinstimmung\n\n` +
-    `👉 Mach den Test und finde deine heraus:\nhttps://12axes.webglossdev.tech/de`,
+    `👉 Mach den Test und finde deine heraus:\nhttps://polus.webglossdev.tech/de`,
   shareNearbyPersonalities: 'NAHE PERSÖNLICHKEITEN',
   shareNearbyParties: 'NAHE PARTEIEN',
   shareValuesCompass: 'WERTE UND KOMPASS',
   sharePersonalitiesFilePrefix: 'polus-personalities',
-  sharePersonalitiesTitle: 'Die Persönlichkeiten, die meinem Profil am nächsten sind | 12axes.webglossdev.tech',
+  sharePersonalitiesTitle: 'Die Persönlichkeiten, die meinem Profil am nächsten sind | polus.webglossdev.tech',
   sharePersonalitiesMessage: (name, percent) =>
     `Sieh dir die Persönlichkeiten an, die meinem politischen Profil am nächsten sind, Polus!\n\n` +
     `👤 Am besten passende Persönlichkeit:\n` +
     `${name} - ${percent}% Übereinstimmung\n\n` +
-    `👉 Mach den Test und finde deine heraus:\nhttps://12axes.webglossdev.tech/de`,
+    `👉 Mach den Test und finde deine heraus:\nhttps://polus.webglossdev.tech/de`,
   sharePartiesFilePrefix: 'polus-parties',
-  sharePartiesTitle: 'Die Parteien, die meinem Profil am nächsten sind | 12axes.webglossdev.tech',
+  sharePartiesTitle: 'Die Parteien, die meinem Profil am nächsten sind | polus.webglossdev.tech',
   sharePartiesMessage: (name, percent) =>
     `Sieh dir die Parteien an, die meinem politischen Profil am nächsten sind, Polus!\n\n` +
     `🏛️ Am besten passende heutige Partei:\n` +
     `${name} - ${percent}% Übereinstimmung\n\n` +
-    `👉 Mach den Test und finde deine heraus:\nhttps://12axes.webglossdev.tech/de`,
+    `👉 Mach den Test und finde deine heraus:\nhttps://polus.webglossdev.tech/de`,
   shareCompassFilePrefix: 'polus-compass',
-  shareCompassTitle: 'Meine Werte und mein politischer Kompass | 12axes.webglossdev.tech',
+  shareCompassTitle: 'Meine Werte und mein politischer Kompass | polus.webglossdev.tech',
   shareCompassMessage: (ideology) =>
     `Sieh dir meine Werte und meinen politischen Kompass Polus an!\n\n` +
     `💡 Meine Ideologie:\n${ideology}\n\n` +
-    `👉 Mach den Test und finde deine heraus:\nhttps://12axes.webglossdev.tech/de`,
+    `👉 Mach den Test und finde deine heraus:\nhttps://polus.webglossdev.tech/de`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Ich habe mein ideologisches Profil Polus entdeckt!\n\n` +
     `💡 Am besten passende Ideologie:\n` +
@@ -847,7 +860,7 @@ export const de: DeepPartial<Strings> = {
     `${country} - ${countryPct}% Übereinstimmung\n\n` +
     `👤 Am besten passende Persönlichkeit:\n` +
     `${personality} - ${personalityPct}% Übereinstimmung\n\n` +
-    `👉 Mach den Test und teile dein Ergebnis:\nhttps://12axes.webglossdev.tech/de`,
+    `👉 Mach den Test und teile dein Ergebnis:\nhttps://polus.webglossdev.tech/de`,
   progress: (current, total) => `Frage ${current} von ${total}`,
   progressDone: (percent) => `${percent}% abgeschlossen`,
   archetypeHeader: 'Dein Archetyp wird ermittelt',
@@ -872,7 +885,7 @@ export const de: DeepPartial<Strings> = {
     low: 'Geringe Übereinstimmung',
     veryLow: 'Sehr geringe Übereinstimmung'
   },
-  shareTitle: 'Mein ideologisches Profil | 12axes.webglossdev.tech',
+  shareTitle: 'Mein ideologisches Profil | polus.webglossdev.tech',
   shareTopMatch: 'Beste Übereinstimmung',
   shareCountry: 'Am besten passendes Land',
   sharePersonality: 'Persönlichkeit',
@@ -882,7 +895,7 @@ export const de: DeepPartial<Strings> = {
   shareOtherPersonalities: 'WEITERE PERSÖNLICHKEITEN',
   shareNearbyCountries: 'NAHE LÄNDER',
   shareFooterCta: 'ENTDECKE DEIN PROFIL',
-  shareFooterUrl: '12AXES.WEBGLOSSDEV.TECH',
+  shareFooterUrl: 'POLUS.WEBGLOSSDEV.TECH',
   supportEyebrow: 'Das Projekt unterstützen',
   supportTitle: '',
   ossEyebrow: 'Open Source',
@@ -896,7 +909,9 @@ export const de: DeepPartial<Strings> = {
   ],
   ossBarText: 'Lies den Code, prüfe die Daten und mach auf GitHub mit.',
   ossGithubCta: 'Auf GitHub ansehen',
-  footerRights: '© 2026 webglossdev · Polus (Open 12 Axes) · GNU AGPLv3 (§7)',
+  footerRights: '© 2026 webglossdev · Polus · GNU AGPLv3 (§7)',
+  footerUpstream: 'Abgeleitet von den ursprünglichen Projekten Peacoke/twelve-axes und atsince/12axes',
+  footerGithub: 'GitHub (@webglossdev)',
   footerProject: 'Projekt',
   footerExplore: 'Entdecken',
   footerAbout: 'Über uns',
@@ -905,10 +920,144 @@ export const de: DeepPartial<Strings> = {
   footerTerms: 'Nutzungsbedingungen',
   footerPrivacy: 'Datenschutz',
   footerReport: 'Problem melden',
+  resultsNavSelfPred: 'Deklariert vs. Gemessen',
+  resultsNavAnswers: 'Deine Antworten',
+  viewAllAnswersButton: 'Alle Antworten ansehen',
+  localScope: {
+    label: 'Ergebnisbereich',
+    global: 'Global',
+    national: 'National',
+    countryAria: 'Land für den National-Modus wählen',
+    infoAria: 'Wie der Lokal-Modus (Global vs. National) funktioniert',
+    popupEyebrow: 'Geografischer Ergebnisfilter',
+    popupTitle: 'Global-Modus vs. National-Modus',
+    popupLead:
+      'Wechsle zwischen dem Vergleich mit dem weltweiten historischen Korpus oder dem Fokus auf Führungspersönlichkeiten, Parteien und regionale Geschichte eines Landes.',
+    popupBullets: [
+      'Top-Persönlichkeiten, Fachbereiche und die Idealregierung wechseln zu Figuren der gewählten Nation.',
+      'Aktuelle und historische Parteien zeigen nur geprüfte nationale Parteien und Bewegungen.',
+      'Der Ländervergleich stellt Regionen und historische Epochen dieser Nation gegenüber.',
+      'Deine 13 Achsenwerte und deine Hauptideologie bleiben unverändert; HTML/PDF/JSON-Dossiers folgen dem aktiven Modus.'
+    ],
+    popupClose: 'Verstanden',
+    activeBanner: (countryName) => `National-Modus aktiv · zeigt Persönlichkeiten, Parteien & Regionen aus: ${countryName}`
+  },
+  whySection: {
+    eyebrow: 'Engineering & wissenschaftliche Präzision',
+    title: 'Warum Polus (Weiterentwicklung von 12 Axes) in einer eigenen Liga spielt',
+    lead:
+      'Politik auf zwei Achsen zu verkürzen vereinfacht reale Zielkonflikte; Bezahlschranken-Klone oder unkalibrierte Vektoren verzerren Ergebnisse. Polus Engine v2.0 verbindet Bayes’sche IRT, adaptives CAT, universelle Aussagen und offene empirische Kalibrierung.',
+    cards: [
+      {
+        tag: 'KEINE PAYWALL · VOLLZUGRIFF',
+        title: 'Jedes Analysemodul kostenlos freigeschaltet',
+        text: 'Idealregierung, historische Zeitleiste, Achsen-Aufschlüsselung, vollständige Antwortprüfung und Dossier-Exporte mit Quellen sind dauerhaft gratis.'
+      },
+      {
+        tag: 'REALE PRAXIS · V-DEM & FGV',
+        title: 'Profile nach Bilanz statt Wahlkampfslogans',
+        text: 'Parteien, Regierende und Staaten werden nach V-Dem v14, World Values Survey 7, MARPOR, FGV CPDOC/IBRE und realen Abstimmungen kodiert.'
+      },
+      {
+        tag: 'IRT + 13D-RAUMENGINE',
+        title: 'Kalibrierte Mathematik ohne Zentrumsverzerrung',
+        text: '13 orthogonale Achsen trennen Ökologie und Technowissenschaft, nutzen Samejima GRM/GGUM-IRT, Bayes’sches CAT, echte Enthaltungsoption und Veto-Regeln.'
+      },
+      {
+        tag: 'NATIONAL-MODUS + 0% SELBSTCHECK',
+        title: 'Nationale Benchmarks und verzerrungsfreie Selbstreflexion',
+        text: 'Wechsle sofort zwischen Global- und National-Rankings für 11 Länder und vergleiche deine Selbsteinschätzung mit deinen operativen Antworten (0 % Gewicht).'
+      },
+      {
+        tag: 'VOLLSTÄNDIGE ANTWORTPRÜFUNG & DOSSIER',
+        title: 'Jede Aussage prüfen und belegte Zitate exportieren',
+        text: 'Prüfe alle 39, 52 oder 260 beantworteten Aussagen und Zielkonflikte samt Prozentpunkt-Schub, Live-Filtern und HTML/PDF- oder JSON-Dossier.'
+      },
+      {
+        tag: 'GNU AGPLV3 · PRIVACY BY DESIGN',
+        title: 'Lokale Berechnung und prüfbare Open-Source-Gewichte',
+        text: 'Kein Login, keine E-Mail-Schranke, kein Zwangstracking: Alles läuft lokal unter GNU AGPLv3 (@webglossdev) mit expliziter LGPD-Zustimmung.'
+      }
+    ],
+    matrixTitle: 'Direkter Funktions- und Methodenvergleich',
+    matrixCols: ['Fähigkeit', 'Polus (13 Axes)', 'Paywall-Klone', '2D- / 8values-Tests'],
+    matrixRows: [
+      {
+        label: 'Vollbericht, Idealregierung & historische Zeitleiste',
+        open12axes: 'Für immer 100 % gratis',
+        clone: 'Hinter Paywall gesperrt',
+        simple2d: 'Nicht verfügbar'
+      },
+      {
+        label: 'Rhetorik-vs.-Praxis-Audit (V-Dem, MARPOR, FGV)',
+        open12axes: '784 Figuren · 320 Länder · 207 Parteien',
+        clone: 'Kein öffentliches Audit',
+        simple2d: 'Keine empirischen Daten'
+      },
+      {
+        label: 'National-Modus (heimische Führung, Parteien & Regionen)',
+        open12axes: 'Sofortwechsel Global ↔ National',
+        clone: 'Nicht verfügbar',
+        simple2d: 'Nicht verfügbar'
+      },
+      {
+        label: 'Komplette Fragenprüfung + zitierfähiges Dossier',
+        open12axes: 'Druckbares HTML, PDF & JSON',
+        clone: 'Nicht verfügbar',
+        simple2d: 'Nur statische Grafik'
+      },
+      {
+        label: 'Selbstwahrnehmungs-Spiegel vorab (0 % Verzerrung)',
+        open12axes: 'Enthalten (Ellis & Stimson, 2012)',
+        clone: 'Nicht verfügbar',
+        simple2d: 'Nicht verfügbar'
+      },
+      {
+        label: 'Nachprüfbare Formeln, Gewichte & Open-Source-Repo',
+        open12axes: 'Open Source (GNU AGPLv3)',
+        clone: 'Closed Source',
+        simple2d: 'Teilweise / begrenzt'
+      }
+    ],
+    cta: 'Kalibrierten Test starten'
+  },
+  answersReview: {
+    eyebrow: 'Vollständiges Fragen-Audit',
+    title: 'Alle deine Antworten',
+    subtitle: (answered, variantLabel) =>
+      `Prüfe jede der ${answered} beantworteten Aussagen im Modus ${variantLabel}, inklusive deiner Wahl und des exakten Schubs auf jede Achse.`,
+    summaryVariant: 'Modus',
+    summaryTotal: 'Beantwortet',
+    summaryAllAxes: 'Alle Achsen',
+    summaryAllStances: 'Alle Haltungen',
+    searchPlaceholder: 'Nach Text, Achse oder Pol filtern...',
+    showingCount: (shown, filtered) => `Zeige ${shown} von ${filtered}`,
+    showMore: (step) => `Mehr anzeigen (+${step})`,
+    showAll: (total) => `Alle anzeigen (${total})`,
+    showFewer: 'Weniger anzeigen',
+    noMatchesFilter: 'Keine Antworten entsprechen den aktuellen Filtern.',
+    contextToggle: 'Fragenkontext & Einordnung',
+    agreeLabel: 'Signale bei Zustimmung',
+    disagreeLabel: 'Signale bei Ablehnung',
+    noteLabel: 'Begriffshinweis',
+    sourcesLabel: 'Quellen',
+    neutralImpact: 'Kein Richtungsschub (Neutral · 0 pp)',
+    impactToward: (pole, pts) => `+${pts} pp → ${pole}`,
+    archetypeTitle: 'Selbstzuschreibung & Religion (0 % Gewicht auf den 13 Achsen)',
+    archetypeZeroWeight:
+      'Nach Ellis & Stimson (2012) verändern symbolische und religiöse Angaben deine 13 Achsenwerte nicht — sie steuern nur den Spiegel und Katalogfilter.',
+    sharedUnavailableTitle: 'Einzelne Antworten bleiben privat im ursprünglichen Browser',
+    sharedUnavailableBody:
+      'Aus Datenschutzgründen kodieren geteilte Ergebnislinks nur deine 13 Endprozente. Nach Abschluss des Tests in diesem Browser sind hier alle Antworten prüf- und exportierbar.',
+    sharedRetakeCta: 'Meinen eigenen Test machen',
+    downloadDossierHtml: 'Vollständiges Dossier laden (.html)',
+    downloadDossierJson: 'JSON exportieren',
+    generatingDossier: 'Dossier wird erstellt…'
+  },
   supportTitleEm: 'Unterstütze',
   supportLead:
-    'Polus ist unabhängig und kostenlos. Wenn dir der Test geholfen hat, deine politische Ideologie besser zu verstehen, überlege eine Spende per Pix oder Krypto, damit das Projekt weiterläuft.',
-  supportPrivacyNote: 'Wir sammeln keine Daten. Um zu spenden, ohne dich zu identifizieren, nutze Krypto.',
+    'Polus ist unabhängig, kostenlos und Open Source unter GNU AGPLv3.',
+  supportPrivacyNote: 'Telemetrie läuft nur nach ausdrücklicher Einwilligung gemäß LGPD und geltendem Datenschutzrecht.',
   supportCopy: 'Kopieren',
   supportCopied: 'Kopiert!',
   supportCopyAria: (label) => `Adresse von ${label} kopieren`,

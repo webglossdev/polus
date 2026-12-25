@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { HOME_AXES } from '../../data/homeAxes';
 import { LANG, langPrefix, t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type { CompareProfile, CompareProfiles, QuizResult } from '../../types/quiz';
 import {
   cleanName,
@@ -80,9 +81,15 @@ export function ComparePeoplePage() {
     if (desc) {
       desc.setAttribute(
         'content',
-        LANG === 'pt'
-          ? 'Compare seu resultado de 13 eixos diretamente com o de outra pessoa, eixo por eixo e compatibilidade percentual.'
-          : 'Compare your 13 Axes political result directly against another person axis by axis and view exact compatibility.'
+        pickLocale({
+          pt: 'Compare seu resultado de 13 eixos diretamente com o de outra pessoa, eixo por eixo e compatibilidade percentual.',
+          en: 'Compare your 13 Axes political result directly against another person axis by axis and view exact compatibility.',
+          es: 'Compara tu resultado de 13 ejes directamente con el de otra persona, eje por eje y con compatibilidad porcentual.',
+          de: 'Vergleichen Sie Ihr 13-Achsen-Ergebnis direkt mit einer anderen Person, Achse für Achse inklusive exakter Kompatibilität.',
+          it: 'Confronta il tuo risultato a 13 assi direttamente con quello di un’altra persona, asse per asse con compatibilità percentuale.',
+          ru: 'Сравните ваш результат по 13 осям напрямую с другим человеком — ось за осью и с точной совместимостью.',
+          fr: 'Comparez votre résultat sur 13 axes directement avec celui d’une autre personne, axe par axe avec le taux de compatibilité.',
+        })
       );
     }
   }, []);

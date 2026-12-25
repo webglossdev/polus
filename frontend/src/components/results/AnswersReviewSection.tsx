@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { LANG, langPrefix, t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type { AnswerValue, Axis, AxisResult } from '../../types/quiz';
 import { ANSWER_STANCE_ORDER, buildAnswerReview } from '../../utils/answerReview';
 import type { SavedAnswers } from '../../utils/quizProgress';
@@ -219,9 +220,15 @@ export function AnswersReviewSection({
               {shownItems.map((item) => {
                 const impactText =
                   item.answer === 'NO_OPINION'
-                    ? LANG.startsWith('en')
-                      ? 'No formed opinion · skipped (0% distortion)'
-                      : 'Sem opinião formada · ignorada sem puxar para 50%'
+                    ? pickLocale({
+                        pt: 'Sem opinião formada · ignorada sem puxar para 50%',
+                        en: 'No formed opinion · skipped (0% distortion)',
+                        es: 'Sin opinión formada · omitida (0% de distorsión)',
+                        de: 'Keine feste Meinung · übersprungen (0% Verzerrung)',
+                        it: 'Nessuna opinione formata · saltata (0% distorsione)',
+                        ru: 'Нет сформированного мнения · пропущено (0% искажения)',
+                        fr: 'Aucune opinion arrêtée · ignorée (0 % de distorsion)',
+                      })
                     : item.pushedSide === 'neutral' || !item.pushedPole
                       ? ar.neutralImpact
                       : ar.impactToward(item.pushedPole, item.absImpactPercent.toFixed(1));

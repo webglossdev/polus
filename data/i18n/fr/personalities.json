@@ -4799,5 +4799,285 @@
     "role": "Industriel, soutien d’Hitler",
     "lifespan": "1873–1951",
     "description": "Magnat allemand de l’acier (Vereinigte Stahlwerke) et catholique fervent. Il finança le NSDAP dès les années 1920 ; il rompit avec Hitler en 1939 à cause de la guerre et de la persécution de l’Église, s’enfuit, fut détenu dans des camps de concentration et plus tard condamné à une amende lors de la dénazification."
+  },
+  {
+    "id": "dilma-rousseff",
+    "name": "Dilma Rousseff",
+    "role": "36e Présidente du Brésil & Présidente de la NDB",
+    "lifespan": "1947–",
+    "description": "Économiste et femme politique brésilienne (PT), première femme élue Présidente du Brésil (2011–2016) et présidente de la Nouvelle Banque de développement (BRICS). Mena un agenda néodéveloppementiste élargissant aides sociales et infrastructures publiques.",
+    "imageNote": "Profil vérifié : Dilma Rousseff (FGV CPDOC — Biografia Política de Dilma Rousseff)."
+  },
+  {
+    "id": "marina-silva",
+    "name": "Marina Silva",
+    "role": "Ministre de l’Environnement & Leader Écopolitique",
+    "lifespan": "1958–",
+    "description": "Historienne, écologiste, ancienne sénatrice et Ministre brésilienne de l’Environnement et du Climat, fondatrice de Rede Sustentabilidade. Référence mondiale sur la préservation de l’Amazonie et la gouvernance climatique.",
+    "imageNote": "Profil vérifié : Marina Silva (Senado Federal / Câmara dos Deputados — Atuação Parlamentar de Marina Silva)."
+  },
+  {
+    "id": "luiza-erundina",
+    "name": "Luiza Erundina",
+    "role": "Députée fédérale & Ancienne maire de São Paulo",
+    "lifespan": "1934–",
+    "description": "Travailleuse sociale brésilienne et députée fédérale pendant sept mandats (PSOL), première femme maire de São Paulo (1989–1992). Figure historique du socialisme démocratique, du budget participatif et des droits humains.",
+    "imageNote": "Profil vérifié : Luiza Erundina (Câmara dos Deputados — Votações e Proposições de Luiza Erundina)."
+  },
+  {
+    "id": "marielle-franco",
+    "name": "Marielle Franco",
+    "role": "Sociologue & Conseillère municipale de Rio de Janeiro",
+    "lifespan": "1979–2018",
+    "description": "Sociologue brésilienne et élue municipale de Rio de Janeiro (PSOL) originaire de la Maré. Reconnue pour ses travaux sur la létalité policière, la démilitarisation de la sécurité et la défense des femmes noires et des favelas.",
+    "imageNote": "Profil vérifié : Marielle Franco (Dissertação de Mestrado UFF (2014) — UPP: A redução da favela a três letras)."
+  },
+  {
+    "id": "erika-hilton",
+    "name": "Erika Hilton",
+    "role": "Députée fédérale & Figure des droits civiques",
+    "lifespan": "1992–",
+    "description": "Femme politique et militante brésilienne (PSOL), députée fédérale et cheffe de groupe. Défend la réduction du temps de travail, la fiscalité progressive et les libertés civiques universelles.",
+    "imageNote": "Profil vérifié : Erika Hilton (Câmara dos Deputados — Perfil e Votações Nominais de Erika Hilton)."
+  },
+  {
+    "id": "tabata-amaral",
+    "name": "Tabata Amaral",
+    "role": "Députée fédérale & Politologue",
+    "lifespan": "1993–",
+    "description": "Politologue diplômée de Harvard et députée fédérale de São Paulo (PSB). Incarne un social-libéralisme pragmatique alliant éducation fondée sur les preuves, lutte contre la pauvreté, rigueur budgétaire et réformes de marché.",
+    "imageNote": "Profil vérifié : Tabata Amaral (Câmara dos Deputados — Votações Nominais de Tabata Amaral)."
+  },
+  {
+    "id": "simone-tebet",
+    "name": "Simone Tebet",
+    "role": "Ministre de la Planification & Ancienne sénatrice",
+    "lifespan": "1970–",
+    "description": "Juriste brésilienne, ancienne sénatrice (MDB) et Ministre de la Planification et du Budget. Positionnée au centre démocratique, elle défend règles budgétaires équilibrées, réforme fiscale, équilibre des pouvoirs et dépenses sociales ciblées.",
+    "imageNote": "Profil vérifié : Simone Tebet (Senado Federal — Histórico Legislativo de Simone Tebet)."
+  },
+  {
+    "id": "sonia-guajajara",
+    "name": "Sonia Guajajara",
+    "role": "1re Ministre des Peuples autochtones du Brésil",
+    "lifespan": "1974–",
+    "description": "Cheffe autochtone du peuple Guajajara, députée fédérale et première Ministre des Peuples autochtones du Brésil. Défend la démarcation foncière, l’autodétermination autochtone, la justice climatique et la préservation écologique.",
+    "imageNote": "Profil vérifié : Sonia Guajajara (Câmara dos Deputados — Perfil Parlamentar de Sonia Guajajara)."
+  },
+  {
+    "id": "tereza-cristina",
+    "name": "Tereza Cristina",
+    "role": "Sénatrice & Ancienne ministre de l’Agriculture",
+    "lifespan": "1954–",
+    "description": "Agronome, sénatrice du Mato Grosso do Sul (PP) et ancienne Ministre de l’Agriculture (2019–2022). Figure du Front parlementaire agricole, elle défend la propriété rurale, l’exportation, la dérégulation et les valeurs conservatrices.",
+    "imageNote": "Profil vérifié : Tereza Cristina (Senado Federal — Votações e Atuação de Tereza Cristina)."
+  },
+  {
+    "id": "damares-alves",
+    "name": "Damares Alves",
+    "role": "Sénatrice & Ancienne ministre de la Famille",
+    "lifespan": "1964–",
+    "description": "Pasteure évangélique, avocate, sénatrice brésilienne (Republicanos) et ancienne Ministre de la Famille. Représente le conservatisme chrétien brésilien axé sur les normes familiales traditionnelles et la morale religieuse.",
+    "imageNote": "Profil vérifié : Damares Alves (Senado Federal — Perfil e Votações de Damares Alves)."
+  },
+  {
+    "id": "sueli-carneiro",
+    "name": "Sueli Carneiro",
+    "role": "Philosophe & Fondatrice de Geledés",
+    "lifespan": "1950–",
+    "description": "Philosophe brésilienne, docteure de l’USP et fondatrice de l’institut Geledés. Théoricienne majeure du féminisme noir latino-américain analysant la racialité, l’épistémicide et la justice redistributive.",
+    "imageNote": "Profil vérifié : Sueli Carneiro (Tese de Doutorado USP (2005) — A Construção do Outro como Não-Ser)."
+  },
+  {
+    "id": "lelia-gonzalez",
+    "name": "Lélia Gonzalez",
+    "role": "Anthropologue & Théoricienne de l’Améfricanité",
+    "lifespan": "1935–1994",
+    "description": "Philosophe et anthropologue brésilienne, professeure à la PUC-Rio et cofondatrice du Mouvement noir unifié (MNU). Formula le concept d’améfricanité et l’analyse intersectionnelle de race, classe et genre.",
+    "imageNote": "Profil vérifié : Lélia Gonzalez (Acervo Lélia Gonzalez / Projeto Memória)."
+  },
+  {
+    "id": "bertha-lutz",
+    "name": "Bertha Lutz",
+    "role": "Scientifique, Diplomate & Suffragiste",
+    "lifespan": "1894–1976",
+    "description": "Biologiste, juriste, députée fédérale et diplomate brésilienne. Mena le combat pour le suffrage féminin au Brésil (1932) et joua un rôle clé en 1945 pour inscrire l’égalité des sexes dans la Charte de l’ONU.",
+    "imageNote": "Profil vérifié : Bertha Lutz (Arquivo Nacional / Senado Federal — Bertha Lutz e a Carta da ONU)."
+  },
+  {
+    "id": "maria-da-conceicao-tavares",
+    "name": "Maria da Conceição Tavares",
+    "role": "Économiste structuraliste & Ancienne députée",
+    "lifespan": "1930–2024",
+    "description": "Économiste luso-brésilienne, professeure à l’Unicamp et l’UFRJ, chercheuse à la CEPALC et députée fédérale. Figure majeure du structuralisme économique et du développementisme latino-américain.",
+    "imageNote": "Profil vérifié : Maria da Conceição Tavares (CEPAL / Unicamp — Obra Econômica de Maria da Conceição Tavares)."
+  },
+  {
+    "id": "rosa-luxemburgo",
+    "name": "Rosa Luxemburg",
+    "role": "Théoricienne marxiste & Cofondatrice spartakiste",
+    "lifespan": "1871–1919",
+    "description": "Théoricienne marxiste polono-allemande, économiste et cofondatrice de la Ligue spartakiste. Défendit un socialisme révolutionnaire de conseils ouvriers critiquant réformisme et centralisme bolchevique.",
+    "imageNote": "Profil vérifié : Rosa Luxemburg (Marxists Internet Archive — Rosa Luxemburg Collected Works)."
+  },
+  {
+    "id": "hannah-arendt",
+    "name": "Hannah Arendt",
+    "role": "Philosophe politique & Théoricienne du totalitarisme",
+    "lifespan": "1906–1975",
+    "description": "Philosophe politique d’origine allemande majeure du XXe siècle. Analysa les origines des totalitarismes nazi et stalinien, la pluralité humaine et le républicanisme civique délibératif.",
+    "imageNote": "Profil vérifié : Hannah Arendt (Stanford Encyclopedia of Philosophy — Hannah Arendt)."
+  },
+  {
+    "id": "simone-de-beauvoir",
+    "name": "Simone de Beauvoir",
+    "role": "Philosophe existentialiste & Autrice du Deuxième Sexe",
+    "lifespan": "1908–1986",
+    "description": "Philosophe existentialiste et écrivaine française. Le Deuxième Sexe (1949) fonda la philosophie féministe contemporaine, analysant la construction sociale du genre avec liberté existentielle et socialisme.",
+    "imageNote": "Profil vérifié : Simone de Beauvoir (Stanford Encyclopedia of Philosophy — Simone de Beauvoir)."
+  },
+  {
+    "id": "emma-goldman",
+    "name": "Emma Goldman",
+    "role": "Théoricienne anarcho-communiste & Militante",
+    "lifespan": "1869–1940",
+    "description": "Philosophe et militante anarcho-communiste. A pionnièrement uni anarchisme, émancipation des femmes, liberté d’expression, antimilitarisme et critique du capitalisme comme du pouvoir bolchevique.",
+    "imageNote": "Profil vérifié : Emma Goldman (UC Berkeley Emma Goldman Papers Project & Anarchist Archive)."
+  },
+  {
+    "id": "ayn-rand",
+    "name": "Ayn Rand",
+    "role": "Philosophe & Fondatrice de l’objectivisme",
+    "lifespan": "1905–1982",
+    "description": "Philosophe et romancière américano-russe, fondatrice de l’objectivisme. Défendit l’égoïsme rationnel, la propriété privée absolue, la raison laïque et le capitalisme laissez-faire pur sous État veilleur de nuit.",
+    "imageNote": "Profil vérifié : Ayn Rand (Stanford Encyclopedia of Philosophy — Ayn Rand)."
+  },
+  {
+    "id": "margaret-thatcher",
+    "name": "Margaret Thatcher",
+    "role": "Première ministre du Royaume-Uni (1979–1990)",
+    "lifespan": "1925–2013",
+    "description": "Femme d’État conservatrice britannique et première femme Première ministre du Royaume-Uni. Définit le thatchérisme par privatisations, dérégulation financière, monétarisme, encadrement syndical, morale traditionnelle et euroscepticisme.",
+    "imageNote": "Profil vérifié : Margaret Thatcher (Margaret Thatcher Foundation — Complete Public Speeches & Archive)."
+  },
+  {
+    "id": "angela-merkel",
+    "name": "Angela Merkel",
+    "role": "Chancelière d’Allemagne (2005–2021)",
+    "lifespan": "1954–",
+    "description": "Physicienne et femme d’État chrétienne-démocrate (CDU), Chancelière fédérale de 2005 à 2021. Gouverna par un pragmatisme d’économie sociale de marché, intégration européenne, discipline budgétaire et diplomatie multilatérale.",
+    "imageNote": "Profil vérifié : Angela Merkel (MARPOR & Chapel Hill Expert Survey — German CDU under Merkel)."
+  },
+  {
+    "id": "elinor-ostrom",
+    "name": "Elinor Ostrom",
+    "role": "1re Femme Nobel d’économie & Théoricienne des communs",
+    "lifespan": "1933–2012",
+    "description": "Économiste politique américaine, première femme Prix Nobel d’économie (2009). Démontra empiriquement comment des communautés gèrent durablement les biens communs via une gouvernance polycentrique hors tout-État ou privatisation.",
+    "imageNote": "Profil vérifié : Elinor Ostrom (Nobel Prize Lecture (2009) — Beyond Markets and States: Polycentric Governance)."
+  },
+  {
+    "id": "joan-robinson",
+    "name": "Joan Robinson",
+    "role": "Économiste post-keynésienne de Cambridge",
+    "lifespan": "1903–1983",
+    "description": "Économiste britannique à Cambridge et pionnière du post-keynésianisme. Formula concurrence imparfaite et monopsone du travail, anima la controverse des deux Cambridge et défendit le plein emploi.",
+    "imageNote": "Profil vérifié : Joan Robinson (HET / Cambridge Economics Archive — Joan Violet Robinson)."
+  },
+  {
+    "id": "mariana-mazzucato",
+    "name": "Mariana Mazzucato",
+    "role": "Économiste & Théoricienne de l’État entrepreneur",
+    "lifespan": "1968–",
+    "description": "Économiste italo-américaine et professeure à l’UCL. Mit en lumière l’investissement public à haut risque derrière technologies fondatrices et énergie propre, prônant une politique industrielle par missions.",
+    "imageNote": "Profil vérifié : Mariana Mazzucato (UCL Institute for Innovation and Public Purpose (IIPP))."
+  },
+  {
+    "id": "claudia-goldin",
+    "name": "Claudia Goldin",
+    "role": "Économiste à Harvard & Prix Nobel 2023",
+    "lifespan": "1946–",
+    "description": "Historienne de l’économie et professeure à Harvard, Prix Nobel d’économie 2023. Mit au jour l’évolution historique du travail des femmes et les causes structurelles des écarts salariaux.",
+    "imageNote": "Profil vérifié : Claudia Goldin (Nobel Prize in Economic Sciences 2023 — Claudia Goldin Research Summary)."
+  },
+  {
+    "id": "indira-gandhi",
+    "name": "Indira Gandhi",
+    "role": "Première ministre de l’Inde (1966–77, 1980–84)",
+    "lifespan": "1917–1984",
+    "description": "Femme d’État indienne et Première ministre. Nationalisa de grandes banques, impulsa la Révolution verte, mena la guerre de 1971 pour le Bangladesh et concentra le pouvoir durant l’État d’urgence (1975–1977).",
+    "imageNote": "Profil vérifié : Indira Gandhi (V-Dem Historical India Dataset (1966–1984))."
+  },
+  {
+    "id": "golda-meir",
+    "name": "Golda Meir",
+    "role": "Première ministre d’Israël (1969–1974)",
+    "lifespan": "1898–1978",
+    "description": "Femme politique du sionisme travailliste, signataire de la Déclaration d’indépendance d’Israël et 4e Première ministre. Allia État-providence coopératif et dissuasion militaire inflexible.",
+    "imageNote": "Profil vérifié : Golda Meir (Knesset Official Archive — Golda Meir Parliamentary Record)."
+  },
+  {
+    "id": "jacinda-ardern",
+    "name": "Jacinda Ardern",
+    "role": "Première ministre de Nouvelle-Zélande (2017–2023)",
+    "lifespan": "1980–",
+    "description": "Femme politique travailliste et 40e Première ministre de Nouvelle-Zélande. Gouverna en sociale-démocrate progressiste avec budget du bien-être, contrôle strict des armes et loi climat zéro émission nette.",
+    "imageNote": "Profil vérifié : Jacinda Ardern (MARPOR New Zealand Labour Party Dataset (2017–2020))."
+  },
+  {
+    "id": "giorgia-meloni",
+    "name": "Giorgia Meloni",
+    "role": "Présidente du Conseil des ministres d’Italie (2022–)",
+    "lifespan": "1977–",
+    "description": "Femme politique italienne, cheffe de Fratelli d’Italia (FdI) et première femme à diriger le gouvernement italien. Allie national-conservatisme culturel et fermeté frontalière à l’atlantisme pro-OTAN et au pragmatisme budgétaire européen.",
+    "imageNote": "Profil vérifié : Giorgia Meloni (Chapel Hill Expert Survey (CHES) — Fratelli d'Italia Profile)."
+  },
+  {
+    "id": "alexandria-ocasio-cortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "role": "Représentante américaine & Porte-parole du Green New Deal",
+    "lifespan": "1989–",
+    "description": "Élue américaine de New York (Parti démocrate / DSA). Figure marquante du socialisme démocratique américain, elle défend Medicare for All, le Green New Deal, la taxation des hauts patrimoines et la réforme pénale.",
+    "imageNote": "Profil vérifié : Alexandria Ocasio-Cortez (Voteview / U.S. Congress Roll-Call Record — Alexandria Ocasio-Cortez)."
+  },
+  {
+    "id": "michelle-bachelet",
+    "name": "Michelle Bachelet",
+    "role": "Présidente du Chili & Haute-Commissaire de l’ONU",
+    "lifespan": "1951–",
+    "description": "Médecin et femme d’État socialiste chilienne, deux fois Présidente du Chili et ancienne Haute-Commissaire de l’ONU aux droits de l’homme. Promut solidarité des retraites, gratuité universitaire, parité et droits humains multilatéraux.",
+    "imageNote": "Profil vérifié : Michelle Bachelet (Biblioteca del Congreso Nacional de Chile — Reseña Biográfica de Michelle Bachelet)."
+  },
+  {
+    "id": "cristina-kirchner",
+    "name": "Cristina Fernández de Kirchner",
+    "role": "Présidente d’Argentine (2007–2015)",
+    "lifespan": "1953–",
+    "description": "Juriste et femme politique péroniste argentine, Présidente (2007–2015) et Vice-présidente (2019–2023). Incarnant le kirchnérisme, elle renationalisa YPF et les caisses de retraite, taxa les exportations et élargit droits civils et transferts sociaux.",
+    "imageNote": "Profil vérifié : Cristina Fernández de Kirchner (V-Dem & MARPOR Argentina Frente para la Victoria Dataset)."
+  },
+  {
+    "id": "ellen-johnson-sirleaf",
+    "name": "Ellen Johnson Sirleaf",
+    "role": "Présidente du Liberia & Prix Nobel de la paix 2011",
+    "lifespan": "1938–",
+    "description": "Économiste formée à Harvard et femme d’État libérienne, première cheffe d’État élue d’Afrique (2006–2018) et Nobel de la paix 2011. Conduisit reconstruction institutionnelle d’après-guerre, allègement de dette et scolarisation primaire universelle.",
+    "imageNote": "Profil vérifié : Ellen Johnson Sirleaf (Nobel Peace Prize 2011 — Ellen Johnson Sirleaf Biographical & Policy Record)."
+  },
+  {
+    "id": "mary-wollstonecraft",
+    "name": "Mary Wollstonecraft",
+    "role": "Philosophe des Lumières & Pionnière du féminisme",
+    "lifespan": "1759–1797",
+    "description": "Philosophe et écrivaine britannique des Lumières. Dans Défense des droits de la femme (1792), elle critiqua aristocratie héréditaire et monarchie, prônant républicanisme civique, instruction publique universelle et égalité rationnelle des sexes.",
+    "imageNote": "Profil vérifié : Mary Wollstonecraft (Stanford Encyclopedia of Philosophy — Mary Wollstonecraft)."
+  },
+  {
+    "id": "angela-davis",
+    "name": "Angela Davis",
+    "role": "Philosophe & Théoricienne de l’abolitionnisme pénal",
+    "lifespan": "1944–",
+    "description": "Philosophe marxiste américaine, professeure émérite à l’UC Santa Cruz et militante des droits civiques. Analysa l’intersection race-genre-classe et formula la critique fondatrice du complexe carcéral-industriel.",
+    "imageNote": "Profil vérifié : Angela Davis (UC Santa Cruz Feminist Studies & History of Consciousness Archive)."
   }
 ]

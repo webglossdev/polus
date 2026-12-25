@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from 'react';
 import { INTL_LOCALE, LANG, t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import type {
   Axis,
   AxisOutlier,
@@ -59,7 +60,106 @@ export function PdfReport({
   savedAnswers = null,
   selfPrediction = null
 }: PdfReportProps) {
-  const isEn = !LANG.toLowerCase().startsWith('pt');
+  const ui = pickLocale({
+    pt: {
+      sourcesTitle: 'Justificativas Científicas & Fontes Primárias',
+      appendixToc: (n: number) => `Apêndice — Todas as ${n} Respostas`,
+      appendixFull: (n: number) => `Apêndice — Todas as ${n} Suas Respostas`,
+      topIdeology: 'Ideologia principal',
+      topPersonality: 'Personalidade principal',
+      topCountry: 'País principal',
+      topParty: 'Partido principal',
+      coherence: 'Coerência:',
+      selfPredTitle: 'Autopercepção Declarada Antes do Quiz',
+      selfPredCompat: 'Compatibilidade medida da ideologia declarada:',
+      bibTitle: 'Fontes Primárias de Calibração',
+      archetypesTitle: 'Arquétipos & Religião (peso 0%)'
+    },
+    en: {
+      sourcesTitle: 'Scientific Justifications & Primary Sources',
+      appendixToc: (n: number) => `Appendix — All ${n} Answers`,
+      appendixFull: (n: number) => `Appendix — All ${n} Answered Questions`,
+      topIdeology: 'Top Ideology',
+      topPersonality: 'Top Personality',
+      topCountry: 'Top Country',
+      topParty: 'Top Party',
+      coherence: 'Coherence:',
+      selfPredTitle: 'Pre-Quiz Self-Perception',
+      selfPredCompat: 'Declared ideology measured compatibility:',
+      bibTitle: 'Primary Calibration Sources',
+      archetypesTitle: 'Symbolic Archetypes & Religion (0% axis weight)'
+    },
+    es: {
+      sourcesTitle: 'Justificaciones Científicas y Fuentes Primarias',
+      appendixToc: (n: number) => `Apéndice — Todas las ${n} Respuestas`,
+      appendixFull: (n: number) => `Apéndice — Todas tus ${n} Respuestas`,
+      topIdeology: 'Ideología principal',
+      topPersonality: 'Personalidad principal',
+      topCountry: 'País principal',
+      topParty: 'Partido principal',
+      coherence: 'Coherencia:',
+      selfPredTitle: 'Autopercepción Declarada Antes del Test',
+      selfPredCompat: 'Compatibilidad medida de la ideología declarada:',
+      bibTitle: 'Fuentes Primarias de Calibración',
+      archetypesTitle: 'Arquetipos Simbólicos y Religión (peso 0%)'
+    },
+    de: {
+      sourcesTitle: 'Wissenschaftliche Belege & Primärquellen',
+      appendixToc: (n: number) => `Anhang — Alle ${n} Antworten`,
+      appendixFull: (n: number) => `Anhang — Alle ${n} beantworteten Fragen`,
+      topIdeology: 'Haupt-Ideologie',
+      topPersonality: 'Haupt-Persönlichkeit',
+      topCountry: 'Haupt-Land',
+      topParty: 'Haupt-Partei',
+      coherence: 'Kohärenz:',
+      selfPredTitle: 'Selbsteinschätzung vor dem Test',
+      selfPredCompat: 'Gemessene Kompatibilität der gewählten Ideologie:',
+      bibTitle: 'Primäre Kalibrierungsquellen',
+      archetypesTitle: 'Symbolische Archetypen & Religion (0 % Gewicht)'
+    },
+    it: {
+      sourcesTitle: 'Giustificazioni Scientifiche e Fonti Primarie',
+      appendixToc: (n: number) => `Appendice — Tutte le ${n} Risposte`,
+      appendixFull: (n: number) => `Appendice — Tutte le ${n} Domande`,
+      topIdeology: 'Ideologia principale',
+      topPersonality: 'Personalità principale',
+      topCountry: 'Paese principale',
+      topParty: 'Partito principale',
+      coherence: 'Coerenza:',
+      selfPredTitle: 'Autopercezione Dichiarata Prima del Test',
+      selfPredCompat: 'Compatibilità misurata dell’ideologia dichiarata:',
+      bibTitle: 'Fonti Primarie di Calibrazione',
+      archetypesTitle: 'Archetipi Simbolici e Religione (peso 0%)'
+    },
+    ru: {
+      sourcesTitle: 'Научные обоснования и первоисточники',
+      appendixToc: (n: number) => `Приложение — Все ${n} ответов`,
+      appendixFull: (n: number) => `Приложение — Все ${n} вопросов с ответами`,
+      topIdeology: 'Ведущая идеология',
+      topPersonality: 'Ведущий деятель',
+      topCountry: 'Ближайшая страна',
+      topParty: 'Ближайшая партия',
+      coherence: 'Согласованность:',
+      selfPredTitle: 'Самооценка до начала теста',
+      selfPredCompat: 'Измеренная совместимость заявленной идеологии:',
+      bibTitle: 'Первоисточники калибровки',
+      archetypesTitle: 'Символические архетипы и религия (вес 0%)'
+    },
+    fr: {
+      sourcesTitle: 'Justifications Scientifiques & Sources Primaires',
+      appendixToc: (n: number) => `Annexe — Toutes les ${n} Réponses`,
+      appendixFull: (n: number) => `Annexe — L’ensemble des ${n} Réponses`,
+      topIdeology: 'Idéologie principale',
+      topPersonality: 'Personnalité principale',
+      topCountry: 'Pays principal',
+      topParty: 'Parti principal',
+      coherence: 'Cohérence :',
+      selfPredTitle: 'Autoperception Déclarée Avant le Test',
+      selfPredCompat: 'Compatibilité mesurée de l’idéologie déclarée :',
+      bibTitle: 'Sources Primaires de Calibration',
+      archetypesTitle: 'Archétypes Symboliques & Religion (poids 0 %)'
+    }
+  });
   const dossier = buildCompleteDossier({
     result,
     axes,
@@ -94,10 +194,8 @@ export function PdfReport({
     t.otherMatches,
     ...(compass ? [t.compassTitle] : []),
     ...(premium ? [P.axisTitle, P.disagreeTitle, P.governmentTitle, P.timelineTitle, P.countriesTitle] : []),
-    isEn ? 'Scientific Justifications & Primary Sources' : 'Justificativas Científicas & Fontes Primárias',
-    ...(answerGroups.length > 0
-      ? [isEn ? `Appendix — All ${answerReview?.totalAnswered ?? 0} Answers` : `Apêndice — Todas as ${answerReview?.totalAnswered ?? 0} Respostas`]
-      : [])
+    ui.sourcesTitle,
+    ...(answerGroups.length > 0 ? [ui.appendixToc(answerReview?.totalAnswered ?? 0)] : [])
   ];
   const today = new Date().toLocaleDateString(INTL_LOCALE[LANG], {
     day: 'numeric',
@@ -426,9 +524,7 @@ export function PdfReport({
 
         <section className="rp-flow">
           <PageHeader topName={top.name} />
-          <SectionHead
-            title={isEn ? 'Scientific Justifications & Primary Sources' : 'Justificativas Científicas & Fontes Primárias'}
-          />
+          <SectionHead title={ui.sourcesTitle} />
           <p className="intro">
             {dossier.metadata.framework} — {dossier.metadata.archetypePolicy.scientificBasis}
           </p>
@@ -436,19 +532,19 @@ export function PdfReport({
           <div className="rp-src-grid">
             {[
               {
-                kind: isEn ? 'Top Ideology' : 'Ideologia principal',
+                kind: ui.topIdeology,
                 name: dossier.matches.topIdeology.name,
                 pct: dossier.matches.topIdeology.compatibility,
                 audit: dossier.matches.topIdeology.practiceAudit
               },
               {
-                kind: isEn ? 'Top Personality' : 'Personalidade principal',
+                kind: ui.topPersonality,
                 name: dossier.matches.topPersonality.name,
                 pct: dossier.matches.topPersonality.compatibility,
                 audit: dossier.matches.topPersonality.practiceAudit
               },
               {
-                kind: isEn ? 'Top Country' : 'País principal',
+                kind: ui.topCountry,
                 name: dossier.matches.topCountry.name,
                 pct: dossier.matches.topCountry.compatibility,
                 audit: dossier.matches.topCountry.practiceAudit
@@ -456,7 +552,7 @@ export function PdfReport({
               ...(dossier.matches.topParty
                 ? [
                     {
-                      kind: isEn ? 'Top Party' : 'Partido principal',
+                      kind: ui.topParty,
                       name: dossier.matches.topParty.name,
                       pct: dossier.matches.topParty.compatibility,
                       audit: dossier.matches.topParty.practiceAudit
@@ -475,7 +571,7 @@ export function PdfReport({
                   <>
                     <p className="rp-src-summary">
                       <b>
-                        {isEn ? 'Coherence:' : 'Coerência:'} {Math.round(item.audit.coherenceScore)}%
+                        {ui.coherence} {Math.round(item.audit.coherenceScore)}%
                       </b>{' '}
                       — {item.audit.practiceSummary}
                     </p>
@@ -497,7 +593,7 @@ export function PdfReport({
           {dossier.selfPerception.declared.hasPrediction && (
             <div className="rp-src-card rp-src-self">
               <div className="rp-src-head">
-                <small>{isEn ? 'Pre-Quiz Self-Perception' : 'Autopercepção Declarada Antes do Quiz'}</small>
+                <small>{ui.selfPredTitle}</small>
                 <strong>
                   {dossier.selfPerception.declared.ideologyComparison?.declaredName ??
                     dossier.selfPerception.declared.spectrumComparison?.declaredLabel ??
@@ -506,7 +602,7 @@ export function PdfReport({
               </div>
               {dossier.selfPerception.declared.ideologyComparison && (
                 <p className="rp-src-summary">
-                  {isEn ? 'Declared ideology measured compatibility:' : 'Compatibilidade medida da ideologia declarada:'}{' '}
+                  {ui.selfPredCompat}{' '}
                   {Math.round(dossier.selfPerception.declared.ideologyComparison.compatibility)}% (#
                   {dossier.selfPerception.declared.ideologyComparison.rank}/
                   {dossier.selfPerception.declared.ideologyComparison.totalIdeologies}).
@@ -523,7 +619,7 @@ export function PdfReport({
           )}
 
           <div className="rp-src-bib">
-            <b>{isEn ? 'Primary Calibration Sources' : 'Fontes Primárias de Calibração'}</b>
+            <b>{ui.bibTitle}</b>
             <ol className="rp-src-list">
               {dossier.bibliography.slice(0, 24).map((bib, bIdx) => (
                 <li key={`${bib.title}-${bIdx}`}>
@@ -539,13 +635,7 @@ export function PdfReport({
         {answerGroups.length > 0 && (
           <section className="rp-flow">
             <PageHeader topName={top.name} />
-            <SectionHead
-              title={
-                isEn
-                  ? `Appendix — All ${answerReview?.totalAnswered ?? 0} Answered Questions`
-                  : `Apêndice — Todas as ${answerReview?.totalAnswered ?? 0} Suas Respostas`
-              }
-            />
+            <SectionHead title={ui.appendixFull(answerReview?.totalAnswered ?? 0)} />
             {answerGroups.map((group) => (
               <div className="rp-ans-group" key={group.axisId}>
                 <h4>
@@ -571,7 +661,7 @@ export function PdfReport({
             ))}
             {answerReview && answerReview.archetypes.length > 0 && (
               <div className="rp-ans-group">
-                <h4>{isEn ? 'Symbolic Archetypes & Religion (0% axis weight)' : 'Arquétipos & Religião (peso 0%)'}</h4>
+                <h4>{ui.archetypesTitle}</h4>
                 <div className="rp-ans-grid">
                   {answerReview.archetypes.map((arch) => (
                     <div className="rp-ans-row" key={arch.questionId}>

@@ -1,5 +1,6 @@
 import { useState, type CSSProperties, type ReactNode } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
+import { pickLocale } from '../../i18n/pickLocale';
 import '../../styles/observatory-results.css';
 import { ideologyColorByKey, resolveIdeologyColor, type IdeologyColorKey } from '../../utils/ideologyColors';
 import type { Axis } from '../../types/quiz';
@@ -263,7 +264,15 @@ export function SocialStrip({ cells, markers }: { cells: string[]; markers: Comp
 export function PoliticalCompassSection({ position, category, moralAxis, footer }: PoliticalCompassSectionProps) {
   const { right, authoritarian, traditional } = position;
   const [isInfoOpen, setIsInfoOpen] = useState(false);
-  const isEn = LANG.startsWith('en');
+  const compassEyebrow = pickLocale({
+    pt: 'PLANO DE COORDENADAS · 2D + EIXO MORAL',
+    en: 'OBSIDIAN COORDINATE PLANE · 2D + MORAL AXIS',
+    es: 'PLANO DE COORDENADAS · 2D + EJE MORAL',
+    de: 'KOORDINATENEBENE · 2D + MORALACHSE',
+    it: 'PIANO DI COORDINATE · 2D + ASSE MORALE',
+    ru: 'КООРДИНАТНАЯ ПЛОСКОСТЬ · 2D + МОРАЛЬНАЯ ОСЬ',
+    fr: 'PLAN DE COORDONNÉES · 2D + AXE MORAL'
+  });
   const { spectrum, centerSideKey, centerLabel, markerColor, social, stripCells, socialColor, noteHint, region } = compassView(
     position,
     category,
@@ -280,7 +289,7 @@ export function PoliticalCompassSection({ position, category, moralAxis, footer 
           aria-label={t.compassInfo.aria}
           onClick={() => setIsInfoOpen(true)}
         >
-          <p className="e-eyebrow">{isEn ? 'OBSIDIAN COORDINATE PLANE · 2D + MORAL AXIS' : 'PLANO DE COORDENADAS · 2D + EIXO MORAL'}</p>
+          <p className="e-eyebrow">{compassEyebrow}</p>
           <h2>{t.compassTitle}</h2>
 
           <div className="e-compass-body">

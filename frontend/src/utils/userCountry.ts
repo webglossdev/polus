@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
+import { pickLocale } from '../i18n/pickLocale';
 import type { QuestionContextRegion, QuestionHelp } from '../types/quiz';
 import { hasConsent } from './consent';
 import { saveNationalCountry, type NationalCountryId } from './localScope';
@@ -80,7 +81,31 @@ export function getUserCountryOption(id: UserCountryId): UserCountryOption {
 
 export function getUserCountryLabel(id: UserCountryId, lang: string): string {
   const opt = getUserCountryOption(id);
-  return lang.toLowerCase().startsWith('pt') ? opt.labelPt : opt.labelEn;
+  const loc = lang.toLowerCase().slice(0, 2);
+  if (loc === 'pt') return opt.labelPt;
+  if (loc === 'en') return opt.labelEn;
+  if (opt.id === 'outro') {
+    return pickLocale(
+      {
+        pt: 'Outro país / Internacional',
+        en: 'Other country / International',
+        es: 'Otro país / Internacional',
+        de: 'Anderes Land / International',
+        it: 'Altro paese / Internazionale',
+        ru: 'Другая страна / Международный',
+        fr: 'Autre pays / International'
+      },
+      lang
+    );
+  }
+  try {
+    const intlTag = loc === 'es' ? 'es' : `${loc}-${loc.toUpperCase()}`;
+    const display = new Intl.DisplayNames([intlTag, 'en'], { type: 'region' }).of(opt.isoCode);
+    if (display) return display;
+  } catch {
+    // fallback to EN
+  }
+  return opt.labelEn;
 }
 
 export function mapIsoCodeToUserCountry(isoCode: string | null | undefined): UserCountryId | null {
