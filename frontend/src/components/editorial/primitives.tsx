@@ -63,7 +63,7 @@ export function SiteFooter({ onNavigateLegal }: { onNavigateLegal?: (kind: 'priv
     ...(PARTIES_ENABLED ? [{ label: t.navParties, href: `${base}/parties` }] : []),
     { label: t.navCountries, href: `${base}/countries` },
     { label: t.navCompare, href: `${base}/compare` },
-    { label: dataObservatoryLabels[LANG] ?? 'Data Observatory', href: LANG === 'pt' ? '/dados' : '/en/data' }
+    { label: dataObservatoryLabels[LANG] ?? 'Data Observatory', href: LANG === 'pt' ? '/dados' : `${base}/data` }
   ];
   return (
     <footer className="ed e-foot">

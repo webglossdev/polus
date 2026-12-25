@@ -155,5 +155,6 @@ export function pairCompatibility(first: number[], second: number[]): number {
 
 /** Vetor médio das duas pessoas, para achar a ideologia que têm em comum. */
 export function midpoint(first: number[], second: number[]): number[] {
-  return first.map((value, index) => round1((value + second[index]) / 2));
+  const len = Math.min(first.length, second.length);
+  return first.slice(0, len).map((value, index) => round1((value + second[index]) / 2));
 }

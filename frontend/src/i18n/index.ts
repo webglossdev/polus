@@ -27,12 +27,20 @@ const normalizePath = (pathname: string): string => pathname.replace(/\.html$/, 
 
 export function langForcedByPath(pathname: string): Lang | null {
   const path = normalizePath(pathname);
-  if (path === '/en/how-it-works' || path === '/how-it-works') return 'en';
-  if (path === '/como-funciona') return 'pt';
-  if (path === '/en/data' || path === '/data') return 'en';
-  if (path === '/dados') return 'pt';
+  if (path === '/como-funciona' || path === '/dados') return 'pt';
+  if (path === '/how-it-works' || path === '/data') return 'en';
   for (const lang of PREFIXED_LANGS) {
-    if (path === `/${lang}` || path === `/${lang}/compare`) return lang;
+    if (
+      path === `/${lang}` ||
+      path === `/${lang}/compare` ||
+      path === `/${lang}/how-it-works` ||
+      path === `/${lang}/data` ||
+      path === `/${lang}/privacy` ||
+      path === `/${lang}/terms` ||
+      path === `/${lang}/results`
+    ) {
+      return lang;
+    }
   }
   if (path === '/br' || path === '/compare') return 'pt';
   return null;
@@ -41,11 +49,17 @@ export function langForcedByPath(pathname: string): Lang | null {
 /** Caminho equivalente no outro idioma, para o toggle; null quando o idioma não vem do caminho. */
 export function langSwitchPath(pathname: string, lang: Lang): string | null {
   const path = normalizePath(pathname);
-  if (path === '/como-funciona' || path === '/how-it-works' || path === '/en/how-it-works') {
-    return lang === 'pt' ? '/como-funciona' : '/en/how-it-works';
+  if (path === '/como-funciona' || path === '/how-it-works' || PREFIXED_LANGS.some((code) => path === `/${code}/how-it-works`)) {
+    return lang === 'pt' ? '/como-funciona' : `/${lang}/how-it-works`;
   }
-  if (path === '/dados' || path === '/data' || path === '/en/data') {
-    return lang === 'pt' ? '/dados' : '/en/data';
+  if (path === '/dados' || path === '/data' || PREFIXED_LANGS.some((code) => path === `/${code}/data`)) {
+    return lang === 'pt' ? '/dados' : `/${lang}/data`;
+  }
+  if (PREFIXED_LANGS.some((code) => path === `/${code}/privacy`)) {
+    return lang === 'pt' ? '/privacy' : `/${lang}/privacy`;
+  }
+  if (PREFIXED_LANGS.some((code) => path === `/${code}/terms`)) {
+    return lang === 'pt' ? '/terms' : `/${lang}/terms`;
   }
   if (path === '/compare' || PREFIXED_LANGS.some((code) => path === `/${code}/compare`)) return `${langPrefix(lang)}/compare`;
   if (path === '/br' || PREFIXED_LANGS.some((code) => path === `/${code}`)) return lang === 'pt' ? '/br' : `/${lang}`;
@@ -62,7 +76,7 @@ export function resolveLang(): Lang {
   }
   // No link curto de resultado (/r, do QR code) o idioma vai como "l" para o link ficar menor.
   const query = new URLSearchParams(window.location.search);
-  const fromUrl = query.get('lang') ?? (normalizePath(window.location.pathname) === '/r' ? query.get('l') : null);
+  const fromUrl = query.get('lang') ?? (/\/r$/.test(normalizePath(window.location.pathname)) ? query.get('l') : null);
   if (isLang(fromUrl)) {
     window.localStorage.setItem(STORAGE_KEY, fromUrl);
     return fromUrl;

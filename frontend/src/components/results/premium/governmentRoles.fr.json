@@ -32,7 +32,7 @@
         "right": "{name} veillerait à ce que les États et les villes suivent la ligne du gouvernement central, parlant d’une seule voix à l’étranger et empêchant les régions de mener des accords ou des politiques parallèles.",
         "balanced": "{name} coordonnerait le dialogue avec les gouverneurs et les maires, respectant l’autonomie locale sur les affaires régionales tout en gardant une position nationale unique dans les relations extérieures."
       },
-      "diplomacia": {
+      "geopolitica": {
         "left": "{name} ferait de la force militaire le fondement de la politique étrangère, avec de fortes forces armées, une industrie de défense nationale et une dissuasion crédible face à toute menace.",
         "right": "{name} épuiserait le dialogue avant tout recours à la force et soutiendrait les accords de désarmement, la médiation de l’ONU et les juridictions internationales, quitte à faire des concessions.",
         "balanced": "{name} combinerait une défense bien préparée et une diplomatie active, négociant chaque fois que possible mais sans jamais renoncer à la capacité militaire nécessaire pour dissuader les attaques."
@@ -67,10 +67,15 @@
         "right": "{name} réduirait les droits de douane et les barrières, signerait des accords de libre-échange et accepterait la concurrence étrangère pour faire baisser les prix et attirer les investissements.",
         "balanced": "{name} ouvrirait graduellement le commerce, réduisant les droits de douane là où le gain est clair et maintenant une protection temporaire pour les secteurs qui ne peuvent pas encore concurrencer."
       },
-      "tecnologia": {
-        "left": "{name} miserait sur une croissance rapide, encourageant l’innovation, l’automatisation et la production à grande échelle, acceptant des coûts environnementaux en échange de revenus et d’emplois.",
-        "right": "{name} userait des impôts et des incitations pour favoriser les pratiques durables, taxant ce qui pollue et acceptant une croissance plus lente au nom de la préservation.",
-        "balanced": "{name} combinerait des incitations à l’innovation et des règles environnementales claires, visant à croître sans épuiser les ressources naturelles du pays."
+      "ecologia": {
+        "left": "{name} userait des impôts et des incitations pour favoriser les pratiques durables, taxant les émissions et acceptant une croissance plus lente au nom de la préservation.",
+        "right": "{name} miserait sur une croissance économique rapide, une énergie abondante et bon marché et une production à grande échelle, acceptant des coûts environnementaux en échange de revenus et d’emplois.",
+        "balanced": "{name} combinerait des objectifs productifs et des règles environnementales claires, visant à croître sans épuiser les ressources naturelles du pays."
+      },
+      "tecnociencia": {
+        "left": "{name} accélérerait l’investissement dans l’intelligence artificielle, l’automatisation et la recherche de pointe avec des règles agiles pour multiplier la productivité.",
+        "right": "{name} appliquerait le principe de précaution à l’automatisation rapide et aux nouvelles technologies, exigeant des audits et une transition lente pour protéger l’emploi et la sécurité.",
+        "balanced": "{name} encouragerait l’innovation technologique avec des garde-fous graduels, équilibrant gains de productivité, protection sociale et maîtrise des risques."
       }
     }
   },
@@ -87,10 +92,15 @@
         "right": "{name} ferait place à la foi dans l’éducation des élèves, valorisant la transmission des traditions religieuses et le rôle des communautés de foi dans l’éducation.",
         "balanced": "{name} traiterait la religion comme un sujet de culture et d’histoire, respectant la foi des familles sans faire de l’école un lieu de prédication ni d’attaque contre la croyance."
       },
-      "tecnologia": {
-        "left": "{name} placerait la science, la programmation, l’intelligence artificielle et la recherche au centre du programme, préparant les élèves à une économie de plus en plus automatisée.",
-        "right": "{name} inclurait dans le programme l’éducation à l’environnement et à la vie durable, enseignant le lien entre développement et préservation et valorisant les savoirs liés à la terre.",
-        "balanced": "{name} renforcerait l’enseignement des sciences et des technologies sans négliger l’éducation à l’environnement, formant des élèves capables d’innover de façon responsable."
+      "tecnociencia": {
+        "left": "{name} placerait la science, la programmation, l’intelligence artificielle et la recherche au centre du programme, préparant les élèves à repousser la frontière technologique.",
+        "right": "{name} aborderait l’intelligence artificielle, les écrans et l’automatisation avec prudence à l’école, privilégiant la formation humaine, l’esprit critique et les limites technologiques.",
+        "balanced": "{name} renforcerait l’enseignement des sciences et des technologies avec des règles éthiques claires, formant des élèves capables d’innover de façon responsable."
+      },
+      "ecologia": {
+        "left": "{name} placerait l’éducation à l’environnement et la conservation au cœur du programme, enseignant les limites écologiques et les savoirs liés à la terre.",
+        "right": "{name} orienterait la formation technique vers l’efficacité productive, les infrastructures, l’agro-industrie et la production d’énergie pour le développement matériel.",
+        "balanced": "{name} équilibrerait la préparation à la productivité économique et la conscience environnementale, reliant croissance et préservation des ressources naturelles."
       },
       "poder": {
         "left": "{name} ferait de l’école un espace protégé, avec des règles de discipline claires, une action contre la violence et la désinformation et des limites à ce qui circule parmi les élèves.",
@@ -102,12 +112,12 @@
   "estrategia": {
     "intro": "{name} construit des majorités, conçoit les règles du jeu politique et planifie la place du pays dans le monde à moyen et long terme.",
     "axes": {
-      "diplomacia": {
+      "geopolitica": {
         "left": "{name} articulerait la position du pays autour de la puissance militaire, avec une industrie de défense nationale, la priorité aux dépenses d’armement et la dissuasion comme base de toute négociation.",
         "right": "{name} s’appuierait sur les accords, la médiation de l’ONU et le désarmement pour assurer la position du pays, acceptant des concessions et réduisant les dépenses militaires pour éviter toute guerre.",
         "balanced": "{name} bâtirait une stratégie qui combine capacité de défense et diplomatie, gardant la force comme moyen de dissuasion et la négociation comme voie privilégiée."
       },
-      "intervencao": {
+      "soberania": {
         "left": "{name} placerait le pays dans la neutralité, hors des blocs qui exigent un alignement automatique, sans bases militaires à l’étranger et en misant sur la médiation internationale.",
         "right": "{name} traiterait l’influence régionale comme un objectif stratégique, usant des alliances, des sanctions et du leadership parmi les voisins pour accroître le poids du pays.",
         "balanced": "{name} chercherait une posture pragmatique, nouant des alliances de circonstance et défendant les intérêts propres du pays sans se lier à des blocs ni à de longues interventions."
@@ -177,10 +187,15 @@
   "industria": {
     "intro": "{name} supervise la production, la recherche et l’innovation, décidant comment le pays développe son industrie, son énergie et ses nouvelles technologies.",
     "axes": {
-      "tecnologia": {
-        "left": "{name} accélérerait l’automatisation, l’intelligence artificielle, les biotechnologies et l’exploration spatiale, acceptant des impacts environnementaux en échange de la croissance industrielle.",
-        "right": "{name} donnerait la priorité à la préservation de l’environnement, à moins de pesticides et à une production à moindre impact, même au prix d’une perte de productivité ou d’une croissance plus lente.",
-        "balanced": "{name} soutiendrait l’innovation dans les limites de l’environnement, cherchant des technologies qui augmentent la production sans détruire les zones protégées."
+      "ecologia": {
+        "left": "{name} donnerait la priorité à la préservation de l’environnement, à moins de pesticides et à une production à moindre impact, même au prix d’une croissance industrielle plus lente.",
+        "right": "{name} privilégierait l’expansion industrielle, l’extraction minière, une énergie abondante et bon marché et des volumes de production plus élevés, acceptant les coûts environnementaux pour croître.",
+        "balanced": "{name} soutiendrait la croissance productive dans des limites environnementales claires, cherchant l’efficacité sans détruire les zones protégées."
+      },
+      "tecnociencia": {
+        "left": "{name} accélérerait l’automatisation, l’intelligence artificielle, les biotechnologies et l’exploration spatiale avec une régulation agile pour mener la frontière technologique.",
+        "right": "{name} appliquerait des règles strictes de précaution avant d’autoriser l’IA, les biotechnologies ou l’automatisation à grande échelle, exigeant une validation rigoureuse des risques.",
+        "balanced": "{name} soutiendrait la recherche et l’adoption progressive des nouvelles technologies sous supervision technique et normes claires de sécurité."
       },
       "comercio": {
         "left": "{name} protégerait l’industrie nationale par des droits de douane et la commande publique, bloquerait la vente d’entreprises stratégiques à des étrangers et viserait à fabriquer puces et médicaments dans le pays.",
@@ -192,10 +207,10 @@
         "right": "{name} laisserait l’industrie aux mains du privé, avec des privatisations, des impôts plus bas et la protection de la propriété pour attirer les investissements.",
         "balanced": "{name} combinerait des entreprises publiques dans les secteurs stratégiques et la concurrence privée ailleurs, choisissant au cas par cas le modèle le plus efficace."
       },
-      "intervencao": {
-        "left": "{name} donnerait la priorité à la production pour le marché intérieur, sans utiliser l’industrie comme outil de pression sur d’autres pays ni s’engager dans des sanctions ou des différends étrangers.",
-        "right": "{name} userait de l’industrie et de l’énergie comme instruments d’influence, finançant des projets et exportant de la technologie vers des pays alliés pour accroître le poids du pays.",
-        "balanced": "{name} userait de l’industrie pour gagner en influence par des partenariats choisis, sans s’engager dans des projets étrangers qui s’écartent de l’intérêt national."
+      "soberania": {
+        "left": "{name} privilégierait la souveraineté nationale et la production pour le marché intérieur, sans subordonner la politique industrielle à des traités supranationaux ni à des sanctions étrangères.",
+        "right": "{name} intégrerait l’industrie et l’énergie dans des pactes multilatéraux, des normes techniques partagées et des coalitions alliées pour accroître le poids du pays.",
+        "balanced": "{name} recourrait à des accords multilatéraux et des partenariats ciblés pour renforcer l’industrie tout en gardant la maîtrise nationale des secteurs stratégiques."
       }
     }
   },
@@ -217,10 +232,15 @@
         "right": "{name} préserverait les coutumes, la famille traditionnelle et les valeurs héritées comme noyau de l’identité du peuple, n’acceptant le changement que lentement.",
         "balanced": "{name} cultiverait la tradition sans se fermer au renouveau, laissant de nouvelles coutumes entrer peu à peu dans la mémoire partagée, sans rupture."
       },
-      "tecnologia": {
-        "left": "{name} embrasserait la technologie comme partie de la culture, soutenant l’art numérique, la science et l’innovation comme nouvelles formes d’expression du pays.",
-        "right": "{name} valoriserait la relation à la nature et à la terre comme partie de l’identité, protégeant les paysages, les savoirs traditionnels et les modes de vie à moindre impact.",
-        "balanced": "{name} soutiendrait l’innovation culturelle sans perdre le lien avec la nature et la tradition, aidant le nouveau et l’ancien à coexister."
+      "ecologia": {
+        "left": "{name} valoriserait la relation à la nature et à la terre comme partie de l’identité, protégeant les paysages, les biomes et les modes de vie à moindre impact.",
+        "right": "{name} exalterait le développement matériel, la transformation de la nature en infrastructures et l’abondance productive comme signes de progrès du peuple.",
+        "balanced": "{name} concilierait le soin de la nature et des paysages traditionnels avec des infrastructures modernes et le développement matériel."
+      },
+      "tecnociencia": {
+        "left": "{name} embrasserait la technologie comme partie de la culture, soutenant l’art numérique, la science, l’IA et l’innovation comme nouvelles formes d’expression.",
+        "right": "{name} aborderait la numérisation rapide et l’automatisation culturelle avec prudence, protégeant le savoir-faire humain, la vie privée et les espaces culturels hérités.",
+        "balanced": "{name} soutiendrait l’innovation culturelle et numérique sans perdre les liens humains ni le savoir-faire hérité, aidant le nouveau et l’ancien à coexister."
       }
     }
   }

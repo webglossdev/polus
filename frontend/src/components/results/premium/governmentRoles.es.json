@@ -32,7 +32,7 @@
         "right": "{name} garantizaría que estados y ciudades sigan la línea del gobierno central, hablando con una sola voz en el exterior y evitando que las regiones adopten acuerdos o políticas paralelas.",
         "balanced": "{name} coordinaría el diálogo con gobernadores y alcaldes, respetando la autonomía local en los temas regionales, pero manteniendo una posición única del país en las relaciones exteriores."
       },
-      "diplomacia": {
+      "geopolitica": {
         "left": "{name} trataría la fuerza militar como base de la posición exterior, con Fuerzas Armadas sólidas, industria de defensa propia y una disuasión creíble ante cualquier amenaza.",
         "right": "{name} agotaría el diálogo antes de cualquier uso de la fuerza y apoyaría acuerdos de desarme, la mediación de la ONU y los tribunales internacionales, incluso a costa de concesiones.",
         "balanced": "{name} combinaría una defensa preparada con una diplomacia activa, negociando siempre que sea posible, pero sin renunciar a la capacidad militar para disuadir ataques."
@@ -67,10 +67,15 @@
         "right": "{name} reduciría aranceles y barreras, firmaría acuerdos de libre comercio y aceptaría la competencia extranjera para abaratar productos y atraer inversiones.",
         "balanced": "{name} abriría el comercio de forma gradual, reduciendo aranceles donde la ganancia sea clara y manteniendo protección temporal a los sectores que aún no pueden competir."
       },
-      "tecnologia": {
-        "left": "{name} apostaría por un crecimiento acelerado, con incentivos a la innovación, la automatización y la producción a gran escala, aceptando costos ambientales a cambio de ingreso y empleo.",
-        "right": "{name} usaría impuestos e incentivos para favorecer prácticas sostenibles, gravando lo que contamina y aceptando un crecimiento más lento en nombre de la preservación.",
-        "balanced": "{name} combinaría incentivos a la innovación con reglas ambientales claras, buscando crecer sin comprometer los recursos naturales del país."
+      "ecologia": {
+        "left": "{name} usaría impuestos e incentivos para favorecer prácticas sostenibles, gravando las emisiones y aceptando un crecimiento más lento en nombre de la preservación.",
+        "right": "{name} apostaría por un crecimiento económico acelerado, energía abundante y producción a gran escala, aceptando costos ambientales a cambio de ingreso y empleo.",
+        "balanced": "{name} combinaría metas productivas y expansión económica con reglas ambientales claras, buscando crecer sin agotar los recursos naturales del país."
+      },
+      "tecnociencia": {
+        "left": "{name} aceleraría la inversión en inteligencia artificial, automatización e investigación de frontera con reglas ágiles para multiplicar la productividad.",
+        "right": "{name} aplicaría el principio de precaución sobre la automatización rápida y las nuevas tecnologías, exigiendo auditorías y una transición lenta para proteger empleo y seguridad.",
+        "balanced": "{name} impulsaría la innovación tecnológica con salvaguardas graduales, equilibrando ganancias de productividad con protección social y control de riesgos."
       }
     }
   },
@@ -87,10 +92,15 @@
         "right": "{name} daría espacio a la fe en la formación de los alumnos, valorando la transmisión de las tradiciones religiosas y el papel de las comunidades de fe en la educación.",
         "balanced": "{name} trataría la religión como tema de cultura e historia, respetando la fe de las familias sin convertir la escuela en un espacio de catequesis ni de combate a la creencia."
       },
-      "tecnologia": {
-        "left": "{name} pondría la ciencia, la programación, la inteligencia artificial y la investigación en el centro del currículo, preparando a los alumnos para una economía cada vez más automatizada.",
-        "right": "{name} incluiría educación ambiental y vida sostenible en el currículo, enseñando la relación entre desarrollo y preservación y valorando los saberes ligados a la tierra.",
-        "balanced": "{name} reforzaría la enseñanza de ciencia y tecnología sin dejar de lado la educación ambiental, formando alumnos capaces de innovar con responsabilidad."
+      "tecnociencia": {
+        "left": "{name} pondría la ciencia, la programación, la inteligencia artificial y la investigación en el centro del currículo, preparando a los alumnos para impulsar la frontera tecnológica.",
+        "right": "{name} trataría la inteligencia artificial, las pantallas y la automatización con cautela en las escuelas, priorizando la formación humana, el juicio crítico y límites tecnológicos.",
+        "balanced": "{name} reforzaría la enseñanza de ciencia y tecnología con reglas éticas claras, formando alumnos capaces de innovar con responsabilidad."
+      },
+      "ecologia": {
+        "left": "{name} incluiría la educación ambiental y la conservación en el centro del currículo, enseñando los límites ecológicos y valorando los saberes ligados a la tierra.",
+        "right": "{name} orientaría la formación técnica hacia la eficiencia productiva, la infraestructura, la agroindustria y la oferta energética para el desarrollo material.",
+        "balanced": "{name} equilibraría la preparación para la productividad económica con la conciencia ambiental, vinculando el crecimiento al cuidado de los recursos naturales."
       },
       "poder": {
         "left": "{name} mantendría la escuela como un espacio protegido, con reglas de disciplina claras, lucha contra la violencia y la desinformación y límites a lo que circula entre los alumnos.",
@@ -102,12 +112,12 @@
   "estrategia": {
     "intro": "{name} arma mayorías, diseña las reglas del juego político y piensa la posición del país en el mundo a mediano y largo plazo.",
     "axes": {
-      "diplomacia": {
+      "geopolitica": {
         "left": "{name} pensaría la posición del país a partir del poder militar, con industria de defensa propia, prioridad al gasto en armamento y disuasión como base de cualquier negociación.",
         "right": "{name} apostaría por acuerdos, mediación de la ONU y desarme para afianzar la posición del país, aceptando concesiones y reduciendo el gasto militar para evitar cualquier guerra.",
         "balanced": "{name} armaría una estrategia que combine capacidad de defensa y diplomacia, manteniendo la fuerza como recurso de disuasión y la negociación como camino preferente."
       },
-      "intervencao": {
+      "soberania": {
         "left": "{name} posicionaría al país como neutral, fuera de bloques que exijan alineamiento automático, sin bases militares en el exterior y apostando por la mediación internacional.",
         "right": "{name} trataría la influencia regional como objetivo estratégico, usando alianzas, sanciones y liderazgo entre los vecinos para ampliar el peso del país.",
         "balanced": "{name} buscaría una posición pragmática, firmando alianzas de ocasión y defendiendo intereses propios sin atarse a bloques ni a intervenciones prolongadas."
@@ -177,10 +187,15 @@
   "industria": {
     "intro": "{name} se ocupa de la producción, la investigación y la innovación, decidiendo cómo el país desarrolla su industria, su energía y las nuevas tecnologías.",
     "axes": {
-      "tecnologia": {
-        "left": "{name} aceleraría la automatización, la inteligencia artificial, la biotecnología y la exploración espacial, aceptando impactos ambientales a cambio de crecimiento industrial.",
-        "right": "{name} daría prioridad a la preservación ambiental, a menos agrotóxicos y a una producción de menor impacto, incluso con pérdida de productividad o un crecimiento más lento.",
-        "balanced": "{name} apoyaría la innovación dentro de límites ambientales, buscando tecnologías que aumenten la producción sin destruir áreas preservadas."
+      "ecologia": {
+        "left": "{name} daría prioridad a la preservación ambiental, a menos agrotóxicos y a una producción de menor impacto, incluso a costa de un crecimiento industrial más lento.",
+        "right": "{name} priorizaría la expansión industrial, la minería, la energía abundante y barata y una mayor escala productiva, aceptando impactos ambientales a cambio de crecimiento.",
+        "balanced": "{name} apoyaría el crecimiento productivo dentro de límites ambientales claros, buscando eficiencia sin destruir áreas preservadas."
+      },
+      "tecnociencia": {
+        "left": "{name} aceleraría la automatización, la inteligencia artificial, la biotecnología y la exploración espacial con regulación ágil para liderar la frontera tecnológica.",
+        "right": "{name} aplicaría reglas estrictas de precaución antes de aprobar IA, biotecnología o automatización a gran escala, exigiendo una validación rigurosa de riesgos.",
+        "balanced": "{name} apoyaría la investigación y la adopción gradual de nuevas tecnologías bajo supervisión técnica y estándares claros de seguridad."
       },
       "comercio": {
         "left": "{name} protegería la industria nacional con aranceles y compras públicas, impediría la venta de empresas estratégicas a extranjeros y buscaría producir chips y medicinas en el país.",
@@ -192,10 +207,10 @@
         "right": "{name} dejaría la industria en manos del sector privado, con privatizaciones, menos impuestos y protección de la propiedad para atraer inversión.",
         "balanced": "{name} combinaría empresas públicas en sectores estratégicos con competencia privada en los demás, eligiendo caso por caso el modelo más eficiente."
       },
-      "intervencao": {
-        "left": "{name} priorizaría la producción orientada hacia adentro, sin usar la industria como instrumento de presión sobre otros países ni involucrarse en sanciones o disputas externas.",
-        "right": "{name} usaría la industria y la energía como instrumentos de influencia, financiando proyectos y exportando tecnología a países aliados para aumentar el peso del país.",
-        "balanced": "{name} usaría la industria para ganar influencia en alianzas seleccionadas, sin comprometerse con proyectos externos que se alejen del interés nacional."
+      "soberania": {
+        "left": "{name} priorizaría la autonomía nacional y la producción orientada al mercado interno, sin subordinar la política industrial a tratados supranacionales o sanciones externas.",
+        "right": "{name} integraría la industria y la energía a pactos multilaterales, estándares técnicos compartidos y coaliciones aliadas para aumentar el peso del país.",
+        "balanced": "{name} usaría acuerdos multilaterales y alianzas seleccionadas para fortalecer la industria, manteniendo el control nacional en sectores estratégicos."
       }
     }
   },
@@ -217,10 +232,15 @@
         "right": "{name} preservaría las costumbres, la familia tradicional y los valores heredados como núcleo de la identidad del pueblo, aceptando cambios solo de forma lenta.",
         "balanced": "{name} cultivaría la tradición sin cerrarse a la renovación, dejando que las costumbres nuevas entren poco a poco en la memoria común, sin rupturas."
       },
-      "tecnologia": {
-        "left": "{name} abrazaría la tecnología como parte de la cultura, apoyando el arte digital, la ciencia y la innovación como nuevas formas de expresión del país.",
-        "right": "{name} valoraría la relación con la naturaleza y el territorio como parte de la identidad, protegiendo paisajes, saberes tradicionales y modos de vida de menor impacto.",
-        "balanced": "{name} apoyaría la innovación cultural sin perder el vínculo con la naturaleza y las tradiciones, procurando que lo nuevo y lo antiguo convivan."
+      "ecologia": {
+        "left": "{name} valoraría la relación con la naturaleza y el territorio como parte de la identidad, protegiendo paisajes, biomas y modos de vida de menor impacto.",
+        "right": "{name} exaltaría el desarrollo material, la transformación de la naturaleza en infraestructura y la abundancia productiva como señales de progreso del pueblo.",
+        "balanced": "{name} buscaría conciliar el cuidado de la naturaleza y los paisajes tradicionales con infraestructura moderna y desarrollo material."
+      },
+      "tecnociencia": {
+        "left": "{name} abrazaría la tecnología como parte de la cultura, apoyando el arte digital, la ciencia, la inteligencia artificial y la innovación como nuevas formas de expresión.",
+        "right": "{name} abordaría la digitalización rápida y la automatización cultural con cautela, protegiendo el oficio humano, la privacidad y los espacios culturales heredados.",
+        "balanced": "{name} apoyaría la innovación cultural y digital sin perder los lazos humanos ni el oficio heredado, haciendo que lo nuevo y lo antiguo convivan."
       }
     }
   }

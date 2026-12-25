@@ -462,8 +462,8 @@ function pill(text: string, background: string, x: number): Pill {
 const keepInside = (item: Pill): number => Math.max(item.half, Math.min(TRACK_WIDTH - item.half, item.x));
 
 function axisRow(axis: Axis, a: Side, b: Side, valueA: number, valueB: number, religion: Religion | null): HTMLElement {
-  // 52px (eram 58): o rodapé com QR code é mais alto e as 12 linhas cedem o espaço.
-  const row = el('div', { display: 'flex', alignItems: 'center', gap: '10px', height: '52px' });
+  // 47px para caberem os 13 eixos confortavelmente acima do rodapé com QR code.
+  const row = el('div', { display: 'flex', alignItems: 'center', gap: '10px', height: '47px' });
 
   const track = el('div', {
     position: 'relative',

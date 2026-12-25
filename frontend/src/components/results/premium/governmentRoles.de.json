@@ -32,7 +32,7 @@
         "right": "{name} würde dafür sorgen, dass Bundesstaaten und Städte der Linie der Zentralregierung folgen, im Ausland mit einer Stimme sprechen und verhindern, dass Regionen parallele Abkommen oder Politiken verfolgen.",
         "balanced": "{name} würde den Dialog mit Gouverneuren und Bürgermeistern koordinieren, die lokale Autonomie in regionalen Fragen respektieren und in den Außenbeziehungen eine einheitliche nationale Position wahren."
       },
-      "diplomacia": {
+      "geopolitica": {
         "left": "{name} würde militärische Stärke zur Grundlage der Außenpolitik machen, mit starken Streitkräften, eigener Rüstungsindustrie und glaubwürdiger Abschreckung gegen jede Bedrohung.",
         "right": "{name} würde vor jedem Einsatz von Gewalt den Dialog ausschöpfen und Abrüstungsabkommen, UN-Vermittlung und internationale Gerichte unterstützen, auch um den Preis von Zugeständnissen.",
         "balanced": "{name} würde eine gut vorbereitete Verteidigung mit aktiver Diplomatie verbinden, wo immer möglich verhandeln, aber nie auf die militärische Fähigkeit verzichten, Angriffe abzuschrecken."
@@ -67,10 +67,15 @@
         "right": "{name} würde Zölle und Handelshemmnisse abbauen, Freihandelsabkommen schließen und ausländische Konkurrenz akzeptieren, um Preise zu senken und Investitionen anzuziehen.",
         "balanced": "{name} würde den Handel schrittweise öffnen, Zölle dort senken, wo der Gewinn klar ist, und Sektoren, die noch nicht konkurrenzfähig sind, vorübergehend schützen."
       },
-      "tecnologia": {
-        "left": "{name} würde auf schnelles Wachstum setzen, Innovation, Automatisierung und Massenproduktion fördern und Umweltkosten im Austausch für Einkommen und Arbeitsplätze in Kauf nehmen.",
-        "right": "{name} würde mit Steuern und Anreizen nachhaltige Praktiken begünstigen, Umweltverschmutzendes besteuern und zugunsten des Naturschutzes langsameres Wachstum akzeptieren.",
-        "balanced": "{name} würde Innovationsanreize mit klaren Umweltregeln verbinden und wachsen wollen, ohne die natürlichen Ressourcen des Landes zu erschöpfen."
+      "ecologia": {
+        "left": "{name} würde mit Steuern und Anreizen nachhaltige Praktiken begünstigen, Emissionen besteuern und zugunsten des Naturschutzes langsameres Wachstum akzeptieren.",
+        "right": "{name} würde auf schnelles Wirtschaftswachstum, reichlich günstige Energie und Massenproduktion setzen und Umweltkosten gegen Einkommen und Jobs abwägen.",
+        "balanced": "{name} würde Wachstumsziele mit klaren Umweltregeln verbinden und die Produktion ausbauen wollen, ohne die natürlichen Ressourcen des Landes zu erschöpfen."
+      },
+      "tecnociencia": {
+        "left": "{name} würde Investitionen in künstliche Intelligenz, Automatisierung und Spitzenforschung mit schlanken Regeln beschleunigen, um die Produktivität zu vervielfachen.",
+        "right": "{name} würde bei schneller Automatisierung und neuen Technologien das Vorsorgeprinzip anwenden, strenge Prüfungen verlangen und Übergänge zum Schutz von Arbeit und Sicherheit abbremsen.",
+        "balanced": "{name} würde technologische Innovation mit schrittweisen Schutzmechanismen fördern und Produktivitätsgewinne gegen soziale Sicherheit und Risikokontrolle abwägen."
       }
     }
   },
@@ -87,10 +92,15 @@
         "right": "{name} würde dem Glauben in der Erziehung der Schüler Raum geben und die Weitergabe religiöser Traditionen sowie die Rolle der Glaubensgemeinschaften in der Bildung wertschätzen.",
         "balanced": "{name} würde Religion als Gegenstand von Kultur und Geschichte behandeln und den Glauben der Familien respektieren, ohne die Schule zu einem Ort der Predigt oder des Kampfes gegen den Glauben zu machen."
       },
-      "tecnologia": {
-        "left": "{name} würde Wissenschaft, Programmieren, künstliche Intelligenz und Forschung ins Zentrum des Lehrplans stellen und die Schüler auf eine zunehmend automatisierte Wirtschaft vorbereiten.",
-        "right": "{name} würde Umweltbildung und nachhaltiges Leben in den Lehrplan aufnehmen, den Zusammenhang zwischen Entwicklung und Naturschutz vermitteln und das an das Land gebundene Wissen wertschätzen.",
-        "balanced": "{name} würde den Unterricht in Wissenschaft und Technik stärken, ohne die Umweltbildung zu vernachlässigen, und Schüler formen, die verantwortungsvoll innovativ sein können."
+      "tecnociencia": {
+        "left": "{name} würde Wissenschaft, Programmieren, künstliche Intelligenz und Forschung ins Zentrum des Lehrplans stellen, um Schüler an der technologischen Spitze vorzubereiten.",
+        "right": "{name} würde künstliche Intelligenz, Bildschirme und Automatisierung in Schulen zurückhaltend einsetzen und menschliche Bildung, Urteilskraft und klare Grenzen betonen.",
+        "balanced": "{name} würde den Unterricht in Wissenschaft und Technik mit klaren ethischen Regeln stärken und Schüler formen, die verantwortungsvoll innovativ handeln."
+      },
+      "ecologia": {
+        "left": "{name} würde Umweltbildung und Naturschutz ins Herz des Lehrplans rücken, ökologische Grenzen vermitteln und Wissen rund um Natur und Land wertschätzen.",
+        "right": "{name} würde die Fachausbildung auf produktive Effizienz, Infrastruktur, Agrarindustrie und Energieerzeugung für materiellen Wohlstand ausrichten.",
+        "balanced": "{name} würde die Vorbereitung auf wirtschaftliche Produktivität mit Umweltbewusstsein verbinden und Wachstum an den Schutz natürlicher Ressourcen knüpfen."
       },
       "poder": {
         "left": "{name} würde die Schule als geschützten Raum halten, mit klaren Disziplinregeln, Maßnahmen gegen Gewalt und Desinformation und Grenzen für das, was unter den Schülern kursiert.",
@@ -102,12 +112,12 @@
   "estrategia": {
     "intro": "{name} baut Mehrheiten auf, entwirft die Regeln des politischen Spiels und plant den Platz des Landes in der Welt auf mittlere und lange Sicht.",
     "axes": {
-      "diplomacia": {
+      "geopolitica": {
         "left": "{name} würde die Position des Landes auf militärische Macht stützen, mit eigener Rüstungsindustrie, Vorrang für Rüstungsausgaben und Abschreckung als Grundlage jeder Verhandlung.",
         "right": "{name} würde auf Abkommen, UN-Vermittlung und Abrüstung setzen, um die Position des Landes zu sichern, Zugeständnisse akzeptieren und die Militärausgaben senken, um jeden Krieg zu vermeiden.",
         "balanced": "{name} würde eine Strategie entwickeln, die Verteidigungsfähigkeit und Diplomatie verbindet, Stärke als Abschreckung behält und Verhandlung als bevorzugten Weg."
       },
-      "intervencao": {
+      "soberania": {
         "left": "{name} würde das Land als neutral positionieren, außerhalb von Blöcken, die automatische Gefolgschaft verlangen, ohne Militärstützpunkte im Ausland und mit Setzen auf internationale Vermittlung.",
         "right": "{name} würde regionalen Einfluss als strategisches Ziel behandeln und mit Bündnissen, Sanktionen und Führung unter den Nachbarn das Gewicht des Landes erhöhen.",
         "balanced": "{name} würde eine pragmatische Haltung anstreben, Zweckbündnisse eingehen und die eigenen Interessen verteidigen, ohne sich an Blöcke oder lange Interventionen zu binden."
@@ -177,10 +187,15 @@
   "industria": {
     "intro": "{name} überwacht Produktion, Forschung und Innovation und entscheidet, wie das Land seine Industrie, seine Energie und neue Technologien entwickelt.",
     "axes": {
-      "tecnologia": {
-        "left": "{name} würde Automatisierung, künstliche Intelligenz, Biotechnologie und Weltraumforschung beschleunigen und Umweltauswirkungen im Austausch für industrielles Wachstum in Kauf nehmen.",
-        "right": "{name} würde dem Umweltschutz, weniger Pestiziden und einer Produktion mit geringerer Belastung den Vorrang geben, selbst um den Preis von Produktivitätsverlusten oder langsamerem Wachstum.",
-        "balanced": "{name} würde Innovation innerhalb von Umweltgrenzen unterstützen und Technologien suchen, die den Ertrag steigern, ohne geschützte Gebiete zu zerstören."
+      "ecologia": {
+        "left": "{name} würde dem Umweltschutz, weniger Pestiziden und einer Produktion mit geringerer Belastung den Vorrang geben, selbst um den Preis langsameren Industriewachstums.",
+        "right": "{name} würde industrielle Expansion, Bergbau, reichlich günstige Energie und größere Produktionsmaßstäbe priorisieren und Umweltkosten für Wachstum hinnehmen.",
+        "balanced": "{name} würde produktives Wachstum innerhalb klarer ökologischer Grenzen unterstützen und Effizienz anstreben, ohne geschützte Gebiete zu zerstören."
+      },
+      "tecnociencia": {
+        "left": "{name} würde Automatisierung, künstliche Intelligenz, Biotechnologie und Weltraumforschung mit schlanker Regulierung beschleunigen, um technologisch voranzugehen.",
+        "right": "{name} würde strenge Vorsorgeregeln anwenden, bevor KI, Biotechnologie oder Automatisierung im großen Maßstab freigegeben werden, und strenge Risikoprüfungen fordern.",
+        "balanced": "{name} würde Forschung und die schrittweise Einführung neuer Technologien unter fachlicher Aufsicht und klaren Sicherheitsstandards unterstützen."
       },
       "comercio": {
         "left": "{name} würde die heimische Industrie mit Zöllen und öffentlicher Beschaffung schützen, den Verkauf strategischer Unternehmen an Ausländer blockieren und Chips und Medikamente im Land herstellen wollen.",
@@ -192,10 +207,10 @@
         "right": "{name} würde die Industrie in privaten Händen lassen, mit Privatisierungen, niedrigeren Steuern und Eigentumsschutz, um Investitionen anzuziehen.",
         "balanced": "{name} würde öffentliche Unternehmen in strategischen Sektoren mit privatem Wettbewerb in den übrigen verbinden und von Fall zu Fall das effizienteste Modell wählen."
       },
-      "intervencao": {
-        "left": "{name} würde die Produktion für den Binnenmarkt priorisieren, ohne die Industrie als Druckmittel gegenüber anderen Ländern einzusetzen oder sich in Sanktionen oder auswärtige Streitigkeiten zu verwickeln.",
-        "right": "{name} würde Industrie und Energie als Einflussinstrumente nutzen, Projekte finanzieren und Technologie an verbündete Länder exportieren, um das Gewicht des Landes zu erhöhen.",
-        "balanced": "{name} würde die Industrie nutzen, um durch ausgewählte Partnerschaften Einfluss zu gewinnen, ohne sich auf ausländische Projekte einzulassen, die vom nationalen Interesse abweichen."
+      "soberania": {
+        "left": "{name} würde nationale Eigenständigkeit und Produktion für den Binnenmarkt priorisieren, ohne die Industriepolitik supranationalen Verträgen oder äußerem Druck unterzuordnen.",
+        "right": "{name} würde Industrie und Energie in multilaterale Abkommen, gemeinsame technische Standards und Bündnisse einbinden, um das Gewicht des Landes zu erhöhen.",
+        "balanced": "{name} würde ausgewählte multilaterale Partnerschaften nutzen, um die Industrie zu stärken, dabei aber nationale Entscheidungshoheit über Schlüsselsektoren wahren."
       }
     }
   },
@@ -217,10 +232,15 @@
         "right": "{name} würde Bräuche, die traditionelle Familie und überlieferte Werte als Kern der Identität des Volkes bewahren und Wandel nur langsam akzeptieren.",
         "balanced": "{name} würde Tradition pflegen, ohne sich der Erneuerung zu verschließen, und neue Bräuche allmählich und ohne Bruch in das gemeinsame Gedächtnis eingehen lassen."
       },
-      "tecnologia": {
-        "left": "{name} würde Technologie als Teil der Kultur annehmen und digitale Kunst, Wissenschaft und Innovation als neue Ausdrucksformen des Landes unterstützen.",
-        "right": "{name} würde die Beziehung zur Natur und zum Land als Teil der Identität wertschätzen und Landschaften, traditionelles Wissen und Lebensweisen mit geringerer Belastung schützen.",
-        "balanced": "{name} würde kulturelle Innovation unterstützen, ohne die Verbindung zu Natur und Tradition zu verlieren, und dafür sorgen, dass Neues und Altes nebeneinander bestehen."
+      "ecologia": {
+        "left": "{name} würde die Beziehung zur Natur und zum Land als Teil der Identität wertschätzen und Landschaften, Biome und Lebensweisen mit geringerer Belastung schützen.",
+        "right": "{name} würde materielle Entwicklung, den Ausbau von Naturräumen zu Infrastruktur und produktive Fülle als Zeichen des Fortschritts eines Volkes würdigen.",
+        "balanced": "{name} würde die Pflege von Natur und traditionellen Landschaften mit moderner Infrastruktur und materieller Entwicklung in Einklang bringen."
+      },
+      "tecnociencia": {
+        "left": "{name} würde Technologie als Teil der Kultur annehmen und digitale Kunst, Wissenschaft, KI und Innovation als neue Ausdrucksformen des Landes unterstützen.",
+        "right": "{name} würde schneller Digitalisierung und kultureller Automatisierung vorsichtig begegnen und menschliches Handwerk, Privatsphäre und gewachsene Kulturräume schützen.",
+        "balanced": "{name} würde kulturelle und digitale Innovation unterstützen, ohne menschliche Bindungen und überliefertes Handwerk zu verlieren, sodass Neues und Altes koexistieren."
       }
     }
   }

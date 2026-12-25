@@ -8,6 +8,8 @@ import { fetchCompare, fetchCompareProfiles } from '../src/services/quizApi';
 import type { AnswerValue, SubmittedAnswer } from '../src/types/quiz';
 import { initAdaptiveQuizPayload, selectNextAdaptiveQuestion } from '../src/utils/adaptiveSelector';
 import { computeAxisPosteriors } from '../src/utils/irtEngine';
+import { midpoint } from '../src/utils/peopleCompare';
+import { buildAnswerReview } from '../src/utils/answerReview';
 import {
   scoreVectorsPolusV2,
   upgradeLegacy12VectorTo13
@@ -190,5 +192,64 @@ describe('Polus Engine v2.0 — Invariantes Científicas & Adaptativas', () => {
 
     const repEs = localFetchPremiumReport(new Array(13).fill(50), undefined, 'es', null);
     expect(repEs.axisAnalysis[0].label).toBe('Estructura');
+  });
+
+  it('mantém paridade de scoringOpts em localFetchPremiumReport, lida com NaN/soberania=0, midpoint assimétrico e NO_OPINION em answerReview', () => {
+    const vector = AXIS_IDS.map((id, i) => (id === 'representacao' ? 92 : 45 + (i % 5) * 4));
+    const resVeto = localSubmitResults(
+      'short',
+      [],
+      {},
+      'pt',
+      null,
+      null,
+      { vetos: ['representacao'], priorities: ['representacao'] }
+    );
+    const repNoOpts = localFetchPremiumReport(vector, undefined, 'pt', null);
+    const repWithVeto = localFetchPremiumReport(vector, undefined, 'pt', null, null, {
+      vetos: ['representacao'],
+      priorities: ['representacao']
+    });
+    expect(resVeto.axes).toHaveLength(13);
+    expect(repWithVeto.ranking.ideologies.length).toBe(repNoOpts.ranking.ideologies.length);
+    const autocracy = repWithVeto.ranking.ideologies.find((i) => i.id === 'autocracia' || i.compatibility < 50);
+    expect(autocracy).toBeDefined();
+    expect(
+      repWithVeto.ranking.ideologies.some((item, idx) => item.compatibility !== repNoOpts.ranking.ideologies[idx]?.compatibility)
+    ).toBe(true);
+
+    // Resiliência a NaN/Infinity em scoreVectorsPolusV2 e soberania: 0 em upgradeLegacy12VectorTo13
+    const nanScore = scoreVectorsPolusV2({ economia: Number.NaN }, { economia: 80 }, AXIS_IDS);
+    expect(Number.isFinite(nanScore)).toBe(true);
+    const upgZero = upgradeLegacy12VectorTo13({ diplomacia: 40, intervencao: 70, tecnologia: 60, soberania: 0 });
+    expect(upgZero.soberania).toBe(0);
+    const fullV2Zero = upgradeLegacy12VectorTo13({ geopolitica: 40, soberania: 0, ecologia: 80, tecnociencia: 25 });
+    expect(fullV2Zero.soberania).toBe(0);
+
+    // midpoint em comprimentos diferentes usa Math.min
+    expect(midpoint([10, 20, 30, 40], [50, 60])).toEqual([30, 40]);
+
+    // answerReview ignora peso de NO_OPINION no denominador do impacto
+    const payload = getLocalQuizPayload('short', 'pt');
+    const ecoQs = payload.questions.filter((q) => q.axisId === 'economia').slice(0, 2);
+    const review = buildAnswerReview(
+      {
+        version: 2,
+        variant: 'short',
+        stage: 'quiz',
+        index: 0,
+        questionIds: ecoQs.map((q) => q.id),
+        answers: {
+          [ecoQs[0].id]: ecoQs[0].agreePole === 'LEFT' ? 'STRONGLY_AGREE' : 'STRONGLY_DISAGREE',
+          [ecoQs[1].id]: 'NO_OPINION'
+        },
+        archetypeChoices: {}
+      },
+      'pt'
+    );
+    const item0 = review.items.find((it) => it.questionId === ecoQs[0].id);
+    const item1 = review.items.find((it) => it.questionId === ecoQs[1].id);
+    expect(item0?.impactPercent).toBe(50);
+    expect(item1?.impactPercent).toBe(0);
   });
 });

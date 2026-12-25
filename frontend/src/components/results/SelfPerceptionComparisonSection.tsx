@@ -222,7 +222,7 @@ export function SelfPerceptionComparisonSection({
               {specCmp.matchesTopCategory ? '=' : '→'}
             </div>
             <div className="e-selfpred-spec-cell">
-              <span className="e-selfpred-kicker">{isPt ? '02 / ESPECTRO MEDIDO (12D)' : '02 / MEASURED SPECTRUM (12D)'}</span>
+              <span className="e-selfpred-kicker">{isPt ? '02 / ESPECTRO MEDIDO (13D)' : '02 / MEASURED SPECTRUM (13D)'}</span>
               <strong>{result.topMatch.category}</strong>
             </div>
             <div className="e-selfpred-verdict">
@@ -261,7 +261,7 @@ export function SelfPerceptionComparisonSection({
                 </div>
                 <div className="e-selfpred-score">
                   <strong>{Math.round(ideoCmp.compatibility)}%</strong>
-                  <span>{isPt ? 'ADERÊNCIA 12D' : '12D FIT'}</span>
+                  <span>{isPt ? 'ADERÊNCIA 13D' : '13D FIT'}</span>
                 </div>
               </div>
               <div className="e-selfpred-linetrack" aria-hidden="true">

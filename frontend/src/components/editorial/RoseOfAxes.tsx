@@ -1,11 +1,11 @@
-// Grafismo-assinatura da marca: 12 raios, 3 anéis tracejados e um perfil em radar.
+// Grafismo-assinatura da marca: 13 raios, 3 anéis tracejados e um perfil em radar.
 const CENTER = 220;
 const MAX_RADIUS = 193.6;
 const RINGS = [63.9, 127.8, 193.6];
-const PROFILE = [0.82, 0.55, 0.9, 0.42, 0.7, 0.62, 0.86, 0.36, 0.76, 0.5, 0.94, 0.6];
+const PROFILE = [0.82, 0.55, 0.9, 0.42, 0.7, 0.62, 0.86, 0.36, 0.76, 0.5, 0.94, 0.6, 0.72];
 
 function point(index: number, radius: number): [number, number] {
-  const angle = (Math.PI * 2 * index) / 12 - Math.PI / 2;
+  const angle = (Math.PI * 2 * index) / PROFILE.length - Math.PI / 2;
   return [CENTER + Math.cos(angle) * radius, CENTER + Math.sin(angle) * radius];
 }
 

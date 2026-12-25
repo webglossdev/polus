@@ -59,7 +59,7 @@ export function PdfReport({
   savedAnswers = null,
   selfPrediction = null
 }: PdfReportProps) {
-  const isEn = LANG.startsWith('en');
+  const isEn = !LANG.toLowerCase().startsWith('pt');
   const dossier = buildCompleteDossier({
     result,
     axes,
@@ -113,7 +113,7 @@ export function PdfReport({
       </div>
       <div className="close-cta">
         <b>{t.report.ctaTitle}</b>
-        <span>12axes.webglossdev.tech</span>
+        <span>polus.webglossdev.tech</span>
       </div>
     </div>
   );
@@ -177,7 +177,7 @@ export function PdfReport({
         </div>
         <footer className="pf cv-f">
           <span>
-            {t.report.generatedOn(today)} · 12axes.webglossdev.tech
+            {t.report.generatedOn(today)} · polus.webglossdev.tech
           </span>
         </footer>
       </section>

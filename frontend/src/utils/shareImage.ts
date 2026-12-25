@@ -22,6 +22,11 @@ export async function loadShareFonts(): Promise<void> {
     return;
   }
   await Promise.allSettled([
+    import('@fontsource/poppins/400.css'),
+    import('@fontsource/poppins/500.css'),
+    import('@fontsource/poppins/600.css')
+  ]);
+  await Promise.allSettled([
     document.fonts.load('600 30px "Manrope"', 'Абвгдежзийклмнопрстуфхцчшщыэюя'),
     document.fonts.load('700 30px "Manrope"', 'Абвгдежзийклмнопрстуфхцчшщыэюя'),
     document.fonts.load('800 30px "Manrope"', 'Абвгдежзийклмнопрстуфхцчшщыэюя'),

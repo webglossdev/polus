@@ -65,7 +65,7 @@ export function LegalPage({ kind, onBackHome, onSwitchKind }: LegalPageProps) {
     }
   };
 
-  const dataHref = isPt ? '/dados' : '/en/data';
+  const dataHref = isPt ? '/dados' : `${base}/data`;
   const dataLabel = isPt ? 'Observatório de Dados' : 'Data Observatory';
   const lgpdIssueUrl = `${NEW_ISSUE_URL}?title=LGPD%20%2F%20Privacidade`;
 

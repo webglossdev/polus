@@ -51,7 +51,7 @@ function compassFromLeftPercents(left: (axisId: string) => number | undefined): 
   const values: Record<string, number> = {};
   for (const id of ids) {
     const value = left(id);
-    if (value === undefined || value === null) return null;
+    if (value === undefined || value === null || !Number.isFinite(value)) return null;
     values[id] = value;
   }
   return {

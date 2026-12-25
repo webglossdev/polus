@@ -130,11 +130,11 @@ function parseSharedResultUrl(): number[] | null {
     return null;
   }
   const path = window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/';
-  if (path === SHORT_RESULT_PATH) {
+  if (/^\/(?:(?:en|es|de|it|ru|fr)\/)?r$/.test(path)) {
     // Link curto do QR code do cartão: /r?v=70-80-20-… (ver utils/shortLinks.ts).
     return parseShortResult(window.location.search)?.values ?? null;
   }
-  if (path !== '/results') {
+  if (!/^\/(?:(?:en|es|de|it|ru|fr)\/)?results$/.test(path)) {
     return null;
   }
   const params = new URLSearchParams(window.location.search);
@@ -719,7 +719,7 @@ function MainApp() {
 
   function navigateData() {
     setIsMenuOpen(false);
-    const url = LANG === 'pt' ? '/dados' : '/en/data';
+    const url = LANG === 'pt' ? '/dados' : `${langPrefix(LANG)}/data`;
     if (window.location.pathname !== url) {
       window.history.pushState(null, '', url);
     }
@@ -738,9 +738,15 @@ function MainApp() {
   }
 
   function resetSharedUrl() {
-    const sharedPath = window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '');
-    if (sharedPath === '/results' || sharedPath === SHORT_RESULT_PATH) {
-      window.history.replaceState(null, '', '/');
+    const sharedPath = window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/';
+    const prefix = langPrefix(LANG);
+    if (
+      sharedPath === '/results' ||
+      sharedPath === `${prefix}/results` ||
+      sharedPath === SHORT_RESULT_PATH ||
+      sharedPath === `${prefix}${SHORT_RESULT_PATH}`
+    ) {
+      window.history.replaceState(null, '', prefix || '/');
     }
     setIsSharedView(false);
   }
@@ -811,7 +817,7 @@ function MainApp() {
   // Põe na tela um quiz guardado: mesmas perguntas, respostas e posição.
   function applyProgress(restored: QuizPayload, saved: SavedProgress) {
     const lastQuestion = Math.max(0, restored.questions.length - 1);
-    const archetypeCount = (restored.archetypeQuestions?.length ?? 0) + 1;
+    const archetypeCount = (restored.archetypeQuestions?.length ?? 0) + (chosenChristianity(saved.archetypeChoices) ? 2 : 1);
     const quota = getTradeOffQuotaForVariant(saved.variant);
     setSelectedVariant(saved.variant);
     setSwappedIds(new Set());
@@ -1447,7 +1453,7 @@ function MainApp() {
           {(screen === 'privacy' || screen === 'terms' || screen === 'how' || screen === 'data') && (
             <>
               <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
-                <a href={LANG === 'en' ? '/en/how-it-works' : '/como-funciona'} aria-current={screen === 'how' ? 'page' : undefined}>{t.navHow}</a>
+                <a href={getHowItWorksHref(LANG)} aria-current={screen === 'how' ? 'page' : undefined}>{t.navHow}</a>
                 <a href={`${langPrefix(LANG)}/#guia-eixos`}>{LANG === 'pt' ? 'Eixos' : 'Axes'}</a>
                 <a href={`${langPrefix(LANG)}/compare`}>{t.navCompare}</a>
                 <AtlasDropdown showCompare={false} />
@@ -1479,7 +1485,7 @@ function MainApp() {
           {screen === 'results' && (
             <>
               <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
-                <a href={LANG === 'en' ? '/en/how-it-works' : '/como-funciona'}>{t.navHow}</a>
+                <a href={getHowItWorksHref(LANG)}>{t.navHow}</a>
                 <a href={`${langPrefix(LANG)}/#guia-eixos`}>{LANG === 'pt' ? 'Eixos' : 'Axes'}</a>
                 <a href={`${langPrefix(LANG)}/compare`}>{t.navCompare}</a>
                 <AtlasDropdown showCompare={false} />

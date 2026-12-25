@@ -89,4 +89,21 @@ describe('idioma pelo caminho', () => {
     expect(langSwitchPath('/br', 'en')).toBe('/en');
     expect(langSwitchPath('/results', 'en')).toBeNull();
   });
+
+  it('suporta how-it-works, data, privacy e terms em todos os idiomas prefixados', () => {
+    for (const code of ['es', 'de', 'it', 'ru', 'fr'] as const) {
+      expect(langForcedByPath(`/${code}/how-it-works`)).toBe(code);
+      expect(langForcedByPath(`/${code}/data`)).toBe(code);
+      expect(langForcedByPath(`/${code}/privacy`)).toBe(code);
+      expect(langForcedByPath(`/${code}/terms`)).toBe(code);
+      expect(langSwitchPath(`/${code}/how-it-works`, 'pt')).toBe('/como-funciona');
+      expect(langSwitchPath(`/${code}/how-it-works`, 'en')).toBe('/en/how-it-works');
+      expect(langSwitchPath(`/${code}/data`, 'pt')).toBe('/dados');
+      expect(langSwitchPath(`/${code}/data`, 'fr')).toBe('/fr/data');
+      expect(langSwitchPath(`/${code}/privacy`, 'pt')).toBe('/privacy');
+      expect(langSwitchPath(`/${code}/terms`, 'es')).toBe('/es/terms');
+    }
+    expect(langForcedByPath('/privacy')).toBeNull();
+    expect(langForcedByPath('/terms')).toBeNull();
+  });
 });

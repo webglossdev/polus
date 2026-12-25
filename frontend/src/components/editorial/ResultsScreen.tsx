@@ -263,7 +263,15 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         {t.answersReview.downloadDossierJson}
       </button>
       {shownReport && (
-        <button className="e-btn e-btn-ghost" type="button" onClick={() => void downloadRankingXlsx(shownReport.ranking, LANG, top.category)}>
+        <button
+          className="e-btn e-btn-ghost"
+          type="button"
+          onClick={() => {
+            void downloadRankingXlsx(shownReport.ranking, LANG, top.category).catch(() => {
+              setShareError({ kind: 'countries', message: t.errImage });
+            });
+          }}
+        >
           {t.exportCsv} <CsvIcon />
         </button>
       )}

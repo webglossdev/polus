@@ -1,6 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import type { Axis, AxisResult } from '../types/quiz';
-import { buildSeatRole, holderPositions, selectRoleAxes, type SeatRoleTexts } from './governmentRoleText';
+import { AXIS_IDS_V2 } from './spatialMatcher';
+import { buildSeatRole, holderPositions, selectRoleAxes, type RoleTexts, type SeatRoleTexts } from './governmentRoleText';
+import rolesPt from '../components/results/premium/governmentRoles.pt.json';
+import rolesEn from '../components/results/premium/governmentRoles.en.json';
+import rolesEs from '../components/results/premium/governmentRoles.es.json';
+import rolesDe from '../components/results/premium/governmentRoles.de.json';
+import rolesIt from '../components/results/premium/governmentRoles.it.json';
+import rolesRu from '../components/results/premium/governmentRoles.ru.json';
+import rolesFr from '../components/results/premium/governmentRoles.fr.json';
 
 const axis = (id: string, label: string): Axis => ({ id, label, leftPole: 'L', rightPole: 'R', leftColor: '#000', rightColor: '#fff' });
 const axes = [axis('economia', 'Economia'), axis('controle', 'Controle'), axis('comercio', 'Comércio')];
@@ -105,5 +113,31 @@ describe('selectRoleAxes', () => {
       ['diplomacia', 'Geopolítica', 'Ana prioriza defesa'],
       ['tecnologia', 'Tecnociência', 'preserva ambiente']
     ]);
+  });
+
+  it('todos os 7 pacotes governmentRoles.*.json usam exclusivamente eixos canônicos v2 sem inversão ecológica', () => {
+    const valid = new Set<string>(AXIS_IDS_V2);
+    const locales: Array<[string, RoleTexts]> = [
+      ['pt', rolesPt],
+      ['en', rolesEn],
+      ['es', rolesEs],
+      ['de', rolesDe],
+      ['it', rolesIt],
+      ['ru', rolesRu],
+      ['fr', rolesFr]
+    ];
+    for (const [loc, roles] of locales) {
+      for (const [seatKey, seat] of Object.entries(roles)) {
+        const keys = Object.keys(seat.axes);
+        for (const key of keys) {
+          expect(valid.has(key), `${loc}.${seatKey}.${key}`).toBe(true);
+        }
+      }
+      // Ecologia (left = Preservação / right = Produtivismo) deve manter polaridade positiva à esquerda
+      expect(roles.economia.axes.ecologia.left.toLowerCase()).toMatch(/preserv|conserv|sustent|sustain|umwelt|natur|tutela|сохран|природ|préserv|durabl/);
+      expect(roles.economia.axes.ecologia.right.toLowerCase()).toMatch(/cresc|growth|económ|econom|wirtsch|wachst|rapida|рост|croiss/);
+      expect(roles.industria.axes.tecnociencia).toBeDefined();
+      expect(roles.estrategia.axes.soberania).toBeDefined();
+    }
   });
 });

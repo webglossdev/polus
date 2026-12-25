@@ -3,13 +3,13 @@ import { LANG, langPrefix, setLang, t, type Lang } from '../../i18n';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
 
 export function getHowItWorksHref(lang: Lang = LANG): string {
-  return lang === 'en' ? '/en/how-it-works' : '/como-funciona';
+  return lang === 'pt' ? '/como-funciona' : `/${lang}/how-it-works`;
 }
 
 function isHowItWorksPath(): boolean {
   if (typeof window === 'undefined') return false;
   const normalized = window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/';
-  return normalized === '/como-funciona' || normalized === '/en/how-it-works' || normalized === '/how-it-works';
+  return /^\/(?:(?:en|es|de|it|ru|fr)\/)?(?:como-funciona|how-it-works)$/.test(normalized);
 }
 
 export function HowItWorksLink({

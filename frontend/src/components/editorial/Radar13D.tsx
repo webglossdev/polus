@@ -53,6 +53,8 @@ interface Radar13DProps {
   vector?: Record<string, number>;
   /** Opcional: segundo vetor (ex.: comparação em /compare ou IC inferior/superior) */
   compareVector?: Record<string, number>;
+  /** Opcional: terceiro vetor (ex.: 3. perfil selecionado em /compare) */
+  thirdVector?: Record<string, number>;
   /** Opcional: mapa de resultados completos para renderizar halo IC 95% */
   axisResults?: Map<string, AxisResult>;
   axes: Axis[];
@@ -64,11 +66,13 @@ interface Radar13DProps {
   compact?: boolean;
   primaryLabel?: string;
   compareLabel?: string;
+  thirdLabel?: string;
 }
 
 export function Radar13D({
   vector,
   compareVector,
+  thirdVector,
   axisResults,
   axes,
   activeAxisIds = [],
@@ -77,7 +81,8 @@ export function Radar13D({
   labelMode = 'code',
   compact = false,
   primaryLabel,
-  compareLabel
+  compareLabel,
+  thirdLabel
 }: Radar13DProps) {
   const vbW = compact ? 360 : 420;
   const vbH = compact ? 276 : 316;
@@ -92,6 +97,7 @@ export function Radar13D({
     const res = axisResults?.get(axisId);
     const rawVal = Math.max(6, Math.min(98, res?.leftPercent ?? vector?.[axisId] ?? 50));
     const secVal = compareVector ? Math.max(6, Math.min(98, compareVector[axisId] ?? 50)) : null;
+    const thirdVal = thirdVector ? Math.max(6, Math.min(98, thirdVector[axisId] ?? 50)) : null;
     const lowVal = typeof res?.ciLow === 'number' ? Math.max(6, Math.min(98, res.ciLow)) : null;
     const highVal = typeof res?.ciHigh === 'number' ? Math.max(6, Math.min(98, res.ciHigh)) : null;
 
@@ -110,6 +116,7 @@ export function Radar13D({
       axisId,
       val: Math.round(rawVal),
       secVal: secVal !== null ? Math.round(secVal) : null,
+      thirdVal: thirdVal !== null ? Math.round(thirdVal) : null,
       isActive: activeSet.has(axisId),
       fullLabel,
       shortLabel: labelMode === 'code' ? codeLabel : fullLabel,
@@ -118,6 +125,8 @@ export function Radar13D({
       y: cy + sinA * radius,
       sx: secVal !== null ? cx + cosA * ((secVal / 100) * maxR) : 0,
       sy: secVal !== null ? cy + sinA * ((secVal / 100) * maxR) : 0,
+      tx: thirdVal !== null ? cx + cosA * ((thirdVal / 100) * maxR) : 0,
+      ty: thirdVal !== null ? cy + sinA * ((thirdVal / 100) * maxR) : 0,
       lx: lowVal !== null ? cx + cosA * ((lowVal / 100) * maxR) : cx + cosA * radius,
       ly: lowVal !== null ? cy + sinA * ((lowVal / 100) * maxR) : cy + sinA * radius,
       hx: highVal !== null ? cx + cosA * ((highVal / 100) * maxR) : cx + cosA * radius,
@@ -133,6 +142,9 @@ export function Radar13D({
   const poly = points.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
   const secPoly = compareVector
     ? points.map((p) => `${p.sx.toFixed(1)},${p.sy.toFixed(1)}`).join(' ')
+    : '';
+  const thirdPoly = thirdVector
+    ? points.map((p) => `${p.tx.toFixed(1)},${p.ty.toFixed(1)}`).join(' ')
     : '';
   const hasAnyCi = points.some((p) => p.hasCi);
   const ciOuter = hasAnyCi ? points.map((p) => `${p.hx.toFixed(1)},${p.hy.toFixed(1)}`).join(' ') : '';
@@ -163,8 +175,20 @@ export function Radar13D({
       ))}
 
       {ciOuter && <polygon points={ciOuter} className="e-radar-ci-halo" />}
+      {thirdPoly && <polygon points={thirdPoly} className="e-radar-poly-third" />}
       {secPoly && <polygon points={secPoly} className="e-radar-poly-sec" />}
       <polygon points={poly} className="e-radar-poly" />
+
+      {thirdVector &&
+        points.map((p) => (
+          <circle
+            key={`tdot-${p.axisId}`}
+            cx={p.tx.toFixed(1)}
+            cy={p.ty.toFixed(1)}
+            r={2.4}
+            className="e-radar-dot-third"
+          />
+        ))}
 
       {compareVector &&
         points.map((p) => (
@@ -191,22 +215,37 @@ export function Radar13D({
         </g>
       ))}
 
-      {points.map((p) => (
-        <text
-          key={`lbl-${p.axisId}`}
-          x={p.labelX.toFixed(1)}
-          y={p.labelY.toFixed(1)}
-          textAnchor={p.anchor}
-          dominantBaseline="central"
-          className={p.isActive ? 'e-radar-label is-active' : 'e-radar-label'}
-          onClick={onSelectSpoke ? () => onSelectSpoke(p.index, p.axisId) : undefined}
-        >
-          <title>
-            {`${p.fullLabel}: ${p.val}%${p.secVal !== null ? ` (${primaryLabel ?? 'A'} ${p.val}% · ${compareLabel ?? 'B'} ${p.secVal}%)` : ''}`}
-          </title>
-          {p.shortLabel}
-        </text>
-      ))}
+      {points.map((p) => {
+        const spokeTitle = `${p.fullLabel}: ${p.val}%${p.secVal !== null ? ` (${primaryLabel ?? 'A'} ${p.val}% · ${compareLabel ?? 'B'} ${p.secVal}%${p.thirdVal !== null ? ` · ${thirdLabel ?? 'C'} ${p.thirdVal}%` : ''})` : ''}`;
+        return (
+          <text
+            key={`lbl-${p.axisId}`}
+            x={p.labelX.toFixed(1)}
+            y={p.labelY.toFixed(1)}
+            textAnchor={p.anchor}
+            dominantBaseline="central"
+            className={p.isActive ? 'e-radar-label is-active' : 'e-radar-label'}
+            role={onSelectSpoke ? 'button' : undefined}
+            tabIndex={onSelectSpoke ? 0 : undefined}
+            aria-pressed={onSelectSpoke ? p.isActive : undefined}
+            aria-label={onSelectSpoke ? spokeTitle : undefined}
+            onClick={onSelectSpoke ? () => onSelectSpoke(p.index, p.axisId) : undefined}
+            onKeyDown={
+              onSelectSpoke
+                ? (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      onSelectSpoke(p.index, p.axisId);
+                    }
+                  }
+                : undefined
+            }
+          >
+            <title>{spokeTitle}</title>
+            {p.shortLabel}
+          </text>
+        );
+      })}
     </svg>
   );
 }

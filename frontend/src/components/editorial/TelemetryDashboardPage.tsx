@@ -697,7 +697,7 @@ export function TelemetryDashboardPage({
                     type="password"
                     autoComplete="off"
                     className="e-obs-admin-input"
-                    placeholder={isPt ? 'Cole o TELEMETRY_ADMIN_TOKEN...' : 'Paste TELEMETRY_ADMIN_TOKEN...'}
+                    placeholder={isPt ? 'Cole o POLUS_ADMIN_TOKEN...' : 'Paste POLUS_ADMIN_TOKEN...'}
                     value={adminToken}
                     onChange={(e) => setAdminToken(e.target.value)}
                   />
@@ -968,12 +968,14 @@ export function TelemetryDashboardPage({
                           const isSelected = selectedAxisId === axisId;
 
                           return (
-                            <div
+                            <button
                               key={axisId}
+                              type="button"
+                              aria-pressed={isSelected}
                               className={`e-obs-axis-row ${isSelected ? 'is-selected' : ''} ${!hasData ? 'is-empty' : ''}`}
                               onClick={() => setSelectedAxisId((prev) => (prev === axisId ? null : axisId))}
                             >
-                              <div className="e-obs-axis-head">
+                              <span className="e-obs-axis-head">
                                 <span className="e-hud-axis-title">
                                   <span className="e-hud-axis-code">{code}</span>
                                   <span className="e-obs-axis-name">{ax?.label ?? axisId}</span>
@@ -995,9 +997,9 @@ export function TelemetryDashboardPage({
                                     </>
                                   )}
                                 </span>
-                              </div>
+                              </span>
 
-                              <div className="e-hud-bitrack" aria-hidden="true">
+                              <span className="e-hud-bitrack" aria-hidden="true">
                                 {hasData && (
                                   <>
                                     <span
@@ -1012,9 +1014,9 @@ export function TelemetryDashboardPage({
                                   </>
                                 )}
                                 <span className="e-hud-mid" />
-                              </div>
+                              </span>
 
-                              <div className="e-obs-axis-poles">
+                              <span className="e-obs-axis-poles">
                                 <span className={hasData && leftWins ? 'is-win' : undefined}>
                                   {hasData ? `${ax?.leftPole ?? ''} (${Math.round(meanLeft)}%)` : ax?.leftPole ?? ''}
                                 </span>
@@ -1026,8 +1028,8 @@ export function TelemetryDashboardPage({
                                 <span className={hasData && !leftWins ? 'is-win' : undefined}>
                                   {hasData ? `${ax?.rightPole ?? ''} (${Math.round(meanRight)}%)` : ax?.rightPole ?? ''}
                                 </span>
-                              </div>
-                            </div>
+                              </span>
+                            </button>
                           );
                         })}
                       </div>
@@ -1220,7 +1222,7 @@ export function TelemetryDashboardPage({
                   <div className="e-obs-daily-wrap">
                     <div
                       className="e-obs-daily-bars"
-                      role="img"
+                      role="group"
                       aria-label={
                         isPt
                           ? 'Gráfico de barras diário comparando testes iniciados e concluídos'
@@ -1238,18 +1240,21 @@ export function TelemetryDashboardPage({
                           idx === 0 ||
                           idx === stats.dailySeries.length - 1 ||
                           idx % Math.ceil(stats.dailySeries.length / 7) === 0;
+                        const labelText = `${day.date} · ${isPt ? 'Inícios' : 'Starts'}: ${day.starts} · ${isPt ? 'Conclusões' : 'Completes'}: ${day.completes}`;
                         return (
-                          <div
+                          <button
+                            type="button"
                             className="e-obs-day-col"
                             key={day.date}
-                            title={`${day.date} · ${isPt ? 'Inícios' : 'Starts'}: ${day.starts} · ${isPt ? 'Conclusões' : 'Completes'}: ${day.completes}`}
+                            aria-label={labelText}
+                            title={labelText}
                           >
-                            <div className="e-obs-day-pair">
+                            <span className="e-obs-day-pair">
                               <span className="e-obs-day-bar is-starts" style={{ height: `${startsH}%` }} />
                               <span className="e-obs-day-bar is-completes" style={{ height: `${completesH}%` }} />
-                            </div>
+                            </span>
                             <span className="e-obs-day-date">{showLabel ? day.date.slice(5) : ''}</span>
-                          </div>
+                          </button>
                         );
                       })}
                     </div>

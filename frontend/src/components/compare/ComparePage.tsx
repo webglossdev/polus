@@ -350,7 +350,7 @@ export function ComparePage() {
                 <div className="e-cmp-workbench">
                   <div className="e-cmp-slots" aria-hidden="true">
                     <div className={refs[0] ? 'e-cmp-slot is-filled' : 'e-cmp-slot'}>
-                      <span>{refs[0] ? `01 / ${t.compareTypeLabels[refs[0].type].toUpperCase()}` : '01 / PERFIL A'}</span>
+                      <span>{refs[0] ? `01 / ${t.compareTypeLabels[refs[0].type].toUpperCase()}` : (LANG === 'pt' ? '01 / PERFIL A' : '01 / PROFILE A')}</span>
                       <b>{refs[0] ? (itemFor(refs[0])?.name ?? refs[0].id) : (LANG === 'pt' ? 'Selecione o primeiro perfil na busca' : 'Pick first profile above')}</b>
                     </div>
                     <div className="e-cmp-vs">VS</div>
@@ -519,18 +519,23 @@ export function CompareResults({ profiles: { profiles, pairs, commonIdeology = n
                 <p className="e-eyebrow">{LANG === 'pt' ? 'SOBREPOSIÇÃO VETORIAL · 13D' : 'VECTOR OVERLAY · 13D'}</p>
                 <h2>{LANG === 'pt' ? 'Radar Cartográfico Comparado' : 'Comparative 13D Radar'}</h2>
                 <div className="e-cmp-radar-legend">
-                  <span className="is-p1">{profiles[0].item.name}</span>
-                  <span className="is-p2">{profiles[1].item.name}</span>
+                  {profiles.map((prof, idx) => (
+                    <span key={`${prof.item.type}:${prof.item.id}`} className={`is-p${idx + 1}`}>
+                      {prof.item.name}
+                    </span>
+                  ))}
                 </div>
               </div>
               <Radar13D
                 vector={profiles[0].vector}
                 compareVector={profiles[1].vector}
+                thirdVector={profiles[2]?.vector}
                 axes={axes}
                 isPt={LANG === 'pt'}
                 labelMode="code"
                 primaryLabel={profiles[0].item.name}
                 compareLabel={profiles[1].item.name}
+                thirdLabel={profiles[2]?.item.name}
               />
             </div>
             <div className="e-cmp-pillar-deltas">
@@ -538,10 +543,10 @@ export function CompareResults({ profiles: { profiles, pairs, commonIdeology = n
               <ul className="e-cmp-pillar-list">
                 {AXIS_PILLARS.map((pillar) => {
                   const meanGap =
-                    pillar.axisIds.reduce(
-                      (acc, axId) => acc + Math.abs((profiles[0].vector[axId] ?? 50) - (profiles[1].vector[axId] ?? 50)),
-                      0
-                    ) / pillar.axisIds.length;
+                    pillar.axisIds.reduce((acc, axId) => {
+                      const vals = profiles.map((p) => p.vector[axId] ?? 50);
+                      return acc + (Math.max(...vals) - Math.min(...vals));
+                    }, 0) / pillar.axisIds.length;
                   const affinity = Math.round(Math.max(0, 100 - meanGap));
                   return (
                     <li key={pillar.id} className="e-cmp-pillar-row">

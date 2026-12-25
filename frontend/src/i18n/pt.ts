@@ -314,7 +314,21 @@ export const pt: Strings = {
     tecnociencia:
       'Avalia entusiasmo por avançar rápido com IA, genética e ciência versus calma, testes de segurança e regras fortes para novas tecnologias.'
   },
-  homeAxes: {},
+  homeAxes: {
+    estrutura: { label: 'Estrutura', leftPole: 'Federal', rightPole: 'Unitário' },
+    representacao: { label: 'Representação', leftPole: 'Democracia', rightPole: 'Autocracia' },
+    poder: { label: 'Poder', leftPole: 'Segurança', rightPole: 'Liberdade' },
+    imigracao: { label: 'Imigração', leftPole: 'Assimilação', rightPole: 'Multicultura' },
+    geopolitica: { label: 'Geopolítica', leftPole: 'Militarista', rightPole: 'Pacifista' },
+    soberania: { label: 'Soberania', leftPole: 'Soberanista', rightPole: 'Multilateralista' },
+    economia: { label: 'Economia', leftPole: 'Público', rightPole: 'Privado' },
+    controle: { label: 'Controle', leftPole: 'Planejamento', rightPole: 'Livre mercado' },
+    comercio: { label: 'Comércio', leftPole: 'Protecionismo', rightPole: 'Livre-comércio' },
+    religiao: { label: 'Religião', leftPole: 'Laico', rightPole: 'Confessional' },
+    moral: { label: 'Moral', leftPole: 'Progressista', rightPole: 'Tradicionalista' },
+    ecologia: { label: 'Ecologia', leftPole: 'Preservação', rightPole: 'Produtivismo' },
+    tecnociencia: { label: 'Tecnociência', leftPole: 'Aceleração', rightPole: 'Precaução' }
+  },
   spectrumItems: [
     {
       id: 'left-radical',

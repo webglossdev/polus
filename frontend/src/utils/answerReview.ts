@@ -144,7 +144,8 @@ export function buildAnswerReview(
   }
 
   const axisTotalWeights = new Map<string, number>();
-  for (const { question } of orderedPairs) {
+  for (const { question, answer } of orderedPairs) {
+    if (answer === 'NO_OPINION') continue;
     const prev = axisTotalWeights.get(question.axisId) ?? 0;
     axisTotalWeights.set(question.axisId, prev + (question.weight ?? 1));
   }

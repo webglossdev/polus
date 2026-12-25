@@ -160,7 +160,7 @@ export function PopulationStatsSection({ comparison }: PopulationStatsSectionPro
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
           <strong style={{ fontSize: '15.5px' }}>{comparison.quadrantLabel}</strong>
           <span className="e-tag e-tag-cat">
-            {isEn ? `Avg. distance across 12 axes: ${meanDiff} pts` : `Distância média nos 12 eixos: ${meanDiff} pts`}
+            {isEn ? `Avg. distance across 13 axes: ${meanDiff} pts` : `Distância média nos 13 eixos: ${meanDiff} pts`}
           </span>
         </div>
         <p style={{ margin: 0, fontSize: '14px', lineHeight: 1.5, color: 'var(--texto-suave)' }}>

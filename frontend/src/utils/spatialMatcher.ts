@@ -105,10 +105,11 @@ export function scoreVectorsPolusV2(
 
   for (let i = 0; i < n; i++) {
     const id = axisIds[i];
-    const uv = userVec[id] ?? CENTER;
+    const rawUv = userVec[id];
+    const uv = typeof rawUv === 'number' && Number.isFinite(rawUv) ? clamp(rawUv, 0, 100) : CENTER;
     const cuAbs = Math.abs(uv - CENTER) / SPREAD; // [0, 1]
-    const sigma = stdErrors[id] ?? 6.5;
-    const skip = skipRates[id] ?? 0;
+    const sigma = Number.isFinite(stdErrors[id]) ? (stdErrors[id] as number) : 6.5;
+    const skip = Number.isFinite(skipRates[id]) ? (skipRates[id] as number) : 0;
     const uWeight = AXIS_UNIQUENESS_WEIGHTS.get(id) ?? 0.52;
     const prioMult = prioSet.has(id) ? 1.75 : 1.0;
     const certainty = 1 / (1 + Math.pow(sigma / 18, 2));
@@ -123,8 +124,10 @@ export function scoreVectorsPolusV2(
 
   for (let i = 0; i < n; i++) {
     const id = axisIds[i];
-    const uv = userVec[id] ?? CENTER;
-    const tv = targetVec[id] ?? CENTER;
+    const rawUv = userVec[id];
+    const rawTv = targetVec[id];
+    const uv = typeof rawUv === 'number' && Number.isFinite(rawUv) ? clamp(rawUv, 0, 100) : CENTER;
+    const tv = typeof rawTv === 'number' && Number.isFinite(rawTv) ? clamp(rawTv, 0, 100) : CENTER;
     const wn = weightSum > 0 ? weights[i] / weightSum : 1 / n;
 
     const x = (uv - CENTER) / SPREAD; // [-1, 1]
@@ -301,29 +304,27 @@ export function evaluateRankingConfidence<T extends { compatibility: number }>(
  * Converte um vetor legado de 12 eixos (Polus v1 / links antigos) para os 13 eixos v2.
  */
 export function upgradeLegacy12VectorTo13(raw: Record<string, number>): Record<string, number> {
-  if (raw.geopolitica !== undefined && raw.ecologia !== undefined && raw.tecnociencia !== undefined) {
-    return raw;
-  }
-  const dip = raw.diplomacia ?? 50;
-  const intv = raw.intervencao ?? 50;
-  const com = raw.comercio ?? 50;
-  const tec = raw.tecnologia ?? 50;
-  const mor = raw.moral ?? 50;
-  const pod = raw.poder ?? 50;
+  const finiteOr = (v: unknown, fb = 50): number => (typeof v === 'number' && Number.isFinite(v) ? clamp(v, 0, 100) : fb);
+  const dip = finiteOr(raw.diplomacia, 50);
+  const intv = finiteOr(raw.intervencao, 50);
+  const com = finiteOr(raw.comercio, 50);
+  const tec = finiteOr(raw.tecnologia, 50);
+  const mor = finiteOr(raw.moral, 50);
+  const pod = finiteOr(raw.poder, 50);
 
   return {
-    estrutura: raw.estrutura ?? 50,
-    representacao: raw.representacao ?? 50,
+    estrutura: finiteOr(raw.estrutura, 50),
+    representacao: finiteOr(raw.representacao, 50),
     poder: pod,
-    imigracao: raw.imigracao ?? 50,
-    geopolitica: round1(0.65 * dip + 0.35 * (100 - intv)),
-    soberania: round1(0.60 * (100 - intv) + 0.40 * com),
-    economia: raw.economia ?? 50,
-    controle: raw.controle ?? 50,
+    imigracao: finiteOr(raw.imigracao, 50),
+    geopolitica: Number.isFinite(raw.geopolitica) ? finiteOr(raw.geopolitica) : round1(0.65 * dip + 0.35 * (100 - intv)),
+    soberania: Number.isFinite(raw.soberania) ? finiteOr(raw.soberania) : round1(0.60 * (100 - intv) + 0.40 * com),
+    economia: finiteOr(raw.economia, 50),
+    controle: finiteOr(raw.controle, 50),
     comercio: com,
-    religiao: raw.religiao ?? 50,
+    religiao: finiteOr(raw.religiao, 50),
     moral: mor,
-    ecologia: round1(clamp(0.55 * (100 - tec) + 0.25 * mor + 0.20 * (100 - pod), 4, 96)),
-    tecnociencia: round1(tec)
+    ecologia: Number.isFinite(raw.ecologia) ? finiteOr(raw.ecologia) : round1(clamp(0.55 * (100 - tec) + 0.25 * mor + 0.20 * (100 - pod), 4, 96)),
+    tecnociencia: Number.isFinite(raw.tecnociencia) ? finiteOr(raw.tecnociencia) : round1(tec)
   };
 }

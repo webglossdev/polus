@@ -60,7 +60,7 @@ function PencilIcon() {
 }
 
 /**
- * /compare/people: duas pessoas, cada uma pelo link do seu resultado, lado a lado nos 12 eixos.
+ * /compare/people: duas pessoas, cada uma pelo link do seu resultado, lado a lado nos 13 eixos.
  * Os vetores vão na própria URL; os vizinhos de cada um vêm de /api/results/by-axes, o mesmo dos resultados.
  */
 export function ComparePeoplePage() {
@@ -81,8 +81,8 @@ export function ComparePeoplePage() {
       desc.setAttribute(
         'content',
         LANG === 'pt'
-          ? 'Compare seu resultado de 12 eixos diretamente com o de outra pessoa, eixo por eixo e compatibilidade percentual.'
-          : 'Compare your 12 Axes political result directly against another person axis by axis and view exact compatibility.'
+          ? 'Compare seu resultado de 13 eixos diretamente com o de outra pessoa, eixo por eixo e compatibilidade percentual.'
+          : 'Compare your 13 Axes political result directly against another person axis by axis and view exact compatibility.'
       );
     }
   }, []);

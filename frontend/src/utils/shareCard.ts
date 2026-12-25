@@ -452,7 +452,10 @@ function buildShareAxisLine(
   religion: Religion | null
 ): HTMLElement {
   const P = SHARE_COLORS.papel;
-  const isBalanced = axis.intensity === 'Equilibrado';
+  const isBalanced =
+    Math.abs(axis.leftPercent - 50) < 7.5 ||
+    axis.intensity === 'Equilibrado' ||
+    axis.intensity === 'Balanced';
   const leaningRight = axis.dominantPole === axis.rightPole;
   const winningPole = isBalanced ? axis.rightPole : leaningRight ? axis.rightPole : axis.leftPole;
   const winningPct = isBalanced ? 50 : leaningRight ? axis.rightPercent : axis.leftPercent;
@@ -468,7 +471,7 @@ function buildShareAxisLine(
     display: 'flex',
     alignItems: 'center',
     gap: '13px',
-    height: '58px'
+    height: '52px'
   });
 
   const icon = el('span', {

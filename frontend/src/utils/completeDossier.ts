@@ -193,7 +193,7 @@ function addBibEntry(
     return;
   }
   map.set(key, {
-    institution: institution || 'Fonte institucional',
+    institution: institution || 'Institutional source',
     title: title || safeUrl || institution,
     url: safeUrl,
     year: entry.year,
@@ -269,13 +269,14 @@ export function buildCompleteDossier({
   const topParty = PARTIES_ENABLED ? result.topPartyMatch ?? topParties[0] ?? null : null;
   const historicalParty = PARTIES_ENABLED ? result.topHistoricalPartyMatch ?? null : null;
 
+  const isEn = !lang.toLowerCase().startsWith('pt');
   const bibMap = new Map<string, DossierBibliographyEntry>();
   for (const src of axesMethodology.matchingPolicy.primaryBrazilianSources) {
     addBibEntry(bibMap, {
       institution: src.institution,
       title: src.name,
       url: src.url,
-      context: 'Protocolo metodológico brasileiro'
+      context: isEn ? 'Brazilian methodological protocol' : 'Protocolo metodológico brasileiro'
     });
   }
   for (const ax of axisDetails) {
@@ -284,7 +285,7 @@ export function buildCompleteDossier({
         institution: src.institution,
         title: src.dataset,
         url: src.url,
-        context: `Calibração do eixo ${ax.label}`
+        context: isEn ? `Axis calibration: ${ax.label}` : `Calibração do eixo ${ax.label}`
       });
     }
   }
@@ -294,33 +295,33 @@ export function buildCompleteDossier({
       institution: 'Cambridge University Press',
       title: `${ref.citation} — ${ref.note}`,
       url: ref.url,
-      context: 'Espelho simbólico vs. operacional'
+      context: isEn ? 'Symbolic vs. operational comparison' : 'Espelho simbólico vs. operacional'
     });
   }
   for (const popAx of result.populationComparison?.axes ?? []) {
-    collectEvidenceList(bibMap, popAx.sources, `Comparação populacional (${popAx.axisLabel})`);
+    collectEvidenceList(bibMap, popAx.sources, isEn ? `Population benchmark (${popAx.axisLabel})` : `Comparação populacional (${popAx.axisLabel})`);
   }
 
   for (const idMatch of [result.topMatch, ...result.matches.slice(0, 6), result.bottomIdeologyMatch]) {
-    collectEvidenceList(bibMap, idMatch.practiceAudit?.evidence, `Ideologia: ${idMatch.name}`);
+    collectEvidenceList(bibMap, idMatch.practiceAudit?.evidence, `${isEn ? 'Ideology' : 'Ideologia'}: ${idMatch.name}`);
   }
   for (const pers of result.personalityMatches.slice(0, 8)) {
-    collectEvidenceList(bibMap, pers.practiceAudit?.evidence, `Personalidade: ${pers.name}`);
+    collectEvidenceList(bibMap, pers.practiceAudit?.evidence, `${isEn ? 'Personality' : 'Personalidade'}: ${pers.name}`);
   }
   for (const dimPers of result.dimensionMatches ?? []) {
-    collectEvidenceList(bibMap, dimPers.match.practiceAudit?.evidence, `Personalidade (${dimPers.dimension}): ${dimPers.match.name}`);
+    collectEvidenceList(bibMap, dimPers.match.practiceAudit?.evidence, `${isEn ? 'Personality' : 'Personalidade'} (${dimPers.dimension}): ${dimPers.match.name}`);
   }
   for (const cty of [result.topCountryMatch, ...result.topCountryMatches.slice(0, 6), result.topHistoricalCountryMatch]) {
     if (!cty) continue;
-    collectEvidenceList(bibMap, cty.practiceAudit?.evidence, `País/Regime: ${cty.name}`);
+    collectEvidenceList(bibMap, cty.practiceAudit?.evidence, `${isEn ? 'Country/Regime' : 'País/Regime'}: ${cty.name}`);
   }
   for (const party of [topParty, ...topParties.slice(0, 6), historicalParty]) {
     if (!party) continue;
-    collectEvidenceList(bibMap, party.practiceAudit?.evidence, `Partido: ${party.name}`);
+    collectEvidenceList(bibMap, party.practiceAudit?.evidence, `${isEn ? 'Party' : 'Partido'}: ${party.name}`);
   }
   for (const item of answerReview?.items ?? []) {
     if (item.help?.sources) {
-      collectEvidenceList(bibMap, item.help.sources, `Pergunta ${item.questionId}`);
+      collectEvidenceList(bibMap, item.help.sources, `${isEn ? 'Question' : 'Pergunta'} ${item.questionId}`);
     }
   }
 
@@ -431,7 +432,7 @@ function renderAuditBlockHtml(
 }
 
 export function renderCompleteDossierHtml(data: CompleteDossierData): string {
-  const isEn = data.metadata.lang.startsWith('en');
+  const isEn = !data.metadata.lang.toLowerCase().startsWith('pt');
   const dateLabel = new Date(data.metadata.generatedAtIso).toLocaleDateString(isEn ? 'en-US' : 'pt-BR', {
     day: '2-digit',
     month: 'long',
@@ -671,7 +672,7 @@ export function renderCompleteDossierHtml(data: CompleteDossierData): string {
       .join('')}</ol>
   </section>`;
 
-  const domainHref = safeHttpUrl(data.metadata.site) ?? 'https://12axes.webglossdev.tech';
+  const domainHref = safeHttpUrl(data.metadata.site) ?? 'https://polus.webglossdev.tech';
 
   return `<!doctype html>
 <html lang="${escapeHtml(data.metadata.lang)}">
@@ -818,7 +819,7 @@ export function downloadCompleteDossierHtml(input: CompleteDossierInput): Comple
   const html = renderCompleteDossierHtml(dossier);
   const datePart = new Date(dossier.metadata.generatedAtIso).toISOString().slice(0, 10);
   const slug = fileSlug(dossier.matches.topIdeology.name);
-  triggerFileDownload(`12axes-dossie-completo-${slug}-${datePart}.html`, html, 'text/html;charset=utf-8');
+  triggerFileDownload(`polus-dossie-completo-${slug}-${datePart}.html`, html, 'text/html;charset=utf-8');
   return dossier;
 }
 
@@ -827,7 +828,7 @@ export function downloadCompleteDossierJson(input: CompleteDossierInput): Comple
   const json = JSON.stringify(dossier, null, 2);
   const datePart = new Date(dossier.metadata.generatedAtIso).toISOString().slice(0, 10);
   const slug = fileSlug(dossier.matches.topIdeology.name);
-  triggerFileDownload(`12axes-dossie-completo-${slug}-${datePart}.json`, json, 'application/json;charset=utf-8');
+  triggerFileDownload(`polus-dossie-completo-${slug}-${datePart}.json`, json, 'application/json;charset=utf-8');
   return dossier;
 }
 

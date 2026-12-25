@@ -187,7 +187,7 @@ body,#root{max-width:100%;overflow-x:clip}
 .e-radar-dot.is-active{fill:#F5F7FA;stroke:#0B0E16;stroke-width:1.2}
 .e-radar-dot-halo{fill:rgba(86,214,196,.24);stroke:rgba(86,214,196,.7);stroke-width:1}
 .e-radar-label{font-family:var(--font-mono);font-size:11.5px;fill:#B0BDD0;letter-spacing:.015em;cursor:pointer;transition:fill .12s}
-.e-radar-label:hover,.e-radar-label.is-active{fill:#56D6C4;font-weight:700}
+.e-radar-label:hover,.e-radar-label.is-active,.e-radar-label:focus-visible{fill:#56D6C4;font-weight:700;outline:none;text-decoration:underline}
 
 .e-globe-hud-bars{display:grid;gap:10px;margin-top:4px}
 .e-globe-hud-axis{display:grid;gap:5px}

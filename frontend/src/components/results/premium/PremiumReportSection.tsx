@@ -46,7 +46,17 @@ export default function PremiumReportSection({ vector, answers, token, religion,
     let cancelled = false;
     setState({ status: 'loading' });
     onReport?.(null);
-    fetchPremiumReport(vector, answers, token, religion, localCountryId)
+    const stdErrors: Record<string, number> = {};
+    const skipRates: Record<string, number> = {};
+    const priorities: string[] = [];
+    const vetos: string[] = [];
+    for (const ax of results.values()) {
+      if (typeof ax.stdError === 'number') stdErrors[ax.axisId] = ax.stdError;
+      if (typeof ax.skipRate === 'number') skipRates[ax.axisId] = ax.skipRate;
+      if (ax.isPriority) priorities.push(ax.axisId);
+      if (ax.isVeto) vetos.push(ax.axisId);
+    }
+    fetchPremiumReport(vector, answers, token, religion, localCountryId, { stdErrors, skipRates, priorities, vetos })
       .then((report) => {
         if (cancelled) return;
         setState({ status: 'ready', report });
