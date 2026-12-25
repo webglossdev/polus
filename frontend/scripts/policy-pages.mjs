@@ -206,7 +206,7 @@ export function policyPages(L, { site, gaSnippet, escapeHtml }) {
   return POLICY_SLUGS.map((slug) => {
     const basePath = `/${slug}`;
     const page = PAGES[L.locale][slug](CONTACT[L.locale] ?? CONTACT.en);
-    const title = `${page.title} | Polus · 12 Axes`;
+    const title = `${page.title} | Polus · 13 Axes`;
     const formatHeading = (heading) =>
       String(heading).replace(/^(\d+)\.\s*/, (_, num) => `${String(num).padStart(2, '0')} · `);
     const sections = page.sections
@@ -238,7 +238,7 @@ export function policyPages(L, { site, gaSnippet, escapeHtml }) {
         name: title,
         url: `${site}${prefix}${basePath}`,
         inLanguage: L.s.htmlLang,
-        isPartOf: { '@type': 'WebSite', name: '12 Axes', url: site }
+        isPartOf: { '@type': 'WebSite', name: 'Polus', url: site }
       }
     ];
     const html = `<!doctype html>

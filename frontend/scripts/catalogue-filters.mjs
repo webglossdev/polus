@@ -50,8 +50,8 @@ export const FILTER_STR = {
   en: {
     filterBtn: 'Filters',
     filterTitle: 'Advanced filters',
-    filterDesc: 'Filter by leaning across the 12 political axes, intensity and attributes.',
-    axesHeading: 'Position across the 12 political axes',
+    filterDesc: 'Filter by leaning across the 13 political axes, intensity and attributes.',
+    axesHeading: 'Position across the 13 political axes',
     axesSubtitle: 'Select the desired pole on each axis to find matching profiles:',
     intensityLabel: 'Intensity:',
     intensityAny: 'Any leaning',
@@ -92,7 +92,7 @@ FILTER_STR.ru = { ...FILTER_STR.en, ...RU.filters };
 FILTER_STR.fr = { ...FILTER_STR.en, ...FR.filters };
 
 // Gera a string compacta de polos para busca instantânea no client-side.
-// Formato: "estrutura:l representacao:r:s poder:r ..." onde :s indica posição forte (>= 52 ou <= 40).
+// Formato: "estrutura:l representacao:r:s poder:r ..." onde :s indica posição forte (>= 52 ou <= 48).
 export function buildCardPoles(axes, vector) {
   if (!vector) return '';
   const tokens = [];
@@ -100,7 +100,7 @@ export function buildCardPoles(axes, vector) {
     const val = vector[axis.id];
     if (typeof val !== 'number') continue;
     const side = val >= 50 ? 'l' : 'r';
-    const strong = val >= 52 || val <= 40 ? ':s' : '';
+    const strong = val >= 52 || val <= 48 ? ':s' : '';
     tokens.push(`${axis.id}:${side}${strong}`);
   }
   return tokens.join(' ');
@@ -172,7 +172,7 @@ export function renderFilterDrawer({ axes, locale, type = 'generic', escapeHtml 
     <div class="wrap fd-inner">
       <div class="fd-header">
         <div class="fd-title-wrap">
-          <span class="fd-eyebrow"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> 12 Axes</span>
+          <span class="fd-eyebrow"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Polus · 13 Axes</span>
           <h3>${escapeHtml(t.filterTitle)}</h3>
           <p>${escapeHtml(t.filterDesc)}</p>
         </div>

@@ -254,7 +254,7 @@ export function countryPage(L, country, ctx) {
       mainEntityOfPage: `${site}${prefix}${basePath}`,
       about: { '@type': country.historical ? 'Thing' : 'Country', name, description },
       ...(citations.length ? { citation: citations } : {}),
-      author: { '@type': 'Organization', name: 'Open 12 Axes', url: `${site}/` }
+      author: { '@type': 'Organization', name: 'Polus', url: `${site}/` }
     }
   ];
 

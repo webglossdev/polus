@@ -1,5 +1,5 @@
 // Textos en español de las páginas estáticas. Cada módulo usa el inglés en lo que falte aquí.
-const FOOTER = '© 2026 webglossdev · Open 12 Axes · GNU AGPLv3';
+const FOOTER = '© 2026 webglossdev · Polus · GNU AGPLv3';
 
 export const ES = {
   site: {
@@ -29,33 +29,33 @@ export const ES = {
     balanced: 'Equilibrado',
     intensity: ['Equilibrado', 'Inclinación', 'Fuerte', 'Muy fuerte'],
     subjectPrefix: (name) => name,
-    ideologyTitle: (name) => `${name} — qué es y su posición en los 13 ejes políticos | 12 Axes`,
-    countryTitle: (name) => `${name} — perfil político en los 13 ejes | 12 Axes`,
-    personalityTitle: (name) => `${name} — posición política en los 13 ejes | 12 Axes`,
-    partyTitle: (name) => `${name} — perfil político en los 13 ejes | 12 Axes`,
+    ideologyTitle: (name) => `${name} — qué es y su posición en los 13 ejes políticos | Polus · 13 Axes`,
+    countryTitle: (name) => `${name} — perfil político en los 13 ejes | Polus · 13 Axes`,
+    personalityTitle: (name) => `${name} — posición política en los 13 ejes | Polus · 13 Axes`,
+    partyTitle: (name) => `${name} — perfil político en los 13 ejes | Polus · 13 Axes`,
     partyHeadline: (name) => `${name} — perfil político en los 13 ejes`,
     ideologyHeadline: (name) => `${name} — posición política en los 13 ejes`,
     countryHeadline: (name) => `${name} — perfil político en los 13 ejes`,
-    ideologiesIndexTitle: (n) => `Ideologías políticas: lista completa de ${n} corrientes | 12 Axes`,
-    ideologiesIndexDesc: (n) => `Lista completa de ${n} ideologías políticas, del comunismo al libertarismo, con su posición en 13 ejes. Encuentra la tuya con el test político gratis y rápido de 12 Axes.`,
+    ideologiesIndexTitle: (n) => `Ideologías políticas: lista completa de ${n} corrientes | Polus · 13 Axes`,
+    ideologiesIndexDesc: (n) => `Lista completa de ${n} ideologías políticas, del comunismo al libertarismo, con su posición en 13 ejes. Encuentra la tuya con el test político gratis y rápido de Polus.`,
     ideologiesIndexHeading: 'Ideologías políticas',
-    countriesIndexTitle: (n) => `Perfiles políticos de ${n} países y regímenes históricos | 12 Axes`,
-    countriesIndexDesc: (n) => `Compara el perfil político de ${n} países y regímenes históricos en 13 ejes. Descubre qué país es compatible contigo en el test político gratis de 12 Axes.`,
+    countriesIndexTitle: (n) => `Perfiles políticos de ${n} países y regímenes históricos | Polus · 13 Axes`,
+    countriesIndexDesc: (n) => `Compara el perfil político de ${n} países y regímenes históricos en 13 ejes. Descubre qué país es compatible contigo en el test político gratis de Polus.`,
     countriesIndexHeading: 'Países y regímenes',
-    personalitiesIndexTitle: (n) => `${n} personalidades políticas y sus posiciones | 12 Axes`,
-    personalitiesIndexDesc: (n) => `Mira la posición política de ${n} personalidades en 13 ejes. Descubre qué figura política es compatible contigo en el test político gratis y rápido de 12 Axes.`,
+    personalitiesIndexTitle: (n) => `${n} personalidades políticas y sus posiciones | Polus · 13 Axes`,
+    personalitiesIndexDesc: (n) => `Mira la posición política de ${n} personalidades en 13 ejes. Descubre qué figura política es compatible contigo en el test político gratis y rápido de Polus.`,
     personalitiesIndexHeading: 'Personalidades políticas',
-    partiesIndexTitle: (n) => `${n} partidos, movimientos y organizaciones políticas y sus posiciones | 12 Axes`,
-    partiesIndexDesc: (n) => `Compara el perfil de ${n} partidos, movimientos, casas dinásticas y organizaciones en 13 ejes, con el país al que se vincula cada uno. Descubre cuál coincide contigo en el test político gratis de 12 Axes.`,
+    partiesIndexTitle: (n) => `${n} partidos, movimientos y organizaciones políticas y sus posiciones | Polus · 13 Axes`,
+    partiesIndexDesc: (n) => `Compara el perfil de ${n} partidos, movimientos, casas dinásticas y organizaciones en 13 ejes, con el país al que se vincula cada uno. Descubre cuál coincide contigo en el test político gratis de Polus.`,
     partiesIndexHeading: 'Partidos y organizaciones',
-    booksIndexTitle: (n) => `Libros políticos y filosóficos: ${n} obras esenciales | 12 Axes`,
-    booksIndexDesc: (n) => `Biblioteca de ${n} obras fundamentales de política, filosofía y economía escritas por figuras mapeadas en los 12 Axes, con perfiles en 13 ejes.`,
+    booksIndexTitle: (n) => `Libros políticos y filosóficos: ${n} obras esenciales | Polus · 13 Axes`,
+    booksIndexDesc: (n) => `Biblioteca de ${n} obras fundamentales de política, filosofía y economía escritas por figuras mapeadas en Polus (13 Axes), con perfiles en 13 ejes.`,
     booksIndexHeading: 'Libros políticos y autores'
   },
 
   home: {
 
-    copyright: '© 2026 webglossdev · Open 12 Axes · GNU AGPLv3',
+    copyright: '© 2026 webglossdev · Polus · GNU AGPLv3',
     title: 'Polus · 13 Axes (12 Axes) — Test político gratis | 13axes',
     description: 'Polus (13 Axes / 13axes, evolución de 12axes y 12 Axes): test político gratuito en 13 ejes con TRI Bayesiana, brújula política y fuentes académicas.',
     keywords: 'test político, test político gratis, qué ideología política soy, cuál es mi ideología política, test de ideología política online, test de ideología política, test de ideología, ideología política, descubre tu ideología, descubre tu ideología compatible, descubre tu país compatible, descubre tu figura política compatible, espectro político, brújula política, coordenadas políticas, test de la brújula política, test de brújula política, 13 ejes, test político de 13 ejes, 13 axes, 12axes, quiz político, izquierda, derecha, centro, liberalismo, conservadurismo, progresismo, libertarismo, socialismo, capitalismo',
@@ -98,18 +98,18 @@ export const ES = {
       'Libertarismo'
     ],
     faq: [
-      ['¿El test es confiable?', 'El test político de 12 Axes es confiable como herramienta para leer y comparar posiciones políticas. Usa preguntas repartidas en 13 ejes para reducir el sesgo de un solo tema, pero no sustituye el estudio, el debate ni el análisis académico.'],
+      ['¿El test es confiable?', 'El test político de Polus es confiable como herramienta para leer y comparar posiciones políticas. Usa preguntas repartidas en 13 ejes para reducir el sesgo de un solo tema, pero no sustituye el estudio, el debate ni el análisis académico.'],
       ['¿Cuánto tarda?', 'La versión corta tarda unos 5 minutos. La versión completa, cerca de 9 minutos. La versión extrema, con 260 preguntas, puede tardar unos 30 minutos.'],
       ['¿Puedo repetirlo?', 'Sí. Puedes repetir el quiz político las veces que quieras, incluso eligiendo otra profundidad para comparar si tu resultado cambia.'],
       ['¿Hay una respuesta correcta?', 'No hay respuesta correcta. El test de ideología mide preferencias sobre democracia, monarquía, federalismo, inmigración, religión en la política, política económica, comercio internacional, liberalismo, conservadurismo, progresismo y otros temas.'],
       ['¿Cómo calcula el algoritmo?', 'Cada respuesta suma puntos a un polo específico. El algoritmo calcula porcentajes por eje, compara tu vector ideológico con los perfiles de corrientes políticas, países y personalidades, y devuelve las mayores compatibilidades.'],
       ['¿El resultado cambia?', 'Puede cambiar si tus opiniones cambian, si respondes con más matices o si haces una versión más larga. La versión extrema tiende a reducir las variaciones al usar más preguntas.'],
-      ['¿El test es científico?', '12 Axes no es un instrumento científico validado clínicamente. Es un test político educativo, inspirado en modelos de espectro político y quizzes de ideología, útil para la reflexión y la comparación.'],
+      ['¿El test es científico?', 'Polus combina psicometría moderna (TRI Bayesiana y selección adaptativa) con perfiles comparados basados en literatura académica y conjuntos de datos internacionales, útil para la reflexión y el análisis comparativo.'],
       ['¿Puedo compartirlo?', 'Sí. Al terminar, puedes compartir tu resultado para conversar con otras personas sobre ideología política, espectro político, izquierda, derecha, centro y los 13 ejes.'],
       ['¿El test recopila datos?', 'El test es anónimo y no requiere registro. Las respuestas se usan para calcular el resultado en el momento del quiz, sin pedir tu nombre, correo electrónico ni identificación personal.'],
       ['¿Puedo hacerlo en el celular?', 'Sí. La interfaz fue diseñada para celular y computadora, así que puedes hacer el test político en el navegador de tu smartphone.'],
-      ['¿Qué es 12 Axes?', '12 Axes es un test político gratis que mide tu posición en 13 ejes (estructura del Estado, representación, libertades, inmigración, diplomacia, intervención, economía, control económico, comercio, religión, moral y tecnología) y muestra tu ideología política, tu país y tu figura política compatibles.'],
-      ['¿12 Axes tiene brújula política?', 'Sí. Al final del resultado hay una brújula política de dos ejes, socialismo × capitalismo y autoritario × libertario, con una barra progresista × tradicionalista. Resume tus 13 ejes de forma visual, pero no sustituye el análisis completo.'],
+      ['¿Qué es Polus?', 'Polus (13 Axes) es un test político gratis que mide tu posición en 13 ejes (estructura del Estado, representación, libertades, inmigración, geopolítica, soberanía, economía, control económico, comercio, religión, moral, ecología y tecnociencia) y muestra tu ideología política, tu país y tu figura política compatibles.'],
+      ['¿Polus tiene brújula política?', 'Sí. Al final del resultado hay una brújula política de dos ejes, socialismo × capitalismo y autoritario × libertario, con una barra progresista × tradicionalista. Resume tus 13 ejes de forma visual, pero no sustituye el análisis completo.'],
       ['¿Cómo descubro mi ideología política compatible?', 'Haz el quiz político, con 39, 52 o 260 preguntas. El resultado muestra las ideologías más compatibles con tus respuestas, con el porcentaje de compatibilidad y la posición de cada una en los 13 ejes.'],
       ['¿Puedo saber qué país o figura política es compatible conmigo?', 'Sí. Además de la ideología, el resultado compara tu perfil con países actuales, regímenes históricos y figuras políticas, y muestra los más compatibles y los más alejados de ti.'],
       ['¿Cuántas preguntas tiene el quiz político?', 'Hay tres versiones: rápida, con 39 preguntas, completa, con 52, y extrema, con 260. Todas cubren los mismos 13 ejes; cuantas más preguntas, más preciso suele ser el resultado.']
@@ -183,7 +183,7 @@ export const ES = {
     countHistorical: ['régimen', 'regímenes'],
     viewProfile: 'Ver perfil',
     dnaNote:
-      '<b>Cómo leer la tira de 12 íconos:</b> cada ícono es un eje y muestra el polo hacia el que se inclina el país o régimen. Cuanto más fuerte el ícono, más intensa la posición. Pasa el cursor para ver los valores.',
+      '<b>Cómo leer la tira de 13 íconos:</b> cada ícono es un eje y muestra el polo hacia el que se inclina el país o régimen. Cuanto más fuerte el ícono, más intensa la posición. Pasa el cursor para ver los valores.',
     legendAria: 'Polos de cada eje, en el orden de la tira',
     emptyTitle: 'Ningún país encontrado',
     emptyText: 'Prueba con otro término o borra los filtros.',
@@ -273,7 +273,7 @@ export const ES = {
     catalogNav: 'Catálogo',
     homeAria: '13 axes, página de inicio',
     eyebrow: 'Catálogo',
-    lead: (n) => `Las ${n} corrientes políticas mapeadas por 12 Axes, organizadas por espectro. Cada una tiene una descripción y un perfil completo en los 13 ejes.`,
+    lead: (n) => `Las ${n} corrientes políticas mapeadas por Polus, organizadas por espectro. Cada una tiene una descripción y un perfil completo en los 13 ejes.`,
     stats: ['corrientes', 'espectros', 'ejes por perfil'],
     distribution: 'Distribución en el espectro',
     distributionAria: (label, n) => `${label}: ${n} ideologías`,
@@ -283,7 +283,7 @@ export const ES = {
     count: 'corrientes',
     viewProfile: 'Ver perfil',
     dnaNote:
-      '<b>Cómo leer la tira de 12 íconos:</b> cada ícono es un eje y muestra el polo hacia el que se inclina la ideología. Cuanto más fuerte el ícono, más intensa la posición. Pasa el cursor para ver los valores.',
+      '<b>Cómo leer la tira de 13 íconos:</b> cada ícono es un eje y muestra el polo hacia el que se inclina la ideología. Cuanto más fuerte el ícono, más intensa la posición. Pasa el cursor para ver los valores.',
     legendAria: 'Polos de cada eje, en el orden de la tira',
     emptyTitle: 'Ninguna ideología encontrada',
     emptyText: 'Prueba con otro término o borra los filtros.',
@@ -368,7 +368,7 @@ export const ES = {
     count: { Partido: ['partido', 'partidos'], Movimento: ['movimiento', 'movimientos'], 'Casa dinástica': ['casa', 'casas'], 'Organização armada': ['organización', 'organizaciones'], 'Organização internacional': ['organización', 'organizaciones'] },
     viewProfile: 'Ver perfil',
     dnaNote:
-      '<b>Cómo leer la tira de 12 íconos:</b> cada ícono es un eje y muestra el polo hacia el que se inclina el partido u organización. Cuanto más fuerte el ícono, más intensa la posición. Pasa el cursor para ver los valores.',
+      '<b>Cómo leer la tira de 13 íconos:</b> cada ícono es un eje y muestra el polo hacia el que se inclina el partido u organización. Cuanto más fuerte el ícono, más intensa la posición. Pasa el cursor para ver los valores.',
     legendAria: 'Polos de cada eje, en el orden de la tira',
     emptyTitle: 'Ningún perfil encontrado',
     emptyText: 'Prueba con otro término o borra los filtros.',
@@ -448,7 +448,7 @@ export const ES = {
     catalogNav: 'Catálogo',
     homeAria: '13 axes, página de inicio',
     eyebrow: 'Catálogo',
-    lead: (n) => `${n} líderes, pensadores, economistas y activistas mapeados por 12 Axes, organizados por ámbito. Cada uno tiene una foto, una biografía breve y un perfil completo en los 13 ejes.`,
+    lead: (n) => `${n} líderes, pensadores, economistas y activistas mapeados por Polus, organizados por ámbito. Cada uno tiene una foto, una biografía breve y un perfil completo en los 13 ejes.`,
     stats: ['personalidades', 'ámbitos', 'ejes por perfil'],
     areasAria: 'Ámbitos',
     searchLabel: 'Buscar personalidad',
@@ -457,7 +457,7 @@ export const ES = {
     count: ['personalidad', 'personalidades'],
     viewProfile: 'Ver perfil',
     dnaNote:
-      '<b>Cómo leer la tira de 12 íconos:</b> cada ícono es un eje y muestra el polo hacia el que se inclina la persona. Cuanto más fuerte el ícono, más intensa la posición. Pasa el cursor para ver los valores.',
+      '<b>Cómo leer la tira de 13 íconos:</b> cada ícono es un eje y muestra el polo hacia el que se inclina la persona. Cuanto más fuerte el ícono, más intensa la posición. Pasa el cursor para ver los valores.',
     legendAria: 'Polos de cada eje, en el orden de la tira',
     emptyTitle: 'Ninguna personalidad encontrada',
     emptyText: 'Prueba con otro término o borra los filtros.',
@@ -500,7 +500,7 @@ export const ES = {
     catalogNav: 'Catálogo',
     homeAria: '13 axes, página de inicio',
     eyebrow: 'Biblioteca política',
-    lead: (n, cats, years) => `Una biblioteca de ${n} obras fundamentales de política, economía y filosofía escritas por las figuras mapeadas en los 12 Axes. Explora por ámbito, recorre las ideas a lo largo de ~${years} años y descubre dónde leer cada obra.`,
+    lead: (n, cats, years) => `Una biblioteca de ${n} obras fundamentales de política, economía y filosofía escritas por las figuras mapeadas en Polus. Explora por ámbito, recorre las ideas a lo largo de ~${years} años y descubre dónde leer cada obra.`,
     stats: ['obras catalogadas', 'ámbitos de pensamiento', 'años de historia'],
     areasAria: 'Ámbitos',
     searchLabel: 'Buscar libro o autor',
@@ -512,13 +512,13 @@ export const ES = {
     authorLabel: 'Autor',
     yearBc: (y) => `${y} a. C.`,
     dnaNote:
-      '<b>Cómo leer la tira de 12 íconos:</b> cada ícono muestra la inclinación ideológica del autor en los 13 ejes. Cuanto más fuerte el ícono, más fuerte la posición. Pasa el cursor para ver los valores exactos.',
+      '<b>Cómo leer la tira de 13 íconos:</b> cada ícono muestra la inclinación ideológica del autor en los 13 ejes. Cuanto más fuerte el ícono, más fuerte la posición. Pasa el cursor para ver los valores exactos.',
     legendAria: 'Polos de cada eje, en el orden de la tira',
     emptyTitle: 'Ningún libro encontrado',
     emptyText: 'Prueba con otro término de búsqueda o borra los filtros.',
     found: ['libro encontrado', 'libros encontrados'],
     clear: 'Borrar filtros',
-    credit: 'Obras originales escritas por figuras históricas y contemporáneas mapeadas en el catálogo de 12 Axes.',
+    credit: 'Obras originales escritas por figuras históricas y contemporáneas mapeadas en el catálogo de Polus.',
     portraitAlt: (name) => `Retrato de ${name}`,
     ctaTitle: '¿Qué libro coincide con tus ideas?',
     ctaText: 'Haz el test de 13 ejes y recibe una lista personalizada de libros escritos por las figuras políticas más cercanas a tu resultado.',
@@ -618,7 +618,7 @@ export const ES = {
       lead: 'Proyecto comunitario independiente, 100 % gratuito y distribuido bajo la licencia pública GNU AGPLv3.',
       sections: [
         ['1. Acceso gratuito y sin fines de lucro', [
-          'Open 12 Axes es una plataforma educativa y científica abierta de mapeo político en 13 ejes. Todas las modalidades de test (39, 52 y 260 preguntas), informes analíticos, exportaciones (PDF/XLSX/CSV) y catálogos comparativos son totalmente gratuitos, sin muros de pago ni suscripciones.'
+          'Polus es una plataforma educativa y científica abierta de mapeo político en 13 ejes. Todas las modalidades de test (39, 52 y 260 preguntas), informes analíticos, exportaciones (PDF/XLSX/CSV) y catálogos comparativos son totalmente gratuitos, sin muros de pago ni suscripciones.'
         ]],
         ['2. Código abierto y atribución GNU AGPLv3', [
           'Mantenido por <a href="https://github.com/webglossdev" target="_blank" rel="noopener noreferrer">@webglossdev</a> como una modificación original de código abierto basada en <strong>Peacoke/twelve-axes</strong> y <strong>atsince/12axes</strong>.',

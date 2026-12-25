@@ -4,7 +4,7 @@ import { AXIS_IDS_V2, upgradeLegacy12VectorTo13 } from './spatialMatcher';
 
 /** Origem pública do site: o QR do cartão aponta para ela, não para o endereço de onde a pessoa gerou a imagem. */
 export const PUBLIC_ORIGIN = (
-  (import.meta as { env?: Record<string, string | undefined> }).env?.VITE_SITE_URL || 'https://12axes.webglossdev.tech'
+  (import.meta as { env?: Record<string, string | undefined> }).env?.VITE_SITE_URL || 'https://polus.webglossdev.tech'
 ).replace(/\/+$/, '');
 
 /** Caminho do link curto de resultado: /r?v=70-80-20-… (13 eixos v2 ou 12 eixos legados v1). */

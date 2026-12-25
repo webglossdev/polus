@@ -96,7 +96,7 @@ export function renderCatalogHead(L, { site, basePath, title, description, ogTyp
     <meta name="theme-color" content="#050608" />
     <title>${e(title)}</title>
     <meta name="description" content="${e(description)}" />
-    <meta name="copyright" content="© 2026 webglossdev · Polus (Open 12 Axes) · GNU AGPLv3" />
+    <meta name="copyright" content="© 2026 webglossdev · Polus · GNU AGPLv3" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="${url}" />
     <link rel="alternate" hreflang="pt-BR" href="${site}${basePath}" />
@@ -109,7 +109,7 @@ export function renderCatalogHead(L, { site, basePath, title, description, ogTyp
     <link rel="alternate" hreflang="x-default" href="${site}/en${basePath}" />
     ${iconLinks()}
     <meta property="og:type" content="${ogType}" />
-    <meta property="og:site_name" content="Polus · 12 Axes" />
+    <meta property="og:site_name" content="Polus · 13 Axes" />
     <meta property="og:locale" content="${L.s.ogLocale}" />
     <meta property="og:url" content="${url}" />
     <meta property="og:title" content="${e(title)}" />

@@ -127,7 +127,7 @@ describe('Fase 2 (Lote 2B) — Auditoria Científica de Países e Regimes Histó
   });
 
   it('zero ocorrências residuais de 12axes.vercel.app em scripts/, PdfReport.tsx e shortLinks.ts', () => {
-    expect(PUBLIC_ORIGIN).toBe('https://12axes.webglossdev.tech');
+    expect(PUBLIC_ORIGIN).toBe('https://polus.webglossdev.tech');
     const pdf = readFileSync(fileURLToPath(new URL('../src/components/report/PdfReport.tsx', import.meta.url)), 'utf8');
     expect(pdf).not.toContain('12axes.vercel.app');
 

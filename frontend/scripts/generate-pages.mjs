@@ -96,26 +96,26 @@ const STR = {
     balanced: 'Equilibrado',
     intensity: ['Equilibrado', 'Inclinado', 'Forte', 'Muito forte'],
     subjectPrefix: (name, kind) => (kind === 'ideology' ? `o ${name}` : name),
-    ideologyTitle: (name) => `${name}: o que é, 13 eixos e fontes acadêmicas | Polus · 12 Axes`,
-    countryTitle: (name) => `${name}: perfil nos 13 eixos políticos e indicadores | Polus · 12 Axes`,
-    personalityTitle: (name) => `${name}: ideologia e posição nos 13 eixos políticos | Polus · 12 Axes`,
-    partyTitle: (name) => `${name}: espectro político, votos reais e 13 eixos | Polus · 12 Axes`,
+    ideologyTitle: (name) => `${name}: o que é, 13 eixos e fontes acadêmicas | Polus · 13 Axes`,
+    countryTitle: (name) => `${name}: perfil nos 13 eixos políticos e indicadores | Polus · 13 Axes`,
+    personalityTitle: (name) => `${name}: ideologia e posição nos 13 eixos políticos | Polus · 13 Axes`,
+    partyTitle: (name) => `${name}: espectro político, votos reais e 13 eixos | Polus · 13 Axes`,
     partyHeadline: (name) => `${name} — análise em 13 eixos e auditoria prática`,
     ideologyHeadline: (name) => `${name} — definição e perfil em 13 eixos`,
     countryHeadline: (name) => `${name} — indicadores institucionais em 13 eixos`,
-    ideologiesIndexTitle: (n) => `${n} Ideologias Políticas: catálogo auditado em 13 eixos | Polus · 12 Axes`,
+    ideologiesIndexTitle: (n) => `${n} Ideologias Políticas: catálogo auditado em 13 eixos | Polus · 13 Axes`,
     ideologiesIndexDesc: (n) => `Explore ${n} correntes e ideologias políticas mapeadas em 13 eixos ortogonais, com fontes conceituais e teste gratuito de compatibilidade.`,
     ideologiesIndexHeading: 'Ideologias políticas',
-    countriesIndexTitle: (n) => `${n} Países e Regimes Históricos em 13 Eixos (V-Dem & WJP) | Polus · 12 Axes`,
+    countriesIndexTitle: (n) => `${n} Países e Regimes Históricos em 13 Eixos (V-Dem & WJP) | Polus · 13 Axes`,
     countriesIndexDesc: (n) => `Compare ${n} países atuais e regimes históricos em 13 eixos calibrados com V-Dem, WJP e FGV. Veja qual se aproxima do seu perfil no teste gratuito.`,
     countriesIndexHeading: 'Países e regimes',
-    personalitiesIndexTitle: (n) => `${n} Personalidades Políticas: posições auditadas nos 13 eixos | Polus · 12 Axes`,
+    personalitiesIndexTitle: (n) => `${n} Personalidades Políticas: posições auditadas nos 13 eixos | Polus · 13 Axes`,
     personalitiesIndexDesc: (n) => `Consulte o posicionamento de ${n} líderes, pensadores e economistas nos 13 eixos políticos, com fontes históricas (FGV CPDOC, Archigos e V-Dem).`,
     personalitiesIndexHeading: 'Personalidades políticas',
-    partiesIndexTitle: (n) => `${n} Partidos e Movimentos Políticos: prática real nos 13 eixos | Polus · 12 Axes`,
+    partiesIndexTitle: (n) => `${n} Partidos e Movimentos Políticos: prática real nos 13 eixos | Polus · 13 Axes`,
     partiesIndexDesc: (n) => `Compare ${n} partidos, casas históricas e movimentos por votos reais e atuação documentada (Câmara, MARPOR e CHES) em 13 eixos.`,
     partiesIndexHeading: 'Partidos e organizações',
-    booksIndexTitle: (n) => `${n} Livros de Política, Economia e Filosofia | Polus · 12 Axes`,
+    booksIndexTitle: (n) => `${n} Livros de Política, Economia e Filosofia | Polus · 13 Axes`,
     booksIndexDesc: (n) => `Biblioteca com ${n} obras essenciais de ciência política, filosofia e economia vinculadas ao perfil em 13 eixos de seus autores.`,
     booksIndexHeading: 'Livros e autores políticos'
   },
@@ -146,26 +146,26 @@ const STR = {
     balanced: 'Balanced',
     intensity: ['Balanced', 'Leaning', 'Strong', 'Very strong'],
     subjectPrefix: (name) => name,
-    ideologyTitle: (name) => `${name}: Definition, 13-Axis Profile & Sources | Polus · 12 Axes`,
-    countryTitle: (name) => `${name}: 13-Axis Political Profile & V-Dem Data | Polus · 12 Axes`,
-    personalityTitle: (name) => `${name}: Political Ideology & 13-Axis Position | Polus · 12 Axes`,
-    partyTitle: (name) => `${name}: Legislative Record & 13-Axis Profile | Polus · 12 Axes`,
+    ideologyTitle: (name) => `${name}: Definition, 13-Axis Profile & Sources | Polus · 13 Axes`,
+    countryTitle: (name) => `${name}: 13-Axis Political Profile & V-Dem Data | Polus · 13 Axes`,
+    personalityTitle: (name) => `${name}: Political Ideology & 13-Axis Position | Polus · 13 Axes`,
+    partyTitle: (name) => `${name}: Legislative Record & 13-Axis Profile | Polus · 13 Axes`,
     partyHeadline: (name) => `${name} — 13-axis profile & practice audit`,
     ideologyHeadline: (name) => `${name} — definition and 13-axis position`,
     countryHeadline: (name) => `${name} — institutional profile across 13 axes`,
-    ideologiesIndexTitle: (n) => `${n} Political Ideologies Mapped Across 13 Axes | Polus · 12 Axes`,
+    ideologiesIndexTitle: (n) => `${n} Political Ideologies Mapped Across 13 Axes | Polus · 13 Axes`,
     ideologiesIndexDesc: (n) => `Browse ${n} political ideologies across 13 orthogonal dimensions calibrated from political philosophy literature, MARPOR, and CHES.`,
     ideologiesIndexHeading: 'Political ideologies',
-    countriesIndexTitle: (n) => `${n} Countries & Historical Regimes in 13 Axes | Polus · 12 Axes`,
+    countriesIndexTitle: (n) => `${n} Countries & Historical Regimes in 13 Axes | Polus · 13 Axes`,
     countriesIndexDesc: (n) => `Compare ${n} modern states and historical regimes across 13 dimensions grounded in V-Dem, WJP, SIPRI, and IMF indicators.`,
     countriesIndexHeading: 'Countries and regimes',
-    personalitiesIndexTitle: (n) => `${n} Political Figures & Thinkers on 13 Axes | Polus · 12 Axes`,
+    personalitiesIndexTitle: (n) => `${n} Political Figures & Thinkers on 13 Axes | Polus · 13 Axes`,
     personalitiesIndexDesc: (n) => `Explore the audited 13-axis political positions of ${n} historical rulers, thinkers, economists, and leaders with cited sources.`,
     personalitiesIndexHeading: 'Political personalities',
-    partiesIndexTitle: (n) => `${n} Political Parties & Movements Across 13 Axes | Polus · 12 Axes`,
+    partiesIndexTitle: (n) => `${n} Political Parties & Movements Across 13 Axes | Polus · 13 Axes`,
     partiesIndexDesc: (n) => `Compare ${n} political parties, movements, and dynastic houses ranked by legislative record and comparative datasets (CHES, MARPOR, V-Party).`,
     partiesIndexHeading: 'Parties and organizations',
-    booksIndexTitle: (n) => `${n} Foundational Books in Politics & Philosophy | Polus · 12 Axes`,
+    booksIndexTitle: (n) => `${n} Foundational Books in Politics & Philosophy | Polus · 13 Axes`,
     booksIndexDesc: (n) => `Curated library of ${n} foundational works in politics, economics, and philosophy linked to each author's 13-axis profile.`,
     booksIndexHeading: 'Political books and authors'
   }
@@ -372,9 +372,9 @@ function homeVariant(index, locale, c) {
       name="description"
       content="${attr(c.description)}"
     />
-    <meta name="author" content="Polus — Open 12 Axes (webglossdev)" />
+    <meta name="author" content="Polus (webglossdev)" />
     <meta name="copyright" content="${attr(c.copyright)}" />
-    <meta name="application-name" content="Polus · 12 Axes" />
+    <meta name="application-name" content="Polus · 13 Axes" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="language" content="${attr(c.languageName)}" />
     <link rel="canonical" href="${url}" />
@@ -391,7 +391,7 @@ function homeVariant(index, locale, c) {
 
   const ogBlock = `<!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Polus · 12 Axes" />
+    <meta property="og:site_name" content="Polus · 13 Axes" />
     <meta property="og:locale" content="${c.ogLocale}" />
     <meta property="og:url" content="${url}" />
     <meta property="og:title" content="${attr(c.title)}" />

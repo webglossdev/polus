@@ -285,7 +285,7 @@ export function ideologyPage(L, ideology, ctx) {
         inDefinedTermSet: `${site}${prefix}/ideologies`
       },
       ...(citations.length ? { citation: citations } : {}),
-      author: { '@type': 'Organization', name: 'Open 12 Axes', url: `${site}/` }
+      author: { '@type': 'Organization', name: 'Polus', url: `${site}/` }
     }
   ];
 

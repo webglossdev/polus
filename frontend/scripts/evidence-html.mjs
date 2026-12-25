@@ -3,7 +3,7 @@
 const AUDIT_LABELS = {
   pt: {
     eyebrow: 'Resumo analítico & Auditoria científica',
-    title: 'Síntese nos 12 eixos e fontes primárias',
+    title: 'Síntese nos 13 eixos e fontes primárias',
     coherence: (s) => `Coerência Discurso × Prática: ${Math.round(s)}%`,
     baselineBadge: 'Referência metodológica verificada',
     divTitle: 'Divergências entre retórica/estereótipo e prática documentada',
@@ -14,18 +14,18 @@ const AUDIT_LABELS = {
     sourcesTitle: 'Fontes primárias e bases científicas',
     kindDesc: {
       personality: (name, spectrum, topAxes) =>
-        `${name} posiciona-se no espectro ${spectrum} segundo calibração empírica nos 12 eixos. Principais inclinações medidas: ${topAxes}.`,
+        `${name} posiciona-se no espectro ${spectrum} segundo calibração empírica nos 13 eixos. Principais inclinações medidas: ${topAxes}.`,
       ideology: (name, spectrum, topAxes) =>
-        `${name} integra a família política ${spectrum} no modelo 12 Axes. Posições centrais medidas nos 12 eixos: ${topAxes}.`,
+        `${name} integra a família política ${spectrum} no modelo Polus (13 Axes). Posições centrais medidas nos 13 eixos: ${topAxes}.`,
       country: (name, spectrum, topAxes) =>
-        `${name} apresenta perfil institucional predominante ${spectrum} na comparação empírica. Traços principais nos 12 eixos: ${topAxes}.`,
+        `${name} apresenta perfil institucional predominante ${spectrum} na comparação empírica. Traços principais nos 13 eixos: ${topAxes}.`,
       party: (name, spectrum, topAxes) =>
-        `${name} alinha-se historicamente ao espectro ${spectrum}. Indicadores principais nos 12 eixos: ${topAxes}.`
+        `${name} alinha-se historicamente ao espectro ${spectrum}. Indicadores principais nos 13 eixos: ${topAxes}.`
     }
   },
   en: {
     eyebrow: 'Analytical Summary & Scientific Audit',
-    title: '12-Axis Synthesis & Primary Sources',
+    title: '13-Axis Synthesis & Primary Sources',
     coherence: (s) => `Rhetoric vs. Practice Coherence: ${Math.round(s)}%`,
     baselineBadge: 'Verified Methodological Grounding',
     divTitle: 'Recorded divergence between rhetoric/stereotype and practice',
@@ -36,9 +36,9 @@ const AUDIT_LABELS = {
     sourcesTitle: 'Primary sources & scientific datasets',
     kindDesc: {
       personality: (name, spectrum, topAxes) =>
-        `${name} maps to the ${spectrum} spectrum under 12 Axes empirical calibration. Defining measured leanings: ${topAxes}.`,
+        `${name} maps to the ${spectrum} spectrum under Polus 13 Axes empirical calibration. Defining measured leanings: ${topAxes}.`,
       ideology: (name, spectrum, topAxes) =>
-        `${name} belongs to the ${spectrum} political family across the 12 Axes framework. Core measured positions: ${topAxes}.`,
+        `${name} belongs to the ${spectrum} political family across the Polus 13 Axes framework. Core measured positions: ${topAxes}.`,
       country: (name, spectrum, topAxes) =>
         `${name} exhibits a predominantly ${spectrum} institutional profile on comparative datasets. Core measured traits: ${topAxes}.`,
       party: (name, spectrum, topAxes) =>
@@ -131,7 +131,7 @@ export function buildCollectionJsonLd({ site, prefix, basePath, name, descriptio
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: '12 Axes', item: `${site}${prefix || '/'}` },
+        { '@type': 'ListItem', position: 1, name: 'Polus', item: `${site}${prefix || '/'}` },
         { '@type': 'ListItem', position: 2, name: navName, item: url }
       ]
     },
@@ -142,7 +142,7 @@ export function buildCollectionJsonLd({ site, prefix, basePath, name, descriptio
       description,
       inLanguage: htmlLang,
       url,
-      isPartOf: { '@type': 'WebSite', name: '12 Axes', url: site },
+      isPartOf: { '@type': 'WebSite', name: 'Polus', url: site },
       mainEntity: {
         '@type': 'ItemList',
         numberOfItems: items.length,

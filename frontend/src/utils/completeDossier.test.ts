@@ -66,14 +66,14 @@ describe('completeDossier', () => {
       lang: 'pt'
     });
 
-    expect(dossier.metadata.site).toBe('https://12axes.webglossdev.tech');
+    expect(dossier.metadata.site).toBe('https://polus.webglossdev.tech');
     expect(dossier.answerReview?.totalAnswered).toBe(39);
     expect(dossier.answerReview?.items.length).toBe(39);
     expect(dossier.axes.length).toBe(13);
     expect(dossier.bibliography.length).toBeGreaterThan(10);
 
     const html = renderCompleteDossierHtml(dossier);
-    expect(html).toContain('12axes.webglossdev.tech');
+    expect(html).toContain('polus.webglossdev.tech');
     expect(html).toContain('FGV');
     expect(html).toContain('V-Dem');
     expect(html).toContain('World Values Survey');
