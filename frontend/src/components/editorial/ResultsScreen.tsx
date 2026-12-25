@@ -82,7 +82,7 @@ interface ResultsScreenProps {
 export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, premiumAnswers, selfPrediction = null, onUpdateSelfPrediction }: ResultsScreenProps) {
   const SALES_OPEN = false;
   const hasPremium = true;
-  const premiumToken = 'open-agplv3';
+  const premiumToken: string | null = null;
   const [scope, setScope] = useState<ResultScope>('global');
   const [nationalCountry, setNationalCountry] = useState<NationalCountryId>(() => loadSavedNationalCountry() ?? detectDefaultNationalCountry(LANG));
   const [scopeInfoOpen, setScopeInfoOpen] = useState(false);
@@ -600,7 +600,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               localCountryId={activeLocalCountry}
               axes={axes}
               results={axisResults}
-              devOpen={true}
+              devOpen={false}
               onReport={(report) => {
                 setPremiumReport(report);
                 if (report) track('premium_report_view');

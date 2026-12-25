@@ -56,7 +56,7 @@ const PAGES = {
         ['5. Direitos do Titular (LGPD Art. 18) e Encarregado / DPO (Art. 41)', [
           'Você nunca precisa criar conta nem informar nome, e-mail, telefone ou CPF. Jamais vendemos dados nem exibimos anúncios comerciais.',
           'Conforme o <strong>Art. 18 da LGPD</strong>, você tem direito a confirmar a existência de tratamento, acessar informações vinculadas à sessão local, revogar o consentimento e eliminar imediatamente os registros locais armazenados neste navegador a qualquer momento usando o painel de controle acima.',
-          `Nos termos do <strong>Art. 41 da LGPD</strong>, o canal público do Encarregado pelo Tratamento de Dados Pessoais (DPO) é mantido por ${c}. O código-fonte é integralmente auditável em <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">github.com/${MAINTAINER}/open-12axes</a>.`
+          `Nos termos do <strong>Art. 41 da LGPD</strong>, o canal público do Encarregado pelo Tratamento de Dados Pessoais (DPO) é mantido por ${c}. O código-fonte é integralmente auditável em <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">github.com/${MAINTAINER}/polus</a>.`
         ]]
       ]
     }),
@@ -120,7 +120,7 @@ const PAGES = {
         ['5. Data Subject Rights (LGPD Art. 18) & DPO Contact (Art. 41)', [
           'Zero account sign-up is ever required, and we never collect names, emails, phone numbers, or sell any data.',
           'Under <strong>LGPD Art. 18</strong>, you have the right to confirm data processing, inspect session context, revoke consent, and immediately wipe stored browser data at any time using the consent control panel above.',
-          `Pursuant to <strong>LGPD Art. 41</strong>, the public contact channel for the Data Protection Officer (Encarregado / DPO) is ${c}. Source code is fully auditable at <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">github.com/${MAINTAINER}/open-12axes</a>.`
+          `Pursuant to <strong>LGPD Art. 41</strong>, the public contact channel for the Data Protection Officer (Encarregado / DPO) is ${c}. Source code is fully auditable at <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">github.com/${MAINTAINER}/polus</a>.`
         ]]
       ]
     }),

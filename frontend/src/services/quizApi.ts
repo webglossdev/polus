@@ -11,6 +11,7 @@ import type {
   SubmittedAnswer
 } from '../types/quiz';
 import { serializeCompareItems, type CompareRef } from '../utils/compareUrl';
+import { ApiError } from './apiError';
 import {
   getLocalQuizPayload,
   localFetchCompare,
@@ -20,17 +21,9 @@ import {
   localSubmitResults
 } from './localEngine';
 
+export { ApiError } from './apiError';
+
 const API_URL = (import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '');
-
-/** Erro HTTP do backend; o status deixa a tela distinguir, por exemplo, um perfil inexistente (404). */
-export class ApiError extends Error {
-  readonly status: number;
-
-  constructor(message: string, status: number) {
-    super(message);
-    this.status = status;
-  }
-}
 
 export async function request<T>(path: string, options?: RequestInit, retries = 1): Promise<T> {
   // Content-Type só quando há corpo: num GET ele transforma a chamada entre origens em uma
@@ -116,5 +109,9 @@ export function fetchCompare(type: CompareType, id: string, leftPercents: number
 }
 
 export function fetchCompareProfiles(refs: CompareRef[]): Promise<CompareProfiles> {
-  return Promise.resolve(localFetchCompareProfiles(refs, LANG));
+  try {
+    return Promise.resolve(localFetchCompareProfiles(refs, LANG));
+  } catch (err) {
+    return Promise.reject(err instanceof ApiError ? err : new ApiError(String(err), 404));
+  }
 }

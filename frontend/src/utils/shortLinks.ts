@@ -59,7 +59,7 @@ export function parseShortResult(search: string): { values: number[]; religion: 
   const params = new URLSearchParams(search);
   const raw = params.get('v');
   if (!raw) return null;
-  const values = raw.split(/[-,]/).map((part) => Number(part));
+  const values = raw.split(/[-,]/).map((part) => (part.trim() === '' ? Number.NaN : Number(part)));
   if (values.some((value) => !Number.isFinite(value) || value < 0 || value > 100)) return null;
   const religion = parseReligionCode(params.get('r') ?? params.get('religion'));
   if (values.length === AXIS_COUNT) return { values, religion };

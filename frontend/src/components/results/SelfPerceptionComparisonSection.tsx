@@ -43,6 +43,8 @@ export function SelfPerceptionComparisonSection({
     [prediction, result, axes]
   );
 
+  const axisMap = useMemo(() => new Map(axes.map((a) => [a.id, a])), [axes]);
+
   const filteredIdeos = useMemo(() => {
     const q = ideoFilter.trim().toLowerCase();
     return (q
@@ -82,7 +84,7 @@ export function SelfPerceptionComparisonSection({
             <p className="e-lead">
               {isPt
                 ? 'Você não registrou uma expectativa antes deste quiz (ou abriu um link compartilhado). Se quiser testar agora, escolha uma ideologia ou figuras que você admira para medir a compatibilidade exata.'
-                : 'No pre-quiz stance was recorded for this session. Pick an ideology or public figures below to measure how closely they actually align with your 12-axis vector.'}
+                : 'No pre-quiz stance was recorded for this session. Pick an ideology or public figures below to measure how closely they actually align with your 13-axis vector.'}
             </p>
           </div>
           <button
@@ -102,7 +104,6 @@ export function SelfPerceptionComparisonSection({
 
   const ideoCmp = evaluation.ideologyComparison;
   const specCmp = evaluation.spectrumComparison;
-  const axisMap = useMemo(() => new Map(axes.map((a) => [a.id, a])), [axes]);
 
   return (
     <section className="e-panel e-selfpred" id="autopercepcao" aria-labelledby="selfpred-title">

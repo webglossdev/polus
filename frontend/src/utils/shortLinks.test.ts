@@ -57,6 +57,7 @@ describe('link curto do resultado', () => {
   it('recusa links incompletos ou com valores fora de 0 a 100', () => {
     expect(parseShortResult('?v=1-2-3')).toBeNull();
     expect(parseShortResult('')).toBeNull();
+    expect(parseShortResult(`?v=${Array(13).fill('').join('-')}`)).toBeNull();
     expect(parseShortResult(`?v=${[...VALUES.slice(0, 11), 101].join('-')}`)).toBeNull();
     expect(parseShortResult(`?v=${[...VALUES.slice(0, 11), 'x'].join('-')}`)).toBeNull();
   });

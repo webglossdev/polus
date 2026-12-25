@@ -2,7 +2,9 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { AXIS_IDS, compatibility } from '../scripts/profile-match.mjs';
-import { getLocalQuizPayload, localFetchSharedResult, localSubmitResults } from '../src/services/localEngine';
+import { ApiError } from '../src/services/apiError';
+import { getLocalQuizPayload, localFetchCompare, localFetchCompareProfiles, localFetchSharedResult, localSubmitResults } from '../src/services/localEngine';
+import { fetchCompare, fetchCompareProfiles } from '../src/services/quizApi';
 import type { AnswerValue, SubmittedAnswer } from '../src/types/quiz';
 import { initAdaptiveQuizPayload, selectNextAdaptiveQuestion } from '../src/utils/adaptiveSelector';
 import { computeAxisPosteriors } from '../src/utils/irtEngine';
@@ -152,5 +154,12 @@ describe('Polus Engine v2.0 — Invariantes Científicas & Adaptativas', () => {
     expect(res.pragmatismProfile).toBeDefined();
     expect(res.moralFoundations?.foundations).toHaveLength(6);
     expect(res.dualProcess).toBeDefined();
+  });
+
+  it('rejeita entidades inexistentes com ApiError 404 na comparação ao vivo', async () => {
+    expect(() => localFetchCompare('ideology', 'nao-existe-polus-404', new Array(13).fill(50), 'pt')).toThrowError(ApiError);
+    expect(() => localFetchCompareProfiles([{ type: 'personality', id: 'nao-existe-polus-404' }, { type: 'country', id: 'brasil' }], 'pt')).toThrowError(ApiError);
+    await expect(fetchCompare('country', 'nao-existe-polus-404', new Array(13).fill(50))).rejects.toMatchObject({ status: 404 });
+    await expect(fetchCompareProfiles([{ type: 'ideology', id: 'nao-existe-polus-404' }, { type: 'country', id: 'brasil' }])).rejects.toMatchObject({ status: 404 });
   });
 });

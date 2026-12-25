@@ -96,7 +96,7 @@ export interface PeopleCompareLink {
 const round1 = (value: number): number => Math.round(value * 10) / 10;
 
 function parseVector(raw: string | null): number[] | null {
-  const values = (raw ?? '').split(',').map((part) => Number(part));
+  const values = (raw ?? '').split(',').map((part) => (part.trim() === '' ? Number.NaN : Number(part)));
   if (values.some((value) => !Number.isFinite(value) || value < 0 || value > 100)) return null;
   if (values.length === RESULT_URL_KEYS.length) return values;
   if (values.length === LEGACY_URL_KEYS.length) {

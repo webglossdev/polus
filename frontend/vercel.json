@@ -93,8 +93,15 @@
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
     },
     {
-      "source": "/(ideologies|personalities|countries|parties|profile|books).css",
+      "source": "/(ideologies|personalities|countries|parties|profile|books|policy).css",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600, must-revalidate" }]
+    },
+    {
+      "source": "/llms(-full)?.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600, must-revalidate" }
+      ]
     },
     {
       "source": "/sitemap.xml",

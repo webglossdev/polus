@@ -52,6 +52,16 @@ describe('busca da análise comparativa', () => {
     expect(names('zzzz')).toEqual([]);
   });
 
+  it('suporta consultas em cirílico e outros alfabetos Unicode', () => {
+    const ruCatalog = [
+      item('Анархо-коммунизм'),
+      item('Либерализм'),
+      item('Социал-демократия')
+    ];
+    expect(searchItems(ruCatalog, 'анархо').map((x) => x.name)).toEqual(['Анархо-коммунизм']);
+    expect(searchItems(ruCatalog, 'демократия').map((x) => x.name)).toEqual(['Социал-демократия']);
+  });
+
   it('não corta em 8: traz todos os que acertam até o limite', () => {
     const many = Array.from({ length: 25 }, (_, index) => item(`Anarco ${index}`));
     expect(searchItems(many, 'anarco')).toHaveLength(25);

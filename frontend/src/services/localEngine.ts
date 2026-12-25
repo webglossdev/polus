@@ -97,6 +97,7 @@ import type {
   TradeOffDilemma
 } from '../types/quiz';
 import type { CompareRef } from '../utils/compareUrl';
+import { ApiError } from './apiError';
 import { computeAxisPosteriors, type AxisPosteriorEstimate } from '../utils/irtEngine';
 import { computePragmatismProfile, computePsychologicalProfiles } from '../utils/psychometricsProfile';
 import {
@@ -1823,7 +1824,8 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
 } {
   const l = normLang(lang);
   if (type === 'personality') {
-    const p = getPersonalities(l).find((x) => x.id === id) ?? getPersonalities(l)[0];
+    const p = getPersonalities(l).find((x) => x.id === id);
+    if (!p) throw new ApiError(`Compare entity not found: personality/${id}`, 404);
     return {
       item: { type: 'personality', id: p.id, name: p.name, caption: p.role, imagePath: p.imagePath, category: p.category, historical: false },
       description: p.description,
@@ -1840,7 +1842,8 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
     };
   }
   if (type === 'country') {
-    const c = getCountries(l).find((x) => x.id === id) ?? getCountries(l)[0];
+    const c = getCountries(l).find((x) => x.id === id);
+    if (!c) throw new ApiError(`Compare entity not found: country/${id}`, 404);
     return {
       item: { type: 'country', id: c.id, name: c.name, caption: c.historical && c.period ? c.period : c.category, imagePath: c.flagPath, category: c.category, historical: c.historical },
       description: c.description,
@@ -1856,7 +1859,8 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
     };
   }
   if (type === 'party') {
-    const pa = getParties(l).find((x) => x.id === id) ?? getParties(l)[0];
+    const pa = getParties(l).find((x) => x.id === id);
+    if (!pa) throw new ApiError(`Compare entity not found: party/${id}`, 404);
     return {
       item: { type: 'party', id: pa.id, name: pa.name, caption: pa.historical && pa.period ? `${pa.countryName} · ${pa.period}` : pa.countryName, imagePath: pa.logoPath, category: pa.category, historical: pa.historical },
       description: pa.description,
@@ -1871,7 +1875,8 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
       )
     };
   }
-  const i = getIdeologies(l).find((x) => x.id === id) ?? getIdeologies(l)[0];
+  const i = getIdeologies(l).find((x) => x.id === id);
+  if (!i) throw new ApiError(`Compare entity not found: ideology/${id}`, 404);
   return {
     item: { type: 'ideology', id: i.id, name: i.name, caption: i.category, imagePath: null, category: i.category, historical: false },
     description: i.description,

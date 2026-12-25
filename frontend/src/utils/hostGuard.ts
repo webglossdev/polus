@@ -7,6 +7,8 @@ export const FALLBACK_ALLOWED_HOSTS = [
   'localhost',
   '127.0.0.1',
   '[::1]',
+  'polus.webglossdev.tech',
+  'www.polus.webglossdev.tech',
   'open-12axes.org',
   'www.open-12axes.org',
   '*.open-12axes.org',

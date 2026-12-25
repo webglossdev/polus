@@ -95,6 +95,7 @@ describe('link da comparação entre pessoas', () => {
     const vector = VALUES.join(',');
     expect(parsePeopleCompareUrl(`?a=${vector}&b=${vector}`, ['Você', 'Outra pessoa'])?.names).toEqual(['Você', 'Outra pessoa']);
     expect(parsePeopleCompareUrl(`?a=${vector}&b=1,2,3`, ['A', 'B'])).toBeNull();
+    expect(parsePeopleCompareUrl(`?a=${vector}&b=,,,,,,,,,,,,`, ['A', 'B'])).toBeNull();
     expect(parsePeopleCompareUrl(`?a=${vector}`, ['A', 'B'])).toBeNull();
   });
 });

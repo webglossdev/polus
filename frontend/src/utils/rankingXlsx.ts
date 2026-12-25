@@ -111,6 +111,13 @@ export function rankingSheets(ranking: PremiumRanking, lang: Lang): RankingSheet
 
 const argb = (hex: string): string => `FF${hex.replace('#', '').toUpperCase()}`;
 
+function safeExcelCell(value: string | number): string | number {
+  if (typeof value === 'string' && /^[=+\-@\t\r]/.test(value)) {
+    return `'${value}`;
+  }
+  return value;
+}
+
 /**
  * Baixa o ranking completo como planilha (.xlsx), uma aba por tipo. O cabeçalho e as listras usam a cor da categoria do
  * resultado (Sora no cabeçalho, Poppins no corpo) e a coluna de categoria leva a cor do espectro de cada linha.
@@ -120,7 +127,7 @@ export async function downloadRankingXlsx(ranking: PremiumRanking, lang: Lang, u
   const { default: ExcelJS } = await import('exceljs');
   const palette = resolveIdeologyColor(userCategory);
   const workbook = new ExcelJS.Workbook();
-  workbook.creator = '12 Axes';
+  workbook.creator = 'Polus';
 
   for (const sheet of rankingSheets(ranking, lang)) {
     const worksheet = workbook.addWorksheet(sheet.name, { views: [{ state: 'frozen', ySplit: 1 }] });
@@ -135,7 +142,7 @@ export async function downloadRankingXlsx(ranking: PremiumRanking, lang: Lang, u
     });
 
     sheet.rows.forEach((row, index) => {
-      const line = worksheet.addRow(row.cells);
+      const line = worksheet.addRow(row.cells.map(safeExcelCell));
       line.height = 20;
       const stripe = index % 2 === 0 ? undefined : argb(palette.bg);
       line.eachCell((cell, column) => {
@@ -154,7 +161,7 @@ export async function downloadRankingXlsx(ranking: PremiumRanking, lang: Lang, u
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = '12axes-ranking.xlsx';
+  link.download = 'polus-ranking.xlsx';
   document.body.appendChild(link);
   link.click();
   link.remove();

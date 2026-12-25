@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { isHostAllowed, parseHostsFile } from '../src/utils/hostGuard';
+import { FALLBACK_ALLOWED_HOSTS, isHostAllowed, parseHostsFile } from '../src/utils/hostGuard';
 
 describe('hostGuard hosts.txt allowlist', () => {
   const rules = parseHostsFile(`
@@ -35,5 +35,10 @@ describe('hostGuard hosts.txt allowlist', () => {
     expect(isHostAllowed('preview.example.com:8443', rules)).toBe(true);
     expect(isHostAllowed('preview.example.com:3000', rules)).toBe(false);
     expect(isHostAllowed('preview.example.com', rules)).toBe(false);
+  });
+
+  it('allows canonical Polus production domain in offline fallback list', () => {
+    expect(isHostAllowed('polus.webglossdev.tech', FALLBACK_ALLOWED_HOSTS)).toBe(true);
+    expect(isHostAllowed('www.polus.webglossdev.tech', FALLBACK_ALLOWED_HOSTS)).toBe(true);
   });
 });
