@@ -18,7 +18,8 @@ import {
   localFetchCompareCatalog,
   localFetchCompareProfiles,
   localFetchSharedResult,
-  localSubmitResults
+  localSubmitResults,
+  preloadLocaleData
 } from './localEngine';
 
 export { ApiError } from './apiError';
@@ -68,50 +69,56 @@ function formatApiError(message: string, status: number): string {
   return message;
 }
 
-export function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
-  return Promise.resolve(getLocalQuizPayload(variant, LANG));
+export async function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
+  await preloadLocaleData(LANG);
+  return getLocalQuizPayload(variant, LANG);
 }
 
-export function submitResults(
+export async function submitResults(
   variant: QuizVariant,
   answers: SubmittedAnswer[],
   archetype: Record<string, string> = {},
   religion: string | null = null,
   prefs?: QuizV2Preferences
 ): Promise<QuizResult> {
-  return Promise.resolve(localSubmitResults(variant, answers, archetype, LANG, religion, prefs));
+  await preloadLocaleData(LANG);
+  return localSubmitResults(variant, answers, archetype, LANG, religion, prefs);
 }
 
 // Versão do contrato local de resultados (v4 = Polus 2.0: 13 eixos, CAT/TRI, Trade-Offs, IC 95%).
 const SHARED_RESULT_VERSION = 4;
 
-export function fetchSharedResult(
+export async function fetchSharedResult(
   leftPercents: number[],
   religion: string | null = null,
   prefs?: Pick<QuizV2Preferences, 'priorities' | 'vetos'> & { stdErrors?: Record<string, number> }
 ): Promise<QuizResult> {
-  return Promise.resolve(localFetchSharedResult(leftPercents, LANG, religion, prefs));
+  await preloadLocaleData(LANG);
+  return localFetchSharedResult(leftPercents, LANG, religion, prefs);
 }
 
 
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome
 // de um perfil (Distributismo, que é só para cristãos nos rankings) quer encontrá-lo.
-export function fetchCompareCatalog(_religion: string | null = null): Promise<CompareItem[]> {
-  return Promise.resolve(localFetchCompareCatalog(LANG));
+export async function fetchCompareCatalog(_religion: string | null = null): Promise<CompareItem[]> {
+  await preloadLocaleData(LANG);
+  return localFetchCompareCatalog(LANG);
 }
 
-export function fetchCompare(type: CompareType, id: string, leftPercents: number[]): Promise<CompareDetail> {
+export async function fetchCompare(type: CompareType, id: string, leftPercents: number[]): Promise<CompareDetail> {
+  await preloadLocaleData(LANG);
   try {
-    return Promise.resolve(localFetchCompare(type, id, leftPercents, LANG));
+    return localFetchCompare(type, id, leftPercents, LANG);
   } catch (err) {
-    return Promise.reject(err instanceof ApiError ? err : new ApiError(String(err), 404));
+    throw err instanceof ApiError ? err : new ApiError(String(err), 404);
   }
 }
 
-export function fetchCompareProfiles(refs: CompareRef[]): Promise<CompareProfiles> {
+export async function fetchCompareProfiles(refs: CompareRef[]): Promise<CompareProfiles> {
+  await preloadLocaleData(LANG);
   try {
-    return Promise.resolve(localFetchCompareProfiles(refs, LANG));
+    return localFetchCompareProfiles(refs, LANG);
   } catch (err) {
-    return Promise.reject(err instanceof ApiError ? err : new ApiError(String(err), 404));
+    throw err instanceof ApiError ? err : new ApiError(String(err), 404);
   }
 }

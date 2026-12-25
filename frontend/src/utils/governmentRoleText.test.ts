@@ -86,4 +86,24 @@ describe('selectRoleAxes', () => {
     const role = buildSeatRole(texts, axes, new Map([result('economia', 80), result('controle', 15), result('comercio', 52)]), 'Ana', null, ['comercio', 'economia']);
     expect(role?.lines.map((line) => line.axisId)).toEqual(['comercio', 'economia']);
   });
+
+  it('resolve chaves legadas de governmentRoles (diplomacia/intervencao/tecnologia) sobre resultados v2 de 13 eixos', () => {
+    const v2Axes = [axis('geopolitica', 'Geopolítica'), axis('soberania', 'Soberania'), axis('tecnociencia', 'Tecnociência')];
+    const legacyTexts: SeatRoleTexts = {
+      intro: '{name} atua no setor.',
+      axes: {
+        diplomacia: { left: '{name} prioriza defesa', right: '{name} prioriza acordos', balanced: '{name} equilibra' },
+        tecnologia: { left: '{name} acelera inovação', right: '{name} preserva ambiente', balanced: '{name} modera' }
+      }
+    };
+    const v2Results = new Map([result('geopolitica', 80), result('soberania', 30), result('tecnociencia', 20)]);
+    const chosen = selectRoleAxes([{ seatKey: 'vice', vector: { geopolitica: 78, tecnociencia: 25 } }], { vice: legacyTexts }, v2Results);
+    expect(chosen.get('vice')).toEqual(['diplomacia', 'tecnologia']);
+
+    const role = buildSeatRole(legacyTexts, v2Axes, v2Results, 'Ana', null, chosen.get('vice'));
+    expect(role?.lines.map((l) => [l.axisId, l.label, l.text])).toEqual([
+      ['diplomacia', 'Geopolítica', 'Ana prioriza defesa'],
+      ['tecnologia', 'Tecnociência', 'preserva ambiente']
+    ]);
+  });
 });

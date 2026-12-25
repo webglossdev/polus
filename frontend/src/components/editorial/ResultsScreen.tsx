@@ -402,7 +402,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
                   >
                     {NATIONAL_COUNTRIES.map((country) => (
                       <option key={country.id} value={country.id}>
-                        {LANG.startsWith('en') ? country.labelEn : country.labelPt}
+                        {LANG === 'pt' ? country.labelPt : country.labelEn}
                       </option>
                     ))}
                   </select>

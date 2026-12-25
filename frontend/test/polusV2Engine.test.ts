@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { AXIS_IDS, compatibility } from '../scripts/profile-match.mjs';
 import { ApiError } from '../src/services/apiError';
-import { getLocalQuizPayload, localFetchCompare, localFetchCompareProfiles, localFetchSharedResult, localSubmitResults } from '../src/services/localEngine';
+import { getAxes, getLocalQuizPayload, localFetchCompare, localFetchCompareProfiles, localFetchPremiumReport, localFetchSharedResult, localSubmitResults, passesReligion, preloadLocaleData } from '../src/services/localEngine';
 import { fetchCompare, fetchCompareProfiles } from '../src/services/quizApi';
 import type { AnswerValue, SubmittedAnswer } from '../src/types/quiz';
 import { initAdaptiveQuizPayload, selectNextAdaptiveQuestion } from '../src/utils/adaptiveSelector';
@@ -161,5 +161,34 @@ describe('Polus Engine v2.0 — Invariantes Científicas & Adaptativas', () => {
     expect(() => localFetchCompareProfiles([{ type: 'personality', id: 'nao-existe-polus-404' }, { type: 'country', id: 'brasil' }], 'pt')).toThrowError(ApiError);
     await expect(fetchCompare('country', 'nao-existe-polus-404', new Array(13).fill(50))).rejects.toMatchObject({ status: 404 });
     await expect(fetchCompareProfiles([{ type: 'ideology', id: 'nao-existe-polus-404' }, { type: 'country', id: 'brasil' }])).rejects.toMatchObject({ status: 404 });
+  });
+
+  it('mantém paridade exata de passesReligion com religionAllows (incl. other+only e lista dupla)', () => {
+    expect(passesReligion(['other', 'only'], null)).toBe(true);
+    expect(passesReligion(['other', 'only'], 'catholic')).toBe(false);
+    expect(passesReligion(['other', 'only'], 'other')).toBe(true);
+    expect(passesReligion(['islam', 'other'], 'other')).toBe(false);
+    expect(passesReligion(['hinduism', 'only'], null)).toBe(false);
+    expect(passesReligion(['hinduism', 'only'], 'hinduism')).toBe(true);
+    expect(passesReligion(['protestant', 'only'], 'catholic,protestant')).toBe(true);
+    expect(passesReligion(['islam', 'only'], 'catholic,protestant')).toBe(false);
+  });
+
+  it('suporta idiomas secundários (es/ru) no motor local com corpus EN auditado e metadados traduzidos', async () => {
+    await Promise.all([preloadLocaleData('es'), preloadLocaleData('ru')]);
+
+    const esPayload = getLocalQuizPayload('short', 'es');
+    const enPayload = getLocalQuizPayload('short', 'en');
+    expect(esPayload.questions[0].text).toBe(enPayload.questions[0].text);
+    expect(esPayload.axes[0].label).toBe('Estructura');
+    expect(getAxes('es')[0].label).toBe('Estructura');
+    expect(getAxes('ru')[0].label).toBe('Структура');
+
+    const resEs = localFetchSharedResult(new Array(13).fill(50), 'es', null);
+    expect(resEs.axes[0].label).toBe('Estructura');
+    expect(resEs.topMatch.name).toBeTruthy();
+
+    const repEs = localFetchPremiumReport(new Array(13).fill(50), undefined, 'es', null);
+    expect(repEs.axisAnalysis[0].label).toBe('Estructura');
   });
 });

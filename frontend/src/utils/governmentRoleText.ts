@@ -38,6 +38,20 @@ export function holderPositions(vector: Record<string, number> | undefined, fall
 export const ROLE_AXES_PER_SEAT = 2;
 export const ROLE_AXIS_CAP = 3;
 
+const ROLE_AXIS_ALIAS: Record<string, string> = {
+  diplomacia: 'geopolitica',
+  intervencao: 'soberania',
+  tecnologia: 'tecnociencia'
+};
+
+function resolveAxisPosition(map: ReadonlyMap<string, AxisPosition>, axisId: string): AxisPosition | undefined {
+  return map.get(axisId) ?? (ROLE_AXIS_ALIAS[axisId] ? map.get(ROLE_AXIS_ALIAS[axisId]) : undefined);
+}
+
+function resolveAxisLabel(labels: ReadonlyMap<string, string>, axisId: string): string | undefined {
+  return labels.get(axisId) ?? (ROLE_AXIS_ALIAS[axisId] ? labels.get(ROLE_AXIS_ALIAS[axisId]) : undefined);
+}
+
 /**
  * Escolhe, para cada cargo, os eixos (entre os que ele sabe comentar) em que o titular mais se aproxima do usuário: o texto
  * do cargo fica coerente com o que o usuário respondeu. Um eixo comenta no máximo `ROLE_AXIS_CAP` cargos; se o limite deixar
@@ -55,8 +69,8 @@ export function selectRoleAxes(
     if (!texts) continue;
     const holder = holderPositions(seat.vector, user);
     for (const axisId of Object.keys(texts.axes)) {
-      const mine = user.get(axisId);
-      const theirs = holder.get(axisId);
+      const mine = resolveAxisPosition(user, axisId);
+      const theirs = resolveAxisPosition(holder, axisId);
       if (!mine || !theirs) continue;
       pairs.push({ seatKey: seat.seatKey, axisId, gap: Math.abs(mine.leftPercent - theirs.leftPercent), strength: Math.abs(theirs.leftPercent - 50), order: pairs.length });
     }
@@ -98,8 +112,8 @@ export function buildSeatRole(
   const wanted = only ? only.filter((axisId) => texts.axes[axisId]) : Object.keys(texts.axes);
   for (const axisId of wanted) {
     const byside = texts.axes[axisId];
-    const result = results.get(axisId);
-    const label = labels.get(axisId);
+    const result = resolveAxisPosition(results, axisId);
+    const label = resolveAxisLabel(labels, axisId);
     if (!result || !label) continue;
     const raw = byside[insightSide(result.leftPercent)];
     const leading = '{name} ';

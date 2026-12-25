@@ -125,13 +125,86 @@ const ANSWER_SCORE: Record<AnswerValue, number> = {
 const round1 = (v: number): number => Math.round(v * 10) / 10;
 const clamp = (v: number, min: number, max: number): number => Math.min(max, Math.max(min, v));
 
-const normLang = (lang: string): 'pt' | 'en' => (lang.toLowerCase().startsWith('en') ? 'en' : 'pt');
+const resolveLocale = (lang: string): 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr' => {
+  const code = lang.toLowerCase().slice(0, 2);
+  if (code === 'pt') return 'pt';
+  if (code === 'es' || code === 'de' || code === 'it' || code === 'ru' || code === 'fr') return code;
+  return 'en';
+};
+
+// Não-PT (es/de/it/ru/fr) cai no corpus auditado EN v2 em vez do português para perguntas/IRT/glossário,
+// enquanto catálogos, eixos e análise de eixos usam a tradução do idioma carregada por preloadLocaleData().
+const normLang = (lang: string): 'pt' | 'en' => (lang.toLowerCase().startsWith('pt') ? 'pt' : 'en');
+
+interface LocaleOverlayPack {
+  axes: Map<string, Partial<Axis>>;
+  ideologies: Map<string, Record<string, unknown>>;
+  countries: Map<string, Record<string, unknown>>;
+  parties: Map<string, Record<string, unknown>>;
+  personalities: Map<string, Record<string, unknown>>;
+  politicalValues: Map<string, { label?: string; name?: string; description?: string }>;
+  axisAnalysis: Record<string, string>;
+}
+
+const extraLocaleCache = new Map<string, LocaleOverlayPack>();
+const extraLocalePromises = new Map<string, Promise<void>>();
+
+const I18N_EXTRA_GLOB = import.meta.glob<unknown>(
+  '../../../data/i18n/{es,de,it,ru,fr}/{axes,axis-analysis,countries,ideologies,parties,personalities,political-values}.json'
+);
+
+export async function preloadLocaleData(lang: string): Promise<void> {
+  const loc = resolveLocale(lang);
+  if (loc === 'pt' || loc === 'en' || extraLocaleCache.has(loc)) return;
+  const existing = extraLocalePromises.get(loc);
+  if (existing) return existing;
+
+  const task = (async () => {
+    const loadFile = async <T,>(file: string): Promise<T | null> => {
+      const loader = I18N_EXTRA_GLOB[`../../../data/i18n/${loc}/${file}`];
+      if (!loader) return null;
+      const mod = (await loader()) as { default?: T } | T;
+      return (mod && typeof mod === 'object' && 'default' in mod ? (mod as { default: T }).default : mod) as T;
+    };
+
+    const [axesArr, ideoArr, ctyArr, partyArr, persArr, pvArr, aaObj] = await Promise.all([
+      loadFile<Array<Partial<Axis> & { id: string }>>('axes.json'),
+      loadFile<Array<Record<string, unknown> & { id: string }>>('ideologies.json'),
+      loadFile<Array<Record<string, unknown> & { id: string }>>('countries.json'),
+      loadFile<Array<Record<string, unknown> & { id: string }>>('parties.json'),
+      loadFile<Array<Record<string, unknown> & { id: string }>>('personalities.json'),
+      loadFile<Array<{ id: string; label?: string; name?: string; description?: string }>>('political-values.json'),
+      loadFile<Record<string, string>>('axis-analysis.json')
+    ]);
+
+    extraLocaleCache.set(loc, {
+      axes: new Map((axesArr ?? []).map((x) => [x.id, x])),
+      ideologies: new Map((ideoArr ?? []).map((x) => [x.id, x])),
+      countries: new Map((ctyArr ?? []).map((x) => [x.id, x])),
+      parties: new Map((partyArr ?? []).map((x) => [x.id, x])),
+      personalities: new Map((persArr ?? []).map((x) => [x.id, x])),
+      politicalValues: new Map((pvArr ?? []).map((x) => [x.id, x])),
+      axisAnalysis: aaObj ?? {}
+    });
+  })().finally(() => {
+    extraLocalePromises.delete(loc);
+  });
+
+  extraLocalePromises.set(loc, task);
+  return task;
+}
+
+const axesEnOverlayMap = new Map((axesEn as Array<Partial<Axis> & { id: string }>).map((a) => [a.id, a]));
 
 export function getAxes(lang: string): Axis[] {
-  const l = normLang(lang);
-  if (l === 'pt') return axesPt as Axis[];
-  const enMap = new Map((axesEn as Array<Partial<Axis> & { id: string }>).map((a) => [a.id, a]));
-  return (axesPt as Axis[]).map((ax) => ({ ...ax, ...(enMap.get(ax.id) ?? {}) }));
+  const loc = resolveLocale(lang);
+  if (loc === 'pt') return axesPt as Axis[];
+  const extra = extraLocaleCache.get(loc);
+  return (axesPt as Axis[]).map((ax) => ({
+    ...ax,
+    ...(axesEnOverlayMap.get(ax.id) ?? {}),
+    ...(extra?.axes.get(ax.id) ?? {})
+  }));
 }
 
 // ============================================================================
@@ -146,14 +219,37 @@ export function computeCompatibility(
   return scoreVectorsPolusV2(userVec, targetVec, axisIds, options);
 }
 
-function passesReligion(religions: string[] | undefined, selected: string | null | undefined): boolean {
-  const list = religions ?? [];
-  if (!selected) {
-    return !list.includes('only');
-  }
+const SELECTABLE_RELIGIONS = new Set([
+  'catholic',
+  'protestant',
+  'orthodox',
+  'judaism',
+  'islam',
+  'buddhism',
+  'hinduism'
+]);
+
+function allowsSingleReligion(list: string[], preference: string | null): boolean {
   if (list.length === 0) return true;
-  if (list.length === 1 && list[0] === 'other') return true;
-  return list.includes(selected);
+  const hasSelectable = list.some((r) => SELECTABLE_RELIGIONS.has(r));
+  if (preference === 'other') return !hasSelectable;
+  if (list.includes('only')) {
+    return hasSelectable ? preference != null && list.includes(preference) : preference == null;
+  }
+  if (preference == null) return true;
+  return list.includes(preference) || !hasSelectable;
+}
+
+export function passesReligion(religions: string[] | undefined, selected: string | null | undefined): boolean {
+  const list = religions ?? [];
+  const prefs = (selected ?? '')
+    .split(',')
+    .map((s) => s.trim().toLowerCase())
+    .filter(Boolean);
+  if (prefs.length === 0) {
+    return allowsSingleReligion(list, null);
+  }
+  return prefs.some((pref) => allowsSingleReligion(list, pref));
 }
 
 // ============================================================================
@@ -233,12 +329,15 @@ interface RawPersonality {
 }
 
 export function getIdeologies(lang: string): Array<RawIdeology & { vector: Record<string, number> }> {
-  const l = normLang(lang);
+  const loc = resolveLocale(lang);
+  const extra = extraLocaleCache.get(loc);
   return (ideologiesPt as RawIdeology[]).map((item) => {
-    const ov = l === 'en' ? (ideoEnMap.get(item.id) as Partial<RawIdeology> | undefined) : undefined;
+    const enOv = loc === 'pt' ? undefined : (ideoEnMap.get(item.id) as Partial<RawIdeology> | undefined);
+    const locOv = extra?.ideologies.get(item.id) as Partial<RawIdeology> | undefined;
     return {
       ...item,
-      ...(ov ?? {}),
+      ...(enOv ?? {}),
+      ...(locOv ?? {}),
       religions: item.religions ?? [],
       vector: ideoVecMap.get(item.id) ?? {}
     };
@@ -246,12 +345,15 @@ export function getIdeologies(lang: string): Array<RawIdeology & { vector: Recor
 }
 
 function getCountries(lang: string): Array<RawCountry & { vector: Record<string, number> }> {
-  const l = normLang(lang);
+  const loc = resolveLocale(lang);
+  const extra = extraLocaleCache.get(loc);
   return (countriesPt as RawCountry[]).map((item) => {
-    const ov = l === 'en' ? (ctyEnMap.get(item.id) as Partial<RawCountry> | undefined) : undefined;
+    const enOv = loc === 'pt' ? undefined : (ctyEnMap.get(item.id) as Partial<RawCountry> | undefined);
+    const locOv = extra?.countries.get(item.id) as Partial<RawCountry> | undefined;
     return {
       ...item,
-      ...(ov ?? {}),
+      ...(enOv ?? {}),
+      ...(locOv ?? {}),
       religions: item.religions ?? [],
       vector: ctyVecMap.get(item.id) ?? {}
     };
@@ -259,14 +361,17 @@ function getCountries(lang: string): Array<RawCountry & { vector: Record<string,
 }
 
 function getParties(lang: string): Array<RawParty & { countryName: string; countryFlagPath: string; vector: Record<string, number> }> {
-  const l = normLang(lang);
+  const loc = resolveLocale(lang);
+  const extra = extraLocaleCache.get(loc);
   const cMap = new Map(getCountries(lang).map((c) => [c.id, c]));
   return (partiesPt as RawParty[]).map((item) => {
-    const ov = l === 'en' ? (partyEnMap.get(item.id) as Partial<RawParty> | undefined) : undefined;
+    const enOv = loc === 'pt' ? undefined : (partyEnMap.get(item.id) as Partial<RawParty> | undefined);
+    const locOv = extra?.parties.get(item.id) as Partial<RawParty> | undefined;
     const cty = cMap.get(item.countryId);
     return {
       ...item,
-      ...(ov ?? {}),
+      ...(enOv ?? {}),
+      ...(locOv ?? {}),
       countryName: cty?.name ?? item.countryId,
       countryFlagPath: cty?.flagPath ?? '',
       religions: item.religions ?? [],
@@ -276,12 +381,15 @@ function getParties(lang: string): Array<RawParty & { countryName: string; count
 }
 
 export function getPersonalities(lang: string): Array<RawPersonality & { vector: Record<string, number> }> {
-  const l = normLang(lang);
+  const loc = resolveLocale(lang);
+  const extra = extraLocaleCache.get(loc);
   return (personalitiesPt as RawPersonality[]).map((item) => {
-    const ov = l === 'en' ? (persEnMap.get(item.id) as Partial<RawPersonality> | undefined) : undefined;
+    const enOv = loc === 'pt' ? undefined : (persEnMap.get(item.id) as Partial<RawPersonality> | undefined);
+    const locOv = extra?.personalities.get(item.id) as Partial<RawPersonality> | undefined;
     return {
       ...item,
-      ...(ov ?? {}),
+      ...(enOv ?? {}),
+      ...(locOv ?? {}),
       category: item.category,
       religions: item.religions ?? [],
       vector: persVecMap.get(item.id) ?? {}
@@ -329,7 +437,7 @@ export function resolveTerms(text: string, lang: 'pt' | 'en'): QuestionTerm[] {
 
 export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPayload {
   const l = normLang(lang);
-  const axes = getAxes(l);
+  const axes = getAxes(lang);
   const perAxis = variant === 'extreme' ? 0 : variant === 'extended' ? 4 : 3;
 
   const qEnMap = new Map((questionsEn as Array<{ id: string; text: string }>).map((q) => [q.id, q.text]));
@@ -381,6 +489,7 @@ export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPay
           { id: 'NO_OPINION', label: 'Não tenho opinião formada', scoreTowardAgreement: 0.5 }
         ];
 
+  const loc = resolveLocale(lang);
   const archetypeQuestions: ArchetypeQuestion[] = (
     archetypeRaw as Array<{
       id: string;
@@ -390,11 +499,11 @@ export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPay
     }>
   ).map((aq) => ({
     id: aq.id,
-    label: aq.label[l] ?? aq.label.pt,
-    text: aq.text[l] ?? aq.text.pt,
+    label: aq.label[loc] ?? aq.label[l] ?? aq.label.pt,
+    text: aq.text[loc] ?? aq.text[l] ?? aq.text.pt,
     options: aq.options.map((o) => ({
       id: o.id,
-      text: o.text[l] ?? o.text.pt
+      text: o.text[loc] ?? o.text[l] ?? o.text.pt
     }))
   }));
 
@@ -424,7 +533,7 @@ function scoreFromLeftPercents(
   prefs?: QuizV2Preferences
 ): AxisResult[] {
   const l = normLang(lang);
-  const axes = getAxes(l);
+  const axes = getAxes(lang);
   const prioSet = new Set(prefs?.priorities ?? []);
   const vetoSet = new Set(prefs?.vetos ?? []);
   return axes.map((ax, idx) => {
@@ -614,10 +723,23 @@ const POLITICAL_CATEGORIES = new Set<PersonalityCategory>(['politico', 'teorico'
 const SOCIAL_CATEGORIES = new Set<PersonalityCategory>(['filosofo', 'religioso', 'intelectual', 'ativista']);
 const ECONOMIC_CATEGORIES = new Set<PersonalityCategory>(['politico', 'economista', 'empresario']);
 
+const spectrumCacheByLang = new Map<string, WeakMap<Record<string, number>, string>>();
+
 function spectrumOf(vec: Record<string, number>, lang: string): string {
-  const axes = getAxes(lang);
+  const loc = resolveLocale(lang);
+  const hasExtra = extraLocaleCache.has(loc);
+  const cacheKey = hasExtra ? loc : normLang(loc);
+  let langCache = spectrumCacheByLang.get(cacheKey);
+  if (!langCache) {
+    langCache = new WeakMap();
+    spectrumCacheByLang.set(cacheKey, langCache);
+  }
+  const cached = langCache.get(vec);
+  if (cached !== undefined) return cached;
+
+  const axes = getAxes(cacheKey);
   const axisIds = axes.map((a) => a.id);
-  const ideologies = getIdeologies(lang);
+  const ideologies = getIdeologies(cacheKey);
   let best = ideologies[0];
   let bestScore = -1;
   for (const ideo of ideologies) {
@@ -627,7 +749,9 @@ function spectrumOf(vec: Record<string, number>, lang: string): string {
       best = ideo;
     }
   }
-  return best?.category ?? '';
+  const category = best?.category ?? '';
+  langCache.set(vec, category);
+  return category;
 }
 
 function applyConfidenceBands<T extends { compatibility: number; compatLow95?: number; compatHigh95?: number; winProbability?: number; technicalTie?: boolean; vector?: Record<string, number> }>(
@@ -659,7 +783,8 @@ function buildAllIdeologyMatches(
   userVec: Record<string, number>,
   lang: string,
   religion: string | null,
-  scoringOpts: MatchScoringOptions = {}
+  scoringOpts: MatchScoringOptions = {},
+  withConfidence = true
 ): IdeologyMatch[] {
   const axisIds = getAxes(lang).map((a) => a.id);
   const ranked = getIdeologies(lang)
@@ -682,7 +807,7 @@ function buildAllIdeologyMatches(
       )
     }))
     .sort((a, b) => b.compatibility - a.compatibility || a.name.localeCompare(b.name));
-  return applyConfidenceBands(ranked, userVec, axisIds, scoringOpts, true);
+  return applyConfidenceBands(ranked, userVec, axisIds, scoringOpts, withConfidence);
 }
 
 interface RawEntityEvidence {
@@ -772,7 +897,8 @@ function buildAllCountryMatches(
   religion: string | null,
   activeAxes?: string[],
   localCountryId: NationalCountryId | null = null,
-  scoringOpts: MatchScoringOptions = {}
+  scoringOpts: MatchScoringOptions = {},
+  withConfidence = true
 ): CountryMatch[] {
   const axisIds = activeAxes ?? getAxes(lang).map((a) => a.id);
   const eligible = getCountries(lang).filter((x) => passesReligion(x.religions, religion));
@@ -805,7 +931,7 @@ function buildAllCountryMatches(
       )
     }))
     .sort((a, b) => b.compatibility - a.compatibility || a.name.localeCompare(b.name));
-  return applyConfidenceBands(ranked, userVec, axisIds, scoringOpts, !activeAxes);
+  return applyConfidenceBands(ranked, userVec, axisIds, scoringOpts, withConfidence && !activeAxes);
 }
 
 function buildAllPartyMatches(
@@ -814,7 +940,8 @@ function buildAllPartyMatches(
   religion: string | null,
   activeAxes?: string[],
   localCountryId: NationalCountryId | null = null,
-  scoringOpts: MatchScoringOptions = {}
+  scoringOpts: MatchScoringOptions = {},
+  withConfidence = true
 ): PartyMatch[] {
   const axisIds = activeAxes ?? getAxes(lang).map((a) => a.id);
   const eligible = getParties(lang).filter((x) => passesReligion(x.religions, religion));
@@ -854,7 +981,7 @@ function buildAllPartyMatches(
       };
     })
     .sort((a, b) => b.compatibility - a.compatibility || a.name.localeCompare(b.name));
-  return applyConfidenceBands(ranked, userVec, axisIds, scoringOpts, !activeAxes);
+  return applyConfidenceBands(ranked, userVec, axisIds, scoringOpts, withConfidence && !activeAxes);
 }
 
 function buildAllPersonalityMatches(
@@ -864,7 +991,8 @@ function buildAllPersonalityMatches(
   withSpectrum = false,
   activeAxes?: string[],
   localCountryId: NationalCountryId | null = null,
-  scoringOpts: MatchScoringOptions = {}
+  scoringOpts: MatchScoringOptions = {},
+  withConfidence = true
 ): PersonalityMatch[] {
   const axisIds = activeAxes ?? getAxes(lang).map((a) => a.id);
   const eligible = getPersonalities(lang).filter((x) => passesReligion(x.religions, religion));
@@ -902,7 +1030,7 @@ function buildAllPersonalityMatches(
       };
     })
     .sort((a, b) => b.compatibility - a.compatibility || a.name.localeCompare(b.name));
-  return applyConfidenceBands(ranked, userVec, axisIds, scoringOpts, !activeAxes);
+  return applyConfidenceBands(ranked, userVec, axisIds, scoringOpts, withConfidence && !activeAxes);
 }
 
 function computeOutliers(axisResults: AxisResult[], lang: string): { unusual: AxisOutlier; common: AxisOutlier } {
@@ -1024,7 +1152,8 @@ const politicalValuesEnMap = new Map(
 );
 
 function computePoliticalValues(userVec: Record<string, number>, lang: string): PoliticalValue[] {
-  const l = normLang(lang);
+  const loc = resolveLocale(lang);
+  const extra = extraLocaleCache.get(loc);
   const groups = politicalValuesPt as Array<{
     id: string;
     label: string;
@@ -1033,18 +1162,20 @@ function computePoliticalValues(userVec: Record<string, number>, lang: string): 
   }>;
 
   return groups.map((group) => {
-    const groupOverlay = l === 'en' ? politicalValuesEnMap.get(group.id) : undefined;
-    const categoryLabel = groupOverlay?.label ?? group.label;
+    const groupEn = loc === 'pt' ? undefined : politicalValuesEnMap.get(group.id);
+    const groupExtra = extra?.politicalValues.get(group.id);
+    const categoryLabel = groupExtra?.label ?? groupEn?.label ?? group.label;
     const neutralItem = group.values.find((v) => v.neutral || v.id === 'equilibrado');
     const allNearCenter = group.axes.every((ax) => Math.abs((userVec[ax] ?? 50) - 50) < 7.5);
     if (allNearCenter && neutralItem) {
-      const valOverlay = l === 'en' ? politicalValuesEnMap.get(neutralItem.id) : undefined;
+      const valEn = loc === 'pt' ? undefined : politicalValuesEnMap.get(neutralItem.id);
+      const valExtra = extra?.politicalValues.get(neutralItem.id);
       return {
         categoryId: group.id,
         categoryLabel,
         valueId: neutralItem.id,
-        name: valOverlay?.name ?? neutralItem.name,
-        description: valOverlay?.description ?? neutralItem.description,
+        name: valExtra?.name ?? valEn?.name ?? neutralItem.name,
+        description: valExtra?.description ?? valEn?.description ?? neutralItem.description,
         neutral: true
       };
     }
@@ -1061,13 +1192,14 @@ function computePoliticalValues(userVec: Record<string, number>, lang: string): 
       }
     }
 
-    const bestOverlay = l === 'en' ? politicalValuesEnMap.get(best.id) : undefined;
+    const bestEn = loc === 'pt' ? undefined : politicalValuesEnMap.get(best.id);
+    const bestExtra = extra?.politicalValues.get(best.id);
     return {
       categoryId: group.id,
       categoryLabel,
       valueId: best.id,
-      name: bestOverlay?.name ?? best.name,
-      description: bestOverlay?.description ?? best.description,
+      name: bestExtra?.name ?? bestEn?.name ?? best.name,
+      description: bestExtra?.description ?? bestEn?.description ?? best.description,
       neutral: false
     };
   });
@@ -1104,7 +1236,7 @@ const populationStatsMap = new Map(
 
 export function computePopulationComparison(axisResults: AxisResult[], lang: string): PopulationComparison {
   const l = normLang(lang);
-  const axesMeta = getAxes(l);
+  const axesMeta = getAxes(lang);
   const metaMap = new Map(axesMeta.map((a) => [a.id, a]));
   const axisVec: Record<string, number> = {};
 
@@ -1251,24 +1383,24 @@ function buildResultFromAxes(
   const l = normLang(lang);
   const userVec = axisVectorMap(axisResults);
 
-  const ideologies = buildAllIdeologyMatches(userVec, l, religion, scoringOpts);
-  const countriesAll = buildAllCountryMatches(userVec, l, religion, undefined, localCountryId, scoringOpts);
+  const ideologies = buildAllIdeologyMatches(userVec, lang, religion, scoringOpts);
+  const countriesAll = buildAllCountryMatches(userVec, lang, religion, undefined, localCountryId, scoringOpts);
   const currentCountries = countriesAll.filter((c) => !c.historical);
   const historicalCountries = countriesAll.filter((c) => c.historical);
 
-  const partiesAll = buildAllPartyMatches(userVec, l, religion, undefined, localCountryId, scoringOpts);
+  const partiesAll = buildAllPartyMatches(userVec, lang, religion, undefined, localCountryId, scoringOpts);
   const currentParties = partiesAll.filter((p) => !p.historical);
   const historicalParties = partiesAll.filter((p) => p.historical);
 
-  const personalities = buildAllPersonalityMatches(userVec, l, religion, false, undefined, localCountryId, scoringOpts);
+  const personalities = buildAllPersonalityMatches(userVec, lang, religion, false, undefined, localCountryId, scoringOpts);
 
   // Dimension matches (personalities) — ranked strictly on each orthogonal dimension's axes
   const usedPers = new Set<string>(personalities[0] ? [personalities[0].personalityId] : []);
   const pickDimPers = (cats: Set<PersonalityCategory>, dimAxes: string[]): PersonalityMatch | null => {
-    const dimRanked = buildAllPersonalityMatches(userVec, l, religion, false, dimAxes, localCountryId, scoringOpts);
+    const dimRanked = buildAllPersonalityMatches(userVec, lang, religion, false, dimAxes, localCountryId, scoringOpts);
     let found = dimRanked.find((p) => cats.has(p.category) && !usedPers.has(p.personalityId));
     if (!found && localCountryId) {
-      const globalRanked = buildAllPersonalityMatches(userVec, l, religion, false, dimAxes, null, scoringOpts);
+      const globalRanked = buildAllPersonalityMatches(userVec, lang, religion, false, dimAxes, null, scoringOpts);
       found = globalRanked.find((p) => cats.has(p.category) && !usedPers.has(p.personalityId));
     }
     if (found) usedPers.add(found.personalityId);
@@ -1284,7 +1416,7 @@ function buildResultFromAxes(
 
   // Dimension matches (countries)
   const pickCountryDim = (dimAxes: string[]): CountryMatch | undefined => {
-    const dim = buildAllCountryMatches(userVec, l, religion, dimAxes, localCountryId, scoringOpts);
+    const dim = buildAllCountryMatches(userVec, lang, religion, dimAxes, localCountryId, scoringOpts);
     return dim.find((c) => !c.historical) ?? dim[0];
   };
   const cPol = pickCountryDim(POLITICAL_AXES);
@@ -1297,7 +1429,7 @@ function buildResultFromAxes(
 
   // Dimension matches (parties)
   const pickPartyDim = (dimAxes: string[]): PartyMatch | undefined => {
-    const dim = buildAllPartyMatches(userVec, l, religion, dimAxes, localCountryId, scoringOpts);
+    const dim = buildAllPartyMatches(userVec, lang, religion, dimAxes, localCountryId, scoringOpts);
     return dim.find((p) => !p.historical) ?? dim[0];
   };
   const paPol = pickPartyDim(POLITICAL_AXES);
@@ -1315,14 +1447,15 @@ function buildResultFromAxes(
       b
     ])
   );
+  const loc = resolveLocale(lang);
   const collectBooks = (sourceList: PersonalityMatch[]): BookRecommendation[] => {
     const out: BookRecommendation[] = [];
     for (const p of sourceList) {
       if (out.length >= 3) break;
       const b = bookMap.get(p.personalityId);
       if (b) {
-        const title = b.title[l] ?? b.title.en ?? b.title.pt;
-        const url = b.url?.[l] || `https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(`${title} ${p.name}`)}`;
+        const title = b.title[loc] ?? b.title.en ?? b.title.pt;
+        const url = b.url?.[loc] || b.url?.[l] || `https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(`${title} ${p.name}`)}`;
         out.push({
           personalityId: p.personalityId,
           personalityName: p.name,
@@ -1338,12 +1471,12 @@ function buildResultFromAxes(
   };
   let bookRecommendations = collectBooks(personalities);
   if (bookRecommendations.length === 0 && localCountryId) {
-    bookRecommendations = collectBooks(buildAllPersonalityMatches(userVec, l, religion, false, undefined, null));
+    bookRecommendations = collectBooks(buildAllPersonalityMatches(userVec, lang, religion, false, undefined, null));
   }
 
-  const { unusual, common } = computeOutliers(axisResults, l);
-  const axisTension = computeTension(axisResults, l);
-  const politicalValues = computePoliticalValues(userVec, l);
+  const { unusual, common } = computeOutliers(axisResults, lang);
+  const axisTension = computeTension(axisResults, lang);
+  const politicalValues = computePoliticalValues(userVec, lang);
 
   return {
     axes: axisResults,
@@ -1369,7 +1502,7 @@ function buildResultFromAxes(
     partyDimensionMatches,
     bottomPartyMatches: [...partiesAll].reverse().slice(0, 3),
     politicalValues,
-    populationComparison: computePopulationComparison(axisResults, l)
+    populationComparison: computePopulationComparison(axisResults, lang)
   };
 }
 
@@ -1382,7 +1515,7 @@ export function localSubmitResults(
   prefs?: QuizV2Preferences
 ): QuizResult {
   const l = normLang(lang);
-  const axes = getAxes(l);
+  const axes = getAxes(lang);
   const axisIds = axes.map((a) => a.id);
   const tradeOffs = prefs?.tradeOffs ?? [];
   const priorities = prefs?.priorities ?? [];
@@ -1445,7 +1578,7 @@ export function localFetchSharedResult(
   prefs?: QuizV2Preferences
 ): QuizResult {
   const l = normLang(lang);
-  const axes = getAxes(l);
+  const axes = getAxes(lang);
   let normalizedPercents = leftPercents;
   if (leftPercents.length === 12) {
     const raw12: Record<string, number> = {};
@@ -1509,21 +1642,34 @@ export function localFetchPremiumReport(
   localCountryId: NationalCountryId | null = null
 ): PremiumReport {
   const l = normLang(lang);
-  const axisResults = scoreFromLeftPercents(vector, l);
+  const loc = resolveLocale(lang);
+  const axisResults = scoreFromLeftPercents(vector, lang);
   const userVec = axisVectorMap(axisResults);
 
-  const ideologies = buildAllIdeologyMatches(userVec, l, religion);
-  const countries = buildAllCountryMatches(userVec, l, religion, undefined, localCountryId);
-  const personalities = buildAllPersonalityMatches(userVec, l, religion, true, undefined, localCountryId);
-  const globalPersonalities = localCountryId ? buildAllPersonalityMatches(userVec, l, religion, true, undefined, null) : personalities;
-  const parties = buildAllPartyMatches(userVec, l, religion, undefined, localCountryId);
+  const ideologies = buildAllIdeologyMatches(userVec, lang, religion, {}, false);
+  const countries = buildAllCountryMatches(userVec, lang, religion, undefined, localCountryId, {}, false);
+  const personalities = buildAllPersonalityMatches(userVec, lang, religion, true, undefined, localCountryId, {}, false);
+  let cachedGlobalPersonalities: PersonalityMatch[] | null = localCountryId ? null : personalities;
+  const getGlobalPersonalities = (): PersonalityMatch[] => {
+    if (!cachedGlobalPersonalities) {
+      cachedGlobalPersonalities = buildAllPersonalityMatches(userVec, lang, religion, true, undefined, null, {}, false);
+    }
+    return cachedGlobalPersonalities;
+  };
+  const parties = buildAllPartyMatches(userVec, lang, religion, undefined, localCountryId, {}, false);
 
   const topIdeo = ideologies[0];
   const topIdeoVec = ideoVecMap.get(topIdeo.ideologyId) ?? {};
   const topPers = personalities[0];
   const topCty = countries.find((c) => !c.historical) ?? countries[0];
 
-  const analysisDict = (l === 'en' ? axisAnalysisEn : axisAnalysisPt) as Record<string, string>;
+  const extraAnalysis = extraLocaleCache.get(loc)?.axisAnalysis;
+  const analysisDict: Record<string, string> =
+    loc === 'pt'
+      ? (axisAnalysisPt as Record<string, string>)
+      : extraAnalysis
+        ? { ...(axisAnalysisEn as Record<string, string>), ...extraAnalysis }
+        : (axisAnalysisEn as Record<string, string>);
   const qEnMap = new Map((questionsEn as Array<{ id: string; text: string }>).map((q) => [q.id, q.text]));
   const qPtMap = new Map(
     (questionsPt as Array<{ id: string; axisId: string; text: string; agreePole: Pole; weight: number }>).map((q) => [q.id, q])
@@ -1594,7 +1740,7 @@ export function localFetchPremiumReport(
     scopedAreas.length > 0
       ? scopedAreas
       : areaCats
-          .map((cat) => globalPersonalities.find((p) => p.category === cat))
+          .map((cat) => getGlobalPersonalities().find((p) => p.category === cat))
           .filter((x): x is PersonalityMatch => Boolean(x))
   ).sort((a, b) => b.compatibility - a.compatibility);
 
@@ -1631,7 +1777,7 @@ export function localFetchPremiumReport(
       kind: 'country',
       profileId: topCty.countryId,
       profileName: topCty.name,
-      ideologyCategory: spectrumOf(topCty.vector ?? {}, l),
+      ideologyCategory: spectrumOf(topCty.vector ?? {}, lang),
       axes: makeDivergences(topCty.vector)
     }
   ];
@@ -1659,7 +1805,7 @@ export function localFetchPremiumReport(
         ? scopedCandidates
         : sameCountryPool.length > 0
           ? sameCountryPool
-          : globalPersonalities.filter((p) => p.category === cat);
+          : getGlobalPersonalities().filter((p) => p.category === cat);
     const holder = candidates.find((p) => !usedSeats.has(p.personalityId)) ?? candidates[0];
     if (holder) usedSeats.add(holder.personalityId);
     return {
@@ -1765,9 +1911,8 @@ export function localFetchPremiumReport(
 // Compare Catalog & Pair Endpoints (Client-Side)
 // ============================================================================
 export function localFetchCompareCatalog(lang: string): CompareItem[] {
-  const l = normLang(lang);
   const items: CompareItem[] = [];
-  for (const p of getPersonalities(l)) {
+  for (const p of getPersonalities(lang)) {
     items.push({
       type: 'personality',
       id: p.id,
@@ -1778,7 +1923,7 @@ export function localFetchCompareCatalog(lang: string): CompareItem[] {
       historical: false
     });
   }
-  for (const c of getCountries(l)) {
+  for (const c of getCountries(lang)) {
     items.push({
       type: 'country',
       id: c.id,
@@ -1789,7 +1934,7 @@ export function localFetchCompareCatalog(lang: string): CompareItem[] {
       historical: c.historical
     });
   }
-  for (const i of getIdeologies(l)) {
+  for (const i of getIdeologies(lang)) {
     items.push({
       type: 'ideology',
       id: i.id,
@@ -1800,7 +1945,7 @@ export function localFetchCompareCatalog(lang: string): CompareItem[] {
       historical: false
     });
   }
-  for (const pa of getParties(l)) {
+  for (const pa of getParties(lang)) {
     items.push({
       type: 'party',
       id: pa.id,
@@ -1822,9 +1967,8 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
   lifespan?: string;
   practiceAudit?: PartyPracticeAudit;
 } {
-  const l = normLang(lang);
   if (type === 'personality') {
-    const p = getPersonalities(l).find((x) => x.id === id);
+    const p = getPersonalities(lang).find((x) => x.id === id);
     if (!p) throw new ApiError(`Compare entity not found: personality/${id}`, 404);
     return {
       item: { type: 'personality', id: p.id, name: p.name, caption: p.role, imagePath: p.imagePath, category: p.category, historical: false },
@@ -1835,14 +1979,14 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
       practiceAudit: buildEntityAudit(
         personalityEvidenceMap.get(p.id),
         p.vector,
-        l,
+        lang,
         'Perfil calibrado em biografia histórica, atos de ofício ou obra publicada.',
         'Profile calibrated from historical biography, acts in office, or published work.'
       )
     };
   }
   if (type === 'country') {
-    const c = getCountries(l).find((x) => x.id === id);
+    const c = getCountries(lang).find((x) => x.id === id);
     if (!c) throw new ApiError(`Compare entity not found: country/${id}`, 404);
     return {
       item: { type: 'country', id: c.id, name: c.name, caption: c.historical && c.period ? c.period : c.category, imagePath: c.flagPath, category: c.category, historical: c.historical },
@@ -1852,14 +1996,14 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
       practiceAudit: buildEntityAudit(
         countryEvidenceMap.get(c.id),
         c.vector,
-        l,
+        lang,
         'Perfil calibrado em indicadores institucionais e econômicos comparados.',
         'Profile calibrated against comparative institutional and economic indicators.'
       )
     };
   }
   if (type === 'party') {
-    const pa = getParties(l).find((x) => x.id === id);
+    const pa = getParties(lang).find((x) => x.id === id);
     if (!pa) throw new ApiError(`Compare entity not found: party/${id}`, 404);
     return {
       item: { type: 'party', id: pa.id, name: pa.name, caption: pa.historical && pa.period ? `${pa.countryName} · ${pa.period}` : pa.countryName, imagePath: pa.logoPath, category: pa.category, historical: pa.historical },
@@ -1869,13 +2013,13 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
       practiceAudit: buildEntityAudit(
         partyEvidenceMap.get(pa.id),
         pa.vector,
-        l,
+        lang,
         'Vetor calibrado com base na atuação documentada e em séries comparadas.',
         'Baseline vector calibrated from recorded coalition behavior and comparative datasets.'
       )
     };
   }
-  const i = getIdeologies(l).find((x) => x.id === id);
+  const i = getIdeologies(lang).find((x) => x.id === id);
   if (!i) throw new ApiError(`Compare entity not found: ideology/${id}`, 404);
   return {
     item: { type: 'ideology', id: i.id, name: i.name, caption: i.category, imagePath: null, category: i.category, historical: false },
@@ -1885,7 +2029,7 @@ function resolveCompareEntity(type: CompareType, id: string, lang: string): {
     practiceAudit: buildEntityAudit(
       ideologyEvidenceMap.get(i.id),
       i.vector,
-      l,
+      lang,
       'Ideologia calibrada segundo a literatura acadêmica de Ciência Política e Filosofia Política.',
       'Ideology calibrated according to canonical Political Science and Political Philosophy literature.'
     )
@@ -1920,13 +2064,13 @@ export function localFetchCompareProfiles(refs: CompareRef[], lang: string): Com
 
   const profiles: CompareProfile[] = resolved.map((res, idx) => {
     const ref = refs[idx];
-    const nearestIdeo = buildAllIdeologyMatches(res.vector, lang, null).find(
+    const nearestIdeo = buildAllIdeologyMatches(res.vector, lang, null, {}, false).find(
       (m) => !(ref.type === 'ideology' && m.ideologyId === ref.id)
     ) ?? null;
-    const nearestCty = buildAllCountryMatches(res.vector, lang, null).find(
+    const nearestCty = buildAllCountryMatches(res.vector, lang, null, undefined, null, {}, false).find(
       (m) => !(ref.type === 'country' && m.countryId === ref.id)
     ) ?? null;
-    const nearestParty = buildAllPartyMatches(res.vector, lang, null).find(
+    const nearestParty = buildAllPartyMatches(res.vector, lang, null, undefined, null, {}, false).find(
       (m) => !(ref.type === 'party' && m.partyId === ref.id)
     ) ?? null;
     const nearest: CompareNearest = { ideology: nearestIdeo, country: nearestCty, party: nearestParty };
@@ -1949,7 +2093,7 @@ export function localFetchCompareProfiles(refs: CompareRef[], lang: string): Com
     meanVec[ax] = resolved.reduce((s, r) => s + (r.vector[ax] ?? 50), 0) / Math.max(1, resolved.length);
   }
   const inCmpIdeologies = new Set(refs.filter((r) => r.type === 'ideology').map((r) => r.id));
-  const commonIdeology = buildAllIdeologyMatches(meanVec, lang, null).find((m) => !inCmpIdeologies.has(m.ideologyId)) ?? null;
+  const commonIdeology = buildAllIdeologyMatches(meanVec, lang, null, {}, false).find((m) => !inCmpIdeologies.has(m.ideologyId)) ?? null;
 
   return { profiles, pairs, commonIdeology };
 }

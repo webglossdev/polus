@@ -233,15 +233,14 @@ export function isNationalCountryId(raw: string | null | undefined): raw is Nati
   return Boolean(raw && COUNTRY_SPECS.some((c) => c.id === raw));
 }
 
-export function getNationalCountryOption(countryId: NationalCountryId, lang: string): NationalCountryOption {
-  const found = NATIONAL_COUNTRIES.find((c) => c.id === countryId) ?? NATIONAL_COUNTRIES[0];
-  return lang.startsWith('en') ? found : found;
+export function getNationalCountryOption(countryId: NationalCountryId, _lang: string): NationalCountryOption {
+  return NATIONAL_COUNTRIES.find((c) => c.id === countryId) ?? NATIONAL_COUNTRIES[0];
 }
 
 export function getNationalCountryLabel(countryId: NationalCountryId, lang: string): string {
   const found = NATIONAL_COUNTRIES.find((c) => c.id === countryId);
   if (!found) return countryId;
-  return lang.startsWith('en') ? found.labelEn : found.labelPt;
+  return lang.toLowerCase().startsWith('pt') ? found.labelPt : found.labelEn;
 }
 
 export function isPersonalityInNationalScope(personalityId: string, countryId: NationalCountryId): boolean {

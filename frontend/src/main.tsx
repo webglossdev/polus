@@ -4,6 +4,7 @@ import App from './App';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { ConsentModal } from './components/editorial/ConsentModal';
 import { LANG, langPrefix } from './i18n';
+import { preloadLocaleData } from './services/localEngine';
 import { checkCurrentHost } from './utils/hostGuard';
 import { protectTranslatedText } from './utils/translationDom';
 import type { TreeKind, TreeLocale } from './tree/data';
@@ -110,6 +111,7 @@ function HostAndConsentGate({ children }: { children: ReactNode }) {
 
 const root = document.getElementById('root') as HTMLElement;
 protectTranslatedText(root);
+void preloadLocaleData(LANG);
 
 ReactDOM.createRoot(root).render(
   <React.StrictMode>

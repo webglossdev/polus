@@ -2,7 +2,7 @@ import { LANG } from '../i18n';
 import type { PremiumReport, ReportPreview } from '../types/quiz';
 import type { SavedAnswers } from '../utils/quizProgress';
 import type { NationalCountryId } from '../utils/localScope';
-import { localFetchPremiumReport } from './localEngine';
+import { localFetchPremiumReport, preloadLocaleData } from './localEngine';
 import { request } from './quizApi';
 
 /**
@@ -18,17 +18,18 @@ export function archetypeOnly(choices: Record<string, string>): Record<string, s
   return Object.fromEntries(Object.entries(choices).filter(([id]) => !NON_ARCHETYPE_STEP_IDS.includes(id)));
 }
 
-export function fetchPremiumReport(
+export async function fetchPremiumReport(
   vector: number[],
   saved: Pick<SavedAnswers, 'variant' | 'answers' | 'archetypeChoices'> | null,
   _token: string | null,
   religion: string | null,
   localCountryId: NationalCountryId | null = null
 ): Promise<PremiumReport> {
+  await preloadLocaleData(LANG);
   const answers = saved
     ? Object.entries(saved.answers).map(([questionId, answer]) => ({ questionId, answer }))
     : undefined;
-  return Promise.resolve(localFetchPremiumReport(vector, answers, LANG, religion, localCountryId));
+  return localFetchPremiumReport(vector, answers, LANG, religion, localCountryId);
 }
 
 /** O comecinho do relatório (o eixo mais forte, o líder e o vice do governo e a primeira era) para o convite da compra: não pede acesso. */
