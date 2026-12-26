@@ -180,14 +180,14 @@ const OVERRIDES = {
   personality: {
     'ciro-gomes': { ecologia: 44, tecnociencia: 74, geopolitica: 55, soberania: 76 },
     'marina-silva': { moral: 45, ecologia: 89, tecnociencia: 36, geopolitica: 22, soberania: 33 },
-    'bookchin': { ecologia: 94, tecnociencia: 56, geopolitica: 12, soberania: 35 },
-    'arne-naess': { ecologia: 98, tecnociencia: 16, geopolitica: 8, soberania: 26 },
-    'elon-musk': { ecologia: 46, tecnociencia: 97, geopolitica: 52, soberania: 62 },
+    'bookchin': { ecologia: 95, tecnociencia: 64, geopolitica: 16, soberania: 24 },
+    'arne-naess': { ecologia: 98, tecnociencia: 10, geopolitica: 4, soberania: 18 },
+    'elon-musk': { ecologia: 46, tecnociencia: 96, geopolitica: 66, soberania: 72 },
     'macron': { ecologia: 62, tecnociencia: 82, geopolitica: 66, soberania: 24 },
     'getulio-vargas': { ecologia: 28, tecnociencia: 66, geopolitica: 62, soberania: 84 },
-    'milton-friedman': { ecologia: 32, tecnociencia: 74, geopolitica: 28, soberania: 32 },
-    'mises': { ecologia: 30, tecnociencia: 76, geopolitica: 18, soberania: 48 },
-    'keynes': { ecologia: 46, tecnociencia: 64, geopolitica: 42, soberania: 26 }
+    'milton-friedman': { ecologia: 22, tecnociencia: 78, geopolitica: 34, soberania: 64 },
+    'mises': { ecologia: 18, tecnociencia: 74, geopolitica: 20, soberania: 42 },
+    'keynes': { ecologia: 36, tecnociencia: 68, geopolitica: 28, soberania: 22 }
   },
   country: {
     brasil: { ecologia: 58, tecnociencia: 54, geopolitica: 29, soberania: 58 },

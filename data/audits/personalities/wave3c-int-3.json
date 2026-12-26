@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "michelangelo-buonarroti",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 44,
+      "poder": 46,
+      "imigracao": 54,
+      "geopolitica": 42,
+      "soberania": 52,
+      "economia": 38,
+      "controle": 44,
+      "comercio": 46,
+      "religiao": 22,
+      "moral": 38,
+      "ecologia": 46,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 58,
+      "poder": 40,
+      "imigracao": 50,
+      "geopolitica": 36,
+      "soberania": 56,
+      "economia": 40,
+      "controle": 44,
+      "comercio": 46,
+      "religiao": 18,
+      "moral": 44,
+      "ecologia": 48,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Mestre do Renascimento italiano ligado à República de Florença em 1529 — quando projetou fortificações contra o cerco imperial —, mas que na prática dependeu do mecenato papal e dos Médici ao longo de quase toda a carreira. Sua devoção católica neoplatônica conviveu com intensa exaltação humanista do corpo e da criação artística.",
+      "en": "Italian Renaissance master who defended the 1529 Florentine Republic as chief engineer of fortifications, yet practically relied on papal and Medici patronage for most of his career. His devout Neoplatonic Catholicism coexisted with bold humanist celebration of the body and creative autonomy."
+    },
+    "evidence": [
+      {
+        "title": "Michelangelo — Biography, Florentine Republic & Papal Patronage",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Michelangelo"
+      },
+      {
+        "title": "Michelangelo Buonarroti — Political Context and Works",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Michelangelo"
+      }
+    ]
+  },
+  {
+    "id": "rafael-sanzio",
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 36,
+      "poder": 48,
+      "imigracao": 44,
+      "geopolitica": 38,
+      "soberania": 44,
+      "economia": 36,
+      "controle": 52,
+      "comercio": 44,
+      "religiao": 18,
+      "moral": 34,
+      "ecologia": 48,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 42,
+      "poder": 44,
+      "imigracao": 40,
+      "geopolitica": 34,
+      "soberania": 46,
+      "economia": 38,
+      "controle": 52,
+      "comercio": 46,
+      "religiao": 18,
+      "moral": 38,
+      "ecologia": 50,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Pintor e arquiteto do Alto Renascimento que trabalhou diretamente na corte dos papas Júlio II e Leão X, chefiando uma grande oficina e atuando como comissário de antiguidades romanas. Na prática, integrou o aparato cultural e preservacionista do Estado Pontifício, combinando ortodoxia católica com humanismo clássico.",
+      "en": "High Renaissance painter and architect who served directly in the courts of Popes Julius II and Leo X, directing a large workshop and overseeing Roman antiquities preservation. In practice, he operated inside the Papal States' cultural apparatus, blending Catholic orthodoxy with classical humanism."
+    },
+    "evidence": [
+      {
+        "title": "Raphael — High Renaissance Master & Vatican Commissions",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Raphael-Italian-painter-and-architect"
+      },
+      {
+        "title": "Raphael — Career in Florence and Rome",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Raphael"
+      }
+    ]
+  },
+  {
+    "id": "david-graeber",
+    "practiceVector": {
+      "estrutura": 84,
+      "representacao": 92,
+      "poder": 12,
+      "imigracao": 8,
+      "geopolitica": 12,
+      "soberania": 32,
+      "economia": 82,
+      "controle": 58,
+      "comercio": 62,
+      "religiao": 78,
+      "moral": 88,
+      "ecologia": 68,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 88,
+      "representacao": 94,
+      "poder": 10,
+      "imigracao": 6,
+      "geopolitica": 10,
+      "soberania": 28,
+      "economia": 86,
+      "controle": 56,
+      "comercio": 64,
+      "religiao": 80,
+      "moral": 90,
+      "ecologia": 70,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Antropólogo da LSE e militante anarquista central na organização do Occupy Wall Street em 2011; praticou assembleias horizontais por consenso e criticou dívidas financeiras e burocracias estatais e corporativas em obras como Dívida (2011) e Bullshit Jobs (2018).",
+      "en": "LSE anthropologist and anarchist activist central to organizing Occupy Wall Street in 2011; he practiced horizontal consensus assemblies and critiqued financial debt and state/corporate bureaucracy in Debt (2011) and Bullshit Jobs (2018)."
+    },
+    "evidence": [
+      {
+        "title": "David Graeber — Anthropologist, Debt & Occupy Wall Street",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/David_Graeber"
+      },
+      {
+        "title": "David Graeber, anthropologist and author of Bullshit Jobs, dies aged 59",
+        "institution": "The Guardian",
+        "year": 2020,
+        "url": "https://www.theguardian.com/books/2020/sep/03/david-graeber-anthropologist-and-author-of-bullshit-jobs-dies-aged-59"
+      }
+    ]
+  },
+  {
+    "id": "joe-rogan",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 68,
+      "poder": 28,
+      "imigracao": 48,
+      "geopolitica": 30,
+      "soberania": 58,
+      "economia": 32,
+      "controle": 28,
+      "comercio": 44,
+      "religiao": 60,
+      "moral": 50,
+      "ecologia": 44,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 70,
+      "representacao": 76,
+      "poder": 20,
+      "imigracao": 40,
+      "geopolitica": 24,
+      "soberania": 52,
+      "economia": 38,
+      "controle": 26,
+      "comercio": 42,
+      "religiao": 64,
+      "moral": 56,
+      "ecologia": 48,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Podcaster norte-americano de perfil libertário anti-lockdown e defensor de ampla liberdade de expressão. Na prática, endossou Donald Trump na véspera da eleição de 2024 e compareceu à posse, mas em 2025–2026 criticou duramente operações da ICE contra trabalhadores e o envolvimento militar dos EUA contra o Irã.",
+      "en": "American podcaster known for anti-lockdown libertarianism and free-speech absolutism. In practice, he endorsed Donald Trump on the eve of the 2024 election and attended his inauguration, yet in 2025–2026 sharply criticized ICE raids targeting everyday workers and U.S. military conflict with Iran."
+    },
+    "evidence": [
+      {
+        "title": "Joe Rogan — Podcast, Endorsements & Political Shifts",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Joe_Rogan"
+      },
+      {
+        "title": "Joe Rogan endorses Donald Trump for president",
+        "institution": "NPR",
+        "year": 2024,
+        "url": "https://www.npr.org/2024/11/04/nx-s1-5179124/joe-rogan-donald-trump-endorsement"
+      }
+    ]
+  },
+  {
+    "id": "tucker-carlson",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 48,
+      "poder": 52,
+      "imigracao": 86,
+      "geopolitica": 26,
+      "soberania": 88,
+      "economia": 38,
+      "controle": 58,
+      "comercio": 78,
+      "religiao": 34,
+      "moral": 20,
+      "ecologia": 26,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 60,
+      "poder": 44,
+      "imigracao": 88,
+      "geopolitica": 20,
+      "soberania": 90,
+      "economia": 46,
+      "controle": 62,
+      "comercio": 82,
+      "religiao": 30,
+      "moral": 18,
+      "ecologia": 28,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Ex-âncora da Fox News que migrou para mídia independente consolidando o populismo nacionalista de direita: defende restrição migratória rigorosa, tarifas protecionistas e anti-intervencionismo (rejeitando ajuda à Ucrânia). Em fevereiro de 2024 entrevistou Vladimir Putin em Moscou, gerando debates sobre soberanismo e condescendência com autocracias.",
+      "en": "Former Fox News anchor turned independent host championing right-wing populist nationalism: strict immigration restriction, protective tariffs, and anti-interventionism (opposing Ukraine aid). His February 2024 Moscow interview with Vladimir Putin drew scrutiny over framing toward authoritarian regimes."
+    },
+    "evidence": [
+      {
+        "title": "The Vladimir Putin Interview — Tucker Carlson (February 2024)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/The_Vladimir_Putin_Interview"
+      },
+      {
+        "title": "Tucker Carlson — Fox News Career & Populist Nationalism",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Tucker-Carlson"
+      }
+    ]
+  },
+  {
+    "id": "ben-shapiro",
+    "practiceVector": {
+      "estrutura": 70,
+      "representacao": 68,
+      "poder": 62,
+      "imigracao": 76,
+      "geopolitica": 78,
+      "soberania": 72,
+      "economia": 16,
+      "controle": 18,
+      "comercio": 22,
+      "religiao": 26,
+      "moral": 16,
+      "ecologia": 22,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 72,
+      "poder": 58,
+      "imigracao": 74,
+      "geopolitica": 80,
+      "soberania": 70,
+      "economia": 14,
+      "controle": 16,
+      "comercio": 18,
+      "religiao": 24,
+      "moral": 14,
+      "ecologia": 20,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Cofundador do The Daily Wire e representante do conservadorismo reaganiano tradicional: defende livre mercado, desregulação, baixos impostos, valores judaico-cristãos e apoio incondicional a Israel. Em 2025 divergiu da ala populista da direita ao criticar tarifas alfandegárias amplas como imposto ao consumidor americano.",
+      "en": "Co-founder of The Daily Wire representing traditional Reaganite conservatism: free markets, deregulation, low taxes, Judeo-Christian social values, and staunch support for Israel. In 2025 he broke with the populist right by criticizing sweeping tariffs as a tax on American consumers."
+    },
+    "evidence": [
+      {
+        "title": "Ben Shapiro — Political Views, Daily Wire & Free-Market Conservatism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ben_Shapiro"
+      },
+      {
+        "title": "Ben Shapiro slams Trump tariffs as harmful to American consumers",
+        "institution": "The Daily Wire",
+        "year": 2025,
+        "url": "https://www.dailywire.com/"
+      }
+    ]
+  },
+  {
+    "id": "glenn-greenwald",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 78,
+      "poder": 12,
+      "imigracao": 34,
+      "geopolitica": 16,
+      "soberania": 54,
+      "economia": 54,
+      "controle": 44,
+      "comercio": 46,
+      "religiao": 74,
+      "moral": 68,
+      "ecologia": 52,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 82,
+      "poder": 8,
+      "imigracao": 30,
+      "geopolitica": 14,
+      "soberania": 50,
+      "economia": 58,
+      "controle": 46,
+      "comercio": 48,
+      "religiao": 76,
+      "moral": 72,
+      "ecologia": 54,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Advogado constitucionalista e jornalista investigativo radicado no Brasil; revelou a vigilância global da NSA (Prêmio Pulitzer) e a Vaza Jato pelo The Intercept Brasil. Em seu programa independente System Update, manteve postura absolutista em liberdade de expressão, crítica ao intervencionismo dos EUA/OTAN e contestação a bloqueios judiciais de plataformas digitais.",
+      "en": "Constitutional lawyer and investigative journalist based in Brazil; exposed NSA mass surveillance (Pulitzer Prize) and the Lava Jato leaks at The Intercept Brasil. On his independent show System Update, he upholds free-speech absolutism, opposes U.S./NATO interventionism, and criticizes judicial censorship of digital platforms."
+    },
+    "evidence": [
+      {
+        "title": "Glenn Greenwald — NSA Reporting, Brazil & System Update",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Glenn_Greenwald"
+      },
+      {
+        "title": "The Intercept Brasil — Série Vaza Jato (Arquivo)",
+        "institution": "The Intercept Brasil",
+        "year": 2024,
+        "url": "https://www.intercept.com.br/"
+      }
+    ]
+  },
+  {
+    "id": "francis-fukuyama",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 88,
+      "poder": 36,
+      "imigracao": 32,
+      "geopolitica": 54,
+      "soberania": 32,
+      "economia": 44,
+      "controle": 48,
+      "comercio": 26,
+      "religiao": 66,
+      "moral": 68,
+      "ecologia": 58,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 90,
+      "poder": 34,
+      "imigracao": 30,
+      "geopolitica": 52,
+      "soberania": 30,
+      "economia": 42,
+      "controle": 46,
+      "comercio": 24,
+      "religiao": 68,
+      "moral": 70,
+      "ecologia": 60,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Cientista político de Stanford (CDDRL) que rompeu com o neoconservadorismo e criticou os excessos do neoliberalismo em O Liberalismo e Seus Descontentes (2022). Nas pesquisas de 2024–2025, defendeu a capacidade estatal profissional, o Estado de direito e o equilíbrio contra tanto a desregulação extrema quanto o populismo iliberal.",
+      "en": "Stanford political scientist (CDDRL) who broke with neoconservatism and critiqued neoliberal excess in Liberalism and Its Discontents (2022). In 2024–2025 research, he championed professional state capacity, the rule of law, and defense of liberal democracy against both extreme deregulation and illiberal populism."
+    },
+    "evidence": [
+      {
+        "title": "Francis Fukuyama — Freeman Spogli Institute / CDDRL Profile",
+        "institution": "Stanford University",
+        "year": 2025,
+        "url": "https://fsi.stanford.edu/people/francis-fukuyama"
+      },
+      {
+        "title": "Francis Fukuyama — Political Theory & Neoliberalism Critique",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Francis-Fukuyama"
+      }
+    ]
+  },
+  {
+    "id": "oscar-wilde",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 76,
+      "poder": 14,
+      "imigracao": 18,
+      "geopolitica": 22,
+      "soberania": 28,
+      "economia": 64,
+      "controle": 42,
+      "comercio": 40,
+      "religiao": 68,
+      "moral": 90,
+      "ecologia": 46,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 84,
+      "poder": 10,
+      "imigracao": 16,
+      "geopolitica": 20,
+      "soberania": 26,
+      "economia": 76,
+      "controle": 38,
+      "comercio": 38,
+      "religiao": 74,
+      "moral": 94,
+      "ecologia": 48,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Escritor e dramaturgo irlandês que desafiou o moralismo vitoriano e defendeu o socialismo libertário em A Alma do Homem sob o Socialismo (1891). Condenado a trabalhos forçados por homossexualidade em 1895, denunciou a brutalidade prisional em A Balada do Cárcere de Reading; na prática, conciliou retórica igualitária com estilo de vida aristocrático e dândi.",
+      "en": "Irish playwright who defied Victorian morality and advocated libertarian socialism in The Soul of Man Under Socialism (1891). Imprisoned for homosexuality in 1895, he exposed penal cruelty in The Ballad of Reading Gaol; in practice, he paired egalitarian rhetoric with an affluent dandy lifestyle."
+    },
+    "evidence": [
+      {
+        "title": "Oscar Wilde — Biography, Trials & Literary Legacy",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Oscar-Wilde"
+      },
+      {
+        "title": "The Soul of Man Under Socialism (1891)",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/reference/archive/wilde-oscar/soul-man/"
+      }
+    ]
+  },
+  {
+    "id": "hg-wells",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 54,
+      "poder": 72,
+      "imigracao": 66,
+      "geopolitica": 36,
+      "soberania": 12,
+      "economia": 84,
+      "controle": 88,
+      "comercio": 50,
+      "religiao": 86,
+      "moral": 56,
+      "ecologia": 44,
+      "tecnociencia": 90
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 66,
+      "poder": 42,
+      "imigracao": 34,
+      "geopolitica": 24,
+      "soberania": 10,
+      "economia": 86,
+      "controle": 88,
+      "comercio": 48,
+      "religiao": 88,
+      "moral": 76,
+      "ecologia": 46,
+      "tecnociencia": 92
+    },
+    "practiceSummary": {
+      "pt": "Romancista e socialista fabiano que propôs um Estado mundial tecnocrático e direitos humanos universais. Porém, em Antecipações (1901) defendeu eugenia negativa e seleção social rígida sob direção científica — divergindo de seu posterior humanismo progressista.",
+      "en": "Novelist and Fabian socialist who envisioned a technocratic world state and universal human rights. Yet in Anticipations (1901) he endorsed harsh negative eugenics and scientific social selection — diverging sharply from his later progressive humanitarianism."
+    },
+    "evidence": [
+      {
+        "title": "H. G. Wells — Fabian Socialism, Anticipations & Eugenics",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/H._G._Wells"
+      },
+      {
+        "title": "H. G. Wells — Biography & Utopian Thought",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/H-G-Wells"
+      }
+    ]
+  },
+  {
+    "id": "bobby-fischer",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 22,
+      "poder": 64,
+      "imigracao": 84,
+      "geopolitica": 72,
+      "soberania": 88,
+      "economia": 28,
+      "controle": 34,
+      "comercio": 56,
+      "religiao": 46,
+      "moral": 14,
+      "ecologia": 38,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 18,
+      "poder": 68,
+      "imigracao": 88,
+      "geopolitica": 76,
+      "soberania": 92,
+      "economia": 26,
+      "controle": 32,
+      "comercio": 58,
+      "religiao": 44,
+      "moral": 12,
+      "ecologia": 36,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Campeão mundial de xadrez de 1972 em plena Guerra Fria; desafiou o embargo norte-americano ao disputar revanche na Iugoslávia em 1992, tornando-se apátrida antes de obter cidadania islandesa. Seu isolamento e declarações antissemitas e anti-EUA extremas o distanciaram dos valores democráticos.",
+      "en": "1972 World Chess Champion during the Cold War; defied U.S. sanctions to play a 1992 rematch in Yugoslavia, living statelessly until Iceland granted citizenship. His radical isolationism, extreme antisemitism, and anti-American tirades placed him far outside democratic norms."
+    },
+    "evidence": [
+      {
+        "title": "Bobby Fischer — World Championship, Sanctions & Later Life",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Bobby-Fischer"
+      },
+      {
+        "title": "Bobby Fischer — Biography & Controversies",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Bobby_Fischer"
+      }
+    ]
+  },
+  {
+    "id": "zakhar-prilepin",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 18,
+      "poder": 84,
+      "imigracao": 82,
+      "geopolitica": 92,
+      "soberania": 92,
+      "economia": 76,
+      "controle": 82,
+      "comercio": 78,
+      "religiao": 36,
+      "moral": 18,
+      "ecologia": 24,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 28,
+      "poder": 78,
+      "imigracao": 78,
+      "geopolitica": 88,
+      "soberania": 90,
+      "economia": 82,
+      "controle": 84,
+      "comercio": 80,
+      "religiao": 40,
+      "moral": 22,
+      "ecologia": 28,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Escritor e político russo oriundo do Partido Nacional-Bolchevique que fundou o Za Pravdu e foi copresidente do A Just Russia – Patriots – For Truth até 2025. Na prática, atuou como subcomandante de batalhão pró-Rússia no Donbas, defendeu guerra total na Ucrânia e sobreviveu a atentado com carro-bomba em 2023.",
+      "en": "Russian writer and politician from the National Bolshevik movement who founded For Truth and co-chaired A Just Russia – Patriots – For Truth until 2025. In practice, he served as a deputy battalion commander in Donbas, advocated total war in Ukraine, and survived a 2023 car-bomb attack."
+    },
+    "evidence": [
+      {
+        "title": "Zakhar Prilepin — National Bolshevism, Donbas & A Just Russia",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Zakhar_Prilepin"
+      },
+      {
+        "title": "Russian nationalist writer Zakhar Prilepin wounded in car blast",
+        "institution": "Reuters",
+        "year": 2023,
+        "url": "https://www.reuters.com/world/europe/russian-nationalist-writer-prilepin-wounded-car-blast-tass-2023-05-06/"
+      }
+    ]
+  },
+  {
+    "id": "carlos-drummond-de-andrade",
+    "practiceVector": {
+      "estrutura": 50,
+      "representacao": 74,
+      "poder": 28,
+      "imigracao": 26,
+      "geopolitica": 22,
+      "soberania": 48,
+      "economia": 62,
+      "controle": 56,
+      "comercio": 50,
+      "religiao": 64,
+      "moral": 66,
+      "ecologia": 68,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 80,
+      "poder": 22,
+      "imigracao": 22,
+      "geopolitica": 18,
+      "soberania": 46,
+      "economia": 68,
+      "controle": 58,
+      "comercio": 50,
+      "religiao": 68,
+      "moral": 72,
+      "ecologia": 74,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Maior poeta modernista brasileiro; embora tenha expressado simpatia antifascista e socialista em A Rosa do Povo (1945), atuou na prática como chefe de gabinete de Gustavo Capanema no Ministério da Educação do Estado Novo (1934–1945), colaborando com a institucionalização do patrimônio histórico e cultural nacional.",
+      "en": "Brazil's foremost modernist poet; though expressing antifascist and socialist sympathies in A Rosa do Povo (1945), he served in practice as chief of staff to Gustavo Capanema at the Estado Novo's Ministry of Education (1934–1945), helping build national cultural and heritage institutions."
+    },
+    "evidence": [
+      {
+        "title": "Carlos Drummond de Andrade — Acervo Biográfico e Estado Novo",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Carlos Drummond de Andrade — Trajetória Literária e Política",
+        "institution": "Enciclopédia Itaú Cultural",
+        "year": 2024,
+        "url": "https://enciclopedia.itaucultural.org.br/pessoa161/carlos-drummond-de-andrade"
+      }
+    ]
+  },
+  {
+    "id": "euclides-da-cunha",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 56,
+      "poder": 52,
+      "imigracao": 62,
+      "geopolitica": 54,
+      "soberania": 70,
+      "economia": 54,
+      "controle": 60,
+      "comercio": 58,
+      "religiao": 62,
+      "moral": 36,
+      "ecologia": 60,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 62,
+      "poder": 46,
+      "imigracao": 58,
+      "geopolitica": 48,
+      "soberania": 72,
+      "economia": 56,
+      "controle": 62,
+      "comercio": 58,
+      "religiao": 64,
+      "moral": 38,
+      "ecologia": 64,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Engenheiro militar, jornalista e autor de Os Sertões (1902). Partiu do positivismo e do determinismo racial do século XIX contra o arraial de Canudos, mas a cobertura presencial da guerra levou-o a denunciar o massacre republicano e exaltar a força do sertanejo frente ao litoral europeizado.",
+      "en": "Military engineer, journalist, and author of Os Sertões (1902). Starting from 19th-century positivism and racial determinism against Canudos, his firsthand reporting led him to denounce the Republic's massacre and honor the resilience of Brazil's backland people."
+    },
+    "evidence": [
+      {
+        "title": "Euclides da Cunha — Acervo Histórico e Obra",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Euclides da Cunha e Os Sertões: ciência, determinismo e tragédia",
+        "institution": "SciELO",
+        "year": 2024,
+        "url": "https://www.scielo.br/"
+      }
+    ]
+  },
+  {
+    "id": "sergei-korolev",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 14,
+      "poder": 82,
+      "imigracao": 76,
+      "geopolitica": 86,
+      "soberania": 88,
+      "economia": 96,
+      "controle": 96,
+      "comercio": 88,
+      "religiao": 86,
+      "moral": 34,
+      "ecologia": 24,
+      "tecnociencia": 98
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 22,
+      "poder": 74,
+      "imigracao": 70,
+      "geopolitica": 78,
+      "soberania": 84,
+      "economia": 94,
+      "controle": 94,
+      "comercio": 86,
+      "religiao": 88,
+      "moral": 38,
+      "ecologia": 28,
+      "tecnociencia": 98
+    },
+    "practiceSummary": {
+      "pt": "Engenheiro-chefe do programa espacial soviético responsável pelo Sputnik e por Yuri Gagarin. Apesar de preso no Gulag (1938–1944) nos expurgos stalinistas, liderou na prática um projeto militarizado de planificação estatal extrema focado na corrida espacial estratégica da Guerra Fria.",
+      "en": "Chief designer of the Soviet space program behind Sputnik and Yuri Gagarin. Despite enduring the Gulag (1938–1944) under Stalin's purges, he directed a hyper-centralized, state-planned military-industrial effort driving the Cold War space race."
+    },
+    "evidence": [
+      {
+        "title": "Sergey Korolyov — Soviet Space Program & Gulag Imprisonment",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Sergey-Korolyov"
+      },
+      {
+        "title": "Sergei Korolev — Biography and OKB-1",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Sergei_Korolev"
+      }
+    ]
+  },
+  {
+    "id": "michael-jackson",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 66,
+      "poder": 36,
+      "imigracao": 22,
+      "geopolitica": 18,
+      "soberania": 28,
+      "economia": 28,
+      "controle": 34,
+      "comercio": 30,
+      "religiao": 48,
+      "moral": 68,
+      "ecologia": 66,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 72,
+      "poder": 28,
+      "imigracao": 14,
+      "geopolitica": 10,
+      "soberania": 20,
+      "economia": 44,
+      "controle": 40,
+      "comercio": 32,
+      "religiao": 46,
+      "moral": 76,
+      "ecologia": 76,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Artista global cuja obra promoveu pacifismo, multiculturalismo, preservação ambiental (Earth Song) e filantropia humanitária (We Are the World). Na prática econômica, operou como magnata do entretenimento, adquirindo o catálogo ATV/Beatles e construindo um império de propriedade intelectual.",
+      "en": "Global artist whose work promoted pacifism, multiculturalism, environmentalism (Earth Song), and humanitarian aid (We Are the World). Economically, he operated as a major entertainment mogul acquiring the ATV/Beatles publishing catalog and managing vast intellectual property."
+    },
+    "evidence": [
+      {
+        "title": "Michael Jackson — Career, Philanthropy & Business Holdings",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Michael-Jackson"
+      },
+      {
+        "title": "Michael Jackson — Heal the World & ATV Catalog",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+      }
+    ]
+  },
+  {
+    "id": "charlie-chaplin",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 82,
+      "poder": 22,
+      "imigracao": 16,
+      "geopolitica": 14,
+      "soberania": 32,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 42,
+      "religiao": 64,
+      "moral": 72,
+      "ecologia": 50,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 86,
+      "poder": 16,
+      "imigracao": 14,
+      "geopolitica": 10,
+      "soberania": 26,
+      "economia": 68,
+      "controle": 66,
+      "comercio": 46,
+      "religiao": 68,
+      "moral": 78,
+      "ecologia": 54,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Cineasta britânico que denunciou o capitalismo industrial (Tempos Modernos) e o fascismo (O Grande Ditador), o que motivou perseguição do FBI e perda do visto de reentrada nos EUA em 1952. Na prática, foi cofundador independente da United Artists e administrou seu próprio estúdio e fortuna em exílio na Suíça.",
+      "en": "British filmmaker who satirized industrial capitalism (Modern Times) and fascism (The Great Dictator), drawing FBI scrutiny and revocation of his U.S. re-entry permit in 1952. Practically, he co-founded United Artists and managed substantial private wealth during exile in Switzerland."
+    },
+    "evidence": [
+      {
+        "title": "Charlie Chaplin — Political Views, FBI Investigation & Exile",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Charlie-Chaplin"
+      },
+      {
+        "title": "Charlie Chaplin — United Artists & McCarthyism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+      }
+    ]
+  },
+  {
+    "id": "bob-dylan",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 76,
+      "poder": 24,
+      "imigracao": 24,
+      "geopolitica": 24,
+      "soberania": 44,
+      "economia": 38,
+      "controle": 38,
+      "comercio": 36,
+      "religiao": 46,
+      "moral": 66,
+      "ecologia": 52,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 80,
+      "poder": 18,
+      "imigracao": 20,
+      "geopolitica": 18,
+      "soberania": 42,
+      "economia": 48,
+      "controle": 44,
+      "comercio": 38,
+      "religiao": 44,
+      "moral": 72,
+      "ecologia": 56,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Cantor e compositor Nobel de Literatura (2016) cuja fase inicial marcou os direitos civis e o movimento antiguerra dos anos 1960. Posteriormente afastou-se de engajamentos partidários, atravessou fase cristã evangélica (1979–1981) e vendeu seu catálogo musical à Universal em acordo privado multimilionário.",
+      "en": "Singer-songwriter and 2016 Nobel laureate whose early protest songs defined the 1960s civil rights and antiwar movements. He later stepped back from partisan activism, embraced born-again Christianity (1979–1981), and sold his songwriting catalog to Universal in a landmark private deal."
+    },
+    "evidence": [
+      {
+        "title": "Bob Dylan — Facts & Nobel Prize in Literature 2016",
+        "institution": "Nobel Prize",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/literature/2016/dylan/facts/"
+      },
+      {
+        "title": "Bob Dylan — Biography & Artistic Evolution",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Bob-Dylan"
+      }
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 60,
+      "poder": 34,
+      "imigracao": 34,
+      "geopolitica": 30,
+      "soberania": 42,
+      "economia": 38,
+      "controle": 42,
+      "comercio": 44,
+      "religiao": 56,
+      "moral": 66,
+      "ecologia": 60,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 76,
+      "poder": 24,
+      "imigracao": 28,
+      "geopolitica": 24,
+      "soberania": 38,
+      "economia": 40,
+      "controle": 42,
+      "comercio": 44,
+      "religiao": 58,
+      "moral": 72,
+      "ecologia": 62,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Compositor alemão influenciado pelo Iluminismo e pela fraternidade universal (Nona Sinfonia); riscou a dedicatória da Eroica a Napoleão ao vê-lo coroar-se imperador. Na prática, garantiu independência criativa graças ao patrocínio anual contratual de aristocratas vienenses como o arquiduque Rodolfo.",
+      "en": "German composer shaped by Enlightenment ideals and universal brotherhood (Ninth Symphony); famously tore up his Eroica dedication to Napoleon upon his imperial coronation. In practice, he secured artistic independence through contractual stipends from Viennese aristocrats such as Archduke Rudolf."
+    },
+    "evidence": [
+      {
+        "title": "Ludwig van Beethoven — Eroica, Enlightenment & Patronage",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Ludwig-van-Beethoven"
+      },
+      {
+        "title": "Ludwig van Beethoven — Political Views & Vienna Years",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+      }
+    ]
+  },
+  {
+    "id": "diego-maradona",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 28,
+      "poder": 68,
+      "imigracao": 34,
+      "geopolitica": 54,
+      "soberania": 80,
+      "economia": 48,
+      "controle": 66,
+      "comercio": 66,
+      "religiao": 30,
+      "moral": 38,
+      "ecologia": 38,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 60,
+      "poder": 34,
+      "imigracao": 24,
+      "geopolitica": 36,
+      "soberania": 86,
+      "economia": 84,
+      "controle": 76,
+      "comercio": 74,
+      "religiao": 32,
+      "moral": 48,
+      "ecologia": 44,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Ídolo do futebol argentino com retórica anti-imperialista e pró-esquerda (tatuagens de Fidel Castro e Che Guevara). Na prática política, deu respaldo entusiástico aos regimes autoritários de Fidel Castro em Cuba, Hugo Chávez e Nicolás Maduro na Venezuela — declarando-se 'soldado de Maduro' em 2017 — enquanto usufruiu de elevados ganhos comerciais.",
+      "en": "Argentine football icon with fiery anti-imperialist, leftist rhetoric (tattoos of Fidel Castro and Che Guevara). In practice, he actively endorsed authoritarian governments under Fidel Castro, Hugo Chávez, and Nicolás Maduro—declaring himself a 'soldier for Maduro' in 2017—while enjoying elite commercial wealth."
+    },
+    "evidence": [
+      {
+        "title": "Diego Maradona — Political Activism & Ties to Castro, Chávez and Maduro",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Diego-Maradona"
+      },
+      {
+        "title": "Soccer star Diego Maradona, friend of Castro and Chavez, dies",
+        "institution": "Reuters",
+        "year": 2020,
+        "url": "https://www.reuters.com/article/us-soccer-argentina-maradona-politics/soccer-star-maradona-friend-of-castro-and-chavez-dies-idUSKBN2852Z3/"
+      }
+    ]
+  },
+  {
+    "id": "bertolt-brecht",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 24,
+      "poder": 68,
+      "imigracao": 24,
+      "geopolitica": 22,
+      "soberania": 30,
+      "economia": 68,
+      "controle": 72,
+      "comercio": 46,
+      "religiao": 86,
+      "moral": 76,
+      "ecologia": 46,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 44,
+      "poder": 44,
+      "imigracao": 18,
+      "geopolitica": 16,
+      "soberania": 38,
+      "economia": 90,
+      "controle": 86,
+      "comercio": 66,
+      "religiao": 90,
+      "moral": 82,
+      "ecologia": 48,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Dramaturgo marxista criador do teatro épico que depôs ao HUAC (1947) e fundou o estatal Berliner Ensemble na Alemanha Oriental (1949). Apesar da retórica anticapitalista, assegurou na prática cidadania austríaca (1950), editora suíça detentora de seus direitos autorais e contas bancárias na Suíça em moeda forte ocidental.",
+      "en": "Marxist playwright and creator of epic theater who testified before HUAC (1947) and founded the state-funded Berliner Ensemble in East Germany (1949). Despite anti-capitalist rhetoric, he pragmatically secured Austrian citizenship (1950), Swiss copyright holdings, and Swiss bank accounts in hard Western currency."
+    },
+    "evidence": [
+      {
+        "title": "Bertolt Brecht — East Germany, Austrian Citizenship & Swiss Accounts",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Bertolt_Brecht"
+      },
+      {
+        "title": "Bertolt Brecht — Biography & Berliner Ensemble",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Bertolt-Brecht"
+      }
+    ]
+  },
+  {
+    "id": "gunter-grass",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 78,
+      "poder": 34,
+      "imigracao": 26,
+      "geopolitica": 26,
+      "soberania": 28,
+      "economia": 68,
+      "controle": 66,
+      "comercio": 44,
+      "religiao": 70,
+      "moral": 70,
+      "ecologia": 66,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 86,
+      "poder": 24,
+      "imigracao": 22,
+      "geopolitica": 16,
+      "soberania": 24,
+      "economia": 72,
+      "controle": 68,
+      "comercio": 44,
+      "religiao": 72,
+      "moral": 78,
+      "ecologia": 70,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "Romancista alemão Nobel de 1999 que atuou por décadas como consciência moral do pós-guerra e apoiador do SPD de Willy Brandt. Em 2006, ao lançar suas memórias Descascando a Cebola, revelou ter sido convocado para a Waffen-SS (10ª Divisão Panzer Frundsberg) aos 17 anos — quebrando seis décadas de silêncio.",
+      "en": "1999 Nobel laureate who served for decades as Germany's postwar moral conscience and SPD supporter under Willy Brandt. In 2006, ahead of his memoir Peeling the Onion, he disclosed having been conscripted into the Waffen-SS (10th SS Panzer Division Frundsberg) at age 17—ending six decades of silence."
+    },
+    "evidence": [
+      {
+        "title": "Günter Grass — Nobel Prize, Politics & Waffen-SS Disclosure",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Gunter-Grass"
+      },
+      {
+        "title": "Günter Grass — Facts & Nobel Prize in Literature 1999",
+        "institution": "Nobel Prize",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/literature/1999/grass/facts/"
+      }
+    ]
+  },
+  {
+    "id": "thomas-mann",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 76,
+      "poder": 36,
+      "imigracao": 34,
+      "geopolitica": 38,
+      "soberania": 34,
+      "economia": 62,
+      "controle": 64,
+      "comercio": 36,
+      "religiao": 60,
+      "moral": 66,
+      "ecologia": 54,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 80,
+      "poder": 32,
+      "imigracao": 30,
+      "geopolitica": 34,
+      "soberania": 30,
+      "economia": 66,
+      "controle": 66,
+      "comercio": 34,
+      "religiao": 62,
+      "moral": 70,
+      "ecologia": 56,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Romancista alemão Nobel de 1929. Evoluiu do nacionalismo conservador de Considerações de um Apolítico (1918) para a defesa ativa da República de Weimar e da social-democracia; no exílio nos EUA, realizou transmissões antinazistas pela BBC dirigidas ao povo alemão.",
+      "en": "1929 Nobel laureate who evolved from conservative nationalism in Reflections of a Nonpolitical Man (1918) into a committed defender of the Weimar Republic and social democracy. Exiled in the United States, he delivered anti-Nazi BBC radio broadcasts to Germany."
+    },
+    "evidence": [
+      {
+        "title": "Thomas Mann — Weimar Republic, Exile & Anti-Nazi Broadcasts",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Thomas-Mann"
+      },
+      {
+        "title": "Thomas Mann — Facts & Nobel Prize in Literature 1929",
+        "institution": "Nobel Prize",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/literature/1929/mann/facts/"
+      }
+    ]
+  },
+  {
+    "id": "wilhelm-von-humboldt",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 62,
+      "poder": 28,
+      "imigracao": 32,
+      "geopolitica": 34,
+      "soberania": 38,
+      "economia": 28,
+      "controle": 34,
+      "comercio": 24,
+      "religiao": 68,
+      "moral": 54,
+      "ecologia": 46,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 70,
+      "representacao": 70,
+      "poder": 20,
+      "imigracao": 26,
+      "geopolitica": 28,
+      "soberania": 30,
+      "economia": 20,
+      "controle": 22,
+      "comercio": 22,
+      "religiao": 70,
+      "moral": 56,
+      "ecologia": 46,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Filósofo e diplomata prussiano; em Os Limites da Ação do Estado (1792) teorizou o Estado mínimo liberal e a autonomia individual (Bildung). Na prática governamental, porém, exerceu direção estatal ao reformar o ensino prussiano e fundar a Universidade de Berlim (1810), unindo ensino e pesquisa.",
+      "en": "Prussian philosopher and diplomat; in The Limits of State Action (1792) he theorized the minimal liberal state and individual self-cultivation (Bildung). In government practice, however, he exercised state direction to reform Prussian education and establish the University of Berlin (1810)."
+    },
+    "evidence": [
+      {
+        "title": "Wilhelm von Humboldt — Liberal Theory & Bildung",
+        "institution": "Stanford Encyclopedia of Philosophy",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/wilhelm-humboldt/"
+      },
+      {
+        "title": "Wilhelm von Humboldt — Prussian Educational Reform",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Wilhelm-von-Humboldt"
+      }
+    ]
+  },
+  {
+    "id": "ralf-dahrendorf",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 88,
+      "poder": 30,
+      "imigracao": 36,
+      "geopolitica": 38,
+      "soberania": 28,
+      "economia": 46,
+      "controle": 44,
+      "comercio": 24,
+      "religiao": 66,
+      "moral": 70,
+      "ecologia": 54,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 60,
+      "representacao": 90,
+      "poder": 28,
+      "imigracao": 34,
+      "geopolitica": 36,
+      "soberania": 26,
+      "economia": 48,
+      "controle": 44,
+      "comercio": 24,
+      "religiao": 66,
+      "moral": 72,
+      "ecologia": 56,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Sociólogo liberal germano-britânico teórico do conflito social e das 'chances de vida'; atuou institucionalmente como deputado pelo FDP, comissário europeu, diretor da London School of Economics e membro da Câmara dos Lordes, conciliando integração supranacional europeia e pluralismo democrático.",
+      "en": "German-British liberal sociologist known for conflict theory and 'life chances'; served institutionally as an FDP parliamentarian, European Commissioner, Director of the London School of Economics, and member of the House of Lords, advancing European integration and democratic pluralism."
+    },
+    "evidence": [
+      {
+        "title": "Lord Dahrendorf — Scholar, European Commissioner & LSE Director",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Ralf-Dahrendorf"
+      },
+      {
+        "title": "Ralf Dahrendorf — Biography & Political Career",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ralf_Dahrendorf"
+      }
+    ]
+  },
+  {
+    "id": "lelia-gonzalez",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 90,
+      "poder": 14,
+      "imigracao": 12,
+      "geopolitica": 16,
+      "soberania": 34,
+      "economia": 84,
+      "controle": 74,
+      "comercio": 60,
+      "religiao": 74,
+      "moral": 94,
+      "ecologia": 70,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 70,
+      "representacao": 92,
+      "poder": 12,
+      "imigracao": 10,
+      "geopolitica": 14,
+      "soberania": 36,
+      "economia": 86,
+      "controle": 76,
+      "comercio": 62,
+      "religiao": 76,
+      "moral": 94,
+      "ecologia": 72,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Filósofa, antropóloga, professora da PUC-Rio, cofundadora do Movimento Negro Unificado (1978) e militante fundadora do Partido dos Trabalhadores (PT). Articulou a categoria de Amefricanidade e o conceito de pretuguês, unindo teoria decolonial e feminismo negro à atuação no primeiro Conselho Nacional dos Direitos da Mulher.",
+      "en": "Philosopher, anthropologist, PUC-Rio professor, co-founder of Brazil's Unified Black Movement (MNU, 1978), and founding activist of the Workers' Party (PT). She formulated Amefricanity and pretuguês, linking Black feminism and decolonial theory to service on Brazil's first National Council for Women's Rights."
+    },
+    "evidence": [
+      {
+        "title": "Lélia Gonzalez — Feminismo negro, MNU e Amefricanidade",
+        "institution": "SciELO Brasil",
+        "year": 2024,
+        "url": "https://www.scielo.br/"
+      },
+      {
+        "title": "Lélia Gonzalez — Acervo Histórico-Biográfico",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      }
+    ]
+  }
+]

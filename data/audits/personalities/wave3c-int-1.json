@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "garrett-hardin",
+    "practiceVector": {
+      "estrutura": 45,
+      "representacao": 40,
+      "poder": 78,
+      "imigracao": 94,
+      "geopolitica": 36,
+      "soberania": 76,
+      "economia": 44,
+      "controle": 62,
+      "comercio": 76,
+      "religiao": 88,
+      "moral": 30,
+      "ecologia": 66,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 44,
+      "poder": 68,
+      "imigracao": 88,
+      "geopolitica": 34,
+      "soberania": 72,
+      "economia": 42,
+      "controle": 56,
+      "comercio": 72,
+      "religiao": 88,
+      "moral": 38,
+      "ecologia": 74,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Ecólogo que formulou a Tragédia dos Comuns (1968) e a Ética do Bote Salva-Vidas (1974), defendendo controle populacional coercitivo (\"coerção mútua\") e fim da ajuda alimentar externa. Na prática institucional, foi diretor da American Eugenics Society e cofundador/conselheiro de entidades anti-imigração como FAIR, CAPS e The Social Contract Press, convertendo argumentos ecológicos em nativismo restritivo.",
+      "en": "Ecologist who authored \"The Tragedy of the Commons\" (1968) and \"Lifeboat Ethics\" (1974), advocating coercive population control and halting foreign food aid. In organizational practice, he served as a director of the American Eugenics Society and on the boards of restrictionist groups including FAIR, CAPS, and The Social Contract Press, translating ecological framing into hardline anti-immigration advocacy."
+    },
+    "evidence": [
+      {
+        "title": "Garrett Hardin — The Tragedy of the Commons (Science, 1968)",
+        "institution": "Science / AAAS",
+        "year": 1968,
+        "url": "https://www.science.org/doi/10.1126/science.162.3859.1243"
+      },
+      {
+        "title": "Garrett Hardin — Biography, Lifeboat Ethics & Immigration Restriction",
+        "institution": "Southern Poverty Law Center",
+        "year": 2024,
+        "url": "https://www.splcenter.org/fighting-hate/extremist-files/individual/garrett-hardin"
+      }
+    ]
+  },
+  {
+    "id": "irving-kristol",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 60,
+      "poder": 68,
+      "imigracao": 68,
+      "geopolitica": 84,
+      "soberania": 68,
+      "economia": 26,
+      "controle": 25,
+      "comercio": 30,
+      "religiao": 28,
+      "moral": 16,
+      "ecologia": 32,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 64,
+      "poder": 64,
+      "imigracao": 66,
+      "geopolitica": 82,
+      "soberania": 64,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 32,
+      "religiao": 32,
+      "moral": 18,
+      "ecologia": 36,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Cofundador de The Public Interest e conhecido como \"padrinho do neoconservadorismo\". Embora defendesse \"dois vivas para o capitalismo\" e reconhecesse um estado de bem-estar moderado na retórica inicial, sua atuação editorial e política consolidou a guinada pró-livre mercado, defesa da religião cívica contra o niilismo liberal e apoio decidido a uma política externa intervencionista dos EUA.",
+      "en": "Co-founder of The Public Interest and widely dubbed the \"godfather of neoconservatism.\" While rhetorically offering only \"two cheers for capitalism\" and acknowledging a modest welfare state, his editorial and political influence anchored a pro-market conservatism, civic defense of traditional religion, and assertive U.S. interventionist foreign policy."
+    },
+    "evidence": [
+      {
+        "title": "Irving Kristol — Biography & Neoconservative Thought",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Irving-Kristol"
+      },
+      {
+        "title": "Irving Kristol — American Enterprise Institute Legacy",
+        "institution": "American Enterprise Institute",
+        "year": 2024,
+        "url": "https://www.aei.org/profile/irving-kristol/"
+      }
+    ]
+  },
+  {
+    "id": "leon-kass",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 64,
+      "poder": 60,
+      "imigracao": 60,
+      "geopolitica": 58,
+      "soberania": 56,
+      "economia": 42,
+      "controle": 50,
+      "comercio": 44,
+      "religiao": 24,
+      "moral": 16,
+      "ecologia": 56,
+      "tecnociencia": 16
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 68,
+      "poder": 56,
+      "imigracao": 60,
+      "geopolitica": 56,
+      "soberania": 54,
+      "economia": 40,
+      "controle": 46,
+      "comercio": 42,
+      "religiao": 26,
+      "moral": 18,
+      "ecologia": 58,
+      "tecnociencia": 14
+    },
+    "practiceSummary": {
+      "pt": "Bioeticista norte-americano e principal teórico do bioconservadorismo. Presidiu o Conselho Presidencial de Bioética (2001–2005) sob George W. Bush, traduzindo sua crítica à clonagem, células-tronco embrionárias e aprimoramento genético (\"sabedoria da repugnância\") em recomendações concretas de moratória e regulação federal rigorosa.",
+      "en": "American bioethicist and leading voice of bioconservatism. As chair of the President's Council on Bioethics (2001–2005) under George W. Bush, he translated his philosophical opposition to cloning, embryonic stem-cell research, and human enhancement (\"the wisdom of repugnance\") into concrete federal moratorium and regulatory recommendations."
+    },
+    "evidence": [
+      {
+        "title": "Leon R. Kass — Profile & Publications",
+        "institution": "American Enterprise Institute",
+        "year": 2024,
+        "url": "https://www.aei.org/profile/leon-r-kass/"
+      },
+      {
+        "title": "President's Council on Bioethics — Human Cloning and Human Dignity",
+        "institution": "Georgetown University Bioethics Archive",
+        "year": 2002,
+        "url": "https://bioethicsarchive.georgetown.edu/pcbe/"
+      }
+    ]
+  },
+  {
+    "id": "william-f-buckley",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 48,
+      "poder": 54,
+      "imigracao": 68,
+      "geopolitica": 80,
+      "soberania": 60,
+      "economia": 20,
+      "controle": 22,
+      "comercio": 24,
+      "religiao": 16,
+      "moral": 12,
+      "ecologia": 34,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 68,
+      "poder": 42,
+      "imigracao": 66,
+      "geopolitica": 78,
+      "soberania": 58,
+      "economia": 20,
+      "controle": 22,
+      "comercio": 24,
+      "religiao": 18,
+      "moral": 16,
+      "ecologia": 36,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Fundador da National Review (1955) e apresentador de Firing Line, articulou o \"fusionismo\" conservador unindo livre mercado, tradicionalismo cristão e anticomunismo. Há divergência histórica marcante: enquanto pregava ordem constitucional e liberdade limitada, no editorial segregacionista \"Why the South Must Prevail\" (1957) defendeu a restrição do voto negro sob o argumento de \"raça avançada\" e apoiou o macarthismo; só em 2004 reconheceu ter errado contra a intervenção federal pró-direitos civis.",
+      "en": "Founder of National Review (1955) and host of Firing Line, who forged conservative \"fusionism\" uniting free markets, Christian traditionalism, and anti-communism. A stark divergence marks his record: despite championing limited constitutional government, his 1957 editorial \"Why the South Must Prevail\" defended disenfranchising Black voters and he backed McCarthyism, only later recanting (2004) his opposition to federal civil-rights intervention."
+    },
+    "evidence": [
+      {
+        "title": "William F. Buckley Jr. — Biography & National Review",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/William-F-Buckley-Jr"
+      },
+      {
+        "title": "Why the South Must Prevail (1957) — Archival Analysis",
+        "institution": "Institute for Southern Studies / Facing South",
+        "year": 2020,
+        "url": "https://www.facingsouth.org/2008/03/buckleys-segregationist-history"
+      }
+    ]
+  },
+  {
+    "id": "gk-chesterton",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 78,
+      "poder": 34,
+      "imigracao": 66,
+      "geopolitica": 32,
+      "soberania": 52,
+      "economia": 58,
+      "controle": 54,
+      "comercio": 72,
+      "religiao": 10,
+      "moral": 18,
+      "ecologia": 62,
+      "tecnociencia": 22
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 82,
+      "poder": 32,
+      "imigracao": 64,
+      "geopolitica": 30,
+      "soberania": 50,
+      "economia": 60,
+      "controle": 52,
+      "comercio": 74,
+      "religiao": 8,
+      "moral": 18,
+      "ecologia": 64,
+      "tecnociencia": 20
+    },
+    "practiceSummary": {
+      "pt": "Escritor britânico convertido ao catolicismo (1922) e principal divulgador do distributismo, opondo-se tanto ao capitalismo monopolista quanto ao socialismo estatal em favor de pequenas propriedades e guildas locais. Criticou o imperialismo britânico (Guerra dos Bôeres) e condenou o nazismo, embora seus textos também contenham estereótipos antijudaicos e forte tradicionalismo cultural.",
+      "en": "British writer, Catholic convert (1922), and champion of distributism, opposing both monopoly capitalism and state socialism in favor of widely dispersed small property and local guilds. He opposed British imperialism in the Boer War and later condemned Nazism, though historians note recurring antisemitic tropes alongside his cultural traditionalism."
+    },
+    "evidence": [
+      {
+        "title": "G. K. Chesterton — Biography, Distributism & Works",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/G-K-Chesterton"
+      },
+      {
+        "title": "G. K. Chesterton — Scholarly Overview & Distributist Essays",
+        "institution": "Society of Gilbert Keith Chesterton",
+        "year": 2024,
+        "url": "https://www.chesterton.org/"
+      }
+    ]
+  },
+  {
+    "id": "adrian-wooldridge",
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 76,
+      "poder": 34,
+      "imigracao": 34,
+      "geopolitica": 44,
+      "soberania": 34,
+      "economia": 28,
+      "controle": 28,
+      "comercio": 20,
+      "religiao": 66,
+      "moral": 58,
+      "ecologia": 46,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 76,
+      "poder": 32,
+      "imigracao": 34,
+      "geopolitica": 44,
+      "soberania": 34,
+      "economia": 28,
+      "controle": 28,
+      "comercio": 20,
+      "religiao": 66,
+      "moral": 58,
+      "ecologia": 46,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Jornalista e historiador britânico, ex-editor do The Economist e colunista de negócios globais da Bloomberg Opinion. Em The Aristocracy of Talent (2021) e colunas recentes (2024–2025), defende a renovação da meritocracia liberal, abertura comercial e inovação tecnológica contra o protecionismo populista e o credencialismo fechado das elites.",
+      "en": "British journalist and historian, former writer/editor at The Economist and global business columnist for Bloomberg Opinion. In The Aristocracy of Talent (2021) and ongoing columns (2024–2025), he advocates renewing liberal meritocracy, open trade, and technological dynamism against both populist protectionism and entrenched elite credentialism."
+    },
+    "evidence": [
+      {
+        "title": "Adrian Wooldridge — Author Profile & Columns",
+        "institution": "Bloomberg Opinion",
+        "year": 2025,
+        "url": "https://www.bloomberg.com/opinion/authors/AVdK8B8Z6yY/adrian-wooldridge"
+      },
+      {
+        "title": "The Aristocracy of Talent: How Meritocracy Made the Modern World",
+        "institution": "Penguin Books UK",
+        "year": 2022,
+        "url": "https://www.penguin.co.uk/books/317016/the-aristocracy-of-talent-by-wooldridge-adrian/9780141990651"
+      }
+    ]
+  },
+  {
+    "id": "aldo-leopold",
+    "practiceVector": {
+      "estrutura": 60,
+      "representacao": 74,
+      "poder": 36,
+      "imigracao": 40,
+      "geopolitica": 36,
+      "soberania": 42,
+      "economia": 58,
+      "controle": 58,
+      "comercio": 50,
+      "religiao": 64,
+      "moral": 52,
+      "ecologia": 74,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 78,
+      "poder": 32,
+      "imigracao": 38,
+      "geopolitica": 34,
+      "soberania": 40,
+      "economia": 60,
+      "controle": 56,
+      "comercio": 50,
+      "religiao": 64,
+      "moral": 54,
+      "ecologia": 88,
+      "tecnociencia": 24
+    },
+    "practiceSummary": {
+      "pt": "Ecólogo norte-americano que formulou a \"ética da terra\" em A Sand County Almanac (1949), ampliando a comunidade moral a solos, águas e ecossistemas. Na prática profissional inicial no U.S. Forest Service, executou manejo utilitarista e extermínio de predadores antes de evoluir para a preservação pioneira da área selvagem de Gila (1924).",
+      "en": "American ecologist who articulated the \"land ethic\" in A Sand County Almanac (1949), extending moral community to soils, waters, and ecosystems. In his early U.S. Forest Service career, he practiced utilitarian forestry and predator eradication before pivoting to pioneer federal wilderness preservation (Gila Wilderness, 1924)."
+    },
+    "evidence": [
+      {
+        "title": "Aldo Leopold — Biography & The Land Ethic",
+        "institution": "The Aldo Leopold Foundation",
+        "year": 2024,
+        "url": "https://www.aldoleopold.org/about/aldo-leopold/"
+      },
+      {
+        "title": "Aldo Leopold — American Environmentalist",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Aldo-Leopold"
+      }
+    ]
+  },
+  {
+    "id": "ray-kurzweil",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 68,
+      "poder": 28,
+      "imigracao": 26,
+      "geopolitica": 28,
+      "soberania": 28,
+      "economia": 38,
+      "controle": 32,
+      "comercio": 22,
+      "religiao": 78,
+      "moral": 72,
+      "ecologia": 48,
+      "tecnociencia": 96
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 72,
+      "poder": 24,
+      "imigracao": 24,
+      "geopolitica": 26,
+      "soberania": 26,
+      "economia": 34,
+      "controle": 24,
+      "comercio": 20,
+      "religiao": 78,
+      "moral": 72,
+      "ecologia": 50,
+      "tecnociencia": 96
+    },
+    "practiceSummary": {
+      "pt": "Inventor, diretor de engenharia do Google e autor de The Singularity Is Nearer (2024), onde reafirma a previsão de AGI em 2029 e Singularidade em 2045. Embora pregue otimismo aceleracionista de mínima trava regulatória, atua dentro do capitalismo corporativo de big tech e admite mecanismos redistributivos como renda básica universal durante a transição da automação.",
+      "en": "Inventor, Google engineering director, and author of The Singularity Is Nearer (2024), reaffirming predictions of AGI by 2029 and the Singularity by 2045. While rhetorically favoring minimal regulatory friction for exponential tech, his practice operates inside big-tech corporate capitalism and endorses transitional safety nets such as universal basic income."
+    },
+    "evidence": [
+      {
+        "title": "The Singularity Is Nearer: When We Merge with AI",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/The_Singularity_Is_Nearer"
+      },
+      {
+        "title": "Ray Kurzweil — Biography & Inventions",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ray-Kurzweil"
+      }
+    ]
+  },
+  {
+    "id": "chomsky",
+    "practiceVector": {
+      "estrutura": 82,
+      "representacao": 76,
+      "poder": 16,
+      "imigracao": 14,
+      "geopolitica": 18,
+      "soberania": 46,
+      "economia": 90,
+      "controle": 76,
+      "comercio": 68,
+      "religiao": 86,
+      "moral": 80,
+      "ecologia": 74,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 88,
+      "poder": 10,
+      "imigracao": 10,
+      "geopolitica": 8,
+      "soberania": 32,
+      "economia": 92,
+      "controle": 76,
+      "comercio": 68,
+      "religiao": 86,
+      "moral": 82,
+      "ecologia": 76,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "Linguista e expoente do anarcossindicalismo, crítico contínuo da mídia e do imperialismo dos EUA. Sua trajetória apresenta tensões documentadas entre o anti-autoritarismo retórico e posições geopolíticas controversas: ceticismo diante dos primeiros relatos do genocídio do Khmer Vermelho (1979), contestação do rótulo de genocídio em Srebrenica/Bósnia e, sobre a Ucrânia (2022–2025), defesa de negociação com concessões territoriais responsabilizando a expansão da OTAN.",
+      "en": "Linguist and prominent anarcho-syndicalist critic of corporate media and U.S. imperialism. His record shows notable tensions between libertarian-socialist rhetoric and controversial geopolitical stances: scrutinizing early Khmer Rouge atrocity reports (1979), disputing the \"genocide\" framing of Srebrenica/Bosnia, and urging territorial compromise and Ukrainian neutrality (2022–2025) while attributing primary provocation to NATO expansion."
+    },
+    "evidence": [
+      {
+        "title": "Noam Chomsky — Political Positions & Cambodian Genocide Controversy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Cambodian_genocide_denial"
+      },
+      {
+        "title": "Chomsky — Clarification on Bosnia & Srebrenica Interview",
+        "institution": "The Guardian",
+        "year": 2005,
+        "url": "https://www.theguardian.com/media/2005/nov/17/pressandpublishing.corrections"
+      }
+    ]
+  },
+  {
+    "id": "orwell",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 76,
+      "poder": 34,
+      "imigracao": 40,
+      "geopolitica": 38,
+      "soberania": 52,
+      "economia": 76,
+      "controle": 68,
+      "comercio": 62,
+      "religiao": 64,
+      "moral": 50,
+      "ecologia": 62,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 74,
+      "representacao": 88,
+      "poder": 16,
+      "imigracao": 38,
+      "geopolitica": 32,
+      "soberania": 48,
+      "economia": 78,
+      "controle": 70,
+      "comercio": 62,
+      "religiao": 64,
+      "moral": 50,
+      "ecologia": 62,
+      "tecnociencia": 34
+    },
+    "practiceSummary": {
+      "pt": "Socialista democrático e autor de A Revolução dos Bichos e 1984, lutou com o POUM na Guerra Civil Espanhola contra o fascismo e o stalinismo. Como divergência célebre entre ideal anti-estado policial e prática de Guerra Fria, trabalhou na propaganda da BBC (1941–1943) e, em 1949, entregou ao Information Research Department (IRD) britânico uma lista de 38 intelectuais suspeitos de criptocomunismo para triagem estatal.",
+      "en": "Democratic socialist and author of Animal Farm and Nineteen Eighty-Four who fought with the anti-Stalinist POUM in the Spanish Civil War. In a notable divergence from his anti-surveillance ideals, he produced wartime BBC broadcasts (1941–1943) and in 1949 handed the British Foreign Office's covert Information Research Department (IRD) a list of 38 writers and figures he deemed crypto-communists or fellow travelers."
+    },
+    "evidence": [
+      {
+        "title": "Orwell's List (1949) — Information Research Department",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Orwell%27s_list"
+      },
+      {
+        "title": "George Orwell — Biography & Democratic Socialism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/George-Orwell"
+      }
+    ]
+  },
+  {
+    "id": "tolstoy",
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 76,
+      "poder": 12,
+      "imigracao": 22,
+      "geopolitica": 10,
+      "soberania": 34,
+      "economia": 72,
+      "controle": 48,
+      "comercio": 64,
+      "religiao": 32,
+      "moral": 30,
+      "ecologia": 74,
+      "tecnociencia": 12
+    },
+    "rhetoricVector": {
+      "estrutura": 92,
+      "representacao": 80,
+      "poder": 8,
+      "imigracao": 20,
+      "geopolitica": 4,
+      "soberania": 32,
+      "economia": 80,
+      "controle": 46,
+      "comercio": 64,
+      "religiao": 28,
+      "moral": 30,
+      "ecologia": 76,
+      "tecnociencia": 10
+    },
+    "practiceSummary": {
+      "pt": "Romancista russo e formulador do anarquismo cristão pacifista em O Reino de Deus Está em Vós (1894), excomungado pela Igreja Ortodoxa em 1901. Após servir como oficial de artilharia na Guerra da Crimeia, abdicou de direitos autorais e buscou vida camponesa simples, embora tenha permanecido em sua propriedade familiar de Iasnaia Poliana até a fuga final em 1910.",
+      "en": "Russian novelist and theorist of Christian pacifist anarchism in The Kingdom of God Is Within You (1894), excommunicated by the Russian Orthodox Church in 1901. After earlier artillery service in the Crimean War, he renounced literary copyrights and embraced ascetic labor, though he remained on his family estate at Yasnaya Polyana until his final departure in 1910."
+    },
+    "evidence": [
+      {
+        "title": "Leo Tolstoy — Biography, Pacifism & Moral Philosophy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Leo-Tolstoy"
+      },
+      {
+        "title": "Leo Tolstoy — Christian Anarchism & Non-Resistance",
+        "institution": "Stanford Encyclopedia of Philosophy (Archival Reference)",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/pacifism/"
+      }
+    ]
+  },
+  {
+    "id": "thoreau",
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 80,
+      "poder": 8,
+      "imigracao": 22,
+      "geopolitica": 22,
+      "soberania": 36,
+      "economia": 60,
+      "controle": 24,
+      "comercio": 58,
+      "religiao": 72,
+      "moral": 66,
+      "ecologia": 84,
+      "tecnociencia": 12
+    },
+    "rhetoricVector": {
+      "estrutura": 88,
+      "representacao": 82,
+      "poder": 6,
+      "imigracao": 22,
+      "geopolitica": 12,
+      "soberania": 34,
+      "economia": 60,
+      "controle": 22,
+      "comercio": 60,
+      "religiao": 72,
+      "moral": 68,
+      "ecologia": 88,
+      "tecnociencia": 12
+    },
+    "practiceSummary": {
+      "pt": "Transcendentalista norte-americano, autor de Walden (1854) e A Desobediência Civil (1849). Na prática, passou uma noite preso em 1846 por recusar pagar imposto em protesto contra a escravidão e a Guerra Mexicano-Americana e auxiliou a Underground Railroad; embora pacifista na retórica, apoiou publicamente o ataque armado do abolicionista John Brown em 1859.",
+      "en": "American transcendentalist and author of Walden (1854) and Civil Disobedience (1849). He spent a night in jail in 1846 refusing the poll tax over slavery and the Mexican-American War and assisted the Underground Railroad; despite broadly nonviolent rhetoric, he publicly praised abolitionist John Brown's armed raid at Harpers Ferry in 1859."
+    },
+    "evidence": [
+      {
+        "title": "Henry David Thoreau — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/thoreau/"
+      },
+      {
+        "title": "Henry David Thoreau — Biography & Civil Disobedience",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Henry-David-Thoreau"
+      }
+    ]
+  },
+  {
+    "id": "phil-zimmermann",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 82,
+      "poder": 10,
+      "imigracao": 24,
+      "geopolitica": 20,
+      "soberania": 22,
+      "economia": 38,
+      "controle": 28,
+      "comercio": 22,
+      "religiao": 72,
+      "moral": 68,
+      "ecologia": 54,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 82,
+      "poder": 10,
+      "imigracao": 24,
+      "geopolitica": 20,
+      "soberania": 22,
+      "economia": 40,
+      "controle": 28,
+      "comercio": 22,
+      "religiao": 72,
+      "moral": 68,
+      "ecologia": 56,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Criptógrafo e ex-ativista antinuclear dos anos 1980, criou e divulgou o Pretty Good Privacy (PGP) em 1991, desafiando diretamente os controles norte-americanos de exportação de criptografia (sob investigação federal encerrada sem denúncia em 1996). Posteriormente cofundou a Silent Circle para comunicações criptografadas, mantendo forte coerência em privacidade civil.",
+      "en": "Cryptographer and 1980s anti-nuclear activist who created and released Pretty Good Privacy (PGP) in 1991, directly challenging U.S. cryptography export restrictions (under a federal investigation closed without charges in 1996). He later co-founded Silent Circle for encrypted communications, demonstrating high consistency on civil privacy."
+    },
+    "evidence": [
+      {
+        "title": "Phil Zimmermann — PGP & Cryptography Rights",
+        "institution": "Internet Hall of Fame",
+        "year": 2012,
+        "url": "https://www.internethalloffame.org/inductee/phil-zimmermann/"
+      },
+      {
+        "title": "Phil Zimmermann — Biography & Silent Circle",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Phil_Zimmermann"
+      }
+    ]
+  },
+  {
+    "id": "randolph-bourne",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 80,
+      "poder": 12,
+      "imigracao": 10,
+      "geopolitica": 8,
+      "soberania": 22,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 34,
+      "religiao": 68,
+      "moral": 70,
+      "ecologia": 58,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 74,
+      "representacao": 80,
+      "poder": 12,
+      "imigracao": 10,
+      "geopolitica": 8,
+      "soberania": 22,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 34,
+      "religiao": 68,
+      "moral": 70,
+      "ecologia": 58,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Ensaísta norte-americano que rompeu com intelectuais progressistas como John Dewey ao opor-se radicalmente à entrada dos EUA na Primeira Guerra Mundial (\"A guerra é a saúde do Estado\", 1918). Em \"Trans-National America\" (1916), rejeitou a assimilação forçada e defendeu um cosmopolitismo pluralista, mantendo coerência total até sua morte precoce em 1918.",
+      "en": "American essayist who broke sharply with mainstream progressives like John Dewey to oppose U.S. entry into World War I (\"War is the health of the state,\" 1918). In \"Trans-National America\" (1916), he rejected forced assimilation in favor of pluralist cosmopolitanism, maintaining close alignment between rhetoric and public dissent until his death in 1918."
+    },
+    "evidence": [
+      {
+        "title": "Randolph Bourne — Biography & Antiwar Essays",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Randolph-Bourne"
+      },
+      {
+        "title": "Randolph Bourne — The State (1918) & Trans-National America",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Randolph_Bourne"
+      }
+    ]
+  },
+  {
+    "id": "lysander-spooner",
+    "practiceVector": {
+      "estrutura": 96,
+      "representacao": 82,
+      "poder": 2,
+      "imigracao": 20,
+      "geopolitica": 12,
+      "soberania": 12,
+      "economia": 14,
+      "controle": 4,
+      "comercio": 10,
+      "religiao": 76,
+      "moral": 70,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 96,
+      "representacao": 82,
+      "poder": 2,
+      "imigracao": 20,
+      "geopolitica": 12,
+      "soberania": 12,
+      "economia": 14,
+      "controle": 4,
+      "comercio": 10,
+      "religiao": 76,
+      "moral": 70,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Jurista abolicionista e anarquista individualista, autor de No Treason (1867). Traduziu sua rejeição ao monopólio estatal em ação direta ao fundar a American Letter Mail Company (1844) para concorrer com os correios federais dos EUA, forçando o Congresso a reduzir tarifas postais antes de ser inviabilizado por processos judiciais.",
+      "en": "Abolitionist jurist and individualist anarchist, author of No Treason (1867). He put anti-statist theory into direct practice by founding the American Letter Mail Company (1844) to compete with the U.S. Post Office monopoly, pressuring Congress to cut postal rates before federal lawsuits forced him out of business."
+    },
+    "evidence": [
+      {
+        "title": "Lysander Spooner — Biography & American Letter Mail Company",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Lysander_Spooner"
+      },
+      {
+        "title": "No Treason & Natural Law Writings — Lysander Spooner",
+        "institution": "Online Library of Liberty (Liberty Fund)",
+        "year": 2024,
+        "url": "https://oll.libertyfund.org/people/lysander-spooner"
+      }
+    ]
+  },
+  {
+    "id": "nathaniel-branden",
+    "practiceVector": {
+      "estrutura": 80,
+      "representacao": 76,
+      "poder": 14,
+      "imigracao": 36,
+      "geopolitica": 44,
+      "soberania": 34,
+      "economia": 16,
+      "controle": 12,
+      "comercio": 20,
+      "religiao": 88,
+      "moral": 70,
+      "ecologia": 46,
+      "tecnociencia": 80
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 76,
+      "poder": 14,
+      "imigracao": 36,
+      "geopolitica": 44,
+      "soberania": 34,
+      "economia": 10,
+      "controle": 10,
+      "comercio": 18,
+      "religiao": 88,
+      "moral": 72,
+      "ecologia": 46,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Psicólogo canadense-americano e principal colaborador de Ayn Rand no movimento objetivista até o rompimento em 1968. Posteriormente desenvolveu a psicologia da autoestima com abordagem clínica mais humanista e menos dogmática, mantendo porém firme compromisso com o individualismo, secularismo racionalista e economia de livre mercado.",
+      "en": "Canadian-American psychologist and Ayn Rand's chief collaborator in the Objectivist movement until their 1968 split. He subsequently pioneered self-esteem psychology with a less dogmatic clinical approach while retaining core commitments to individualism, secular rationalism, and free-market economics."
+    },
+    "evidence": [
+      {
+        "title": "Nathaniel Branden — Biography & Self-Esteem Psychology",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Nathaniel_Branden"
+      },
+      {
+        "title": "Nathaniel Branden — Obituary & Objectivist Legacy",
+        "institution": "The New York Times",
+        "year": 2014,
+        "url": "https://www.nytimes.com/2014/12/06/business/nathaniel-branden-self-esteem-advocate-dies-at-84.html"
+      }
+    ]
+  },
+  {
+    "id": "hal-finney",
+    "practiceVector": {
+      "estrutura": 80,
+      "representacao": 84,
+      "poder": 10,
+      "imigracao": 24,
+      "geopolitica": 24,
+      "soberania": 22,
+      "economia": 18,
+      "controle": 12,
+      "comercio": 20,
+      "religiao": 80,
+      "moral": 68,
+      "ecologia": 46,
+      "tecnociencia": 88
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 84,
+      "poder": 10,
+      "imigracao": 24,
+      "geopolitica": 24,
+      "soberania": 22,
+      "economia": 18,
+      "controle": 12,
+      "comercio": 20,
+      "religiao": 80,
+      "moral": 68,
+      "ecologia": 46,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Criptógrafo e desenvolvedor cypherpunk que colaborou no PGP 2.0, criou o sistema Reusable Proof-of-Work (2004) e recebeu a primeira transação em Bitcoin de Satoshi Nakamoto em 2009. Defensor da criônica e da descentralização técnica sem intermediários estatais, exibiu altíssima coerência entre manifesto e código.",
+      "en": "Cryptographer and cypherpunk developer who contributed to PGP 2.0, created Reusable Proof-of-Work (2004), and received the first Bitcoin transaction from Satoshi Nakamoto in 2009. An advocate of cryonics and permissionless technical decentralization, he exhibited remarkably tight alignment between rhetoric and engineering practice."
+    },
+    "evidence": [
+      {
+        "title": "Hal Finney — Computer Scientist & Bitcoin Pioneer",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)"
+      },
+      {
+        "title": "Bitcoin and Me — Hal Finney (Bitcointalk Archive)",
+        "institution": "Bitcoin Foundation / Bitcointalk",
+        "year": 2013,
+        "url": "https://bitcointalk.org/index.php?topic=155054.0"
+      }
+    ]
+  },
+  {
+    "id": "jordan-peterson",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 58,
+      "poder": 48,
+      "imigracao": 70,
+      "geopolitica": 52,
+      "soberania": 64,
+      "economia": 32,
+      "controle": 32,
+      "comercio": 54,
+      "religiao": 28,
+      "moral": 20,
+      "ecologia": 22,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 64,
+      "poder": 38,
+      "imigracao": 62,
+      "geopolitica": 50,
+      "soberania": 58,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 52,
+      "religiao": 28,
+      "moral": 20,
+      "ecologia": 38,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Psicólogo canadense que ganhou projeção em 2016 como crítico liberal-clássico da linguagem compulsória (Bill C-16). Entre 2022 e 2025, migrou para o ecossistema midiático conservador (The Daily Wire) e cofundou a Alliance for Responsible Citizenship (ARC, Londres 2025), atacando metas climáticas \"net-zero\" ao lado de executivos fósseis e endurecendo o discurso sobre imigração e soberania ocidental.",
+      "en": "Canadian psychologist who rose to prominence in 2016 as a classically liberal critic of compelled-speech legislation (Bill C-16). Between 2022 and 2025, he shifted firmly into the conservative media ecosystem (The Daily Wire) and co-founded the Alliance for Responsible Citizenship (ARC, London 2025), attacking net-zero climate targets alongside fossil-fuel executives and hardening critiques of immigration."
+    },
+    "evidence": [
+      {
+        "title": "Jordan Peterson's ARC Conference & Anti-Net-Zero Campaign (2025)",
+        "institution": "DeSmog",
+        "year": 2025,
+        "url": "https://www.desmog.com/2025/02/17/jordan-peterson-arc-conference-net-zero-climate/"
+      },
+      {
+        "title": "Jordan Peterson — Biography, Daily Wire & Public Career",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Jordan_Peterson"
+      }
+    ]
+  },
+  {
+    "id": "h-l-mencken",
+    "practiceVector": {
+      "estrutura": 76,
+      "representacao": 26,
+      "poder": 8,
+      "imigracao": 46,
+      "geopolitica": 22,
+      "soberania": 30,
+      "economia": 10,
+      "controle": 8,
+      "comercio": 14,
+      "religiao": 96,
+      "moral": 62,
+      "ecologia": 40,
+      "tecnociencia": 82
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 26,
+      "poder": 8,
+      "imigracao": 36,
+      "geopolitica": 22,
+      "soberania": 26,
+      "economia": 10,
+      "controle": 8,
+      "comercio": 14,
+      "religiao": 96,
+      "moral": 62,
+      "ecologia": 42,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Jornalista iconoclasta (\"Sábio de Baltimore\"), combinou ateísmo militante, laissez-faire radical e desprezo elitista pela democracia de massas. Na prática, enfrentou censores puritanos no caso Hatrack (1926) e opôs-se à entrada dos EUA em ambas as Guerras Mundiais, mas diários póstumos (1989) revelaram preconceitos privados mais acentuados que sua persona pública.",
+      "en": "Iconoclastic journalist (\"Sage of Baltimore\") combining militant atheism, radical laissez-faire, and elitist disdain for mass democracy. In practice, he defied Puritan censors in the 1926 Hatrack case and opposed U.S. entry into both World Wars, though posthumously published diaries (1989) revealed harsher private prejudices than his public persona."
+    },
+    "evidence": [
+      {
+        "title": "H. L. Mencken — Biography, Criticism & Legacy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/H-L-Mencken"
+      },
+      {
+        "title": "H. L. Mencken — Hatrack Case & Political Views",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/H._L._Mencken"
+      }
+    ]
+  },
+  {
+    "id": "jose-bonifacio",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 28,
+      "poder": 74,
+      "imigracao": 50,
+      "geopolitica": 58,
+      "soberania": 68,
+      "economia": 52,
+      "controle": 62,
+      "comercio": 54,
+      "religiao": 48,
+      "moral": 36,
+      "ecologia": 48,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 46,
+      "poder": 58,
+      "imigracao": 46,
+      "geopolitica": 52,
+      "soberania": 66,
+      "economia": 52,
+      "controle": 56,
+      "comercio": 52,
+      "religiao": 52,
+      "moral": 48,
+      "ecologia": 68,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Cientista mineralogista e \"Patriarca da Independência\". Na retórica iluminista, foi pioneiro do ambientalismo no Brasil (alertando contra o desmatamento já nos anos 1820) e redigiu a Representação pela abolição gradual da escravatura (1823). Como ministro de D. Pedro I (1822–1823), porém, exerceu centralização unitária rígida e repressão policial contra dissidentes republicanos durante a consolidação do Império.",
+      "en": "Mineralogist and \"Patriarch of Independence.\" In Enlightenment writings, he pioneered Brazilian environmentalism (warning against deforestation in the 1820s) and drafted a gradualist abolition proposal (1823). As Pedro I's minister (1822–1823), however, he enforced rigid unitary centralization and coercive repression of republican dissent to consolidate the Empire."
+    },
+    "evidence": [
+      {
+        "title": "José Bonifácio — Independência, Abolição e Meio Ambiente",
+        "institution": "Senado Federal — Arquivo e Biblioteca",
+        "year": 2022,
+        "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/jose-bonifacio-o-patriarca-da-independencia"
+      },
+      {
+        "title": "José Bonifácio de Andrada e Silva — Acervo Biográfico",
+        "institution": "Câmara dos Deputados",
+        "year": 2022,
+        "url": "https://www.camara.leg.br/deputados/quem-sao/"
+      }
+    ]
+  },
+  {
+    "id": "james-lovelock",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 44,
+      "poder": 50,
+      "imigracao": 44,
+      "geopolitica": 44,
+      "soberania": 44,
+      "economia": 46,
+      "controle": 50,
+      "comercio": 42,
+      "religiao": 64,
+      "moral": 58,
+      "ecologia": 74,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 42,
+      "poder": 52,
+      "imigracao": 44,
+      "geopolitica": 44,
+      "soberania": 44,
+      "economia": 46,
+      "controle": 50,
+      "comercio": 42,
+      "religiao": 64,
+      "moral": 58,
+      "ecologia": 78,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Cientista independente britânico, criador do detector de captura de elétrons e da hipótese de Gaia (Terra como sistema autorregulado). Alertou com urgência sobre mudanças climáticas, mas rompeu com os Verdes ao defender energia nuclear em larga escala, admitir suspender a democracia em emergências climáticas e prever em Novacene (2019) a sucessão da humanidade por ciborgues.",
+      "en": "British independent scientist who invented the electron capture detector and formulated the Gaia hypothesis. Though urgent about climate collapse, he broke with mainstream Greens to champion nuclear power, suggested democracy might need to be \"put on hold\" during crises, and forecast in Novacene (2019) humanity's succession by intelligent cyborgs."
+    },
+    "evidence": [
+      {
+        "title": "James Lovelock — Biography, Gaia Hypothesis & Nuclear Power",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/James-Lovelock"
+      },
+      {
+        "title": "James Lovelock Obituary — Independent Scientist & Novacene",
+        "institution": "The Guardian",
+        "year": 2022,
+        "url": "https://www.theguardian.com/environment/2022/jul/27/james-lovelock-obituary"
+      }
+    ]
+  },
+  {
+    "id": "olavo-de-carvalho",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 38,
+      "poder": 52,
+      "imigracao": 72,
+      "geopolitica": 74,
+      "soberania": 64,
+      "economia": 24,
+      "controle": 26,
+      "comercio": 44,
+      "religiao": 10,
+      "moral": 8,
+      "ecologia": 24,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 50,
+      "poder": 40,
+      "imigracao": 70,
+      "geopolitica": 74,
+      "soberania": 72,
+      "economia": 24,
+      "controle": 24,
+      "comercio": 44,
+      "religiao": 10,
+      "moral": 8,
+      "ecologia": 26,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Escritor e polemista radicado na Virgínia (EUA), ideólogo central da nova direita brasileira e crítico do \"marxismo cultural\" e das universidades. Na prática política (2019–2021), influenciou diretamente nomeações de primeiro escalão no governo Bolsonaro (como Itamaraty e MEC) e incentivou mobilização antissistema contra o STF e a imprensa tradicional.",
+      "en": "Virginia-based Brazilian polemicist and key ideologue of Brazil's new right, attacking \"cultural Marxism\" and academia. In political practice (2019–2021), he directly influenced cabinet appointments in the Bolsonaro administration (Foreign Affairs, Education) and encouraged anti-establishment mobilization against the Supreme Court (STF) and mainstream media."
+    },
+    "evidence": [
+      {
+        "title": "Olavo de Carvalho — Acervo e Influência no Governo Bolsonaro",
+        "institution": "FGV CPDOC / DHBB",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Olavo de Carvalho e a Política Externa do Governo Bolsonaro",
+        "institution": "SciELO / Dados — Revista de Ciências Sociais",
+        "year": 2022,
+        "url": "https://www.scielo.br/j/dados/"
+      }
+    ]
+  },
+  {
+    "id": "domenico-losurdo",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 36,
+      "geopolitica": 36,
+      "soberania": 54,
+      "economia": 92,
+      "controle": 88,
+      "comercio": 70,
+      "religiao": 92,
+      "moral": 64,
+      "ecologia": 42,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 20,
+      "poder": 82,
+      "imigracao": 34,
+      "geopolitica": 34,
+      "soberania": 52,
+      "economia": 92,
+      "controle": 88,
+      "comercio": 70,
+      "religiao": 92,
+      "moral": 66,
+      "ecologia": 42,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Historiador e filósofo marxista-leninista italiano. Em obras como Contra-História do Liberalismo e Stalin: História Crítica de uma Lenda Negra, criticou o colonialismo liberal, reabilitou Stalin frente à historiografia ocidental e defendeu a soberania nacional e o modelo econômico da China pós-Mao como transição socialista.",
+      "en": "Italian Marxist-Leninist historian and philosopher. In works such as Liberalism: A Counter-History and Stalin: History and Critique of a Black Legend, he attacked liberal colonialism, sought to rehabilitate Stalin against Western historiography, and defended post-Mao China's national sovereignty and development path as a socialist transition."
+    },
+    "evidence": [
+      {
+        "title": "Domenico Losurdo — Biography & Marxist Scholarship",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Domenico_Losurdo"
+      },
+      {
+        "title": "Domenico Losurdo — Liberalism: A Counter-History",
+        "institution": "Verso Books",
+        "year": 2014,
+        "url": "https://www.versobooks.com/products/2178-liberalism"
+      }
+    ]
+  },
+  {
+    "id": "max-weber",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 54,
+      "poder": 56,
+      "imigracao": 64,
+      "geopolitica": 72,
+      "soberania": 72,
+      "economia": 38,
+      "controle": 44,
+      "comercio": 46,
+      "religiao": 76,
+      "moral": 58,
+      "ecologia": 42,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 62,
+      "poder": 50,
+      "imigracao": 62,
+      "geopolitica": 62,
+      "soberania": 68,
+      "economia": 38,
+      "controle": 42,
+      "comercio": 44,
+      "religiao": 78,
+      "moral": 60,
+      "ecologia": 44,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Fundador da sociologia moderna, celebrizado pela defesa metodológica da neutralidade axiológica (Wertfreiheit) e análise da burocracia racional-legal. Na prática política alemã, porém, combinou nacionalismo vigoroso (Aula de Freiburg, 1895; apoio inicial à 1ª Guerra) com papel ativo na Constituição de Weimar (1919), onde favoreceu um presidente plebiscitário forte para conter a burocracia.",
+      "en": "Founder of modern sociology renowned for methodological value-freedom (Wertfreiheit) and analysis of rational-legal bureaucracy. In German political practice, however, he combined ardent nationalism (1895 Freiburg lecture; early WWI support) with drafting input on the 1919 Weimar Constitution, advocating a strong plebiscitary presidency to counterbalance bureaucratic rule."
+    },
+    "evidence": [
+      {
+        "title": "Max Weber — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/weber/"
+      },
+      {
+        "title": "Max Weber — Biography & Weimar Constitutional Role",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Max-Weber-German-sociologist"
+      }
+    ]
+  },
+  {
+    "id": "jrr-tolkien",
+    "practiceVector": {
+      "estrutura": 86,
+      "representacao": 66,
+      "poder": 24,
+      "imigracao": 46,
+      "geopolitica": 30,
+      "soberania": 48,
+      "economia": 42,
+      "controle": 28,
+      "comercio": 64,
+      "religiao": 12,
+      "moral": 20,
+      "ecologia": 74,
+      "tecnociencia": 10
+    },
+    "rhetoricVector": {
+      "estrutura": 88,
+      "representacao": 58,
+      "poder": 22,
+      "imigracao": 46,
+      "geopolitica": 26,
+      "soberania": 46,
+      "economia": 40,
+      "controle": 24,
+      "comercio": 64,
+      "religiao": 12,
+      "moral": 20,
+      "ecologia": 76,
+      "tecnociencia": 8
+    },
+    "practiceSummary": {
+      "pt": "Filólogo de Oxford e autor de O Senhor dos Anéis, católico devoto e ferrenho crítico da industrialização e da \"Máquina\". Em carta de 1943, declarou inclinar-se à \"anarquia filosófica\" ou à monarquia não constitucional, embora na prática tenha vivido discretamente sob a democracia britânica e combatido na Batalha do Somme; rejeitou o nazismo explicitamente em 1938.",
+      "en": "Oxford philologist and author of The Lord of the Rings, devout Catholic, and fierce critic of industrialization and \"the Machine.\" In a 1943 letter he inclined toward \"philosophical anarchy\" or unconstitutional monarchy, though in practice he lived quietly inside British constitutional democracy and fought at the Somme; he explicitly rejected Nazism in 1938."
+    },
+    "evidence": [
+      {
+        "title": "J. R. R. Tolkien — Biography, Letters & Political Views",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/J-R-R-Tolkien"
+      },
+      {
+        "title": "J. R. R. Tolkien — Political & Social Views (Letters Archive)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/J._R._R._Tolkien#Political_views"
+      }
+    ]
+  },
+  {
+    "id": "rui-barbosa",
+    "practiceVector": {
+      "estrutura": 80,
+      "representacao": 74,
+      "poder": 26,
+      "imigracao": 34,
+      "geopolitica": 26,
+      "soberania": 38,
+      "economia": 48,
+      "controle": 68,
+      "comercio": 58,
+      "religiao": 64,
+      "moral": 36,
+      "ecologia": 42,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 82,
+      "representacao": 80,
+      "poder": 20,
+      "imigracao": 32,
+      "geopolitica": 22,
+      "soberania": 34,
+      "economia": 36,
+      "controle": 42,
+      "comercio": 56,
+      "religiao": 64,
+      "moral": 36,
+      "ecologia": 42,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Jurista, principal redator da Constituição de 1891, líder da Campanha Civilista e \"Águia de Haia\" (1907) pela igualdade jurídica das nações. A grande divergência prática deu-se como ministro da Fazenda (1889–1891): promoveu o Encilhamento (reforma emissionista e especulativa de crédito) e ordenou a queima de registros da escravidão (1890) para barrar indenizações a antigos proprietários.",
+      "en": "Jurist, chief drafter of Brazil's 1891 Constitution, leader of the Civilist Campaign, and \"Eagle of The Hague\" (1907) advocating legal equality among nations. His major divergence occurred as Finance Minister (1889–1891): enacting the Encilhamento (inflationary emissionist credit reforms) and ordering the burning of slavery records (1890) to block planter indemnification claims."
+    },
+    "evidence": [
+      {
+        "title": "Rui Barbosa — Encilhamento, República e Campanha Civilista",
+        "institution": "FGV CPDOC / Atlas Histórico do Brasil",
+        "year": 2024,
+        "url": "https://atlas.fgv.br/verbetes/campanha-civilista"
+      },
+      {
+        "title": "Rui Barbosa — O Águia de Haia e a Constituição de 1891",
+        "institution": "Senado Federal — Arquivo S",
+        "year": 2023,
+        "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/rui-barbosa"
+      }
+    ]
+  },
+  {
+    "id": "alexandre-de-moraes",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 60,
+      "poder": 84,
+      "imigracao": 34,
+      "geopolitica": 36,
+      "soberania": 64,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 42,
+      "religiao": 64,
+      "moral": 72,
+      "ecologia": 56,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 36,
+      "imigracao": 32,
+      "geopolitica": 32,
+      "soberania": 38,
+      "economia": 50,
+      "controle": 48,
+      "comercio": 40,
+      "religiao": 64,
+      "moral": 72,
+      "ecologia": 56,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Ministro do STF (desde 2017) e ex-secretário de Segurança de São Paulo. Na retórica constitucionalista, defende o Estado Democrático de Direito e garantias fundamentais. Na prática (2019–2026), relatando os inquéritos das Fake News (aberto de ofício), milícias digitais e atos do 8 de janeiro/trama golpista, concentrou funções investigatórias e decisórias, impôs bloqueios prévios, suspendeu o X (2024) e o Rumble (2025) no país e afirmou jurisdição nacional firme sobre plataformas estrangeiras.",
+      "en": "STF Justice (since 2017) and former São Paulo Security Secretary. Rhetorically, he champions the Democratic Rule of Law and constitutional guarantees. In practice (2019–2026), overseeing the ex-officio Fake News Inquiry, digital militias, and Jan 8/coup prosecutions, he concentrated investigative and judicial roles, issued broad takedown/prior-restraint orders, suspended X (2024) and Rumble (2025) nationwide, and asserted firm Brazilian sovereignty over foreign platforms."
+    },
+    "evidence": [
+      {
+        "title": "STF confirma suspensão do Rumble no Brasil por descumprimento de ordens judiciais",
+        "institution": "Supremo Tribunal Federal (STF)",
+        "year": 2025,
+        "url": "https://noticias.stf.jus.br/postsnoticias/primeira-turma-confirma-suspensao-da-plataforma-rumble-no-brasil/"
+      },
+      {
+        "title": "Inquérito das Fake News (INQ 4781) — Histórico e Desdobramentos",
+        "institution": "FGV Direito / JOTA",
+        "year": 2025,
+        "url": "https://www.jota.info/stf/do-supremo"
+      }
+    ]
+  }
+]

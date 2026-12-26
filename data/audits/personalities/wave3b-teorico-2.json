@@ -1,0 +1,1583 @@
+[
+  {
+    "id": "guillaume-faye",
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 20,
+      "poder": 74,
+      "imigracao": 92,
+      "geopolitica": 82,
+      "soberania": 78,
+      "economia": 52,
+      "controle": 70,
+      "comercio": 80,
+      "religiao": 58,
+      "moral": 12,
+      "ecologia": 16,
+      "tecnociencia": 88
+    },
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 22,
+      "poder": 72,
+      "imigracao": 90,
+      "geopolitica": 76,
+      "soberania": 74,
+      "economia": 42,
+      "controle": 60,
+      "comercio": 74,
+      "religiao": 62,
+      "moral": 14,
+      "ecologia": 18,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "Ideólogo francês da Nouvelle Droite e dirigente do GRECE (anos 1970–1986), cunhou o conceito de arqueofuturismo e radicalizou o discurso identitário anti-imigração em obras como A Colonização da Europa (2000). Afastou-se do GRECE em 1986 para atuar em rádio e mídia comercial (Skyrock), retornando nos anos 2000 como conferencista ligado a redes identitárias europeias; nunca exerceu cargo público, mas sua retórica etnonacionalista contrastou com o pragmatismo de sua trajetória midiática.",
+      "en": "French Nouvelle Droite ideologue and leading GRECE theorist (1970s–1986) who coined archeofuturism and radicalized anti-immigration identitarian rhetoric in The Colonisation of Europe (2000). Left GRECE in 1986 to work in commercial radio/media (Skyrock), returning in the 2000s as a speaker linked to European identitarian networks; never held public office, though his anti-capitalist rhetoric diverged from his commercial media career."
+    },
+    "evidence": [
+      {
+        "title": "Guillaume Faye — Nouvelle Droite, GRECE & Archeofuturism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Guillaume_Faye"
+      },
+      {
+        "title": "Groupement de recherche et d'études pour la civilisation européenne (GRECE)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/GRECE"
+      }
+    ]
+  },
+  {
+    "id": "rudolf-rocker",
+    "rhetoricVector": {
+      "estrutura": 94,
+      "representacao": 88,
+      "poder": 6,
+      "imigracao": 8,
+      "geopolitica": 8,
+      "soberania": 16,
+      "economia": 82,
+      "controle": 62,
+      "comercio": 34,
+      "religiao": 90,
+      "moral": 82,
+      "ecologia": 66,
+      "tecnociencia": 54
+    },
+    "practiceVector": {
+      "estrutura": 92,
+      "representacao": 86,
+      "poder": 8,
+      "imigracao": 8,
+      "geopolitica": 10,
+      "soberania": 18,
+      "economia": 80,
+      "controle": 60,
+      "comercio": 36,
+      "religiao": 90,
+      "moral": 80,
+      "ecologia": 64,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Teórico alemão do anarcossindicalismo e secretário da Associação Internacional dos Trabalhadores (AIT/IWA). Demonstrou notável coerência prática: mesmo não sendo judeu, aprendeu ídiche para editar o jornal Arbeter Fraynd em Londres e organizar operários imigrantes contra a xenofobia. Perseguido pelo nazismo, exilou-se nos EUA, mantendo atuação estritamente federalista, antimilitarista e crítica tanto ao capitalismo quanto à ditadura bolchevique.",
+      "en": "German anarcho-syndicalist theorist and secretary of the International Workers' Association (IWA). Showed notable consistency between theory and conduct: though non-Jewish, he learned Yiddish to edit Arbeter Fraynd in London and organize immigrant workers against xenophobia. Forced into exile by the Nazis, he remained strictly federalist, antimilitarist, and critical of both capitalism and Bolshevik dictatorship."
+    },
+    "evidence": [
+      {
+        "title": "Rudolf Rocker — Anarcho-Syndicalism & IWA Biography",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Rudolf_Rocker"
+      },
+      {
+        "title": "Nationalism and Culture — Full Text Archive",
+        "institution": "Anarchist Library",
+        "year": 2024,
+        "url": "https://theanarchistlibrary.org/library/rudolf-rocker-nationalism-and-culture"
+      }
+    ]
+  },
+  {
+    "id": "howard-scott",
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 26,
+      "poder": 68,
+      "imigracao": 42,
+      "geopolitica": 30,
+      "soberania": 50,
+      "economia": 86,
+      "controle": 94,
+      "comercio": 76,
+      "religiao": 84,
+      "moral": 62,
+      "ecologia": 36,
+      "tecnociencia": 90
+    },
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 16,
+      "poder": 76,
+      "imigracao": 48,
+      "geopolitica": 36,
+      "soberania": 58,
+      "economia": 82,
+      "controle": 92,
+      "comercio": 78,
+      "religiao": 84,
+      "moral": 58,
+      "ecologia": 34,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Engenheiro norte-americano e fundador da Technocracy Inc. (1933), pregava substituir moeda, preços e partidos por um \"tecnado\" continental gerido por engenheiros e certificados de energia. Na prática, estruturou sua própria organização de forma altamente centralizada, hierárquica e disciplinada (com uniformes cinzas e culto à liderança), perdendo apoio durante a Segunda Guerra após declarações pró-isolacionismo e controle centralizado de recursos.",
+      "en": "American engineer and founder of Technocracy Inc. (1933) who proposed replacing money, prices, and politicians with a continental \"Technate\" run by engineers via energy certificates. In practice, he ran his own movement as a highly centralized, hierarchical organization with gray uniforms and strict leader discipline, losing mainstream traction during WWII amid isolationist statements and authoritarian internal control."
+    },
+    "evidence": [
+      {
+        "title": "Howard Scott (engineer) — Technocracy Incorporated",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Howard_Scott_(engineer)"
+      },
+      {
+        "title": "Technocracy Movement — Historical Overview",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Technocracy_movement"
+      }
+    ]
+  },
+  {
+    "id": "friedrich-engels",
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 74,
+      "poder": 34,
+      "imigracao": 20,
+      "geopolitica": 44,
+      "soberania": 26,
+      "economia": 92,
+      "controle": 82,
+      "comercio": 36,
+      "religiao": 94,
+      "moral": 78,
+      "ecologia": 48,
+      "tecnociencia": 70
+    },
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 66,
+      "poder": 38,
+      "imigracao": 22,
+      "geopolitica": 50,
+      "soberania": 28,
+      "economia": 68,
+      "controle": 66,
+      "comercio": 30,
+      "religiao": 92,
+      "moral": 72,
+      "ecologia": 42,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Coautor do Manifesto Comunista (1848) e principal sistematizador do marxismo após a morte de Marx. A maior contradição documentada entre teoria e prática reside em seu sustento material: durante cerca de duas décadas geriu e viveu dos lucros da fábrica têxtil familiar Ermen & Engels em Manchester para financiar a si e a Marx. Também dedicou estudos técnicos à guerra revolucionária e dirigiu a Segunda Internacional com forte disciplina doutrinária.",
+      "en": "Co-author of The Communist Manifesto (1848) and chief systematizer of Marxism after Marx's death. His sharpest documented contradiction was material: for roughly two decades he managed and lived off profits from the family-owned Ermen & Engels cotton textile mill in Manchester to finance both himself and Marx. He also wrote extensively on military strategy and exercised strong doctrinal authority within the Second International."
+    },
+    "evidence": [
+      {
+        "title": "Friedrich Engels — Biography, Ermen & Engels & Marxist Theory",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Friedrich-Engels"
+      },
+      {
+        "title": "Karl Marx & Friedrich Engels — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/marx/"
+      }
+    ]
+  },
+  {
+    "id": "john-c-calhoun",
+    "rhetoricVector": {
+      "estrutura": 92,
+      "representacao": 44,
+      "poder": 42,
+      "imigracao": 88,
+      "geopolitica": 62,
+      "soberania": 52,
+      "economia": 18,
+      "controle": 20,
+      "comercio": 14,
+      "religiao": 34,
+      "moral": 6,
+      "ecologia": 40,
+      "tecnociencia": 44
+    },
+    "practiceVector": {
+      "estrutura": 84,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 92,
+      "geopolitica": 72,
+      "soberania": 58,
+      "economia": 22,
+      "controle": 26,
+      "comercio": 22,
+      "religiao": 32,
+      "moral": 4,
+      "ecologia": 38,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Vice-presidente dos EUA, senador pela Carolina do Sul, secretário da Guerra e de Estado. Defendia retoricamente os direitos estaduais, a nulificação e a \"maioria concorrente\" como proteção contra tirania, mas usou a soberania estadual para blindar a escravidão como \"bem positivo\", suprimindo radicalmente a liberdade civil dos escravizados. No governo federal, expandiu o Exército como secretário da Guerra e apoiou tarifas protecionistas em 1816 antes de migrar para o livre-comércio.",
+      "en": "Seventh U.S. Vice President, South Carolina Senator, Secretary of War, and Secretary of State. Rhetorically championed states' rights, nullification, and \"concurrent majority\" as safeguards against tyranny, yet deployed state sovereignty explicitly to defend chattel slavery as a \"positive good,\" brutally denying civil liberty to enslaved people. In federal office, he expanded the military as Secretary of War and backed protective tariffs in 1816 before pivoting to free trade."
+    },
+    "evidence": [
+      {
+        "title": "John C. Calhoun — Nullification Crisis & Defense of Slavery",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/John-C-Calhoun"
+      },
+      {
+        "title": "Nullification Crisis — U.S. History Overview",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/nullification-crisis"
+      }
+    ]
+  },
+  {
+    "id": "otto-strasser",
+    "rhetoricVector": {
+      "estrutura": 74,
+      "representacao": 28,
+      "poder": 66,
+      "imigracao": 88,
+      "geopolitica": 64,
+      "soberania": 70,
+      "economia": 78,
+      "controle": 86,
+      "comercio": 88,
+      "religiao": 22,
+      "moral": 12,
+      "ecologia": 42,
+      "tecnociencia": 42
+    },
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 22,
+      "poder": 72,
+      "imigracao": 86,
+      "geopolitica": 62,
+      "soberania": 72,
+      "economia": 72,
+      "controle": 80,
+      "comercio": 86,
+      "religiao": 20,
+      "moral": 12,
+      "ecologia": 40,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "Líder da ala anticapitalista do NSDAP que rompeu com Hitler em 1930 para fundar a Frente Negra (Schwarze Front), propondo um nacional-socialismo federalista, corporativo e cristão com reforma agrária. Embora perseguido pelo regime nazista e exilado na Tchecoslováquia e no Canadá até 1955, preservou em sua militância e na tentativa pós-guerra (União Social Alemã) premissas ultranacionalistas, autoritárias e antissemitas.",
+      "en": "Leader of the NSDAP's anticapitalist wing who broke with Hitler in 1930 to found the Black Front (Schwarze Front), advocating federalist, corporatist, Christian-rooted national socialism and land reform. Although persecuted by the Nazi regime and exiled in Czechoslovakia and Canada until 1955, his wartime writings and postwar party effort (German Social Union) retained ultranationalist, authoritarian, and antisemitic premises."
+    },
+    "evidence": [
+      {
+        "title": "Otto Strasser — Black Front & Break with Hitler",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Otto_Strasser"
+      },
+      {
+        "title": "Black Front (Schwarze Front) — History",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Black-Front"
+      }
+    ]
+  },
+  {
+    "id": "sayyid-qutb",
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 12,
+      "poder": 82,
+      "imigracao": 74,
+      "geopolitica": 82,
+      "soberania": 74,
+      "economia": 68,
+      "controle": 68,
+      "comercio": 68,
+      "religiao": 3,
+      "moral": 8,
+      "ecologia": 36,
+      "tecnociencia": 46
+    },
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 10,
+      "poder": 86,
+      "imigracao": 76,
+      "geopolitica": 84,
+      "soberania": 76,
+      "economia": 64,
+      "controle": 66,
+      "comercio": 66,
+      "religiao": 3,
+      "moral": 6,
+      "ecologia": 34,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Escritor egípcio e ideólogo central da Irmandade Muçulmana. Após estadia nos EUA (1948–1950), radicalizou-se contra o secularismo e escreveu Marcos no Caminho (1964) na prisão, declarando sociedades muçulmanas modernas em jahiliyya e convocando uma vanguarda a impor a soberania divina (hakimiyya) via jihad militante. Executado pelo regime de Nasser em 1966, sua doutrina teocrática forneceu base direta ao jihadismo contemporâneo.",
+      "en": "Egyptian writer and leading ideologue of the Muslim Brotherhood. Following a stay in the U.S. (1948–1950), he radicalized against secularism and wrote Milestones (1964) in prison, declaring modern Muslim societies in jahiliyya and calling on a vanguard to establish divine sovereignty (hakimiyya) through militant jihad. Executed by Nasser's regime in 1966, his theocratic doctrine directly shaped modern jihadist movements."
+    },
+    "evidence": [
+      {
+        "title": "Sayyid Qutb — Muslim Brotherhood & Milestones",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Sayyid-Qutb"
+      },
+      {
+        "title": "Sayyid Qutb — Biography & Legacy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Sayyid_Qutb"
+      }
+    ]
+  },
+  {
+    "id": "alex-williams",
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 84,
+      "poder": 24,
+      "imigracao": 14,
+      "geopolitica": 30,
+      "soberania": 36,
+      "economia": 92,
+      "controle": 86,
+      "comercio": 40,
+      "religiao": 84,
+      "moral": 74,
+      "ecologia": 46,
+      "tecnociencia": 86
+    },
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 80,
+      "poder": 26,
+      "imigracao": 16,
+      "geopolitica": 28,
+      "soberania": 34,
+      "economia": 76,
+      "controle": 74,
+      "comercio": 38,
+      "religiao": 84,
+      "moral": 74,
+      "ecologia": 48,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Teórico político e sociólogo britânico (University of East Anglia / City, University of London), coautor com Nick Srnicek do Manifesto Aceleracionista (2013) e de Inventar o Futuro (2015), além de Hegemony Now (2022). Critica a \"política folk\" localista e defende estratégia institucional, automação plena, jornada reduzida e renda básica. Na prática, atua dentro da academia e do circuito editorial britânico sem dirigir partidos ou aparatos estatais.",
+      "en": "British political theorist and sociologist (University of East Anglia / City, University of London), co-author with Nick Srnicek of #Accelerate (2013) and Inventing the Future (2015), and co-author of Hegemony Now (2022). Critiques localized \"folk politics\" and advocates strategic institutional hegemony, full automation, a shorter workweek, and UBI. In practice, works within British academia and publishing rather than leading parties or state institutions."
+    },
+    "evidence": [
+      {
+        "title": "Inventing the Future: Postcapitalism and a World Without Work",
+        "institution": "Verso Books",
+        "year": 2024,
+        "url": "https://www.versobooks.com/blogs/authors/williams-alex"
+      },
+      {
+        "title": "Inventing the Future — Summary & Left Accelerationism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Inventing_the_Future:_Postcapitalism_and_a_World_Without_Work"
+      }
+    ]
+  },
+  {
+    "id": "michel-aflaq",
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 52,
+      "poder": 60,
+      "imigracao": 62,
+      "geopolitica": 58,
+      "soberania": 72,
+      "economia": 84,
+      "controle": 84,
+      "comercio": 76,
+      "religiao": 46,
+      "moral": 42,
+      "ecologia": 40,
+      "tecnociencia": 58
+    },
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 66,
+      "geopolitica": 76,
+      "soberania": 78,
+      "economia": 82,
+      "controle": 86,
+      "comercio": 80,
+      "religiao": 52,
+      "moral": 36,
+      "ecologia": 36,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Filósofo sírio de origem cristã e cofundador do Partido Baath (1947), pregava unidade pan-árabe, socialismo anticolonial e renovação espiritual inspirada no Islã, opondo-se retoricamente à ditadura militar. Na prática histórica, seu partido vanguardista foi cooptado por autocracias brutais na Síria (Assad) e no Iraque (Saddam Hussein); após exilar-se da Síria, Aflaq aceitou atuar como secretário-geral simbólico do Baath iraquiano (1968–1989) sob Saddam.",
+      "en": "Syrian Christian-born philosopher and co-founder of the Ba'ath Party (1947) who championed pan-Arab unity, anticolonial socialism, and Islamic-inspired spiritual renewal while rhetorically opposing military dictatorship. In historical practice, his vanguardist doctrine was co-opted by brutal autocracies in Syria (Assad) and Iraq (Saddam Hussein); after fleeing Syria, Aflaq served as figurehead Secretary-General of Saddam's Iraqi Ba'ath regime (1968–1989)."
+    },
+    "evidence": [
+      {
+        "title": "Michel Aflaq — Founder of the Ba'ath Party",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Michel-Aflaq"
+      },
+      {
+        "title": "Michel Aflaq — Political Career & Iraqi Ba'ath Role",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Michel_Aflaq"
+      }
+    ]
+  },
+  {
+    "id": "ramiro-ledesma-ramos",
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 16,
+      "poder": 80,
+      "imigracao": 76,
+      "geopolitica": 86,
+      "soberania": 88,
+      "economia": 76,
+      "controle": 86,
+      "comercio": 86,
+      "religiao": 58,
+      "moral": 30,
+      "ecologia": 26,
+      "tecnociencia": 76
+    },
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 12,
+      "poder": 84,
+      "imigracao": 78,
+      "geopolitica": 88,
+      "soberania": 88,
+      "economia": 72,
+      "controle": 82,
+      "comercio": 84,
+      "religiao": 54,
+      "moral": 28,
+      "ecologia": 24,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Filósofo espanhol e fundador das JONS (1931), coautor do nacional-sindicalismo que se fundiu à Falange em 1934. Antimonarquista, antiparlamentar e antisseparatista, defendeu revolução nacional violenta e Estado unitário autoritário. Foi expulso da Falange de las JONS após disputar liderança com José Antonio Primo de Rivera e acabou fuzilado por forças republicanas em 1936, no início da Guerra Civil Espanhola.",
+      "en": "Spanish philosopher and founder of the JONS (1931), co-architect of Spanish national-syndicalism that merged with the Falange in 1934. Anti-monarchist, anti-parliamentary, and anti-separatist, he advocated violent national revolution and a unitary authoritarian state. Expelled from Falange de las JONS after clashing with José Antonio Primo de Rivera, he was executed by Republican forces in 1936 during the Spanish Civil War."
+    },
+    "evidence": [
+      {
+        "title": "Ramiro Ledesma Ramos — JONS & National-Syndicalism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ramiro_Ledesma_Ramos"
+      },
+      {
+        "title": "Juntas de Ofensiva Nacional-Sindicalista (JONS)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Juntas_de_Ofensiva_Nacional-Sindicalista"
+      }
+    ]
+  },
+  {
+    "id": "alain-de-benoist",
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 74,
+      "poder": 34,
+      "imigracao": 76,
+      "geopolitica": 36,
+      "soberania": 56,
+      "economia": 74,
+      "controle": 68,
+      "comercio": 78,
+      "religiao": 56,
+      "moral": 34,
+      "ecologia": 72,
+      "tecnociencia": 18
+    },
+    "practiceVector": {
+      "estrutura": 82,
+      "representacao": 70,
+      "poder": 36,
+      "imigracao": 74,
+      "geopolitica": 34,
+      "soberania": 54,
+      "economia": 66,
+      "controle": 62,
+      "comercio": 74,
+      "religiao": 58,
+      "moral": 36,
+      "ecologia": 70,
+      "tecnociencia": 20
+    },
+    "practiceSummary": {
+      "pt": "Intelectual francês, fundador do GRECE (1968) e principal teórico da Nouvelle Droite. Adotou estratégia metapolítica (\"gramscismo de direita\") em vez de disputar eleições, formulando o etnopluralismo contra a imigração de massa e o globalismo neoliberal, além do neopaganismo europeu e federalismo regionalista. Nos últimos anos manteve distância crítica da alt-right norte-americana e de partidos populistas considerados excessivamente liberais na economia.",
+      "en": "French intellectual, founder of GRECE (1968), and principal theorist of the Nouvelle Droite. Adopted a metapolitical strategy (\"right-wing Gramscism\") instead of electoral politics, formulating ethnopluralism against mass immigration and neoliberal globalism alongside European neo-paganism and regionalist federalism. In recent years he kept critical distance from the American alt-right and populist parties he views as too economically liberal."
+    },
+    "evidence": [
+      {
+        "title": "Alain de Benoist — Nouvelle Droite & Ethnopluralism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Alain_de_Benoist"
+      },
+      {
+        "title": "Groupement de recherche et d'études pour la civilisation européenne",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/GRECE"
+      }
+    ]
+  },
+  {
+    "id": "gustavo-barroso",
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 92,
+      "geopolitica": 76,
+      "soberania": 76,
+      "economia": 66,
+      "controle": 82,
+      "comercio": 90,
+      "religiao": 10,
+      "moral": 8,
+      "ecologia": 38,
+      "tecnociencia": 40
+    },
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 14,
+      "poder": 86,
+      "imigracao": 94,
+      "geopolitica": 78,
+      "soberania": 78,
+      "economia": 60,
+      "controle": 78,
+      "comercio": 88,
+      "religiao": 12,
+      "moral": 8,
+      "ecologia": 36,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Escritor, fundador e diretor do Museu Histórico Nacional (1922) e principal dirigente radical da Ação Integralista Brasileira (AIB). Documentado pelo FGV CPDOC/DHBB, comandou a milícia paramilitar integralista e difundiu antissemitismo conspiratório virulento (Brasil, Colônia de Banqueiros, 1934), contrastando com a ala mais literária de Plínio Salgado. Apesar do extremismo doutrinário, preservou longa carreira institucional no aparelho cultural do Estado brasileiro.",
+      "en": "Brazilian writer, founding director of the National Historical Museum (1922), and chief radical leader of Brazilian Integralist Action (AIB). Documented by FGV CPDOC/DHBB, he commanded the Integralist paramilitary militia and spread virulent conspiratorial antisemitism (Brazil, Colony of Bankers, 1934), standing out from Plínio Salgado's more literary wing. Despite doctrinal extremism, he maintained a long institutional career inside the Brazilian state's cultural apparatus."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Gustavo Barroso e a Ação Integralista Brasileira",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Atlas Histórico do Brasil — Ação Integralista Brasileira (AIB)",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://atlas.fgv.br/verbete/5845"
+      }
+    ]
+  },
+  {
+    "id": "john-maclean",
+    "rhetoricVector": {
+      "estrutura": 60,
+      "representacao": 72,
+      "poder": 26,
+      "imigracao": 20,
+      "geopolitica": 18,
+      "soberania": 44,
+      "economia": 96,
+      "controle": 92,
+      "comercio": 62,
+      "religiao": 90,
+      "moral": 50,
+      "ecologia": 48,
+      "tecnociencia": 58
+    },
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 68,
+      "poder": 28,
+      "imigracao": 18,
+      "geopolitica": 22,
+      "soberania": 48,
+      "economia": 94,
+      "controle": 88,
+      "comercio": 60,
+      "religiao": 90,
+      "moral": 50,
+      "ecologia": 46,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Professor e revolucionário marxista escocês (\"Red Clydeside\"). Combateu ativamente a Primeira Guerra Mundial, foi preso por sedição (1918), nomeado cônsul bolchevique em Glasgow e fundou o Partido Republicano dos Trabalhadores Escoceses (1923) pela independência socialista da Escócia. Manteve elevada coerência entre ensino popular marxista, sindicalismo radical e oposição inflexível ao imperialismo britânico.",
+      "en": "Scottish Marxist educator and revolutionary of the \"Red Clydeside\" era. Actively opposed WWI, was jailed for sedition (1918), named Bolshevik consul in Glasgow, and founded the Scottish Workers Republican Party (1923) for an independent socialist Scotland. Maintained strong consistency across popular Marxist education, militant labor organizing, and uncompromising opposition to British imperialism."
+    },
+    "evidence": [
+      {
+        "title": "John Maclean — Red Clydeside & Scottish Marxism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/John_Maclean_(Scottish_socialist)"
+      },
+      {
+        "title": "John Maclean Archive — Speeches & Writings",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/archive/maclean/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "james-connolly",
+    "rhetoricVector": {
+      "estrutura": 60,
+      "representacao": 88,
+      "poder": 24,
+      "imigracao": 14,
+      "geopolitica": 42,
+      "soberania": 62,
+      "economia": 94,
+      "controle": 88,
+      "comercio": 66,
+      "religiao": 38,
+      "moral": 58,
+      "ecologia": 56,
+      "tecnociencia": 48
+    },
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 76,
+      "poder": 34,
+      "imigracao": 16,
+      "geopolitica": 68,
+      "soberania": 72,
+      "economia": 92,
+      "controle": 86,
+      "comercio": 68,
+      "religiao": 36,
+      "moral": 56,
+      "ecologia": 54,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Sindicalista e marxista irlandês, fundador do Partido Socialista Republicano Irlandês e dirigente do Irish Citizen Army. Embora priorizasse a organização operária internacionalista, na prática comandou a insurreição armada de Dublin no Levante da Páscoa (1916), aliando socialismo à libertação nacional irlandesa; ferido em combate, foi fuzilado pelos britânicos em maio de 1916.",
+      "en": "Irish Marxist and trade unionist, founder of the Irish Socialist Republican Party and leader of the Irish Citizen Army. While rooted in internationalist labor organizing, in practice he commanded Dublin forces during the armed 1916 Easter Rising, fusing socialism with national liberation; wounded in battle, he was executed by British authorities in May 1916."
+    },
+    "evidence": [
+      {
+        "title": "James Connolly — Easter Rising & Irish Socialism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/James-Connolly"
+      },
+      {
+        "title": "James Connolly Internet Archive",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/archive/connolly/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "juan-bautista-alberdi",
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 54,
+      "poder": 38,
+      "imigracao": 22,
+      "geopolitica": 16,
+      "soberania": 20,
+      "economia": 14,
+      "controle": 14,
+      "comercio": 10,
+      "religiao": 36,
+      "moral": 24,
+      "ecologia": 28,
+      "tecnociencia": 78
+    },
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 48,
+      "poder": 44,
+      "imigracao": 34,
+      "geopolitica": 14,
+      "soberania": 18,
+      "economia": 16,
+      "controle": 16,
+      "comercio": 10,
+      "religiao": 38,
+      "moral": 22,
+      "ecologia": 26,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Jurista argentino da Geração de 37 e autor de Bases (1852), matriz da Constituição de 1853. Defendeu federalismo combinado com executivo forte, livre-comércio, capital estrangeiro e imigração europeia (\"governar é povoar\"). Na prática, viveu longos períodos no exílio e na diplomacia, opôs-se firmemente à Guerra do Paraguai (postura pacifista) e privilegiou imigração do norte europeu em vez de abertura multicultural irrestrita.",
+      "en": "Argentine jurist of the Generation of '37 and author of Bases (1852), the blueprint for Argentina's 1853 Constitution. Advocated federalism paired with a strong executive, free trade, foreign capital, and European immigration (\"to govern is to populate\"). In practice, he spent decades in exile and diplomacy, strongly opposed the War of the Triple Alliance (pacifist stance), and favored Northern European immigration over unrestricted multiculturalism."
+    },
+    "evidence": [
+      {
+        "title": "Juan Bautista Alberdi — Bases & Argentine Constitution of 1853",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Juan-Bautista-Alberdi"
+      },
+      {
+        "title": "Juan Bautista Alberdi — Biography & Works",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Alberdi"
+      }
+    ]
+  },
+  {
+    "id": "guy-debord",
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 86,
+      "poder": 14,
+      "imigracao": 18,
+      "geopolitica": 18,
+      "soberania": 30,
+      "economia": 84,
+      "controle": 72,
+      "comercio": 48,
+      "religiao": 88,
+      "moral": 74,
+      "ecologia": 68,
+      "tecnociencia": 38
+    },
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 64,
+      "poder": 22,
+      "imigracao": 20,
+      "geopolitica": 18,
+      "soberania": 32,
+      "economia": 80,
+      "controle": 68,
+      "comercio": 46,
+      "religiao": 88,
+      "moral": 74,
+      "ecologia": 68,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Escritor e cineasta francês, fundador da Internacional Situacionista (1957–1972) e autor de A Sociedade do Espetáculo (1967). Influenciou diretamente Maio de 1968 com crítica radical à mercadoria e à democracia representativa. Na prática organizativa, porém, conduziu a IS com rígido controle pessoal, expulsando dezenas de membros para preservar ortodoxia teórica, o que tensionou seu discurso horizontalista.",
+      "en": "French writer and filmmaker, founder of the Situationist International (1957–1972) and author of The Society of the Spectacle (1967). Directly influenced May 1968 with a radical critique of commodity culture and representative democracy. In organizational practice, however, he exercised tight personal control over the SI, expelling dozens of members to maintain theoretical purity, creating tension with his horizontalist rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Guy Debord — Situationist International & Society of the Spectacle",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Guy-Debord"
+      },
+      {
+        "title": "Guy Debord — Biography & SI History",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Guy_Debord"
+      }
+    ]
+  },
+  {
+    "id": "jose-carlos-mariategui",
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 82,
+      "poder": 30,
+      "imigracao": 16,
+      "geopolitica": 26,
+      "soberania": 48,
+      "economia": 90,
+      "controle": 80,
+      "comercio": 72,
+      "religiao": 78,
+      "moral": 76,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "practiceVector": {
+      "estrutura": 70,
+      "representacao": 76,
+      "poder": 32,
+      "imigracao": 16,
+      "geopolitica": 26,
+      "soberania": 46,
+      "economia": 88,
+      "controle": 78,
+      "comercio": 70,
+      "religiao": 78,
+      "moral": 74,
+      "ecologia": 52,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Jornalista e pensador marxista peruano, fundador da revista Amauta (1926) e do Partido Socialista do Peru (1928). Em Sete Ensaios de Interpretação da Realidade Peruana, articulou marxismo com o comunalismo indígena (ayllu), atacando o latifúndio e o centralismo de Lima. Apesar de severa deficiência física e perseguição do regime Leguía, organizou a central sindical CGTP e manteve independência crítica diante da burocracia da Comintern.",
+      "en": "Peruvian journalist and Marxist thinker, founder of Amauta (1926) and the Socialist Party of Peru (1928). In Seven Interpretive Essays on Peruvian Reality, he fused Marxism with Andean indigenous communalism (ayllu), attacking latifundia and Lima's centralism. Despite severe physical disability and persecution by Leguía's regime, he organized the CGTP labor confederation and kept critical independence from Comintern orthodoxy."
+    },
+    "evidence": [
+      {
+        "title": "José Carlos Mariátegui — Seven Interpretive Essays",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Jose-Carlos-Mariategui"
+      },
+      {
+        "title": "José Carlos Mariátegui Archive",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/archive/mariateg/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "amilcar-cabral",
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 74,
+      "poder": 38,
+      "imigracao": 28,
+      "geopolitica": 42,
+      "soberania": 54,
+      "economia": 82,
+      "controle": 78,
+      "comercio": 72,
+      "religiao": 70,
+      "moral": 72,
+      "ecologia": 58,
+      "tecnociencia": 50
+    },
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 54,
+      "poder": 58,
+      "imigracao": 28,
+      "geopolitica": 68,
+      "soberania": 62,
+      "economia": 80,
+      "controle": 76,
+      "comercio": 72,
+      "religiao": 72,
+      "moral": 70,
+      "ecologia": 56,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Agrônomo, teórico marxista-nacionalista e líder do PAIGC na luta armada contra o colonialismo português (Guiné-Bissau e Cabo Verde). Além da retórica do \"suicídio de classe\", governou na prática zonas libertadas com escolas, clínicas, tribunais populares e armazéns do povo. A condução de uma guerra de guerrilha prolongada e a estrutura de partido único impuseram maior centralização, poder coercitivo e militarização até seu assassinato em 1973.",
+      "en": "Agronomist, Marxist-nationalist theorist, and leader of the PAIGC armed struggle against Portuguese colonialism in Guinea-Bissau and Cape Verde. Beyond his \"class suicide\" theory, he practically governed liberated zones with schools, clinics, people's courts, and cooperative stores. Fighting a protracted guerrilla war under a single-party liberation front entailed greater centralization, coercive authority, and militarization until his assassination in 1973."
+    },
+    "evidence": [
+      {
+        "title": "Amílcar Cabral — PAIGC & Anticolonial Theory",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Amilcar-Cabral"
+      },
+      {
+        "title": "Amílcar Cabral Archive — Selected Texts",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/subject/africa/cabral/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "chanakya",
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 14,
+      "poder": 90,
+      "imigracao": 74,
+      "geopolitica": 84,
+      "soberania": 86,
+      "economia": 62,
+      "controle": 86,
+      "comercio": 76,
+      "religiao": 16,
+      "moral": 22,
+      "ecologia": 24,
+      "tecnociencia": 70
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 12,
+      "poder": 92,
+      "imigracao": 74,
+      "geopolitica": 86,
+      "soberania": 86,
+      "economia": 64,
+      "controle": 88,
+      "comercio": 76,
+      "religiao": 18,
+      "moral": 22,
+      "ecologia": 24,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Estrategista indiano antigo e conselheiro de Chandragupta Maurya, atribuído como autor do Arthashastra. Formulou e aplicou uma doutrina pragmática de realpolitik imperial: Estado monárquico altamente centralizado, vasta rede de espionagem doméstica, exército permanente, monopólios e regulação estatal minuciosa da economia, além da teoria do círculo de Estados (mandala) baseada na rivalidade geopolítica permanente.",
+      "en": "Ancient Indian strategist and counselor to Chandragupta Maurya, attributed author of the Arthashastra. Formulated and applied a pragmatic doctrine of imperial realpolitik: a highly centralized monarchy, extensive domestic espionage, standing army, state monopolies, thorough economic regulation, and the mandala theory of interstate relations rooted in permanent geopolitical rivalry."
+    },
+    "evidence": [
+      {
+        "title": "Chanakya — Arthashastra & Mauryan Statecraft",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Chanakya"
+      },
+      {
+        "title": "Arthashastra — Political Treatise Overview",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Arthashastra"
+      }
+    ]
+  },
+  {
+    "id": "vd-savarkar",
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 58,
+      "poder": 66,
+      "imigracao": 82,
+      "geopolitica": 86,
+      "soberania": 82,
+      "economia": 50,
+      "controle": 72,
+      "comercio": 76,
+      "religiao": 58,
+      "moral": 32,
+      "ecologia": 30,
+      "tecnociencia": 74
+    },
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 44,
+      "poder": 76,
+      "imigracao": 86,
+      "geopolitica": 88,
+      "soberania": 82,
+      "economia": 48,
+      "controle": 68,
+      "comercio": 74,
+      "religiao": 28,
+      "moral": 26,
+      "ecologia": 28,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Revolucionário preso nas Ilhas Andaman e depois presidente da Hindu Mahasabha (1937–1942), formulou o Hindutva (1923) como identidade etnocultural-política hindu. Contradição marcante: pessoalmente ateu e racionalista crítico de rituais e castas, na prática liderou um partido confessional/sectário, opôs-se ao movimento Quit India (1942), estimulou recrutamento hindu no Exército britânico na Segunda Guerra e foi julgado (e absolvido) na conspiração do assassinato de Gandhi.",
+      "en": "Revolutionary imprisoned in the Andaman Islands and later president of the Hindu Mahasabha (1937–1942), who formulated Hindutva (1923) as an ethnocultural-political Hindu identity. Marked contradiction: personally an atheist and rationalist critical of ritual caste orthodoxy, yet in practice he led a sectarian communal party, opposed the 1942 Quit India movement, urged Hindu recruitment into the British Indian Army in WWII, and was tried (and acquitted) in Gandhi's assassination conspiracy."
+    },
+    "evidence": [
+      {
+        "title": "Vinayak Damodar Savarkar — Hindutva & Hindu Mahasabha",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Vinayak-Damodar-Savarkar"
+      },
+      {
+        "title": "Hindutva — Political Ideology Overview",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Hindutva"
+      }
+    ]
+  },
+  {
+    "id": "costin-vlad-alamariu",
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 16,
+      "poder": 48,
+      "imigracao": 84,
+      "geopolitica": 84,
+      "soberania": 70,
+      "economia": 18,
+      "controle": 24,
+      "comercio": 68,
+      "religiao": 72,
+      "moral": 24,
+      "ecologia": 52,
+      "tecnociencia": 46
+    },
+    "practiceVector": {
+      "estrutura": 70,
+      "representacao": 18,
+      "poder": 46,
+      "imigracao": 82,
+      "geopolitica": 78,
+      "soberania": 68,
+      "economia": 20,
+      "controle": 26,
+      "comercio": 66,
+      "religiao": 72,
+      "moral": 24,
+      "ecologia": 50,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Filósofo político romeno-americano (BS pelo MIT, MA por Columbia e PhD por Yale sobre Nietzsche e tirania) que escreve sob o pseudônimo Bronze Age Pervert (BAP). Autor de Bronze Age Mindset (2018) e Selective Breeding and the Birth of Philosophy (2023), prega vitalismo aristocrático, estética clássica heroica e rejeição frontal do igualitarismo liberal e cristão. Na prática, atua como autor independente e podcaster sem cargo público, influenciando setores digitais da direita dissidente norte-americana.",
+      "en": "Romanian-American political theorist (MIT BS, Columbia MA, Yale PhD on Nietzsche and tyranny) writing under the pseudonym Bronze Age Pervert (BAP). Author of Bronze Age Mindset (2018) and Selective Breeding and the Birth of Philosophy (2023), he promotes aristocratic vitalism, heroic classical aesthetics, and frontal rejection of liberal and Christian egalitarianism. In practice, operates as an independent author and podcaster without public office, influencing segments of the American dissident right."
+    },
+    "evidence": [
+      {
+        "title": "Bronze Age Pervert (Costin Vlad Alamariu) — Biography & Influence",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Bronze_Age_Pervert"
+      },
+      {
+        "title": "Bronze Age Mindset — Publication & Reception",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Bronze_Age_Mindset"
+      }
+    ]
+  },
+  {
+    "id": "antonio-negri",
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 92,
+      "poder": 12,
+      "imigracao": 4,
+      "geopolitica": 12,
+      "soberania": 22,
+      "economia": 92,
+      "controle": 82,
+      "comercio": 34,
+      "religiao": 96,
+      "moral": 88,
+      "ecologia": 62,
+      "tecnociencia": 58
+    },
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 76,
+      "poder": 30,
+      "imigracao": 6,
+      "geopolitica": 24,
+      "soberania": 24,
+      "economia": 86,
+      "controle": 76,
+      "comercio": 36,
+      "religiao": 96,
+      "moral": 86,
+      "ecologia": 60,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Filósofo italiano do operaísmo e da autonomia, coautor de Império (2000) e Multidão (2004). Na prática dos anos 1970, integrou Potere Operaio e Autonomia Operaia; preso em 1979 sob acusação de ligação com o caso Aldo Moro (da qual foi absolvido, mas condenado por associação subversiva), exilou-se na França (1983–1997) antes de retornar voluntariamente para cumprir pena na Itália. Seu ativismo militante dos anos 1970 contrastou parcialmente com sua produção acadêmica pós-moderna tardia.",
+      "en": "Italian autonomist Marxist philosopher, co-author of Empire (2000) and Multitude (2004). In 1970s practice, he was a leading figure in Potere Operaio and Autonomia Operaia; arrested in 1979 over alleged ties to the Aldo Moro affair (later acquitted of the kidnapping though convicted of subversive association), he lived in French exile (1983–1997) before returning to serve prison time in Italy. His 1970s militant associations contrasted somewhat with his later global academic career."
+    },
+    "evidence": [
+      {
+        "title": "Antonio Negri — Autonomia Operaia & Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Antonio-Negri"
+      },
+      {
+        "title": "Antonio Negri — Biography & Legal History",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Antonio_Negri"
+      }
+    ]
+  },
+  {
+    "id": "amadeo-bordiga",
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 12,
+      "poder": 68,
+      "imigracao": 4,
+      "geopolitica": 8,
+      "soberania": 22,
+      "economia": 94,
+      "controle": 90,
+      "comercio": 70,
+      "religiao": 98,
+      "moral": 70,
+      "ecologia": 48,
+      "tecnociencia": 62
+    },
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 12,
+      "poder": 66,
+      "imigracao": 4,
+      "geopolitica": 8,
+      "soberania": 24,
+      "economia": 90,
+      "controle": 86,
+      "comercio": 68,
+      "religiao": 98,
+      "moral": 68,
+      "ecologia": 46,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Engenheiro napolitano, fundador e primeiro líder do Partido Comunista da Itália (PCd'I, 1921) e expoente da esquerda comunista abstencionista. Rejeitou o parlamentarismo, a democracia liberal, frentes populares e o stalinismo, defendendo partido de vanguarda centralizado e abolição imediata da mercadoria. Preso pelo fascismo em 1926, manteve rígida ortodoxia teórica trabalhando discretamente como engenheiro civil enquanto redigia textos anônimos no pós-guerra.",
+      "en": "Neapolitan engineer, founder and first leader of the Communist Party of Italy (PCd'I, 1921), and theorist of the abstentionist Communist Left. Rejected parliamentarism, liberal democracy, popular fronts, and Stalinism, insisting on a rigidly centralized vanguard party and abolition of commodity markets. Arrested by Fascist authorities in 1926, he maintained strict theoretical orthodoxy while quietly working as a civil engineer and writing anonymous postwar texts."
+    },
+    "evidence": [
+      {
+        "title": "Amadeo Bordiga — Italian Communist Left",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Amadeo_Bordiga"
+      },
+      {
+        "title": "Amadeo Bordiga Internet Archive",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/archive/bordiga/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "herbert-marcuse",
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 82,
+      "poder": 22,
+      "imigracao": 16,
+      "geopolitica": 10,
+      "soberania": 34,
+      "economia": 90,
+      "controle": 82,
+      "comercio": 68,
+      "religiao": 80,
+      "moral": 92,
+      "ecologia": 76,
+      "tecnociencia": 32
+    },
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 78,
+      "poder": 30,
+      "imigracao": 18,
+      "geopolitica": 26,
+      "soberania": 36,
+      "economia": 76,
+      "controle": 70,
+      "comercio": 62,
+      "religiao": 80,
+      "moral": 90,
+      "ecologia": 74,
+      "tecnociencia": 34
+    },
+    "practiceSummary": {
+      "pt": "Filósofo alemão-americano da Escola de Frankfurt e ícone da Nova Esquerda de 1968, autor de O Homem Unidimensional (1964). Contradição histórica relevante: antes de tornar-se crítico feroz do complexo industrial-militar e da tecnocracia norte-americana, trabalhou por quase uma década (1943–1951) como analista de inteligência no OSS e no Departamento de Estado dos EUA, além de construir carreira como professor titular em universidades americanas (Brandeis e UC San Diego).",
+      "en": "German-American Frankfurt School philosopher and icon of the 1968 New Left, author of One-Dimensional Man (1964). Notable historical contrast: before becoming a fierce critic of the American military-industrial complex and technocracy, he worked for nearly a decade (1943–1951) as an intelligence analyst for the U.S. OSS and State Department, and built a tenured academic career at U.S. universities (Brandeis and UC San Diego)."
+    },
+    "evidence": [
+      {
+        "title": "Herbert Marcuse — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/marcuse/"
+      },
+      {
+        "title": "Herbert Marcuse — OSS Service & Critical Theory",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Herbert-Marcuse"
+      }
+    ]
+  },
+  {
+    "id": "william-godwin",
+    "rhetoricVector": {
+      "estrutura": 96,
+      "representacao": 94,
+      "poder": 6,
+      "imigracao": 14,
+      "geopolitica": 4,
+      "soberania": 14,
+      "economia": 64,
+      "controle": 66,
+      "comercio": 28,
+      "religiao": 96,
+      "moral": 84,
+      "ecologia": 54,
+      "tecnociencia": 72
+    },
+    "practiceVector": {
+      "estrutura": 90,
+      "representacao": 88,
+      "poder": 12,
+      "imigracao": 16,
+      "geopolitica": 6,
+      "soberania": 16,
+      "economia": 56,
+      "controle": 58,
+      "comercio": 30,
+      "religiao": 94,
+      "moral": 76,
+      "ecologia": 52,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Filósofo inglês e autor de Justiça Política (1793), considerado pai do anarquismo filosófico. Defendeu racionalismo estrito, não violência, abolição do Estado, dos tribunais e da instituição do casamento. Na prática pessoal, apresentou acomodações pragmáticas: casou-se legalmente com Mary Wollstonecraft (1797) e depois com Mary Jane Clairmont, e na velhice aceitou um modesto cargo público (Yeoman Usher of the Exchequer, 1833) por dificuldades financeiras.",
+      "en": "English philosopher and author of Enquiry Concerning Political Justice (1793), regarded as a founder of philosophical anarchism. Advocated strict rationalism, nonviolence, and the abolition of government, courts, and marriage. In personal conduct, he made pragmatic accommodations: legally marrying Mary Wollstonecraft (1797) and later Mary Jane Clairmont, and accepting a modest government sinecure (Yeoman Usher of the Exchequer, 1833) in old age due to poverty."
+    },
+    "evidence": [
+      {
+        "title": "William Godwin — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/godwin/"
+      },
+      {
+        "title": "William Godwin — Biography & Political Justice",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/William-Godwin"
+      }
+    ]
+  },
+  {
+    "id": "thomas-spence",
+    "rhetoricVector": {
+      "estrutura": 94,
+      "representacao": 96,
+      "poder": 14,
+      "imigracao": 26,
+      "geopolitica": 6,
+      "soberania": 28,
+      "economia": 86,
+      "controle": 70,
+      "comercio": 68,
+      "religiao": 68,
+      "moral": 74,
+      "ecologia": 74,
+      "tecnociencia": 32
+    },
+    "practiceVector": {
+      "estrutura": 92,
+      "representacao": 94,
+      "poder": 16,
+      "imigracao": 26,
+      "geopolitica": 8,
+      "soberania": 30,
+      "economia": 84,
+      "controle": 68,
+      "comercio": 66,
+      "religiao": 68,
+      "moral": 72,
+      "ecologia": 72,
+      "tecnociencia": 32
+    },
+    "practiceSummary": {
+      "pt": "Reformador agrário inglês que formulou o \"Plano Spenceano\" de propriedade paroquial comum da terra, revertendo aluguéis em serviços públicos e dividendo universal local. Manteve elevada coerência entre teoria e militância popular: imprimiu panfletos e cunhou moedas de protesto em Londres, sendo preso repetidas vezes por difamação sediciosa (1794 e 1801) sem abandonar sua defesa democrática, localista e igualitária.",
+      "en": "English agrarian reformer who formulated the \"Spencean Plan\" for parish-level common ownership of land, turning rents into local public services and a universal dividend. Showed strong consistency between theory and grassroots activism: printed pamphlets and struck protest tokens in London, enduring repeated imprisonment for seditious libel (1794 and 1801) without abandoning his democratic, localist, and egalitarian platform."
+    },
+    "evidence": [
+      {
+        "title": "Thomas Spence — Spencean Plan & Agrarian Radicalism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Thomas_Spence"
+      },
+      {
+        "title": "Thomas Spence — Radicalism & Imprisonment History",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Thomas-Spence"
+      }
+    ]
+  },
+  {
+    "id": "elisee-reclus",
+    "rhetoricVector": {
+      "estrutura": 98,
+      "representacao": 96,
+      "poder": 6,
+      "imigracao": 4,
+      "geopolitica": 4,
+      "soberania": 14,
+      "economia": 90,
+      "controle": 72,
+      "comercio": 30,
+      "religiao": 98,
+      "moral": 94,
+      "ecologia": 78,
+      "tecnociencia": 40
+    },
+    "practiceVector": {
+      "estrutura": 94,
+      "representacao": 92,
+      "poder": 10,
+      "imigracao": 4,
+      "geopolitica": 18,
+      "soberania": 16,
+      "economia": 88,
+      "controle": 70,
+      "comercio": 32,
+      "religiao": 98,
+      "moral": 92,
+      "ecologia": 76,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "Geógrafo e anarcocomunista francês, autor de Nova Geografia Universal e O Homem e a Terra. Coerente em sua ética cotidiana (vegetarianismo, ecologia pioneira, antirracismo e igualdade de gênero), mas na prática pegou em armas em defesa da Comuna de Paris (1871), sendo capturado e exilado na Suíça e na Bélgica. Recusou prêmios e cargos estatais incompatíveis com seus princípios libertários.",
+      "en": "French geographer and anarcho-communist, author of Nouvelle Géographie universelle and L'Homme et la Terre. Consistent in everyday ethics (vegetarianism, pioneering ecology, anti-racism, and gender equality), yet took up arms in defense of the 1871 Paris Commune, resulting in capture and exile to Switzerland and Belgium. Rejected honors and state posts incompatible with his libertarian principles."
+    },
+    "evidence": [
+      {
+        "title": "Élisée Reclus — Geography, Anarchism & Paris Commune",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Elisee-Reclus"
+      },
+      {
+        "title": "Élisée Reclus — Biography & Ecological Thought",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/%C3%89lis%C3%A9e_Reclus"
+      }
+    ]
+  },
+  {
+    "id": "giovanni-gentile",
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 8,
+      "poder": 92,
+      "imigracao": 78,
+      "geopolitica": 90,
+      "soberania": 88,
+      "economia": 58,
+      "controle": 86,
+      "comercio": 84,
+      "religiao": 48,
+      "moral": 22,
+      "ecologia": 28,
+      "tecnociencia": 60
+    },
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 6,
+      "poder": 94,
+      "imigracao": 80,
+      "geopolitica": 90,
+      "soberania": 88,
+      "economia": 54,
+      "controle": 84,
+      "comercio": 84,
+      "religiao": 28,
+      "moral": 20,
+      "ecologia": 26,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Filósofo idealista do atualismo (\"filósofo do fascismo\"), ministro da Educação de Mussolini (1922–1924), redator do Manifesto dos Intelectuais Fascistas (1925) e coautor da Doutrina do Fascismo (1932). Sua prática estatal consolidou o Estado totalitário unitário e, paradoxalmente para um idealista secular, sua reforma escolar reintroduziu o ensino religioso católico obrigatório no primário. Permaneceu fiel à República Social Italiana (RSI) nazifascista até ser assassinado por partisans em abril de 1944.",
+      "en": "Idealist philosopher of actualism (\"philosopher of Fascism\"), Mussolini's Minister of Public Education (1922–1924), author of the Manifesto of the Fascist Intellectuals (1925), and co-author of The Doctrine of Fascism (1932). His state service reinforced unitary totalitarianism and, paradoxically for a secular idealist, his education reform reintroduced mandatory Catholic instruction in elementary schools. Remained loyal to the Nazi-backed Italian Social Republic (RSI) until assassinated by partisans in April 1944."
+    },
+    "evidence": [
+      {
+        "title": "Giovanni Gentile — Minister of Education & Fascist Philosophy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Giovanni-Gentile"
+      },
+      {
+        "title": "Giovanni Gentile — Biography, Gentile Reform & RSI",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Giovanni_Gentile"
+      }
+    ]
+  },
+  {
+    "id": "gottfried-feder",
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 14,
+      "poder": 90,
+      "imigracao": 96,
+      "geopolitica": 88,
+      "soberania": 88,
+      "economia": 76,
+      "controle": 88,
+      "comercio": 96,
+      "religiao": 36,
+      "moral": 12,
+      "ecologia": 26,
+      "tecnociencia": 58
+    },
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 10,
+      "poder": 92,
+      "imigracao": 96,
+      "geopolitica": 90,
+      "soberania": 88,
+      "economia": 48,
+      "controle": 82,
+      "comercio": 92,
+      "religiao": 34,
+      "moral": 10,
+      "ecologia": 26,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Engenheiro bávaro, cofundador do NSDAP e autor do programa de 25 pontos (1920), célebre por pregar a \"quebra da servidão dos juros\" contra o capital financeiro associado aos judeus. Contradição histórica central: embora nomeado secretário de Estado da Economia (1933), foi rapidamente marginalizado por Hitler em 1934 em favor de Hjalmar Schacht, dos grandes conglomerados industriais e do financiamento de rearmamento, sendo relegado a uma cátedra acadêmica em Berlim.",
+      "en": "Bavarian engineer, co-founder of the NSDAP, and author of its 25-Point Program (1920), known for preaching \"breaking interest slavery\" against finance capital blamed on Jews. Central historical contradiction: though appointed State Secretary in the Ministry of Economics (1933), Hitler swiftly sidelined him in 1934 in favor of Hjalmar Schacht, big industrialists, and rearmament finance, relegating Feder to a university professorship in Berlin."
+    },
+    "evidence": [
+      {
+        "title": "Gottfried Feder — NSDAP 25-Point Program & Sidelining",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Gottfried_Feder"
+      },
+      {
+        "title": "Nazi Party 25-Point Program — Historical Overview",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Nazi-Party"
+      }
+    ]
+  },
+  {
+    "id": "rosa-luxemburgo",
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 88,
+      "poder": 16,
+      "imigracao": 8,
+      "geopolitica": 12,
+      "soberania": 24,
+      "economia": 94,
+      "controle": 84,
+      "comercio": 58,
+      "religiao": 92,
+      "moral": 88,
+      "ecologia": 60,
+      "tecnociencia": 60
+    },
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 76,
+      "poder": 22,
+      "imigracao": 8,
+      "geopolitica": 28,
+      "soberania": 26,
+      "economia": 92,
+      "controle": 80,
+      "comercio": 56,
+      "religiao": 92,
+      "moral": 86,
+      "ecologia": 58,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Filósofa e economista marxista polono-alemã, cofundadora da Liga Espartaquista e do KPD. Combateu a Primeira Guerra (presa entre 1916 e 1918) e defendeu democracia conselhista, criticando em 1918 a supressão bolchevique de eleições e liberdades civis (\"a liberdade é sempre a liberdade de quem pensa diferente\"). Tensão prática: mesmo cética quanto à precipitação do Levante Espartaquista de janeiro de 1919, aderiu à insurreição armada em Berlim e acabou assassinada pelos Freikorps.",
+      "en": "Polish-German Marxist philosopher and economist, co-founder of the Spartacus League and KPD. Opposed WWI (jailed 1916–1918) and defended council democracy, sharply criticizing Bolshevik suppression of elections and civil liberties in 1918 (\"freedom is always the freedom of the one who thinks differently\"). Practical tension: despite initial skepticism over the timing of the January 1919 Spartacist uprising, she joined the armed revolt in Berlin and was murdered by Freikorps paramilitaries."
+    },
+    "evidence": [
+      {
+        "title": "Rosa Luxemburg — Spartacus League & Political Thought",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Rosa-Luxemburg"
+      },
+      {
+        "title": "Rosa Luxemburg Internet Archive",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/archive/luxemburg/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "emma-goldman",
+    "rhetoricVector": {
+      "estrutura": 96,
+      "representacao": 92,
+      "poder": 4,
+      "imigracao": 6,
+      "geopolitica": 6,
+      "soberania": 20,
+      "economia": 92,
+      "controle": 76,
+      "comercio": 46,
+      "religiao": 98,
+      "moral": 98,
+      "ecologia": 68,
+      "tecnociencia": 56
+    },
+    "practiceVector": {
+      "estrutura": 94,
+      "representacao": 88,
+      "poder": 6,
+      "imigracao": 6,
+      "geopolitica": 16,
+      "soberania": 22,
+      "economia": 90,
+      "controle": 74,
+      "comercio": 46,
+      "religiao": 98,
+      "moral": 96,
+      "ecologia": 66,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Ativista e teórica anarcocomunista nascida na Lituânia, editora de Mother Earth e pioneira na defesa de emancipação feminina, contracepção, liberdade de expressão e antimilitarismo (presa e deportada dos EUA em 1919). Na prática revolucionária, apoiou inicialmente a Revolução Russa, mas ao presenciar a repressão da Tcheka e o massacre de Kronstadt (1921), rompeu frontalmente com Lenin e Trotsky (Minha Desilusão na Rússia, 1923) e mais tarde apoiou a resistência anarquista CNT-FAI na Espanha (1936).",
+      "en": "Lithuanian-born anarcho-communist theorist and activist, editor of Mother Earth, and pioneer of women's emancipation, birth control, free speech, and antimilitarism (jailed and deported from the U.S. in 1919). In revolutionary practice, she initially hoped to support the Russian Revolution, but after witnessing Cheka repression and the crushing of Kronstadt (1921) became a fierce critic of Bolshevik tyranny (My Disillusionment in Russia, 1923) and later aided the anarchist CNT-FAI in Spain (1936)."
+    },
+    "evidence": [
+      {
+        "title": "Emma Goldman — Anarchism, Deportation & Anti-Bolshevik Critique",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Emma-Goldman"
+      },
+      {
+        "title": "Emma Goldman Papers Project",
+        "institution": "UC Berkeley",
+        "year": 2024,
+        "url": "https://www.lib.berkeley.edu/goldman/"
+      }
+    ]
+  }
+]

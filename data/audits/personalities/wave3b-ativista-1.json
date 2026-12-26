@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "richard-spencer",
+    "practiceVector": {
+      "estrutura": 64.0,
+      "representacao": 22.0,
+      "poder": 60.0,
+      "imigracao": 97.0,
+      "geopolitica": 52.0,
+      "soberania": 58.0,
+      "economia": 62.0,
+      "controle": 64.0,
+      "comercio": 72.0,
+      "religiao": 68.0,
+      "moral": 28.0,
+      "ecologia": 34.0,
+      "tecnociencia": 70.0
+    },
+    "rhetoricVector": {
+      "estrutura": 70.0,
+      "representacao": 16.0,
+      "poder": 54.0,
+      "imigracao": 98.0,
+      "geopolitica": 55.0,
+      "soberania": 66.0,
+      "economia": 65.0,
+      "controle": 68.0,
+      "comercio": 75.0,
+      "religiao": 68.0,
+      "moral": 26.0,
+      "ecologia": 32.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Popularizou o termo alt-right e coorganizou o comício violento Unite the Right em Charlottesville (2017); após processos judiciais e ruptura com o trumpismo, passou a apoiar candidatos democratas (Biden em 2020 e Kamala Harris em 2024) por pragmatismo imperial, mantendo a retórica de etnoestado branco.",
+      "en": "Popularized the term alt-right and co-organized the violent 2017 Unite the Right rally in Charlottesville; after civil litigation and breaking with Trumpism, pivoted to endorsing Democrats (Biden in 2020, Kamala Harris in 2024) as pragmatic managers of American power while retaining white-ethnostate ideology."
+    },
+    "evidence": [
+      {
+        "title": "Richard B. Spencer — Alt-Right, Charlottesville and 2024 Endorsement",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Richard_B._Spencer"
+      },
+      {
+        "title": "White Supremacist Richard Spencer Backs Kamala Harris Over Trump",
+        "institution": "South China Morning Post",
+        "year": 2024,
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3285296/white-supremacist-richard-spencer-backs-kamala-harris-over-trump-he-would-be-catastrophe"
+      }
+    ]
+  },
+  {
+    "id": "steve-bannon",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 48.0,
+      "poder": 62.0,
+      "imigracao": 86.0,
+      "geopolitica": 62.0,
+      "soberania": 70.0,
+      "economia": 44.0,
+      "controle": 56.0,
+      "comercio": 88.0,
+      "religiao": 20.0,
+      "moral": 14.0,
+      "ecologia": 34.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 58.0,
+      "poder": 54.0,
+      "imigracao": 88.0,
+      "geopolitica": 64.0,
+      "soberania": 74.0,
+      "economia": 50.0,
+      "controle": 52.0,
+      "comercio": 92.0,
+      "religiao": 16.0,
+      "moral": 10.0,
+      "ecologia": 36.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Estrategista-chefe da Casa Branca em 2017 e apresentador do podcast War Room, cumpriu quatro meses de prisão federal em 2024 por desacato ao Congresso ao desafiar intimação sobre 6 de janeiro; solto em outubro de 2024, liderou a mobilização populista em defesa das tarifas protecionistas de 2025–2026.",
+      "en": "Served as White House chief strategist (2017) and hosts the War Room broadcast; served four months in federal prison in 2024 for contempt of Congress over the January 6 subpoena. Released in October 2024, he championed Trump's sweeping 2025–2026 protectionist tariffs and economic nationalism."
+    },
+    "evidence": [
+      {
+        "title": "Steve Bannon — Career, Contempt Conviction and War Room",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Steve_Bannon"
+      },
+      {
+        "title": "Steve Bannon Released from Federal Prison Ahead of 2024 Election",
+        "institution": "Axios",
+        "year": 2024,
+        "url": "https://www.axios.com/2024/10/29/steve-bannon-released-prison-trump"
+      }
+    ]
+  },
+  {
+    "id": "jabotinsky",
+    "practiceVector": {
+      "estrutura": 34.0,
+      "representacao": 62.0,
+      "poder": 58.0,
+      "imigracao": 82.0,
+      "geopolitica": 84.0,
+      "soberania": 82.0,
+      "economia": 44.0,
+      "controle": 48.0,
+      "comercio": 68.0,
+      "religiao": 74.0,
+      "moral": 60.0,
+      "ecologia": 44.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 36.0,
+      "representacao": 74.0,
+      "poder": 50.0,
+      "imigracao": 80.0,
+      "geopolitica": 82.0,
+      "soberania": 80.0,
+      "economia": 48.0,
+      "controle": 52.0,
+      "comercio": 72.0,
+      "religiao": 76.0,
+      "moral": 64.0,
+      "ecologia": 46.0,
+      "tecnociencia": 62.0
+    },
+    "practiceSummary": {
+      "pt": "Fundou o sionismo revisionista, o movimento juvenil disciplinado Betar e influenciou a milícia Irgun sob a doutrina do Muro de Ferro de dissuasão armada; opôs-se ao socialismo trabalhista defendendo iniciativa privada com rede social básica, combinando retórica liberal-parlamentar com rígida disciplina paramilitar.",
+      "en": "Founded Revisionist Zionism, the disciplined Betar youth movement, and influenced the Irgun under the Iron Wall doctrine of military deterrence. Opposed Labor Zionist socialism in favor of private enterprise with basic social guarantees, blending liberal-parliamentary rhetoric with strict paramilitary organization."
+    },
+    "evidence": [
+      {
+        "title": "Ze'ev Jabotinsky — Revisionist Zionism and Political Legacy",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Vladimir-Jabotinsky"
+      },
+      {
+        "title": "Ze'ev Jabotinsky — Betar, Irgun and Economic Views",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ze%27ev_Jabotinsky"
+      }
+    ]
+  },
+  {
+    "id": "al-gore",
+    "practiceVector": {
+      "estrutura": 40.0,
+      "representacao": 78.0,
+      "poder": 46.0,
+      "imigracao": 44.0,
+      "geopolitica": 56.0,
+      "soberania": 46.0,
+      "economia": 44.0,
+      "controle": 52.0,
+      "comercio": 24.0,
+      "religiao": 56.0,
+      "moral": 72.0,
+      "ecologia": 66.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 82.0,
+      "poder": 38.0,
+      "imigracao": 42.0,
+      "geopolitica": 42.0,
+      "soberania": 32.0,
+      "economia": 52.0,
+      "controle": 60.0,
+      "comercio": 36.0,
+      "religiao": 58.0,
+      "moral": 76.0,
+      "ecologia": 86.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Após a vice-presidência (1993–2001), tornou-se ícone climático com Uma Verdade Inconveniente, Nobel da Paz (2007) e a coalizão Climate TRACE; na prática governamental, porém, apoiou o NAFTA, manteve concessões fósseis após a derrota do imposto BTU e enfrentou críticas pela pegada de carbono pessoal e lucros em fundos verdes.",
+      "en": "Post-office climate icon via An Inconvenient Truth, the 2007 Nobel Peace Prize, and Climate TRACE; in practice as Vice President (1993–2001), he championed NAFTA, maintained conventional oil/gas leasing after the BTU tax failed, and later drew scrutiny over personal energy use, flights, and green venture profits."
+    },
+    "evidence": [
+      {
+        "title": "Al Gore — Vice Presidency, Climate Reality and Investments",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Al_Gore"
+      },
+      {
+        "title": "The Climate Reality Project — About Al Gore",
+        "institution": "Climate Reality Project",
+        "year": 2025,
+        "url": "https://www.climaterealityproject.org/al-gore"
+      }
+    ]
+  },
+  {
+    "id": "durruti",
+    "practiceVector": {
+      "estrutura": 88.0,
+      "representacao": 62.0,
+      "poder": 38.0,
+      "imigracao": 10.0,
+      "geopolitica": 54.0,
+      "soberania": 36.0,
+      "economia": 86.0,
+      "controle": 64.0,
+      "comercio": 58.0,
+      "religiao": 94.0,
+      "moral": 84.0,
+      "ecologia": 70.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 92.0,
+      "representacao": 76.0,
+      "poder": 6.0,
+      "imigracao": 8.0,
+      "geopolitica": 24.0,
+      "soberania": 34.0,
+      "economia": 86.0,
+      "controle": 58.0,
+      "comercio": 56.0,
+      "religiao": 94.0,
+      "moral": 86.0,
+      "ecologia": 72.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "Líder da CNT-FAI na Guerra Civil Espanhola, comandou a Coluna Durruti e impulsionou coletivizações agrárias e fabris em Aragão; embora sua retórica anarquista rejeitasse toda coerção estatal, a prática bélica impôs disciplina militar rígida, tribunais revolucionários e execuções sumárias de adversários.",
+      "en": "CNT-FAI leader in the Spanish Civil War who commanded the Durruti Column and drove agrarian and industrial collectivization in Aragon; while his anarchist rhetoric rejected state coercion entirely, wartime practice involved strict militia discipline, revolutionary tribunals, and summary executions."
+    },
+    "evidence": [
+      {
+        "title": "Buenaventura Durruti — CNT-FAI and Spanish Civil War",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Buenaventura_Durruti"
+      },
+      {
+        "title": "Spanish Civil War — Anarchist Collectivization and Militias",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/event/Spanish-Civil-War"
+      }
+    ]
+  },
+  {
+    "id": "zapata",
+    "practiceVector": {
+      "estrutura": 86.0,
+      "representacao": 68.0,
+      "poder": 32.0,
+      "imigracao": 46.0,
+      "geopolitica": 58.0,
+      "soberania": 46.0,
+      "economia": 78.0,
+      "controle": 58.0,
+      "comercio": 64.0,
+      "religiao": 34.0,
+      "moral": 36.0,
+      "ecologia": 66.0,
+      "tecnociencia": 28.0
+    },
+    "rhetoricVector": {
+      "estrutura": 86.0,
+      "representacao": 78.0,
+      "poder": 22.0,
+      "imigracao": 44.0,
+      "geopolitica": 34.0,
+      "soberania": 42.0,
+      "economia": 78.0,
+      "controle": 58.0,
+      "comercio": 64.0,
+      "religiao": 34.0,
+      "moral": 34.0,
+      "ecologia": 66.0,
+      "tecnociencia": 28.0
+    },
+    "practiceSummary": {
+      "pt": "Comandou o Exército Libertador do Sul na Revolução Mexicana sob o Plano de Ayala (1911), devolvendo terras confiscadas a comunidades camponesas e indígenas em Morelos; equilibrou autonomia aldeã e reforma agrária radical com liderança militar caudilhista e cultura católica rural tradicional.",
+      "en": "Commanded the Liberation Army of the South during the Mexican Revolution under the Plan of Ayala (1911), restoring seized lands to indigenous and peasant villages in Morelos. Combined radical communal agrarianism with personalist guerrilla command and traditional rural Catholic culture."
+    },
+    "evidence": [
+      {
+        "title": "Emiliano Zapata — Mexican Revolution and Plan of Ayala",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Emiliano-Zapata"
+      },
+      {
+        "title": "Emiliano Zapata — Zapatismo and Agrarian Reform",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Emiliano_Zapata"
+      }
+    ]
+  },
+  {
+    "id": "ezra-heywood",
+    "practiceVector": {
+      "estrutura": 96.0,
+      "representacao": 84.0,
+      "poder": 4.0,
+      "imigracao": 12.0,
+      "geopolitica": 6.0,
+      "soberania": 8.0,
+      "economia": 24.0,
+      "controle": 6.0,
+      "comercio": 8.0,
+      "religiao": 88.0,
+      "moral": 88.0,
+      "ecologia": 54.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 98.0,
+      "representacao": 86.0,
+      "poder": 3.0,
+      "imigracao": 12.0,
+      "geopolitica": 4.0,
+      "soberania": 6.0,
+      "economia": 26.0,
+      "controle": 6.0,
+      "comercio": 8.0,
+      "religiao": 88.0,
+      "moral": 88.0,
+      "ecologia": 54.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Editor do jornal The Word, articulou anarquismo individualista, abolicionismo, reforma trabalhista e emancipação feminina nos EUA; foi preso e condenado repetidamente sob as leis Comstock por distribuir literatura sobre contracepção e amor livre, demonstrando alta coerência entre discurso e prática.",
+      "en": "Editor of The Word who linked American individualist anarchism, abolitionism, labor reform, and women's emancipation; repeatedly arrested and jailed under the Comstock laws for publishing birth-control and free-love pamphlets, exhibiting high coherence between theory and personal practice."
+    },
+    "evidence": [
+      {
+        "title": "Ezra Heywood — Individualist Anarchism and The Word",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ezra_Heywood"
+      },
+      {
+        "title": "Ezra Heywood and the Comstock Laws",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Comstock-Act"
+      }
+    ]
+  },
+  {
+    "id": "peter-maurin",
+    "practiceVector": {
+      "estrutura": 84.0,
+      "representacao": 80.0,
+      "poder": 28.0,
+      "imigracao": 26.0,
+      "geopolitica": 8.0,
+      "soberania": 38.0,
+      "economia": 60.0,
+      "controle": 46.0,
+      "comercio": 68.0,
+      "religiao": 8.0,
+      "moral": 24.0,
+      "ecologia": 68.0,
+      "tecnociencia": 18.0
+    },
+    "rhetoricVector": {
+      "estrutura": 86.0,
+      "representacao": 80.0,
+      "poder": 32.0,
+      "imigracao": 28.0,
+      "geopolitica": 8.0,
+      "soberania": 40.0,
+      "economia": 66.0,
+      "controle": 50.0,
+      "comercio": 72.0,
+      "religiao": 8.0,
+      "moral": 22.0,
+      "ecologia": 68.0,
+      "tecnociencia": 16.0
+    },
+    "practiceSummary": {
+      "pt": "Cofundador do Movimento do Trabalhador Católico (1933) ao lado de Dorothy Day, viveu em pobreza voluntária organizando casas de hospitalidade e fazendas comunitárias autossustentáveis; praticou pacifismo absoluto e distributismo católico descentralizado contra o capitalismo industrial e o estatismo.",
+      "en": "Co-founder of the Catholic Worker Movement (1933) alongside Dorothy Day, living in voluntary poverty while organizing houses of hospitality and communal agronomic farms. Practiced radical pacifism and decentralized Catholic distributism opposing both industrial capitalism and central statism."
+    },
+    "evidence": [
+      {
+        "title": "Peter Maurin — Catholic Worker Movement",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Peter_Maurin"
+      },
+      {
+        "title": "The Catholic Worker — Easy Essays and Origins",
+        "institution": "The Catholic Worker",
+        "year": 2024,
+        "url": "https://www.catholicworker.org/peter-maurin/"
+      }
+    ]
+  },
+  {
+    "id": "che-guevara",
+    "practiceVector": {
+      "estrutura": 14.0,
+      "representacao": 6.0,
+      "poder": 92.0,
+      "imigracao": 22.0,
+      "geopolitica": 84.0,
+      "soberania": 84.0,
+      "economia": 95.0,
+      "controle": 96.0,
+      "comercio": 88.0,
+      "religiao": 95.0,
+      "moral": 42.0,
+      "ecologia": 30.0,
+      "tecnociencia": 70.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 34.0,
+      "poder": 68.0,
+      "imigracao": 18.0,
+      "geopolitica": 82.0,
+      "soberania": 86.0,
+      "economia": 94.0,
+      "controle": 94.0,
+      "comercio": 86.0,
+      "religiao": 94.0,
+      "moral": 52.0,
+      "ecologia": 34.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Contrastou a retórica de libertação popular com a prática coercitiva em Cuba: comandou em 1959 os tribunais sumários e fuzilamentos na fortaleza de La Cabaña, consolidou o regime de partido único e planificação centralizada como ministro e moldou o ethos disciplinar que precedeu os campos de trabalho forçado UMAP (1965–1968, criados após sua saída da ilha).",
+      "en": "Contrasted anti-imperialist liberation rhetoric with coercive Cuban state practice: in 1959 he oversaw summary tribunals and firing squads at La Cabaña fortress, advanced one-party rule and central planning as Minister of Industries, and shaped the labor-discipline ethos preceding the UMAP forced-labor camps (established after he left Cuba in 1965)."
+    },
+    "evidence": [
+      {
+        "title": "Che Guevara — La Cabaña Fortress and Ministry of Industries",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Che_Guevara"
+      },
+      {
+        "title": "Che Guevara — Cuban Revolution and Political Legacy",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Che-Guevara"
+      }
+    ]
+  },
+  {
+    "id": "bernie-sanders",
+    "practiceVector": {
+      "estrutura": 38.0,
+      "representacao": 84.0,
+      "poder": 40.0,
+      "imigracao": 30.0,
+      "geopolitica": 36.0,
+      "soberania": 48.0,
+      "economia": 68.0,
+      "controle": 68.0,
+      "comercio": 68.0,
+      "religiao": 68.0,
+      "moral": 78.0,
+      "ecologia": 68.0,
+      "tecnociencia": 40.0
+    },
+    "rhetoricVector": {
+      "estrutura": 40.0,
+      "representacao": 88.0,
+      "poder": 22.0,
+      "imigracao": 26.0,
+      "geopolitica": 18.0,
+      "soberania": 44.0,
+      "economia": 82.0,
+      "controle": 78.0,
+      "comercio": 70.0,
+      "religiao": 70.0,
+      "moral": 80.0,
+      "ecologia": 76.0,
+      "tecnociencia": 36.0
+    },
+    "practiceSummary": {
+      "pt": "Embora adote retórica social-democrata e antibélica incisiva, seu histórico legislativo combina votações pragmáticas: aprovou o Crime Bill de 1994 (pelo banimento de armas de assalto e VAWA), o AUMF de 2001, apoiou a base de caças F-35 em Vermont por empregos locais e integrou a coalizão governista de Biden e Harris.",
+      "en": "Despite uncompromising democratic-socialist and anti-war rhetoric, his legislative record features pragmatic compromises: voting for the 1994 Crime Bill (citing the assault weapons ban and VAWA) and the 2001 AUMF, backing F-35 fighter basing in Vermont for local jobs, and aligning with Biden/Harris Democratic coalitions."
+    },
+    "evidence": [
+      {
+        "title": "Bernie Sanders — Senate Record and F-35 Basing in Vermont",
+        "institution": "U.S. Senate",
+        "year": 2024,
+        "url": "https://www.sanders.senate.gov/press-releases/"
+      },
+      {
+        "title": "Fact Check: Bernie Sanders and the 1994 Crime Bill",
+        "institution": "Brennan Center for Justice",
+        "year": 2020,
+        "url": "https://www.brennancenter.org/our-work/analysis-opinion/complex-history-1994-crime-bill"
+      }
+    ]
+  },
+  {
+    "id": "mahatma-gandhi",
+    "practiceVector": {
+      "estrutura": 78.0,
+      "representacao": 82.0,
+      "poder": 28.0,
+      "imigracao": 40.0,
+      "geopolitica": 12.0,
+      "soberania": 46.0,
+      "economia": 64.0,
+      "controle": 50.0,
+      "comercio": 80.0,
+      "religiao": 28.0,
+      "moral": 32.0,
+      "ecologia": 76.0,
+      "tecnociencia": 10.0
+    },
+    "rhetoricVector": {
+      "estrutura": 80.0,
+      "representacao": 84.0,
+      "poder": 24.0,
+      "imigracao": 38.0,
+      "geopolitica": 6.0,
+      "soberania": 44.0,
+      "economia": 66.0,
+      "controle": 52.0,
+      "comercio": 80.0,
+      "religiao": 28.0,
+      "moral": 34.0,
+      "ecologia": 76.0,
+      "tecnociencia": 8.0
+    },
+    "practiceSummary": {
+      "pt": "Liderou a independência indiana por meio do satyagraha (desobediência civil não violenta) e do boicote swadeshi aos tecidos britânicos; promoveu repúblicas aldeãs descentralizadas e frugalidade ecológica anti-industrial, com leve nuance prática por ter recrutado voluntários indianos na Primeira Guerra Mundial.",
+      "en": "Led Indian independence through satyagraha (nonviolent civil disobedience) and swadeshi boycotts of British textiles. Advocated decentralized village republics and anti-industrial frugality, with minor pragmatic tension having recruited Indian volunteers during World War I."
+    },
+    "evidence": [
+      {
+        "title": "Mahatma Gandhi — Satyagraha and Indian Independence",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Mahatma-Gandhi"
+      },
+      {
+        "title": "Mahatma Gandhi — Swadeshi and Political Philosophy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+      }
+    ]
+  },
+  {
+    "id": "malcolm-x",
+    "practiceVector": {
+      "estrutura": 72.0,
+      "representacao": 74.0,
+      "poder": 28.0,
+      "imigracao": 44.0,
+      "geopolitica": 36.0,
+      "soberania": 44.0,
+      "economia": 70.0,
+      "controle": 68.0,
+      "comercio": 64.0,
+      "religiao": 22.0,
+      "moral": 38.0,
+      "ecologia": 54.0,
+      "tecnociencia": 46.0
+    },
+    "rhetoricVector": {
+      "estrutura": 74.0,
+      "representacao": 76.0,
+      "poder": 26.0,
+      "imigracao": 48.0,
+      "geopolitica": 42.0,
+      "soberania": 46.0,
+      "economia": 72.0,
+      "controle": 70.0,
+      "comercio": 66.0,
+      "religiao": 22.0,
+      "moral": 34.0,
+      "ecologia": 54.0,
+      "tecnociencia": 46.0
+    },
+    "practiceSummary": {
+      "pt": "Porta-voz da Nação do Islã pregando separatismo e autodefesa armada negra (por quaisquer meios necessários), rompeu com a organização em 1964 após peregrinação a Meca; fundou a OAAU e evoluiu para o pan-africanismo internacionalista e os direitos humanos antes de ser assassinado em 1965.",
+      "en": "Spokesman for the Nation of Islam advocating separatism and armed self-defense (by any means necessary), he broke with the NOI in 1964 after visiting Mecca. Founded the OAAU and shifted toward internationalist Pan-Africanism and human rights advocacy before his assassination in 1965."
+    },
+    "evidence": [
+      {
+        "title": "Malcolm X — Nation of Islam, OAAU and Civil Rights Legacy",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Malcolm-X"
+      },
+      {
+        "title": "Malcolm X — Evolution After 1964 Pilgrimage",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Malcolm_X"
+      }
+    ]
+  },
+  {
+    "id": "karl-liebknecht",
+    "practiceVector": {
+      "estrutura": 30.0,
+      "representacao": 74.0,
+      "poder": 34.0,
+      "imigracao": 18.0,
+      "geopolitica": 32.0,
+      "soberania": 28.0,
+      "economia": 92.0,
+      "controle": 88.0,
+      "comercio": 50.0,
+      "religiao": 88.0,
+      "moral": 76.0,
+      "ecologia": 56.0,
+      "tecnociencia": 60.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 84.0,
+      "poder": 22.0,
+      "imigracao": 18.0,
+      "geopolitica": 10.0,
+      "soberania": 28.0,
+      "economia": 95.0,
+      "controle": 90.0,
+      "comercio": 50.0,
+      "religiao": 88.0,
+      "moral": 76.0,
+      "ecologia": 56.0,
+      "tecnociencia": 60.0
+    },
+    "practiceSummary": {
+      "pt": "Único deputado alemão a votar contra os créditos de guerra em dezembro de 1914 e cofundador da Liga Espartaquista com Rosa Luxemburgo; apesar da veemente retórica antimilitarista, aderiu à insurreição armada espartaquista de janeiro de 1919 em Berlim, sendo preso e executado pelos Freikorps.",
+      "en": "Lone German MP to vote against WWI war credits in December 1914 and co-founder of the Spartacist League with Rosa Luxemburg; despite fierce anti-militarist rhetoric, he joined the armed January 1919 Spartacist uprising in Berlin before being captured and executed by the Freikorps."
+    },
+    "evidence": [
+      {
+        "title": "Karl Liebknecht — Spartacist League and Anti-War Vote",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Karl-Liebknecht"
+      },
+      {
+        "title": "Karl Liebknecht — German Revolution of 1918–1919",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Karl_Liebknecht"
+      }
+    ]
+  },
+  {
+    "id": "jose-bove",
+    "practiceVector": {
+      "estrutura": 68.0,
+      "representacao": 86.0,
+      "poder": 26.0,
+      "imigracao": 20.0,
+      "geopolitica": 14.0,
+      "soberania": 48.0,
+      "economia": 82.0,
+      "controle": 80.0,
+      "comercio": 86.0,
+      "religiao": 76.0,
+      "moral": 78.0,
+      "ecologia": 88.0,
+      "tecnociencia": 8.0
+    },
+    "rhetoricVector": {
+      "estrutura": 76.0,
+      "representacao": 88.0,
+      "poder": 24.0,
+      "imigracao": 20.0,
+      "geopolitica": 14.0,
+      "soberania": 46.0,
+      "economia": 86.0,
+      "controle": 82.0,
+      "comercio": 86.0,
+      "religiao": 76.0,
+      "moral": 78.0,
+      "ecologia": 88.0,
+      "tecnociencia": 8.0
+    },
+    "practiceSummary": {
+      "pt": "Líder da Confédération paysanne, notabilizou-se pelo desmonte de um McDonald's (1999) e destruição de cultivos transgênicos; como eurodeputado pelos Verdes/EFA (2009–2019), combateu TTIP, CETA, glifosato e OGMs nas comissões de Agricultura e Comércio Internacional, atuando dentro das instituições europeias.",
+      "en": "Leader of the Confédération paysanne famed for dismantling a McDonald's (1999) and uprooting GMO test crops; as a Greens/EFA MEP (2009–2019), he fought TTIP, CETA, glyphosate, and GMOs on the Agriculture and International Trade committees, bridging direct action with EU parliamentary politics."
+    },
+    "evidence": [
+      {
+        "title": "José Bové — European Parliament Profile (Greens/EFA)",
+        "institution": "European Parliament",
+        "year": 2019,
+        "url": "https://www.europarl.europa.eu/meps/en/96844/JOSE_BOVE/history/8"
+      },
+      {
+        "title": "José Bové — Confédération Paysanne and Anti-Globalization",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Bov%C3%A9"
+      }
+    ]
+  },
+  {
+    "id": "jeremy-corbyn",
+    "practiceVector": {
+      "estrutura": 60.0,
+      "representacao": 82.0,
+      "poder": 26.0,
+      "imigracao": 14.0,
+      "geopolitica": 14.0,
+      "soberania": 38.0,
+      "economia": 74.0,
+      "controle": 84.0,
+      "comercio": 66.0,
+      "religiao": 74.0,
+      "moral": 86.0,
+      "ecologia": 78.0,
+      "tecnociencia": 24.0
+    },
+    "rhetoricVector": {
+      "estrutura": 62.0,
+      "representacao": 90.0,
+      "poder": 24.0,
+      "imigracao": 12.0,
+      "geopolitica": 8.0,
+      "soberania": 34.0,
+      "economia": 82.0,
+      "controle": 90.0,
+      "comercio": 68.0,
+      "religiao": 74.0,
+      "moral": 86.0,
+      "ecologia": 80.0,
+      "tecnociencia": 22.0
+    },
+    "practiceSummary": {
+      "pt": "Ex-líder trabalhista (2015–2020) reeleito como deputado independente por Islington North em 2024; em julho de 2025 cofundou o Your Party (registrado em setembro de 2025) e tornou-se seu líder parlamentar em 2026, enfrentando debates internos entre liderança coletiva e comando único.",
+      "en": "Former Labour leader (2015–2020) re-elected as an Independent MP for Islington North in 2024; co-founded Your Party in July 2025 (registered September 2025) and became its Parliamentary Leader in 2026, navigating internal disputes over collective versus single leadership structures."
+    },
+    "evidence": [
+      {
+        "title": "Jeremy Corbyn MP — Parliamentary Affiliation and History",
+        "institution": "UK Parliament",
+        "year": 2026,
+        "url": "https://members.parliament.uk/member/185/career"
+      },
+      {
+        "title": "Your Party (UK) — Founding, Registration and 2026 Restructuring",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Your_Party_(UK)"
+      }
+    ]
+  },
+  {
+    "id": "john-mcafee",
+    "practiceVector": {
+      "estrutura": 92.0,
+      "representacao": 72.0,
+      "poder": 18.0,
+      "imigracao": 24.0,
+      "geopolitica": 28.0,
+      "soberania": 22.0,
+      "economia": 8.0,
+      "controle": 6.0,
+      "comercio": 16.0,
+      "religiao": 78.0,
+      "moral": 82.0,
+      "ecologia": 54.0,
+      "tecnociencia": 78.0
+    },
+    "rhetoricVector": {
+      "estrutura": 96.0,
+      "representacao": 82.0,
+      "poder": 2.0,
+      "imigracao": 24.0,
+      "geopolitica": 24.0,
+      "soberania": 20.0,
+      "economia": 6.0,
+      "controle": 6.0,
+      "comercio": 16.0,
+      "religiao": 78.0,
+      "moral": 84.0,
+      "ecologia": 56.0,
+      "tecnociencia": 78.0
+    },
+    "practiceSummary": {
+      "pt": "Pioneiro em antivírus convertido em libertário radical pró-cripto e anti-impostos, disputou a indicação do Partido Libertário (2016/2020); na prática, envolveu-se em fuga de inquérito em Belize, seguranças armados privados e acusações de evasão fiscal nos EUA até morrer preso na Espanha em 2021.",
+      "en": "Antivirus pioneer turned radical pro-crypto, anti-tax libertarian who sought the Libertarian Party nomination (2016/2020); in practice, fled a Belize murder inquiry, maintained armed private security, and faced U.S. tax-evasion indictments before dying in Spanish custody in 2021."
+    },
+    "evidence": [
+      {
+        "title": "John McAfee — Libertarian Activism, Legal Cases and Death",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/John_McAfee"
+      },
+      {
+        "title": "John McAfee — Biography and Technology Career",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/John-McAfee"
+      }
+    ]
+  },
+  {
+    "id": "marcus-garvey",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 48.0,
+      "poder": 60.0,
+      "imigracao": 78.0,
+      "geopolitica": 52.0,
+      "soberania": 58.0,
+      "economia": 38.0,
+      "controle": 62.0,
+      "comercio": 78.0,
+      "religiao": 22.0,
+      "moral": 24.0,
+      "ecologia": 36.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 56.0,
+      "poder": 56.0,
+      "imigracao": 78.0,
+      "geopolitica": 54.0,
+      "soberania": 58.0,
+      "economia": 42.0,
+      "controle": 68.0,
+      "comercio": 78.0,
+      "religiao": 22.0,
+      "moral": 24.0,
+      "ecologia": 36.0,
+      "tecnociencia": 62.0
+    },
+    "practiceSummary": {
+      "pt": "Fundador da UNIA e da companhia naval Black Star Line, promoveu empreendedorismo negro autossuficiente e retorno à África; na prática, exerceu comando centralizado como Presidente Provisório da África, encontrou-se com a Ku Klux Klan em 1922 e foi condenado por fraude postal nos EUA.",
+      "en": "Founder of the UNIA and the Black Star Line shipping venture promoting Black economic self-reliance and Back-to-Africa nationalism; in practice he exercised centralized control as Provisional President of Africa, pragmatically met the Ku Klux Klan in 1922, and was convicted of U.S. mail fraud."
+    },
+    "evidence": [
+      {
+        "title": "Marcus Garvey — UNIA, Black Star Line and Pan-Africanism",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Marcus-Garvey"
+      },
+      {
+        "title": "Marcus Garvey — Political Activity and Controversies",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Marcus_Garvey"
+      }
+    ]
+  },
+  {
+    "id": "zumbi-dos-palmares",
+    "practiceVector": {
+      "estrutura": 82.0,
+      "representacao": 42.0,
+      "poder": 44.0,
+      "imigracao": 24.0,
+      "geopolitica": 68.0,
+      "soberania": 66.0,
+      "economia": 76.0,
+      "controle": 62.0,
+      "comercio": 64.0,
+      "religiao": 34.0,
+      "moral": 46.0,
+      "ecologia": 60.0,
+      "tecnociencia": 38.0
+    },
+    "rhetoricVector": {
+      "estrutura": 84.0,
+      "representacao": 58.0,
+      "poder": 32.0,
+      "imigracao": 24.0,
+      "geopolitica": 66.0,
+      "soberania": 62.0,
+      "economia": 76.0,
+      "controle": 64.0,
+      "comercio": 64.0,
+      "religiao": 34.0,
+      "moral": 48.0,
+      "ecologia": 60.0,
+      "tecnociencia": 38.0
+    },
+    "practiceSummary": {
+      "pt": "Último grande líder do Quilombo dos Palmares (confederação de mocambos na Serra da Barriga), rejeitou o acordo de paz com Portugal de 1678 e comandou resistência militar armada até 1695; governou sob liderança hereditária e guerreira e agricultura coletiva autônoma contra a escravidão colonial.",
+      "en": "Final supreme leader of the Quilombo dos Palmares (a confederation of mocambos in colonial Brazil), rejecting the 1678 peace treaty with Portugal and leading armed defense until 1695 under hereditary military leadership and autonomous communal agriculture."
+    },
+    "evidence": [
+      {
+        "title": "Zumbi — Leader of Palmares Quilombo",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Zumbi"
+      },
+      {
+        "title": "Zumbi dos Palmares — Memória e Dia da Consciência Negra",
+        "institution": "Agência Brasil (EBC)",
+        "year": 2024,
+        "url": "https://agenciabrasil.ebc.com.br/"
+      }
+    ]
+  },
+  {
+    "id": "ted-kaczynski",
+    "practiceVector": {
+      "estrutura": 86.0,
+      "representacao": 8.0,
+      "poder": 88.0,
+      "imigracao": 50.0,
+      "geopolitica": 52.0,
+      "soberania": 44.0,
+      "economia": 52.0,
+      "controle": 42.0,
+      "comercio": 66.0,
+      "religiao": 64.0,
+      "moral": 36.0,
+      "ecologia": 82.0,
+      "tecnociencia": 4.0
+    },
+    "rhetoricVector": {
+      "estrutura": 88.0,
+      "representacao": 56.0,
+      "poder": 14.0,
+      "imigracao": 50.0,
+      "geopolitica": 26.0,
+      "soberania": 44.0,
+      "economia": 54.0,
+      "controle": 44.0,
+      "comercio": 66.0,
+      "religiao": 64.0,
+      "moral": 36.0,
+      "ecologia": 86.0,
+      "tecnociencia": 2.0
+    },
+    "practiceSummary": {
+      "pt": "Enquanto seu manifesto neoludita A Sociedade Industrial e seu Futuro exaltava autonomia individual e preservação radical contra a tecnologia moderna, sua prática entre 1978 e 1995 consistiu em 16 cartas-bomba (3 mortos, 23 feridos) contra cientistas e executivos — coerção violenta unilateral extrema.",
+      "en": "While his neo-Luddite manifesto Industrial Society and Its Future preached individual autonomy and anti-industrial ecology, his practice from 1978 to 1995 consisted of mailing 16 bombs (killing 3 and injuring 23) targeting scientists and executives—extreme unilateral violent coercion."
+    },
+    "evidence": [
+      {
+        "title": "Ted Kaczynski — Unabomber Case and Manifesto",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ted_Kaczynski"
+      },
+      {
+        "title": "Unabomber Investigation History",
+        "institution": "FBI",
+        "year": 2024,
+        "url": "https://www.fbi.gov/history/famous-cases/unabomber"
+      }
+    ]
+  },
+  {
+    "id": "errico-malatesta",
+    "practiceVector": {
+      "estrutura": 90.0,
+      "representacao": 74.0,
+      "poder": 24.0,
+      "imigracao": 12.0,
+      "geopolitica": 28.0,
+      "soberania": 26.0,
+      "economia": 82.0,
+      "controle": 48.0,
+      "comercio": 42.0,
+      "religiao": 92.0,
+      "moral": 84.0,
+      "ecologia": 72.0,
+      "tecnociencia": 42.0
+    },
+    "rhetoricVector": {
+      "estrutura": 90.0,
+      "representacao": 82.0,
+      "poder": 6.0,
+      "imigracao": 12.0,
+      "geopolitica": 14.0,
+      "soberania": 26.0,
+      "economia": 82.0,
+      "controle": 52.0,
+      "comercio": 42.0,
+      "religiao": 92.0,
+      "moral": 84.0,
+      "ecologia": 72.0,
+      "tecnociencia": 42.0
+    },
+    "practiceSummary": {
+      "pt": "Anarcocomunista italiano que atuou na clandestinidade e no exílio editando jornais como Umanità Nova e organizando insurreições locais (Benevento, 1877; Semana Vermelha, 1914); recusou tanto o parlamentarismo quanto a ditadura bolchevique, combinando idealismo libertário com ação direta armada.",
+      "en": "Italian anarcho-communist active in exile and underground organizing through papers like Umanità Nova and local uprisings (Benevento 1877, Red Week 1914). Rejected both electoral parliamentarism and Bolshevik dictatorship, pairing anti-state rhetoric with insurrectionary direct action."
+    },
+    "evidence": [
+      {
+        "title": "Errico Malatesta — Anarchist Communism and Revolutionary Activity",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Errico-Malatesta"
+      },
+      {
+        "title": "Errico Malatesta — Biography and Writings",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Errico_Malatesta"
+      }
+    ]
+  },
+  {
+    "id": "martin-luther-king-jr",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 88.0,
+      "poder": 32.0,
+      "imigracao": 26.0,
+      "geopolitica": 10.0,
+      "soberania": 32.0,
+      "economia": 76.0,
+      "controle": 70.0,
+      "comercio": 48.0,
+      "religiao": 26.0,
+      "moral": 58.0,
+      "ecologia": 54.0,
+      "tecnociencia": 46.0
+    },
+    "rhetoricVector": {
+      "estrutura": 30.0,
+      "representacao": 88.0,
+      "poder": 32.0,
+      "imigracao": 26.0,
+      "geopolitica": 10.0,
+      "soberania": 32.0,
+      "economia": 78.0,
+      "controle": 72.0,
+      "comercio": 48.0,
+      "religiao": 26.0,
+      "moral": 58.0,
+      "ecologia": 56.0,
+      "tecnociencia": 46.0
+    },
+    "practiceSummary": {
+      "pt": "Pastor batista que liderou boicotes, marchas e a SCLC sob estrita não violência, pressionando pela intervenção federal (Civil Rights Act de 1964 e Voting Rights Act de 1965) contra a segregação estadual; nos últimos anos ampliou o ativismo contra a Guerra do Vietnã e pela redistribuição econômica.",
+      "en": "Baptist minister who led the SCLC, boycotts, and marches under strict nonviolence, pressing for federal intervention (1964 Civil Rights Act, 1965 Voting Rights Act) against state-level segregation. In his final years he broadened his activism to oppose the Vietnam War and economic inequality."
+    },
+    "evidence": [
+      {
+        "title": "Martin Luther King Jr. — Civil Rights Movement and Legacy",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Martin-Luther-King-Jr"
+      },
+      {
+        "title": "Martin Luther King Jr. — Nobel Peace Prize Biography",
+        "institution": "Nobel Foundation",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/peace/1964/king/biographical/"
+      }
+    ]
+  },
+  {
+    "id": "nick-fuentes",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 22.0,
+      "poder": 74.0,
+      "imigracao": 96.0,
+      "geopolitica": 54.0,
+      "soberania": 68.0,
+      "economia": 44.0,
+      "controle": 62.0,
+      "comercio": 82.0,
+      "religiao": 2.0,
+      "moral": 4.0,
+      "ecologia": 38.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 18.0,
+      "poder": 70.0,
+      "imigracao": 96.0,
+      "geopolitica": 54.0,
+      "soberania": 68.0,
+      "economia": 44.0,
+      "controle": 62.0,
+      "comercio": 82.0,
+      "religiao": 2.0,
+      "moral": 4.0,
+      "ecologia": 38.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "Líder do movimento Groyper e do programa America First; readmitido no X e entrevistado por Tucker Carlson em outubro de 2025, rompeu abertamente com a gestão Trump em 2026 pedindo abstenção nas midterms e apoiando John McEntee para 2028, mantendo nacionalismo branco cristão e rejeição à democracia liberal.",
+      "en": "Leader of the Groyper movement and America First livestream; reinstated on X and interviewed by Tucker Carlson in October 2025, he broke openly with the Trump administration in 2026, urging followers not to vote in the midterms and backing John McEntee for 2028 while promoting Christian white nationalism."
+    },
+    "evidence": [
+      {
+        "title": "Nick Fuentes — Groyper Movement and 2025–2026 Political Record",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Nick_Fuentes"
+      },
+      {
+        "title": "Nick Fuentes Re-enters Right-Wing Mainstream Debate After X Return and Carlson Interview",
+        "institution": "The Washington Post",
+        "year": 2025,
+        "url": "https://www.washingtonpost.com/politics/"
+      }
+    ]
+  },
+  {
+    "id": "rui-costa-pimenta",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 36.0,
+      "poder": 48.0,
+      "imigracao": 26.0,
+      "geopolitica": 62.0,
+      "soberania": 58.0,
+      "economia": 78.0,
+      "controle": 76.0,
+      "comercio": 76.0,
+      "religiao": 78.0,
+      "moral": 42.0,
+      "ecologia": 48.0,
+      "tecnociencia": 66.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 78.0,
+      "poder": 14.0,
+      "imigracao": 24.0,
+      "geopolitica": 34.0,
+      "soberania": 54.0,
+      "economia": 95.0,
+      "controle": 88.0,
+      "comercio": 76.0,
+      "religiao": 78.0,
+      "moral": 54.0,
+      "ecologia": 50.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente do PCO desde 1995, prega estatização total, extinção da PM e armamento popular; na prática, dirige a legenda de modo centralizado usando fundos públicos (alvo da Operação Causa Própria da PF em 2026), critica o identitarismo e encontrou-se com lideranças do Hamas em Doha (2024), gerando pedidos de cassação no TSE.",
+      "en": "PCO president since 1995 who advocates full nationalization, abolishing military police, and armed militias; in practice leads the party tightly while relying on public party funds (targeted by the 2026 PF Operação Causa Própria probe), attacks identity politics, and met Hamas leaders in Doha (2024), sparking TSE deregistration petitions."
+    },
+    "evidence": [
+      {
+        "title": "STF — Decisões e Procedimentos Envolvendo Rui Costa Pimenta e o PCO",
+        "institution": "Supremo Tribunal Federal (STF)",
+        "year": 2026,
+        "url": "https://portal.stf.jus.br/"
+      },
+      {
+        "title": "Encontro com Hamas no Catar e Pedidos de Cassação do PCO no TSE",
+        "institution": "UOL Notícias",
+        "year": 2024,
+        "url": "https://noticias.uol.com.br/"
+      }
+    ]
+  },
+  {
+    "id": "charlie-kirk",
+    "practiceVector": {
+      "estrutura": 68.0,
+      "representacao": 60.0,
+      "poder": 46.0,
+      "imigracao": 82.0,
+      "geopolitica": 64.0,
+      "soberania": 68.0,
+      "economia": 24.0,
+      "controle": 28.0,
+      "comercio": 76.0,
+      "religiao": 10.0,
+      "moral": 10.0,
+      "ecologia": 34.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 68.0,
+      "representacao": 68.0,
+      "poder": 42.0,
+      "imigracao": 80.0,
+      "geopolitica": 62.0,
+      "soberania": 66.0,
+      "economia": 18.0,
+      "controle": 22.0,
+      "comercio": 72.0,
+      "religiao": 8.0,
+      "moral": 8.0,
+      "ecologia": 36.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Cofundador da Turning Point USA (2012), migrou do livre mercado tradicional para o nacionalismo econômico tarifário aliado a Trump, apoiando contestações à eleição de 2020 e ativismo cristão conservador em campi; foi assassinado em 10 de setembro de 2025 na Utah Valley University, sendo sucedido pela viúva Erika Kirk.",
+      "en": "Co-founder of Turning Point USA (2012) who shifted from conventional free-market rhetoric toward Trump-aligned economic nationalism and tariffs, backing 2020 election challenges and Christian conservative campus organizing; assassinated on September 10, 2025 at Utah Valley University and succeeded by his widow Erika Kirk."
+    },
+    "evidence": [
+      {
+        "title": "Charlie Kirk — Turning Point USA and September 2025 Assassination",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Charlie_Kirk"
+      },
+      {
+        "title": "Killing of Charlie Kirk at Utah Valley University and Memorial",
+        "institution": "PBS NewsHour",
+        "year": 2025,
+        "url": "https://www.pbs.org/newshour/"
+      }
+    ]
+  },
+  {
+    "id": "luis-carlos-prestes",
+    "practiceVector": {
+      "estrutura": 20.0,
+      "representacao": 24.0,
+      "poder": 76.0,
+      "imigracao": 24.0,
+      "geopolitica": 52.0,
+      "soberania": 42.0,
+      "economia": 88.0,
+      "controle": 82.0,
+      "comercio": 72.0,
+      "religiao": 82.0,
+      "moral": 44.0,
+      "ecologia": 34.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 42.0,
+      "poder": 68.0,
+      "imigracao": 24.0,
+      "geopolitica": 46.0,
+      "soberania": 54.0,
+      "economia": 88.0,
+      "controle": 82.0,
+      "comercio": 72.0,
+      "religiao": 82.0,
+      "moral": 44.0,
+      "ecologia": 34.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Comandou a Coluna Prestes nos anos 1920, aderiu ao marxismo-leninismo e liderou o levante armado de 1935 (Intentona Comunista); preso no Estado Novo e eleito senador em 1945, conduziu o PCB sob rígido alinhamento stalinista e soviético por décadas até romper com o partido em 1980.",
+      "en": "Led the Coluna Prestes march in the 1920s, embraced Marxism-Leninism, and commanded the failed 1935 armed uprising; jailed under the Estado Novo and elected senator in 1945, he led the Brazilian Communist Party (PCB) under strict Stalinist and Soviet alignment until breaking with it in 1980."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Verbete Luís Carlos Prestes",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Senado Federal — Histórico Parlamentar de Luís Carlos Prestes",
+        "institution": "Senado Federal",
+        "year": 2024,
+        "url": "https://www25.senado.leg.br/"
+      }
+    ]
+  },
+  {
+    "id": "tiradentes",
+    "practiceVector": {
+      "estrutura": 78.0,
+      "representacao": 72.0,
+      "poder": 36.0,
+      "imigracao": 52.0,
+      "geopolitica": 56.0,
+      "soberania": 68.0,
+      "economia": 48.0,
+      "controle": 58.0,
+      "comercio": 78.0,
+      "religiao": 16.0,
+      "moral": 16.0,
+      "ecologia": 38.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 80.0,
+      "representacao": 74.0,
+      "poder": 28.0,
+      "imigracao": 54.0,
+      "geopolitica": 56.0,
+      "soberania": 64.0,
+      "economia": 50.0,
+      "controle": 60.0,
+      "comercio": 82.0,
+      "religiao": 14.0,
+      "moral": 12.0,
+      "ecologia": 36.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Alferes e dentista que divulgou ativamente a Inconfidência Mineira (1789) contra a derrama e o monopólio colonial português; embora inspirada na independência americana e no fomento a manufaturas e universidade, a conspiração refletia interesses de elites locais e não decidiu a abolição imediata da escravidão.",
+      "en": "Ensign and dentist who actively propagated the 1789 Inconfidência Mineira plot against Portuguese colonial taxation (derrama) and trade monopolies. Inspired by U.S. independence and promoting local manufacturing and a university, the conspiracy nevertheless reflected elite interests and stopped short of immediate abolition."
+    },
+    "evidence": [
+      {
+        "title": "Tiradentes — Inconfidência Mineira and Brazilian Independence",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Tiradentes"
+      },
+      {
+        "title": "Arquivo Nacional — Autos da Devassa da Inconfidência Mineira",
+        "institution": "Arquivo Nacional (Brasil)",
+        "year": 2024,
+        "url": "https://www.gov.br/arquivonacional/pt-br"
+      }
+    ]
+  }
+]

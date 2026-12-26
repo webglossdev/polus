@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "isaac-newton",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 34,
+      "poder": 84,
+      "imigracao": 68,
+      "geopolitica": 56,
+      "soberania": 68,
+      "economia": 30,
+      "controle": 56,
+      "comercio": 66,
+      "religiao": 28,
+      "moral": 26,
+      "ecologia": 26,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 40,
+      "poder": 58,
+      "imigracao": 66,
+      "geopolitica": 48,
+      "soberania": 62,
+      "economia": 32,
+      "controle": 46,
+      "comercio": 60,
+      "religiao": 42,
+      "moral": 30,
+      "ecologia": 30,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Físico e matemático inglês que revolucionou a mecânica clássica, mas exerceu autoridade rigorosa como Warden e Master da Casa da Moeda (1696–1727), montando rede de informantes para processar falsificadores como William Chaloner até a execução por alta traição. Presidiu a Royal Society com centralismo e manteve conformidade anglicana externa apesar de convicções antitrinitaristas secretas.",
+      "en": "English physicist and mathematician who founded classical mechanics, yet exercised ruthless state authority as Warden and Master of the Royal Mint (1696–1727), running an informant network to prosecute counterfeiters such as William Chaloner to execution for high treason. He presided over the Royal Society rigidly and conformed outwardly to Anglicanism despite private anti-Trinitarian beliefs."
+    },
+    "evidence": [
+      {
+        "title": "William Chaloner and Isaac Newton at the Royal Mint",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/William_Chaloner"
+      },
+      {
+        "title": "Newton at the Mint — The Great Recoinage",
+        "institution": "American Physical Society",
+        "year": 2024,
+        "url": "https://www.aps.org/apsnews/2023/02/newton-royal-mint-counterfeiters"
+      }
+    ]
+  },
+  {
+    "id": "einstein",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 78,
+      "poder": 24,
+      "imigracao": 16,
+      "geopolitica": 36,
+      "soberania": 30,
+      "economia": 72,
+      "controle": 66,
+      "comercio": 28,
+      "religiao": 82,
+      "moral": 76,
+      "ecologia": 54,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 82,
+      "poder": 18,
+      "imigracao": 14,
+      "geopolitica": 12,
+      "soberania": 22,
+      "economia": 80,
+      "controle": 72,
+      "comercio": 26,
+      "religiao": 84,
+      "moral": 78,
+      "ecologia": 56,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Físico refugiado do nazismo que combinou defesa retórica do pacifismo absoluto, do governo mundial e do socialismo democrático ('Why Socialism?', 1949; Manifesto Russell-Einstein, 1955) com a decisão prática de assinar a carta de Szilard a Roosevelt em agosto de 1939, alertando para a fissão nuclear alemã e impulsionando o início do Projeto Manhattan.",
+      "en": "Refugee physicist from Nazism who combined outspoken rhetoric for pacifism, world government, and democratic socialism ('Why Socialism?', 1949; Russell–Einstein Manifesto, 1955) with the consequential action of signing Leo Szilard's August 1939 letter to President Roosevelt warning of German fission research and catalyzing the Manhattan Project."
+    },
+    "evidence": [
+      {
+        "title": "Einstein–Szilard letter (1939)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Einstein%E2%80%93Szilard_letter"
+      },
+      {
+        "title": "Why Socialism? (May 1949)",
+        "institution": "Monthly Review",
+        "year": 2024,
+        "url": "https://monthlyreview.org/2009/05/01/why-socialism/"
+      }
+    ]
+  },
+  {
+    "id": "nikola-tesla",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 60,
+      "poder": 42,
+      "imigracao": 24,
+      "geopolitica": 28,
+      "soberania": 28,
+      "economia": 52,
+      "controle": 42,
+      "comercio": 28,
+      "religiao": 72,
+      "moral": 50,
+      "ecologia": 38,
+      "tecnociencia": 86
+    },
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 64,
+      "poder": 38,
+      "imigracao": 22,
+      "geopolitica": 22,
+      "soberania": 24,
+      "economia": 62,
+      "controle": 48,
+      "comercio": 24,
+      "religiao": 74,
+      "moral": 52,
+      "ecologia": 42,
+      "tecnociencia": 90
+    },
+    "practiceSummary": {
+      "pt": "Engenheiro e inventor sérvio-americano que viabilizou a corrente alternada e defendeu energia sem fio acessível como instrumento de paz e progresso universal. Na prática, dependeu de grandes financiadores industriais (Westinghouse, J. P. Morgan) e da proteção de patentes para desenvolver seus projetos, equilibrando idealismo tecnocientífico com realidades comerciais.",
+      "en": "Serbian-American engineer and inventor who pioneered alternating current and championed universal wireless energy as a path to peace and human uplift. In practice, he relied on industrial financiers (Westinghouse, J. P. Morgan) and patent licensing to fund his laboratories, blending technoscientific utopianism with commercial realities."
+    },
+    "evidence": [
+      {
+        "title": "Nikola Tesla — Biography, Inventions & Legacy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+      },
+      {
+        "title": "Nikola Tesla — American Inventor and Engineer",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Nikola-Tesla"
+      }
+    ]
+  },
+  {
+    "id": "alan-turing",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 72,
+      "poder": 20,
+      "imigracao": 20,
+      "geopolitica": 48,
+      "soberania": 42,
+      "economia": 66,
+      "controle": 60,
+      "comercio": 32,
+      "religiao": 90,
+      "moral": 76,
+      "ecologia": 38,
+      "tecnociencia": 94
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 74,
+      "poder": 16,
+      "imigracao": 18,
+      "geopolitica": 32,
+      "soberania": 34,
+      "economia": 68,
+      "controle": 58,
+      "comercio": 30,
+      "religiao": 92,
+      "moral": 78,
+      "ecologia": 40,
+      "tecnociencia": 94
+    },
+    "practiceSummary": {
+      "pt": "Matemático e lógico britânico que lançou as bases da computação e da inteligência artificial; em tempo de guerra, serviu ao esforço militar aliado decifrando a cifra Enigma em Bletchley Park. Secular e racionalista, foi perseguido pelo Estado britânico em 1952 por homossexualidade e submetido a castração química, morrendo em 1954 e sendo perdoado apenas em 2013.",
+      "en": "British mathematician and logician who founded computer science and artificial intelligence; in wartime he served Allied military intelligence by breaking the Enigma cipher at Bletchley Park. Thoroughly secular and rationalist, he was prosecuted by the British state in 1952 for homosexuality and chemically castrated, dying in 1954 before a posthumous royal pardon in 2013."
+    },
+    "evidence": [
+      {
+        "title": "Alan Turing — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/turing/"
+      },
+      {
+        "title": "Alan Turing — Bletchley Park & Legacy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Alan_Turing"
+      }
+    ]
+  },
+  {
+    "id": "robert-oppenheimer",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 52,
+      "poder": 66,
+      "imigracao": 20,
+      "geopolitica": 72,
+      "soberania": 58,
+      "economia": 52,
+      "controle": 68,
+      "comercio": 28,
+      "religiao": 82,
+      "moral": 70,
+      "ecologia": 38,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 68,
+      "poder": 42,
+      "imigracao": 18,
+      "geopolitica": 28,
+      "soberania": 28,
+      "economia": 58,
+      "controle": 62,
+      "comercio": 26,
+      "religiao": 84,
+      "moral": 74,
+      "ecologia": 46,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Físico teórico americano que dirigiu o Laboratório de Los Alamos no Projeto Manhattan, entregando as primeiras armas nucleares usadas em Hiroshima e Nagasaki. Após a guerra, divergiu da própria prática militarista ao presidir o Comitê Consultivo Geral da AEC, opondo-se à bomba de hidrogênio e defendendo controle internacional — o que motivou a cassação de sua credencial em 1954 (anulada em 2022).",
+      "en": "American theoretical physicist who directed the Los Alamos Laboratory during the Manhattan Project, building the first atomic bombs used on Hiroshima and Nagasaki. After the war, he diverged from his wartime role by chairing the AEC General Advisory Committee, opposing the hydrogen bomb, and advocating international arms control—prompting his 1954 clearance revocation (vacated in 2022)."
+    },
+    "evidence": [
+      {
+        "title": "Oppenheimer security hearing (1954)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Oppenheimer_security_hearing"
+      },
+      {
+        "title": "Secretary Granholm Statement on DOE Order Vacating 1954 Decision",
+        "institution": "U.S. Department of Energy",
+        "year": 2022,
+        "url": "https://www.energy.gov/articles/secretary-granholm-statement-doe-order-vacating-1954-decision-j-robert-oppenheimer"
+      }
+    ]
+  },
+  {
+    "id": "richard-rasmussen",
+    "practiceVector": {
+      "estrutura": 60,
+      "representacao": 56,
+      "poder": 48,
+      "imigracao": 54,
+      "geopolitica": 56,
+      "soberania": 62,
+      "economia": 26,
+      "controle": 26,
+      "comercio": 42,
+      "religiao": 42,
+      "moral": 30,
+      "ecologia": 28,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 58,
+      "poder": 44,
+      "imigracao": 52,
+      "geopolitica": 52,
+      "soberania": 58,
+      "economia": 30,
+      "controle": 30,
+      "comercio": 40,
+      "religiao": 44,
+      "moral": 34,
+      "ecologia": 42,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Biólogo e apresentador brasileiro nomeado embaixador do ecoturismo pela Embratur no governo Bolsonaro (2019), e candidato a deputado federal por SP pelo MDB em 2026 (suplente com 50.968 votos). Embora adote retórica de conservação via ecoturismo, apoiou a tese do 'boi bombeiro', defendeu criadores de fauna e produtores rurais e criticou ONGs e a fiscalização do Ibama.",
+      "en": "Brazilian biologist and TV host appointed Embratur ecotourism ambassador under President Bolsonaro (2019) and MDB candidate for Federal Deputy in São Paulo in 2026 (alternate with 50,968 votes). While framing his stance as conservation through ecotourism, he backed the 'firefighter cattle' thesis, defended wildlife breeders and rural producers, and criticized NGOs and IBAMA enforcement."
+    },
+    "evidence": [
+      {
+        "title": "Richard Rasmussen — Biografia e Atuação Pública",
+        "institution": "Wikipédia em Português",
+        "year": 2026,
+        "url": "https://pt.wikipedia.org/wiki/Richard_Rasmussen"
+      },
+      {
+        "title": "Especialistas rebatem vídeo sobre 'boi bombeiro' no Pantanal",
+        "institution": "((o))eco",
+        "year": 2024,
+        "url": "https://oeco.org.br/noticias/especialistas-rebatem-video-que-chama-gado-de-boi-bombeiro-no-pantanal/"
+      }
+    ]
+  },
+  {
+    "id": "machado-de-assis",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 52,
+      "poder": 44,
+      "imigracao": 36,
+      "geopolitica": 28,
+      "soberania": 38,
+      "economia": 58,
+      "controle": 56,
+      "comercio": 32,
+      "religiao": 62,
+      "moral": 48,
+      "ecologia": 48,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 56,
+      "poder": 34,
+      "imigracao": 34,
+      "geopolitica": 24,
+      "soberania": 34,
+      "economia": 52,
+      "controle": 48,
+      "comercio": 30,
+      "religiao": 70,
+      "moral": 56,
+      "ecologia": 50,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Principal escritor brasileiro, fundador e primeiro presidente da Academia Brasileira de Letras (1897), manteve carreira disciplinada como funcionário público no Ministério da Fazenda e da Agricultura. Embora discreto na militância partidária, sua ficção e crônicas expuseram com ironia corrosiva a escravidão (ex.: 'Pai contra Mãe'), o dogmatismo religioso e o cientificismo da elite do Segundo Reinado.",
+      "en": "Brazil's foremost writer, founder and first president of the Brazilian Academy of Letters (1897), who pursued a disciplined civil service career in the Ministries of Finance and Agriculture. Though restrained in overt party activism, his fiction and chronicles sharply satirized slavery (e.g., 'Pai contra Mãe'), religious dogma, and elite scientism during the Second Reign."
+    },
+    "evidence": [
+      {
+        "title": "Machado de Assis — Biografia",
+        "institution": "Academia Brasileira de Letras",
+        "year": 2025,
+        "url": "https://www.academia.org.br/academicos/machado-de-assis/biografia"
+      },
+      {
+        "title": "Machado de Assis — Funcionário Público e Escritor",
+        "institution": "Wikipédia em Português",
+        "year": 2025,
+        "url": "https://pt.wikipedia.org/wiki/Machado_de_Assis"
+      }
+    ]
+  },
+  {
+    "id": "santos-dumont",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 60,
+      "poder": 36,
+      "imigracao": 20,
+      "geopolitica": 12,
+      "soberania": 24,
+      "economia": 46,
+      "controle": 40,
+      "comercio": 18,
+      "religiao": 52,
+      "moral": 60,
+      "ecologia": 38,
+      "tecnociencia": 86
+    },
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 62,
+      "poder": 34,
+      "imigracao": 20,
+      "geopolitica": 8,
+      "soberania": 20,
+      "economia": 48,
+      "controle": 38,
+      "comercio": 16,
+      "religiao": 54,
+      "moral": 62,
+      "ecologia": 40,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Inventor e pioneiro da aviação brasileiro que voou o 14-bis em Paris (1906) e colocou seus projetos aeronáuticos em domínio público, rejeitando monopólios de patentes. Pacifista convicto, angustiou-se com o uso militar do avião na Primeira Guerra Mundial e apelou oficialmente à Liga das Nações (1926) pela proibição do uso bélico de aeronaves.",
+      "en": "Brazilian aviation pioneer who flew the 14-bis in Paris (1906) and placed his aircraft designs in the public domain, rejecting patent monopolies. A committed pacifist, he was deeply distressed by military aviation in World War I and formally petitioned the League of Nations (1926) to ban aircraft as weapons of war."
+    },
+    "evidence": [
+      {
+        "title": "Alberto Santos-Dumont — Biografia e Legado",
+        "institution": "Wikipédia em Português",
+        "year": 2025,
+        "url": "https://pt.wikipedia.org/wiki/Alberto_Santos-Dumont"
+      },
+      {
+        "title": "Santos-Dumont e a aviação em domínio público",
+        "institution": "Força Aérea Brasileira",
+        "year": 2024,
+        "url": "https://www.fab.mil.br/noticias/mostra/41118/"
+      }
+    ]
+  },
+  {
+    "id": "dostoievski",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 22,
+      "poder": 56,
+      "imigracao": 78,
+      "geopolitica": 80,
+      "soberania": 82,
+      "economia": 58,
+      "controle": 64,
+      "comercio": 72,
+      "religiao": 4,
+      "moral": 12,
+      "ecologia": 56,
+      "tecnociencia": 20
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 26,
+      "poder": 52,
+      "imigracao": 80,
+      "geopolitica": 82,
+      "soberania": 82,
+      "economia": 60,
+      "controle": 66,
+      "comercio": 74,
+      "religiao": 2,
+      "moral": 10,
+      "ecologia": 58,
+      "tecnociencia": 18
+    },
+    "practiceSummary": {
+      "pt": "Romancista russo que na juventude integrou o círculo socialista Petrashevski e foi condenado a trabalhos forçados na Sibéria, mas converteu-se ao cristianismo ortodoxo, ao eslavofilismo e à defesa da autocracia czarista. Em 'Os Demônios' e 'Diário de um Escritor', combateu o niilismo, o ateísmo e o racionalismo ocidental.",
+      "en": "Russian novelist who joined the socialist Petrashevsky Circle in his youth and endured Siberian penal servitude, later converting to Russian Orthodoxy, Slavophilism, and defense of tsarist autocracy. In 'Demons' and 'A Writer's Diary', he attacked nihilism, atheism, and Western rationalism."
+    },
+    "evidence": [
+      {
+        "title": "Fyodor Dostoevsky — Biography & Thought",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Fyodor-Dostoyevsky"
+      },
+      {
+        "title": "Fyodor Dostoevsky — Political and Religious Views",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+      }
+    ]
+  },
+  {
+    "id": "thomas-edison",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 54,
+      "poder": 56,
+      "imigracao": 60,
+      "geopolitica": 48,
+      "soberania": 56,
+      "economia": 24,
+      "controle": 54,
+      "comercio": 66,
+      "religiao": 84,
+      "moral": 28,
+      "ecologia": 22,
+      "tecnociencia": 88
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 60,
+      "poder": 48,
+      "imigracao": 58,
+      "geopolitica": 44,
+      "soberania": 52,
+      "economia": 22,
+      "controle": 28,
+      "comercio": 44,
+      "religiao": 86,
+      "moral": 32,
+      "ecologia": 26,
+      "tecnociencia": 90
+    },
+    "practiceSummary": {
+      "pt": "Inventor e empresário americano com mais de mil patentes e fundador da pesquisa industrial moderna em Menlo Park. Embora exaltasse a livre iniciativa e o livre-pensamento deísta, na prática recorreu a litígios agressivos de patentes, consolidação corporativa (General Electric) e à campanha pública de eletrocussão contra a corrente alternada de Tesla/Westinghouse na Guerra das Correntes.",
+      "en": "American inventor and entrepreneur holding over a thousand patents who pioneered industrial R&D at Menlo Park. Despite championing free enterprise and deist freethought, he relied in practice on aggressive patent litigation, corporate consolidation (General Electric), and a public electrocution campaign against Westinghouse/Tesla alternating current during the War of the Currents."
+    },
+    "evidence": [
+      {
+        "title": "War of the Currents — Edison vs. Westinghouse/Tesla",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/War_of_the_currents"
+      },
+      {
+        "title": "Thomas Edison — Patents, Business & Legacy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Thomas-Edison"
+      }
+    ]
+  },
+  {
+    "id": "franz-kafka",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 72,
+      "poder": 34,
+      "imigracao": 22,
+      "geopolitica": 18,
+      "soberania": 34,
+      "economia": 68,
+      "controle": 66,
+      "comercio": 44,
+      "religiao": 70,
+      "moral": 72,
+      "ecologia": 68,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 80,
+      "poder": 18,
+      "imigracao": 20,
+      "geopolitica": 14,
+      "soberania": 30,
+      "economia": 76,
+      "controle": 56,
+      "comercio": 42,
+      "religiao": 72,
+      "moral": 74,
+      "ecologia": 76,
+      "tecnociencia": 20
+    },
+    "practiceSummary": {
+      "pt": "Escritor judeu de Praga que trabalhou durante anos como funcionário do Instituto de Seguro de Acidentes dos Trabalhadores da Boêmia, integrando na prática a burocracia estatal que denunciava. Em 'O Processo' e 'O Castelo' expôs a opressão de autoridades opacas; simpatizava com o anarquismo tcheco, o vegetarianismo e o sionismo cultural.",
+      "en": "Prague Jewish writer who worked for years as a diligent clerk at the Workers' Accident Insurance Institute of Bohemia, participating practically in the state bureaucracy he depicted. In 'The Trial' and 'The Castle' he critiqued opaque authority; privately he sympathized with Czech anarchism, vegetarianism, and cultural Zionism."
+    },
+    "evidence": [
+      {
+        "title": "Franz Kafka — Biography & Political Sympathies",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Franz_Kafka"
+      },
+      {
+        "title": "Franz Kafka — Works & Literary Significance",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Franz-Kafka"
+      }
+    ]
+  },
+  {
+    "id": "galileu-galilei",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 26,
+      "poder": 54,
+      "imigracao": 52,
+      "geopolitica": 60,
+      "soberania": 56,
+      "economia": 38,
+      "controle": 54,
+      "comercio": 50,
+      "religiao": 22,
+      "moral": 22,
+      "ecologia": 30,
+      "tecnociencia": 86
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 30,
+      "poder": 40,
+      "imigracao": 50,
+      "geopolitica": 56,
+      "soberania": 54,
+      "economia": 40,
+      "controle": 48,
+      "comercio": 48,
+      "religiao": 44,
+      "moral": 28,
+      "ecologia": 30,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Físico e astrônomo toscano que fundou o método experimental moderno e defendeu o heliocentrismo copernicano sob patronato dos Médici. Católico, divergiu da própria autonomia epistêmica ao abjurar formalmente suas teses diante da Inquisição romana em 1633, passando os anos finais em prisão domiciliar sem romper com a Igreja.",
+      "en": "Tuscan physicist and astronomer who pioneered experimental science and defended Copernican heliocentrism under Medici patronage. A devout Catholic, he was forced in practice to formally abjure his astronomical claims before the Roman Inquisition in 1633, spending his final years under house arrest without breaking with the Church."
+    },
+    "evidence": [
+      {
+        "title": "Galileo Galilei — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/galileo/"
+      },
+      {
+        "title": "Galileo affair (1633)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Galileo_affair"
+      }
+    ]
+  },
+  {
+    "id": "augusto-cury",
+    "practiceVector": {
+      "estrutura": 54,
+      "representacao": 72,
+      "poder": 54,
+      "imigracao": 36,
+      "geopolitica": 36,
+      "soberania": 44,
+      "economia": 44,
+      "controle": 42,
+      "comercio": 36,
+      "religiao": 40,
+      "moral": 44,
+      "ecologia": 46,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 76,
+      "poder": 52,
+      "imigracao": 34,
+      "geopolitica": 34,
+      "soberania": 42,
+      "economia": 46,
+      "controle": 40,
+      "comercio": 36,
+      "religiao": 42,
+      "moral": 46,
+      "ecologia": 50,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Psiquiatra e escritor brasileiro, candidato à Presidência em 2026 pelo Avante (coligação Brasil dos Nossos Sonhos). Defende semipresidencialismo, fim da reeleição, reforma do STF (9 ministros com mandato de 8 anos), déficit fiscal zero, Banco do Empreendedor e políticas públicas de educação emocional e saúde mental.",
+      "en": "Brazilian psychiatrist and bestselling author running for President in 2026 under the Avante party (Brasil dos Nossos Sonhos coalition). His platform proposes semi-presidentialism, ending executive reelection, STF reform (9 justices with 8-year terms), zero fiscal deficit, an Entrepreneurs' Bank, and public emotional-education and mental-health programs."
+    },
+    "evidence": [
+      {
+        "title": "Augusto Cury — Biografia e Candidatura Presidencial de 2026",
+        "institution": "Wikipédia em Português",
+        "year": 2026,
+        "url": "https://pt.wikipedia.org/wiki/Augusto_Cury"
+      },
+      {
+        "title": "Plano de governo de Augusto Cury propõe semipresidencialismo e reformas no STF",
+        "institution": "Congresso em Foco",
+        "year": 2026,
+        "url": "https://www.congressoemfoco.com.br/"
+      }
+    ]
+  },
+  {
+    "id": "ernst-junger",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 42,
+      "poder": 42,
+      "imigracao": 60,
+      "geopolitica": 56,
+      "soberania": 68,
+      "economia": 56,
+      "controle": 68,
+      "comercio": 66,
+      "religiao": 58,
+      "moral": 42,
+      "ecologia": 58,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 28,
+      "poder": 62,
+      "imigracao": 64,
+      "geopolitica": 76,
+      "soberania": 72,
+      "economia": 62,
+      "controle": 74,
+      "comercio": 70,
+      "religiao": 54,
+      "moral": 40,
+      "ecologia": 54,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Veterano alemão da Primeira Guerra e expoente da Revolução Conservadora que exaltou a mobilização bélica e técnica em 'Tempestades de Aço' e 'O Trabalhador' (1932). Na prática, porém, recusou ingressar no Partido Nazista, publicou a alegoria antitotalitária 'Sobre os Penhascos de Mármore' (1939) e afastou-se do militarismo extremo no pós-guerra.",
+      "en": "German World War I veteran and Conservative Revolution figure who glorified martial and technical mobilization in 'Storm of Steel' and 'The Worker' (1932). In practice, however, he refused to join the Nazi Party, published the anti-totalitarian allegory 'On the Marble Cliffs' (1939), and moderated away from extreme militarism after 1945."
+    },
+    "evidence": [
+      {
+        "title": "Ernst Jünger — Biography & Relationship with Nazism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ernst_J%C3%BCnger"
+      },
+      {
+        "title": "Ernst Jünger — German Author",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Ernst-Junger"
+      }
+    ]
+  },
+  {
+    "id": "salvador-dali",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 14,
+      "poder": 72,
+      "imigracao": 72,
+      "geopolitica": 68,
+      "soberania": 56,
+      "economia": 18,
+      "controle": 22,
+      "comercio": 24,
+      "religiao": 18,
+      "moral": 30,
+      "ecologia": 26,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 30,
+      "poder": 48,
+      "imigracao": 64,
+      "geopolitica": 58,
+      "soberania": 48,
+      "economia": 22,
+      "controle": 26,
+      "comercio": 26,
+      "religiao": 36,
+      "moral": 58,
+      "ecologia": 30,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Pintor surrealista catalão que cultivou imagem de rebelde excêntrico e vanguarda estética, mas foi expulso do movimento surrealista por simpatias autoritárias. Na prática, acomodou-se e elogiou publicamente a ditadura de Franco e a monarquia espanhola, aderiu ao misticismo nuclear católico e explorou intensamente o mercado comercial da arte.",
+      "en": "Catalan surrealist painter who cultivated an avant-garde, eccentric rebel persona yet was expelled from the surrealist group over authoritarian sympathies. In practice, he accommodated and publicly praised Franco's dictatorship and the Spanish monarchy, embraced Catholic nuclear mysticism, and aggressively monetized his art in the commercial market."
+    },
+    "evidence": [
+      {
+        "title": "Salvador Dalí — Politics, Religion & Franco Regime",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+      },
+      {
+        "title": "Salvador Dalí — Spanish Artist",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Salvador-Dali"
+      }
+    ]
+  },
+  {
+    "id": "pablo-picasso",
+    "practiceVector": {
+      "estrutura": 42,
+      "representacao": 62,
+      "poder": 44,
+      "imigracao": 16,
+      "geopolitica": 28,
+      "soberania": 44,
+      "economia": 46,
+      "controle": 42,
+      "comercio": 32,
+      "religiao": 86,
+      "moral": 74,
+      "ecologia": 50,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 72,
+      "poder": 38,
+      "imigracao": 14,
+      "geopolitica": 22,
+      "soberania": 40,
+      "economia": 82,
+      "controle": 74,
+      "comercio": 58,
+      "religiao": 88,
+      "moral": 76,
+      "ecologia": 52,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Cofundador do cubismo e autor de 'Guernica', filiou-se ao Partido Comunista Francês em 1944, apoiou o movimento pela paz soviético e recusou retornar à Espanha de Franco. Há divergência marcante no eixo econômico: a militância comunista coexistiu com imensa fortuna privada acumulada pela venda de obras no mercado capitalista de arte e propriedades na Riviera Francesa.",
+      "en": "Co-founder of Cubism and painter of 'Guernica' who joined the French Communist Party in 1944, backed the Soviet-aligned peace movement, and refused to return to Francoist Spain. His economic axis shows sharp divergence: communist affiliation coexisted with immense personal wealth amassed in the capitalist art market and French Riviera estates."
+    },
+    "evidence": [
+      {
+        "title": "Pablo Picasso — Political Views & Communist Party Membership",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+      },
+      {
+        "title": "Pablo Picasso — Spanish Painter",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Pablo-Picasso"
+      }
+    ]
+  },
+  {
+    "id": "victor-gao",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 14,
+      "poder": 88,
+      "imigracao": 70,
+      "geopolitica": 76,
+      "soberania": 82,
+      "economia": 66,
+      "controle": 78,
+      "comercio": 34,
+      "religiao": 80,
+      "moral": 40,
+      "ecologia": 28,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 34,
+      "poder": 72,
+      "imigracao": 64,
+      "geopolitica": 58,
+      "soberania": 60,
+      "economia": 62,
+      "controle": 70,
+      "comercio": 30,
+      "religiao": 78,
+      "moral": 42,
+      "ecologia": 32,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Ex-intérprete de Deng Xiaoping e vice-presidente do think tank CCG em Pequim; na mídia internacional adota enquadramento multilateralista e de diálogo, mas atua consistentemente como defensor do regime de partido único do PCC, da Lei de Segurança Nacional de Hong Kong, da unificação de Taiwan (inclusive pela força) e da tese de que a OTAN provocou a guerra na Ucrânia.",
+      "en": "Former interpreter for Deng Xiaoping and vice president of Beijing's Center for China and Globalization (CCG); in Western media he frames himself around multilateral dialogue, yet consistently defends CCP one-party rule, Hong Kong's National Security Law, Taiwan unification by any means including force, and the claim that NATO caused the Ukraine war."
+    },
+    "evidence": [
+      {
+        "title": "Victor Gao — Biography & Political Positions",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Victor_Gao"
+      },
+      {
+        "title": "Victor Gao — Vice President Profile",
+        "institution": "Center for China and Globalization (CCG)",
+        "year": 2024,
+        "url": "https://en.ccg.org.cn/"
+      }
+    ]
+  },
+  {
+    "id": "james-cook",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 46,
+      "poder": 62,
+      "imigracao": 50,
+      "geopolitica": 66,
+      "soberania": 72,
+      "economia": 40,
+      "controle": 42,
+      "comercio": 52,
+      "religiao": 48,
+      "moral": 28,
+      "ecologia": 28,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 50,
+      "poder": 52,
+      "imigracao": 46,
+      "geopolitica": 56,
+      "soberania": 64,
+      "economia": 42,
+      "controle": 38,
+      "comercio": 48,
+      "religiao": 48,
+      "moral": 30,
+      "ecologia": 32,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Oficial da Marinha britânica e cartógrafo do Iluminismo que conduziu três expedições científicas ao Pacífico, mapeou a Nova Zelândia e a costa leste da Austrália e combateu o escorbuto. Na prática, exerceu disciplina naval estrita e expansionismo imperial ao reivindicar territórios em nome da Coroa britânica, morrendo em confronto com havaianos em 1779.",
+      "en": "British Royal Navy officer and Enlightenment cartographer who led three scientific voyages to the Pacific, charted New Zealand and eastern Australia, and combated scurvy. In practice, he enforced strict naval discipline and imperial expansion by claiming territories for the British Crown, dying in a confrontation with Hawaiians in 1779."
+    },
+    "evidence": [
+      {
+        "title": "James Cook — Voyages & Imperial Legacy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/James_Cook"
+      },
+      {
+        "title": "James Cook — British Naval Officer and Explorer",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/James-Cook"
+      }
+    ]
+  },
+  {
+    "id": "dante-alighieri",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 26,
+      "poder": 64,
+      "imigracao": 54,
+      "geopolitica": 46,
+      "soberania": 48,
+      "economia": 48,
+      "controle": 62,
+      "comercio": 42,
+      "religiao": 16,
+      "moral": 16,
+      "ecologia": 42,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 30,
+      "poder": 58,
+      "imigracao": 52,
+      "geopolitica": 42,
+      "soberania": 46,
+      "economia": 50,
+      "controle": 60,
+      "comercio": 40,
+      "religiao": 30,
+      "moral": 18,
+      "ecologia": 44,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Poeta florentino e dirigente municipal da facção guelfa branca, exilado após a derrota em Florença (1302). Em 'De Monarchia' defendeu a separação entre o poder temporal de um imperador universal e a autoridade espiritual do papado, embora a cosmovisão moral e política de 'A Divina Comédia' permanecesse profundamente enraizada no catolicismo medieval.",
+      "en": "Florentine poet and municipal magistrate of the White Guelph faction, exiled after Florence's factional defeat (1302). In 'De Monarchia' he argued for separating a universal secular emperor's temporal rule from papal authority, even while 'The Divine Comedy' remained deeply rooted in medieval Catholic moral cosmology."
+    },
+    "evidence": [
+      {
+        "title": "Dante Alighieri — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/dante/"
+      },
+      {
+        "title": "De Monarchia — Political Treatise",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/De_Monarchia"
+      }
+    ]
+  },
+  {
+    "id": "linus-torvalds",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 54,
+      "poder": 34,
+      "imigracao": 28,
+      "geopolitica": 38,
+      "soberania": 34,
+      "economia": 34,
+      "controle": 28,
+      "comercio": 26,
+      "religiao": 86,
+      "moral": 64,
+      "ecologia": 44,
+      "tecnociencia": 90
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 56,
+      "poder": 30,
+      "imigracao": 26,
+      "geopolitica": 34,
+      "soberania": 32,
+      "economia": 42,
+      "controle": 26,
+      "comercio": 24,
+      "religiao": 88,
+      "moral": 66,
+      "ecologia": 44,
+      "tecnociencia": 90
+    },
+    "practiceSummary": {
+      "pt": "Engenheiro de software finlandês-americano, criador do kernel Linux (1991) e do Git (2005). Defende pragmaticamente o código aberto como 'justiça técnica' e manteve o Linux estritamente sob a licença GPLv2 (rejeitando a politização da GPLv3), apoiando sua manutenção pela Linux Foundation financiada por grandes corporações de tecnologia.",
+      "en": "Finnish-American software engineer who created the Linux kernel (1991) and Git (2005). He pragmatically defends open source as technical fairness rather than ideology, kept Linux strictly under GPLv2 (rejecting GPLv3's DRM/political clauses), and works under the corporate-funded Linux Foundation umbrella."
+    },
+    "evidence": [
+      {
+        "title": "Linus Torvalds — Open Source Philosophy & GPLv2",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Linus_Torvalds"
+      },
+      {
+        "title": "Linux Foundation — Governance & Kernel Support",
+        "institution": "The Linux Foundation",
+        "year": 2025,
+        "url": "https://www.linuxfoundation.org/"
+      }
+    ]
+  },
+  {
+    "id": "pier-paolo-pasolini",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 82,
+      "poder": 26,
+      "imigracao": 24,
+      "geopolitica": 22,
+      "soberania": 48,
+      "economia": 80,
+      "controle": 74,
+      "comercio": 72,
+      "religiao": 48,
+      "moral": 48,
+      "ecologia": 72,
+      "tecnociencia": 20
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 86,
+      "poder": 22,
+      "imigracao": 22,
+      "geopolitica": 18,
+      "soberania": 46,
+      "economia": 84,
+      "controle": 76,
+      "comercio": 74,
+      "religiao": 52,
+      "moral": 46,
+      "ecologia": 76,
+      "tecnociencia": 16
+    },
+    "practiceSummary": {
+      "pt": "Poeta, escritor e cineasta marxista italiano que defendeu a língua e autonomia cultural friulana e denunciou o consumismo capitalista como 'genocídio antropológico'. Perseguido judicialmente por sua homossexualidade, rompeu com ortodoxias progressistas ao opor-se publicamente à legalização do aborto e ao criticar a modernização industrial.",
+      "en": "Italian Marxist poet, writer, and filmmaker who championed Friulian regional culture and denounced consumer capitalism as 'anthropological genocide.' Prosecuted over his homosexuality, he defied progressive orthodoxy by publicly opposing abortion legalization and fiercely critiquing industrial modernization."
+    },
+    "evidence": [
+      {
+        "title": "Pier Paolo Pasolini — Politics & Cultural Criticism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Pier_Paolo_Pasolini"
+      },
+      {
+        "title": "Pier Paolo Pasolini — Italian Filmmaker and Author",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Pier-Paolo-Pasolini"
+      }
+    ]
+  },
+  {
+    "id": "eduard-limonov",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 38,
+      "poder": 58,
+      "imigracao": 76,
+      "geopolitica": 84,
+      "soberania": 86,
+      "economia": 78,
+      "controle": 76,
+      "comercio": 76,
+      "religiao": 72,
+      "moral": 54,
+      "ecologia": 42,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 62,
+      "poder": 32,
+      "imigracao": 76,
+      "geopolitica": 82,
+      "soberania": 82,
+      "economia": 82,
+      "controle": 78,
+      "comercio": 76,
+      "religiao": 74,
+      "moral": 60,
+      "ecologia": 44,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Escritor russo e fundador do Partido Nacional-Bolchevique (NBP), que fundiu socialismo estatista, expansionismo imperial russo e rebeldia cultural. Embora tenha se oposto nas ruas à repressão doméstica de Putin e reclamado liberdades civis, apoiou na prática a anexação da Crimeia e forças separatistas armadas no Donbass.",
+      "en": "Russian writer and founder of the National Bolshevik Party (NBP), fusing state socialism, Russian imperial expansionism, and countercultural rebellion. Although he protested Putin's domestic repression and invoked civil liberties, in practice he backed the annexation of Crimea and armed separatist forces in the Donbas."
+    },
+    "evidence": [
+      {
+        "title": "Eduard Limonov — Biography & National Bolshevik Party",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Eduard_Limonov"
+      },
+      {
+        "title": "National Bolshevik Party — Ideology & History",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/National_Bolshevik_Party"
+      }
+    ]
+  },
+  {
+    "id": "hugh-macdiarmid",
+    "practiceVector": {
+      "estrutura": 76,
+      "representacao": 52,
+      "poder": 48,
+      "imigracao": 36,
+      "geopolitica": 46,
+      "soberania": 44,
+      "economia": 78,
+      "controle": 68,
+      "comercio": 48,
+      "religiao": 80,
+      "moral": 66,
+      "ecologia": 50,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 56,
+      "poder": 44,
+      "imigracao": 34,
+      "geopolitica": 44,
+      "soberania": 40,
+      "economia": 84,
+      "controle": 72,
+      "comercio": 48,
+      "religiao": 82,
+      "moral": 68,
+      "ecologia": 52,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Poeta escocês central do Renascimento Escocês, cofundador do movimento nacionalista moderno e membro intermitente do Partido Comunista da Grã-Bretanha. Conciliou na obra e na militância a defesa da independência cultural e política da Escócia com o socialismo revolucionário e o internacionalismo marxista.",
+      "en": "Central Scottish poet of the Scottish Renaissance, co-founder of modern Scottish nationalism, and sometime member of the Communist Party of Great Britain. Across his writing and activism he fused Scottish cultural and political independence with revolutionary socialism and Marxist internationalism."
+    },
+    "evidence": [
+      {
+        "title": "Hugh MacDiarmid — Biography & Political Activism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Hugh_MacDiarmid"
+      },
+      {
+        "title": "Hugh MacDiarmid — Scottish Poet",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Hugh-MacDiarmid"
+      }
+    ]
+  },
+  {
+    "id": "filippo-brunelleschi",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 52,
+      "poder": 44,
+      "imigracao": 36,
+      "geopolitica": 32,
+      "soberania": 32,
+      "economia": 44,
+      "controle": 44,
+      "comercio": 28,
+      "religiao": 32,
+      "moral": 58,
+      "ecologia": 44,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 58,
+      "poder": 40,
+      "imigracao": 34,
+      "geopolitica": 28,
+      "soberania": 28,
+      "economia": 46,
+      "controle": 42,
+      "comercio": 26,
+      "religiao": 36,
+      "moral": 60,
+      "ecologia": 46,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Arquiteto e engenheiro florentino que concebeu a cúpula da Catedral de Santa Maria del Fiore e o Ospedale degli Innocenti. Atuando sob a república corporativa das guildas florentinas e para patronos eclesiásticos, aplicou matemática, mecânica e perspectiva linear à arquitetura renascentista.",
+      "en": "Florentine architect and engineer who conceived the dome of Florence Cathedral and the Ospedale degli Innocenti. Working within Florence's guild-republic institutions and for Church patrons, he applied mathematics, mechanics, and linear perspective to Renaissance architecture."
+    },
+    "evidence": [
+      {
+        "title": "Filippo Brunelleschi — Architecture & Engineering",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi"
+      },
+      {
+        "title": "Filippo Brunelleschi — Italian Architect",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Filippo-Brunelleschi"
+      }
+    ]
+  },
+  {
+    "id": "leonardo-da-vinci",
+    "practiceVector": {
+      "estrutura": 54,
+      "representacao": 28,
+      "poder": 56,
+      "imigracao": 52,
+      "geopolitica": 62,
+      "soberania": 44,
+      "economia": 32,
+      "controle": 34,
+      "comercio": 52,
+      "religiao": 30,
+      "moral": 38,
+      "ecologia": 52,
+      "tecnociencia": 86
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 34,
+      "poder": 36,
+      "imigracao": 48,
+      "geopolitica": 30,
+      "soberania": 40,
+      "economia": 34,
+      "controle": 32,
+      "comercio": 48,
+      "religiao": 38,
+      "moral": 48,
+      "ecologia": 62,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Polímata florentino cujos cadernos revelam observação empírica de anatomia, hidráulica e mecânica além de compaixão pelos animais (vegetarianismo). Na prática, porém, serviu às cortes autocráticas dos Sforza em Milão e atuou como engenheiro militar de César Bórgia projetando armas de cerco e fortificações.",
+      "en": "Florentine polymath whose notebooks reveal pioneering empirical studies of anatomy, hydraulics, and mechanics alongside compassion for animals (vegetarianism). In practice, however, he served autocratic patrons such as the Sforza in Milan and worked as Cesare Borgia's military engineer designing siege weapons and fortifications."
+    },
+    "evidence": [
+      {
+        "title": "Leonardo da Vinci — Notebooks, Patronage & Military Engineering",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+      },
+      {
+        "title": "Leonardo da Vinci — Italian Artist, Engineer, and Scientist",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Leonardo-da-Vinci"
+      }
+    ]
+  },
+  {
+    "id": "sandro-botticelli",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 44,
+      "poder": 54,
+      "imigracao": 38,
+      "geopolitica": 36,
+      "soberania": 38,
+      "economia": 46,
+      "controle": 50,
+      "comercio": 28,
+      "religiao": 22,
+      "moral": 32,
+      "ecologia": 42,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 54,
+      "poder": 46,
+      "imigracao": 36,
+      "geopolitica": 32,
+      "soberania": 36,
+      "economia": 48,
+      "controle": 48,
+      "comercio": 26,
+      "religiao": 36,
+      "moral": 54,
+      "ecologia": 44,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Pintor florentino ligado à corte dos Médici, célebre por obras mitológicas humanistas como 'O Nascimento de Vênus' e 'A Primavera'. Na fase tardia, viveu sob o impacto da pregação moralizante e teocrática de Girolamo Savonarola, voltando-se para composições religiosas mais austeras e pietistas.",
+      "en": "Florentine painter associated with the Medici court, celebrated for humanist mythological works such as 'The Birth of Venus' and 'Primavera.' In his later career he worked under the influence of Girolamo Savonarola's moralizing religious revival, turning toward more austere devotional paintings."
+    },
+    "evidence": [
+      {
+        "title": "Sandro Botticelli — Medici Patronage & Savonarola Period",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+      },
+      {
+        "title": "Sandro Botticelli — Italian Painter",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Sandro-Botticelli"
+      }
+    ]
+  }
+]

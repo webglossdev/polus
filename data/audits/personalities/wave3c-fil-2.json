@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "rene-descartes",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 42,
+      "poder": 34,
+      "imigracao": 30,
+      "geopolitica": 32,
+      "soberania": 34,
+      "economia": 36,
+      "controle": 42,
+      "comercio": 34,
+      "religiao": 24,
+      "moral": 38,
+      "ecologia": 28,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 46,
+      "poder": 30,
+      "imigracao": 28,
+      "geopolitica": 30,
+      "soberania": 32,
+      "economia": 36,
+      "controle": 40,
+      "comercio": 32,
+      "religiao": 22,
+      "moral": 44,
+      "ecologia": 24,
+      "tecnociencia": 84
+    },
+    "practiceSummary": {
+      "pt": "Filósofo e matemático francês (1596–1650). Sua retórica exaltava o método racionalista e o domínio técnico sobre a natureza (Discurso do Método), mas na prática exilou-se na República Holandesa para evitar censura e suprimiu a publicação de O Mundo após a condenação de Galileu pela Inquisição em 1633, mantendo cautela pública diante da ortodoxia católica.",
+      "en": "French philosopher and mathematician (1596–1650). His rhetoric championed rationalist method and mastery over nature (Discourse on the Method), yet in practice he relocated to the Dutch Republic to avoid censorship and suppressed The World after Galileo's 1633 Inquisition condemnation, maintaining cautious deference toward Catholic orthodoxy."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — René Descartes",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/descartes/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — René Descartes",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Rene-Descartes"
+      }
+    ]
+  },
+  {
+    "id": "voltaire",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 22,
+      "poder": 34,
+      "imigracao": 72,
+      "geopolitica": 30,
+      "soberania": 34,
+      "economia": 26,
+      "controle": 32,
+      "comercio": 28,
+      "religiao": 80,
+      "moral": 56,
+      "ecologia": 38,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 28,
+      "poder": 22,
+      "imigracao": 42,
+      "geopolitica": 24,
+      "soberania": 28,
+      "economia": 30,
+      "controle": 28,
+      "comercio": 24,
+      "religiao": 86,
+      "moral": 68,
+      "ecologia": 44,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Escritor iluminista francês (1694–1778). Retoricamente combateu o fanatismo religioso, defendeu o devido processo no caso Calas e denunciou a escravidão em Cândido; na prática, porém, publicou passagens abertamente antissemitas, manteve investimentos ligados ao comércio colonial (como na Compagnie des Indes) e cultivou laços com déspotas esclarecidos como Frederico II e Catarina II.",
+      "en": "French Enlightenment writer (1694–1778). Rhetorically he fought religious fanaticism, championed due process in the Calas affair, and condemned slavery in Candide; in practice, however, he authored overtly antisemitic polemics, held investments linked to colonial trade (including the Compagnie des Indes), and courted enlightened despots such as Frederick II and Catherine II."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Voltaire",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/voltaire/"
+      },
+      {
+        "title": "History News Network — Voltaire and the Slave Trade Consensus",
+        "institution": "George Washington University",
+        "year": 2021,
+        "url": "https://www.historynewsnetwork.org/"
+      }
+    ]
+  },
+  {
+    "id": "oswald-spengler",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 14,
+      "poder": 76,
+      "imigracao": 74,
+      "geopolitica": 86,
+      "soberania": 82,
+      "economia": 44,
+      "controle": 76,
+      "comercio": 74,
+      "religiao": 58,
+      "moral": 22,
+      "ecologia": 44,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 16,
+      "poder": 74,
+      "imigracao": 72,
+      "geopolitica": 88,
+      "soberania": 84,
+      "economia": 52,
+      "controle": 78,
+      "comercio": 76,
+      "religiao": 56,
+      "moral": 20,
+      "ecologia": 48,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "Filósofo alemão da história (1880–1936), autor de O Declínio do Ocidente. Pregou o 'socialismo prussiano' autoritário, nacionalista e antimarxista contra a República de Weimar; na prática, embora tenha rejeitado o antissemitismo biológico e recusado colaborar com o regime nazista após 1933, suas teses antidemocráticas e cesaristas serviram à erosão intelectual do liberalismo alemão.",
+      "en": "German philosopher of history (1880–1936), author of The Decline of the West. He preached authoritarian, nationalist, anti-Marxist 'Prussian socialism' against the Weimar Republic; although he refused to collaborate with the Nazi regime after 1933 and rejected biological antisemitism, his anti-democratic and Caesarist themes eroded interwar German liberalism."
+    },
+    "evidence": [
+      {
+        "title": "Encyclopaedia Britannica — Oswald Spengler",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Oswald-Spengler"
+      },
+      {
+        "title": "Wikipedia — Oswald Spengler",
+        "institution": "Wikimedia Foundation",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Oswald_Spengler"
+      }
+    ]
+  },
+  {
+    "id": "averroes",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 36,
+      "poder": 62,
+      "imigracao": 48,
+      "geopolitica": 52,
+      "soberania": 54,
+      "economia": 58,
+      "controle": 66,
+      "comercio": 42,
+      "religiao": 16,
+      "moral": 26,
+      "ecologia": 40,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 40,
+      "poder": 56,
+      "imigracao": 44,
+      "geopolitica": 48,
+      "soberania": 50,
+      "economia": 56,
+      "controle": 64,
+      "comercio": 40,
+      "religiao": 22,
+      "moral": 30,
+      "ecologia": 42,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Filósofo, médico e cádi (juiz) andaluz (1126–1198). Em seus comentários a Aristóteles e no Tratado Decisivo, defendeu que a razão filosófica não contradiz a revelação islâmica; na prática, exerceu autoridade judicial sob a dinastia almóada aplicando a lei islâmica e acabou exilado em Lucena (1195) com parte de suas obras queimadas sob pressão de teólogos ortodoxos.",
+      "en": "Andalusian philosopher, physician, and qadi (1126–1198). In his Aristotle commentaries and The Decisive Treatise, he argued that rational philosophy harmonizes with Islamic revelation; in practice, he served as a judge administering Islamic law under the Almohad caliphate and was exiled to Lucena in 1195 with works burned under pressure from orthodox jurists."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Ibn Rushd (Averroes)",
+        "institution": "Stanford University",
+        "year": 2021,
+        "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Averroes",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Averroes"
+      }
+    ]
+  },
+  {
+    "id": "albert-camus",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 86,
+      "poder": 24,
+      "imigracao": 24,
+      "geopolitica": 30,
+      "soberania": 38,
+      "economia": 72,
+      "controle": 64,
+      "comercio": 32,
+      "religiao": 80,
+      "moral": 72,
+      "ecologia": 64,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 90,
+      "poder": 20,
+      "imigracao": 18,
+      "geopolitica": 26,
+      "soberania": 34,
+      "economia": 76,
+      "controle": 66,
+      "comercio": 30,
+      "religiao": 82,
+      "moral": 74,
+      "ecologia": 68,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Escritor e filósofo franco-argelino (1913–1960), Nobel de 1957. Militou na Resistência francesa, rompeu com Sartre ao denunciar o totalitarismo soviético em O Homem Revoltado (1951) e propôs uma federação plural para a Argélia; na prática, sua recusa à independência total da Argélia durante a guerra (1954–1960) e o apelo por trégua civil o isolaram tanto da direita colonial quanto da esquerda anticolonial.",
+      "en": "French-Algerian writer and philosopher (1913–1960), 1957 Nobel laureate. Active in the French Resistance, he broke with Sartre by condemning Soviet totalitarianism in The Rebel (1951) and advocated a pluralist federation for Algeria; in practice, his opposition to full Algerian independence during the war isolated him from both colonial conservatives and anti-colonial leftists."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Albert Camus",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/camus/"
+      },
+      {
+        "title": "Nobel Prize — Albert Camus Biographical",
+        "institution": "Nobel Foundation",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
+      }
+    ]
+  },
+  {
+    "id": "russell-kirk",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 70,
+      "poder": 50,
+      "imigracao": 56,
+      "geopolitica": 38,
+      "soberania": 52,
+      "economia": 36,
+      "controle": 30,
+      "comercio": 54,
+      "religiao": 15,
+      "moral": 13,
+      "ecologia": 56,
+      "tecnociencia": 22
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 72,
+      "poder": 48,
+      "imigracao": 52,
+      "geopolitica": 34,
+      "soberania": 50,
+      "economia": 38,
+      "controle": 28,
+      "comercio": 56,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 60,
+      "tecnociencia": 20
+    },
+    "practiceSummary": {
+      "pt": "Historiador e teórico político norte-americano (1918–1994), autor de The Conservative Mind (1953). Defendeu tradição burkeana, prudência, comunidades locais e moral religiosa, rejeitando tanto o estatismo quanto o libertarismo racionalista; na prática, manteve coerência pessoal vivendo em Ancestral Home (Mecosta, Michigan) e recusando cargos partidários ou intervenções militares intervencionistas da Guerra Fria.",
+      "en": "American historian and political theorist (1918–1994), author of The Conservative Mind (1953). He championed Burkean tradition, prudence, local communities, and religious morality while rejecting both statism and rationalist libertarianism; in practice, he maintained personal consistency from his rural Michigan home and criticized Cold War interventionism and technocratic centralization."
+    },
+    "evidence": [
+      {
+        "title": "The Russell Kirk Center — Biography & Legacy",
+        "institution": "Russell Kirk Center",
+        "year": 2024,
+        "url": "https://kirkcenter.org/about/russell-kirk/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Russell Kirk",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Russell-Kirk"
+      }
+    ]
+  },
+  {
+    "id": "pythagoras",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 34,
+      "poder": 66,
+      "imigracao": 48,
+      "geopolitica": 38,
+      "soberania": 50,
+      "economia": 62,
+      "controle": 66,
+      "comercio": 52,
+      "religiao": 16,
+      "moral": 28,
+      "ecologia": 52,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 42,
+      "poder": 58,
+      "imigracao": 40,
+      "geopolitica": 34,
+      "soberania": 48,
+      "economia": 60,
+      "controle": 62,
+      "comercio": 50,
+      "religiao": 18,
+      "moral": 32,
+      "ecologia": 54,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Filósofo e matemático grego (c. 570–c. 495 a.C.). Pregava harmonia cósmica, disciplina moral e vida comunitária ascética em Crotona; relatos antigos apontam que a irmandade pitagórica exerceu influência política oligárquica e reservada na Magna Grécia, o que gerou revoltas populares contra suas comunidades fechadas.",
+      "en": "Greek philosopher and mathematician (c. 570–c. 495 BCE). He taught cosmic harmony, moral discipline, and communal asceticism in Croton; ancient testimonies indicate the Pythagorean brotherhood wielded secretive, oligarchic political influence across Magna Graecia, provoking violent popular backlash against its closed society."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Pythagoras",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/pythagoras/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Pythagoras",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Pythagoras"
+      }
+    ]
+  },
+  {
+    "id": "epicurus",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 60,
+      "poder": 34,
+      "imigracao": 24,
+      "geopolitica": 24,
+      "soberania": 40,
+      "economia": 48,
+      "controle": 50,
+      "comercio": 42,
+      "religiao": 66,
+      "moral": 66,
+      "ecologia": 62,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 70,
+      "representacao": 62,
+      "poder": 32,
+      "imigracao": 22,
+      "geopolitica": 22,
+      "soberania": 38,
+      "economia": 48,
+      "controle": 48,
+      "comercio": 40,
+      "religiao": 68,
+      "moral": 68,
+      "ecologia": 64,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Filósofo grego (341–270 a.C.), fundador do Jardim em Atenas. Defendeu a ataraxia, desejos simples, amizade igualitária e afastamento da política partidária (lathe biosas); na prática, manteve coerência notável ao admitir mulheres e escravizados em sua comunidade filosófica em contraste com as normas cívicas atenienses.",
+      "en": "Greek philosopher (341–270 BCE), founder of the Garden in Athens. He taught ataraxia, modest desires, egalitarian friendship, and withdrawal from civic faction (lathe biosas); in practice, he notably admitted women and enslaved people into his philosophical community, breaking sharply with conventional Athenian civic hierarchy."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Epicurus",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/epicurus/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Epicurus",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Epicurus"
+      }
+    ]
+  },
+  {
+    "id": "heraclitus",
+    "practiceVector": {
+      "estrutura": 60,
+      "representacao": 30,
+      "poder": 62,
+      "imigracao": 48,
+      "geopolitica": 52,
+      "soberania": 50,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 52,
+      "religiao": 50,
+      "moral": 30,
+      "ecologia": 52,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 34,
+      "poder": 60,
+      "imigracao": 46,
+      "geopolitica": 50,
+      "soberania": 48,
+      "economia": 54,
+      "controle": 60,
+      "comercio": 52,
+      "religiao": 52,
+      "moral": 32,
+      "ecologia": 54,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "Filósofo pré-socrático de Éfeso (c. 535–c. 475 a.C.). Em seus fragmentos sobre o fluxo e o logos, exaltou a lei comum da pólis e criticou duramente a maioria cidadã e a democracia efésia após a expulsão de seu amigo Hermodoro; na prática, segundo a tradição antiga, renunciou ao cargo sacerdotal-aristocrático hereditário em favor do irmão e viveu isolado.",
+      "en": "Pre-Socratic philosopher of Ephesus (c. 535–c. 475 BCE). In fragments on flux and the logos, he praised the city's common law while sharply denouncing democratic majorities after the exile of his friend Hermodorus; ancient accounts state he renounced his hereditary civic-priestly office to his brother and withdrew from public life."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Heraclitus",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/heraclitus/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Heraclitus",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Heraclitus"
+      }
+    ]
+  },
+  {
+    "id": "democrito",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 72,
+      "poder": 28,
+      "imigracao": 28,
+      "geopolitica": 30,
+      "soberania": 44,
+      "economia": 52,
+      "controle": 56,
+      "comercio": 48,
+      "religiao": 66,
+      "moral": 62,
+      "ecologia": 52,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 74,
+      "poder": 26,
+      "imigracao": 26,
+      "geopolitica": 28,
+      "soberania": 42,
+      "economia": 54,
+      "controle": 58,
+      "comercio": 48,
+      "religiao": 68,
+      "moral": 64,
+      "ecologia": 52,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Filósofo atomista grego de Abdera (c. 460–c. 370 a.C.). Defendeu explicação naturalista do universo por átomos e vazio, bem como a preferência por pobreza em democracia à prosperidade sob tirania; relatos biográficos descrevem que gastou sua herança viajando para estudar ciência e matemática no Egito e na Ásia, mantendo vida modesta e investigativa.",
+      "en": "Greek atomist philosopher of Abdera (c. 460–c. 370 BCE). He advanced a naturalistic account of the cosmos composed of atoms and void and favored poverty under democracy over prosperity under tyranny; ancient biographies describe him spending his inheritance on travels to study science in Egypt and Asia before living modestly."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Democritus",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/democritus/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Democritus",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Democritus"
+      }
+    ]
+  },
+  {
+    "id": "diogenes",
+    "practiceVector": {
+      "estrutura": 70,
+      "representacao": 62,
+      "poder": 20,
+      "imigracao": 18,
+      "geopolitica": 14,
+      "soberania": 16,
+      "economia": 48,
+      "controle": 34,
+      "comercio": 14,
+      "religiao": 56,
+      "moral": 80,
+      "ecologia": 84,
+      "tecnociencia": 12
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 64,
+      "poder": 18,
+      "imigracao": 16,
+      "geopolitica": 14,
+      "soberania": 16,
+      "economia": 48,
+      "controle": 32,
+      "comercio": 14,
+      "religiao": 56,
+      "moral": 82,
+      "ecologia": 86,
+      "tecnociencia": 12
+    },
+    "practiceSummary": {
+      "pt": "Filósofo cínico de Sínope (c. 412–c. 323 a.C.). Pregava cosmopolitismo radical ('cidadão do mundo'), autossuficiência e desprezo por riqueza e status; sua prática biográfica acompanhou a doutrina ao viver em pobreza voluntária em Atenas e Corinto e zombar publicamente de Alexandre, o Grande, embora tenha sido exilado inicialmente por episódio ligado à falsificação de moeda em Sínope.",
+      "en": "Cynic philosopher of Sinope (c. 412–c. 323 BCE). He preached radical cosmopolitanism ('citizen of the world'), self-sufficiency, and contempt for wealth and convention; his conduct largely mirrored his teaching through voluntary poverty in Athens and Corinth and defiance of Alexander the Great, following his early exile from Sinope over currency defacement."
+    },
+    "evidence": [
+      {
+        "title": "Internet Encyclopedia of Philosophy — Diogenes of Sinope",
+        "institution": "University of Tennessee at Martin",
+        "year": 2024,
+        "url": "https://iep.utm.edu/diogenes-of-sinope/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Diogenes",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Diogenes-Greek-philosopher"
+      }
+    ]
+  },
+  {
+    "id": "seneca",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 24,
+      "poder": 48,
+      "imigracao": 30,
+      "geopolitica": 50,
+      "soberania": 58,
+      "economia": 22,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 36,
+      "moral": 42,
+      "ecologia": 48,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 40,
+      "poder": 28,
+      "imigracao": 26,
+      "geopolitica": 38,
+      "soberania": 48,
+      "economia": 46,
+      "controle": 54,
+      "comercio": 40,
+      "religiao": 34,
+      "moral": 48,
+      "ecologia": 62,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Filósofo estoico e estadista romano (c. 4 a.C.–65 d.C.). Em suas cartas e tratados pregou simplicidade, desprezo pela fortuna e clemência governamental; na prática, acumulou uma das maiores riquezas do Império (incluindo empréstimos na Britânia) e atuou como tutor e ministro de Nero durante assassinatos políticos e o matricídio de Agripina, antes de receber ordem de suicídio.",
+      "en": "Roman Stoic philosopher and statesman (c. 4 BCE–65 CE). In letters and treatises he preached simplicity, detachment from wealth, and imperial clemency; in practice, he amassed one of Rome's largest fortunes (including loans in Britain) and served as Nero's tutor and chief minister during political murders and Agrippina's matricide before being ordered to commit suicide."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Lucius Annaeus Seneca",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/seneca/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Seneca",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Seneca"
+      }
+    ]
+  },
+  {
+    "id": "epicteto",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 44,
+      "poder": 38,
+      "imigracao": 50,
+      "geopolitica": 30,
+      "soberania": 44,
+      "economia": 48,
+      "controle": 46,
+      "comercio": 34,
+      "religiao": 40,
+      "moral": 56,
+      "ecologia": 54,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 46,
+      "poder": 38,
+      "imigracao": 48,
+      "geopolitica": 30,
+      "soberania": 44,
+      "economia": 48,
+      "controle": 46,
+      "comercio": 34,
+      "religiao": 40,
+      "moral": 58,
+      "ecologia": 54,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Filósofo estoico grego (c. 50–c. 135 d.C.), nascido escravizado em Hierápolis. Ensinou a dicotomia do controle, resiliência interior e fraternidade racional; na prática, expulso de Roma por Domiciano em 89/93 d.C., fundou escola em Nicópolis e viveu com extrema simplicidade sem buscar fortuna nem cargo imperial, sustentando coerência com seus ensinamentos registrados por Arriano.",
+      "en": "Greek Stoic philosopher (c. 50–c. 135 CE), born enslaved in Hierapolis. He taught the dichotomy of control, inner resilience, and rational brotherhood; in practice, exiled from Rome by Domitian, he founded a school at Nicopolis and lived in strict austerity without pursuing wealth or imperial office, closely aligning conduct with his discourses recorded by Arrian."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Epictetus",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/epictetus/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Epictetus",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Epictetus"
+      }
+    ]
+  },
+  {
+    "id": "luiz-felipe-ponde",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 86,
+      "poder": 38,
+      "imigracao": 46,
+      "geopolitica": 36,
+      "soberania": 40,
+      "economia": 30,
+      "controle": 26,
+      "comercio": 26,
+      "religiao": 62,
+      "moral": 42,
+      "ecologia": 46,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 60,
+      "representacao": 88,
+      "poder": 34,
+      "imigracao": 44,
+      "geopolitica": 34,
+      "soberania": 38,
+      "economia": 28,
+      "controle": 24,
+      "comercio": 24,
+      "religiao": 60,
+      "moral": 44,
+      "ecologia": 48,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Filósofo brasileiro (1959–), professor da FAAP e colunista da Folha de S.Paulo. Define-se como liberal-conservador cético: critica o progressismo identitário e o populismo de esquerda e de direita, defende livre mercado e liberdades civis. Na prática pública, embora valorize o papel social da religião como freio moral, atua como intelectual secular e avesso a engajamento partidário.",
+      "en": "Brazilian philosopher (1959–), FAAP professor, and Folha de S.Paulo columnist. Self-described skeptical liberal-conservative, he critiques identity-focused progressivism as well as left- and right-wing populism while backing free markets and civil liberties. In public life, though defending religion's stabilizing social role, he remains a secular commentator avoiding partisan affiliation."
+    },
+    "evidence": [
+      {
+        "title": "Folha de S.Paulo — Colunas de Luiz Felipe Pondé",
+        "institution": "Folha de S.Paulo",
+        "year": 2025,
+        "url": "https://www1.folha.uol.com.br/colunas/luizfelipeponde/"
+      },
+      {
+        "title": "FAAP — Corpo Docente e Pós-Graduação: Luiz Felipe Pondé",
+        "institution": "FAAP",
+        "year": 2024,
+        "url": "https://www.faap.br/"
+      }
+    ]
+  },
+  {
+    "id": "mark-fisher",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 90,
+      "poder": 20,
+      "imigracao": 14,
+      "geopolitica": 16,
+      "soberania": 40,
+      "economia": 82,
+      "controle": 72,
+      "comercio": 62,
+      "religiao": 84,
+      "moral": 86,
+      "ecologia": 68,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 92,
+      "poder": 18,
+      "imigracao": 12,
+      "geopolitica": 16,
+      "soberania": 38,
+      "economia": 84,
+      "controle": 74,
+      "comercio": 64,
+      "religiao": 84,
+      "moral": 88,
+      "ecologia": 70,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Teórico cultural britânico (1968–2017), professor da Goldsmiths e autor de Realismo Capitalista (2009). Articulou crítica ao neoliberalismo, políticas de saúde mental e cultura digital, esboçando o conceito de 'comunismo ácido'; manteve coerência entre sua obra acadêmica, seu blog K-Punk e sua atuação pedagógica em educação pública.",
+      "en": "British cultural theorist (1968–2017), Goldsmiths lecturer, and author of Capitalist Realism (2009). He critiqued neoliberalism, mental health politics, and digital culture, sketching the idea of 'acid communism'; his academic writing, K-Punk blogging, and commitment to public further education remained broadly aligned throughout his career."
+    },
+    "evidence": [
+      {
+        "title": "Goldsmiths, University of London — Mark Fisher Tribute & Legacy",
+        "institution": "Goldsmiths, University of London",
+        "year": 2017,
+        "url": "https://www.gold.ac.uk/news/mark-fisher-tribute/"
+      },
+      {
+        "title": "Wikipedia — Mark Fisher",
+        "institution": "Wikimedia Foundation",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Mark_Fisher"
+      }
+    ]
+  },
+  {
+    "id": "thomas-carlyle",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 14,
+      "poder": 78,
+      "imigracao": 84,
+      "geopolitica": 72,
+      "soberania": 66,
+      "economia": 64,
+      "controle": 72,
+      "comercio": 70,
+      "religiao": 30,
+      "moral": 16,
+      "ecologia": 50,
+      "tecnociencia": 26
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 20,
+      "poder": 68,
+      "imigracao": 76,
+      "geopolitica": 66,
+      "soberania": 64,
+      "economia": 64,
+      "controle": 70,
+      "comercio": 70,
+      "religiao": 32,
+      "moral": 22,
+      "ecologia": 54,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Ensaísta e historiador escocês (1795–1881). Criticou o capitalismo industrial laissez-faire ('ciência lúgubre') e exaltou heróis históricos; na prática pública, porém, radicalizou seu autoritarismo ao publicar o panfleto racista Occasional Discourse on the Negro Question (1849) e liderar o Eyre Defence Committee (1865), defendendo a brutal repressão do governador Edward Eyre na Jamaica.",
+      "en": "Scottish essayist and historian (1795–1881). He criticized laissez-faire industrial capitalism ('the dismal science') and championed heroic leadership; in public action, he went further toward racial authoritarianism by publishing Occasional Discourse on the Negro Question (1849) and chairing the Eyre Defence Committee (1865) defending Governor Edward Eyre's brutal crackdown in Jamaica."
+    },
+    "evidence": [
+      {
+        "title": "Encyclopaedia Britannica — Thomas Carlyle",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Thomas-Carlyle"
+      },
+      {
+        "title": "Victorian Web — Thomas Carlyle and the Eyre Controversy",
+        "institution": "The Victorian Web",
+        "year": 2022,
+        "url": "https://victorianweb.org/authors/carlyle/index.html"
+      }
+    ]
+  },
+  {
+    "id": "gustav-landauer",
+    "practiceVector": {
+      "estrutura": 82,
+      "representacao": 88,
+      "poder": 26,
+      "imigracao": 20,
+      "geopolitica": 16,
+      "soberania": 44,
+      "economia": 78,
+      "controle": 68,
+      "comercio": 72,
+      "religiao": 66,
+      "moral": 72,
+      "ecologia": 72,
+      "tecnociencia": 30
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 92,
+      "poder": 22,
+      "imigracao": 18,
+      "geopolitica": 14,
+      "soberania": 42,
+      "economia": 80,
+      "controle": 68,
+      "comercio": 72,
+      "religiao": 66,
+      "moral": 74,
+      "ecologia": 74,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Filósofo anarquista alemão (1870–1919). Rejeitou o determinismo marxista e definiu o Estado como relação social a ser superada por comunidades cooperativas e pacifismo; na prática, em 1919 aceitou cargo na efêmera República Soviética da Baviera para tentar implementar reformas educacionais e culturais, sendo brutalmente assassinado por tropas Freikorps.",
+      "en": "German anarchist philosopher (1870–1919). He rejected Marxist determinism and defined the state as a social relationship to be dissolved through cooperative communities and pacifism; in practice, he took office in the short-lived 1919 Bavarian Soviet Republic to advance cultural and educational reform before being murdered by Freikorps troops."
+    },
+    "evidence": [
+      {
+        "title": "Encyclopaedia Britannica — Gustav Landauer",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Gustav-Landauer"
+      },
+      {
+        "title": "Marxists Internet Archive — Gustav Landauer",
+        "institution": "Marxists Internet Archive",
+        "year": 2023,
+        "url": "https://www.marxists.org/archive/landauer/"
+      }
+    ]
+  },
+  {
+    "id": "guilherme-freire",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 60,
+      "poder": 56,
+      "imigracao": 78,
+      "geopolitica": 52,
+      "soberania": 54,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 60,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 42,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 62,
+      "poder": 54,
+      "imigracao": 78,
+      "geopolitica": 50,
+      "soberania": 52,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 60,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 44,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Filósofo e educador católico brasileiro (1991–), mestre pela PUC-SP e criador da plataforma Filosofia do Zero. Defende o tomismo, a filosofia clássica, o federalismo e valores familiares tradicionais, criticando o relativismo moral e a centralização estatal brasileira; atua primordialmente no ensino digital e em palestras conservadoras sem mandato eletivo.",
+      "en": "Brazilian Catholic philosopher and educator (1991–), MA from PUC-SP and founder of Filosofia do Zero. He advocates Thomism, classical philosophy, federalism, and traditional family values while criticizing moral relativism and Brazilian state centralization; his public practice focuses on online education and conservative lecturing without holding elected office."
+    },
+    "evidence": [
+      {
+        "title": "Filosofia do Zero — Sobre Guilherme Freire",
+        "institution": "Filosofia do Zero",
+        "year": 2025,
+        "url": "https://filosofiadozero.com.br/"
+      },
+      {
+        "title": "PUC-SP — Repositório de Dissertações e Produção Acadêmica",
+        "institution": "Pontifícia Universidade Católica de São Paulo",
+        "year": 2024,
+        "url": "https://tede2.pucsp.br/"
+      }
+    ]
+  },
+  {
+    "id": "sri-aurobindo",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 72,
+      "poder": 42,
+      "imigracao": 36,
+      "geopolitica": 42,
+      "soberania": 52,
+      "economia": 66,
+      "controle": 64,
+      "comercio": 50,
+      "religiao": 24,
+      "moral": 54,
+      "ecologia": 52,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 74,
+      "poder": 40,
+      "imigracao": 34,
+      "geopolitica": 46,
+      "soberania": 54,
+      "economia": 68,
+      "controle": 66,
+      "comercio": 50,
+      "religiao": 26,
+      "moral": 54,
+      "ecologia": 52,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Nacionalista revolucionário e filósofo indiano (1872–1950). Na juventude defendeu independência total da Índia e apoiou resistência radical ao domínio britânico; após prisão em Alipore (1908–1909), retirou-se para Pondicherry (então colônia francesa), fundou seu ashram e desenvolveu o ioga integral em A Vida Divina, abandonando a militância política direta.",
+      "en": "Indian nationalist revolutionary and philosopher (1872–1950). Early on he advocated full Indian independence and militant resistance to British rule; after imprisonment in the Alipore Bomb Case (1908–1909), he withdrew to French Pondicherry, founded his ashram, and developed integral yoga in The Life Divine, stepping back from direct political agitation."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Sri Aurobindo",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/aurobindo/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Sri Aurobindo",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Sri-Aurobindo"
+      }
+    ]
+  },
+  {
+    "id": "adi-shankaracharya",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 36,
+      "poder": 66,
+      "imigracao": 70,
+      "geopolitica": 28,
+      "soberania": 36,
+      "economia": 42,
+      "controle": 36,
+      "comercio": 46,
+      "religiao": 4,
+      "moral": 14,
+      "ecologia": 52,
+      "tecnociencia": 26
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 38,
+      "poder": 66,
+      "imigracao": 70,
+      "geopolitica": 28,
+      "soberania": 36,
+      "economia": 42,
+      "controle": 36,
+      "comercio": 46,
+      "religiao": 4,
+      "moral": 14,
+      "ecologia": 52,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "Filósofo e monge indiano do século VIII (c. 788–820), sistematizador do Advaita Vedanta. Ensinou a identidade não dual entre Atman e Brahman e a ortodoxia védica; na prática, empreendeu ampla reorganização institucional do hinduísmo ao estabelecer quatro grandes mosteiros (mathas) em pontos cardeais da Índia e debater ativamente contra escolas budistas e mimamsakas.",
+      "en": "Eighth-century Indian philosopher and monk (c. 788–820) who systematized Advaita Vedanta. He taught non-dual identity between Atman and Brahman alongside Vedic orthodoxy; in practice, he reshaped Hindu monastic organization by founding four cardinal mathas across India and debating Buddhist and Mimamsa rivals."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Shankara",
+        "institution": "Stanford University",
+        "year": 2021,
+        "url": "https://plato.stanford.edu/entries/shankara/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Shankara",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Shankara"
+      }
+    ]
+  },
+  {
+    "id": "henri-bergson",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 38,
+      "imigracao": 36,
+      "geopolitica": 42,
+      "soberania": 36,
+      "economia": 48,
+      "controle": 48,
+      "comercio": 32,
+      "religiao": 48,
+      "moral": 40,
+      "ecologia": 48,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 84,
+      "poder": 34,
+      "imigracao": 34,
+      "geopolitica": 36,
+      "soberania": 32,
+      "economia": 48,
+      "controle": 46,
+      "comercio": 30,
+      "religiao": 50,
+      "moral": 42,
+      "ecologia": 50,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Filósofo francês (1859–1941), Nobel de Literatura (1927). Criticou o mecanicismo com os conceitos de duração e élan vital e defendeu uma 'moral aberta' em 1932; na prática, atuou diplomaticamente pelos Aliados na Primeira Guerra, presidiu a Comissão Internacional de Cooperação Intelectual da Liga das Nações e, idoso sob o regime de Vichy, recusou isenção das leis antissemitas.",
+      "en": "French philosopher (1859–1941), 1927 Nobel laureate in Literature. He countered mechanism with duration and élan vital and praised 'open morality' in 1932; in practice, he undertook Allied diplomatic missions in WWI, chaired the League of Nations' Committee on Intellectual Cooperation, and under Vichy declined exemption from antisemitic registration laws."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Henri Bergson",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/bergson/"
+      },
+      {
+        "title": "Nobel Prize — Henri Bergson Biographical",
+        "institution": "Nobel Foundation",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/literature/1927/bergson/biographical/"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-russell",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 82,
+      "poder": 30,
+      "imigracao": 24,
+      "geopolitica": 28,
+      "soberania": 24,
+      "economia": 70,
+      "controle": 64,
+      "comercio": 26,
+      "religiao": 94,
+      "moral": 78,
+      "ecologia": 56,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 86,
+      "poder": 26,
+      "imigracao": 22,
+      "geopolitica": 10,
+      "soberania": 18,
+      "economia": 72,
+      "controle": 66,
+      "comercio": 24,
+      "religiao": 96,
+      "moral": 80,
+      "ecologia": 58,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Filósofo e lógico britânico (1872–1970). Retoricamente pacifista (preso na I Guerra e líder do desarmamento nuclear/CND na velhice), protagonista do Manifesto Russell-Einstein (1955); contudo, em novembro de 1948, na Westminster School, sugeriu que o Ocidente enfrentasse a URSS antes que ela obtivesse a bomba atômica, episódio criticado como defesa transitória de guerra preventiva.",
+      "en": "British philosopher and logician (1872–1970). Rhetorically a committed pacifist (jailed in WWI and later a leader of CND and the 1955 Russell-Einstein Manifesto); however, in November 1948 at Westminster School he argued the West might have to confront the USSR before it acquired the atomic bomb—widely criticized as a brief endorsement of preventive war."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Bertrand Russell",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/russell/"
+      },
+      {
+        "title": "Nobel Prize — Bertrand Russell Biographical",
+        "institution": "Nobel Foundation",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/literature/1950/russell/biographical/"
+      }
+    ]
+  },
+  {
+    "id": "zhuangzi",
+    "practiceVector": {
+      "estrutura": 82,
+      "representacao": 82,
+      "poder": 8,
+      "imigracao": 22,
+      "geopolitica": 6,
+      "soberania": 30,
+      "economia": 48,
+      "controle": 28,
+      "comercio": 68,
+      "religiao": 64,
+      "moral": 74,
+      "ecologia": 88,
+      "tecnociencia": 10
+    },
+    "rhetoricVector": {
+      "estrutura": 82,
+      "representacao": 84,
+      "poder": 6,
+      "imigracao": 22,
+      "geopolitica": 6,
+      "soberania": 30,
+      "economia": 48,
+      "controle": 28,
+      "comercio": 70,
+      "religiao": 64,
+      "moral": 74,
+      "ecologia": 88,
+      "tecnociencia": 10
+    },
+    "practiceSummary": {
+      "pt": "Filósofo taoísta chinês (c. 369–c. 286 a.C.), autor do Zhuangzi. Pregou espontaneidade natural, relativismo perspectivista e desconfiança das ambições estatais; segundo os registros históricos (Shiji), recusou o cargo de primeiro-ministro oferecido pelo rei de Chu, preferindo viver como uma 'tartaruga na lama' em liberdade.",
+      "en": "Chinese Daoist philosopher (c. 369–c. 286 BCE), author of the Zhuangzi. He championed natural spontaneity, perspectival relativism, and skepticism of state ambition; according to Sima Qian's Shiji, he refused the King of Chu's offer of the premiership, preferring the freedom of a 'tortoise dragging its tail in the mud.'"
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Zhuangzi",
+        "institution": "Stanford University",
+        "year": 2021,
+        "url": "https://plato.stanford.edu/entries/zhuangzi/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Zhuangzi",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Zhuangzi"
+      }
+    ]
+  },
+  {
+    "id": "lao-tse",
+    "practiceVector": {
+      "estrutura": 84,
+      "representacao": 62,
+      "poder": 26,
+      "imigracao": 72,
+      "geopolitica": 4,
+      "soberania": 30,
+      "economia": 46,
+      "controle": 28,
+      "comercio": 70,
+      "religiao": 60,
+      "moral": 54,
+      "ecologia": 80,
+      "tecnociencia": 10
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 62,
+      "poder": 26,
+      "imigracao": 72,
+      "geopolitica": 4,
+      "soberania": 30,
+      "economia": 46,
+      "controle": 28,
+      "comercio": 70,
+      "religiao": 60,
+      "moral": 54,
+      "ecologia": 80,
+      "tecnociencia": 10
+    },
+    "practiceSummary": {
+      "pt": "Sábio chinês lendário (c. 600–c. 520 a.C.), tradicionalmente associado ao Dao De Jing. Defende o wu wei (não interferência), pequenas comunidades autossuficientes, antipatia por armas e luxo e desconfiança do artifício técnico; a tradição relata que serviu brevemente como arquivista de Zhou antes de retirar-se para o oeste.",
+      "en": "Semi-legendary Chinese sage (c. 600–c. 520 BCE), traditionally credited with the Dao De Jing. The text advocates wu wei (non-action), small self-sufficient polities, aversion to warfare and luxury, and skepticism toward technical artifice; tradition holds he served as a Zhou royal archivist before departing westward."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Laozi",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/laozi/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Laozi",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Laozi"
+      }
+    ]
+  },
+  {
+    "id": "mozi",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 32,
+      "poder": 68,
+      "imigracao": 26,
+      "geopolitica": 26,
+      "soberania": 32,
+      "economia": 66,
+      "controle": 66,
+      "comercio": 54,
+      "religiao": 12,
+      "moral": 40,
+      "ecologia": 50,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 32,
+      "poder": 68,
+      "imigracao": 26,
+      "geopolitica": 26,
+      "soberania": 32,
+      "economia": 66,
+      "controle": 66,
+      "comercio": 54,
+      "religiao": 12,
+      "moral": 40,
+      "ecologia": 50,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Filósofo chinês (c. 470–c. 391 a.C.), fundador do moísmo. Pregou amor imparcial (jian'ai), meritocracia estrita, frugalidade e rejeição da guerra de agressão; na prática, organizou uma fraternidade disciplinada de engenheiros e defensores que viajava para fortificar cidades fracas contra invasões.",
+      "en": "Chinese philosopher (c. 470–c. 391 BCE), founder of Mohism. He taught impartial care (jian'ai), strict meritocracy, frugality, and opposition to aggressive war; in practice, he led a disciplined order of engineers and defensive specialists who traveled between warring states to fortify weaker cities against attack."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Mozi",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/mozi/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Mozi",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Mozi"
+      }
+    ]
+  },
+  {
+    "id": "etienne-de-la-boetie",
+    "practiceVector": {
+      "estrutura": 70,
+      "representacao": 82,
+      "poder": 22,
+      "imigracao": 30,
+      "geopolitica": 28,
+      "soberania": 30,
+      "economia": 30,
+      "controle": 34,
+      "comercio": 30,
+      "religiao": 40,
+      "moral": 30,
+      "ecologia": 44,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 90,
+      "poder": 14,
+      "imigracao": 28,
+      "geopolitica": 26,
+      "soberania": 28,
+      "economia": 28,
+      "controle": 32,
+      "comercio": 30,
+      "religiao": 42,
+      "moral": 30,
+      "ecologia": 44,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Humanista e magistrado francês (1530–1563), autor do Discurso da Servidão Voluntária. Pregou que toda tirania depende do consentimento dos governados e propôs a recusa pacífica de obedecer; na prática, atuou como juiz fiel ao Parlamento de Bordeaux e defendeu a pacificação religiosa moderada em meio às guerras civis francesas.",
+      "en": "French humanist and magistrate (1530–1563), author of Discourse on Voluntary Servitude. He argued that tyranny persists only through the consent of the governed and urged peaceful non-compliance; in practice, he served diligently as a royal magistrate in the Parlement of Bordeaux and favored moderate religious pacification during France's civil wars."
+    },
+    "evidence": [
+      {
+        "title": "Internet Encyclopedia of Philosophy — Étienne de La Boétie",
+        "institution": "University of Tennessee at Martin",
+        "year": 2024,
+        "url": "https://iep.utm.edu/la-boetie/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Étienne de La Boétie",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Etienne-de-La-Boetie"
+      }
+    ]
+  },
+  {
+    "id": "jurgen-habermas",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 86,
+      "poder": 42,
+      "imigracao": 28,
+      "geopolitica": 38,
+      "soberania": 38,
+      "economia": 70,
+      "controle": 68,
+      "comercio": 36,
+      "religiao": 72,
+      "moral": 70,
+      "ecologia": 60,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 90,
+      "poder": 38,
+      "imigracao": 24,
+      "geopolitica": 28,
+      "soberania": 24,
+      "economia": 72,
+      "controle": 70,
+      "comercio": 34,
+      "religiao": 74,
+      "moral": 78,
+      "ecologia": 62,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Filósofo e sociólogo alemão (1929–), herdeiro da Escola de Frankfurt. Teórico da ação comunicativa, democracia deliberativa e patriotismo constitucional pós-nacional; contudo, intervenções públicas recentes geraram forte controvérsia — tanto os apelos de 2022 por negociação na Ucrânia quanto a declaração conjunta de novembro de 2023 ('Principles of Solidarity') apoiando a retaliação israelense e rejeitando o termo genocídio, criticada por colegas como desvio do universalismo.",
+      "en": "German philosopher and sociologist (1929–) of the Frankfurt School. Theorist of communicative action, deliberative democracy, and post-national constitutional patriotism; however, recent public interventions drew sharp criticism—both 2022 appeals for negotiated settlement in Ukraine and the November 2023 joint statement 'Principles of Solidarity' backing Israel's defense while rejecting genocide claims, which critics called a lapse in universalism."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Jürgen Habermas",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/habermas/"
+      },
+      {
+        "title": "The Guardian — Debate over Jürgen Habermas Statement on Gaza",
+        "institution": "The Guardian",
+        "year": 2023,
+        "url": "https://www.theguardian.com/world/2023/nov/22/jurgen-habermas-letter-israel-gaza-philosophy-debate"
+      }
+    ]
+  },
+  {
+    "id": "sueli-carneiro",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 90,
+      "poder": 18,
+      "imigracao": 16,
+      "geopolitica": 18,
+      "soberania": 36,
+      "economia": 82,
+      "controle": 75,
+      "comercio": 56,
+      "religiao": 78,
+      "moral": 92,
+      "ecologia": 66,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 90,
+      "poder": 18,
+      "imigracao": 16,
+      "geopolitica": 18,
+      "soberania": 36,
+      "economia": 82,
+      "controle": 75,
+      "comercio": 56,
+      "religiao": 78,
+      "moral": 92,
+      "ecologia": 66,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Filósofa brasileira (1950–), doutora em Educação pela USP e cofundadora do Geledés — Instituto da Mulher Negra (1988). Formulou no Brasil os conceitos de dispositivo de racialidade e epistemicídio; manteve estreita coerência entre produção teórica e prática institucional, liderando o SOS Racismo, litigância de direitos humanos e recebendo o Prêmio Direitos Humanos da França (1998) e o Prêmio Bertha Lutz.",
+      "en": "Brazilian philosopher (1950–), PhD in Education from USP, and co-founder of Geledés – Institute of Black Women (1988). She developed the concepts of raciality apparatus and epistemicide in Brazil; her practice closely matches her theory through decades leading SOS Racismo legal advocacy and public policy campaigns, earning France's Human Rights Prize (1998) and the Bertha Lutz Prize."
+    },
+    "evidence": [
+      {
+        "title": "Geledés — Instituto da Mulher Negra: Trajetória de Sueli Carneiro",
+        "institution": "Geledés — Instituto da Mulher Negra",
+        "year": 2025,
+        "url": "https://www.geledes.org.br/"
+      },
+      {
+        "title": "Enciclopédia Itaú Cultural — Sueli Carneiro",
+        "institution": "Itaú Cultural",
+        "year": 2024,
+        "url": "https://enciclopedia.itaucultural.org.br/"
+      }
+    ]
+  },
+  {
+    "id": "hannah-arendt",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 90,
+      "poder": 22,
+      "imigracao": 24,
+      "geopolitica": 32,
+      "soberania": 40,
+      "economia": 54,
+      "controle": 52,
+      "comercio": 44,
+      "religiao": 74,
+      "moral": 72,
+      "ecologia": 62,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 92,
+      "poder": 20,
+      "imigracao": 22,
+      "geopolitica": 30,
+      "soberania": 38,
+      "economia": 54,
+      "controle": 52,
+      "comercio": 44,
+      "religiao": 74,
+      "moral": 74,
+      "ecologia": 64,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Filósofa política alemã (1906–1975). Estudou o totalitarismo nazista e stalinista, a pluralidade e os conselhos deliberativos; na prática, trabalhou no resgate de jovens refugiados judeus em Paris nos anos 1930, cobriu o julgamento de Eichmann para a New Yorker (cunhando 'banalidade do mal') e enfrentou forte polêmica por seu ensaio crítico sobre a integração escolar imposta pelo Estado em Little Rock (1959).",
+      "en": "German-born political philosopher (1906–1975). She analyzed Nazi and Stalinist totalitarianism, plurality, and council democracy; in practice, she aided Jewish youth refugees in 1930s Paris, covered the Eichmann trial for The New Yorker ('banality of evil'), and sparked fierce controversy over her 1959 essay criticizing federal enforcement of school desegregation in Little Rock."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Hannah Arendt",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/arendt/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Hannah Arendt",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Hannah-Arendt"
+      }
+    ]
+  },
+  {
+    "id": "simone-de-beauvoir",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 72,
+      "poder": 28,
+      "imigracao": 18,
+      "geopolitica": 24,
+      "soberania": 44,
+      "economia": 80,
+      "controle": 74,
+      "comercio": 54,
+      "religiao": 96,
+      "moral": 84,
+      "ecologia": 60,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 84,
+      "poder": 16,
+      "imigracao": 16,
+      "geopolitica": 22,
+      "soberania": 38,
+      "economia": 82,
+      "controle": 76,
+      "comercio": 54,
+      "religiao": 96,
+      "moral": 96,
+      "ecologia": 62,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Filósofa existencialista francesa (1908–1986), autora de O Segundo Sexo (1949) e líder da campanha pela legalização do aborto (Manifesto das 343). Em contraste com sua retórica de autonomia emancipatória, historiadores apontam seu trabalho como produtora cultural na Radio Vichy (1943) durante a ocupação nazista e os relacionamentos com alunas adolescentes (como Bianca Lamblin e Nathalie Sorokine), que levaram à sua suspensão docente em 1943.",
+      "en": "French existentialist philosopher (1908–1986), author of The Second Sex (1949) and signatory of the Manifesto of the 343 for abortion rights. Contrasting with her rhetoric of emancipatory autonomy, historians note her 1943 employment as a cultural producer at Radio Vichy during the Nazi occupation and her relationships with teenage students (including Bianca Lamblin and Nathalie Sorokine), which led to her 1943 teaching suspension."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Simone de Beauvoir",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/beauvoir/"
+      },
+      {
+        "title": "Wikipedia — Simone de Beauvoir (Controversies & Vichy Era)",
+        "institution": "Wikimedia Foundation",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+      }
+    ]
+  },
+  {
+    "id": "ayn-rand",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 66,
+      "poder": 22,
+      "imigracao": 34,
+      "geopolitica": 48,
+      "soberania": 22,
+      "economia": 12,
+      "controle": 6,
+      "comercio": 8,
+      "religiao": 98,
+      "moral": 70,
+      "ecologia": 38,
+      "tecnociencia": 90
+    },
+    "rhetoricVector": {
+      "estrutura": 74,
+      "representacao": 72,
+      "poder": 12,
+      "imigracao": 32,
+      "geopolitica": 48,
+      "soberania": 20,
+      "economia": 2,
+      "controle": 2,
+      "comercio": 8,
+      "religiao": 98,
+      "moral": 72,
+      "ecologia": 36,
+      "tecnociencia": 92
+    },
+    "practiceSummary": {
+      "pt": "Filósofa e romancista russo-americana (1905–1982), fundadora do Objetivismo. Pregou egoísmo racional, ateísmo e capitalismo laissez-faire puro sem Estado de bem-estar; na prática, porém, inscreveu-se e recebeu benefícios de Social Security e Medicare a partir de 1976 (sob o nome de casada Alice/Ann O'Connor) — ato defendido por objetivistas como restituição parcial de impostos compulsórios — além de impor rígida ortodoxia em seu círculo ('The Collective').",
+      "en": "Russian-American philosopher and novelist (1905–1982), founder of Objectivism. She preached rational egoism, atheism, and pure laissez-faire capitalism without welfare programs; in practice, however, she enrolled in and collected Social Security and Medicare starting in 1976 (under her married name Alice/Ann O'Connor)—defended by Objectivists as restitution for compulsory taxes—and enforced strict doctrinal orthodoxy inside 'The Collective.'"
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Ayn Rand",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/rand/"
+      },
+      {
+        "title": "Snopes — Did Ayn Rand Collect Social Security and Medicare?",
+        "institution": "Snopes",
+        "year": 2024,
+        "url": "https://www.snopes.com/fact-check/ayn-rand-social-security/"
+      }
+    ]
+  },
+  {
+    "id": "mary-wollstonecraft",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 88,
+      "poder": 22,
+      "imigracao": 28,
+      "geopolitica": 28,
+      "soberania": 38,
+      "economia": 60,
+      "controle": 52,
+      "comercio": 42,
+      "religiao": 64,
+      "moral": 88,
+      "ecologia": 56,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 90,
+      "poder": 20,
+      "imigracao": 26,
+      "geopolitica": 28,
+      "soberania": 36,
+      "economia": 60,
+      "controle": 52,
+      "comercio": 42,
+      "religiao": 64,
+      "moral": 90,
+      "ecologia": 56,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Filósofa iluminista britânica (1759–1797), pioneira do feminismo moderno com Reivindicação dos Direitos da Mulher (1792). Criticou o privilégio aristocrático de Burke e defendeu republicanismo e educação universal coeducacional; na prática, fundou escola para meninas, presenciou a Revolução Francesa em Paris e manteve relações pessoais autônomas fora das convenções vitorianas/georgianas.",
+      "en": "British Enlightenment philosopher (1759–1797), pioneer of modern feminism via A Vindication of the Rights of Woman (1792). She attacked Burkean aristocratic privilege and championed republicanism and coeducational schooling; in practice, she ran a school for girls, lived through the French Revolution in Paris, and pursued independent personal relationships outside prevailing Georgian conventions."
+    },
+    "evidence": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy — Mary Wollstonecraft",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+      },
+      {
+        "title": "Encyclopaedia Britannica — Mary Wollstonecraft",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Mary-Wollstonecraft"
+      }
+    ]
+  },
+  {
+    "id": "angela-davis",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 66,
+      "poder": 22,
+      "imigracao": 12,
+      "geopolitica": 22,
+      "soberania": 34,
+      "economia": 92,
+      "controle": 82,
+      "comercio": 58,
+      "religiao": 88,
+      "moral": 96,
+      "ecologia": 70,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 92,
+      "poder": 4,
+      "imigracao": 10,
+      "geopolitica": 8,
+      "soberania": 28,
+      "economia": 92,
+      "controle": 82,
+      "comercio": 58,
+      "religiao": 88,
+      "moral": 96,
+      "ecologia": 70,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Filósofa marxista e ativista norte-americana (1944–), referência do abolicionismo penal e crítica ao complexo industrial-prisional. Retoricamente defende a libertação de todos os presos políticos e o desmantelamento da coerção estatal; na prática histórica da Guerra Fria, foi candidata a vice-presidente pelo CPUSA (1980, 1984) e recebeu o Prêmio Lenin da Paz em Moscou (1979), sendo criticada por apoiar o bloco soviético e minimizar a repressão a dissidentes atrás da Cortina de Ferro.",
+      "en": "American Marxist philosopher and activist (1944–), leading theorist of prison abolition and critic of the prison-industrial complex. Rhetorically she advocates freeing all political prisoners and dismantling state coercion; during the Cold War, however, she ran twice as the CPUSA vice-presidential nominee (1980, 1984) and accepted the Soviet Lenin Peace Prize (1979), drawing criticism for praising the Soviet bloc while downplaying repression of Eastern Bloc dissidents."
+    },
+    "evidence": [
+      {
+        "title": "Encyclopaedia Britannica — Angela Davis",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Angela-Davis"
+      },
+      {
+        "title": "Wikipedia — Angela Davis",
+        "institution": "Wikimedia Foundation",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Angela_Davis"
+      }
+    ]
+  }
+]

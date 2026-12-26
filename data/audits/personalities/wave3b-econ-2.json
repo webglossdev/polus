@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "jerome-powell",
+    "practiceVector": {
+      "estrutura": 54,
+      "representacao": 76,
+      "poder": 44,
+      "imigracao": 38,
+      "geopolitica": 48,
+      "soberania": 42,
+      "economia": 32,
+      "controle": 46,
+      "comercio": 26,
+      "religiao": 68,
+      "moral": 52,
+      "ecologia": 42,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 78,
+      "poder": 44,
+      "imigracao": 38,
+      "geopolitica": 48,
+      "soberania": 42,
+      "economia": 34,
+      "controle": 36,
+      "comercio": 24,
+      "religiao": 68,
+      "moral": 52,
+      "ecologia": 40,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Federal Reserve (2018–maio de 2026), conduziu ampla expansão monetária na pandemia (2020–21), aperto histórico de juros (2022–23), redução do balanço (QT), cortes para 3,50%–3,75% (2024–25) e pausa em 2026, defendendo a independência do Fed sob pressão política.",
+      "en": "Chair of the Federal Reserve (2018–May 2026), led pandemic emergency liquidity and QE (2020–21), historic rate hikes (2022–23), quantitative tightening (QT), rate cuts to 3.50%–3.75% (2024–25), and a 2026 pause while defending Fed independence against political pressure."
+    },
+    "evidence": [
+      {
+        "title": "Board of Governors — Jerome H. Powell Official Biography and FOMC Statements",
+        "institution": "Federal Reserve",
+        "year": 2026,
+        "url": "https://www.federalreserve.gov/aboutthefed/bios/board/powell.htm"
+      },
+      {
+        "title": "Federal Reserve — Monetary Policy Report and Balance Sheet Normalization (QT)",
+        "institution": "Federal Reserve",
+        "year": 2025,
+        "url": "https://www.federalreserve.gov/monetarypolicy.htm"
+      }
+    ]
+  },
+  {
+    "id": "gosta-rehn",
+    "practiceVector": {
+      "estrutura": 50,
+      "representacao": 82,
+      "poder": 34,
+      "imigracao": 32,
+      "geopolitica": 30,
+      "soberania": 36,
+      "economia": 70,
+      "controle": 58,
+      "comercio": 22,
+      "religiao": 74,
+      "moral": 66,
+      "ecologia": 48,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 50,
+      "representacao": 84,
+      "poder": 34,
+      "imigracao": 32,
+      "geopolitica": 30,
+      "soberania": 36,
+      "economia": 72,
+      "controle": 56,
+      "comercio": 20,
+      "religiao": 74,
+      "moral": 66,
+      "ecologia": 48,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Economista da confederação sindical sueca LO, cocriou o modelo Rehn–Meidner (1951): combinou salários solidários centralizados, política ativa de mercado de trabalho (requalificação e mobilidade) e política fiscal restritiva para conciliar pleno emprego, baixa inflação e abertura comercial.",
+      "en": "Economist at Sweden's trade union confederation LO who co-created the Rehn–Meidner model (1951), pairing centralized solidaristic wages, active labor market policies, and restrictive fiscal policy to reconcile full employment, low inflation, and open trade."
+    },
+    "evidence": [
+      {
+        "title": "Nordics.info — The Rehn-Meidner Model and Post-War Swedish Economic Policy",
+        "institution": "Aarhus University",
+        "year": 2024,
+        "url": "https://nordics.info/show/artikel/the-rehn-meidner-model"
+      },
+      {
+        "title": "NBER — Active Labor Market Policies and the Swedish Model",
+        "institution": "National Bureau of Economic Research",
+        "year": 2020,
+        "url": "https://www.nber.org/"
+      }
+    ]
+  },
+  {
+    "id": "david-friedman",
+    "practiceVector": {
+      "estrutura": 94,
+      "representacao": 78,
+      "poder": 8,
+      "imigracao": 20,
+      "geopolitica": 28,
+      "soberania": 22,
+      "economia": 6,
+      "controle": 8,
+      "comercio": 5,
+      "religiao": 76,
+      "moral": 68,
+      "ecologia": 44,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 95,
+      "representacao": 80,
+      "poder": 6,
+      "imigracao": 18,
+      "geopolitica": 26,
+      "soberania": 20,
+      "economia": 5,
+      "controle": 6,
+      "comercio": 4,
+      "religiao": 76,
+      "moral": 68,
+      "ecologia": 44,
+      "tecnociencia": 84
+    },
+    "practiceSummary": {
+      "pt": "Teórico do anarcocapitalismo consequencialista e autor de The Machinery of Freedom (1973), defendeu a provisão privada e policêntrica de lei, tribunais e segurança via agências concorrentes, rejeitando o monopólio estatal e priorizando eficiência e incentivos econômicos.",
+      "en": "Consequentialist anarcho-capitalist theorist and author of The Machinery of Freedom (1973), advocating private polycentric provision of law, courts, and defense via competing agencies while rejecting state monopoly on consequentialist efficiency grounds."
+    },
+    "evidence": [
+      {
+        "title": "The Machinery of Freedom: Guide to a Radical Capitalism",
+        "institution": "David Friedman Archive",
+        "year": 2014,
+        "url": "https://www.daviddfriedman.com/The_Machinery_of_Freedom_.pdf"
+      },
+      {
+        "title": "Stanford / Santa Clara Law Faculty Archive — David D. Friedman",
+        "institution": "Santa Clara University",
+        "year": 2024,
+        "url": "https://law.scu.edu/faculty/profile/friedman-david/"
+      }
+    ]
+  },
+  {
+    "id": "henry-hazlitt",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 76,
+      "poder": 26,
+      "imigracao": 36,
+      "geopolitica": 36,
+      "soberania": 24,
+      "economia": 12,
+      "controle": 10,
+      "comercio": 4,
+      "religiao": 70,
+      "moral": 52,
+      "ecologia": 40,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 76,
+      "poder": 26,
+      "imigracao": 36,
+      "geopolitica": 36,
+      "soberania": 24,
+      "economia": 12,
+      "controle": 10,
+      "comercio": 4,
+      "religiao": 70,
+      "moral": 52,
+      "ecologia": 40,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Jornalista econômico e divulgador da Escola Austríaca, autor de Economics in One Lesson (1946) e crítico sistemático do keynesianismo, de tarifas protecionistas, controles de preços, salário mínimo e subsídios, enfatizando os efeitos secundários e de longo prazo.",
+      "en": "Economic journalist and Austrian-school popularizer, author of Economics in One Lesson (1946), systematically criticizing Keynesianism, protective tariffs, price controls, minimum wages, and subsidies for their unseen secondary and long-run effects."
+    },
+    "evidence": [
+      {
+        "title": "Mises Institute — Henry Hazlitt Profile and Economics in One Lesson",
+        "institution": "Mises Institute",
+        "year": 2024,
+        "url": "https://mises.org/profile/henry-hazlitt"
+      },
+      {
+        "title": "Foundation for Economic Education — Henry Hazlitt Archive",
+        "institution": "FEE",
+        "year": 2024,
+        "url": "https://fee.org/people/henry-hazlitt/"
+      }
+    ]
+  },
+  {
+    "id": "eduardo-moreira",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 86,
+      "poder": 38,
+      "imigracao": 24,
+      "geopolitica": 32,
+      "soberania": 54,
+      "economia": 76,
+      "controle": 72,
+      "comercio": 66,
+      "religiao": 76,
+      "moral": 78,
+      "ecologia": 58,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 88,
+      "poder": 36,
+      "imigracao": 22,
+      "geopolitica": 30,
+      "soberania": 56,
+      "economia": 78,
+      "controle": 74,
+      "comercio": 68,
+      "religiao": 76,
+      "moral": 80,
+      "ecologia": 60,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Ex-banqueiro (sócio do Pactual e cofundador da Brasil Plural/Genial), fundou o Instituto Conhecimento Liberta (ICL, 2020). Atua como comunicador progressista e crítico do rentismo, defendendo tributação progressiva, fim de privilégios fiscais, combate a supersalários e investimento público na base social.",
+      "en": "Former investment banker (Pactual partner and co-founder of Brasil Plural/Genial) who founded Instituto Conhecimento Liberta (ICL, 2020). Advocates progressive taxation, ending corporate tax privileges, curbing public-sector super-salaries, and prioritizing public investment for low-income Brazilians."
+    },
+    "evidence": [
+      {
+        "title": "ICL (Instituto Conhecimento Liberta) — Plataforma Educacional e ICL Notícias",
+        "institution": "Instituto Conhecimento Liberta",
+        "year": 2025,
+        "url": "https://iclnoticias.com.br/"
+      },
+      {
+        "title": "Eduardo Moreira — Economia para Todos e Crítica ao Rentismo (Perfil Enciclopédico)",
+        "institution": "Wikipedia PT",
+        "year": 2025,
+        "url": "https://pt.wikipedia.org/wiki/Eduardo_Moreira"
+      }
+    ]
+  },
+  {
+    "id": "amartya-sen",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 90,
+      "poder": 32,
+      "imigracao": 16,
+      "geopolitica": 24,
+      "soberania": 32,
+      "economia": 68,
+      "controle": 58,
+      "comercio": 30,
+      "religiao": 84,
+      "moral": 78,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 90,
+      "poder": 32,
+      "imigracao": 16,
+      "geopolitica": 24,
+      "soberania": 32,
+      "economia": 68,
+      "controle": 58,
+      "comercio": 30,
+      "religiao": 84,
+      "moral": 78,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Laureado com o Nobel de Economia de 1998 por contribuições à economia do bem-estar, criou a abordagem das capacidades (Development as Freedom), demonstrou o papel da democracia e da imprensa livre contra fomes e defendeu saúde/educação públicas, laicismo e mercados regulados.",
+      "en": "1998 Nobel laureate in Economics for welfare economics, developed the capability approach (Development as Freedom), showed how democracy and a free press prevent famines, and championed public health, education, secularism, and regulated markets."
+    },
+    "evidence": [
+      {
+        "title": "The Sveriges Riksbank Prize in Economic Sciences 1998 — Amartya Sen",
+        "institution": "Nobel Prize Foundation",
+        "year": 1998,
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/sen/facts/"
+      },
+      {
+        "title": "Harvard University Department of Economics — Amartya Sen Faculty Profile",
+        "institution": "Harvard University",
+        "year": 2024,
+        "url": "https://scholar.harvard.edu/sen/home"
+      }
+    ]
+  },
+  {
+    "id": "thomas-malthus",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 56,
+      "poder": 60,
+      "imigracao": 72,
+      "geopolitica": 48,
+      "soberania": 58,
+      "economia": 20,
+      "controle": 26,
+      "comercio": 72,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 42,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 56,
+      "poder": 60,
+      "imigracao": 72,
+      "geopolitica": 48,
+      "soberania": 58,
+      "economia": 20,
+      "controle": 26,
+      "comercio": 72,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 42,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Clérigo anglicano e economista clássico britânico, formulou o princípio populacional (1798), apoiou a reforma restritiva das Leis dos Pobres e defendeu as protecionistas Corn Laws (tarifas sobre grãos) em favor da agricultura doméstica e da demanda efetiva agregada.",
+      "en": "Anglican clergyman and British classical economist who formulated the population principle (1798), backed restrictive Poor Law reform, and defended the protectionist Corn Laws to preserve domestic agriculture and effective demand."
+    },
+    "evidence": [
+      {
+        "title": "Thomas Malthus — Biography, Population Theory and Corn Laws",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/money/Thomas-Malthus"
+      },
+      {
+        "title": "An Essay on the Principle of Population (1798)",
+        "institution": "Library of Economics and Liberty",
+        "year": 1798,
+        "url": "https://www.econlib.org/library/Malthus/malPop.html"
+      }
+    ]
+  },
+  {
+    "id": "klaus-schwab",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 68,
+      "poder": 56,
+      "imigracao": 28,
+      "geopolitica": 32,
+      "soberania": 22,
+      "economia": 46,
+      "controle": 62,
+      "comercio": 22,
+      "religiao": 74,
+      "moral": 72,
+      "ecologia": 66,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 76,
+      "poder": 50,
+      "imigracao": 28,
+      "geopolitica": 32,
+      "soberania": 20,
+      "economia": 48,
+      "controle": 64,
+      "comercio": 22,
+      "religiao": 74,
+      "moral": 74,
+      "ecologia": 72,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "Fundador do Fórum Econômico Mundial em Davos (1971), renunciou à presidência do conselho em abril de 2025 após investigação interna (concluída sem ilicitudes materiais). Promoveu o capitalismo de stakeholders, o Great Reset, governança público-privada global e metas ESG/descarbonização.",
+      "en": "Founder of the World Economic Forum in Davos (1971) who stepped down as Board Chair in April 2025 following an internal review that found no material wrongdoing. Championed stakeholder capitalism, the Great Reset, global public-private governance, and ESG decarbonization."
+    },
+    "evidence": [
+      {
+        "title": "World Economic Forum — Board Statement on Klaus Schwab Stepping Down (April 2025)",
+        "institution": "World Economic Forum",
+        "year": 2025,
+        "url": "https://www.weforum.org/press/2025/04/klaus-schwab-steps-down-as-chairman-of-the-world-economic-forum/"
+      },
+      {
+        "title": "World Economic Forum — Stakeholder Capitalism and the Great Reset",
+        "institution": "World Economic Forum",
+        "year": 2021,
+        "url": "https://www.weforum.org/great-reset/"
+      }
+    ]
+  },
+  {
+    "id": "raul-prebisch",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 70,
+      "poder": 46,
+      "imigracao": 36,
+      "geopolitica": 30,
+      "soberania": 46,
+      "economia": 68,
+      "controle": 64,
+      "comercio": 62,
+      "religiao": 64,
+      "moral": 62,
+      "ecologia": 42,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 72,
+      "poder": 46,
+      "imigracao": 36,
+      "geopolitica": 30,
+      "soberania": 48,
+      "economia": 68,
+      "controle": 64,
+      "comercio": 64,
+      "religiao": 64,
+      "moral": 62,
+      "ecologia": 42,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Secretário-executivo da CEPAL (1950–63) e primeiro secretário-geral da UNCTAD (1964–69), formulou a tese centro-periferia e Prebisch–Singer sobre deterioração dos termos de troca, defendendo industrialização por substituição de importações e integração regional latino-americana.",
+      "en": "Executive Secretary of ECLAC/CEPAL (1950–63) and founding Secretary-General of UNCTAD (1964–69), formulated the core-periphery and Prebisch–Singer deteriorating terms-of-trade thesis, advocating import-substitution industrialization and Latin American regional integration."
+    },
+    "evidence": [
+      {
+        "title": "CEPAL / ECLAC — Raúl Prebisch Legacy and Structuralist Development Economics",
+        "institution": "UN ECLAC (CEPAL)",
+        "year": 2024,
+        "url": "https://www.cepal.org/en/headquarters-and-offices/eclac-argentina/raul-prebisch"
+      },
+      {
+        "title": "UNCTAD — History and Founding Secretary-General Raúl Prebisch",
+        "institution": "UNCTAD",
+        "year": 2024,
+        "url": "https://unctad.org/about/history"
+      }
+    ]
+  },
+  {
+    "id": "michal-kalecki",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 82,
+      "poder": 38,
+      "imigracao": 26,
+      "geopolitica": 28,
+      "soberania": 50,
+      "economia": 84,
+      "controle": 82,
+      "comercio": 68,
+      "religiao": 84,
+      "moral": 66,
+      "ecologia": 46,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 26,
+      "geopolitica": 28,
+      "soberania": 50,
+      "economia": 84,
+      "controle": 82,
+      "comercio": 68,
+      "religiao": 84,
+      "moral": 66,
+      "ecologia": 46,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Economista marxista polonês que antecipou o princípio da demanda efetiva de Keynes (1933) e formulou o ciclo político do pleno emprego (1943). Atuou no planejamento da Polônia socialista defendendo metas realistas e renunciou em protesto contra o expurgo antissemita de 1968.",
+      "en": "Polish Marxist economist who anticipated Keynes's effective demand principle (1933) and formulated the political business cycle (1943). Advised socialist Poland's planning apparatus in favor of balanced targets and resigned in protest during the 1968 antisemitic purge."
+    },
+    "evidence": [
+      {
+        "title": "Michał Kalecki — Political Aspects of Full Employment and Biography",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/money/Michal-Kalecki"
+      },
+      {
+        "title": "Institute for New Economic Thinking — Michał Kalecki Profile",
+        "institution": "INET",
+        "year": 2024,
+        "url": "https://www.ineteconomics.org/"
+      }
+    ]
+  },
+  {
+    "id": "elias-jabbour",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 44,
+      "poder": 68,
+      "imigracao": 34,
+      "geopolitica": 52,
+      "soberania": 62,
+      "economia": 84,
+      "controle": 90,
+      "comercio": 66,
+      "religiao": 80,
+      "moral": 64,
+      "ecologia": 38,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 56,
+      "poder": 64,
+      "imigracao": 34,
+      "geopolitica": 48,
+      "soberania": 60,
+      "economia": 84,
+      "controle": 92,
+      "comercio": 66,
+      "religiao": 80,
+      "moral": 64,
+      "ecologia": 40,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Professor da UERJ, dirigente do PCdoB e ex-consultor sênior da presidência do Novo Banco de Desenvolvimento (NDB/BRICS). Desenvolveu a teoria da Nova Economia do Projetamento sobre o socialismo de mercado chinês, defendendo planejamento estatal estratégico, estatais e multipolaridade.",
+      "en": "UERJ economics professor, PCdoB leader, and former senior consultant to the presidency of the BRICS New Development Bank (NDB). Developed the 'New Projectment Economy' theory of Chinese market socialism, advocating strategic state planning, SOEs, and multipolarity."
+    },
+    "evidence": [
+      {
+        "title": "SciELO / Revista de Economia Política — A Nova Economia do Projetamento (Elias Jabbour)",
+        "institution": "SciELO Brasil",
+        "year": 2023,
+        "url": "https://www.scielo.br/"
+      },
+      {
+        "title": "FGV / Estudos Internacionais — Participação e Análises sobre BRICS e NDB",
+        "institution": "FGV",
+        "year": 2024,
+        "url": "https://portal.fgv.br/"
+      }
+    ]
+  },
+  {
+    "id": "alexander-rustow",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 78,
+      "poder": 42,
+      "imigracao": 44,
+      "geopolitica": 34,
+      "soberania": 38,
+      "economia": 58,
+      "controle": 46,
+      "comercio": 28,
+      "religiao": 56,
+      "moral": 30,
+      "ecologia": 60,
+      "tecnociencia": 24
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 78,
+      "poder": 42,
+      "imigracao": 44,
+      "geopolitica": 34,
+      "soberania": 38,
+      "economia": 58,
+      "controle": 46,
+      "comercio": 28,
+      "religiao": 56,
+      "moral": 30,
+      "ecologia": 60,
+      "tecnociencia": 24
+    },
+    "practiceSummary": {
+      "pt": "Sociólogo e economista alemão exilado na Turquia durante o nazismo, cunhou o termo neoliberalismo no Colóquio Walter Lippmann (1938). Defendeu a Vitalpolitik: um Estado forte para impedir monopólios e proteger a coesão social, criticando o laissez-faire puro.",
+      "en": "German sociologist and economist exiled in Turkey during Nazi rule who coined 'neoliberalism' at the 1938 Walter Lippmann Colloquium. Advocated Vitalpolitik—a strong legal state curbing monopolies and sustaining social cohesion against pure laissez-faire."
+    },
+    "evidence": [
+      {
+        "title": "Walter Eucken Institut — Ordoliberalism and Alexander Rüstow",
+        "institution": "Walter Eucken Institut",
+        "year": 2024,
+        "url": "https://www.eucken.de/en/about-us/walter-eucken-and-the-freiburg-school/"
+      },
+      {
+        "title": "Alexander Rüstow — Sociological Liberalism and Vitalpolitik",
+        "institution": "Wikipedia EN",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Alexander_R%C3%BCstow"
+      }
+    ]
+  },
+  {
+    "id": "alfred-muller-armack",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 82,
+      "poder": 54,
+      "imigracao": 62,
+      "geopolitica": 46,
+      "soberania": 36,
+      "economia": 46,
+      "controle": 42,
+      "comercio": 20,
+      "religiao": 30,
+      "moral": 26,
+      "ecologia": 38,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 82,
+      "poder": 54,
+      "imigracao": 62,
+      "geopolitica": 46,
+      "soberania": 36,
+      "economia": 46,
+      "controle": 42,
+      "comercio": 20,
+      "religiao": 30,
+      "moral": 26,
+      "ecologia": 38,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Economista e secretário de Estado de Ludwig Erhard na Alemanha Ocidental, cunhou o conceito de Economia Social de Mercado (Soziale Marktwirtschaft, 1946), unindo livre concorrência com proteção social, e atuou ativamente na negociação dos Tratados de Roma (integração europeia).",
+      "en": "Economist and State Secretary to West Germany's Ludwig Erhard who coined the Social Market Economy (Soziale Marktwirtschaft, 1946), pairing competitive markets with social protection, and helped negotiate the Treaties of Rome for European integration."
+    },
+    "evidence": [
+      {
+        "title": "Konrad-Adenauer-Stiftung — Alfred Müller-Armack and the Social Market Economy",
+        "institution": "Konrad-Adenauer-Stiftung",
+        "year": 2024,
+        "url": "https://www.kas.de/en/web/soziale-marktwirtschaft"
+      },
+      {
+        "title": "Alfred Müller-Armack — Biography and Soziale Marktwirtschaft",
+        "institution": "Wikipedia EN",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Alfred_M%C3%BCller-Armack"
+      }
+    ]
+  },
+  {
+    "id": "walter-eucken",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 80,
+      "poder": 46,
+      "imigracao": 64,
+      "geopolitica": 44,
+      "soberania": 38,
+      "economia": 38,
+      "controle": 34,
+      "comercio": 22,
+      "religiao": 40,
+      "moral": 26,
+      "ecologia": 40,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 80,
+      "poder": 46,
+      "imigracao": 64,
+      "geopolitica": 44,
+      "soberania": 38,
+      "economia": 38,
+      "controle": 34,
+      "comercio": 22,
+      "religiao": 40,
+      "moral": 26,
+      "ecologia": 40,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Fundador da Escola de Friburgo e do ordoliberalismo, opôs-se ao nazismo e cofundou a revista ORDO (1948). Formulou a Ordnungspolitik: cabe ao Estado estabelecer uma constituição econômica rígida que garanta concorrência, estabilidade monetária e proíba cartéis e monopólios.",
+      "en": "Founder of the Freiburg School and ordoliberalism, opposed Nazi rule and co-founded the journal ORDO (1948). Formulated Ordnungspolitik: the state must enforce a strict economic constitution guaranteeing competition, monetary stability, and anti-cartel rules."
+    },
+    "evidence": [
+      {
+        "title": "Walter Eucken Institut — The Freiburg School and Ordnungspolitik",
+        "institution": "Walter Eucken Institut",
+        "year": 2024,
+        "url": "https://www.eucken.de/en/"
+      },
+      {
+        "title": "Walter Eucken — Principles of Economic Policy (ORDO)",
+        "institution": "Wikipedia EN",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Walter_Eucken"
+      }
+    ]
+  },
+  {
+    "id": "goh-keng-swee",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 26,
+      "poder": 84,
+      "imigracao": 52,
+      "geopolitica": 72,
+      "soberania": 46,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 12,
+      "religiao": 72,
+      "moral": 24,
+      "ecologia": 24,
+      "tecnociencia": 82
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 40,
+      "poder": 78,
+      "imigracao": 48,
+      "geopolitica": 68,
+      "soberania": 44,
+      "economia": 38,
+      "controle": 42,
+      "comercio": 12,
+      "religiao": 72,
+      "moral": 26,
+      "ecologia": 28,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Principal arquiteto econômico e primeiro ministro da Defesa de Singapura sob Lee Kuan Yew. Criou o Conselho de Desenvolvimento Econômico (EDB, 1961), o polo industrial de Jurong, fortaleceu o CPF e implantou o serviço militar obrigatório (1967) num capitalismo de Estado autoritário e aberto ao comércio.",
+      "en": "Singapore's chief economic architect and first Defence Minister under Lee Kuan Yew. Established the Economic Development Board (1961) and Jurong industrial estate, leveraged CPF savings, and built mandatory National Service (1967) inside an authoritarian, free-trading developmental state."
+    },
+    "evidence": [
+      {
+        "title": "Singapore Infopedia — Goh Keng Swee: Economic Architect and Defence Minister",
+        "institution": "National Library Board Singapore",
+        "year": 2024,
+        "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=8b1d5e94-856f-4d0e-942c-05f37e2e4f1d"
+      },
+      {
+        "title": "LSE History — Dr Goh Keng Swee and the Making of Modern Singapore",
+        "institution": "London School of Economics",
+        "year": 2024,
+        "url": "https://www.lse.ac.uk/"
+      }
+    ]
+  },
+  {
+    "id": "paul-volcker",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 82,
+      "poder": 52,
+      "imigracao": 44,
+      "geopolitica": 48,
+      "soberania": 48,
+      "economia": 34,
+      "controle": 52,
+      "comercio": 30,
+      "religiao": 60,
+      "moral": 44,
+      "ecologia": 44,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 84,
+      "poder": 50,
+      "imigracao": 44,
+      "geopolitica": 48,
+      "soberania": 48,
+      "economia": 34,
+      "controle": 38,
+      "comercio": 30,
+      "religiao": 60,
+      "moral": 44,
+      "ecologia": 44,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Federal Reserve (1979–87), elevou juros acima de 19% para debelar a inflação ao custo de severa recessão. Após 2008, presidiu o conselho consultivo de Obama e formulou a Regra Volcker (Seção 619 do Dodd–Frank), restringindo especulação proprietária de bancos comerciais.",
+      "en": "Federal Reserve Chair (1979–87) who drove interest rates past 19% to break double-digit inflation at the cost of a severe recession. After 2008, led Obama's advisory board and championed the Volcker Rule (Dodd–Frank Section 619), restricting commercial bank proprietary trading."
+    },
+    "evidence": [
+      {
+        "title": "Federal Reserve History — Paul A. Volcker (1979–1987)",
+        "institution": "Federal Reserve History",
+        "year": 2024,
+        "url": "https://www.federalreservehistory.org/people/paul-a-volcker"
+      },
+      {
+        "title": "The Volcker Alliance — Biography and the Volcker Rule (Dodd-Frank Section 619)",
+        "institution": "The Volcker Alliance",
+        "year": 2024,
+        "url": "https://www.volckeralliance.org/about/paul-volcker"
+      }
+    ]
+  },
+  {
+    "id": "domingo-cavallo",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 60,
+      "poder": 56,
+      "imigracao": 38,
+      "geopolitica": 40,
+      "soberania": 42,
+      "economia": 26,
+      "controle": 48,
+      "comercio": 28,
+      "religiao": 56,
+      "moral": 40,
+      "ecologia": 34,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 72,
+      "poder": 42,
+      "imigracao": 38,
+      "geopolitica": 40,
+      "soberania": 44,
+      "economia": 22,
+      "controle": 22,
+      "comercio": 18,
+      "religiao": 56,
+      "moral": 40,
+      "ecologia": 34,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Ministro da Economia da Argentina sob Menem (1991–96) e De la Rúa (2001), conduziu amplas privatizações e a Lei de Conversibilidade (1 peso = 1 dólar), debelando a hiperinflação; porém, em dezembro de 2001 impôs o congelamento bancário (corralito) contra a corrida aos depósitos, antes do colapso e default.",
+      "en": "Argentina's Economy Minister under Menem (1991–96) and De la Rúa (2001), executed sweeping privatizations and the Convertibility currency board (1 peso = 1 USD) ending hyperinflation; yet in December 2001 imposed the corralito bank deposit freeze to halt bank runs before collapse and default."
+    },
+    "evidence": [
+      {
+        "title": "IMF Independent Evaluation Office — The IMF and Argentina, 1991–2001",
+        "institution": "International Monetary Fund",
+        "year": 2004,
+        "url": "https://www.imf.org/external/np/ieo/2004/arg/eng/"
+      },
+      {
+        "title": "World Bank — Argentina's Convertibility Plan and 2001 Crisis Analysis",
+        "institution": "World Bank",
+        "year": 2024,
+        "url": "https://www.worldbank.org/"
+      }
+    ]
+  },
+  {
+    "id": "rudolf-hilferding",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 22,
+      "geopolitica": 24,
+      "soberania": 32,
+      "economia": 62,
+      "controle": 54,
+      "comercio": 22,
+      "religiao": 86,
+      "moral": 66,
+      "ecologia": 44,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 22,
+      "geopolitica": 24,
+      "soberania": 32,
+      "economia": 80,
+      "controle": 72,
+      "comercio": 20,
+      "religiao": 86,
+      "moral": 66,
+      "ecologia": 44,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Teórico marxista autor de O Capital Financeiro (1910), analisou a fusão entre bancos, indústria e cartéis. Na prática, como ministro das Finanças da República de Weimar (1923 e 1928–29) pelo SPD, adotou política fiscal e monetária ortodoxa de estabilização; morreu sob custódia da Gestapo em 1941.",
+      "en": "Marxist theorist and author of Finance Capital (1910), analyzing the merger of banking, industry, and cartels. In practice, as Weimar Republic Finance Minister (1923 and 1928–29) for the SPD, pursued orthodox monetary and fiscal stabilization; died in Gestapo custody in 1941."
+    },
+    "evidence": [
+      {
+        "title": "Rudolf Hilferding — Finance Capital and Weimar Career",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Rudolf-Hilferding"
+      },
+      {
+        "title": "Marxists Internet Archive — Finance Capital (1910)",
+        "institution": "Marxists Internet Archive",
+        "year": 1910,
+        "url": "https://www.marxists.org/archive/hilferding/1910/finkap/"
+      }
+    ]
+  },
+  {
+    "id": "wilhelm-ropke",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 76,
+      "poder": 46,
+      "imigracao": 76,
+      "geopolitica": 48,
+      "soberania": 44,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 28,
+      "religiao": 24,
+      "moral": 22,
+      "ecologia": 54,
+      "tecnociencia": 32
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 76,
+      "poder": 46,
+      "imigracao": 76,
+      "geopolitica": 48,
+      "soberania": 44,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 28,
+      "religiao": 24,
+      "moral": 22,
+      "ecologia": 54,
+      "tecnociencia": 32
+    },
+    "practiceSummary": {
+      "pt": "Economista alemão exilado na Turquia e na Suíça, cofundou a Sociedade Mont Pèlerin e inspirou Ludwig Erhard. Em A Humane Economy (1960), defendeu livre mercado com moeda estável, descentralização radical, pequenas empresas e valores morais comunitários contra coletivismo e massificação industrial.",
+      "en": "German economist exiled to Turkey and Switzerland, co-founded the Mont Pèlerin Society and inspired Ludwig Erhard. In A Humane Economy (1960), advocated free markets, sound money, decentralization, small enterprises, and traditional community ethics against collectivism."
+    },
+    "evidence": [
+      {
+        "title": "Wilhelm Röpke — A Humane Economy and Ordoliberal Thought",
+        "institution": "Wikipedia EN",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6pke"
+      },
+      {
+        "title": "Library of Economics and Liberty — Wilhelm Röpke Profile",
+        "institution": "Econlib",
+        "year": 2024,
+        "url": "https://www.econlib.org/library/Enc/bios/Ropke.html"
+      }
+    ]
+  },
+  {
+    "id": "hjalmar-schacht",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 10,
+      "poder": 84,
+      "imigracao": 82,
+      "geopolitica": 76,
+      "soberania": 80,
+      "economia": 38,
+      "controle": 82,
+      "comercio": 84,
+      "religiao": 52,
+      "moral": 18,
+      "ecologia": 22,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 34,
+      "poder": 68,
+      "imigracao": 72,
+      "geopolitica": 58,
+      "soberania": 74,
+      "economia": 32,
+      "controle": 50,
+      "comercio": 64,
+      "religiao": 52,
+      "moral": 22,
+      "ecologia": 26,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Reichsbank (1923–30 e 1933–39) e ministro da Economia de Hitler (1934–37). Conteve a hiperinflação de 1923, mas no regime nazista financiou o rearmamento secreto da Wehrmacht via títulos Mefo e impôs rígido controle cambial, comercial e de crédito (Novo Plano); absolvido em Nuremberg em 1946.",
+      "en": "Reichsbank President (1923–30, 1933–39) and Hitler's Economics Minister (1934–37). Stabilized Weimar's 1923 hyperinflation, but under Nazism engineered secret Wehrmacht rearmament via off-budget Mefo bills and sweeping FX, trade, and credit controls (New Plan); acquitted at Nuremberg in 1946."
+    },
+    "evidence": [
+      {
+        "title": "Hjalmar Schacht — Reichsbank, Mefo Bills and Nuremberg Trial",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Hjalmar-Schacht"
+      },
+      {
+        "title": "German History in Documents and Images — Hjalmar Schacht and the New Plan",
+        "institution": "German Historical Institute",
+        "year": 2024,
+        "url": "https://germanhistorydocs.org/"
+      }
+    ]
+  },
+  {
+    "id": "maria-da-conceicao-tavares",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 84,
+      "poder": 38,
+      "imigracao": 32,
+      "geopolitica": 32,
+      "soberania": 58,
+      "economia": 78,
+      "controle": 82,
+      "comercio": 74,
+      "religiao": 78,
+      "moral": 72,
+      "ecologia": 52,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 84,
+      "poder": 38,
+      "imigracao": 32,
+      "geopolitica": 30,
+      "soberania": 62,
+      "economia": 80,
+      "controle": 84,
+      "comercio": 76,
+      "religiao": 78,
+      "moral": 72,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Economista luso-brasileira da CEPAL, UFRJ e Unicamp, referência do estruturalismo e do processo de substituição de importações. Deputada federal pelo PT-RJ (1995–1999), votou contra privatizações, emendas neoliberais e reformas dos anos 1990 em defesa das estatais e da distribuição de renda.",
+      "en": "Portuguese-Brazilian economist of ECLAC/CEPAL, UFRJ, and Unicamp, central figure in structuralism and import-substitution analysis. As PT federal deputy (1995–1999), voted against 1990s privatizations and market reforms in defense of SOEs and income redistribution."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Biografia Parlamentar de Maria da Conceição Tavares (1995–1999)",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/deputados/74299"
+      },
+      {
+        "title": "FGV CPDOC / DHBB — Verbete Maria da Conceição Tavares",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      }
+    ]
+  },
+  {
+    "id": "elinor-ostrom",
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 90,
+      "poder": 22,
+      "imigracao": 32,
+      "geopolitica": 28,
+      "soberania": 36,
+      "economia": 56,
+      "controle": 48,
+      "comercio": 40,
+      "religiao": 72,
+      "moral": 70,
+      "ecologia": 74,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 88,
+      "representacao": 90,
+      "poder": 22,
+      "imigracao": 32,
+      "geopolitica": 28,
+      "soberania": 36,
+      "economia": 56,
+      "controle": 48,
+      "comercio": 40,
+      "religiao": 72,
+      "moral": 70,
+      "ecologia": 74,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Primeira mulher laureada com o Nobel de Economia (2009), refutou empiricamente a tragédia inevitável dos comuns ao demonstrar como comunidades locais gerem recursos ambientais (águas, florestas, pesca) via governança policêntrica e regras autônomas além do binômio Estado–mercado.",
+      "en": "First woman awarded the Nobel Prize in Economics (2009), empirically refuted the inevitable tragedy of the commons by showing how local communities sustainably govern shared resources (water, forests, fisheries) through polycentric self-governance beyond pure state or market."
+    },
+    "evidence": [
+      {
+        "title": "The Sveriges Riksbank Prize in Economic Sciences 2009 — Elinor Ostrom",
+        "institution": "Nobel Prize Foundation",
+        "year": 2009,
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/"
+      },
+      {
+        "title": "Indiana University — Ostrom Workshop on Polycentric Governance",
+        "institution": "Indiana University",
+        "year": 2024,
+        "url": "https://ostromworkshop.indiana.edu/"
+      }
+    ]
+  },
+  {
+    "id": "joan-robinson",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 72,
+      "poder": 38,
+      "imigracao": 28,
+      "geopolitica": 28,
+      "soberania": 46,
+      "economia": 82,
+      "controle": 84,
+      "comercio": 64,
+      "religiao": 86,
+      "moral": 76,
+      "ecologia": 52,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 78,
+      "poder": 36,
+      "imigracao": 28,
+      "geopolitica": 28,
+      "soberania": 46,
+      "economia": 82,
+      "controle": 84,
+      "comercio": 64,
+      "religiao": 86,
+      "moral": 76,
+      "ecologia": 52,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Economista de Cambridge e referência pós-keynesiana, formulou a teoria da concorrência imperfeita e do monopsônio (1933), liderou a Controvérsia de Cambridge sobre o capital e defendeu pleno emprego com investimento público; nos anos 1960–70, expressou simpatia crítica pela China maoísta.",
+      "en": "Cambridge economist and post-Keynesian leader who formulated imperfect competition and monopsony theory (1933), led the Cambridge capital controversy, and advocated full employment via public investment; in the 1960s–70s, expressed sympathetic views toward Maoist China."
+    },
+    "evidence": [
+      {
+        "title": "Joan Robinson — Imperfect Competition and Post-Keynesian Economics",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/money/Joan-Robinson"
+      },
+      {
+        "title": "History of Economic Thought — Joan Violet Robinson Archive",
+        "institution": "INET / HET",
+        "year": 2024,
+        "url": "https://www.hetwebsite.net/het/profiles/robinson.htm"
+      }
+    ]
+  },
+  {
+    "id": "mariana-mazzucato",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 24,
+      "geopolitica": 30,
+      "soberania": 44,
+      "economia": 72,
+      "controle": 78,
+      "comercio": 54,
+      "religiao": 78,
+      "moral": 80,
+      "ecologia": 72,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 24,
+      "geopolitica": 30,
+      "soberania": 44,
+      "economia": 74,
+      "controle": 80,
+      "comercio": 54,
+      "religiao": 78,
+      "moral": 80,
+      "ecologia": 74,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Professora da UCL e diretora do IIPP, formulou o Estado Empreendedor e políticas industriais orientadas por missões públicas. Em 2024–25, assessorou diretamente o governo brasileiro na concepção da Nova Indústria Brasil (NIB) e no relatório State Transformation com o MGI.",
+      "en": "UCL professor and founding IIPP director who developed the Entrepreneurial State and mission-oriented industrial policy. In 2024–25, directly advised Brazil's federal government on Nova Indústria Brasil (NIB) and the MGI State Transformation initiative."
+    },
+    "evidence": [
+      {
+        "title": "UCL IIPP — State Transformation in Brazil: Mission-Oriented Public Sector Report",
+        "institution": "UCL Institute for Innovation and Public Purpose",
+        "year": 2025,
+        "url": "https://www.ucl.ac.uk/bartlett/public-purpose/"
+      },
+      {
+        "title": "Ministério da Gestão (MGI) — Parceria Estratégica de Transformação do Estado",
+        "institution": "Governo Federal do Brasil",
+        "year": 2025,
+        "url": "https://www.gov.br/gestao/pt-br"
+      }
+    ]
+  },
+  {
+    "id": "claudia-goldin",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 86,
+      "poder": 32,
+      "imigracao": 28,
+      "geopolitica": 34,
+      "soberania": 36,
+      "economia": 48,
+      "controle": 48,
+      "comercio": 30,
+      "religiao": 82,
+      "moral": 86,
+      "ecologia": 52,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 86,
+      "poder": 32,
+      "imigracao": 28,
+      "geopolitica": 34,
+      "soberania": 36,
+      "economia": 48,
+      "controle": 48,
+      "comercio": 30,
+      "religiao": 82,
+      "moral": 86,
+      "ecologia": 52,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Historiadora econômica de Harvard e primeira mulher laureada individualmente com o Nobel de Economia (2023). Reconstruiu 200 anos de dados sobre participação feminina no mercado de trabalho nos EUA, identificando a curva em U, o papel da educação e da pílula anticoncepcional e o impacto estrutural dos 'empregos gananciosos' na disparidade salarial.",
+      "en": "Harvard economic historian and first solo female Nobel laureate in Economics (2023). Reconstructed 200 years of US female labor force data, uncovering the U-shaped participation curve, impacts of education and the contraceptive pill, and how 'greedy jobs' drive the motherhood wage gap."
+    },
+    "evidence": [
+      {
+        "title": "The Sveriges Riksbank Prize in Economic Sciences 2023 — Claudia Goldin",
+        "institution": "Nobel Prize Foundation",
+        "year": 2023,
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/facts/"
+      },
+      {
+        "title": "Harvard University Department of Economics — Claudia Goldin Research Profile",
+        "institution": "Harvard University",
+        "year": 2024,
+        "url": "https://scholar.harvard.edu/goldin/home"
+      }
+    ]
+  }
+]

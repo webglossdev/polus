@@ -1,0 +1,1583 @@
+[
+  {
+    "id": "khomeini",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 1.5,
+      "poder": 98,
+      "imigracao": 74,
+      "geopolitica": 88,
+      "soberania": 86,
+      "economia": 76,
+      "controle": 82,
+      "comercio": 84,
+      "religiao": 0.5,
+      "moral": 4,
+      "ecologia": 28,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 22,
+      "poder": 78,
+      "imigracao": 56,
+      "geopolitica": 68,
+      "soberania": 82,
+      "economia": 80,
+      "controle": 74,
+      "comercio": 80,
+      "religiao": 2,
+      "moral": 8,
+      "ecologia": 32,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Líder Supremo do Irã (1979–1989) e arquiteto da teocracia Velayat-e Faqih: embora invocasse soberania popular e anti-imperialismo na retórica revolucionária, expurgou aliados laicos e esquerdistas, prolongou a Guerra Irã–Iraque por seis anos após 1982 e ordenou por fatwa as execuções em massa de presos políticos em 1988.",
+      "en": "Supreme Leader of Iran (1979–1989) and architect of Velayat-e Faqih theocracy: despite invoking popular sovereignty and anti-imperialist rhetoric, he purged secular and leftist allies, prolonged the Iran-Iraq War for six years after 1982, and issued the 1988 fatwa authorizing mass executions of political prisoners."
+    },
+    "evidence": [
+      {
+        "title": "Ruhollah Khomeini — Islamic Republic and Velayat-e Faqih",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Ruhollah-Khomeini"
+      },
+      {
+        "title": "Iran: Blood-Soaked Secrets — 1988 Prison Massacres",
+        "institution": "Amnesty International",
+        "year": 2018,
+        "url": "https://www.amnesty.org/en/documents/mde13/9421/2018/en/"
+      }
+    ]
+  },
+  {
+    "id": "comte",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 22,
+      "poder": 74,
+      "imigracao": 46,
+      "geopolitica": 34,
+      "soberania": 44,
+      "economia": 64,
+      "controle": 72,
+      "comercio": 52,
+      "religiao": 84,
+      "moral": 48,
+      "ecologia": 30,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 24,
+      "poder": 72,
+      "imigracao": 44,
+      "geopolitica": 30,
+      "soberania": 40,
+      "economia": 68,
+      "controle": 74,
+      "comercio": 50,
+      "religiao": 88,
+      "moral": 50,
+      "ecologia": 32,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "Filósofo francês fundador do positivismo e da sociologia; propôs governo tecnocrático republicano com 'ordem e progresso', rejeitando soberania parlamentar clássica. Embora rompesse com o cristianismo, criou a secularizada Religião da Humanidade com ritos e hierarquia própria.",
+      "en": "French philosopher who founded positivism and sociology; advocated a republican technocratic order built on 'order and progress' over classical parliamentary sovereignty. Though rejecting Christian theology, he instituted a secularized Religion of Humanity with its own rituals and priesthood."
+    },
+    "evidence": [
+      {
+        "title": "Auguste Comte — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/comte/"
+      },
+      {
+        "title": "Auguste Comte — Positivism and Sociology",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Auguste-Comte"
+      }
+    ]
+  },
+  {
+    "id": "confucio",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 20,
+      "poder": 66,
+      "imigracao": 68,
+      "geopolitica": 34,
+      "soberania": 56,
+      "economia": 54,
+      "controle": 62,
+      "comercio": 62,
+      "religiao": 56,
+      "moral": 18,
+      "ecologia": 44,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 24,
+      "poder": 56,
+      "imigracao": 66,
+      "geopolitica": 28,
+      "soberania": 54,
+      "economia": 56,
+      "controle": 58,
+      "comercio": 60,
+      "religiao": 58,
+      "moral": 16,
+      "ecologia": 46,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Pensador e administrador no Estado de Lu (551–479 a.C.) cujos Analectos fundaram a ética cívica confucionista: hierarquia filial, rituais tradicionais, mérito burocrático e benevolência governamental. Preferia persuasão moral a punições severas, mas estruturalmente legitimou ordem patriarcal e centralizada.",
+      "en": "Thinker and brief magistrate in the State of Lu (551–479 BCE) whose Analects grounded Confucian civic ethics in filial hierarchy, ritual propriety, meritocratic bureaucracy, and benevolent rule. He favored moral persuasion over harsh penalties yet reinforced patriarchal, top-down authority."
+    },
+    "evidence": [
+      {
+        "title": "Confucius — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/confucius/"
+      },
+      {
+        "title": "Confucius — Life, Philosophy, and Legacy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Confucius"
+      }
+    ]
+  },
+  {
+    "id": "nietzsche",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 14,
+      "poder": 42,
+      "imigracao": 28,
+      "geopolitica": 66,
+      "soberania": 42,
+      "economia": 32,
+      "controle": 38,
+      "comercio": 36,
+      "religiao": 82,
+      "moral": 46,
+      "ecologia": 44,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 12,
+      "poder": 40,
+      "imigracao": 26,
+      "geopolitica": 68,
+      "soberania": 40,
+      "economia": 30,
+      "controle": 36,
+      "comercio": 36,
+      "religiao": 86,
+      "moral": 48,
+      "ecologia": 46,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Filósofo alemão (1844–1900) crítico feroz do cristianismo, do igualitarismo democrático e do nacionalismo estatal prussiano. Em obras como Genealogia da Moral e Além do Bem e do Mal, defendeu aristocracia criativa de valores individuais e superação europeia do ressentimento.",
+      "en": "German philosopher (1844–1900) who fiercely attacked Christianity, democratic egalitarianism, and Prussian state nationalism. In Genealogy of Morality and Beyond Good and Evil, he championed an aristocratic self-overcoming of values beyond herd conformity."
+    },
+    "evidence": [
+      {
+        "title": "Friedrich Nietzsche — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/nietzsche/"
+      },
+      {
+        "title": "Nietzsche's Moral and Political Philosophy",
+        "institution": "Stanford University",
+        "year": 2020,
+        "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+      }
+    ]
+  },
+  {
+    "id": "dalai-lama",
+    "practiceVector": {
+      "estrutura": 76,
+      "representacao": 78,
+      "poder": 38,
+      "imigracao": 32,
+      "geopolitica": 10,
+      "soberania": 28,
+      "economia": 64,
+      "controle": 58,
+      "comercio": 38,
+      "religiao": 42,
+      "moral": 48,
+      "ecologia": 76,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 82,
+      "poder": 34,
+      "imigracao": 28,
+      "geopolitica": 8,
+      "soberania": 24,
+      "economia": 68,
+      "controle": 56,
+      "comercio": 36,
+      "religiao": 46,
+      "moral": 52,
+      "ecologia": 80,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "14º Dalai Lama (Tenzin Gyatso, 1935–): transferiu formalmente o poder político à Administração Central Tibetana eleita em 2011, defende a 'Via do Meio' de autonomia genuína (não independência) frente à China, ética secular universal e confiou ao Gaden Phodrang Trust a sucessão futura contra interferência estatal.",
+      "en": "14th Dalai Lama (Tenzin Gyatso, 1935–): formally devolved political authority to the elected Central Tibetan Administration in 2011, advocates the Middle Way of genuine autonomy rather than independence from China, champions secular ethics, and vested succession authority in the Gaden Phodrang Trust."
+    },
+    "evidence": [
+      {
+        "title": "Statement on the Institution of the Dalai Lama and Succession",
+        "institution": "Office of His Holiness the Dalai Lama",
+        "year": 2025,
+        "url": "https://www.dalailama.com/"
+      },
+      {
+        "title": "Dalai Lama XIV — Biography and Middle Way Approach",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Dalai-Lama-XIV"
+      }
+    ]
+  },
+  {
+    "id": "papa-pio-ix",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 8,
+      "poder": 90,
+      "imigracao": 72,
+      "geopolitica": 50,
+      "soberania": 64,
+      "economia": 46,
+      "controle": 70,
+      "comercio": 78,
+      "religiao": 2,
+      "moral": 4,
+      "ecologia": 42,
+      "tecnociencia": 20
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 22,
+      "poder": 70,
+      "imigracao": 66,
+      "geopolitica": 42,
+      "soberania": 58,
+      "economia": 48,
+      "controle": 64,
+      "comercio": 74,
+      "religiao": 5,
+      "moral": 6,
+      "ecologia": 44,
+      "tecnociencia": 24
+    },
+    "practiceSummary": {
+      "pt": "Último Papa-Rei (1846–1878): iniciou o pontificado com anistia e promessas liberais moderadas, mas após 1848 restaurou governo temporal coercitivo nos Estados Papais, publicou o Syllabus Errorum (1864) condenando liberalismo e laicidade, manteve a custódia forçada no caso Edgardo Mortara e proclamou a infalibilidade papal no Vaticano I.",
+      "en": "Last Pope-King (1846–1878): opened his reign with amnesties and moderate liberal gestures, but after 1848 restored coercive temporal rule in the Papal States, issued the Syllabus of Errors (1864) condemning liberalism and secularism, backed the Edgardo Mortara seizure, and proclaimed papal infallibility at Vatican I."
+    },
+    "evidence": [
+      {
+        "title": "Pius IX — Papal States, Syllabus of Errors, and Vatican I",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Pius-IX"
+      },
+      {
+        "title": "Syllabus Errorum (1864) — Historical Record",
+        "institution": "Holy See / Vatican",
+        "year": 2024,
+        "url": "https://www.vatican.va/"
+      }
+    ]
+  },
+  {
+    "id": "joao-calvino",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 26,
+      "poder": 91,
+      "imigracao": 56,
+      "geopolitica": 52,
+      "soberania": 56,
+      "economia": 42,
+      "controle": 64,
+      "comercio": 42,
+      "religiao": 2,
+      "moral": 8,
+      "ecologia": 32,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 42,
+      "poder": 68,
+      "imigracao": 50,
+      "geopolitica": 48,
+      "soberania": 52,
+      "economia": 44,
+      "controle": 58,
+      "comercio": 40,
+      "religiao": 4,
+      "moral": 12,
+      "ecologia": 34,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Reformador francês que governou moralmente Genebra (1541–1564): embora pregasse liberdade de consciência cristã frente a Roma, o Consistório impôs vigilância rigorosa sobre costumes, censura prévia, expulsões de dissidentes e apoiou a execução de Miguel Servet na fogueira por heresia em 1553.",
+      "en": "French Reformer who shaped Geneva's governance (1541–1564): while preaching Christian conscience against Rome, the Consistory enforced strict moral policing, censorship, and exile of dissenters, and Calvin backed the 1553 burning of Michael Servetus for heresy."
+    },
+    "evidence": [
+      {
+        "title": "John Calvin — Geneva Consistory and the Servetus Trial",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/John-Calvin"
+      },
+      {
+        "title": "John Calvin — Political Theology and Discipline",
+        "institution": "Stanford University",
+        "year": 2021,
+        "url": "https://plato.stanford.edu/entries/calvin/"
+      }
+    ]
+  },
+  {
+    "id": "papa-francisco",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 46,
+      "poder": 48,
+      "imigracao": 18,
+      "geopolitica": 18,
+      "soberania": 34,
+      "economia": 72,
+      "controle": 66,
+      "comercio": 56,
+      "religiao": 18,
+      "moral": 36,
+      "ecologia": 78,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 70,
+      "poder": 36,
+      "imigracao": 12,
+      "geopolitica": 12,
+      "soberania": 28,
+      "economia": 78,
+      "controle": 68,
+      "comercio": 58,
+      "religiao": 26,
+      "moral": 52,
+      "ecologia": 84,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "Papa (2013–2025, falecido em 21 de abril de 2025): promoveu sinodalidade, acolhimento a migrantes, reforma da Cúria (Praedicate Evangelium, 2022), Laudato Si' e Fiducia Supplicans (2023), mas manteve estrutura monárquica absoluta do Vaticano, vetou ordenação feminina e preservou limites doutrinários sobre aborto e casamento.",
+      "en": "Pope (2013–2025, died April 21, 2025): championed synodality, migrant protection, Curial reform (Praedicate Evangelium, 2022), Laudato Si', and Fiducia Supplicans (2023), while retaining absolute Vatican monarchical governance, barring women's ordination, and upholding core doctrine on abortion and marriage."
+    },
+    "evidence": [
+      {
+        "title": "Apostolic Constitution Praedicate Evangelium & Papal Biography",
+        "institution": "Holy See / Vatican",
+        "year": 2025,
+        "url": "https://www.vatican.va/content/francesco/en.html"
+      },
+      {
+        "title": "Pope Francis — Legacy and 2025 Death",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Francis-pope"
+      }
+    ]
+  },
+  {
+    "id": "papa-leao-xiv",
+    "practiceVector": {
+      "estrutura": 60,
+      "representacao": 48,
+      "poder": 48,
+      "imigracao": 20,
+      "geopolitica": 20,
+      "soberania": 36,
+      "economia": 68,
+      "controle": 62,
+      "comercio": 52,
+      "religiao": 18,
+      "moral": 28,
+      "ecologia": 72,
+      "tecnociencia": 26
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 66,
+      "poder": 40,
+      "imigracao": 16,
+      "geopolitica": 16,
+      "soberania": 32,
+      "economia": 72,
+      "controle": 64,
+      "comercio": 52,
+      "religiao": 24,
+      "moral": 34,
+      "ecologia": 76,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Robert Francis Prevost, eleito Papa Leão XIV em 8 de maio de 2025: primeiro papa nascido nos EUA com décadas de missão no Peru e chefia do Dicastério para os Bispos. Publicou a exortação Dilexi te (out. 2025) sobre os pobres e a encíclica Magnifica Humanitas (maio 2026) sobre dignidade humana e ética da IA, unindo continuidade doutrinária e cautela tecnocrática.",
+      "en": "Robert Francis Prevost, elected Pope Leo XIV on May 8, 2025: first U.S.-born pope with decades of missionary service in Peru and leadership of the Dicastery for Bishops. Issued the exhortation Dilexi te (Oct 2025) on the poor and the encyclical Magnifica Humanitas (May 2026) on human dignity and AI ethics, blending doctrinal continuity with tech precaution."
+    },
+    "evidence": [
+      {
+        "title": "Dilexi te (2025) & Magnifica Humanitas (2026) — Official Documents",
+        "institution": "Holy See / Vatican",
+        "year": 2026,
+        "url": "https://www.vatican.va/content/leo-xiv/en.html"
+      },
+      {
+        "title": "Pope Leo XIV — Election and Early Pontificate",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Leo-XIV"
+      }
+    ]
+  },
+  {
+    "id": "tomas-de-aquino",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 28,
+      "poder": 64,
+      "imigracao": 58,
+      "geopolitica": 42,
+      "soberania": 46,
+      "economia": 50,
+      "controle": 56,
+      "comercio": 50,
+      "religiao": 6,
+      "moral": 12,
+      "ecologia": 42,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 32,
+      "poder": 60,
+      "imigracao": 56,
+      "geopolitica": 38,
+      "soberania": 44,
+      "economia": 52,
+      "controle": 54,
+      "comercio": 48,
+      "religiao": 8,
+      "moral": 14,
+      "ecologia": 44,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Frade dominicano e principal sistematizador escolástico (1225–1274): na Summa Theologiae conciliou razão aristotélica e fé cristã, formulou a lei natural e o conceito de guerra justa, defendeu regime misto com primazia monárquica e legitimou a coerção eclesiástica contra heresia obstinada.",
+      "en": "Dominican friar and leading scholastic systematizer (1225–1274): in the Summa Theologiae he synthesized Aristotelian reason with Christian faith, articulated natural law and just war theory, favored mixed government anchored in monarchy, and endorsed ecclesiastical coercion against obstinate heresy."
+    },
+    "evidence": [
+      {
+        "title": "Thomas Aquinas — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/aquinas/"
+      },
+      {
+        "title": "Aquinas' Moral, Political, and Legal Philosophy",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/aquinas-moral-political/"
+      }
+    ]
+  },
+  {
+    "id": "charles-darwin",
+    "practiceVector": {
+      "estrutura": 54,
+      "representacao": 64,
+      "poder": 38,
+      "imigracao": 38,
+      "geopolitica": 28,
+      "soberania": 36,
+      "economia": 42,
+      "controle": 36,
+      "comercio": 34,
+      "religiao": 68,
+      "moral": 50,
+      "ecologia": 64,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 66,
+      "poder": 36,
+      "imigracao": 36,
+      "geopolitica": 26,
+      "soberania": 34,
+      "economia": 40,
+      "controle": 34,
+      "comercio": 32,
+      "religiao": 72,
+      "moral": 52,
+      "ecologia": 66,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Naturalista britânico (1809–1882) autor de A Origem das Espécies (1859): revolucionou a biologia com a evolução por seleção natural, opôs-se à escravidão, evoluiu do teísmo ao agnosticismo e rejeitou usos dogmáticos de suas ideias pelo darwinismo social extremo.",
+      "en": "British naturalist (1809–1882) and author of On the Origin of Species (1859): revolutionized biology through evolution by natural selection, opposed slavery, moved from theism toward agnosticism, and kept distance from coercive social Darwinist policy prescriptions."
+    },
+    "evidence": [
+      {
+        "title": "Charles Darwin — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/darwinism/"
+      },
+      {
+        "title": "Charles Darwin — Biography and Works",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Charles-Darwin"
+      }
+    ]
+  },
+  {
+    "id": "agostinho-de-hipona",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 20,
+      "poder": 82,
+      "imigracao": 38,
+      "geopolitica": 34,
+      "soberania": 42,
+      "economia": 54,
+      "controle": 64,
+      "comercio": 44,
+      "religiao": 6,
+      "moral": 6,
+      "ecologia": 44,
+      "tecnociencia": 24
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 28,
+      "poder": 64,
+      "imigracao": 34,
+      "geopolitica": 26,
+      "soberania": 38,
+      "economia": 58,
+      "controle": 58,
+      "comercio": 40,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 46,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "Bispo de Hipona (354–430) e autor de Confissões e A Cidade de Deus: apesar de enfatizar a interioridade da graça e relativizar o Estado terreno na teoria, na prática episcopal abandonou a tolerância inicial e pediu coerção imperial ('compelle intrare') contra hereges donatistas.",
+      "en": "Bishop of Hippo (354–430) and author of Confessions and City of God: although his theology emphasized interior grace and relativized earthly states, in episcopal practice he abandoned early tolerance and solicited imperial coercion ('compelle intrare') against Donatist heretics."
+    },
+    "evidence": [
+      {
+        "title": "Saint Augustine — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/entries/augustine/"
+      },
+      {
+        "title": "St. Augustine — Donatist Controversy and Coercion",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Saint-Augustine"
+      }
+    ]
+  },
+  {
+    "id": "martinho-lutero",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 18,
+      "poder": 86,
+      "imigracao": 82,
+      "geopolitica": 44,
+      "soberania": 54,
+      "economia": 50,
+      "controle": 60,
+      "comercio": 66,
+      "religiao": 4,
+      "moral": 10,
+      "ecologia": 42,
+      "tecnociencia": 30
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 44,
+      "poder": 52,
+      "imigracao": 55,
+      "geopolitica": 30,
+      "soberania": 46,
+      "economia": 54,
+      "controle": 52,
+      "comercio": 58,
+      "religiao": 6,
+      "moral": 14,
+      "ecologia": 44,
+      "tecnociencia": 32
+    },
+    "practiceSummary": {
+      "pt": "Monge alemão que iniciou a Reforma (1517): embora sua retórica inicial exaltasse o sacerdócio universal e a consciência livre diante de Roma, na prática apoiou o massacre dos camponeses pelos príncipes em 1525, institucionalizou igrejas territoriais subordinadas ao Estado e escreveu panfletos virulentamente antissemitas em 1543.",
+      "en": "German monk who launched the Reformation (1517): despite early rhetoric on the priesthood of all believers and individual conscience, in practice he urged princes to slaughter rebelling peasants in 1525, backed state-controlled territorial churches, and published virulent antisemitic tracts in 1543."
+    },
+    "evidence": [
+      {
+        "title": "Martin Luther — Peasants' War and Late Writings",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Martin-Luther"
+      },
+      {
+        "title": "Luther's Two Kingdoms & Political Theology",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/luther/"
+      }
+    ]
+  },
+  {
+    "id": "paulo-de-tarso",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 30,
+      "poder": 72,
+      "imigracao": 18,
+      "geopolitica": 28,
+      "soberania": 24,
+      "economia": 54,
+      "controle": 64,
+      "comercio": 28,
+      "religiao": 8,
+      "moral": 16,
+      "ecologia": 44,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 34,
+      "poder": 66,
+      "imigracao": 14,
+      "geopolitica": 24,
+      "soberania": 20,
+      "economia": 58,
+      "controle": 60,
+      "comercio": 26,
+      "religiao": 10,
+      "moral": 20,
+      "ecologia": 46,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Apóstolo dos gentios (c. 5–c. 67): universalizou o cristianismo além das fronteiras étnicas ao dispensar circuncisão e lei mosaica para não judeus, mas em Romanos 13 prescreveu obediência às autoridades imperiais e disciplinou rigidamente moral sexual e hierarquia comunitária.",
+      "en": "Apostle to the Gentiles (c. 5–c. 67 CE): universalized early Christianity beyond ethnic boundaries by waiving circumcision and Mosaic law for Gentiles, yet in Romans 13 enjoined submission to imperial authority and enforced strict moral and communal discipline."
+    },
+    "evidence": [
+      {
+        "title": "St. Paul the Apostle — Epistles and Early Church Organization",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Saint-Paul-the-Apostle"
+      },
+      {
+        "title": "Pauline Epistles and Greco-Roman Context",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/paul/"
+      }
+    ]
+  },
+  {
+    "id": "papa-leao-xiii",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 32,
+      "poder": 72,
+      "imigracao": 58,
+      "geopolitica": 28,
+      "soberania": 44,
+      "economia": 48,
+      "controle": 56,
+      "comercio": 64,
+      "religiao": 6,
+      "moral": 12,
+      "ecologia": 40,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 38,
+      "poder": 66,
+      "imigracao": 54,
+      "geopolitica": 24,
+      "soberania": 40,
+      "economia": 50,
+      "controle": 58,
+      "comercio": 60,
+      "religiao": 8,
+      "moral": 14,
+      "ecologia": 42,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Papa (1878–1903) fundador da Doutrina Social da Igreja com Rerum Novarum (1891): defendeu salário justo e sindicatos operários contra abusos do capitalismo laissez-faire, ao mesmo tempo em que condenou o socialismo, defendeu propriedade privada e manteve postura antilaica em encíclicas políticas.",
+      "en": "Pope (1878–1903) who inaugurated modern Catholic social teaching with Rerum Novarum (1891): defended fair wages and labor associations against laissez-faire abuses while condemning socialism, upholding private property, and maintaining anti-secular stances in political encyclicals."
+    },
+    "evidence": [
+      {
+        "title": "Rerum Novarum (1891) — Encyclical Letter",
+        "institution": "Holy See / Vatican",
+        "year": 2024,
+        "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+      },
+      {
+        "title": "Leo XIII — Social Teaching and Papal Diplomacy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Leo-XIII"
+      }
+    ]
+  },
+  {
+    "id": "thomas-muntzer",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 42,
+      "poder": 82,
+      "imigracao": 56,
+      "geopolitica": 82,
+      "soberania": 74,
+      "economia": 88,
+      "controle": 78,
+      "comercio": 78,
+      "religiao": 6,
+      "moral": 18,
+      "ecologia": 52,
+      "tecnociencia": 20
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 64,
+      "poder": 68,
+      "imigracao": 52,
+      "geopolitica": 76,
+      "soberania": 70,
+      "economia": 92,
+      "controle": 74,
+      "comercio": 76,
+      "religiao": 8,
+      "moral": 22,
+      "ecologia": 54,
+      "tecnociencia": 22
+    },
+    "practiceSummary": {
+      "pt": "Teólogo radical alemão (c. 1489–1525) que rompeu com Lutero e liderou a Guerra dos Camponeses em Mühlhausen: pregava 'omnia sunt communia' (tudo em comum), mas na prática organizou liga armada apocalíptica dos eleitos com execução de inimigos e governo teocrático revolucionário.",
+      "en": "Radical German theologian (c. 1489–1525) who broke with Luther and led the Peasants' War in Mühlhausen: preached 'omnia sunt communia' (all things in common), while in practice organizing an armed apocalyptic league enforcing revolutionary theocratic discipline."
+    },
+    "evidence": [
+      {
+        "title": "Thomas Müntzer — German Peasants' War",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Thomas-Muntzer"
+      },
+      {
+        "title": "Thomas Müntzer — Texts and Radical Reformation",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/archive/muntzer/"
+      }
+    ]
+  },
+  {
+    "id": "muhammad-abduh",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 54,
+      "poder": 62,
+      "imigracao": 46,
+      "geopolitica": 34,
+      "soberania": 40,
+      "economia": 54,
+      "controle": 60,
+      "comercio": 44,
+      "religiao": 12,
+      "moral": 24,
+      "ecologia": 36,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 62,
+      "poder": 54,
+      "imigracao": 42,
+      "geopolitica": 28,
+      "soberania": 38,
+      "economia": 56,
+      "controle": 58,
+      "comercio": 42,
+      "religiao": 16,
+      "moral": 28,
+      "ecologia": 38,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Grão-mufti do Egito (1849–1905) e pioneiro do modernismo islâmico: reformou currículos em Al-Azhar e tribunais da sharia, defendeu ijtihad racional e ciência moderna compatível com o islã, mas atuou pragmaticamente sob tutela colonial britânica com limites institucionais.",
+      "en": "Grand Mufti of Egypt (1849–1905) and pioneer of Islamic modernism: reformed curricula at Al-Azhar and sharia courts, advocated rational ijtihad and modern science within Islam, yet operated pragmatically under British colonial administration."
+    },
+    "evidence": [
+      {
+        "title": "Muhammad Abduh — Islamic Modernism and Reform",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Muhammad-Abduh"
+      },
+      {
+        "title": "Modern Islamic Thought — Oxford Reference",
+        "institution": "Oxford University Press",
+        "year": 2022,
+        "url": "https://www.oxfordreference.com/"
+      }
+    ]
+  },
+  {
+    "id": "thubten-gyatso",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 16,
+      "poder": 76,
+      "imigracao": 84,
+      "geopolitica": 56,
+      "soberania": 66,
+      "economia": 52,
+      "controle": 64,
+      "comercio": 80,
+      "religiao": 4,
+      "moral": 22,
+      "ecologia": 54,
+      "tecnociencia": 26
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 20,
+      "poder": 70,
+      "imigracao": 78,
+      "geopolitica": 48,
+      "soberania": 64,
+      "economia": 50,
+      "controle": 60,
+      "comercio": 76,
+      "religiao": 6,
+      "moral": 24,
+      "ecologia": 56,
+      "tecnociencia": 34
+    },
+    "practiceSummary": {
+      "pt": "13º Dalai Lama (1876–1933): proclamou independência de fato do Tibete em 1913, modernizou exército, moeda e correios, mas recuou diante da resistência conservadora dos mosteiros fechando a escola inglesa de Gyantse e preservou ordem feudal teocrática.",
+      "en": "13th Dalai Lama (1876–1933): asserted Tibet's de facto independence in 1913 and built a modern army, currency, and postal service, yet retreated before conservative monastic backlash by closing the English school in Gyantse while retaining feudal theocracy."
+    },
+    "evidence": [
+      {
+        "title": "Thubten Gyatso — 13th Dalai Lama",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Thubten-Gyatso"
+      },
+      {
+        "title": "13th Dalai Lama — Historical Biography",
+        "institution": "Office of His Holiness the Dalai Lama",
+        "year": 2024,
+        "url": "https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/previous-incarnations"
+      }
+    ]
+  },
+  {
+    "id": "abraham-isaac-kook",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 52,
+      "poder": 52,
+      "imigracao": 64,
+      "geopolitica": 38,
+      "soberania": 56,
+      "economia": 62,
+      "controle": 62,
+      "comercio": 54,
+      "religiao": 5,
+      "moral": 20,
+      "ecologia": 44,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 56,
+      "poder": 48,
+      "imigracao": 60,
+      "geopolitica": 32,
+      "soberania": 52,
+      "economia": 64,
+      "controle": 60,
+      "comercio": 52,
+      "religiao": 6,
+      "moral": 22,
+      "ecologia": 46,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Primeiro rabino-chefe asquenazita da Palestina Mandatária (1865–1935) e pai teológico do sionismo religioso: conciliou a tradição haláquica com o projeto nacional sionista e viu nos pioneiros seculares instrumentos involuntários da redenção messiânica.",
+      "en": "First Ashkenazi Chief Rabbi of Mandatory Palestine (1865–1935) and chief theologian of religious Zionism: reconciled Halakhic orthodoxy with the national Zionist project, framing secular pioneers as unwitting instruments of messianic redemption."
+    },
+    "evidence": [
+      {
+        "title": "Abraham Isaac Kook — Religious Zionism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Abraham-Isaac-Kook"
+      },
+      {
+        "title": "Rav Kook — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2022,
+        "url": "https://plato.stanford.edu/entries/kook/"
+      }
+    ]
+  },
+  {
+    "id": "desmond-tutu",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 90,
+      "poder": 32,
+      "imigracao": 12,
+      "geopolitica": 18,
+      "soberania": 38,
+      "economia": 76,
+      "controle": 68,
+      "comercio": 44,
+      "religiao": 38,
+      "moral": 78,
+      "ecologia": 72,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 94,
+      "poder": 28,
+      "imigracao": 10,
+      "geopolitica": 14,
+      "soberania": 34,
+      "economia": 80,
+      "controle": 70,
+      "comercio": 42,
+      "religiao": 42,
+      "moral": 82,
+      "ecologia": 76,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Arcebispo anglicano sul-africano (1931–2021) e Nobel da Paz (1984): liderou resistência não violenta contra o apartheid, presidiu a Comissão da Verdade e Reconciliação sob justiça restaurativa e defendeu igualdade LGBT+, direitos palestinos e ação climática.",
+      "en": "South African Anglican archbishop (1931–2021) and 1984 Nobel Peace laureate: led nonviolent resistance against apartheid, chaired the Truth and Reconciliation Commission using restorative justice, and championed LGBTQ+ equality, Palestinian rights, and climate action."
+    },
+    "evidence": [
+      {
+        "title": "Desmond Tutu — Nobel Peace Prize Facts",
+        "institution": "Nobel Prize Outreach",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/peace/1984/tutu/facts/"
+      },
+      {
+        "title": "Desmond Tutu — Biography and TRC",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Desmond-Tutu"
+      }
+    ]
+  },
+  {
+    "id": "sigmund-freud",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 62,
+      "poder": 42,
+      "imigracao": 28,
+      "geopolitica": 30,
+      "soberania": 40,
+      "economia": 56,
+      "controle": 48,
+      "comercio": 42,
+      "religiao": 88,
+      "moral": 56,
+      "ecologia": 46,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 50,
+      "representacao": 64,
+      "poder": 38,
+      "imigracao": 26,
+      "geopolitica": 28,
+      "soberania": 38,
+      "economia": 58,
+      "controle": 46,
+      "comercio": 40,
+      "religiao": 92,
+      "moral": 58,
+      "ecologia": 48,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Neurologista austríaco fundador da psicanálise (1856–1939): em O Futuro de uma Ilusão tratou a religião como ilusão neurótica e em O Mal-Estar na Civilização adotou visão sóbria e pessimista sobre pulsões humanas, mantendo postura clínica liberal-cética.",
+      "en": "Austrian neurologist and founder of psychoanalysis (1856–1939): in The Future of an Illusion cast religion as wish-fulfilling illusion, and in Civilization and Its Discontents voiced a sober pessimism about human drives from a skeptical, secular clinical standpoint."
+    },
+    "evidence": [
+      {
+        "title": "Sigmund Freud — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2023,
+        "url": "https://plato.stanford.edu/entries/freud/"
+      },
+      {
+        "title": "Sigmund Freud — Biography and Psychoanalysis",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Sigmund-Freud"
+      }
+    ]
+  },
+  {
+    "id": "inacio-de-loyola",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 28,
+      "poder": 68,
+      "imigracao": 44,
+      "geopolitica": 34,
+      "soberania": 34,
+      "economia": 52,
+      "controle": 66,
+      "comercio": 46,
+      "religiao": 12,
+      "moral": 20,
+      "ecologia": 42,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 32,
+      "poder": 62,
+      "imigracao": 40,
+      "geopolitica": 30,
+      "soberania": 30,
+      "economia": 56,
+      "controle": 62,
+      "comercio": 44,
+      "religiao": 16,
+      "moral": 22,
+      "ecologia": 44,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Fundador da Companhia de Jesus (1491–1556): estruturou os jesuítas com disciplina hierárquica centralizada e quarto voto de obediência direta ao Papa, mas promoveu adaptação cultural missionária, educação humanista e formação científica em rede global de colégios.",
+      "en": "Founder of the Society of Jesus (1491–1556): organized the Jesuits around centralized hierarchical discipline and a fourth vow of direct obedience to the pope, while pioneering global humanist education, scientific engagement, and missionary cultural adaptation."
+    },
+    "evidence": [
+      {
+        "title": "St. Ignatius of Loyola — Society of Jesus",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Saint-Ignatius-of-Loyola"
+      },
+      {
+        "title": "Ignatius of Loyola and the Spiritual Exercises",
+        "institution": "Holy See / Vatican",
+        "year": 2024,
+        "url": "https://www.vatican.va/"
+      }
+    ]
+  },
+  {
+    "id": "ali-al-sistani",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 66,
+      "poder": 62,
+      "imigracao": 42,
+      "geopolitica": 30,
+      "soberania": 64,
+      "economia": 56,
+      "controle": 58,
+      "comercio": 52,
+      "religiao": 8,
+      "moral": 12,
+      "ecologia": 40,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 74,
+      "poder": 56,
+      "imigracao": 38,
+      "geopolitica": 24,
+      "soberania": 68,
+      "economia": 58,
+      "controle": 56,
+      "comercio": 50,
+      "religiao": 10,
+      "moral": 14,
+      "ecologia": 42,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Grande aiatolá xiita de Najaf (1930–) e principal referência quietista do Iraque: rejeita o Velayat-e Faqih iraniano, exigiu eleições diretas em 2004, afastou-se de endossos partidários após 2018 e defende monopólio estatal das armas e soberania iraquiana sem ingerência externa.",
+      "en": "Grand Ayatollah of Najaf (1930–) and Iraq's foremost quietist Shia authority: rejects Iran's Velayat-e Faqih, insisted on direct elections in 2004, stepped back from partisan endorsements after 2018, and advocates state monopoly over arms and Iraqi sovereignty free from foreign interference."
+    },
+    "evidence": [
+      {
+        "title": "Ali al-Sistani — Najaf Quietism and Iraqi Sovereignty",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Ali-al-Sistani"
+      },
+      {
+        "title": "Grand Ayatollah Sistani and Iraq's Post-2024 Political Stability",
+        "institution": "Atlantic Council",
+        "year": 2024,
+        "url": "https://www.atlanticcouncil.org/"
+      }
+    ]
+  },
+  {
+    "id": "swami-vivekananda",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 68,
+      "poder": 42,
+      "imigracao": 28,
+      "geopolitica": 28,
+      "soberania": 44,
+      "economia": 68,
+      "controle": 64,
+      "comercio": 52,
+      "religiao": 22,
+      "moral": 38,
+      "ecologia": 44,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 72,
+      "poder": 38,
+      "imigracao": 24,
+      "geopolitica": 24,
+      "soberania": 42,
+      "economia": 72,
+      "controle": 62,
+      "comercio": 50,
+      "religiao": 26,
+      "moral": 42,
+      "ecologia": 46,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Monge hindu discípulo de Ramakrishna (1863–1902): difundiu o Vedanta no Ocidente (Chicago, 1893), fundou a Ramakrishna Mission dedicada à educação e saúde para os pobres e combinou pluralismo inter-religioso, valorização científica e renascimento cultural indiano.",
+      "en": "Hindu monk and disciple of Ramakrishna (1863–1902): introduced Vedanta to the West (Chicago, 1893), founded the Ramakrishna Mission delivering education and healthcare to the poor, and fused interfaith pluralism, scientific openness, and Indian cultural renewal."
+    },
+    "evidence": [
+      {
+        "title": "Swami Vivekananda — Vedanta and Ramakrishna Mission",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Vivekananda"
+      },
+      {
+        "title": "Swami Vivekananda — Internet Encyclopedia of Philosophy",
+        "institution": "University of Tennessee at Martin",
+        "year": 2023,
+        "url": "https://iep.utm.edu/vivekananda/"
+      }
+    ]
+  },
+  {
+    "id": "rene-guenon",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 22,
+      "poder": 64,
+      "imigracao": 72,
+      "geopolitica": 34,
+      "soberania": 52,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 78,
+      "religiao": 4,
+      "moral": 8,
+      "ecologia": 62,
+      "tecnociencia": 8
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 24,
+      "poder": 62,
+      "imigracao": 70,
+      "geopolitica": 32,
+      "soberania": 50,
+      "economia": 46,
+      "controle": 56,
+      "comercio": 80,
+      "religiao": 5,
+      "moral": 8,
+      "ecologia": 64,
+      "tecnociencia": 6
+    },
+    "practiceSummary": {
+      "pt": "Metafísico francês convertido ao sufismo no Cairo (1886–1951) e fundador do tradicionalismo perenialista: rejeitou modernidade industrial, democracia igualitária e cientificismo em favor da Tradição primordial, castas hierárquicas e autoridade espiritual.",
+      "en": "French metaphysician who converted to Sufism in Cairo (1886–1951) and founded perennialist Traditionalism: rejected industrial modernity, egalitarian democracy, and scientism in favor of primordial Tradition, hierarchical order, and spiritual authority."
+    },
+    "evidence": [
+      {
+        "title": "René Guénon — Traditionalism and Esotericism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Rene-Guenon"
+      },
+      {
+        "title": "Perennialism and René Guénon — Academic Archive",
+        "institution": "Oxford University Press",
+        "year": 2022,
+        "url": "https://www.oxfordreference.com/"
+      }
+    ]
+  },
+  {
+    "id": "mazdak",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 66,
+      "poder": 26,
+      "imigracao": 24,
+      "geopolitica": 8,
+      "soberania": 36,
+      "economia": 96,
+      "controle": 86,
+      "comercio": 70,
+      "religiao": 6,
+      "moral": 72,
+      "ecologia": 74,
+      "tecnociencia": 24
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 74,
+      "poder": 22,
+      "imigracao": 22,
+      "geopolitica": 6,
+      "soberania": 34,
+      "economia": 98,
+      "controle": 88,
+      "comercio": 72,
+      "religiao": 6,
+      "moral": 76,
+      "ecologia": 76,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "Reformador persa da era sassânida (séc. V–c. 524): pregou igualitarismo radical, redistribuição de terras e celeiros reais na fome, vegetarianismo e não violência com apoio temporário do xá Kavad I, antes de ser suprimido e executado pela nobreza e clero zoroastriano.",
+      "en": "Sasanian Persian reformer (5th c.–c. 524 CE): preached radical egalitarianism, redistribution of land and royal granaries during famine, vegetarianism, and nonviolence with brief backing from Shah Kavad I before being crushed by the nobility and Zoroastrian clergy."
+    },
+    "evidence": [
+      {
+        "title": "Mazdak — Sasanian Religious Reformer",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Mazdak"
+      },
+      {
+        "title": "Mazdak and Mazdakism — Encyclopaedia Iranica",
+        "institution": "Columbia University",
+        "year": 2023,
+        "url": "https://www.iranicaonline.org/articles/mazdak"
+      }
+    ]
+  },
+  {
+    "id": "jean-meslier",
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 92,
+      "poder": 22,
+      "imigracao": 22,
+      "geopolitica": 6,
+      "soberania": 34,
+      "economia": 96,
+      "controle": 84,
+      "comercio": 70,
+      "religiao": 98,
+      "moral": 80,
+      "ecologia": 56,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 90,
+      "representacao": 96,
+      "poder": 18,
+      "imigracao": 20,
+      "geopolitica": 4,
+      "soberania": 32,
+      "economia": 98,
+      "controle": 86,
+      "comercio": 72,
+      "religiao": 99,
+      "moral": 82,
+      "ecologia": 58,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Padre católico rural francês (1664–1729) que manteve vida discreta na paróquia enquanto redigia em segredo um Testamento abertamente ateu, antimonárquico e protocomunista, propondo comunas paroquiais igualitárias e fim da propriedade privada e da igreja institucional.",
+      "en": "French rural Catholic priest (1664–1729) who performed his parish duties quietly while secretly composing an explicitly atheist, anti-monarchical, proto-communist Testament advocating egalitarian parish communes and abolition of private property and organized religion."
+    },
+    "evidence": [
+      {
+        "title": "Jean Meslier — Testament and Radical Enlightenment",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Jean-Meslier"
+      },
+      {
+        "title": "Jean Meslier — Archive and Historical Commentary",
+        "institution": "Marxists Internet Archive",
+        "year": 2024,
+        "url": "https://www.marxists.org/reference/archive/meslier/"
+      }
+    ]
+  },
+  {
+    "id": "allan-kardec",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 68,
+      "poder": 46,
+      "imigracao": 26,
+      "geopolitica": 20,
+      "soberania": 30,
+      "economia": 52,
+      "controle": 56,
+      "comercio": 26,
+      "religiao": 38,
+      "moral": 24,
+      "ecologia": 34,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 72,
+      "poder": 44,
+      "imigracao": 24,
+      "geopolitica": 18,
+      "soberania": 28,
+      "economia": 54,
+      "controle": 54,
+      "comercio": 24,
+      "religiao": 42,
+      "moral": 26,
+      "ecologia": 36,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Educador francês Hippolyte Léon Denizard Rivail (1804–1869), codificador do espiritismo em O Livro dos Espíritos (1857): propôs religião sem clero baseada em observação experimental, reencarnação e evolução moral, conciliando racionalismo científico com caridade cristã moderada.",
+      "en": "French educator Hippolyte Léon Denizard Rivail (1804–1869), codifier of Spiritism in The Spirits' Book (1857): advocated a clergy-free doctrine combining experimental inquiry, reincarnation, and moral progress while reconciling scientific rationalism with Christian charity."
+    },
+    "evidence": [
+      {
+        "title": "Allan Kardec — Codification of Spiritism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Allan-Kardec"
+      },
+      {
+        "title": "Allan Kardec — Obras Básicas e História",
+        "institution": "Federação Espírita Brasileira",
+        "year": 2024,
+        "url": "https://www.febnet.org.br/portal/"
+      }
+    ]
+  },
+  {
+    "id": "bezerra-de-menezes",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 68,
+      "poder": 42,
+      "imigracao": 34,
+      "geopolitica": 24,
+      "soberania": 38,
+      "economia": 62,
+      "controle": 60,
+      "comercio": 42,
+      "religiao": 24,
+      "moral": 18,
+      "ecologia": 48,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 50,
+      "representacao": 72,
+      "poder": 40,
+      "imigracao": 32,
+      "geopolitica": 22,
+      "soberania": 36,
+      "economia": 64,
+      "controle": 58,
+      "comercio": 40,
+      "religiao": 26,
+      "moral": 20,
+      "ecologia": 50,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Médico cearense, vereador, deputado pelo Partido Liberal e abolicionista no Império (1831–1900): conhecido como 'Médico dos Pobres', aderiu ao espiritismo em 1886 e presidiu a Federação Espírita Brasileira (1889–1891; 1895–1900), consolidando o espiritismo caritativo e institucional no Brasil.",
+      "en": "Brazilian physician, Liberal Party councilman and deputy, and abolitionist during the Empire (1831–1900): known as the 'Doctor of the Poor', he embraced Spiritism in 1886 and twice presided over the Brazilian Spiritist Federation (1889–1891; 1895–1900), unifying charitable Spiritism in Brazil."
+    },
+    "evidence": [
+      {
+        "title": "Adolpho Bezerra de Menezes Cavalcanti — Membros Históricos",
+        "institution": "Academia Nacional de Medicina",
+        "year": 2024,
+        "url": "https://www.anm.org.br/"
+      },
+      {
+        "title": "Bezerra de Menezes — Trajetória e Presidência da FEB",
+        "institution": "Federação Espírita Brasileira",
+        "year": 2024,
+        "url": "https://www.febnet.org.br/portal/"
+      }
+    ]
+  },
+  {
+    "id": "fethullah-gulen",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 44,
+      "poder": 66,
+      "imigracao": 46,
+      "geopolitica": 34,
+      "soberania": 40,
+      "economia": 30,
+      "controle": 38,
+      "comercio": 34,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 34,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 78,
+      "poder": 38,
+      "imigracao": 34,
+      "geopolitica": 20,
+      "soberania": 32,
+      "economia": 32,
+      "controle": 34,
+      "comercio": 32,
+      "religiao": 32,
+      "moral": 18,
+      "ecologia": 38,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Pregador turco e fundador do movimento Hizmet (1941–2024, falecido nos EUA em out. 2024): sua retórica pública enfatizava diálogo inter-religioso, escolas de ciências e paz, mas na prática dirigiu rede transnacional opaca e hierarquizada que travou aliança e depois ruptura sangrenta com o AKP de Erdoğan, culminando nas acusações sobre o golpe de 2016 (negadas por Gülen).",
+      "en": "Turkish preacher and founder of the Hizmet movement (1941–2024, died in the U.S. in Oct 2024): his public rhetoric stressed interfaith dialogue, science schools, and peace, while in practice he led an opaque hierarchical network that forged and later violently broke an alliance with Erdoğan's AKP, culminating in denied 2016 coup allegations."
+    },
+    "evidence": [
+      {
+        "title": "Fethullah Gülen — Obituary and Hizmet Movement Legacy",
+        "institution": "The Guardian",
+        "year": 2024,
+        "url": "https://www.theguardian.com/world/2024/oct/21/fethullah-gulen-obituary"
+      },
+      {
+        "title": "Fethullah Gülen — Biography and 2016 Coup Conflict",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Fethullah-Gulen"
+      }
+    ]
+  },
+  {
+    "id": "joseph-ratzinger",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 34,
+      "poder": 62,
+      "imigracao": 48,
+      "geopolitica": 30,
+      "soberania": 40,
+      "economia": 56,
+      "controle": 54,
+      "comercio": 38,
+      "religiao": 8,
+      "moral": 12,
+      "ecologia": 54,
+      "tecnociencia": 26
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 52,
+      "poder": 50,
+      "imigracao": 44,
+      "geopolitica": 26,
+      "soberania": 38,
+      "economia": 60,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 12,
+      "moral": 16,
+      "ecologia": 56,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Teólogo alemão, prefeito da CDF (1981–2005) e Papa Bento XVI (2005–2013; falecido em 2022): combateu relativismo e teologia da libertação, publicou Caritas in Veritate (2009) e liberou a missa tridentina (Summorum Pontificum, 2007). Centralizou processos de abuso na CDF em 2001, mas enfrentou críticas por falhas em casos prévios de Munique; renunciou voluntariamente em 2013.",
+      "en": "German theologian, CDF prefect (1981–2005), and Pope Benedict XVI (2005–2013; died 2022): combated relativism and liberation theology, issued Caritas in Veritate (2009), and expanded the Tridentine Mass (Summorum Pontificum, 2007). He centralized abuse cases in the CDF in 2001 yet faced scrutiny over prior Munich archival cases, resigning voluntarily in 2013."
+    },
+    "evidence": [
+      {
+        "title": "Caritas in Veritate (2009) & Papal Archive",
+        "institution": "Holy See / Vatican",
+        "year": 2024,
+        "url": "https://www.vatican.va/content/benedict-xvi/en.html"
+      },
+      {
+        "title": "Benedict XVI — Theology, Abuse Crisis, and Resignation",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Benedict-XVI"
+      }
+    ]
+  }
+]

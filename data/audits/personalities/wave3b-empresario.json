@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "elon-musk",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 48.0,
+      "poder": 52.0,
+      "imigracao": 66.0,
+      "geopolitica": 66.0,
+      "soberania": 72.0,
+      "economia": 34.0,
+      "controle": 30.0,
+      "comercio": 44.0,
+      "religiao": 56.0,
+      "moral": 28.0,
+      "ecologia": 46.0,
+      "tecnociencia": 96.0
+    },
+    "rhetoricVector": {
+      "estrutura": 64.0,
+      "representacao": 56.0,
+      "poder": 22.0,
+      "imigracao": 60.0,
+      "geopolitica": 48.0,
+      "soberania": 68.0,
+      "economia": 16.0,
+      "controle": 14.0,
+      "comercio": 36.0,
+      "religiao": 58.0,
+      "moral": 30.0,
+      "ecologia": 58.0,
+      "tecnociencia": 98.0
+    },
+    "practiceSummary": {
+      "pt": "Adota retórica de liberdade de expressão irrestrita e desregulação, mas na prática combina cortes federais via DOGE (2025) com contratos bilionários de defesa e espaço da SpaceX, subsídios históricos da Tesla e remoções seletivas de conteúdo na plataforma X.",
+      "en": "Espouses free-speech absolutism and deregulation, yet in practice combines 2025 DOGE federal cuts with multibillion-dollar SpaceX defense and NASA contracts, historical Tesla subsidies and regulatory credits, and selective content takedowns on X."
+    },
+    "evidence": [
+      {
+        "title": "DOGE, SpaceX Federal Contracts, and Regulatory Conflicts — 2025 Analysis",
+        "institution": "Roosevelt Institute",
+        "year": 2025,
+        "url": "https://rooseveltinstitute.org/"
+      },
+      {
+        "title": "Department of Government Efficiency — Federal Cuts & Restructuring",
+        "institution": "TIME",
+        "year": 2025,
+        "url": "https://time.com/"
+      }
+    ]
+  },
+  {
+    "id": "peter-thiel",
+    "practiceVector": {
+      "estrutura": 66.0,
+      "representacao": 32.0,
+      "poder": 72.0,
+      "imigracao": 68.0,
+      "geopolitica": 78.0,
+      "soberania": 74.0,
+      "economia": 20.0,
+      "controle": 28.0,
+      "comercio": 46.0,
+      "religiao": 34.0,
+      "moral": 44.0,
+      "ecologia": 26.0,
+      "tecnociencia": 92.0
+    },
+    "rhetoricVector": {
+      "estrutura": 78.0,
+      "representacao": 36.0,
+      "poder": 38.0,
+      "imigracao": 64.0,
+      "geopolitica": 70.0,
+      "soberania": 68.0,
+      "economia": 14.0,
+      "controle": 16.0,
+      "comercio": 36.0,
+      "religiao": 34.0,
+      "moral": 48.0,
+      "ecologia": 28.0,
+      "tecnociencia": 94.0
+    },
+    "practiceSummary": {
+      "pt": "Une discurso libertário cético da democracia e aceleração tecnológica à construção da Palantir e ao financiamento de Anduril e candidaturas nacional-conservadoras como JD Vance, fortalecendo vigilância estatal, defesa e controle de fronteiras.",
+      "en": "Pairs democracy-skeptic libertarian rhetoric and technological accelerationism with co-founding Palantir, backing Anduril, and bankrolling national-conservative politicians like JD Vance, reinforcing state surveillance, defense, and border enforcement."
+    },
+    "evidence": [
+      {
+        "title": "Peter Thiel, Palantir, and the Tech-Right Network",
+        "institution": "The Guardian",
+        "year": 2025,
+        "url": "https://www.theguardian.com/"
+      },
+      {
+        "title": "Palantir Technologies and U.S. Defense Data Infrastructure",
+        "institution": "International Bar Association",
+        "year": 2025,
+        "url": "https://www.ibanet.org/"
+      }
+    ]
+  },
+  {
+    "id": "alex-karp",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 56.0,
+      "poder": 82.0,
+      "imigracao": 72.0,
+      "geopolitica": 86.0,
+      "soberania": 78.0,
+      "economia": 38.0,
+      "controle": 52.0,
+      "comercio": 56.0,
+      "religiao": 58.0,
+      "moral": 52.0,
+      "ecologia": 34.0,
+      "tecnociencia": 88.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 74.0,
+      "poder": 46.0,
+      "imigracao": 44.0,
+      "geopolitica": 68.0,
+      "soberania": 66.0,
+      "economia": 48.0,
+      "controle": 58.0,
+      "comercio": 46.0,
+      "religiao": 62.0,
+      "moral": 68.0,
+      "ecologia": 42.0,
+      "tecnociencia": 82.0
+    },
+    "practiceSummary": {
+      "pt": "Apesar de formação filosófica progressista e retórica em defesa das democracias ocidentais, lidera a Palantir em contratos centrais de defesa, inteligência artificial militar e vigilância migratória (ICE/Immigration OS), defendendo o poder duro em The Technological Republic (2025).",
+      "en": "Despite a progressive philosophical background and pro-democracy rhetoric, leads Palantir across major defense, military AI, and ICE immigration-surveillance contracts (Immigration OS), explicitly advocating hard power in The Technological Republic (2025)."
+    },
+    "evidence": [
+      {
+        "title": "The Technological Republic: Hard Power, Soft Belief, and the Future of the West",
+        "institution": "Stanford University",
+        "year": 2025,
+        "url": "https://www.stanford.edu/"
+      },
+      {
+        "title": "Palantir's ICE and Federal Surveillance Contracts",
+        "institution": "The Washington Post",
+        "year": 2025,
+        "url": "https://www.washingtonpost.com/"
+      }
+    ]
+  },
+  {
+    "id": "george-soros",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 86.0,
+      "poder": 24.0,
+      "imigracao": 12.0,
+      "geopolitica": 24.0,
+      "soberania": 18.0,
+      "economia": 34.0,
+      "controle": 44.0,
+      "comercio": 18.0,
+      "religiao": 88.0,
+      "moral": 88.0,
+      "ecologia": 66.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 62.0,
+      "representacao": 88.0,
+      "poder": 20.0,
+      "imigracao": 10.0,
+      "geopolitica": 20.0,
+      "soberania": 16.0,
+      "economia": 52.0,
+      "controle": 62.0,
+      "comercio": 16.0,
+      "religiao": 88.0,
+      "moral": 90.0,
+      "ecologia": 68.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Critica o fundamentalismo de mercado e financia direitos humanos, reforma penal, Estado de Direito e abertura migratória pela Open Society Foundations, mas construiu sua fortuna via especulação cambial privada em fundos de hedge globais.",
+      "en": "Critiques market fundamentalism while funding human rights, criminal justice reform, rule of law, and open migration via the Open Society Foundations, though his fortune originated in private global hedge-fund currency speculation."
+    },
+    "evidence": [
+      {
+        "title": "Open Society Foundations — Global Criminal Justice and Rule of Law Grants",
+        "institution": "Open Society Foundations",
+        "year": 2024,
+        "url": "https://www.opensocietyfoundations.org/"
+      },
+      {
+        "title": "Soros Justice Fellowships — Program Overview and 2025 Review",
+        "institution": "Open Society Foundations",
+        "year": 2025,
+        "url": "https://www.opensocietyfoundations.org/"
+      }
+    ]
+  },
+  {
+    "id": "bill-gates",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 72.0,
+      "poder": 48.0,
+      "imigracao": 28.0,
+      "geopolitica": 30.0,
+      "soberania": 24.0,
+      "economia": 28.0,
+      "controle": 42.0,
+      "comercio": 22.0,
+      "religiao": 84.0,
+      "moral": 74.0,
+      "ecologia": 62.0,
+      "tecnociencia": 84.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 76.0,
+      "poder": 42.0,
+      "imigracao": 26.0,
+      "geopolitica": 28.0,
+      "soberania": 22.0,
+      "economia": 42.0,
+      "controle": 54.0,
+      "comercio": 22.0,
+      "religiao": 84.0,
+      "moral": 76.0,
+      "ecologia": 68.0,
+      "tecnociencia": 86.0
+    },
+    "practiceSummary": {
+      "pt": "Anunciou em 2025 o gasto acelerado de US$ 200 bilhões da Gates Foundation até 2045 e investe em saúde global e reatores nucleares avançados (TerraPower), mas mantém prática empresarial centrada em propriedade intelectual e capital privado.",
+      "en": "Committed in 2025 to spend down $200 billion via the Gates Foundation by 2045 and invests heavily in global health and advanced nuclear energy (TerraPower), while operating commercial ventures grounded in private capital and IP protection."
+    },
+    "evidence": [
+      {
+        "title": "Gates Foundation Announces 2045 Spend-Down and $200B Commitment",
+        "institution": "Gates Foundation",
+        "year": 2025,
+        "url": "https://www.gatesfoundation.org/"
+      },
+      {
+        "title": "TerraPower and Breakthrough Energy — Clean Nuclear Innovation",
+        "institution": "Gates Notes",
+        "year": 2025,
+        "url": "https://www.gatesnotes.com/"
+      }
+    ]
+  },
+  {
+    "id": "vitalik-buterin",
+    "practiceVector": {
+      "estrutura": 80.0,
+      "representacao": 84.0,
+      "poder": 12.0,
+      "imigracao": 18.0,
+      "geopolitica": 26.0,
+      "soberania": 20.0,
+      "economia": 42.0,
+      "controle": 22.0,
+      "comercio": 22.0,
+      "religiao": 78.0,
+      "moral": 72.0,
+      "ecologia": 58.0,
+      "tecnociencia": 80.0
+    },
+    "rhetoricVector": {
+      "estrutura": 82.0,
+      "representacao": 86.0,
+      "poder": 10.0,
+      "imigracao": 16.0,
+      "geopolitica": 24.0,
+      "soberania": 18.0,
+      "economia": 44.0,
+      "controle": 20.0,
+      "comercio": 20.0,
+      "religiao": 78.0,
+      "moral": 72.0,
+      "ecologia": 58.0,
+      "tecnociencia": 82.0
+    },
+    "practiceSummary": {
+      "pt": "Mantém alta coerência entre teoria e prática no Ethereum: formula o d/acc (aceleração defensiva e descentralizada), financia bens públicos via financiamento quadrático e promove criptografia de conhecimento zero (ZK) para privacidade individual.",
+      "en": "Maintains high theory-practice coherence in Ethereum: articulates d/acc (defensive, decentralized acceleration), funds open-source public goods via quadratic funding, and advances zero-knowledge cryptography to shield individual privacy."
+    },
+    "evidence": [
+      {
+        "title": "d/acc: One Year Later — Defensive Acceleration and Privacy",
+        "institution": "Vitalik Buterin Blog",
+        "year": 2025,
+        "url": "https://vitalik.eth.limo/"
+      },
+      {
+        "title": "Quadratic Funding and Public Goods in the Ethereum Ecosystem",
+        "institution": "Gitcoin",
+        "year": 2024,
+        "url": "https://www.gitcoin.co/"
+      }
+    ]
+  },
+  {
+    "id": "henry-ford",
+    "practiceVector": {
+      "estrutura": 44.0,
+      "representacao": 38.0,
+      "poder": 78.0,
+      "imigracao": 86.0,
+      "geopolitica": 58.0,
+      "soberania": 72.0,
+      "economia": 22.0,
+      "controle": 30.0,
+      "comercio": 74.0,
+      "religiao": 22.0,
+      "moral": 14.0,
+      "ecologia": 22.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 50.0,
+      "representacao": 52.0,
+      "poder": 58.0,
+      "imigracao": 84.0,
+      "geopolitica": 22.0,
+      "soberania": 68.0,
+      "economia": 24.0,
+      "controle": 28.0,
+      "comercio": 72.0,
+      "religiao": 22.0,
+      "moral": 14.0,
+      "ecologia": 28.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Revolucionou a produção industrial e instituiu o salário de cinco dólares, mas reprimiu sindicatos com violência via Departamento de Serviço, difundiu propaganda antissemita no The Dearborn Independent e converteu sua fábrica em arsenal na Segunda Guerra apesar do pacifismo prévio.",
+      "en": "Revolutionized mass production and introduced the five-dollar workday, yet crushed unions violently via the Ford Service Department, spread antisemitic propaganda in The Dearborn Independent, and built WWII bombers after earlier pacifist rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Henry Ford — Industrialism, Labor Conflict, and Antisemitism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Henry Ford and Antisemitism — Historical Overview",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://www.ushmm.org/"
+      }
+    ]
+  },
+  {
+    "id": "mark-zuckerberg",
+    "practiceVector": {
+      "estrutura": 32.0,
+      "representacao": 56.0,
+      "poder": 52.0,
+      "imigracao": 34.0,
+      "geopolitica": 60.0,
+      "soberania": 54.0,
+      "economia": 24.0,
+      "controle": 28.0,
+      "comercio": 26.0,
+      "religiao": 62.0,
+      "moral": 54.0,
+      "ecologia": 38.0,
+      "tecnociencia": 86.0
+    },
+    "rhetoricVector": {
+      "estrutura": 36.0,
+      "representacao": 62.0,
+      "poder": 30.0,
+      "imigracao": 30.0,
+      "geopolitica": 54.0,
+      "soberania": 48.0,
+      "economia": 22.0,
+      "controle": 24.0,
+      "comercio": 24.0,
+      "religiao": 64.0,
+      "moral": 58.0,
+      "ecologia": 46.0,
+      "tecnociencia": 88.0
+    },
+    "practiceSummary": {
+      "pt": "Após anos de moderação centralizada, checagem de fatos e escândalos de privacidade de dados na Meta, anunciou em janeiro de 2025 o fim da checagem por terceiros nos EUA, adotando Notas da Comunidade e flexibilizando regras de discurso político.",
+      "en": "After years of centralized content moderation, third-party fact-checking, and data-privacy scandals at Meta, pivoted in January 2025 to end U.S. fact-checking partnerships, adopt Community Notes, and loosen mainstream political speech restrictions."
+    },
+    "evidence": [
+      {
+        "title": "More Speech and Fewer Mistakes — Meta Content Moderation Pivot",
+        "institution": "Meta Newsroom",
+        "year": 2025,
+        "url": "https://about.fb.com/"
+      },
+      {
+        "title": "Meta Replaces Fact-Checkers with Community Notes",
+        "institution": "The Washington Post",
+        "year": 2025,
+        "url": "https://www.washingtonpost.com/"
+      }
+    ]
+  },
+  {
+    "id": "warren-buffett",
+    "practiceVector": {
+      "estrutura": 40.0,
+      "representacao": 78.0,
+      "poder": 44.0,
+      "imigracao": 32.0,
+      "geopolitica": 34.0,
+      "soberania": 36.0,
+      "economia": 26.0,
+      "controle": 42.0,
+      "comercio": 30.0,
+      "religiao": 66.0,
+      "moral": 64.0,
+      "ecologia": 52.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 42.0,
+      "representacao": 80.0,
+      "poder": 42.0,
+      "imigracao": 30.0,
+      "geopolitica": 32.0,
+      "soberania": 34.0,
+      "economia": 44.0,
+      "controle": 56.0,
+      "comercio": 28.0,
+      "religiao": 66.0,
+      "moral": 66.0,
+      "ecologia": 58.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "Defende tributação mínima maior sobre bilionários (Regra Buffett) e destinou mais de 99% do patrimônio à filantropia familiar e fundações, embora tenha acumulado capital na Berkshire Hathaway aproveitando alíquotas reduzidas de ganhos de capital.",
+      "en": "Advocates higher minimum taxes on the ultra-wealthy (the Buffett Rule) and directed over 99% of his estate to charitable foundations, while compounding Berkshire Hathaway's wealth through low effective capital-gains tax rates."
+    },
+    "evidence": [
+      {
+        "title": "Paying a Fair Share Act — Buffett Rule Context",
+        "institution": "U.S. Senate",
+        "year": 2025,
+        "url": "https://www.senate.gov/"
+      },
+      {
+        "title": "Warren Buffett Estate Plan and Charitable Foundation Distribution",
+        "institution": "AP News",
+        "year": 2025,
+        "url": "https://apnews.com/"
+      }
+    ]
+  },
+  {
+    "id": "jeff-bezos",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 62.0,
+      "poder": 62.0,
+      "imigracao": 28.0,
+      "geopolitica": 62.0,
+      "soberania": 48.0,
+      "economia": 16.0,
+      "controle": 22.0,
+      "comercio": 20.0,
+      "religiao": 76.0,
+      "moral": 68.0,
+      "ecologia": 34.0,
+      "tecnociencia": 86.0
+    },
+    "rhetoricVector": {
+      "estrutura": 40.0,
+      "representacao": 70.0,
+      "poder": 34.0,
+      "imigracao": 26.0,
+      "geopolitica": 52.0,
+      "soberania": 44.0,
+      "economia": 18.0,
+      "controle": 20.0,
+      "comercio": 18.0,
+      "religiao": 78.0,
+      "moral": 72.0,
+      "ecologia": 56.0,
+      "tecnociencia": 88.0
+    },
+    "practiceSummary": {
+      "pt": "Constrói império de nuvem, varejo e exploração espacial (Blue Origin) com postura firme contra sindicalização e ações judiciais questionando a constitucionalidade do NLRB; em 2025, reorientou o editorial do Washington Post para liberdades individuais e livre mercado.",
+      "en": "Built a retail, cloud, and space empire (Blue Origin) paired with fierce anti-union resistance and lawsuits challenging NLRB constitutionality; in 2025 pivoted The Washington Post opinion page toward personal liberties and free markets."
+    },
+    "evidence": [
+      {
+        "title": "Jeff Bezos Redirects Washington Post Opinion Page to Free Markets",
+        "institution": "PBS NewsHour",
+        "year": 2025,
+        "url": "https://www.pbs.org/"
+      },
+      {
+        "title": "Amazon and SpaceX Legal Challenges to NLRB Constitutionality",
+        "institution": "Fortune",
+        "year": 2025,
+        "url": "https://fortune.com/"
+      }
+    ]
+  },
+  {
+    "id": "jensen-huang",
+    "practiceVector": {
+      "estrutura": 42.0,
+      "representacao": 64.0,
+      "poder": 38.0,
+      "imigracao": 26.0,
+      "geopolitica": 54.0,
+      "soberania": 44.0,
+      "economia": 24.0,
+      "controle": 30.0,
+      "comercio": 34.0,
+      "religiao": 68.0,
+      "moral": 66.0,
+      "ecologia": 38.0,
+      "tecnociencia": 92.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 66.0,
+      "poder": 34.0,
+      "imigracao": 24.0,
+      "geopolitica": 36.0,
+      "soberania": 26.0,
+      "economia": 26.0,
+      "controle": 24.0,
+      "comercio": 16.0,
+      "religiao": 68.0,
+      "moral": 68.0,
+      "ecologia": 44.0,
+      "tecnociencia": 94.0
+    },
+    "practiceSummary": {
+      "pt": "Defende cadeias globais abertas de semicondutores e critica barreiras de exportação que fragmentem o mercado, mas na prática adapta chips da NVIDIA e amplia controles de rastreamento para cumprir restrições dos EUA frente à China.",
+      "en": "Champions open global semiconductor supply chains and criticizes sweeping export bans, yet in practice adapts NVIDIA chips and expands compliance tracking to meet tightening U.S. export controls targeting China."
+    },
+    "evidence": [
+      {
+        "title": "NVIDIA AI Chip Export Controls and China Compliance Scrutiny",
+        "institution": "AP News",
+        "year": 2025,
+        "url": "https://apnews.com/"
+      },
+      {
+        "title": "U.S. Export Controls Modernization and Semiconductor Trade Policy",
+        "institution": "Fortune",
+        "year": 2025,
+        "url": "https://fortune.com/"
+      }
+    ]
+  },
+  {
+    "id": "sam-altman",
+    "practiceVector": {
+      "estrutura": 32.0,
+      "representacao": 58.0,
+      "poder": 58.0,
+      "imigracao": 24.0,
+      "geopolitica": 68.0,
+      "soberania": 58.0,
+      "economia": 24.0,
+      "controle": 34.0,
+      "comercio": 30.0,
+      "religiao": 78.0,
+      "moral": 72.0,
+      "ecologia": 34.0,
+      "tecnociencia": 92.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 74.0,
+      "poder": 34.0,
+      "imigracao": 22.0,
+      "geopolitica": 36.0,
+      "soberania": 36.0,
+      "economia": 52.0,
+      "controle": 58.0,
+      "comercio": 28.0,
+      "religiao": 80.0,
+      "moral": 76.0,
+      "ecologia": 46.0,
+      "tecnociencia": 86.0
+    },
+    "practiceSummary": {
+      "pt": "Passou da retórica original sem fins lucrativos e de regulação internacional da OpenAI para a reestruturação como Public Benefit Corporation com fins lucrativos em 2025, parcerias de defesa com a Anduril e acordos classificados com o Pentágono.",
+      "en": "Shifted from OpenAI's original non-profit, safety-first, international-governance rhetoric to a 2025 Public Benefit Corporation for-profit restructuring, a defense partnership with Anduril, and classified deployments with the Pentagon."
+    },
+    "evidence": [
+      {
+        "title": "OpenAI Completes Restructuring into a Public Benefit Corporation",
+        "institution": "Georgetown University",
+        "year": 2025,
+        "url": "https://www.georgetown.edu/"
+      },
+      {
+        "title": "OpenAI and Anduril Partner on Counter-Drone Defense AI",
+        "institution": "Anduril Industries",
+        "year": 2024,
+        "url": "https://www.anduril.com/"
+      }
+    ]
+  },
+  {
+    "id": "jack-ma",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 26.0,
+      "poder": 74.0,
+      "imigracao": 44.0,
+      "geopolitica": 48.0,
+      "soberania": 52.0,
+      "economia": 44.0,
+      "controle": 42.0,
+      "comercio": 20.0,
+      "religiao": 64.0,
+      "moral": 38.0,
+      "ecologia": 30.0,
+      "tecnociencia": 78.0
+    },
+    "rhetoricVector": {
+      "estrutura": 30.0,
+      "representacao": 36.0,
+      "poder": 62.0,
+      "imigracao": 40.0,
+      "geopolitica": 42.0,
+      "soberania": 38.0,
+      "economia": 28.0,
+      "controle": 22.0,
+      "comercio": 16.0,
+      "religiao": 64.0,
+      "moral": 40.0,
+      "ecologia": 34.0,
+      "tecnociencia": 80.0
+    },
+    "practiceSummary": {
+      "pt": "Criticado por defender a jornada 996 e após ter o IPO do Ant Group barrado por Pequim em 2020, submeteu-se à reestruturação estatal e reapareceu em fevereiro de 2025 no simpósio de Xi Jinping com líderes privados de tecnologia.",
+      "en": "Known for endorsing the 996 work schedule and enduring Beijing's 2020 halt of the Ant Group IPO, submitted to state-mandated restructuring before re-emerging at Xi Jinping's February 2025 symposium with top private tech leaders."
+    },
+    "evidence": [
+      {
+        "title": "Jack Ma Appears at Xi Jinping's Private Sector Symposium",
+        "institution": "Fortune",
+        "year": 2025,
+        "url": "https://fortune.com/"
+      },
+      {
+        "title": "Xi Jinping Meets China's Tech Chiefs Including Jack Ma",
+        "institution": "South China Morning Post",
+        "year": 2025,
+        "url": "https://www.scmp.com/"
+      }
+    ]
+  },
+  {
+    "id": "rong-yiren",
+    "practiceVector": {
+      "estrutura": 16.0,
+      "representacao": 18.0,
+      "poder": 78.0,
+      "imigracao": 48.0,
+      "geopolitica": 46.0,
+      "soberania": 52.0,
+      "economia": 68.0,
+      "controle": 66.0,
+      "comercio": 42.0,
+      "religiao": 76.0,
+      "moral": 42.0,
+      "ecologia": 30.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 24.0,
+      "poder": 72.0,
+      "imigracao": 46.0,
+      "geopolitica": 42.0,
+      "soberania": 48.0,
+      "economia": 64.0,
+      "controle": 62.0,
+      "comercio": 36.0,
+      "religiao": 76.0,
+      "moral": 44.0,
+      "ecologia": 32.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Conhecido como o capitalista vermelho, entregou indústrias familiares à gestão mista pós-1949, fundou o conglomerado estatal CITIC em 1979 para atrair capital externo e exerceu a vice-presidência da China (1993–1998) sob o Partido Comunista.",
+      "en": "Known as the 'Red Capitalist,' transitioned family factories into post-1949 joint state ownership, founded the state-owned CITIC Group in 1979 to attract foreign investment, and served as Vice President of China (1993–1998)."
+    },
+    "evidence": [
+      {
+        "title": "Rong Yiren — Chinese Industrialist and CITIC Founder",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Rong Yiren, 'Red Capitalist' Who Aided China's Opening, Dies at 89",
+        "institution": "The New York Times",
+        "year": 2005,
+        "url": "https://www.nytimes.com/"
+      }
+    ]
+  },
+  {
+    "id": "barao-de-maua",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 48.0,
+      "poder": 34.0,
+      "imigracao": 46.0,
+      "geopolitica": 56.0,
+      "soberania": 52.0,
+      "economia": 34.0,
+      "controle": 40.0,
+      "comercio": 52.0,
+      "religiao": 56.0,
+      "moral": 46.0,
+      "ecologia": 34.0,
+      "tecnociencia": 74.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 54.0,
+      "poder": 28.0,
+      "imigracao": 44.0,
+      "geopolitica": 48.0,
+      "soberania": 48.0,
+      "economia": 20.0,
+      "controle": 24.0,
+      "comercio": 34.0,
+      "religiao": 56.0,
+      "moral": 50.0,
+      "ecologia": 36.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "Pioneiro industrial e financeiro do Segundo Reinado (Ponta da Areia, primeira ferrovia, iluminação a gás), combinou discurso liberal e crítico da escravidão com forte dependência de concessões imperiais, garantias de juros e proteção da Tarifa Alves Branco.",
+      "en": "Industrial and banking pioneer of Brazil's Second Reign (Ponta da Areia shipyard, first railway, gas lighting), combining liberal and anti-slavery rhetoric with heavy reliance on imperial concessions, interest guarantees, and Alves Branco tariff protection."
+    },
+    "evidence": [
+      {
+        "title": "Atlas Histórico do Brasil — Barão de Mauá e a Industrialização do Segundo Reinado",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://atlas.fgv.br/"
+      },
+      {
+        "title": "A Trajetória Empresarial de Mauá e o Estado Imperial",
+        "institution": "SciELO Brasil",
+        "year": 2024,
+        "url": "https://www.scielo.br/"
+      }
+    ]
+  },
+  {
+    "id": "pablo-marcal",
+    "practiceVector": {
+      "estrutura": 48.0,
+      "representacao": 40.0,
+      "poder": 68.0,
+      "imigracao": 46.0,
+      "geopolitica": 52.0,
+      "soberania": 52.0,
+      "economia": 34.0,
+      "controle": 26.0,
+      "comercio": 28.0,
+      "religiao": 18.0,
+      "moral": 18.0,
+      "ecologia": 26.0,
+      "tecnociencia": 70.0
+    },
+    "rhetoricVector": {
+      "estrutura": 52.0,
+      "representacao": 56.0,
+      "poder": 64.0,
+      "imigracao": 44.0,
+      "geopolitica": 48.0,
+      "soberania": 48.0,
+      "economia": 24.0,
+      "controle": 20.0,
+      "comercio": 24.0,
+      "religiao": 16.0,
+      "moral": 16.0,
+      "ecologia": 28.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Empresário e influenciador evangélico que prega desestatização e gestão digital com manutenção do Bolsa Família; condenado pelo TRE-SP à inelegibilidade até 2032 por abuso de poder em 2024 e com registro presidencial de 2026 barrado pelo TSE.",
+      "en": "Evangelical entrepreneur and influencer advocating privatization and digital technocracy while keeping Bolsa Família; ruled ineligible until 2032 by TRE-SP for 2024 campaign abuse of power, with his 2026 presidential bid rejected by Brazil's TSE."
+    },
+    "evidence": [
+      {
+        "title": "Decisão do TSE sobre Registro de Candidatura e Inelegibilidade — Pablo Marçal",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2026,
+        "url": "https://www.tse.jus.br/"
+      },
+      {
+        "title": "Justiça Eleitoral Mantém Inelegibilidade de Pablo Marçal até 2032",
+        "institution": "Agência Brasil (EBC)",
+        "year": 2026,
+        "url": "https://agenciabrasil.ebc.com.br/"
+      }
+    ]
+  },
+  {
+    "id": "john-d-rockefeller",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 34.0,
+      "poder": 74.0,
+      "imigracao": 60.0,
+      "geopolitica": 46.0,
+      "soberania": 52.0,
+      "economia": 10.0,
+      "controle": 18.0,
+      "comercio": 32.0,
+      "religiao": 14.0,
+      "moral": 10.0,
+      "ecologia": 18.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 42.0,
+      "representacao": 48.0,
+      "poder": 54.0,
+      "imigracao": 58.0,
+      "geopolitica": 38.0,
+      "soberania": 46.0,
+      "economia": 12.0,
+      "controle": 26.0,
+      "comercio": 30.0,
+      "religiao": 14.0,
+      "moral": 8.0,
+      "ecologia": 24.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Erigiu o monopólio da Standard Oil (dissolvido pela Suprema Corte em 1911) mediante acordos ferroviários secretos e dura repressão trabalhista (como no Massacre de Ludlow, 1914), contrastando com sua devoção batista e vasta filantropia científica e educacional.",
+      "en": "Built the Standard Oil monopoly trust (dissolved by the U.S. Supreme Court in 1911) through secret railroad rebates and harsh labor suppression (such as the 1914 Ludlow Massacre), contrasting with devout Baptist piety and massive scientific philanthropy."
+    },
+    "evidence": [
+      {
+        "title": "John D. Rockefeller — Standard Oil Monopoly and Philanthropy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Standard Oil Co. of New Jersey v. United States (1911)",
+        "institution": "Cornell Law School LII",
+        "year": 2024,
+        "url": "https://www.law.cornell.edu/"
+      }
+    ]
+  },
+  {
+    "id": "alwaleed-bin-talal",
+    "practiceVector": {
+      "estrutura": 20.0,
+      "representacao": 24.0,
+      "poder": 66.0,
+      "imigracao": 38.0,
+      "geopolitica": 42.0,
+      "soberania": 38.0,
+      "economia": 24.0,
+      "controle": 28.0,
+      "comercio": 16.0,
+      "religiao": 28.0,
+      "moral": 38.0,
+      "ecologia": 32.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 48.0,
+      "poder": 52.0,
+      "imigracao": 34.0,
+      "geopolitica": 36.0,
+      "soberania": 30.0,
+      "economia": 20.0,
+      "controle": 22.0,
+      "comercio": 14.0,
+      "religiao": 32.0,
+      "moral": 54.0,
+      "ecologia": 38.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Príncipe saudita e presidente da Kingdom Holding (aportes em Citigroup, X/Twitter e xAI), defendeu o direito das mulheres de dirigir e abertura econômica dentro de uma monarquia absoluta; foi detido no Ritz-Carlton na campanha de 2017.",
+      "en": "Saudi prince and Kingdom Holding chairman (stakes in Citigroup, X/Twitter, and xAI) who championed women driving and economic openness within an absolute monarchy; detained during the 2017 Ritz-Carlton anti-corruption crackdown."
+    },
+    "evidence": [
+      {
+        "title": "Kingdom Holding Company — Strategic Investments in xAI and Global Markets",
+        "institution": "Kingdom Holding Company",
+        "year": 2025,
+        "url": "https://www.kingdom.com.sa/"
+      },
+      {
+        "title": "Al-Waleed bin Talal — Saudi Investor and Royal Biography",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "rupert-murdoch",
+    "practiceVector": {
+      "estrutura": 56.0,
+      "representacao": 70.0,
+      "poder": 58.0,
+      "imigracao": 54.0,
+      "geopolitica": 74.0,
+      "soberania": 64.0,
+      "economia": 18.0,
+      "controle": 14.0,
+      "comercio": 18.0,
+      "religiao": 46.0,
+      "moral": 28.0,
+      "ecologia": 20.0,
+      "tecnociencia": 74.0
+    },
+    "rhetoricVector": {
+      "estrutura": 60.0,
+      "representacao": 76.0,
+      "poder": 54.0,
+      "imigracao": 48.0,
+      "geopolitica": 74.0,
+      "soberania": 60.0,
+      "economia": 16.0,
+      "controle": 12.0,
+      "comercio": 14.0,
+      "religiao": 46.0,
+      "moral": 28.0,
+      "ecologia": 24.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "Magnata da Fox Corp e News Corp, apoiou Thatcher, a invasão do Iraque e o populismo conservador; em setembro de 2025 selou acordo de US$ 3,3 bilhões no fundo familiar para garantir o controle conservador de Lachlan Murdoch até 2050.",
+      "en": "Founder of Fox Corp and News Corp who backed Thatcher, the Iraq War, and conservative populism; finalized a $3.3 billion family trust settlement in September 2025 securing Lachlan Murdoch's conservative voting control through 2050."
+    },
+    "evidence": [
+      {
+        "title": "Fox Corporation and News Corp Announce Murdoch Family Trust Settlement",
+        "institution": "Fox Corporation",
+        "year": 2025,
+        "url": "https://www.foxcorporation.com/"
+      },
+      {
+        "title": "Murdoch Family Settles Succession Battle in $3.3B Deal",
+        "institution": "Forbes",
+        "year": 2025,
+        "url": "https://www.forbes.com/"
+      }
+    ]
+  },
+  {
+    "id": "josiah-warren",
+    "practiceVector": {
+      "estrutura": 92.0,
+      "representacao": 82.0,
+      "poder": 6.0,
+      "imigracao": 22.0,
+      "geopolitica": 18.0,
+      "soberania": 22.0,
+      "economia": 22.0,
+      "controle": 12.0,
+      "comercio": 24.0,
+      "religiao": 82.0,
+      "moral": 58.0,
+      "ecologia": 48.0,
+      "tecnociencia": 70.0
+    },
+    "rhetoricVector": {
+      "estrutura": 94.0,
+      "representacao": 84.0,
+      "poder": 4.0,
+      "imigracao": 20.0,
+      "geopolitica": 16.0,
+      "soberania": 20.0,
+      "economia": 20.0,
+      "controle": 10.0,
+      "comercio": 22.0,
+      "religiao": 84.0,
+      "moral": 60.0,
+      "ecologia": 48.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Primeiro anarquista individualista norte-americano, testou a soberania do indivíduo na prática ao operar a Cincinnati Time Store com notas de trabalho baseadas no custo de produção e fundar comunidades voluntárias como Utopia e Modern Times.",
+      "en": "First American individualist anarchist, who put sovereignty of the individual into practice by operating the Cincinnati Time Store with cost-limit labor notes and founding voluntary communities including Utopia and Modern Times."
+    },
+    "evidence": [
+      {
+        "title": "Josiah Warren — Individualist Anarchism and Equitable Commerce",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Equitable Commerce and the Cincinnati Time Store",
+        "institution": "Stanford Encyclopedia of Philosophy",
+        "year": 2024,
+        "url": "https://plato.stanford.edu/"
+      }
+    ]
+  },
+  {
+    "id": "john-mackey",
+    "practiceVector": {
+      "estrutura": 66.0,
+      "representacao": 76.0,
+      "poder": 28.0,
+      "imigracao": 34.0,
+      "geopolitica": 36.0,
+      "soberania": 30.0,
+      "economia": 18.0,
+      "controle": 20.0,
+      "comercio": 24.0,
+      "religiao": 62.0,
+      "moral": 64.0,
+      "ecologia": 64.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 70.0,
+      "representacao": 78.0,
+      "poder": 24.0,
+      "imigracao": 32.0,
+      "geopolitica": 34.0,
+      "soberania": 28.0,
+      "economia": 16.0,
+      "controle": 16.0,
+      "comercio": 22.0,
+      "religiao": 62.0,
+      "moral": 66.0,
+      "ecologia": 68.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Cofundador da Whole Foods e propagador do Capitalismo Consciente, aliou pauta orgânica e ambiental ao livre mercado desregulado e resistência sindical; após a venda à Amazon, lançou em 2024 sua autobiografia e a rede de bem-estar Love.Life.",
+      "en": "Whole Foods co-founder and champion of Conscious Capitalism, pairing organic environmentalism with deregulated free markets and union skepticism; after the Amazon sale, published his 2024 memoir and launched the Love.Life wellness venture."
+    },
+    "evidence": [
+      {
+        "title": "Conscious Capitalism — Philosophy and Stakeholder Framework",
+        "institution": "Conscious Capitalism",
+        "year": 2024,
+        "url": "https://www.consciouscapitalism.org/"
+      },
+      {
+        "title": "John Mackey's Post-Whole Foods Venture Love.Life",
+        "institution": "Fast Company",
+        "year": 2024,
+        "url": "https://www.fastcompany.com/"
+      }
+    ]
+  },
+  {
+    "id": "alfried-krupp",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 4.0,
+      "poder": 94.0,
+      "imigracao": 90.0,
+      "geopolitica": 94.0,
+      "soberania": 86.0,
+      "economia": 24.0,
+      "controle": 66.0,
+      "comercio": 82.0,
+      "religiao": 42.0,
+      "moral": 10.0,
+      "ecologia": 12.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 14.0,
+      "representacao": 10.0,
+      "poder": 88.0,
+      "imigracao": 86.0,
+      "geopolitica": 86.0,
+      "soberania": 84.0,
+      "economia": 22.0,
+      "controle": 58.0,
+      "comercio": 78.0,
+      "religiao": 44.0,
+      "moral": 12.0,
+      "ecologia": 16.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Líder único da indústria armamentista Krupp no Terceiro Reich, integrou plenamente sua produção à máquina de guerra nazista e explorou cerca de 100 mil trabalhadores escravos e prisioneiros; condenado em Nuremberg (Caso 10, 1948) por saque e trabalho escravo.",
+      "en": "Sole head of the Krupp armaments conglomerate under the Third Reich, integrating heavy industry into the Nazi war machine and exploiting roughly 100,000 slave and forced laborers; convicted at Nuremberg (Case No. 10, 1948) of plunder and slave labor."
+    },
+    "evidence": [
+      {
+        "title": "The Krupp Case (United States v. Alfried Krupp, et al.) — Case No. 10",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://www.ushmm.org/"
+      },
+      {
+        "title": "Nuremberg Trials Project — Krupp Case Indictment and Judgment",
+        "institution": "Harvard Law School",
+        "year": 2024,
+        "url": "https://nuremberg.law.harvard.edu/"
+      }
+    ]
+  },
+  {
+    "id": "henry-clay-frick",
+    "practiceVector": {
+      "estrutura": 44.0,
+      "representacao": 26.0,
+      "poder": 88.0,
+      "imigracao": 68.0,
+      "geopolitica": 54.0,
+      "soberania": 60.0,
+      "economia": 12.0,
+      "controle": 18.0,
+      "comercio": 66.0,
+      "religiao": 40.0,
+      "moral": 18.0,
+      "ecologia": 18.0,
+      "tecnociencia": 70.0
+    },
+    "rhetoricVector": {
+      "estrutura": 48.0,
+      "representacao": 42.0,
+      "poder": 74.0,
+      "imigracao": 64.0,
+      "geopolitica": 48.0,
+      "soberania": 58.0,
+      "economia": 12.0,
+      "controle": 16.0,
+      "comercio": 64.0,
+      "religiao": 42.0,
+      "moral": 20.0,
+      "ecologia": 22.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Carnegie Steel e magnata do coque, consolidou o controle patronal absoluto ao quebrar sindicatos com violência armada por meio da agência Pinkerton na Greve de Homestead de 1892.",
+      "en": "Coke magnate and chairman of Carnegie Steel who enforced absolute employer control by deploying armed Pinkerton agents to violently break organized labor during the 1892 Homestead Strike."
+    },
+    "evidence": [
+      {
+        "title": "Henry Clay Frick and the Homestead Strike of 1892",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Homestead Strike — Historical Collections",
+        "institution": "Library of Congress",
+        "year": 2024,
+        "url": "https://www.loc.gov/"
+      }
+    ]
+  },
+  {
+    "id": "andrew-carnegie",
+    "practiceVector": {
+      "estrutura": 52.0,
+      "representacao": 44.0,
+      "poder": 68.0,
+      "imigracao": 42.0,
+      "geopolitica": 36.0,
+      "soberania": 48.0,
+      "economia": 16.0,
+      "controle": 18.0,
+      "comercio": 58.0,
+      "religiao": 78.0,
+      "moral": 34.0,
+      "ecologia": 20.0,
+      "tecnociencia": 84.0
+    },
+    "rhetoricVector": {
+      "estrutura": 58.0,
+      "representacao": 74.0,
+      "poder": 38.0,
+      "imigracao": 36.0,
+      "geopolitica": 18.0,
+      "soberania": 38.0,
+      "economia": 20.0,
+      "controle": 16.0,
+      "comercio": 54.0,
+      "religiao": 84.0,
+      "moral": 40.0,
+      "ecologia": 24.0,
+      "tecnociencia": 88.0
+    },
+    "practiceSummary": {
+      "pt": "Pregava paz internacional (Anti-Imperialist League), simpatia operária e filantropia em The Gospel of Wealth (doando milhares de bibliotecas), mas na prática autorizou a quebra sindical violenta na Greve de Homestead de 1892 executada por Henry Clay Frick.",
+      "en": "Championed peace (Anti-Imperialist League), worker welfare, and philanthropy in The Gospel of Wealth (funding thousands of libraries), yet in practice authorized the brutal union-busting crackdown executed by Henry Clay Frick in the 1892 Homestead Strike."
+    },
+    "evidence": [
+      {
+        "title": "Andrew Carnegie — Steel Empire, Gospel of Wealth, and Homestead",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Andrew Carnegie and the Homestead Strike",
+        "institution": "Library of Congress",
+        "year": 2024,
+        "url": "https://www.loc.gov/"
+      }
+    ]
+  },
+  {
+    "id": "kazuo-inamori",
+    "practiceVector": {
+      "estrutura": 50.0,
+      "representacao": 72.0,
+      "poder": 54.0,
+      "imigracao": 62.0,
+      "geopolitica": 28.0,
+      "soberania": 34.0,
+      "economia": 30.0,
+      "controle": 28.0,
+      "comercio": 20.0,
+      "religiao": 32.0,
+      "moral": 34.0,
+      "ecologia": 38.0,
+      "tecnociencia": 66.0
+    },
+    "rhetoricVector": {
+      "estrutura": 52.0,
+      "representacao": 76.0,
+      "poder": 48.0,
+      "imigracao": 60.0,
+      "geopolitica": 24.0,
+      "soberania": 30.0,
+      "economia": 34.0,
+      "controle": 28.0,
+      "comercio": 18.0,
+      "religiao": 28.0,
+      "moral": 32.0,
+      "ecologia": 42.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Fundou a Kyocera e a KDDI e liderou a recuperação da Japan Airlines com o Sistema de Gestão Ameba; uniu disciplina corporativa japonesa, comércio global e altruísmo budista por meio da Fundação Inamori e do Prêmio Kyoto.",
+      "en": "Founded Kyocera and KDDI and turned around Japan Airlines using the Amoeba Management System; paired Japanese corporate discipline and global trade with Buddhist altruism via the Inamori Foundation and Kyoto Prize."
+    },
+    "evidence": [
+      {
+        "title": "Kazuo Inamori — Kyocera Philosophy and Amoeba Management",
+        "institution": "Inamori Foundation",
+        "year": 2024,
+        "url": "https://www.inamori-f.or.jp/"
+      },
+      {
+        "title": "Kazuo Inamori, Founder of Kyocera, Dies at 90",
+        "institution": "The New York Times",
+        "year": 2022,
+        "url": "https://www.nytimes.com/"
+      }
+    ]
+  },
+  {
+    "id": "adriano-olivetti",
+    "practiceVector": {
+      "estrutura": 76.0,
+      "representacao": 86.0,
+      "poder": 28.0,
+      "imigracao": 34.0,
+      "geopolitica": 30.0,
+      "soberania": 34.0,
+      "economia": 58.0,
+      "controle": 66.0,
+      "comercio": 40.0,
+      "religiao": 46.0,
+      "moral": 62.0,
+      "ecologia": 58.0,
+      "tecnociencia": 70.0
+    },
+    "rhetoricVector": {
+      "estrutura": 80.0,
+      "representacao": 88.0,
+      "poder": 26.0,
+      "imigracao": 32.0,
+      "geopolitica": 28.0,
+      "soberania": 32.0,
+      "economia": 62.0,
+      "controle": 68.0,
+      "comercio": 38.0,
+      "religiao": 44.0,
+      "moral": 64.0,
+      "ecologia": 60.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Transformou a fábrica da Olivetti em Ivrea em referência de humanismo industrial, com bibliotecas, creches, urbanismo integrado e cogestão comunitária pelo Movimento Comunità, mantendo forte alinhamento entre ideal federalista e prática fabril.",
+      "en": "Transformed the Olivetti factory in Ivrea into a landmark of humane industrialism featuring libraries, childcare, integrated architecture, and community governance via Movimento Comunità, closely aligning federalist ideals with factory practice."
+    },
+    "evidence": [
+      {
+        "title": "Ivrea, Industrial City of the 20th Century — Adriano Olivetti",
+        "institution": "UNESCO World Heritage Centre",
+        "year": 2024,
+        "url": "https://whc.unesco.org/"
+      },
+      {
+        "title": "Adriano Olivetti — Biography and Movimento Comunità",
+        "institution": "Fondazione Adriano Olivetti",
+        "year": 2024,
+        "url": "https://www.fondazioneadrianolivetti.it/"
+      }
+    ]
+  },
+  {
+    "id": "robert-owen",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 72.0,
+      "poder": 34.0,
+      "imigracao": 30.0,
+      "geopolitica": 24.0,
+      "soberania": 32.0,
+      "economia": 76.0,
+      "controle": 74.0,
+      "comercio": 36.0,
+      "religiao": 82.0,
+      "moral": 72.0,
+      "ecologia": 54.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 68.0,
+      "representacao": 78.0,
+      "poder": 28.0,
+      "imigracao": 28.0,
+      "geopolitica": 22.0,
+      "soberania": 30.0,
+      "economia": 80.0,
+      "controle": 76.0,
+      "comercio": 34.0,
+      "religiao": 84.0,
+      "moral": 74.0,
+      "ecologia": 56.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Pioneiro do socialismo utópico e cooperativismo, aboliu o trabalho infantil e implantou educação universal nas fiações de New Lanark, financiando também a comunidade experimental igualitária de New Harmony nos EUA.",
+      "en": "Pioneer of utopian socialism and cooperativism who abolished child labor and instituted universal schooling at his New Lanark cotton mills, while bankrolling the experimental egalitarian New Harmony community in the United States."
+    },
+    "evidence": [
+      {
+        "title": "Robert Owen — New Lanark and Utopian Socialism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "New Lanark World Heritage Site — Robert Owen's Social Reform",
+        "institution": "UNESCO World Heritage Centre",
+        "year": 2024,
+        "url": "https://whc.unesco.org/"
+      }
+    ]
+  },
+  {
+    "id": "fritz-thyssen",
+    "practiceVector": {
+      "estrutura": 14.0,
+      "representacao": 10.0,
+      "poder": 84.0,
+      "imigracao": 82.0,
+      "geopolitica": 80.0,
+      "soberania": 80.0,
+      "economia": 24.0,
+      "controle": 52.0,
+      "comercio": 74.0,
+      "religiao": 14.0,
+      "moral": 12.0,
+      "ecologia": 18.0,
+      "tecnociencia": 60.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 22.0,
+      "poder": 70.0,
+      "imigracao": 78.0,
+      "geopolitica": 56.0,
+      "soberania": 74.0,
+      "economia": 22.0,
+      "controle": 44.0,
+      "comercio": 72.0,
+      "religiao": 12.0,
+      "moral": 10.0,
+      "ecologia": 24.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente da gigante siderúrgica Vereinigte Stahlwerke e católico conservador, financiou o Partido Nazista desde 1923 e intermediou reuniões de industriais com Hitler em 1932–1933; rompeu com o regime em 1939 pela guerra e perseguição religiosa, fugiu e publicou I Paid Hitler (1941).",
+      "en": "Chairman of the Vereinigte Stahlwerke steel giant and conservative Catholic who financed the Nazi Party from 1923 and brokered 1932–1933 industrialist meetings with Hitler; broke with the regime in 1939 over war and anti-Catholic persecution, fled, and published I Paid Hitler (1941)."
+    },
+    "evidence": [
+      {
+        "title": "Fritz Thyssen — Industrialist and Early Nazi Supporter",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Vereinigte Stahlwerke and German Heavy Industry in the Nazi Era",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://www.ushmm.org/"
+      }
+    ]
+  }
+]
