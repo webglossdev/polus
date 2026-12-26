@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "casa-de-saud",
+    "practiceVector": {
+      "estrutura": 5,
+      "representacao": 2,
+      "poder": 96,
+      "imigracao": 82,
+      "geopolitica": 80,
+      "soberania": 68,
+      "economia": 62,
+      "controle": 66,
+      "comercio": 40,
+      "religiao": 6,
+      "moral": 12,
+      "ecologia": 14,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 12,
+      "poder": 72,
+      "imigracao": 68,
+      "geopolitica": 60,
+      "soberania": 62,
+      "economia": 44,
+      "controle": 48,
+      "comercio": 30,
+      "religiao": 18,
+      "moral": 28,
+      "ecologia": 48,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Monarquia absoluta (Freedom House 8–9/100, Não Livre) sem eleições nacionais e com severa vigilância, execuções e criminalização da dissidência sob Mohammed bin Salman. O orçamento militar alcançou US$ 80,3 bi em 2024 (SIPRI). Na economia, a Saudi Aramco e o fundo soberano PIF mantêm amplo capitalismo de Estado apesar do discurso liberalizante da Visão 2030, combinando modernização tecnológica acelerada e abertura social seletiva com leis ultraconservadoras e expansão petrolífera.",
+      "en": "Absolute monarchy (Freedom House 8–9/100, Not Free) with no national elections and pervasive surveillance, executions, and dissent crackdowns under Mohammed bin Salman. Military spending reached $80.3B in 2024 (SIPRI). Economically, Saudi Aramco and the PIF sustain vast state capitalism beneath Vision 2030's pro-market branding, pairing rapid tech investment and selective social easing with ultraconservative law and oil expansion."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Saudi Arabia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database — Trends in World Military Expenditure 2024",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-al-nahyan",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 5,
+      "poder": 92,
+      "imigracao": 48,
+      "geopolitica": 76,
+      "soberania": 56,
+      "economia": 50,
+      "controle": 44,
+      "comercio": 18,
+      "religiao": 22,
+      "moral": 22,
+      "ecologia": 18,
+      "tecnociencia": 86
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 16,
+      "poder": 66,
+      "imigracao": 34,
+      "geopolitica": 54,
+      "soberania": 44,
+      "economia": 36,
+      "controle": 30,
+      "comercio": 14,
+      "religiao": 45,
+      "moral": 38,
+      "ecologia": 58,
+      "tecnociencia": 92
+    },
+    "practiceSummary": {
+      "pt": "Federação de sete emirados dominada por Abu Dhabi, mas governada como autocracia hereditária fechada (Freedom House 18/100, Não Livre), com vigilância digital extensiva e proibição de partidos e protestos. Combina zonas francas de livre-comércio e forte abertura a expatriados (sem rota ampla de cidadania) com fundos soberanos dominantes (ADIA, Mubadala). Projeta imagem de tolerância e transição climática enquanto expande produção de petróleo e gás e investe pesado em IA, espaço e nuclear.",
+      "en": "Federation of seven emirates led by Abu Dhabi yet ruled as a closed hereditary autocracy (Freedom House 18/100, Not Free), with extensive digital surveillance and bans on parties and protests. Pairs free-trade zones and heavy expat labor openness (without broad citizenship pathways) with dominant sovereign wealth funds (ADIA, Mubadala). Projects tolerance and climate-transition branding while expanding oil and gas output alongside major AI, space, and nuclear bets."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — United Arab Emirates",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Arms Transfers Database — UAE",
+        "institution": "SIPRI",
+        "year": 2024,
+        "url": "https://www.sipri.org/databases/armstransfers"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-al-thani",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 6,
+      "poder": 86,
+      "imigracao": 68,
+      "geopolitica": 42,
+      "soberania": 38,
+      "economia": 64,
+      "controle": 62,
+      "comercio": 28,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 16,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 24,
+      "poder": 62,
+      "imigracao": 42,
+      "geopolitica": 28,
+      "soberania": 32,
+      "economia": 48,
+      "controle": 46,
+      "comercio": 22,
+      "religiao": 28,
+      "moral": 28,
+      "ecologia": 46,
+      "tecnociencia": 84
+    },
+    "practiceSummary": {
+      "pt": "Monarquia absoluta hereditária (Freedom House 25/100, Não Livre), onde a sharia é fonte principal de legislação e o referendo de 2024 reverteu as eleições diretas para o Conselho Shura. Mantém leis severas contra críticas ao emir e trabalhadores migrantes sujeitos a restrições estruturais apesar de reformas parciais do kafala. Atua como mediador multilateral ativo, enquanto QatarEnergy e QIA sustentam o domínio estatal na economia rentista de GNL.",
+      "en": "Absolute hereditary monarchy (Freedom House 25/100, Not Free) with sharia as a primary source of law; a 2024 referendum scrapped direct Shura Council elections. Enforces strict penalties for criticizing the emir, and migrant workers face structural restrictions despite partial kafala reforms. Acts as an active multilateral mediator while QatarEnergy and QIA anchor a state-dominated LNG rentier economy."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Qatar",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/qatar/freedom-world/2025"
+      },
+      {
+        "title": "World Report — Qatar Human Rights Overview",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/middle-east/north-africa/qatar"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-al-sabah",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 16,
+      "poder": 78,
+      "imigracao": 78,
+      "geopolitica": 44,
+      "soberania": 36,
+      "economia": 70,
+      "controle": 68,
+      "comercio": 34,
+      "religiao": 20,
+      "moral": 18,
+      "ecologia": 18,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 42,
+      "poder": 58,
+      "imigracao": 64,
+      "geopolitica": 32,
+      "soberania": 32,
+      "economia": 54,
+      "controle": 52,
+      "comercio": 28,
+      "religiao": 26,
+      "moral": 26,
+      "ecologia": 38,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Em maio de 2024, o emir Sheikh Mishal dissolveu a Assembleia Nacional e suspendeu artigos constitucionais por até quatro anos, levando a Freedom House a rebaixar o Kuwait de Parcialmente Livre para Não Livre. Mantém perseguição legal por ofensas ao emir e exclusão persistente da minoria apátrida Bidoon. Sua economia rentista petrolífera emprega a grande maioria dos cidadãos no setor público e mantém amplos subsídios estatais.",
+      "en": "In May 2024, Emir Sheikh Mishal dissolved the National Assembly and suspended key constitutional articles for up to four years, prompting Freedom House to downgrade Kuwait from Partly Free to Not Free. Prosecutes criticism of the emir and maintains systemic exclusion of stateless Bidoon residents. Its oil rentier economy employs the vast majority of citizens in the public sector with heavy state subsidies."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Kuwait",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/kuwait/freedom-world/2025"
+      },
+      {
+        "title": "Kuwait: Emir Dissolves Parliament, Suspends Constitutional Articles",
+        "institution": "Al-Monitor",
+        "year": 2024,
+        "url": "https://www.al-monitor.com/"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-alaouite",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 26,
+      "poder": 76,
+      "imigracao": 54,
+      "geopolitica": 68,
+      "soberania": 52,
+      "economia": 48,
+      "controle": 56,
+      "comercio": 36,
+      "religiao": 16,
+      "moral": 24,
+      "ecologia": 44,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 48,
+      "poder": 52,
+      "imigracao": 40,
+      "geopolitica": 48,
+      "soberania": 44,
+      "economia": 40,
+      "controle": 46,
+      "comercio": 28,
+      "religiao": 26,
+      "moral": 40,
+      "ecologia": 66,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Monarquia executiva (Freedom House 37/100, Parcialmente Livre): embora haja eleições multipartidárias, o rei Mohammed VI retém poder político decisivo, autoridade religiosa (Comandante dos Fiéis) e controle econômico via holding real Al Mada. Linhas vermelhas sobre o rei, o islã e o Saara Ocidental resultam em prisão e assédio judicial a jornalistas. Combina acordos de livre-comércio (UE/EUA) e liderança solar com forte aparato de segurança.",
+      "en": "Executive monarchy (Freedom House 37/100, Partly Free): despite multiparty elections, King Mohammed VI retains ultimate political authority, religious primacy (Commander of the Faithful), and vast economic leverage via royal holding Al Mada. Red lines on the monarchy, Islam, and Western Sahara bring legal harassment and jailings of journalists. Pairs EU/US free-trade links and solar expansion with a robust security apparatus."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Morocco",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/morocco/freedom-world/2025"
+      },
+      {
+        "title": "World Report — Morocco and Western Sahara",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/middle-east/north-africa/morocco/western-sahara"
+      }
+    ]
+  },
+  {
+    "id": "likud",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 62,
+      "poder": 74,
+      "imigracao": 82,
+      "geopolitica": 92,
+      "soberania": 76,
+      "economia": 32,
+      "controle": 34,
+      "comercio": 28,
+      "religiao": 28,
+      "moral": 38,
+      "ecologia": 28,
+      "tecnociencia": 88
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 74,
+      "poder": 58,
+      "imigracao": 74,
+      "geopolitica": 78,
+      "soberania": 72,
+      "economia": 24,
+      "controle": 24,
+      "comercio": 22,
+      "religiao": 40,
+      "moral": 44,
+      "ecologia": 38,
+      "tecnociencia": 90
+    },
+    "practiceSummary": {
+      "pt": "Partido governista conservador-nacionalista em democracia multipartidária (Freedom House 73/100 em 2025, Livre porém em queda) marcada pela tentativa de reforma judicial que pressionou a autonomia dos tribunais. Sob guerra multifronte em Gaza e no Líbano, os gastos militares israelenses saltaram 65% em 2024 para US$ 46,5 bi (8,8% do PIB, SIPRI). Mantém economia de mercado e ponta em IA/cibersegurança, fazendo concessões orçamentárias e religiosas a coalizões ultraortodoxas.",
+      "en": "Ruling conservative-nationalist party in a multiparty democracy (Freedom House 73/100 in 2025, Free but declining) strained by its judicial overhaul pressuring court independence. Amid multi-front warfare in Gaza and Lebanon, Israel's military spending surged 65% in 2024 to $46.5B (8.8% of GDP, SIPRI). Combines a market-oriented hi-tech/AI economy with budgetary and religious concessions to ultra-Orthodox coalition partners."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Israel",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/israel/freedom-world/2025"
+      },
+      {
+        "title": "Trends in World Military Expenditure 2024 — Israel",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "shas",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 50,
+      "poder": 68,
+      "imigracao": 80,
+      "geopolitica": 56,
+      "soberania": 60,
+      "economia": 68,
+      "controle": 66,
+      "comercio": 50,
+      "religiao": 4,
+      "moral": 8,
+      "ecologia": 30,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 62,
+      "poder": 54,
+      "imigracao": 76,
+      "geopolitica": 48,
+      "soberania": 58,
+      "economia": 74,
+      "controle": 68,
+      "comercio": 52,
+      "religiao": 2,
+      "moral": 6,
+      "ecologia": 36,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "Partido ultraortodoxo sefardita/mizrahi que atua como fiel da balança em coalizões israelenses, combinando agenda fortemente redistributiva (vales-alimentação, subsídios familiares e verbas para educação religiosa) com tradicionalismo estrito e supremacia haláquica. Usa alavancagem parlamentar nos ministérios do Interior e Bem-Estar para proteger isenções do alistamento militar haredi e apoiar restrições à revisão judicial.",
+      "en": "Sephardic/Mizrahi ultra-Orthodox kingmaker party in Israeli coalitions, pairing a strongly redistributive welfare agenda (food vouchers, family stipends, religious-school funding) with strict moral traditionalism and halakhic primacy. Uses parliamentary leverage across Interior and Welfare ministries to shield Haredi military-draft exemptions and back curbs on judicial review."
+    },
+    "evidence": [
+      {
+        "title": "Shas — Israeli Political Party Profile",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Shas"
+      },
+      {
+        "title": "Freedom in the World 2025 — Israel",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/israel/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "hezbollah",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 16,
+      "poder": 88,
+      "imigracao": 72,
+      "geopolitica": 94,
+      "soberania": 68,
+      "economia": 64,
+      "controle": 68,
+      "comercio": 70,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 24,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 50,
+      "representacao": 40,
+      "poder": 54,
+      "imigracao": 62,
+      "geopolitica": 78,
+      "soberania": 90,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 66,
+      "religiao": 10,
+      "moral": 12,
+      "ecologia": 30,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Partido e milícia armada xiita alinhada ao Irã que opera como Estado paralelo no Líbano, corroendo o monopólio estatal da força e bloqueando decisões executivas. A HRW documentou ataques indiscriminados com foguetes e drones contra civis em Israel durante escaladas recentes. Mantém extensa rede própria de bem-estar social e finanças (Al-Qard al-Hassan) e impõe normas religiosas e morais conservadoras nas áreas sob seu controle.",
+      "en": "Iran-aligned Shiite political party and armed militia operating as a state-within-a-state in Lebanon, eroding the central government's monopoly on force and vetoing executive decisions. HRW has documented indiscriminate rocket and drone strikes against Israeli civilians during recent escalations. Runs a parallel welfare and financial network (Al-Qard al-Hassan) and enforces conservative religious norms in areas it controls."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Lebanon",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/lebanon/freedom-world/2025"
+      },
+      {
+        "title": "Lebanon: Laws-of-War Violations in Hezbollah–Israel Conflict",
+        "institution": "Human Rights Watch",
+        "year": 2024,
+        "url": "https://www.hrw.org/middle-east/north-africa/lebanon"
+      }
+    ]
+  },
+  {
+    "id": "hamas",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 8,
+      "poder": 92,
+      "imigracao": 78,
+      "geopolitica": 94,
+      "soberania": 70,
+      "economia": 60,
+      "controle": 68,
+      "comercio": 68,
+      "religiao": 4,
+      "moral": 6,
+      "ecologia": 22,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 30,
+      "poder": 58,
+      "imigracao": 68,
+      "geopolitica": 80,
+      "soberania": 86,
+      "economia": 66,
+      "controle": 62,
+      "comercio": 60,
+      "religiao": 10,
+      "moral": 18,
+      "ecologia": 28,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Movimento islâmico sunita e grupo armado que governa a Faixa de Gaza de forma autoritária desde 2007 (Freedom House Faixa de Gaza: 2/100, Não Livre), sem eleições legislativas desde 2006 e reprimindo opositores e protestos. Pratica guerra armada assimétrica e realizou ataques em massa contra civis israelenses em 7 de outubro de 2023. Embora a carta de 2017 suavize o discurso, na prática impõe controle policial rígido, tributação/economia de guerra e normas islâmicas estritas.",
+      "en": "Sunni Islamist armed movement ruling the Gaza Strip authoritarianly since 2007 (Freedom House Gaza Strip: 2/100, Not Free), with no legislative elections since 2006 and systematic suppression of dissent. Waged asymmetric warfare including the October 7, 2023 mass-casualty attacks on Israeli civilians. Although its 2017 document softened rhetoric, in practice it enforces harsh policing, wartime taxation, and strict Islamist norms."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Gaza Strip",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/gaza-strip/freedom-world/2025"
+      },
+      {
+        "title": "Israel and Palestine: Events and Laws-of-War Reporting",
+        "institution": "Human Rights Watch",
+        "year": 2024,
+        "url": "https://www.hrw.org/middle-east/north-africa/israel/palestine"
+      }
+    ]
+  },
+  {
+    "id": "estado-islamico",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 1,
+      "poder": 99,
+      "imigracao": 98,
+      "geopolitica": 98,
+      "soberania": 90,
+      "economia": 52,
+      "controle": 76,
+      "comercio": 84,
+      "religiao": 0,
+      "moral": 1,
+      "ecologia": 10,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 0,
+      "poder": 96,
+      "imigracao": 98,
+      "geopolitica": 99,
+      "soberania": 94,
+      "economia": 50,
+      "controle": 78,
+      "comercio": 86,
+      "religiao": 0,
+      "moral": 0,
+      "ecologia": 12,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Organização salafita-jihadista totalitária que impôs um califado territorial no Iraque e na Síria (2014–2019) e hoje opera como rede insurgente. Rejeita explicitamente a democracia, o Estado-nação secular e o direito internacional, praticando execuções públicas, limpeza sectária e genocídio/escravidão contra yazidis documentados pela HRW. Financia-se por extorsão, impostos coercitivos e contrabando, utilizando propaganda digital e drones improvisados.",
+      "en": "Totalitarian Salafi-jihadist organization that ruled a territorial caliphate across Iraq and Syria (2014–2019) and now operates as an insurgent network. Explicitly rejects democracy, secular nation-states, and international law, carrying out public executions, sectarian cleansing, and Yazidi genocide/slavery documented by HRW. Financed via extortion, coercive taxation, and smuggling while weaponizing digital propaganda and improvised drones."
+    },
+    "evidence": [
+      {
+        "title": "Islamic State in Iraq and the Levant (ISIL)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Islamic-State-in-Iraq-and-the-Levant"
+      },
+      {
+        "title": "ISIS Abuses and Accountability Reporting",
+        "institution": "Human Rights Watch",
+        "year": 2024,
+        "url": "https://www.hrw.org/tag/isis"
+      }
+    ]
+  },
+  {
+    "id": "al-qaeda",
+    "practiceVector": {
+      "estrutura": 42,
+      "representacao": 2,
+      "poder": 90,
+      "imigracao": 92,
+      "geopolitica": 95,
+      "soberania": 88,
+      "economia": 42,
+      "controle": 38,
+      "comercio": 68,
+      "religiao": 0,
+      "moral": 2,
+      "ecologia": 20,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 1,
+      "poder": 88,
+      "imigracao": 94,
+      "geopolitica": 98,
+      "soberania": 92,
+      "economia": 44,
+      "controle": 40,
+      "comercio": 72,
+      "religiao": 0,
+      "moral": 1,
+      "ecologia": 22,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Rede transnacional salafita-jihadista organizada em modelo descentralizado de franquias regionais (AQIM, al-Shabaab etc.) após 2001. Rejeita a democracia eleitoral e a ordem westfaliana em favor da jihad global contra o 'inimigo distante' (Ocidente) e regimes locais. Não administra economia estatal centralizada, operando por financiamento ilícito, doações e extorsão local, com uso pragmático de internet criptografada e explosivos.",
+      "en": "Transnational Salafi-jihadist network operating since 2001 as a decentralized franchise model of regional affiliates (AQIM, al-Shabaab, etc.). Rejects electoral democracy and the Westphalian order in favor of global jihad against the 'far enemy' (the West) and local regimes. Lacks centralized state economic planning, relying on illicit financing, donations, and local extortion alongside pragmatic use of encrypted internet and explosives."
+    },
+    "evidence": [
+      {
+        "title": "Al-Qaeda — History, Ideology & Structure",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/al-Qaeda"
+      },
+      {
+        "title": "Al-Qaeda Backgrounder",
+        "institution": "Council on Foreign Relations",
+        "year": 2024,
+        "url": "https://www.cfr.org/backgrounder/al-qaeda-0"
+      }
+    ]
+  },
+  {
+    "id": "taliba",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 1,
+      "poder": 97,
+      "imigracao": 92,
+      "geopolitica": 76,
+      "soberania": 82,
+      "economia": 56,
+      "controle": 74,
+      "comercio": 74,
+      "religiao": 0,
+      "moral": 1,
+      "ecologia": 22,
+      "tecnociencia": 18
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 18,
+      "poder": 68,
+      "imigracao": 76,
+      "geopolitica": 58,
+      "soberania": 66,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 58,
+      "religiao": 2,
+      "moral": 18,
+      "ecologia": 34,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Teocracia absolutista sob decretos de Hibatullah Akhundzada (Freedom House Afeganistão: 6/100, Não Livre), sem constituição, eleições ou oposição. Impõe apartheid de gênero extremo — proibindo educação secundária e superior e emprego de mulheres —, açoites públicos e perseguição a minorias como hazaras. Embora tenha prometido moderação e reabertura de escolas após 2021, executou isolamento internacional, censura rígida e repressão severa da ciência e educação moderna.",
+      "en": "Absolutist theocracy ruled by decree under Hibatullah Akhundzada (Freedom House Afghanistan: 6/100, Not Free), with no constitution, elections, or opposition. Enforces extreme gender apartheid—banning girls' secondary/higher education and women's employment—public floggings, and persecution of minorities such as Hazaras. Despite post-2021 pledges of moderation and school reopenings, it enacted isolation, harsh censorship, and severe curbs on modern education and science."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Afghanistan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/afghanistan/freedom-world/2025"
+      },
+      {
+        "title": "Afghanistan Human Rights Reports",
+        "institution": "U.S. Department of State",
+        "year": 2024,
+        "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/afghanistan/"
+      }
+    ]
+  },
+  {
+    "id": "bjp",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 48,
+      "poder": 78,
+      "imigracao": 84,
+      "geopolitica": 72,
+      "soberania": 72,
+      "economia": 42,
+      "controle": 58,
+      "comercio": 66,
+      "religiao": 20,
+      "moral": 24,
+      "ecologia": 30,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 74,
+      "poder": 52,
+      "imigracao": 62,
+      "geopolitica": 60,
+      "soberania": 70,
+      "economia": 38,
+      "controle": 44,
+      "comercio": 56,
+      "religiao": 42,
+      "moral": 34,
+      "ecologia": 58,
+      "tecnociencia": 84
+    },
+    "practiceSummary": {
+      "pt": "Sob Narendra Modi, a Índia foi classificada como Parcialmente Livre (Freedom House 62–63/100) e 'autocracia eleitoral' (V-Dem), refletindo pressão sobre mídia, ONGs, Judiciário e uso de agências investigativas contra opositores. Combina nacionalismo hindu (Hindutva, lei de cidadania CAA, patronagem ao templo Ram Mandir) com ampliação de programas sociais diretos, infraestrutura pública, tarifas protecionistas (Atmanirbhar Bharat) e forte avanço em infraestrutura digital e espacial.",
+      "en": "Under Narendra Modi, India has been rated Partly Free (Freedom House 62–63/100) and an 'electoral autocracy' (V-Dem), reflecting pressure on media, NGOs, courts, and investigative agencies targeting opponents. Pairs Hindu nationalism (Hindutva, CAA citizenship law, Ram Mandir patronage) with expanded direct-benefit welfare, public infrastructure, rising tariffs (Atmanirbhar Bharat), and rapid digital-public-infrastructure and space advances."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — India",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/india/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report — Autocratization Turns Viral / India Electoral Autocracy",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://www.v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "rss",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 30,
+      "poder": 76,
+      "imigracao": 90,
+      "geopolitica": 78,
+      "soberania": 84,
+      "economia": 54,
+      "controle": 66,
+      "comercio": 82,
+      "religiao": 8,
+      "moral": 14,
+      "ecologia": 46,
+      "tecnociencia": 32
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 56,
+      "poder": 48,
+      "imigracao": 76,
+      "geopolitica": 64,
+      "soberania": 82,
+      "economia": 56,
+      "controle": 60,
+      "comercio": 78,
+      "religiao": 28,
+      "moral": 22,
+      "ecologia": 60,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "Matriz ideológica do movimento Hindutva e organização-mãe do BJP, estruturada de forma hierárquica e disciplinada em Nagpur com milhares de núcleos locais (shakhas). Defende assimilação cultural hindu rígida, tradicionalismo moral e soberania civilizacional. Na economia, por meio do braço Swadeshi Jagaran Manch, opõe-se ao capital estrangeiro irrestrito e ao socialismo estatal, priorizando pequenas empresas domésticas, protecionismo e autossuficiência.",
+      "en": "Ideological core of the Hindutva movement and parent organization of the BJP, structured hierarchically from Nagpur across thousands of local shakhas. Champions strict Hindu cultural assimilation, moral traditionalism, and civilizational sovereignty. Economically, through its Swadeshi Jagaran Manch affiliate, opposes unfettered foreign capital and state socialism in favor of domestic SMEs, protectionism, and self-reliance."
+    },
+    "evidence": [
+      {
+        "title": "Rashtriya Swayamsevak Sangh (RSS)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Rashtriya-Swayamsevak-Sangh"
+      },
+      {
+        "title": "Swadeshi Economics and Atmanirbhar Bharat",
+        "institution": "Institute of South Asian Studies (NUS)",
+        "year": 2023,
+        "url": "https://www.isas.nus.edu.sg/"
+      }
+    ]
+  },
+  {
+    "id": "inc-india",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 62,
+      "poder": 54,
+      "imigracao": 32,
+      "geopolitica": 48,
+      "soberania": 46,
+      "economia": 56,
+      "controle": 58,
+      "comercio": 44,
+      "religiao": 68,
+      "moral": 54,
+      "ecologia": 48,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 82,
+      "poder": 36,
+      "imigracao": 26,
+      "geopolitica": 38,
+      "soberania": 44,
+      "economia": 68,
+      "controle": 62,
+      "comercio": 46,
+      "religiao": 80,
+      "moral": 64,
+      "ecologia": 60,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Principal partido secular-centrista de oposição na Índia. Embora defenda constitucionalismo pluralista, seu histórico inclui a imposição do Estado de Emergência (1975–1977) por Indira Gandhi, com censura e prisões em massa. Na economia, migrou do planejamento socialista pós-independência para a liberalização de mercado em 1991 (Rao/Manmohan Singh), mantendo programas sociais baseados em direitos como o MGNREGA e abertura gradual ao comércio e IED.",
+      "en": "India's primary secular-centrist opposition party. While championing pluralist constitutionalism, its historical record includes Indira Gandhi's 1975–1977 Emergency suspending civil liberties with censorship and mass arrests. Economically, it pivoted from post-independence socialist planning to the 1991 market-liberalization reforms (Rao/Manmohan Singh), pairing global trade/FDI opening with rights-based welfare programs such as MGNREGA."
+    },
+    "evidence": [
+      {
+        "title": "Indian National Congress — History & 1991 Reforms",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Indian-National-Congress"
+      },
+      {
+        "title": "The Emergency — India (1975–1977)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/The-Emergency-India"
+      }
+    ]
+  },
+  {
+    "id": "partido-de-acao-popular",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 32,
+      "poder": 86,
+      "imigracao": 48,
+      "geopolitica": 56,
+      "soberania": 24,
+      "economia": 48,
+      "controle": 44,
+      "comercio": 6,
+      "religiao": 78,
+      "moral": 30,
+      "ecologia": 40,
+      "tecnociencia": 86
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 60,
+      "poder": 60,
+      "imigracao": 34,
+      "geopolitica": 42,
+      "soberania": 22,
+      "economia": 40,
+      "controle": 34,
+      "comercio": 4,
+      "religiao": 82,
+      "moral": 42,
+      "ecologia": 64,
+      "tecnociencia": 90
+    },
+    "practiceSummary": {
+      "pt": "Dominante em Singapura desde 1959 (Freedom House 48/100, Parcialmente Livre): realiza eleições regulares, mas limita a oposição mediante engenharia eleitoral (GRCs), processos por difamação e a lei POFMA de controle online. Combina capitalismo de Estado (Temasek, moradia pública HDB e fundo CPF) com livre-comércio quase absoluto, rigor penal elevado, laicidade estrita, conservadorismo social cauteloso e forte aceleração tecnológica e de IA.",
+      "en": "Dominant in Singapore since 1959 (Freedom House 48/100, Partly Free): holds regular elections yet constrains opposition via electoral design (GRCs), defamation suits, and online speech controls (POFMA). Combines state capitalism (Temasek, HDB public housing, CPF) with near-zero-tariff free trade, harsh penal enforcement, strict secularism, cautious social conservatism, and aggressive AI and tech acceleration."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Singapore",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/singapore/freedom-world/2025"
+      },
+      {
+        "title": "People's Action Party (PAP)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Peoples-Action-Party"
+      }
+    ]
+  },
+  {
+    "id": "pld-japao",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 74,
+      "poder": 52,
+      "imigracao": 72,
+      "geopolitica": 60,
+      "soberania": 38,
+      "economia": 40,
+      "controle": 52,
+      "comercio": 34,
+      "religiao": 56,
+      "moral": 28,
+      "ecologia": 36,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 44,
+      "imigracao": 66,
+      "geopolitica": 44,
+      "soberania": 36,
+      "economia": 36,
+      "controle": 42,
+      "comercio": 26,
+      "religiao": 54,
+      "moral": 36,
+      "ecologia": 58,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Partido hegemônico japonês desde 1955 em democracia consolidada (Freedom House 96/100, Livre), embora abalado por escândalos de financiamento político. Promoveu uma virada histórica na segurança ao elevar o orçamento de defesa rumo a 2% do PIB e ampliar capacidades de contra-ataque. Combina comércio aberto (CPTPP) e investimento em robótica, semicondutores e energia nuclear com conservadorismo moral e política migratória ainda restritiva.",
+      "en": "Japan's dominant ruling party since 1955 within a consolidated democracy (Freedom House 96/100, Free), though shaken by political-finance scandals. Spearheaded a historic security shift raising defense spending toward 2% of GDP and expanding counterstrike capabilities. Combines open trade (CPTPP) and heavy robotics, semiconductor, and nuclear investment with moral conservatism and still-restrictive immigration policy."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Japan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/japan/freedom-world/2025"
+      },
+      {
+        "title": "Japan's National Security Strategy and Defense Spending Shift",
+        "institution": "UK Parliament House of Commons Library",
+        "year": 2024,
+        "url": "https://commonslibrary.parliament.uk/"
+      }
+    ]
+  },
+  {
+    "id": "kuomintang",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 76,
+      "poder": 46,
+      "imigracao": 54,
+      "geopolitica": 42,
+      "soberania": 34,
+      "economia": 42,
+      "controle": 48,
+      "comercio": 26,
+      "religiao": 64,
+      "moral": 36,
+      "ecologia": 36,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 84,
+      "poder": 40,
+      "imigracao": 48,
+      "geopolitica": 30,
+      "soberania": 32,
+      "economia": 36,
+      "controle": 40,
+      "comercio": 22,
+      "religiao": 66,
+      "moral": 42,
+      "ecologia": 46,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Principal partido conservador de Taiwan em uma das democracias mais livres da Ásia (Freedom House 94/100, Livre), realizando alternâncias pacíficas de poder desde 2000 apesar do legado autoritário do período de lei marcial. Prioriza diálogo pragmático e laços econômicos com a China continental ('Consenso de 1992'), livre-comércio (ECFA), retomada da energia nuclear e posições sociais conservadoras em temas como casamento igualitário.",
+      "en": "Taiwan's main conservative party in one of Asia's freest democracies (Freedom House 94/100, Free), participating in peaceful transfers of power since 2000 despite its martial-law-era authoritarian past. Favors pragmatic cross-strait dialogue and economic ties with mainland China ('1992 Consensus'), free trade (ECFA), nuclear energy revival, and conservative social stances on issues such as same-sex marriage."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Taiwan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/taiwan/freedom-world/2025"
+      },
+      {
+        "title": "Kuomintang (KMT) — Political Party Profile",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Kuomintang"
+      }
+    ]
+  },
+  {
+    "id": "dpp-taiwan",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 34,
+      "geopolitica": 62,
+      "soberania": 60,
+      "economia": 50,
+      "controle": 54,
+      "comercio": 34,
+      "religiao": 68,
+      "moral": 76,
+      "ecologia": 52,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 92,
+      "poder": 28,
+      "imigracao": 28,
+      "geopolitica": 48,
+      "soberania": 62,
+      "economia": 56,
+      "controle": 54,
+      "comercio": 30,
+      "religiao": 74,
+      "moral": 84,
+      "ecologia": 74,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Partido governista de centro-esquerda em democracia consolidada (Freedom House 94/100, Livre). Liderou a primeira legalização do casamento entre pessoas do mesmo sexo na Ásia, ampliou a dissuasão assimétrica e o serviço militar obrigatório frente à pressão de Pequim, e diversificou o comércio exterior para reduzir a dependência chinesa. Sua política de abandono da energia nuclear elevou na prática a participação de combustíveis fósseis/GNL na transição energética.",
+      "en": "Ruling center-left party in a consolidated democracy (Freedom House 94/100, Free). Delivered Asia's first legalization of same-sex marriage, expanded asymmetric defense and mandatory military service against Beijing's pressure, and diversified trade to reduce reliance on China. In practice, its nuclear phase-out policy increased reliance on fossil fuels/LNG during the energy transition."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Taiwan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/taiwan/freedom-world/2025"
+      },
+      {
+        "title": "Democratic Progressive Party (DPP) — Taiwan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Democratic-Progressive-Party"
+      }
+    ]
+  },
+  {
+    "id": "partido-comunista-do-vietna",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 8,
+      "poder": 92,
+      "imigracao": 70,
+      "geopolitica": 54,
+      "soberania": 48,
+      "economia": 62,
+      "controle": 76,
+      "comercio": 24,
+      "religiao": 84,
+      "moral": 32,
+      "ecologia": 26,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 42,
+      "poder": 54,
+      "imigracao": 56,
+      "geopolitica": 38,
+      "soberania": 52,
+      "economia": 82,
+      "controle": 78,
+      "comercio": 24,
+      "religiao": 88,
+      "moral": 46,
+      "ecologia": 58,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Estado de partido único sob monopólio total do PCV (Freedom House 19/100, Não Livre), sem oposição legal e com forte repressão a blogueiros, ativistas climáticos e grupos religiosos independentes. Desde as reformas Doi Moi, opera uma economia de mercado orientada pelo partido: combina grandes estatais e rígido controle partidário com uma das mais agressivas redes de acordos de livre-comércio da Ásia (CPTPP, EVFTA, RCEP), manufatura de ponta e dependência de carvão.",
+      "en": "One-party state under total CPV monopoly (Freedom House 19/100, Not Free), banning legal opposition and cracking down on bloggers, climate activists, and independent religious groups. Under Doi Moi reforms, runs a party-steered market economy pairing large SOEs and tight political control with one of Asia's most open FTA networks (CPTPP, EVFTA, RCEP), advanced manufacturing, and heavy coal reliance."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Vietnam",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/vietnam/freedom-world/2025"
+      },
+      {
+        "title": "World Report — Vietnam",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/asia/vietnam"
+      }
+    ]
+  },
+  {
+    "id": "partido-dos-trabalhadores-da-coreia",
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 1,
+      "poder": 99,
+      "imigracao": 97,
+      "geopolitica": 98,
+      "soberania": 92,
+      "economia": 94,
+      "controle": 94,
+      "comercio": 92,
+      "religiao": 94,
+      "moral": 14,
+      "ecologia": 16,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 4,
+      "representacao": 50,
+      "poder": 60,
+      "imigracao": 90,
+      "geopolitica": 86,
+      "soberania": 96,
+      "economia": 98,
+      "controle": 96,
+      "comercio": 90,
+      "religiao": 96,
+      "moral": 28,
+      "ecologia": 40,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Apesar do nome 'República Popular Democrática', trata-se de ditadura totalitária hereditária (Freedom House 3/100; Direitos Políticos 0/40, Não Livre), com campos de prisioneiros políticos (kwanliso), vigilância absoluta e ausência de qualquer dissidência. Sob a ideologia Juche e culto à personalidade, prioriza programa nuclear e de mísseis balísticos sobre a população, mantém economia estatizada de comando (com tolerância marginal a mercados informais) e fronteiras hermeticamente fechadas.",
+      "en": "Despite its 'Democratic People's Republic' name, North Korea is a hereditary totalitarian dictatorship (Freedom House 3/100; Political Rights 0/40, Not Free) operating kwanliso political prison camps, total surveillance, and zero dissent. Driven by Juche and a personality cult, it prioritizes nuclear and ICBM programs over citizens' livelihoods, maintains a state command economy (with marginal informal markets), and keeps borders hermetically closed."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — North Korea",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/north-korea/freedom-world/2025"
+      },
+      {
+        "title": "World Report — North Korea",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/asia/north-korea"
+      }
+    ]
+  },
+  {
+    "id": "dpk-coreia",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 78,
+      "poder": 46,
+      "imigracao": 38,
+      "geopolitica": 42,
+      "soberania": 46,
+      "economia": 58,
+      "controle": 62,
+      "comercio": 34,
+      "religiao": 72,
+      "moral": 48,
+      "ecologia": 56,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 88,
+      "poder": 34,
+      "imigracao": 30,
+      "geopolitica": 30,
+      "soberania": 48,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 32,
+      "religiao": 76,
+      "moral": 64,
+      "ecologia": 72,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Principal partido liberal da Coreia do Sul (Freedom House 81/100 em 2025, Livre), liderou a votação parlamentar unânime que reverteu a lei marcial decretada pelo presidente Yoon Suk Yeol em dezembro de 2024. Defende expansão do Estado de bem-estar, regulação trabalhista e dos chaebols, equilíbrio diplomático com a China e engajamento com a Coreia do Norte. Em temas morais, permanece mais cauteloso que a esquerda ocidental, hesitando em leis antidiscriminação amplas.",
+      "en": "South Korea's main liberal party (Freedom House 81/100 in 2025, Free), which spearheaded the unanimous National Assembly vote reversing President Yoon Suk Yeol's December 2024 martial law decree. Advocates welfare expansion, labor and chaebol regulation, balanced ties with China, and engagement with North Korea. On social issues, remains more cautious than Western progressives, stalling on comprehensive anti-discrimination legislation."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — South Korea",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/south-korea/freedom-world/2025"
+      },
+      {
+        "title": "South Korea's Martial Law Crisis and Democratic Resilience",
+        "institution": "CSIS",
+        "year": 2024,
+        "url": "https://www.csis.org/regions/asia/korea"
+      }
+    ]
+  },
+  {
+    "id": "ppp-coreia",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 56,
+      "poder": 72,
+      "imigracao": 72,
+      "geopolitica": 74,
+      "soberania": 48,
+      "economia": 32,
+      "controle": 34,
+      "comercio": 26,
+      "religiao": 40,
+      "moral": 18,
+      "ecologia": 26,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 78,
+      "poder": 52,
+      "imigracao": 64,
+      "geopolitica": 66,
+      "soberania": 46,
+      "economia": 26,
+      "controle": 24,
+      "comercio": 20,
+      "religiao": 44,
+      "moral": 24,
+      "ecologia": 38,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Partido conservador sul-coreano cuja credencial democrática sofreu forte abalo em dezembro de 2024 quando seu presidente, Yoon Suk Yeol, decretou lei marcial emergencial tentando bloquear o parlamento antes de ser revertido e afastado (Freedom House 81/100 em 2025, queda frente a 83/100). Combina alinhamento militar reforçado com EUA e Japão, postura linha-dura na segurança nacional, cortes de impostos pró-chaebols, expansão nuclear e tradicionalismo moral.",
+      "en": "South Korea's conservative party, whose democratic standing was severely damaged in December 2024 when President Yoon Suk Yeol declared emergency martial law to suspend parliamentary activity before being overturned and impeached (Freedom House 81/100 in 2025, down from 83/100). Combines deepened US–Japan military alignment, hardline national-security enforcement, pro-chaebol tax cuts, nuclear expansion, and moral traditionalism."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — South Korea",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/south-korea/freedom-world/2025"
+      },
+      {
+        "title": "Freedom on the Net 2025 — South Korea",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/south-korea/freedom-net/2025"
+      }
+    ]
+  },
+  {
+    "id": "anc-africa-do-sul",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 70,
+      "poder": 50,
+      "imigracao": 42,
+      "geopolitica": 30,
+      "soberania": 38,
+      "economia": 56,
+      "controle": 58,
+      "comercio": 44,
+      "religiao": 64,
+      "moral": 68,
+      "ecologia": 36,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 82,
+      "poder": 38,
+      "imigracao": 24,
+      "geopolitica": 24,
+      "soberania": 42,
+      "economia": 80,
+      "controle": 74,
+      "comercio": 50,
+      "religiao": 68,
+      "moral": 76,
+      "ecologia": 60,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Movimento de libertação que perdeu a maioria absoluta em maio de 2024 e integrou pacificamente um Governo de Unidade Nacional (Freedom House 81/100, Livre). Apesar da retórica revolucionária socialista, na prática executou disciplina fiscal neoliberal (GEAR), transferências sociais amplas e grave captura do Estado/má gestão em estatais como Eskom e Transnet documentadas pela Comissão Zondo. Mantém direitos civis progressistas, diplomacia não alinhada (BRICS) e alta dependência de carvão.",
+      "en": "Historic liberation movement that lost its absolute majority in May 2024 and peacefully entered a Government of National Unity (Freedom House 81/100, Free). Despite socialist liberation rhetoric, its record combined neoliberal fiscal discipline (GEAR), broad social grants, and severe state capture and mismanagement across SOEs like Eskom and Transnet documented by the Zondo Commission. Sustains progressive civil rights, BRICS non-alignment, and heavy coal reliance."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — South Africa",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/south-africa/freedom-world/2025"
+      },
+      {
+        "title": "Judicial Commission of Inquiry into Allegations of State Capture (Zondo Report) — Context",
+        "institution": "Corruption Watch South Africa",
+        "year": 2024,
+        "url": "https://www.corruptionwatch.org.za/"
+      }
+    ]
+  }
+]

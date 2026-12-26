@@ -3,7 +3,7 @@
     "countryId": "brasil",
     "historical": false,
     "audited": true,
-    "coherenceScore": 94.7,
+    "coherenceScore": 89,
     "rhetoricVector": {
       "estrutura": 62,
       "representacao": 77.5,
@@ -42,6 +42,18 @@
         "delta": 11
       },
       {
+        "axisId": "estrutura",
+        "rhetoricLeftPercent": 62,
+        "practiceLeftPercent": 52,
+        "delta": -10
+      },
+      {
+        "axisId": "moral",
+        "rhetoricLeftPercent": 53.8,
+        "practiceLeftPercent": 44,
+        "delta": -9.8
+      },
+      {
         "axisId": "controle",
         "rhetoricLeftPercent": 55,
         "practiceLeftPercent": 64,
@@ -52,6 +64,12 @@
         "rhetoricLeftPercent": 47.5,
         "practiceLeftPercent": 56,
         "delta": 8.5
+      },
+      {
+        "axisId": "religiao",
+        "rhetoricLeftPercent": 46.2,
+        "practiceLeftPercent": 38,
+        "delta": -8.2
       }
     ],
     "practiceSummary": {
@@ -89,7 +107,7 @@
     "countryId": "estados-unidos",
     "historical": false,
     "audited": true,
-    "coherenceScore": 92.8,
+    "coherenceScore": 92.3,
     "rhetoricVector": {
       "estrutura": 73.8,
       "representacao": 73.8,
@@ -169,7 +187,7 @@
     "countryId": "mexico",
     "historical": false,
     "audited": true,
-    "coherenceScore": 92.3,
+    "coherenceScore": 83.9,
     "rhetoricVector": {
       "estrutura": 32.5,
       "representacao": 68.8,
@@ -202,6 +220,12 @@
     },
     "divergentAxes": [
       {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 47.5,
+        "practiceLeftPercent": 30,
+        "delta": -17.5
+      },
+      {
         "axisId": "poder",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 62,
@@ -212,6 +236,24 @@
         "rhetoricLeftPercent": 32.5,
         "practiceLeftPercent": 44,
         "delta": 11.5
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 43,
+        "practiceLeftPercent": 33.6,
+        "delta": -9.4
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 61.3,
+        "practiceLeftPercent": 52,
+        "delta": -9.3
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 68.8,
+        "practiceLeftPercent": 60,
+        "delta": -8.8
       }
     ],
     "practiceSummary": {
@@ -243,7 +285,7 @@
     "countryId": "chile",
     "historical": false,
     "audited": true,
-    "coherenceScore": 98.2,
+    "coherenceScore": 87.4,
     "rhetoricVector": {
       "estrutura": 33.8,
       "representacao": 78.8,
@@ -274,7 +316,26 @@
       "ecologia": 51.9,
       "tecnociencia": 56
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 60,
+        "practiceLeftPercent": 38,
+        "delta": -22
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 34,
+        "delta": -16
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 32.5,
+        "practiceLeftPercent": 22,
+        "delta": -10.5
+      }
+    ],
     "practiceSummary": {
       "pt": "Corrigido erro grave anterior (`economia: 60 -> 38`, `comercio: 32.5 -> 22`): segundo FMI e Fraser EFW, o Chile mantém um dos menores gastos públicos/PIB (~26%) da OCDE, ampla rede privada em previdência/saúde e a maior rede de tratados de livre-comércio da América Latina.",
       "en": "Corrected major inaccuracy (`economia: 60 -> 38`, `comercio: 32.5 -> 22`): per IMF and Fraser EFW, Chile maintains ~26% GDP public spending, largely private pension/market structures and Latin America’s broadest FTA network."
@@ -359,7 +420,7 @@
     "countryId": "venezuela",
     "historical": false,
     "audited": true,
-    "coherenceScore": 97.6,
+    "coherenceScore": 90.5,
     "rhetoricVector": {
       "estrutura": 16.2,
       "representacao": 22.5,
@@ -392,10 +453,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 91.2,
+        "practiceLeftPercent": 78,
+        "delta": -13.2
+      },
+      {
         "axisId": "poder",
         "rhetoricLeftPercent": 77.5,
         "practiceLeftPercent": 90,
         "delta": 12.5
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 22.5,
+        "practiceLeftPercent": 12,
+        "delta": -10.5
       }
     ],
     "practiceSummary": {
@@ -525,7 +598,7 @@
     "countryId": "suica",
     "historical": false,
     "audited": true,
-    "coherenceScore": 97.9,
+    "coherenceScore": 95.9,
     "rhetoricVector": {
       "estrutura": 86.2,
       "representacao": 83.8,
@@ -586,7 +659,7 @@
     "countryId": "suecia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 86.5,
+    "coherenceScore": 83.2,
     "rhetoricVector": {
       "estrutura": 46.2,
       "representacao": 76.2,
@@ -629,6 +702,12 @@
         "rhetoricLeftPercent": 35,
         "practiceLeftPercent": 52.7,
         "delta": 17.7
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 47.5,
+        "practiceLeftPercent": 32,
+        "delta": -15.5
       },
       {
         "axisId": "representacao",
@@ -678,7 +757,7 @@
     "countryId": "alemanha",
     "historical": false,
     "audited": true,
-    "coherenceScore": 94.9,
+    "coherenceScore": 90.4,
     "rhetoricVector": {
       "estrutura": 48.8,
       "representacao": 78.8,
@@ -715,6 +794,12 @@
         "rhetoricLeftPercent": 48.8,
         "practiceLeftPercent": 68,
         "delta": 19.2
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 40,
+        "practiceLeftPercent": 24,
+        "delta": -16
       }
     ],
     "practiceSummary": {
@@ -746,7 +831,7 @@
     "countryId": "franca",
     "historical": false,
     "audited": true,
-    "coherenceScore": 97,
+    "coherenceScore": 91.3,
     "rhetoricVector": {
       "estrutura": 28.7,
       "representacao": 76.2,
@@ -777,7 +862,14 @@
       "ecologia": 74,
       "tecnociencia": 80
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 57.5,
+        "practiceLeftPercent": 36,
+        "delta": -21.5
+      }
+    ],
     "practiceSummary": {
       "pt": "Estado unitário centralizado (Paris), laicidade constitucional rígida (`religiao: 78%`), maior gasto público da OCDE (~57% PIB no FMI), matriz energética fortemente nuclear (`tecnologia: 68%`) e projeção externa ativa.",
       "en": "Centralized unitary state, strict constitutional laïcité (`religiao: 78%`), OECD-highest public spending (~57% GDP in IMF) and nuclear-powered industrial policy."
@@ -862,7 +954,7 @@
     "countryId": "reino-unido",
     "historical": false,
     "audited": true,
-    "coherenceScore": 95.9,
+    "coherenceScore": 87.4,
     "rhetoricVector": {
       "estrutura": 60,
       "representacao": 75,
@@ -893,7 +985,20 @@
       "ecologia": 43.5,
       "tecnociencia": 66
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "estrutura",
+        "rhetoricLeftPercent": 60,
+        "practiceLeftPercent": 44,
+        "delta": -16
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 42.5,
+        "practiceLeftPercent": 34,
+        "delta": -8.5
+      }
+    ],
     "practiceSummary": {
       "pt": "Monarquia unitária com devolução regional (Escócia/Gales), mercado regulatório muito livre (Fraser EFW), mas gasto público elevado (~44% PIB pós-Brexit) com NHS estatal e Igreja Anglicana estabelecida formalmente.",
       "en": "Devolved unitary state pairing high Fraser market freedom (`controle: 34%`) with ~44% GDP spending (NHS) and active defense alliances."
@@ -923,7 +1028,7 @@
     "countryId": "hungria",
     "historical": false,
     "audited": true,
-    "coherenceScore": 98.8,
+    "coherenceScore": 94.4,
     "rhetoricVector": {
       "estrutura": 20,
       "representacao": 32.5,
@@ -954,7 +1059,14 @@
       "ecologia": 35.9,
       "tecnociencia": 56
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 60,
+        "practiceLeftPercent": 46,
+        "delta": -14
+      }
+    ],
     "practiceSummary": {
       "pt": "Autocracia eleitoral segundo V-Dem e Parlamento Europeu, combinando integração industrial ao mercado único da UE (`comercio: 46%`) com dirigismo estatal seletivo e políticas familiares tradicionalistas.",
       "en": "Electoral autocracy (V-Dem) pairing EU single-market manufacturing ties with selective state economic intervention and traditionalist family policy."
@@ -972,7 +1084,7 @@
     "countryId": "russia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 97.1,
+    "coherenceScore": 93.2,
     "rhetoricVector": {
       "estrutura": 11.2,
       "representacao": 13.8,
@@ -1027,7 +1139,7 @@
     "countryId": "japao",
     "historical": false,
     "audited": true,
-    "coherenceScore": 94.1,
+    "coherenceScore": 89.5,
     "rhetoricVector": {
       "estrutura": 24.8,
       "representacao": 75.1,
@@ -1059,6 +1171,12 @@
       "tecnociencia": 74
     },
     "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 43.7,
+        "practiceLeftPercent": 32,
+        "delta": -11.7
+      },
       {
         "axisId": "estrutura",
         "rhetoricLeftPercent": 24.8,
@@ -1095,7 +1213,7 @@
     "countryId": "coreia-do-sul",
     "historical": false,
     "audited": true,
-    "coherenceScore": 94.9,
+    "coherenceScore": 86.7,
     "rhetoricVector": {
       "estrutura": 25,
       "representacao": 71.2,
@@ -1128,10 +1246,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 42.5,
+        "practiceLeftPercent": 26,
+        "delta": -16.5
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 70,
         "practiceLeftPercent": 80,
         "delta": 10
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 58.8,
+        "practiceLeftPercent": 50,
+        "delta": -8.8
       }
     ],
     "practiceSummary": {
@@ -1218,7 +1348,7 @@
     "countryId": "china",
     "historical": false,
     "audited": true,
-    "coherenceScore": 99.2,
+    "coherenceScore": 94,
     "rhetoricVector": {
       "estrutura": 12,
       "representacao": 12,
@@ -1249,7 +1379,14 @@
       "ecologia": 46,
       "tecnociencia": 88
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 62,
+        "practiceLeftPercent": 44,
+        "delta": -18
+      }
+    ],
     "practiceSummary": {
       "pt": "Apesar do rótulo formal \"socialista\", a economia chinesa combina forte setor privado urbano e profunda integração exportadora global na OMC (`comercio` corrigido de `62` para `44%` globalismo exportador) com planejamento industrial estatal, estatais estratégicas, vigilância em massa e autocracia unipartidária (`representacao: 8%`, V-Dem).",
       "en": "Despite official socialist branding, China’s economy pairs large private urban employment and deep WTO export integration (`comercio` corrected `62 -> 44%`) with state industrial subsidies, mass surveillance and closed single-party autocracy (V-Dem)."
@@ -1334,7 +1471,7 @@
     "countryId": "singapura",
     "historical": false,
     "audited": true,
-    "coherenceScore": 97.2,
+    "coherenceScore": 87.8,
     "rhetoricVector": {
       "estrutura": 8.8,
       "representacao": 22.5,
@@ -1367,10 +1504,28 @@
     },
     "divergentAxes": [
       {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 38.8,
+        "practiceLeftPercent": 20,
+        "delta": -18.8
+      },
+      {
         "axisId": "representacao",
         "rhetoricLeftPercent": 22.5,
         "practiceLeftPercent": 36,
         "delta": 13.5
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 18.8,
+        "practiceLeftPercent": 6,
+        "delta": -12.8
+      },
+      {
+        "axisId": "poder",
+        "rhetoricLeftPercent": 93.8,
+        "practiceLeftPercent": 84,
+        "delta": -9.8
       }
     ],
     "practiceSummary": {
@@ -1512,7 +1667,7 @@
     "countryId": "turquia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 99.3,
+    "coherenceScore": 94.8,
     "rhetoricVector": {
       "estrutura": 13.8,
       "representacao": 32,
@@ -1543,7 +1698,14 @@
       "ecologia": 30.1,
       "tecnociencia": 62
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 66,
+        "practiceLeftPercent": 56,
+        "delta": -10
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidencialismo hiper-centralizado com baixos escores de independência judicial e liberdade de imprensa no V-Dem v14 e WJP.",
       "en": "Hyper-centralized executive rule with severe V-Dem and WJP Rule of Law declines."
@@ -1677,7 +1839,7 @@
     "countryId": "israel",
     "historical": false,
     "audited": true,
-    "coherenceScore": 90.6,
+    "coherenceScore": 85.7,
     "rhetoricVector": {
       "estrutura": 26.2,
       "representacao": 65,
@@ -1709,6 +1871,12 @@
       "tecnociencia": 82
     },
     "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 41,
+        "practiceLeftPercent": 30,
+        "delta": -11
+      },
       {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 71.2,
@@ -1763,7 +1931,7 @@
     "countryId": "africa-do-sul",
     "historical": false,
     "audited": true,
-    "coherenceScore": 97.7,
+    "coherenceScore": 96.4,
     "rhetoricVector": {
       "estrutura": 47.5,
       "representacao": 75,
@@ -2258,7 +2426,7 @@
     "countryId": "imperio-do-brasil",
     "historical": true,
     "audited": true,
-    "coherenceScore": 89.7,
+    "coherenceScore": 73,
     "rhetoricVector": {
       "estrutura": 25,
       "representacao": 46,
@@ -2291,10 +2459,28 @@
     },
     "divergentAxes": [
       {
+        "axisId": "tecnociencia",
+        "rhetoricLeftPercent": 65,
+        "practiceLeftPercent": 36,
+        "delta": -29
+      },
+      {
         "axisId": "geopolitica",
         "rhetoricLeftPercent": 35.8,
         "practiceLeftPercent": 61.5,
         "delta": 25.7
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 46,
+        "practiceLeftPercent": 22,
+        "delta": -24
+      },
+      {
+        "axisId": "moral",
+        "rhetoricLeftPercent": 33.8,
+        "practiceLeftPercent": 14,
+        "delta": -19.8
       },
       {
         "axisId": "poder",
@@ -2307,6 +2493,18 @@
         "rhetoricLeftPercent": 52.2,
         "practiceLeftPercent": 61.6,
         "delta": 9.4
+      },
+      {
+        "axisId": "estrutura",
+        "rhetoricLeftPercent": 25,
+        "practiceLeftPercent": 16,
+        "delta": -9
+      },
+      {
+        "axisId": "religiao",
+        "rhetoricLeftPercent": 26.2,
+        "practiceLeftPercent": 18,
+        "delta": -8.2
       },
       {
         "axisId": "ecologia",
@@ -2943,7 +3141,7 @@
     "countryId": "argentina",
     "historical": false,
     "audited": true,
-    "coherenceScore": 87.8,
+    "coherenceScore": 87.3,
     "rhetoricVector": {
       "estrutura": 58.1,
       "representacao": 72.8,
@@ -3463,7 +3661,7 @@
     "countryId": "polonia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 94.1,
+    "coherenceScore": 89.5,
     "rhetoricVector": {
       "estrutura": 26.2,
       "representacao": 72.5,
@@ -3495,6 +3693,12 @@
       "tecnociencia": 54
     },
     "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 43.8,
+        "practiceLeftPercent": 34,
+        "delta": -9.8
+      },
       {
         "axisId": "geopolitica",
         "rhetoricLeftPercent": 68,
@@ -3580,7 +3784,7 @@
     "countryId": "brasil-era-vargas",
     "historical": true,
     "audited": true,
-    "coherenceScore": 97.7,
+    "coherenceScore": 94.5,
     "rhetoricVector": {
       "estrutura": 12.5,
       "representacao": 16.2,
@@ -4020,7 +4224,7 @@
     "countryId": "canada",
     "historical": false,
     "audited": true,
-    "coherenceScore": 93,
+    "coherenceScore": 87.4,
     "rhetoricVector": {
       "estrutura": 65,
       "representacao": 75,
@@ -4052,6 +4256,12 @@
       "tecnociencia": 54
     },
     "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 43.8,
+        "practiceLeftPercent": 28,
+        "delta": -15.8
+      },
       {
         "axisId": "representacao",
         "rhetoricLeftPercent": 75,
@@ -4149,7 +4359,7 @@
     "countryId": "italia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 92.4,
+    "coherenceScore": 89.1,
     "rhetoricVector": {
       "estrutura": 35,
       "representacao": 67.5,
@@ -4186,6 +4396,12 @@
         "rhetoricLeftPercent": 67.5,
         "practiceLeftPercent": 78,
         "delta": 10.5
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 46.2,
+        "practiceLeftPercent": 36,
+        "delta": -10.2
       }
     ],
     "practiceSummary": {
@@ -4217,7 +4433,7 @@
     "countryId": "espanha",
     "historical": false,
     "audited": true,
-    "coherenceScore": 96.9,
+    "coherenceScore": 95,
     "rhetoricVector": {
       "estrutura": 58.8,
       "representacao": 78.8,
@@ -4278,7 +4494,7 @@
     "countryId": "noruega",
     "historical": false,
     "audited": true,
-    "coherenceScore": 96.2,
+    "coherenceScore": 90.2,
     "rhetoricVector": {
       "estrutura": 48.8,
       "representacao": 78.8,
@@ -4311,10 +4527,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 57.5,
+        "practiceLeftPercent": 34,
+        "delta": -23.5
+      },
+      {
         "axisId": "representacao",
         "rhetoricLeftPercent": 78.8,
         "practiceLeftPercent": 89,
         "delta": 10.2
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 35,
+        "practiceLeftPercent": 26,
+        "delta": -9
       }
     ],
     "practiceSummary": {
@@ -4346,7 +4574,7 @@
     "countryId": "dinamarca",
     "historical": false,
     "audited": true,
-    "coherenceScore": 96.5,
+    "coherenceScore": 91.6,
     "rhetoricVector": {
       "estrutura": 40,
       "representacao": 77.5,
@@ -4379,10 +4607,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 46.2,
+        "practiceLeftPercent": 28,
+        "delta": -18.2
+      },
+      {
         "axisId": "representacao",
         "rhetoricLeftPercent": 77.5,
         "practiceLeftPercent": 89,
         "delta": 11.5
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 30,
+        "practiceLeftPercent": 22,
+        "delta": -8
       }
     ],
     "practiceSummary": {
@@ -4414,7 +4654,7 @@
     "countryId": "australia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 93.2,
+    "coherenceScore": 89.7,
     "rhetoricVector": {
       "estrutura": 52.5,
       "representacao": 68.8,
@@ -4457,6 +4697,12 @@
         "rhetoricLeftPercent": 52.5,
         "practiceLeftPercent": 62,
         "delta": 9.5
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 42.5,
+        "practiceLeftPercent": 34,
+        "delta": -8.5
       }
     ],
     "practiceSummary": {
@@ -4488,7 +4734,7 @@
     "countryId": "nova-zelandia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 96.8,
+    "coherenceScore": 92.6,
     "rhetoricVector": {
       "estrutura": 33.8,
       "representacao": 77.5,
@@ -4520,6 +4766,12 @@
       "tecnociencia": 46
     },
     "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 42.5,
+        "practiceLeftPercent": 28,
+        "delta": -14.5
+      },
       {
         "axisId": "representacao",
         "rhetoricLeftPercent": 77.5,
@@ -4605,7 +4857,7 @@
     "countryId": "ucrania",
     "historical": false,
     "audited": true,
-    "coherenceScore": 87.3,
+    "coherenceScore": 83.7,
     "rhetoricVector": {
       "estrutura": 27.5,
       "representacao": 65,
@@ -4660,6 +4912,18 @@
         "rhetoricLeftPercent": 71.7,
         "practiceLeftPercent": 84.3,
         "delta": 12.6
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 65,
+        "practiceLeftPercent": 56,
+        "delta": -9
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 45.1,
+        "practiceLeftPercent": 36.5,
+        "delta": -8.6
       }
     ],
     "practiceSummary": {
@@ -5125,7 +5389,7 @@
     "countryId": "el-salvador",
     "historical": false,
     "audited": true,
-    "coherenceScore": 96.4,
+    "coherenceScore": 93.7,
     "rhetoricVector": {
       "estrutura": 15,
       "representacao": 28.7,
@@ -5187,7 +5451,7 @@
     "countryId": "colombia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 89.1,
+    "coherenceScore": 85.2,
     "rhetoricVector": {
       "estrutura": 27.1,
       "representacao": 85.9,
@@ -5224,6 +5488,12 @@
         "rhetoricLeftPercent": 43.7,
         "practiceLeftPercent": 64,
         "delta": 20.3
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 85.9,
+        "practiceLeftPercent": 72,
+        "delta": -13.9
       },
       {
         "axisId": "comercio",
@@ -5267,7 +5537,7 @@
     "countryId": "uruguai",
     "historical": false,
     "audited": true,
-    "coherenceScore": 94.8,
+    "coherenceScore": 92.8,
     "rhetoricVector": {
       "estrutura": 26.2,
       "representacao": 81.2,
@@ -6979,7 +7249,7 @@
     "countryId": "portugal",
     "historical": false,
     "audited": true,
-    "coherenceScore": 96.7,
+    "coherenceScore": 94.1,
     "rhetoricVector": {
       "estrutura": 32.5,
       "representacao": 75,
@@ -7157,7 +7427,7 @@
     "countryId": "finlandia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 93.9,
+    "coherenceScore": 87.7,
     "rhetoricVector": {
       "estrutura": 47.5,
       "representacao": 80,
@@ -7189,6 +7459,18 @@
       "tecnociencia": 62
     },
     "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 52.5,
+        "practiceLeftPercent": 32,
+        "delta": -20.5
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 33.8,
+        "practiceLeftPercent": 24,
+        "delta": -9.8
+      },
       {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 52.5,
@@ -7280,7 +7562,7 @@
     "countryId": "brasil-regime-militar",
     "historical": true,
     "audited": true,
-    "coherenceScore": 96.5,
+    "coherenceScore": 95.1,
     "rhetoricVector": {
       "estrutura": 11.2,
       "representacao": 13.8,
@@ -8442,7 +8724,7 @@
     "countryId": "sao-paulo",
     "historical": false,
     "audited": true,
-    "coherenceScore": 92.1,
+    "coherenceScore": 85.1,
     "rhetoricVector": {
       "estrutura": 60,
       "representacao": 72.5,
@@ -8475,10 +8757,28 @@
     },
     "divergentAxes": [
       {
+        "axisId": "moral",
+        "rhetoricLeftPercent": 67.5,
+        "practiceLeftPercent": 48,
+        "delta": -19.5
+      },
+      {
         "axisId": "poder",
         "rhetoricLeftPercent": 42.5,
         "practiceLeftPercent": 58,
         "delta": 15.5
+      },
+      {
+        "axisId": "religiao",
+        "rhetoricLeftPercent": 65,
+        "practiceLeftPercent": 52,
+        "delta": -13
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 45.5,
+        "practiceLeftPercent": 36.9,
+        "delta": -8.6
       },
       {
         "axisId": "economia",
@@ -8510,7 +8810,7 @@
     "countryId": "rio-de-janeiro",
     "historical": false,
     "audited": true,
-    "coherenceScore": 98,
+    "coherenceScore": 89.4,
     "rhetoricVector": {
       "estrutura": 62.5,
       "representacao": 70,
@@ -8541,7 +8841,26 @@
       "ecologia": 45.8,
       "tecnociencia": 50
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "moral",
+        "rhetoricLeftPercent": 65,
+        "practiceLeftPercent": 46,
+        "delta": -19
+      },
+      {
+        "axisId": "religiao",
+        "rhetoricLeftPercent": 52.5,
+        "practiceLeftPercent": 36,
+        "delta": -16.5
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 65,
+        "practiceLeftPercent": 56,
+        "delta": -9
+      }
+    ],
     "practiceSummary": {
       "pt": "Ajustado do clichê progressista-estatista anterior (`moral: 65 -> 46`, `religiao: 52.5 -> 36`, `economia: 65 -> 56`): combina forte peso de royalties de petróleo/funcionalismo com policiamento ostensivo rígido e eleitorado conservador evangélico influente.",
       "en": "Adjusted from stylized assumptions (`moral: 65 -> 46`, `religiao: 52.5 -> 36`): combines oil-royalty public payrolls with hardline security policing and an influential conservative evangelical electorate."
@@ -8565,7 +8884,7 @@
     "countryId": "santa-catarina",
     "historical": false,
     "audited": true,
-    "coherenceScore": 95.8,
+    "coherenceScore": 93.2,
     "rhetoricVector": {
       "estrutura": 67.5,
       "representacao": 65,
@@ -8627,7 +8946,7 @@
     "countryId": "parana",
     "historical": false,
     "audited": true,
-    "coherenceScore": 95.2,
+    "coherenceScore": 92.5,
     "rhetoricVector": {
       "estrutura": 65,
       "representacao": 61.3,
@@ -8689,7 +9008,7 @@
     "countryId": "rio-grande-do-sul",
     "historical": false,
     "audited": true,
-    "coherenceScore": 95.7,
+    "coherenceScore": 94,
     "rhetoricVector": {
       "estrutura": 67.5,
       "representacao": 77.5,
@@ -8744,7 +9063,7 @@
     "countryId": "minas-gerais",
     "historical": false,
     "audited": true,
-    "coherenceScore": 97.7,
+    "coherenceScore": 94.1,
     "rhetoricVector": {
       "estrutura": 50,
       "representacao": 73.8,
@@ -9844,7 +10163,7 @@
     "countryId": "mongolia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 98.5,
+    "coherenceScore": 92.7,
     "rhetoricVector": {
       "estrutura": 28.3,
       "representacao": 79.9,
@@ -9875,7 +10194,14 @@
       "ecologia": 49.3,
       "tecnociencia": 42
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 79.9,
+        "practiceLeftPercent": 62,
+        "delta": -17.9
+      }
+    ],
     "practiceSummary": {
       "pt": "Calibração empírica pelo V-Dem v14 e FMI Article IV (`representacao: 79.9 -> 62.0`): democracia unitária pós-transição de 1990 com forte concentração partidária e limitações de freios institucionais, economia extrativista dependente de mineração/commodities e neutralidade diplomática externa.",
       "en": "Recalibrated via V-Dem v14 & IMF Article IV (`representacao: 79.9 -> 62.0`): unitary post-1990 democracy with institutional check constraints, mining-commodity export dependence and active diplomatic neutrality."
@@ -15069,7 +15395,7 @@
     "countryId": "india",
     "historical": false,
     "audited": true,
-    "coherenceScore": 96.5,
+    "coherenceScore": 90.5,
     "rhetoricVector": {
       "estrutura": 37.9,
       "representacao": 74,
@@ -15101,6 +15427,12 @@
       "tecnociencia": 62
     },
     "divergentAxes": [
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 74,
+        "practiceLeftPercent": 52,
+        "delta": -22
+      },
       {
         "axisId": "estrutura",
         "rhetoricLeftPercent": 37.9,
@@ -16286,7 +16618,7 @@
     "countryId": "brasil-republica-velha",
     "historical": true,
     "audited": true,
-    "coherenceScore": 92,
+    "coherenceScore": 90,
     "rhetoricVector": {
       "estrutura": 74.4,
       "representacao": 21,
@@ -16739,7 +17071,7 @@
     "countryId": "bahia",
     "historical": false,
     "audited": true,
-    "coherenceScore": 93.6,
+    "coherenceScore": 90,
     "rhetoricVector": {
       "estrutura": 40.2,
       "representacao": 75.1,
@@ -16772,6 +17104,12 @@
     },
     "divergentAxes": [
       {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 69.8,
+        "practiceLeftPercent": 58,
+        "delta": -11.8
+      },
+      {
         "axisId": "religiao",
         "rhetoricLeftPercent": 25,
         "practiceLeftPercent": 36,
@@ -16801,7 +17139,7 @@
     "countryId": "pernambuco",
     "historical": false,
     "audited": true,
-    "coherenceScore": 94.9,
+    "coherenceScore": 88.6,
     "rhetoricVector": {
       "estrutura": 45,
       "representacao": 76.3,
@@ -16832,7 +17170,20 @@
       "ecologia": 45.3,
       "tecnociencia": 62
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "tecnociencia",
+        "rhetoricLeftPercent": 74.9,
+        "practiceLeftPercent": 62,
+        "delta": -12.9
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 67.9,
+        "practiceLeftPercent": 58,
+        "delta": -9.9
+      }
+    ],
     "practiceSummary": {
       "pt": "Ajustada em `economia` (`67.9 -> 58.0`) e `tecnologia` (`74.9 -> 62.0`): combina polos modernos (Suape e Porto Digital) e programas sociais estaduais com políticas de atração privada.",
       "en": "Adjusted state-economy balance (`67.9 -> 58.0`): pairs modern port/digital hubs (Suape, Porto Digital) with public social programs and private investment incentives."
@@ -16856,7 +17207,7 @@
     "countryId": "ceara",
     "historical": false,
     "audited": true,
-    "coherenceScore": 94.7,
+    "coherenceScore": 91.5,
     "rhetoricVector": {
       "estrutura": 47.4,
       "representacao": 79.9,
@@ -16889,6 +17240,12 @@
     },
     "divergentAxes": [
       {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 61.6,
+        "practiceLeftPercent": 52,
+        "delta": -9.6
+      },
+      {
         "axisId": "religiao",
         "rhetoricLeftPercent": 25.8,
         "practiceLeftPercent": 34,
@@ -16912,7 +17269,7 @@
     "countryId": "goias",
     "historical": false,
     "audited": true,
-    "coherenceScore": 92.2,
+    "coherenceScore": 90.1,
     "rhetoricVector": {
       "estrutura": 66.4,
       "representacao": 75.1,
@@ -17145,7 +17502,7 @@
     "countryId": "brasil-de-juscelino-kubitschek",
     "historical": true,
     "audited": true,
-    "coherenceScore": 95.6,
+    "coherenceScore": 91.1,
     "rhetoricVector": {
       "estrutura": 27.1,
       "representacao": 70.4,
@@ -17182,6 +17539,12 @@
         "rhetoricLeftPercent": 27.1,
         "practiceLeftPercent": 52,
         "delta": 24.9
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 64.5,
+        "practiceLeftPercent": 56,
+        "delta": -8.5
       }
     ],
     "practiceSummary": {
@@ -17977,7 +18340,7 @@
     "countryId": "brasil-de-fernando-henrique-cardoso",
     "historical": true,
     "audited": true,
-    "coherenceScore": 95.8,
+    "coherenceScore": 89.7,
     "rhetoricVector": {
       "estrutura": 30.7,
       "representacao": 81.1,
@@ -18014,6 +18377,18 @@
         "rhetoricLeftPercent": 30.7,
         "practiceLeftPercent": 52,
         "delta": 21.3
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 58,
+        "practiceLeftPercent": 46,
+        "delta": -12
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 48.4,
+        "practiceLeftPercent": 40,
+        "delta": -8.4
       }
     ],
     "practiceSummary": {

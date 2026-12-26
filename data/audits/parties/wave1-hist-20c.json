@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "nsdap",
+    "practiceVector": {
+      "estrutura": 1.5,
+      "representacao": 0.5,
+      "poder": 99.5,
+      "imigracao": 99.5,
+      "geopolitica": 99.0,
+      "soberania": 96.0,
+      "economia": 44.0,
+      "controle": 90.0,
+      "comercio": 93.0,
+      "religiao": 52.0,
+      "moral": 10.0,
+      "ecologia": 18.0,
+      "tecnociencia": 76.0
+    },
+    "rhetoricVector": {
+      "estrutura": 4.0,
+      "representacao": 18.0,
+      "poder": 85.0,
+      "imigracao": 99.0,
+      "geopolitica": 92.0,
+      "soberania": 96.0,
+      "economia": 70.0,
+      "controle": 82.0,
+      "comercio": 94.0,
+      "religiao": 35.0,
+      "moral": 8.0,
+      "ecologia": 38.0,
+      "tecnociencia": 65.0
+    },
+    "practiceSummary": {
+      "pt": "Apesar de usar \"Socialista\" no nome e no Programa de 25 Pontos de 1920, o NSDAP no poder (1933–1945) realizou extensas privatizações de bancos e indústrias estatais, aliadas a cartelização compulsória, Planos Quadrienais de rearmamento e trabalho forçado em larga escala. Eliminou eleições livres via Lei de Plenos Poderes e impôs Estado policial totalitário, genocídio racial e guerra de agressão.",
+      "en": "Despite using \"Socialist\" in its name and 1920 25-Point Program, the NSDAP in power (1933–1945) carried out extensive privatization of state-owned banks and firms alongside compulsory cartelization, Four Year Plan rearmament command, and mass forced labor. It abolished free elections via the Enabling Act and imposed a totalitarian police state, racial genocide, and aggressive war."
+    },
+    "evidence": [
+      {
+        "title": "Nazi Party (NSDAP) — History, Ideology & Dictatorship",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Nazi-Party"
+      },
+      {
+        "title": "Third Reich: An Overview & Economic Policy",
+        "institution": "USHMM Holocaust Encyclopedia",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/third-reich-an-overview"
+      }
+    ]
+  },
+  {
+    "id": "ss",
+    "practiceVector": {
+      "estrutura": 1.0,
+      "representacao": 0.0,
+      "poder": 100.0,
+      "imigracao": 100.0,
+      "geopolitica": 99.5,
+      "soberania": 97.0,
+      "economia": 48.0,
+      "controle": 92.0,
+      "comercio": 94.0,
+      "religiao": 78.0,
+      "moral": 6.0,
+      "ecologia": 16.0,
+      "tecnociencia": 79.0
+    },
+    "rhetoricVector": {
+      "estrutura": 2.0,
+      "representacao": 2.0,
+      "poder": 92.0,
+      "imigracao": 100.0,
+      "geopolitica": 98.0,
+      "soberania": 97.0,
+      "economia": 50.0,
+      "controle": 85.0,
+      "comercio": 94.0,
+      "religiao": 72.0,
+      "moral": 5.0,
+      "ecologia": 28.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "A SS (1925–1945), sob Heinrich Himmler, tornou-se um Estado dentro do Estado: controlou a Gestapo, a Kripo e todo o sistema de campos de concentração e extermínio, executando o Holocausto e a colonização violenta do Leste. Por meio da WVHA, operou conglomerados industriais e trabalho escravo em parceria com grandes corporações privadas alemãs, além de promover misticismo neopagão hostil ao cristianismo institucional.",
+      "en": "The SS (1925–1945), under Heinrich Himmler, evolved into a state within the state controlling the Gestapo, Kripo, and the concentration and extermination camp network, executing the Holocaust and brutal Eastern occupation. Through the WVHA, it ran industrial conglomerates and slave labor in partnership with major private German firms, while cultivating neo-pagan mysticism hostile to institutional Christianity."
+    },
+    "evidence": [
+      {
+        "title": "SS (Schutzstaffel) — Role in the Nazi State",
+        "institution": "USHMM Holocaust Encyclopedia",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/ss"
+      },
+      {
+        "title": "SS — German Paramilitary Organization",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/SS"
+      }
+    ]
+  },
+  {
+    "id": "partido-nacional-fascista",
+    "practiceVector": {
+      "estrutura": 6.0,
+      "representacao": 2.5,
+      "poder": 93.0,
+      "imigracao": 86.0,
+      "geopolitica": 91.0,
+      "soberania": 92.0,
+      "economia": 50.0,
+      "controle": 86.0,
+      "comercio": 92.0,
+      "religiao": 24.0,
+      "moral": 15.0,
+      "ecologia": 22.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 8.0,
+      "representacao": 20.0,
+      "poder": 80.0,
+      "imigracao": 82.0,
+      "geopolitica": 88.0,
+      "soberania": 93.0,
+      "economia": 66.0,
+      "controle": 80.0,
+      "comercio": 93.0,
+      "religiao": 35.0,
+      "moral": 18.0,
+      "ecologia": 26.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "O PNF de Mussolini (1921–1943) destruiu o parlamentarismo italiano com as Leis Fascistíssimas (1925–1926), impôs partido único, polícia política (OVRA) e leis raciais antissemitas em 1938. Embora prometesse corporativismo de conciliação de classes, na prática preservou a propriedade industrial privada e a monarquia, criando o IRI estatal apenas para resgatar bancos privados na Grande Depressão e assinando o Pacto de Latrão (1929) com o Vaticano.",
+      "en": "Mussolini’s PNF (1921–1943) dismantled Italian parliamentarism through the Fascistissimas laws (1925–1926), imposing one-party rule, the OVRA secret police, and 1938 antisemitic racial laws. While preaching class-harmonizing corporatism, in practice it preserved private industrial ownership and the monarchy, created the state IRI primarily to bail out private banks in the Depression, and signed the 1929 Lateran Pact with the Vatican."
+    },
+    "evidence": [
+      {
+        "title": "Fascist Party — Italian Political Organization",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Fascist-Party"
+      },
+      {
+        "title": "Fascism in Italy — Regime and Corporatism",
+        "institution": "USHMM Holocaust Encyclopedia",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/fascism-1"
+      }
+    ]
+  },
+  {
+    "id": "falange-espanola",
+    "practiceVector": {
+      "estrutura": 4.0,
+      "representacao": 2.0,
+      "poder": 94.0,
+      "imigracao": 86.0,
+      "geopolitica": 82.0,
+      "soberania": 88.0,
+      "economia": 52.0,
+      "controle": 86.0,
+      "comercio": 88.0,
+      "religiao": 8.0,
+      "moral": 6.0,
+      "ecologia": 28.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 6.0,
+      "representacao": 14.0,
+      "poder": 82.0,
+      "imigracao": 84.0,
+      "geopolitica": 90.0,
+      "soberania": 92.0,
+      "economia": 76.0,
+      "controle": 85.0,
+      "comercio": 93.0,
+      "religiao": 14.0,
+      "moral": 8.0,
+      "ecologia": 32.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Fundada por José Antonio Primo de Rivera com retórica nacionalsindicalista revolucionária e anticapitalista, a Falange foi absorvida por Franco em 1937 (FET y de las JONS) como partido único. Na prática, o sindicalismo vertical suprimiu greves e sindicatos independentes em favor da ordem patronal, o catolicismo nacional moldou toda a educação e o moralismo, e a autarquia dos anos 1940 deu lugar à abertura tecnocrática parcial nos anos 1960.",
+      "en": "Founded by José Antonio Primo de Rivera with revolutionary national-syndicalist and anti-capitalist rhetoric, the Falange was absorbed by Franco in 1937 (FET y de las JONS) as the sole legal party. In practice, vertical syndicalism crushed independent unions and strikes in favor of employers, National Catholicism governed education and morality, and 1940s autarky later gave way to partial technocratic liberalization in the 1960s."
+    },
+    "evidence": [
+      {
+        "title": "Falange — Spanish Fascist Organization",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Falange"
+      },
+      {
+        "title": "Spain — Franco’s Dictatorship and FET y de las JONS",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Spain/Francos-Spain-1939-75"
+      }
+    ]
+  },
+  {
+    "id": "guarda-de-ferro",
+    "practiceVector": {
+      "estrutura": 12.0,
+      "representacao": 3.0,
+      "poder": 90.0,
+      "imigracao": 99.0,
+      "geopolitica": 86.0,
+      "soberania": 88.0,
+      "economia": 46.0,
+      "controle": 68.0,
+      "comercio": 88.0,
+      "religiao": 2.0,
+      "moral": 6.0,
+      "ecologia": 40.0,
+      "tecnociencia": 20.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 16.0,
+      "poder": 76.0,
+      "imigracao": 99.0,
+      "geopolitica": 84.0,
+      "soberania": 89.0,
+      "economia": 70.0,
+      "controle": 74.0,
+      "comercio": 90.0,
+      "religiao": 1.0,
+      "moral": 5.0,
+      "ecologia": 52.0,
+      "tecnociencia": 16.0
+    },
+    "practiceSummary": {
+      "pt": "A Guarda de Ferro (Legião do Arcanjo Miguel, 1927–1941) combinou misticismo ortodoxo, culto ao martírio e antissemitismo radical. Apesar da retórica populista pró-camponês e anticorrupção, durante o breve Estado Nacional Legionário (1940–1941) promoveu assassinatos políticos em massa (como em Jilava), pogroms antissemitas violentos em Bucareste e confisco brutal de propriedades judaicas antes de ser esmagada pelo general Antonescu.",
+      "en": "The Iron Guard (Legion of the Archangel Michael, 1927–1941) fused mystical Orthodoxy, a cult of martyrdom, and radical antisemitism. Despite populist pro-peasant and anti-corruption rhetoric, during the brief National Legionary State (1940–1941) it carried out mass political assassinations (such as Jilava), brutal antisemitic pogroms in Bucharest, and forced expropriation of Jewish property before being crushed by General Antonescu."
+    },
+    "evidence": [
+      {
+        "title": "Iron Guard — Romanian Fascist Organization",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Iron-Guard"
+      },
+      {
+        "title": "Romania — The Iron Guard and the Holocaust",
+        "institution": "USHMM Holocaust Encyclopedia",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/romania"
+      }
+    ]
+  },
+  {
+    "id": "uniao-britanica-de-fascistas",
+    "practiceVector": {
+      "estrutura": 12.0,
+      "representacao": 10.0,
+      "poder": 88.0,
+      "imigracao": 95.0,
+      "geopolitica": 68.0,
+      "soberania": 86.0,
+      "economia": 48.0,
+      "controle": 84.0,
+      "comercio": 95.0,
+      "religiao": 48.0,
+      "moral": 16.0,
+      "ecologia": 22.0,
+      "tecnociencia": 74.0
+    },
+    "rhetoricVector": {
+      "estrutura": 14.0,
+      "representacao": 24.0,
+      "poder": 78.0,
+      "imigracao": 96.0,
+      "geopolitica": 62.0,
+      "soberania": 85.0,
+      "economia": 64.0,
+      "controle": 86.0,
+      "comercio": 96.0,
+      "religiao": 52.0,
+      "moral": 18.0,
+      "ecologia": 24.0,
+      "tecnociencia": 78.0
+    },
+    "practiceSummary": {
+      "pt": "A BUF de Oswald Mosley (1932–1940) nunca chegou ao poder, mas organizou uma milícia paramilitar de camisas-negras responsável por violência de rua e campanhas antissemitas violentas no East End de Londres (Batalha de Cable Street, 1936). Defendia Estado corporativo autoritário, protecionismo imperial autárquico e apaziguamento da Alemanha nazista, levando à sua proscrição pelo governo britânico em 1940 sob o Regulamento de Defesa 18B.",
+      "en": "Oswald Mosley’s BUF (1932–1940) never held power, yet organized a Blackshirt paramilitary wing responsible for street violence and aggressive antisemitic campaigns in London’s East End (1936 Battle of Cable Street). It championed an authoritarian corporate state, autarkic imperial protectionism, and appeasement of Nazi Germany, prompting the British government to ban it in 1940 under Defence Regulation 18B."
+    },
+    "evidence": [
+      {
+        "title": "British Union of Fascists — History and Oswald Mosley",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/British-Union-of-Fascists"
+      },
+      {
+        "title": "Sir Oswald Mosley — British Politician",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Oswald-Mosley"
+      }
+    ]
+  },
+  {
+    "id": "taisei-yokusankai",
+    "practiceVector": {
+      "estrutura": 6.0,
+      "representacao": 3.0,
+      "poder": 95.0,
+      "imigracao": 92.0,
+      "geopolitica": 98.0,
+      "soberania": 95.0,
+      "economia": 52.0,
+      "controle": 92.0,
+      "comercio": 92.0,
+      "religiao": 10.0,
+      "moral": 12.0,
+      "ecologia": 16.0,
+      "tecnociencia": 74.0
+    },
+    "rhetoricVector": {
+      "estrutura": 8.0,
+      "representacao": 22.0,
+      "poder": 84.0,
+      "imigracao": 90.0,
+      "geopolitica": 94.0,
+      "soberania": 95.0,
+      "economia": 62.0,
+      "controle": 88.0,
+      "comercio": 92.0,
+      "religiao": 12.0,
+      "moral": 12.0,
+      "ecologia": 20.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "Criada em outubro de 1940 por Fumimaro Konoe para substituir todos os partidos políticos japoneses, a Taisei Yokusankai funcionou como aparelho burocrático-corporativo de mobilização total de guerra sob tutela militar. Por meio de associações de bairro (tonarigumi), policiamento ideológico (Tokkō) e racionamento estatal, enquadrou a sociedade civil na expansão imperial e no culto divino ao Imperador (Xintoísmo de Estado), mantendo grandes conglomerados privados (zaibatsu) subordinados às metas bélicas.",
+      "en": "Created in October 1940 by Fumimaro Konoe to replace all Japanese political parties, the Taisei Yokusankai functioned as a bureaucratic-corporatist apparatus for total war mobilization under military dominance. Through neighborhood associations (tonarigumi), thought police (Tokkō), and rationing, it regimented civil society behind imperial expansion and State Shinto while keeping private zaibatsu conglomerates aligned with wartime production."
+    },
+    "evidence": [
+      {
+        "title": "Imperial Rule Assistance Association (Taisei Yokusankai)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Imperial-Rule-Assistance-Association"
+      },
+      {
+        "title": "Japan — Militarism and World War II",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Japan/World-War-II"
+      }
+    ]
+  },
+  {
+    "id": "uniao-nacional-portugal",
+    "practiceVector": {
+      "estrutura": 8.0,
+      "representacao": 4.0,
+      "poder": 88.0,
+      "imigracao": 82.0,
+      "geopolitica": 68.0,
+      "soberania": 76.0,
+      "economia": 38.0,
+      "controle": 74.0,
+      "comercio": 78.0,
+      "religiao": 16.0,
+      "moral": 8.0,
+      "ecologia": 38.0,
+      "tecnociencia": 32.0
+    },
+    "rhetoricVector": {
+      "estrutura": 12.0,
+      "representacao": 24.0,
+      "poder": 72.0,
+      "imigracao": 76.0,
+      "geopolitica": 52.0,
+      "soberania": 72.0,
+      "economia": 44.0,
+      "controle": 68.0,
+      "comercio": 74.0,
+      "religiao": 18.0,
+      "moral": 8.0,
+      "ecologia": 46.0,
+      "tecnociencia": 34.0
+    },
+    "practiceSummary": {
+      "pt": "A União Nacional (1930–1974) operou como organização política única do Estado Novo de Salazar. Embora se apresentasse como frente cívica acima dos partidos em prol da \"ordem e família\", na prática sustentou uma ditadura corporativa conservadora com eleições manipuladas, censura prévia e repressão brutal pela polícia política (PVDE/PIDE), além de travar guerras coloniais prolongadas na África (1961–1974) mantendo controle fiscal ortodoxo e propriedade privada concentrada.",
+      "en": "The National Union (1930–1974) served as the sole legal political organization of Salazar’s Estado Novo. Although presented as a non-partisan civic front for \"order and family,\" in practice it underpinned a conservative corporatist dictatorship with rigged elections, prior censorship, and brutal secret-police repression (PVDE/PIDE), while waging protracted colonial wars in Africa (1961–1974) alongside orthodox fiscal conservatism and concentrated private ownership."
+    },
+    "evidence": [
+      {
+        "title": "António de Oliveira Salazar and the Estado Novo",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Antonio-de-Oliveira-Salazar"
+      },
+      {
+        "title": "Portugal — The Estado Novo (1933–1974)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Portugal/The-Estado-Novo"
+      }
+    ]
+  },
+  {
+    "id": "pcus",
+    "practiceVector": {
+      "estrutura": 8.0,
+      "representacao": 1.5,
+      "poder": 98.5,
+      "imigracao": 62.0,
+      "geopolitica": 86.0,
+      "soberania": 92.0,
+      "economia": 97.0,
+      "controle": 97.0,
+      "comercio": 93.0,
+      "religiao": 96.0,
+      "moral": 36.0,
+      "ecologia": 16.0,
+      "tecnociencia": 84.0
+    },
+    "rhetoricVector": {
+      "estrutura": 68.0,
+      "representacao": 88.0,
+      "poder": 32.0,
+      "imigracao": 18.0,
+      "geopolitica": 28.0,
+      "soberania": 22.0,
+      "economia": 99.0,
+      "controle": 95.0,
+      "comercio": 88.0,
+      "religiao": 98.0,
+      "moral": 82.0,
+      "ecologia": 48.0,
+      "tecnociencia": 92.0
+    },
+    "practiceSummary": {
+      "pt": "O PCUS (1917–1991) proclamava federação voluntária de repúblicas, democracia dos sovietes, igualdade emancipatória e internacionalismo proletário. Na prática, centralizou o poder no Politburo e em um Estado policial totalitário (Tcheka/NKVD/KGB) com o sistema Gulag, coletivização forçada e fomes em massa (Holodomor), Grande Expurgo, deportações étnicas, monopólio estatal absoluto sobre a economia, repressão conservadora a minorias e intervenções militares no Leste Europeu.",
+      "en": "The CPSU (1917–1991) proclaimed a voluntary federation of republics, soviet democracy, emancipatory equality, and proletarian internationalism. In practice, it centralized absolute rule in the Politburo and a totalitarian police state (Cheka/NKVD/KGB) operating the Gulag, forced collectivization and mass famines (Holodomor), the Great Purge, ethnic deportations, total state economic monopoly, socially conservative repression, and military interventions across Eastern Europe."
+    },
+    "evidence": [
+      {
+        "title": "Communist Party of the Soviet Union (CPSU)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Communist-Party-of-the-Soviet-Union"
+      },
+      {
+        "title": "Soviet Union — History, Totalitarianism & Economy",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/soviet-union"
+      }
+    ]
+  },
+  {
+    "id": "exercito-vermelho",
+    "practiceVector": {
+      "estrutura": 6.0,
+      "representacao": 1.0,
+      "poder": 98.0,
+      "imigracao": 72.0,
+      "geopolitica": 98.0,
+      "soberania": 94.0,
+      "economia": 96.0,
+      "controle": 96.0,
+      "comercio": 93.0,
+      "religiao": 96.0,
+      "moral": 28.0,
+      "ecologia": 14.0,
+      "tecnociencia": 88.0
+    },
+    "rhetoricVector": {
+      "estrutura": 35.0,
+      "representacao": 76.0,
+      "poder": 42.0,
+      "imigracao": 20.0,
+      "geopolitica": 36.0,
+      "soberania": 26.0,
+      "economia": 98.0,
+      "controle": 94.0,
+      "comercio": 88.0,
+      "religiao": 98.0,
+      "moral": 70.0,
+      "ecologia": 32.0,
+      "tecnociencia": 90.0
+    },
+    "practiceSummary": {
+      "pt": "O Exército Vermelho (1918–1946) foi apresentado como força libertadora operária e camponesa, mas desde a Guerra Civil impôs recrutamento compulsório, disciplina rígida, comissários políticos e repressão violenta a revoltas internas (como Kronstadt em 1921 e Tambov). Durante a Segunda Guerra Mundial, executou invasões e anexações (Polônia oriental, Báltico, Finlândia), batalhões penais e deportações, atuando como braço armado do centralismo e expansionismo soviético.",
+      "en": "The Red Army (1918–1946) was portrayed as a liberating workers’ and peasants’ force, yet from the Civil War onward it enforced conscription, harsh discipline, political commissars, and brutal suppression of internal uprisings (such as Kronstadt in 1921 and Tambov). During World War II, it executed annexations (eastern Poland, Baltic states, Finland), penal battalions, and occupation abuses as the armed wing of Soviet centralism and expansion."
+    },
+    "evidence": [
+      {
+        "title": "Red Army — Soviet Armed Forces (1918–1946)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Red-Army"
+      },
+      {
+        "title": "Russian Civil War — War Communism and Kronstadt",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Russian-Civil-War"
+      }
+    ]
+  },
+  {
+    "id": "pcch-maoista",
+    "practiceVector": {
+      "estrutura": 7.0,
+      "representacao": 1.0,
+      "poder": 98.5,
+      "imigracao": 76.0,
+      "geopolitica": 86.0,
+      "soberania": 88.0,
+      "economia": 96.5,
+      "controle": 98.0,
+      "comercio": 95.0,
+      "religiao": 96.0,
+      "moral": 40.0,
+      "ecologia": 16.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 86.0,
+      "poder": 34.0,
+      "imigracao": 32.0,
+      "geopolitica": 42.0,
+      "soberania": 70.0,
+      "economia": 99.0,
+      "controle": 96.0,
+      "comercio": 90.0,
+      "religiao": 98.0,
+      "moral": 84.0,
+      "ecologia": 40.0,
+      "tecnociencia": 84.0
+    },
+    "practiceSummary": {
+      "pt": "O PCCh sob Mao Zedong (1949–1976) evocava \"democracia popular\" e linha de massas, mas impôs ditadura unipartidária personalista marcada por campanhas coercitivas devastadoras: o Grande Salto Adiante (1958–1962), com coletivização forçada e fome em massa que matou dezenas de milhões, e a Revolução Cultural (1966–1976), com expurgos, trabalho forçado e destruição patrimonial. Centralizou a economia em comunas e estatais sob rígido fechamento externo e política ambiental produtivista.",
+      "en": "The CCP under Mao Zedong (1949–1976) invoked \"people’s democracy\" and the mass line, yet enforced a personalist one-party dictatorship marked by devastating coercive campaigns: the Great Leap Forward (1958–1962), causing catastrophic famine that killed tens of millions, and the Cultural Revolution (1966–1976), driving purges, forced labor, and cultural destruction. It centralized the economy in communes and state firms under extreme autarky and productivist ecological policies."
+    },
+    "evidence": [
+      {
+        "title": "Chinese Communist Party — Maoist Era",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Chinese-Communist-Party"
+      },
+      {
+        "title": "Great Leap Forward & Cultural Revolution",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/cultural-revolution"
+      }
+    ]
+  },
+  {
+    "id": "liga-dos-comunistas-da-iugoslavia",
+    "practiceVector": {
+      "estrutura": 64.0,
+      "representacao": 10.0,
+      "poder": 86.0,
+      "imigracao": 32.0,
+      "geopolitica": 48.0,
+      "soberania": 56.0,
+      "economia": 86.0,
+      "controle": 78.0,
+      "comercio": 66.0,
+      "religiao": 92.0,
+      "moral": 46.0,
+      "ecologia": 28.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 78.0,
+      "representacao": 82.0,
+      "poder": 38.0,
+      "imigracao": 14.0,
+      "geopolitica": 22.0,
+      "soberania": 40.0,
+      "economia": 92.0,
+      "controle": 76.0,
+      "comercio": 58.0,
+      "religiao": 94.0,
+      "moral": 76.0,
+      "ecologia": 42.0,
+      "tecnociencia": 80.0
+    },
+    "practiceSummary": {
+      "pt": "A Liga dos Comunistas da Iugoslávia (SKJ, 1945–1990), liderada por Tito, diferenciou-se do bloco soviético pelo rompimento de 1948, pelo Movimento dos Não Alinhados e pela descentralização federativa (Constituição de 1974) com \"autogestão operária\". Contudo, manteve monopólio partidário estrito, polícia política (UDBA), campos prisionais como Goli Otok e supressão de dissidentes liberais e nacionalistas — evidenciando grande distância entre a retórica de autogoverno democrático e o controle unipartidário real.",
+      "en": "The League of Communists of Yugoslavia (SKJ, 1945–1990), led by Tito, broke from Moscow in 1948, co-founded the Non-Aligned Movement, and introduced federal decentralization (1974 Constitution) with \"worker self-management.\" Yet it maintained a strict one-party monopoly, the UDBA secret police, prison camps such as Goli Otok, and suppression of liberal and nationalist dissidents—marking a wide gap between self-management rhetoric and real authoritarian rule."
+    },
+    "evidence": [
+      {
+        "title": "League of Communists of Yugoslavia",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/League-of-Communists-of-Yugoslavia"
+      },
+      {
+        "title": "Yugoslavia — Tito and the Non-Aligned Movement",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/yugoslavia"
+      }
+    ]
+  },
+  {
+    "id": "partido-socialista-operario-hungaro",
+    "practiceVector": {
+      "estrutura": 8.0,
+      "representacao": 6.0,
+      "poder": 88.0,
+      "imigracao": 52.0,
+      "geopolitica": 62.0,
+      "soberania": 48.0,
+      "economia": 88.0,
+      "controle": 80.0,
+      "comercio": 66.0,
+      "religiao": 92.0,
+      "moral": 38.0,
+      "ecologia": 26.0,
+      "tecnociencia": 66.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 78.0,
+      "poder": 46.0,
+      "imigracao": 24.0,
+      "geopolitica": 30.0,
+      "soberania": 52.0,
+      "economia": 94.0,
+      "controle": 84.0,
+      "comercio": 70.0,
+      "religiao": 94.0,
+      "moral": 68.0,
+      "ecologia": 38.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "O MSZMP (1956–1989) nasceu após o esmagamento soviético da Revolução Húngara de 1956, executando Imre Nagy e milhares de opositores antes de consolidar o \"comunismo gulash\" de János Kádár. Apesar de maior tolerância ao consumo privado e ao Novo Mecanismo Econômico (1968), preservou ditadura unipartidária, censura, presença militar soviética (Pacto de Varsóvia) e vigilância policial contínua até o colapso do regime em 1989.",
+      "en": "The MSZMP (1956–1989) emerged from the Soviet crushing of the 1956 Hungarian Revolution, executing Imre Nagy and thousands of opponents before consolidating János Kádár’s \"Goulash Communism.\" Despite allowing limited private enterprise under the 1968 New Economic Mechanism, it preserved one-party dictatorship, censorship, Soviet troop presence under the Warsaw Pact, and pervasive secret-police surveillance until 1989."
+    },
+    "evidence": [
+      {
+        "title": "Hungarian Revolution of 1956 and the Kádár Era",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Hungarian-Revolution-1956"
+      },
+      {
+        "title": "Hungary in the Cold War",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/hungary"
+      }
+    ]
+  },
+  {
+    "id": "cnt-fai",
+    "practiceVector": {
+      "estrutura": 90.0,
+      "representacao": 70.0,
+      "poder": 38.0,
+      "imigracao": 15.0,
+      "geopolitica": 44.0,
+      "soberania": 40.0,
+      "economia": 84.0,
+      "controle": 62.0,
+      "comercio": 68.0,
+      "religiao": 98.0,
+      "moral": 76.0,
+      "ecologia": 54.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 98.0,
+      "representacao": 96.0,
+      "poder": 4.0,
+      "imigracao": 5.0,
+      "geopolitica": 18.0,
+      "soberania": 14.0,
+      "economia": 94.0,
+      "controle": 36.0,
+      "comercio": 44.0,
+      "religiao": 99.0,
+      "moral": 92.0,
+      "ecologia": 66.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Durante a Revolução Espanhola (1936–1939), a CNT-FAI promoveu ampla coletivização industrial e agrária sob autogestão operária na Catalunha e em Aragão, além de avanços em igualdade de gênero e educação laica. Contudo, divergiu de sua retórica estritamente antiestatista e libertária ao integrar o governo republicano, criar comitês e patrulhas de controle coercitivas, tolerar violência anticlerical letal e impor coletivizações forçadas em parte das comunidades rurais.",
+      "en": "During the Spanish Revolution (1936–1939), the CNT-FAI carried out sweeping worker-managed industrial and agrarian collectivization in Catalonia and Aragon alongside advances in gender equality and secular education. However, it diverged from its strictly anti-statist, libertarian rhetoric by entering the Republican government, operating coercive control patrols, tolerating lethal anti-clerical violence, and imposing forced collectivization in parts of the countryside."
+    },
+    "evidence": [
+      {
+        "title": "Confederación Nacional del Trabajo (CNT) — Spanish Revolution",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Confederacion-Nacional-del-Trabajo"
+      },
+      {
+        "title": "Spanish Civil War — Anarchism and Collectivization",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Spanish-Civil-War"
+      }
+    ]
+  },
+  {
+    "id": "makhnovistas",
+    "practiceVector": {
+      "estrutura": 88.0,
+      "representacao": 62.0,
+      "poder": 42.0,
+      "imigracao": 18.0,
+      "geopolitica": 52.0,
+      "soberania": 38.0,
+      "economia": 72.0,
+      "controle": 42.0,
+      "comercio": 48.0,
+      "religiao": 92.0,
+      "moral": 66.0,
+      "ecologia": 62.0,
+      "tecnociencia": 30.0
+    },
+    "rhetoricVector": {
+      "estrutura": 98.0,
+      "representacao": 95.0,
+      "poder": 6.0,
+      "imigracao": 8.0,
+      "geopolitica": 22.0,
+      "soberania": 18.0,
+      "economia": 88.0,
+      "controle": 24.0,
+      "comercio": 36.0,
+      "religiao": 94.0,
+      "moral": 80.0,
+      "ecologia": 70.0,
+      "tecnociencia": 36.0
+    },
+    "practiceSummary": {
+      "pt": "O Exército Insurgente Revolucionário da Ucrânia (1918–1921), de Nestor Makhno, estabeleceu comunas camponesas autônomas e congressos regionais livres no Território Livre, combatendo os exércitos Branco e Vermelho. Na prática bélica, porém, afastou-se do ideal anarquista puro ao instituir requisições compulsórias, serviço militar obrigatório de fato em momentos críticos e um serviço de contrainteligência (Kontrrazvedka) responsável por execuções sumárias de supostos espiões e opositores.",
+      "en": "Nestor Makhno’s Revolutionary Insurgent Army of Ukraine (1918–1921) fostered autonomous peasant communes and free regional congresses in the Free Territory while fighting both White and Red armies. Under wartime pressure, however, it departed from pure anarchist principles through forced requisitions, de facto conscription during crises, and a counter-intelligence service (Kontrrazvedka) that carried out summary executions of suspected spies and opponents."
+    },
+    "evidence": [
+      {
+        "title": "Nestor Makhno — Ukrainian Anarchist Leader",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Nestor-Makhno"
+      },
+      {
+        "title": "Russian Civil War — Makhnovist Movement",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Russian-Civil-War"
+      }
+    ]
+  },
+  {
+    "id": "ddp-weimar",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 86.0,
+      "poder": 42.0,
+      "imigracao": 36.0,
+      "geopolitica": 30.0,
+      "soberania": 28.0,
+      "economia": 38.0,
+      "controle": 40.0,
+      "comercio": 30.0,
+      "religiao": 68.0,
+      "moral": 58.0,
+      "ecologia": 40.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 34.0,
+      "representacao": 92.0,
+      "poder": 28.0,
+      "imigracao": 28.0,
+      "geopolitica": 22.0,
+      "soberania": 24.0,
+      "economia": 34.0,
+      "controle": 36.0,
+      "comercio": 26.0,
+      "religiao": 72.0,
+      "moral": 66.0,
+      "ecologia": 42.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "O Partido Democrático Alemão (DDP, 1918–1933) foi um dos pilares da Coalizão de Weimar e da redação da Constituição de 1919, defendendo liberalismo social, parlamentarismo e integração internacional (política de Locarno e Liga das Nações). Na reta final da República, porém, fundiu-se no Partido do Estado Alemão (DStP, 1930) e cedeu à pressão autoritária, chegando seus deputados remanescentes a votar a favor da Lei de Plenos Poderes de Hitler em março de 1933.",
+      "en": "The German Democratic Party (DDP, 1918–1933) was a pillar of the Weimar Coalition and the 1919 Constitution, championing social liberalism, parliamentarism, and international cooperation (Locarno and the League of Nations). In the republic’s final years, however, it merged into the German State Party (DStP, 1930) and bent under authoritarian pressure, with its remaining deputies voting for Hitler’s Enabling Act in March 1933."
+    },
+    "evidence": [
+      {
+        "title": "German Democratic Party (DDP)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/German-Democratic-Party"
+      },
+      {
+        "title": "Weimar Republic — Coalition and Collapse",
+        "institution": "USHMM Holocaust Encyclopedia",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/the-weimar-republic"
+      }
+    ]
+  },
+  {
+    "id": "spd-weimar",
+    "practiceVector": {
+      "estrutura": 30.0,
+      "representacao": 86.0,
+      "poder": 46.0,
+      "imigracao": 28.0,
+      "geopolitica": 36.0,
+      "soberania": 30.0,
+      "economia": 60.0,
+      "controle": 58.0,
+      "comercio": 34.0,
+      "religiao": 92.0,
+      "moral": 68.0,
+      "ecologia": 44.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 94.0,
+      "poder": 24.0,
+      "imigracao": 18.0,
+      "geopolitica": 18.0,
+      "soberania": 22.0,
+      "economia": 78.0,
+      "controle": 72.0,
+      "comercio": 26.0,
+      "religiao": 96.0,
+      "moral": 78.0,
+      "ecologia": 48.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "O SPD da era de Weimar (1918–1933) consolidou o parlamentarismo democrático, a jornada de 8 horas, o seguro-desemprego e foi o único partido a votar contra a Lei de Plenos Poderes em março de 1933. No entanto, em 1919 sua liderança (Ebert e Noske) recorreu aos paramilitares ultradireitistas Freikorps para esmagar violentamente os espartaquistas e conselhos operários, além de moderar profundamente sua plataforma marxista em favor da preservação da ordem republicana.",
+      "en": "The Weimar-era SPD (1918–1933) consolidated parliamentary democracy, the eight-hour workday, and unemployment insurance, and stood alone in voting against the March 1933 Enabling Act. Yet in 1919 its leadership (Ebert and Noske) deployed far-right Freikorps paramilitaries to violently crush the Spartacists and workers’ councils, while heavily moderating its Marxist platform to preserve republican order."
+    },
+    "evidence": [
+      {
+        "title": "Social Democratic Party of Germany (SPD) — Weimar Era",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Social-Democratic-Party-of-Germany"
+      },
+      {
+        "title": "German Revolution of 1918–19 and the Freikorps",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Germany/The-Weimar-Republic"
+      }
+    ]
+  },
+  {
+    "id": "partido-republicano-eua-new-deal",
+    "practiceVector": {
+      "estrutura": 72.0,
+      "representacao": 78.0,
+      "poder": 54.0,
+      "imigracao": 78.0,
+      "geopolitica": 46.0,
+      "soberania": 62.0,
+      "economia": 20.0,
+      "controle": 24.0,
+      "comercio": 74.0,
+      "religiao": 28.0,
+      "moral": 18.0,
+      "ecologia": 38.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 82.0,
+      "representacao": 86.0,
+      "poder": 40.0,
+      "imigracao": 76.0,
+      "geopolitica": 36.0,
+      "soberania": 70.0,
+      "economia": 12.0,
+      "controle": 14.0,
+      "comercio": 78.0,
+      "religiao": 26.0,
+      "moral": 22.0,
+      "ecologia": 40.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Durante a era New Deal (1933–1945), o Partido Republicano opôs-se à expansão regulatória e assistencial federal (Social Security, Wagner Act, TVA), defendeu orçamento equilibrado, propriedade privada e tarifas protecionistas (legado Smoot-Hawley). Até 1941, forte ala isolacionista bloqueou maior envolvimento na guerra europeia, mas parte do partido apoiou leis bipartidárias de defesa e direitos civis limitados em oposição à coalizão sulista democrata.",
+      "en": "During the New Deal era (1933–1945), the Republican Party opposed federal regulatory and welfare expansion (Social Security, Wagner Act, TVA), championing balanced budgets, private enterprise, and high protective tariffs (the Smoot-Hawley legacy). Until 1941, a strong isolationist wing resisted deeper involvement in European war, though the party also backed bipartisan defense measures once the U.S. entered WWII."
+    },
+    "evidence": [
+      {
+        "title": "Republican Party — The Great Depression and New Deal",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Republican-Party/The-Great-Depression-and-the-New-Deal"
+      },
+      {
+        "title": "Smoot-Hawley Tariff Act",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Smoot-Hawley-Tariff-Act"
+      }
+    ]
+  },
+  {
+    "id": "partido-democrata-eua-new-deal",
+    "practiceVector": {
+      "estrutura": 38.0,
+      "representacao": 66.0,
+      "poder": 64.0,
+      "imigracao": 64.0,
+      "geopolitica": 66.0,
+      "soberania": 44.0,
+      "economia": 60.0,
+      "controle": 80.0,
+      "comercio": 36.0,
+      "religiao": 34.0,
+      "moral": 26.0,
+      "ecologia": 38.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 90.0,
+      "poder": 34.0,
+      "imigracao": 38.0,
+      "geopolitica": 54.0,
+      "soberania": 32.0,
+      "economia": 66.0,
+      "controle": 78.0,
+      "comercio": 28.0,
+      "religiao": 40.0,
+      "moral": 52.0,
+      "ecologia": 48.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "O Partido Democrata do New Deal (1933–1945) construiu o Estado de bem-estar social americano (Social Security, regulação bancária, TVA, direitos sindicais) e impulsionou a ordem multilateral pós-guerra. Porém, para aprovar reformas no Congresso, comprometeu-se com os democratas sulistas (Solid South), excluindo trabalhadores rurais e domésticos (majoritariamente negros) da seguridade social, tolerando a segregação Jim Crow e executando o internamento de nipo-americanos (Ordem Executiva 9066).",
+      "en": "The New Deal Democratic Party (1933–1945) built the American welfare and regulatory state (Social Security, banking reform, TVA, labor rights) and led post-war multilateralism. Yet to pass legislation, it relied on the Southern Jim Crow coalition, excluding agricultural and domestic workers (disproportionately Black) from Social Security, leaving segregation intact, and enforcing the wartime internment of Japanese Americans (Executive Order 9066)."
+    },
+    "evidence": [
+      {
+        "title": "New Deal — United States History",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/New-Deal"
+      },
+      {
+        "title": "Executive Order 9066 and Japanese American Internment",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Japanese-American-internment"
+      }
+    ]
+  },
+  {
+    "id": "chp-kemalista",
+    "practiceVector": {
+      "estrutura": 4.0,
+      "representacao": 10.0,
+      "poder": 86.0,
+      "imigracao": 88.0,
+      "geopolitica": 56.0,
+      "soberania": 74.0,
+      "economia": 64.0,
+      "controle": 86.0,
+      "comercio": 88.0,
+      "religiao": 90.0,
+      "moral": 48.0,
+      "ecologia": 24.0,
+      "tecnociencia": 76.0
+    },
+    "rhetoricVector": {
+      "estrutura": 8.0,
+      "representacao": 72.0,
+      "poder": 56.0,
+      "imigracao": 80.0,
+      "geopolitica": 36.0,
+      "soberania": 78.0,
+      "economia": 68.0,
+      "controle": 82.0,
+      "comercio": 86.0,
+      "religiao": 92.0,
+      "moral": 68.0,
+      "ecologia": 30.0,
+      "tecnociencia": 82.0
+    },
+    "practiceSummary": {
+      "pt": "O CHP sob Atatürk (1923–1938) modernizou radicalmente a Turquia com abolição do califado, laicidade estatal estrita, reforma alfabética, sufrágio feminino (1934) e estatismo industrializador. Contudo, apesar do discurso republicano-populista (\"Soberania incondicional pertence à nação\"), operou regime de partido único autoritário que suprimiu oposições, censurou a imprensa e reprimiu duramente identidades e rebeliões curdas (como Dersim em 1937–1938) em nome da homogeneização turca.",
+      "en": "The CHP under Atatürk (1923–1938) rapidly modernized Turkey by abolishing the caliphate, imposing strict state secularism, adopting the Latin alphabet, granting women’s suffrage (1934), and pursuing state-led industrialization. Yet despite republican-populist rhetoric (\"sovereignty belongs unconditionally to the nation\"), it ruled as an authoritarian one-party state that silenced opposition, censored the press, and violently crushed Kurdish rebellions (such as Dersim in 1937–1938) for Turkish assimilation."
+    },
+    "evidence": [
+      {
+        "title": "Republican People’s Party (CHP) — Kemalism",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Republican-Peoples-Party-political-party-Turkey"
+      },
+      {
+        "title": "Kemal Atatürk — Reforms and One-Party Rule",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Kemal-Ataturk"
+      }
+    ]
+  },
+  {
+    "id": "uniao-socialista-arabe",
+    "practiceVector": {
+      "estrutura": 8.0,
+      "representacao": 4.0,
+      "poder": 92.0,
+      "imigracao": 78.0,
+      "geopolitica": 80.0,
+      "soberania": 84.0,
+      "economia": 86.0,
+      "controle": 90.0,
+      "comercio": 88.0,
+      "religiao": 42.0,
+      "moral": 22.0,
+      "ecologia": 24.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 76.0,
+      "poder": 46.0,
+      "imigracao": 58.0,
+      "geopolitica": 52.0,
+      "soberania": 82.0,
+      "economia": 92.0,
+      "controle": 88.0,
+      "comercio": 84.0,
+      "religiao": 36.0,
+      "moral": 38.0,
+      "ecologia": 32.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "A União Socialista Árabe (1962–1977), criada por Gamal Abdel Nasser, prometia \"socialismo árabe democrático\", unidade pan-árabe e emancipação popular. Na prática, consolidou ditadura militar-burocrática de partido único sustentada pelo aparelho de segurança (Mukhabarat), censura estatal e repressão severa tanto à Irmandade Muçulmana quanto a comunistas independentes. Nacionalizou bancos, indústrias e o Canal de Suez, aliando forte planejamento estatal a guerras regionais e socialismo autoritário.",
+      "en": "The Arab Socialist Union (1962–1977), created by Gamal Abdel Nasser, promised \"democratic Arab socialism,\" pan-Arab unity, and popular emancipation. In practice, it entrenched a one-party military-bureaucratic dictatorship backed by the Mukhabarat security apparatus, state censorship, and harsh repression of both the Muslim Brotherhood and independent communists. It nationalized banks, industry, and the Suez Canal, pairing rigid state planning with regional warfare."
+    },
+    "evidence": [
+      {
+        "title": "Gamal Abdel Nasser — Arab Socialist Union",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Gamal-Abdel-Nasser"
+      },
+      {
+        "title": "Egypt — The Nasser Regime",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Egypt/The-republic"
+      }
+    ]
+  },
+  {
+    "id": "baath-iraquiano",
+    "practiceVector": {
+      "estrutura": 4.0,
+      "representacao": 1.0,
+      "poder": 98.0,
+      "imigracao": 84.0,
+      "geopolitica": 95.0,
+      "soberania": 88.0,
+      "economia": 82.0,
+      "controle": 88.0,
+      "comercio": 86.0,
+      "religiao": 48.0,
+      "moral": 18.0,
+      "ecologia": 14.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 72.0,
+      "poder": 48.0,
+      "imigracao": 62.0,
+      "geopolitica": 66.0,
+      "soberania": 90.0,
+      "economia": 90.0,
+      "controle": 88.0,
+      "comercio": 82.0,
+      "religiao": 64.0,
+      "moral": 42.0,
+      "ecologia": 26.0,
+      "tecnociencia": 80.0
+    },
+    "practiceSummary": {
+      "pt": "Sob o lema \"Unidade, Liberdade e Socialismo\", o Partido Baath iraquiano (1968–2003), dominado por Saddam Hussein, instalou uma ditadura totalitária personalista marcada por vigilância policial massiva, expurgos internos (1979), genocídio contra os curdos (Campanha Anfal e uso de armas químicas em Halabja) e guerras devastadoras contra o Irã (1980–1988) e o Kuwait (1990). Na economia, estatizou o petróleo e subsidiou serviços básicos enquanto militarizava o Estado e depois instrumentalizava a religião na Campanha da Fé.",
+      "en": "Under the slogan \"Unity, Freedom, and Socialism,\" the Iraqi Baath Party (1968–2003), dominated by Saddam Hussein, imposed a personalist totalitarian dictatorship marked by pervasive police surveillance, internal purges (1979), genocide against Kurds (the Anfal campaign and chemical attacks at Halabja), and devastating wars against Iran (1980–1988) and Kuwait (1990). It nationalized oil and funded basic services while heavily militarizing the state and later instrumentalizing religion."
+    },
+    "evidence": [
+      {
+        "title": "Baath Party — Iraq and Syria",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Baath-Party"
+      },
+      {
+        "title": "Saddam Hussein — Baathist Dictatorship",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Saddam-Hussein"
+      }
+    ]
+  },
+  {
+    "id": "baath-siriano",
+    "practiceVector": {
+      "estrutura": 3.0,
+      "representacao": 1.0,
+      "poder": 98.5,
+      "imigracao": 82.0,
+      "geopolitica": 90.0,
+      "soberania": 84.0,
+      "economia": 76.0,
+      "controle": 86.0,
+      "comercio": 84.0,
+      "religiao": 56.0,
+      "moral": 14.0,
+      "ecologia": 20.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 16.0,
+      "representacao": 70.0,
+      "poder": 48.0,
+      "imigracao": 60.0,
+      "geopolitica": 68.0,
+      "soberania": 88.0,
+      "economia": 88.0,
+      "controle": 86.0,
+      "comercio": 80.0,
+      "religiao": 68.0,
+      "moral": 38.0,
+      "ecologia": 26.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "No poder de 1963 a 2024, o Baath sírio da dinastia Assad combinou retórica socialista pan-árabe e secular com uma autocracia hereditária baseada em múltiplas agências de inteligência (Mukhabarat) e lealdade militar-sectária. Esmagou opositores no massacre de Hama (1982) e na guerra civil pós-2011 com bombardeios em massa e tortura sistemática, mantendo controle dirigista sobre a economia coexistindo com redes de capitalismo de compadrio ligadas ao regime.",
+      "en": "In power from 1963 to 2024, the Syrian Baath Party under the Assad dynasty combined pan-Arab socialist and secular rhetoric with a hereditary autocracy anchored by overlapping intelligence agencies (Mukhabarat) and military-sectarian loyalty. It crushed dissent in the 1982 Hama massacre and the post-2011 civil war through mass bombardment and systematic torture, pairing state-directed economic control with regime-linked crony capitalism."
+    },
+    "evidence": [
+      {
+        "title": "Baath Party — Rule in Syria",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Baath-Party"
+      },
+      {
+        "title": "Hafez al-Assad and the Syrian Baathist State",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Hafez-al-Assad"
+      }
+    ]
+  },
+  {
+    "id": "casa-pahlavi",
+    "practiceVector": {
+      "estrutura": 6.0,
+      "representacao": 6.0,
+      "poder": 88.0,
+      "imigracao": 72.0,
+      "geopolitica": 86.0,
+      "soberania": 70.0,
+      "economia": 58.0,
+      "controle": 80.0,
+      "comercio": 54.0,
+      "religiao": 66.0,
+      "moral": 44.0,
+      "ecologia": 20.0,
+      "tecnociencia": 86.0
+    },
+    "rhetoricVector": {
+      "estrutura": 10.0,
+      "representacao": 42.0,
+      "poder": 64.0,
+      "imigracao": 68.0,
+      "geopolitica": 76.0,
+      "soberania": 76.0,
+      "economia": 54.0,
+      "controle": 74.0,
+      "comercio": 48.0,
+      "religiao": 62.0,
+      "moral": 56.0,
+      "ecologia": 28.0,
+      "tecnociencia": 90.0
+    },
+    "practiceSummary": {
+      "pt": "A dinastia Pahlavi (1925–1979) promoveu rápida secularização, educação moderna, reforma agrária, sufrágio feminino (Revolução Branca de 1963) e forte industrialização apoiada por receitas petrolíferas e aliança estratégica com os EUA. Em contrapartida, anulou a democracia constitucional após o golpe de 1953 contra Mossadegh, governou por autocracia real e utilizou a polícia secreta SAVAK para censura, prisão política e tortura sistemática da oposição secular e religiosa.",
+      "en": "The Pahlavi dynasty (1925–1979) drove rapid secularization, modern education, land reform, women’s suffrage (the 1963 White Revolution), and oil-fueled industrialization backed by a strategic U.S. alliance. Yet it dismantled constitutional democracy after the 1953 coup against Mossadegh, ruled through royal autocracy, and used the SAVAK secret police for censorship, political imprisonment, and systematic torture of both secular and religious opponents."
+    },
+    "evidence": [
+      {
+        "title": "Pahlavi Dynasty — History of Iran (1925–1979)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Pahlavi-dynasty"
+      },
+      {
+        "title": "Mohammad Reza Shah Pahlavi",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Mohammad-Reza-Shah-Pahlavi"
+      }
+    ]
+  },
+  {
+    "id": "partido-rastakhiz",
+    "practiceVector": {
+      "estrutura": 6.0,
+      "representacao": 1.5,
+      "poder": 94.0,
+      "imigracao": 76.0,
+      "geopolitica": 84.0,
+      "soberania": 78.0,
+      "economia": 66.0,
+      "controle": 92.0,
+      "comercio": 68.0,
+      "religiao": 72.0,
+      "moral": 44.0,
+      "ecologia": 22.0,
+      "tecnociencia": 80.0
+    },
+    "rhetoricVector": {
+      "estrutura": 10.0,
+      "representacao": 52.0,
+      "poder": 64.0,
+      "imigracao": 72.0,
+      "geopolitica": 76.0,
+      "soberania": 82.0,
+      "economia": 60.0,
+      "controle": 80.0,
+      "comercio": 64.0,
+      "religiao": 68.0,
+      "moral": 56.0,
+      "ecologia": 28.0,
+      "tecnociencia": 84.0
+    },
+    "practiceSummary": {
+      "pt": "Criado pelo Xá em 1975 sob o lema \"Revolução do Xá e do Povo\", o Partido Rastakhiz impôs filiação compulsória a todos os cidadãos sob ameaça de exílio ou punição, extinguindo o bipartidarismo controlado anterior. Na prática, mobilizou brigadas de inspeção para uma brutal campanha \"anti-especulação\" com tabelamento de preços que prendeu e multou milhares de comerciantes do Bazar, além de confrontar o clero xiita, alienando aliados tradicionais e precipitando a Revolução de 1979.",
+      "en": "Created by the Shah in 1975 under the slogan \"Revolution of the Shah and the People,\" the Rastakhiz Party mandated compulsory membership under threat of exile or sanction, ending even controlled two-party politics. In practice, it deployed inspection squads in a harsh \"anti-profiteering\" price-control campaign that jailed and fined thousands of bazaar merchants while confronting the Shiite clergy, alienating core allies and hastening the 1979 Revolution."
+    },
+    "evidence": [
+      {
+        "title": "Iran — The Rastakhiz Party and Road to Revolution",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Iran/The-White-Revolution"
+      },
+      {
+        "title": "Resurgence Party (Rastakhiz)",
+        "institution": "Encyclopædia Iranica",
+        "year": 2024,
+        "url": "https://www.iranicaonline.org/"
+      }
+    ]
+  },
+  {
+    "id": "partido-democratico-republicano-coreia",
+    "practiceVector": {
+      "estrutura": 12.0,
+      "representacao": 10.0,
+      "poder": 92.0,
+      "imigracao": 80.0,
+      "geopolitica": 78.0,
+      "soberania": 66.0,
+      "economia": 42.0,
+      "controle": 78.0,
+      "comercio": 44.0,
+      "religiao": 62.0,
+      "moral": 14.0,
+      "ecologia": 16.0,
+      "tecnociencia": 78.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 56.0,
+      "poder": 72.0,
+      "imigracao": 76.0,
+      "geopolitica": 74.0,
+      "soberania": 74.0,
+      "economia": 36.0,
+      "controle": 68.0,
+      "comercio": 38.0,
+      "religiao": 62.0,
+      "moral": 22.0,
+      "ecologia": 22.0,
+      "tecnociencia": 82.0
+    },
+    "practiceSummary": {
+      "pt": "O Partido Democrático Republicano (1963–1980) sustentou a ditadura desenvolvimentista de Park Chung-hee. Combinou crédito estatal direcionado, planos quinquenais e apoio aos grandes conglomerados privados (chaebols) em um modelo exportador (baixo protecionismo relativo para insumos e exportação) que impulsionou o crescimento rápido. Na política, porém, instaurou a Constituição Yushin (1972), abolindo limites de mandato e usando a polícia secreta KCIA para reprimir oposição, sindicatos e estudantes.",
+      "en": "The Democratic Republican Party (1963–1980) anchored Park Chung-hee’s developmental dictatorship. It paired directed state credit, five-year plans, and backing for private conglomerates (chaebols) in an export-oriented growth model. Politically, however, it imposed the 1972 Yushin Constitution, eliminating term limits and relying on the KCIA secret police to violently suppress opposition leaders, labor unions, and student protesters."
+    },
+    "evidence": [
+      {
+        "title": "Park Chung-hee and the Yushin Constitution",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Park-Chung-Hee"
+      },
+      {
+        "title": "South Korea — Economic Development under Authoritarian Rule",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/south-korea"
+      }
+    ]
+  },
+  {
+    "id": "partido-nacional-africa-do-sul-apartheid",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 10.0,
+      "poder": 93.0,
+      "imigracao": 96.0,
+      "geopolitica": 88.0,
+      "soberania": 88.0,
+      "economia": 46.0,
+      "controle": 68.0,
+      "comercio": 78.0,
+      "religiao": 6.0,
+      "moral": 3.0,
+      "ecologia": 18.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 30.0,
+      "representacao": 48.0,
+      "poder": 74.0,
+      "imigracao": 94.0,
+      "geopolitica": 76.0,
+      "soberania": 88.0,
+      "economia": 40.0,
+      "controle": 60.0,
+      "comercio": 74.0,
+      "religiao": 6.0,
+      "moral": 4.0,
+      "ecologia": 22.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "No poder de 1948 a 1994, o Partido Nacional usava eleições competitivas apenas para a minoria branca enquanto privava a maioria negra de direitos políticos e cidadania plena via sistema do apartheid e bantustões. Embora defendesse \"desenvolvimento separado\" em retórica oficial, na prática impôs segregação racial total, leis de passe, remoções forçadas, detenção sem julgamento e violência policial letal (Sharpeville, Soweto), além de guerras regionais de desestabilização em Angola e Namíbia.",
+      "en": "In power from 1948 to 1994, the National Party held competitive elections exclusively for the white minority while disenfranchising the Black majority through apartheid and bantustans. Though officially framed as \"separate development,\" in practice it enforced total racial segregation, pass laws, forced removals, detention without trial, and lethal police violence (Sharpeville, Soweto), alongside regional destabilization wars in Angola and Namibia."
+    },
+    "evidence": [
+      {
+        "title": "National Party (South Africa) and Apartheid",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/National-Party-political-party-South-Africa"
+      },
+      {
+        "title": "Apartheid — System of Racial Segregation",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/apartheid"
+      }
+    ]
+  },
+  {
+    "id": "rhodesian-front",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 12.0,
+      "poder": 86.0,
+      "imigracao": 92.0,
+      "geopolitica": 82.0,
+      "soberania": 76.0,
+      "economia": 30.0,
+      "controle": 52.0,
+      "comercio": 72.0,
+      "religiao": 24.0,
+      "moral": 8.0,
+      "ecologia": 30.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 54.0,
+      "poder": 68.0,
+      "imigracao": 88.0,
+      "geopolitica": 70.0,
+      "soberania": 80.0,
+      "economia": 24.0,
+      "controle": 42.0,
+      "comercio": 66.0,
+      "religiao": 22.0,
+      "moral": 10.0,
+      "ecologia": 32.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "O Rhodesian Front (1962–1980), de Ian Smith, proclamou a Declaração Unilateral de Independência (1965) alegando defender padrões \"civilizacionais e cristãos\" e meritocracia eleitoral. Na prática, preservou o domínio da minoria branca (<5% da população) sobre terras, economia e Parlamento mediante restrições censitárias raciais, leis de segurança draconianas e contra-insurgência severa na Guerra do Mato da Rodésia, enfrentando sanções internacionais até o Acordo de Lancaster House.",
+      "en": "Ian Smith’s Rhodesian Front (1962–1980) issued the 1965 Unilateral Declaration of Independence claiming to defend \"Western Christian civilization\" and qualified franchise standards. In practice, it entrenched white minority rule (<5% of the population) over land, economy, and Parliament through racialized property franchises, draconian security laws, and harsh counter-insurgency in the Rhodesian Bush War, enduring international sanctions until the Lancaster House Agreement."
+    },
+    "evidence": [
+      {
+        "title": "Ian Smith and the Rhodesian Front",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ian-Smith"
+      },
+      {
+        "title": "Zimbabwe — Rhodesia and UDI (1965–1980)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Zimbabwe/The-UDI-era"
+      }
+    ]
+  },
+  {
+    "id": "lega-nord",
+    "practiceVector": {
+      "estrutura": 84.0,
+      "representacao": 78.0,
+      "poder": 64.0,
+      "imigracao": 88.0,
+      "geopolitica": 44.0,
+      "soberania": 62.0,
+      "economia": 32.0,
+      "controle": 30.0,
+      "comercio": 66.0,
+      "religiao": 34.0,
+      "moral": 28.0,
+      "ecologia": 38.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 94.0,
+      "representacao": 84.0,
+      "poder": 60.0,
+      "imigracao": 90.0,
+      "geopolitica": 42.0,
+      "soberania": 66.0,
+      "economia": 26.0,
+      "controle": 24.0,
+      "comercio": 68.0,
+      "religiao": 32.0,
+      "moral": 26.0,
+      "ecologia": 40.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "A Lega Nord (1991–2018), fundada por Umberto Bossi, construiu sua identidade na retórica separatista da \"Padânia\" e na crítica ao centralismo fiscal de Roma. No poder em coalizões com Berlusconi (1994, 2001–2006, 2008–2011), moderou o secessionismo em favor de federalismo fiscal parcial, endureceu rigorosamente a política migratória (Lei Bossi-Fini de 2002) e manteve perfil parlamentar conservador e pró-pequenas empresas do Norte.",
+      "en": "Lega Nord (1991–2018), founded by Umberto Bossi, built its identity around Padanian separatism and attacks on Rome’s fiscal centralism. In coalition governments under Berlusconi (1994, 2001–2006, 2008–2011), it traded secessionism for partial fiscal federalism, sharply tightened immigration law (the 2002 Bossi-Fini Law), and maintained a conservative, small-business-friendly parliamentary record in Northern Italy."
+    },
+    "evidence": [
+      {
+        "title": "League (Lega Nord) — Italian Political Party",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Northern-League"
+      },
+      {
+        "title": "Chapel Hill Expert Survey (CHES) — Italy Historical Series",
+        "institution": "University of North Carolina at Chapel Hill",
+        "year": 2024,
+        "url": "https://www.chesdata.eu/"
+      }
+    ]
+  },
+  {
+    "id": "refah-partisi",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 60.0,
+      "poder": 60.0,
+      "imigracao": 52.0,
+      "geopolitica": 62.0,
+      "soberania": 68.0,
+      "economia": 52.0,
+      "controle": 62.0,
+      "comercio": 70.0,
+      "religiao": 14.0,
+      "moral": 14.0,
+      "ecologia": 32.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 70.0,
+      "poder": 52.0,
+      "imigracao": 46.0,
+      "geopolitica": 58.0,
+      "soberania": 74.0,
+      "economia": 68.0,
+      "controle": 74.0,
+      "comercio": 78.0,
+      "religiao": 6.0,
+      "moral": 10.0,
+      "ecologia": 36.0,
+      "tecnociencia": 62.0
+    },
+    "practiceSummary": {
+      "pt": "O Partido do Bem-Estar (Refah Partisi, 1983–1998), liderado por Necmettin Erbakan, fez campanha com a plataforma islamista \"Ordem Justa\" (Adil Düzen), prometendo fim dos juros bancários e ruptura com o Ocidente. No governo de coalizão (1996–1997), porém, não aboliu o sistema bancário nem a OTAN, adotando pragmática gestão fiscal enquanto estreitava laços com países muçulmanos (grupo D-8) e ampliava a presença religiosa na esfera pública até o memorando militar de 1997 e sua dissolução judicial em 1998.",
+      "en": "The Welfare Party (Refah Partisi, 1983–1998), led by Necmettin Erbakan, campaigned on the Islamist \"Just Order\" (Adil Düzen) platform promising an interest-free economy and a break from the West. In coalition government (1996–1997), however, it left the banking system and NATO intact, governing pragmatically while deepening ties with Muslim-majority states (D-8) and expanding religion in public life until the 1997 military memorandum and its 1998 judicial ban."
+    },
+    "evidence": [
+      {
+        "title": "Necmettin Erbakan and the Welfare Party (Refah)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Necmettin-Erbakan"
+      },
+      {
+        "title": "Refah Partisi (The Welfare Party) and Others v. Turkey",
+        "institution": "European Court of Human Rights (HUDOC)",
+        "year": 2003,
+        "url": "https://hudoc.echr.coe.int/eng?i=001-60936"
+      }
+    ]
+  }
+]

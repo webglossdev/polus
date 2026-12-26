@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "optimates-roma",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 20,
+      "poder": 84,
+      "imigracao": 84,
+      "geopolitica": 92,
+      "soberania": 80,
+      "economia": 18,
+      "controle": 28,
+      "comercio": 56,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 36,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 42,
+      "poder": 68,
+      "imigracao": 86,
+      "geopolitica": 88,
+      "soberania": 78,
+      "economia": 20,
+      "controle": 26,
+      "comercio": 52,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 38,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Defendeu a hegemonia senatorial e a grande propriedade agrária recorrendo a violência política, às proscrições e à ditadura de Sula e à eliminação de tribunos reformistas, contradizendo o discurso de preservação da libertas republicana.",
+      "en": "Defended senatorial hegemony and large landed estates through political violence, Sulla’s dictatorship and proscriptions, and the murder of reformist tribunes, contradicting its rhetoric of preserving republican libertas."
+    },
+    "evidence": [
+      {
+        "title": "Optimates and Populares — Roman Republic political factions",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Optimates-and-Populares"
+      },
+      {
+        "title": "Optimates — Roman aristocratic faction",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Optimates"
+      }
+    ]
+  },
+  {
+    "id": "populares-roma",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 35,
+      "poder": 72,
+      "imigracao": 58,
+      "geopolitica": 92,
+      "soberania": 74,
+      "economia": 56,
+      "controle": 66,
+      "comercio": 38,
+      "religiao": 18,
+      "moral": 32,
+      "ecologia": 42,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 68,
+      "poder": 48,
+      "imigracao": 52,
+      "geopolitica": 82,
+      "soberania": 70,
+      "economia": 62,
+      "controle": 64,
+      "comercio": 38,
+      "religiao": 20,
+      "moral": 38,
+      "ecologia": 42,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Aprovou leis agrárias, subsídios de trigo e extensão de cidadania itálica por meio de tribunos e assembleias, mas líderes como Mário, Cina e Júlio César recorreram a marchas militares, purgas e ditadura, esvaziando a promessa de soberania popular.",
+      "en": "Passed agrarian laws, grain subsidies, and Italian citizenship extensions through tribunes and assemblies, yet leaders such as Marius, Cinna, and Julius Caesar resorted to military marches, purges, and dictatorship, eroding their popular-sovereignty rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Optimates and Populares — Roman Republic political factions",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Optimates-and-Populares"
+      },
+      {
+        "title": "Populares — Roman political faction",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Populares"
+      }
+    ]
+  },
+  {
+    "id": "ordem-teutonica",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 12,
+      "poder": 88,
+      "imigracao": 78,
+      "geopolitica": 92,
+      "soberania": 66,
+      "economia": 62,
+      "controle": 76,
+      "comercio": 46,
+      "religiao": 2,
+      "moral": 14,
+      "ecologia": 30,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 18,
+      "poder": 65,
+      "imigracao": 68,
+      "geopolitica": 72,
+      "soberania": 52,
+      "economia": 58,
+      "controle": 70,
+      "comercio": 44,
+      "religiao": 1,
+      "moral": 10,
+      "ecologia": 32,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Sob votos monásticos de piedade e assistência hospitalar, construiu um Estado militarizado centralizado na Prússia e no Báltico baseado em conquista cruzada, cristianização compulsória e monopólios comerciais ligados à Hansa.",
+      "en": "Under monastic vows of piety and hospital charity, built a centralized militarized state in Prussia and the Baltic grounded in crusading conquest, forced Christianization, and commercial monopolies tied to the Hanseatic League."
+    },
+    "evidence": [
+      {
+        "title": "Teutonic Order — religious and military order",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Teutonic-Order"
+      },
+      {
+        "title": "State of the Teutonic Order",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/State_of_the_Teutonic_Order"
+      }
+    ]
+  },
+  {
+    "id": "ordem-dos-templarios",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 10,
+      "poder": 82,
+      "imigracao": 62,
+      "geopolitica": 90,
+      "soberania": 58,
+      "economia": 20,
+      "controle": 22,
+      "comercio": 20,
+      "religiao": 4,
+      "moral": 10,
+      "ecologia": 40,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 12,
+      "poder": 68,
+      "imigracao": 64,
+      "geopolitica": 78,
+      "soberania": 52,
+      "economia": 55,
+      "controle": 45,
+      "comercio": 34,
+      "religiao": 1,
+      "moral": 6,
+      "ecologia": 42,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Embora professasse votos de pobreza para proteger peregrinos, operou uma vasta rede transnacional de crédito, câmbio e depósitos para monarquias europeias, mantendo fortalezas e isenção jurisdicional direta sob o papado.",
+      "en": "Although professing vows of poverty to protect pilgrims, operated a vast transnational banking, credit, and deposit network for European monarchs while holding fortified commanderies exempt from local royal jurisdiction."
+    },
+    "evidence": [
+      {
+        "title": "Knights Templar — medieval Christian military order",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Knights-Templar"
+      },
+      {
+        "title": "Knights Templar — history and finances",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Knights_Templar"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-medici",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 14,
+      "poder": 82,
+      "imigracao": 50,
+      "geopolitica": 60,
+      "soberania": 58,
+      "economia": 28,
+      "controle": 54,
+      "comercio": 42,
+      "religiao": 16,
+      "moral": 20,
+      "ecologia": 24,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 48,
+      "poder": 52,
+      "imigracao": 46,
+      "geopolitica": 48,
+      "soberania": 54,
+      "economia": 30,
+      "controle": 46,
+      "comercio": 38,
+      "religiao": 12,
+      "moral": 16,
+      "ecologia": 26,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Preservou formalmente as magistraturas republicanas de Florença enquanto exercia domínio oligárquico de fato via patronagem bancária, manipulação eleitoral (accoppiatori) e exílio de rivais, culminando no Grão-Ducado hereditário da Toscana.",
+      "en": "Formally preserved Florence’s republican offices while exercising de facto dynastic oligarchy through banking patronage, rigged elections (accoppiatori), and exile of rivals, culminating in the hereditary Grand Duchy of Tuscany."
+    },
+    "evidence": [
+      {
+        "title": "Medici family — rulers of Florence and Tuscany",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Medici-family"
+      },
+      {
+        "title": "House of Medici",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Medici"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-tudor",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 16,
+      "poder": 89,
+      "imigracao": 86,
+      "geopolitica": 82,
+      "soberania": 82,
+      "economia": 34,
+      "controle": 66,
+      "comercio": 72,
+      "religiao": 10,
+      "moral": 10,
+      "ecologia": 30,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 38,
+      "poder": 62,
+      "imigracao": 82,
+      "geopolitica": 72,
+      "soberania": 78,
+      "economia": 32,
+      "controle": 58,
+      "comercio": 66,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 30,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Consolidou o absolutismo prático por meio da Câmara Estrelada, leis de traição, dissolução dos mosteiros e supremacia real sobre a Igreja da Inglaterra, mantendo o Parlamento como fórum consultivo e impulsionando o mercantilismo naval.",
+      "en": "Consolidated practical royal dominance through the Star Chamber, treason statutes, the dissolution of the monasteries, and royal supremacy over the Church of England, while using Parliament as a controlled forum and advancing naval mercantilism."
+    },
+    "evidence": [
+      {
+        "title": "House of Tudor — English royal dynasty",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/House-of-Tudor"
+      },
+      {
+        "title": "Tudor period — government and politics",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Tudor_period"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-habsburgo-espanha",
+    "practiceVector": {
+      "estrutura": 54,
+      "representacao": 12,
+      "poder": 88,
+      "imigracao": 94,
+      "geopolitica": 86,
+      "soberania": 82,
+      "economia": 44,
+      "controle": 78,
+      "comercio": 76,
+      "religiao": 2,
+      "moral": 6,
+      "ecologia": 30,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 12,
+      "poder": 74,
+      "imigracao": 92,
+      "geopolitica": 82,
+      "soberania": 84,
+      "economia": 42,
+      "controle": 72,
+      "comercio": 74,
+      "religiao": 1,
+      "moral": 5,
+      "ecologia": 32,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Embora proclamasse a monarquia católica universal, governou na prática uma monarquia composta fragmentada por fueros e Cortes regionais, sustentada pela Inquisição, pela expulsão dos mouriscos (1609), por monopólios coloniais e por repetidas bancarrotas.",
+      "en": "Although proclaiming a universal Catholic monarchy, in practice ruled a composite monarchy constrained by regional fueros and Cortes, enforced by the Inquisition, the 1609 expulsion of Moriscos, colonial trade monopolies, and repeated sovereign defaults."
+    },
+    "evidence": [
+      {
+        "title": "Habsburg Spain — political and imperial history",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Spain/The-rise-of-Spain"
+      },
+      {
+        "title": "Habsburg Spain",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Habsburg_Spain"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-bourbon-franca",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 8,
+      "poder": 90,
+      "imigracao": 88,
+      "geopolitica": 93,
+      "soberania": 92,
+      "economia": 46,
+      "controle": 84,
+      "comercio": 88,
+      "religiao": 2,
+      "moral": 8,
+      "ecologia": 30,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 12,
+      "poder": 72,
+      "imigracao": 84,
+      "geopolitica": 76,
+      "soberania": 90,
+      "economia": 42,
+      "controle": 78,
+      "comercio": 84,
+      "religiao": 2,
+      "moral": 6,
+      "ecologia": 32,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Erigiu o arquétipo do absolutismo de direito divino com Luís XIV: intendentes reais, cartas de selo (lettres de cachet), revogação do Édito de Nantes (1685) contra huguenotes, mercantilismo colbertista e guerras contínuas pela hegemonia europeia.",
+      "en": "Built the archetype of divine-right absolutism under Louis XIV: royal intendants, lettres de cachet, revocation of the Edict of Nantes (1685) targeting Huguenots, Colbertist mercantilism, and continuous wars for European hegemony."
+    },
+    "evidence": [
+      {
+        "title": "House of Bourbon — French royal dynasty",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/House-of-Bourbon"
+      },
+      {
+        "title": "Absolutism in France — Louis XIV",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Louis_XIV"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-orange",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 28,
+      "poder": 74,
+      "imigracao": 42,
+      "geopolitica": 84,
+      "soberania": 62,
+      "economia": 24,
+      "controle": 36,
+      "comercio": 26,
+      "religiao": 12,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 54,
+      "poder": 45,
+      "imigracao": 36,
+      "geopolitica": 68,
+      "soberania": 60,
+      "economia": 22,
+      "controle": 30,
+      "comercio": 22,
+      "religiao": 14,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Invocou liberdades provinciais e resistência à Espanha na Revolta Holandesa, mas na prática centralizou o comando militar e frequentemente expurgou opositores republicanos, como na execução de Oldenbarnevelt (1619) e no linchamento dos irmãos De Witt (1672).",
+      "en": "Invoked provincial liberties and resistance to Spain during the Dutch Revolt, yet in practice centralized military command and purged republican rivals, exemplified by the execution of Oldenbarnevelt (1619) and the killing of the De Witt brothers (1672)."
+    },
+    "evidence": [
+      {
+        "title": "House of Orange — Dutch dynastic house",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/House-of-Orange"
+      },
+      {
+        "title": "House of Orange-Nassau",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Orange-Nassau"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-osman",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 8,
+      "poder": 88,
+      "imigracao": 42,
+      "geopolitica": 91,
+      "soberania": 74,
+      "economia": 58,
+      "controle": 80,
+      "comercio": 48,
+      "religiao": 14,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 6,
+      "poder": 76,
+      "imigracao": 65,
+      "geopolitica": 86,
+      "soberania": 78,
+      "economia": 56,
+      "controle": 76,
+      "comercio": 50,
+      "religiao": 4,
+      "moral": 6,
+      "ecologia": 28,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Apesar da retórica de califado universal regido pela sharia, governou na prática um império multiétnico por meio de autonomia relativa dos millets, decretos seculares (kanun) e recrutamento devshirme, além de reformas modernizadoras no século XIX (Tanzimat).",
+      "en": "Despite universal caliphal rhetoric rooted in sharia, governed a multiethnic empire in practice through autonomous millets, secular sultanic law (kanun), devshirme assimilation, and nineteenth-century Tanzimat modernization reforms."
+    },
+    "evidence": [
+      {
+        "title": "Ottoman Empire — governance and House of Osman",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Ottoman-Empire"
+      },
+      {
+        "title": "Ottoman dynasty",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Ottoman_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "xogunato-tokugawa",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 5,
+      "poder": 93,
+      "imigracao": 96,
+      "geopolitica": 58,
+      "soberania": 88,
+      "economia": 46,
+      "controle": 84,
+      "comercio": 97,
+      "religiao": 22,
+      "moral": 20,
+      "ecologia": 52,
+      "tecnociencia": 26
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 8,
+      "poder": 68,
+      "imigracao": 92,
+      "geopolitica": 54,
+      "soberania": 82,
+      "economia": 42,
+      "controle": 74,
+      "comercio": 92,
+      "religiao": 18,
+      "moral": 14,
+      "ecologia": 50,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Sob o ideal neoconfucionista de paz benevolente, manteve controle social rigoroso pelo sistema de reféns sankin-kōtai, vigilância mútua (gonin-gumi), proibição brutal do cristianismo e fechamento comercial sakoku por mais de dois séculos.",
+      "en": "Under Neo-Confucian rhetoric of benevolent peace, enforced rigid social control via the sankin-kōtai hostage system, mutual surveillance (gonin-gumi), brutal persecution of Christianity, and strict sakoku commercial isolation for over two centuries."
+    },
+    "evidence": [
+      {
+        "title": "Tokugawa shogunate — Edo period government",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Tokugawa-shogunate"
+      },
+      {
+        "title": "Tokugawa shogunate",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-stuart",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 22,
+      "poder": 84,
+      "imigracao": 84,
+      "geopolitica": 72,
+      "soberania": 80,
+      "economia": 28,
+      "controle": 56,
+      "comercio": 78,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 32,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 12,
+      "poder": 72,
+      "imigracao": 82,
+      "geopolitica": 70,
+      "soberania": 82,
+      "economia": 26,
+      "controle": 52,
+      "comercio": 76,
+      "religiao": 3,
+      "moral": 6,
+      "ecologia": 32,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Proclamou o direito divino dos reis e a prerrogativa real absoluta sob Jaime I e Carlos I, impondo impostos sem Parlamento e repressão religiosa, mas a resistência armada levou à Guerra Civil, à Revolução Gloriosa e à consolidação da monarquia parlamentar.",
+      "en": "Proclaimed the divine right of kings and royal prerogative under James I and Charles I, imposing non-parliamentary taxes and religious coercion, until armed resistance triggered the Civil War, the Glorious Revolution, and parliamentary supremacy."
+    },
+    "evidence": [
+      {
+        "title": "House of Stuart — Scottish and British dynasty",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/House-of-Stuart"
+      },
+      {
+        "title": "House of Stuart",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Stuart"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-braganca",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 28,
+      "poder": 76,
+      "imigracao": 74,
+      "geopolitica": 68,
+      "soberania": 72,
+      "economia": 34,
+      "controle": 58,
+      "comercio": 74,
+      "religiao": 12,
+      "moral": 10,
+      "ecologia": 36,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 42,
+      "poder": 60,
+      "imigracao": 74,
+      "geopolitica": 64,
+      "soberania": 74,
+      "economia": 32,
+      "controle": 54,
+      "comercio": 70,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 36,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Restaurou a independência portuguesa em 1640 e transitou do despotismo esclarecido pombalino — marcado pela expulsão dos jesuítas e por monopólios estatais — para uma monarquia constitucional censitária no século XIX, mantendo exploração colonial.",
+      "en": "Restored Portuguese independence in 1640 and shifted from Pombaline enlightened despotism—marked by the expulsion of the Jesuits and state monopolies—to a limited constitutional monarchy in the nineteenth century while sustaining colonial extraction."
+    },
+    "evidence": [
+      {
+        "title": "House of Braganza — Portuguese and Brazilian dynasty",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/House-of-Braganca"
+      },
+      {
+        "title": "House of Braganza",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Braganza"
+      }
+    ]
+  },
+  {
+    "id": "dinastia-qing",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 6,
+      "poder": 91,
+      "imigracao": 85,
+      "geopolitica": 70,
+      "soberania": 76,
+      "economia": 40,
+      "controle": 56,
+      "comercio": 90,
+      "religiao": 14,
+      "moral": 6,
+      "ecologia": 40,
+      "tecnociencia": 32
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 10,
+      "poder": 64,
+      "imigracao": 60,
+      "geopolitica": 62,
+      "soberania": 78,
+      "economia": 38,
+      "controle": 52,
+      "comercio": 86,
+      "religiao": 12,
+      "moral": 5,
+      "ecologia": 42,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Sob a retórica confucionista do Mandato do Céu e da harmonia paternal, impôs domínio étnico manchu por meio do edito da trança, guarnições dos Oito Estandartes, inquisição literária, comércio restrito em Cantão e repressão massiva de rebeliões.",
+      "en": "Under Confucian rhetoric of the Mandate of Heaven and paternal harmony, enforced Manchu ethnic dominance via the queue edict, Eight Banners garrisons, literary inquisition, restricted Canton trade, and massive suppression of rebellions."
+    },
+    "evidence": [
+      {
+        "title": "Qing dynasty — imperial China (1644–1911/12)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Qing-dynasty"
+      },
+      {
+        "title": "Qing dynasty",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-hohenzollern",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 84,
+      "geopolitica": 90,
+      "soberania": 82,
+      "economia": 46,
+      "controle": 60,
+      "comercio": 78,
+      "religiao": 16,
+      "moral": 10,
+      "ecologia": 26,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 38,
+      "poder": 64,
+      "imigracao": 80,
+      "geopolitica": 78,
+      "soberania": 80,
+      "economia": 44,
+      "controle": 54,
+      "comercio": 74,
+      "religiao": 14,
+      "moral": 8,
+      "ecologia": 26,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "A retórica iluminista de Frederico II e a fachada constitucional do Reichstag ocultaram um Estado prussiano altamente militarizado, sustentado pelo sufrágio de três classes, pela Kulturkampf anticatólica e pelas leis antissocialistas de Bismarck.",
+      "en": "Frederick II’s Enlightenment rhetoric and the Reichstag’s constitutional facade masked a deeply militarized Prussian-dominated state anchored by three-class voting, Bismarck’s anti-Catholic Kulturkampf, and Anti-Socialist Laws."
+    },
+    "evidence": [
+      {
+        "title": "Hohenzollern dynasty — Prussia and German Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Hohenzollern-dynasty"
+      },
+      {
+        "title": "House of Hohenzollern",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Hohenzollern"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-hanover",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 52,
+      "poder": 62,
+      "imigracao": 70,
+      "geopolitica": 74,
+      "soberania": 54,
+      "economia": 16,
+      "controle": 18,
+      "comercio": 12,
+      "religiao": 10,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 70,
+      "poder": 38,
+      "imigracao": 64,
+      "geopolitica": 48,
+      "soberania": 50,
+      "economia": 14,
+      "controle": 15,
+      "comercio": 10,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 26,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Consolidou o parlamentarismo britânico, o livre-comércio pós-1846 e a Revolução Industrial, mas conviveu com sufrágio censitário restrito por décadas, repressão interna (como Peterloo) e expansão imperial militarizada na Ásia e na África.",
+      "en": "Consolidated British parliamentarism, post-1846 free trade, and industrialization, yet operated alongside a restricted franchise for decades, domestic coercion (such as Peterloo), and militarized imperial expansion across Asia and Africa."
+    },
+    "evidence": [
+      {
+        "title": "House of Hanover — British royal dynasty",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/House-of-Hanover"
+      },
+      {
+        "title": "House of Hanover",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Hanover"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-romanov",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 8,
+      "poder": 90,
+      "imigracao": 86,
+      "geopolitica": 82,
+      "soberania": 82,
+      "economia": 52,
+      "controle": 68,
+      "comercio": 70,
+      "religiao": 4,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 20,
+      "poder": 74,
+      "imigracao": 82,
+      "geopolitica": 76,
+      "soberania": 82,
+      "economia": 48,
+      "controle": 64,
+      "comercio": 68,
+      "religiao": 2,
+      "moral": 8,
+      "ecologia": 30,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Sob o lema Ortodoxia, Autocracia e Nacionalidade, apoiou-se na polícia secreta Okhrana, na russificação forçada e em pogroms; mesmo após conceder a Duma em 1906, Nicolau II dissolveu legislaturas e governou por decretos de exceção.",
+      "en": "Under the doctrine of Orthodoxy, Autocracy, and Nationality, relied on the Okhrana secret police, forced Russification, and pogroms; even after creating the Duma in 1906, Nicholas II dissolved assemblies and ruled by emergency decree."
+    },
+    "evidence": [
+      {
+        "title": "Romanov dynasty — imperial Russia",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Romanov-dynasty"
+      },
+      {
+        "title": "House of Romanov",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Romanov"
+      }
+    ]
+  },
+  {
+    "id": "dinastia-cajar",
+    "practiceVector": {
+      "estrutura": 42,
+      "representacao": 8,
+      "poder": 84,
+      "imigracao": 64,
+      "geopolitica": 70,
+      "soberania": 38,
+      "economia": 26,
+      "controle": 52,
+      "comercio": 34,
+      "religiao": 4,
+      "moral": 6,
+      "ecologia": 30,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 8,
+      "poder": 76,
+      "imigracao": 68,
+      "geopolitica": 78,
+      "soberania": 85,
+      "economia": 28,
+      "controle": 56,
+      "comercio": 72,
+      "religiao": 2,
+      "moral": 6,
+      "ecologia": 32,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Reivindicou soberania xiita absoluta e defesa da Pérsia, mas na prática governou um Estado tribal descentralizado, cedeu monopólios amplos a Rússia e Grã-Bretanha (como tabaco e petróleo) e reprimiu a Revolução Constitucional de 1906.",
+      "en": "Claimed absolute Shi’a sovereignty and defense of Persia, yet in practice presided over a decentralized tribal state, granted sweeping monopolies to Russia and Britain (tobacco and oil concessions), and suppressed the 1906 Constitutional Revolution."
+    },
+    "evidence": [
+      {
+        "title": "Qajar dynasty — Iran (1794–1925)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Qajar-dynasty"
+      },
+      {
+        "title": "Qajar dynasty",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Qajar_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-habsburgo",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 30,
+      "poder": 74,
+      "imigracao": 68,
+      "geopolitica": 74,
+      "soberania": 72,
+      "economia": 38,
+      "controle": 46,
+      "comercio": 72,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 38,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 44,
+      "poder": 64,
+      "imigracao": 58,
+      "geopolitica": 68,
+      "soberania": 74,
+      "economia": 36,
+      "controle": 42,
+      "comercio": 70,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 38,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Após o Compromisso de 1867 (Ausgleich), operou uma Monarquia Dual descentralizada com parlamentos distintos em Viena e Budapeste, combinando sufrágio masculino na Áustria (1907) com magiarização forçada na Hungria e decretos emergenciais na Primeira Guerra.",
+      "en": "Following the 1867 Ausgleich, operated as a decentralized Dual Monarchy with separate parliaments in Vienna and Budapest, pairing 1907 Austrian universal male suffrage with Magyarization in Hungary and emergency wartime decrees."
+    },
+    "evidence": [
+      {
+        "title": "Austria-Hungary — Dual Monarchy (1867–1918)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Austria-Hungary"
+      },
+      {
+        "title": "Austria-Hungary",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-bonaparte",
+    "practiceVector": {
+      "estrutura": 4,
+      "representacao": 14,
+      "poder": 89,
+      "imigracao": 76,
+      "geopolitica": 92,
+      "soberania": 82,
+      "economia": 42,
+      "controle": 64,
+      "comercio": 74,
+      "religiao": 52,
+      "moral": 16,
+      "ecologia": 22,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 52,
+      "poder": 48,
+      "imigracao": 68,
+      "geopolitica": 74,
+      "soberania": 78,
+      "economia": 40,
+      "controle": 58,
+      "comercio": 70,
+      "religiao": 56,
+      "moral": 22,
+      "ecologia": 22,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Invocou soberania popular por plebiscitos, meritocracia e o Código Civil, mas governou por meio de centralização prefetoral unitária, censura de imprensa, polícia secreta de Fouché, recrutamento em massa e guerras continentais de conquista.",
+      "en": "Invoked popular sovereignty through plebiscites, meritocracy, and the Civil Code, yet ruled through strict prefectural centralization, press censorship, Fouché’s secret police, mass conscription, and continental wars of conquest."
+    },
+    "evidence": [
+      {
+        "title": "Napoleon I — First French Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Napoleon-I"
+      },
+      {
+        "title": "House of Bonaparte",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/House_of_Bonaparte"
+      }
+    ]
+  },
+  {
+    "id": "jacobinos",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 14,
+      "poder": 94,
+      "imigracao": 72,
+      "geopolitica": 88,
+      "soberania": 86,
+      "economia": 74,
+      "controle": 89,
+      "comercio": 86,
+      "religiao": 80,
+      "moral": 40,
+      "ecologia": 28,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 82,
+      "poder": 28,
+      "imigracao": 58,
+      "geopolitica": 64,
+      "soberania": 82,
+      "economia": 66,
+      "controle": 64,
+      "comercio": 72,
+      "religiao": 76,
+      "moral": 56,
+      "ecologia": 30,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Proclamou direitos universais e a Constituição democrática de 1793, mas no poder suspendeu garantias, instituiu o Comitê de Salvação Pública, a Lei dos Suspeitos, o Terror, a censura e o controle de preços (Lei do Máximo), esmagando revoltas federalistas.",
+      "en": "Proclaimed universal rights and the democratic Constitution of 1793, yet in power suspended guarantees, installed the Committee of Public Safety, the Law of Suspects, the Reign of Terror, censorship, and Maximum price controls while crushing federalist revolts."
+    },
+    "evidence": [
+      {
+        "title": "Jacobin Club — Reign of Terror",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Jacobin-Club"
+      },
+      {
+        "title": "Reign of Terror — Committee of Public Safety",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Reign_of_Terror"
+      }
+    ]
+  },
+  {
+    "id": "partido-federalista-eua",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 34,
+      "poder": 76,
+      "imigracao": 82,
+      "geopolitica": 74,
+      "soberania": 68,
+      "economia": 28,
+      "controle": 58,
+      "comercio": 60,
+      "religiao": 24,
+      "moral": 8,
+      "ecologia": 24,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 55,
+      "representacao": 50,
+      "poder": 36,
+      "imigracao": 68,
+      "geopolitica": 58,
+      "soberania": 64,
+      "economia": 24,
+      "controle": 35,
+      "comercio": 52,
+      "religiao": 22,
+      "moral": 8,
+      "ecologia": 26,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Defendeu ordem constitucional e estabilidade comercial, mas no governo promulgou as Leis de Estrangeiros e Sedição (1798) contra críticos políticos, criou o Banco dos EUA e assumiu dívidas estaduais para fortalecer a União centralizada.",
+      "en": "Championed constitutional order and commercial stability, yet in office enacted the Alien and Sedition Acts (1798) to criminalize critics, established the Bank of the United States, and assumed state debts to consolidate central federal power."
+    },
+    "evidence": [
+      {
+        "title": "Federalist Party — early United States history",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Federalist-Party"
+      },
+      {
+        "title": "Alien and Sedition Acts (1798)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Alien_and_Sedition_Acts"
+      }
+    ]
+  },
+  {
+    "id": "partido-liberal-vitoriano",
+    "practiceVector": {
+      "estrutura": 54,
+      "representacao": 64,
+      "poder": 46,
+      "imigracao": 46,
+      "geopolitica": 54,
+      "soberania": 36,
+      "economia": 24,
+      "controle": 16,
+      "comercio": 6,
+      "religiao": 34,
+      "moral": 12,
+      "ecologia": 30,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 72,
+      "poder": 24,
+      "imigracao": 40,
+      "geopolitica": 24,
+      "soberania": 28,
+      "economia": 22,
+      "controle": 12,
+      "comercio": 4,
+      "religiao": 38,
+      "moral": 14,
+      "ecologia": 32,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Cumpriu a agenda de livre-comércio radical (baixas tarifas), austeridade e reformas eleitorais, mas sob o lema Paz, Economia e Reforma promoveu intervenções armadas como o bombardeio de Alexandria (1882), a ocupação do Egito e leis coercitivas na Irlanda.",
+      "en": "Delivered radical free trade (near-zero tariffs), fiscal retrenchment, and electoral reforms, yet under the slogan Peace, Retrenchment, and Reform carried out military interventions including the 1882 bombardment of Alexandria, occupation of Egypt, and Irish coercion acts."
+    },
+    "evidence": [
+      {
+        "title": "Liberal Party — British Victorian politics",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Liberal-Party-political-party-United-Kingdom"
+      },
+      {
+        "title": "William Ewart Gladstone — foreign and domestic policy",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/William_Ewart_Gladstone"
+      }
+    ]
+  },
+  {
+    "id": "partido-conservador-vitoriano",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 50,
+      "poder": 72,
+      "imigracao": 74,
+      "geopolitica": 80,
+      "soberania": 66,
+      "economia": 26,
+      "controle": 34,
+      "comercio": 28,
+      "religiao": 6,
+      "moral": 6,
+      "ecologia": 32,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 32,
+      "poder": 76,
+      "imigracao": 76,
+      "geopolitica": 82,
+      "soberania": 68,
+      "economia": 24,
+      "controle": 28,
+      "comercio": 62,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 34,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Defensor retórico da aristocracia fundiária, do protecionismo agrário e da ordem tradicional, na prática revogou as Corn Laws (1846) sob Peel e aprovou a Reforma Eleitoral de 1867 e legislação fabril/sanitária paternalista sob Disraeli.",
+      "en": "Rhetorically committed to the landed aristocracy, agricultural protectionism, and traditional order, in practice repealed the Corn Laws (1846) under Peel and enacted the 1867 Second Reform Act plus paternalistic factory and public-health reforms under Disraeli."
+    },
+    "evidence": [
+      {
+        "title": "Conservative Party — Victorian era",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Conservative-Party-political-party-United-Kingdom"
+      },
+      {
+        "title": "Corn Laws — repeal of 1846",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Corn_Laws"
+      }
+    ]
+  },
+  {
+    "id": "liberais-italianos-giolitti",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 56,
+      "poder": 54,
+      "imigracao": 62,
+      "geopolitica": 66,
+      "soberania": 58,
+      "economia": 52,
+      "controle": 60,
+      "comercio": 70,
+      "religiao": 68,
+      "moral": 30,
+      "ecologia": 34,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 80,
+      "poder": 30,
+      "imigracao": 56,
+      "geopolitica": 40,
+      "soberania": 52,
+      "economia": 48,
+      "controle": 54,
+      "comercio": 64,
+      "religiao": 72,
+      "moral": 34,
+      "ecologia": 34,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Ampliou o sufrágio masculino (1912), manteve neutralidade estatal em greves e estatizou ferrovias, mas combinou o liberalismo parlamentar com clientelismo eleitoral (trasformismo), repressão policial no Sul e a conquista colonial da Líbia (1911–1912).",
+      "en": "Expanded male suffrage (1912), kept state neutrality in strikes, and nationalized railways, yet combined parliamentary liberalism with systematic electoral clientelism (trasformismo), southern police repression, and the colonial conquest of Libya (1911–1912)."
+    },
+    "evidence": [
+      {
+        "title": "Giovanni Giolitti — prime minister of Italy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Giovanni-Giolitti"
+      },
+      {
+        "title": "Italo-Turkish War (1911–1912)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+      }
+    ]
+  },
+  {
+    "id": "partido-radical-franca",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 72,
+      "poder": 48,
+      "imigracao": 70,
+      "geopolitica": 56,
+      "soberania": 58,
+      "economia": 42,
+      "controle": 62,
+      "comercio": 62,
+      "religiao": 94,
+      "moral": 30,
+      "ecologia": 36,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 90,
+      "poder": 28,
+      "imigracao": 64,
+      "geopolitica": 32,
+      "soberania": 50,
+      "economia": 48,
+      "controle": 66,
+      "comercio": 58,
+      "religiao": 98,
+      "moral": 38,
+      "ecologia": 38,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Consolidou a laicidade (lei de 1905), o ensino público e o imposto de renda na Terceira República, porém adotou pragmatismo fiscal conservador, manteve o império colonial, recorreu a decretos-lei nos anos 1930 e parte de sua bancada votou plenos poderes a Pétain em 1940.",
+      "en": "Enacted strict secularism (1905 law), public schooling, and the income tax during the Third Republic, yet governed with fiscal conservatism, defended the colonial empire, relied on emergency decrees in the 1930s, and saw many deputies vote full powers to Pétain in 1940."
+    },
+    "evidence": [
+      {
+        "title": "Radical Party — French Third Republic",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Radical_Party_(France)"
+      },
+      {
+        "title": "1905 French law on the Separation of the Churches and the State",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/1905_French_law_on_the_Separation_of_the_Churches_and_the_State"
+      }
+    ]
+  },
+  {
+    "id": "action-francaise",
+    "practiceVector": {
+      "estrutura": 35,
+      "representacao": 14,
+      "poder": 86,
+      "imigracao": 98,
+      "geopolitica": 86,
+      "soberania": 84,
+      "economia": 38,
+      "controle": 60,
+      "comercio": 82,
+      "religiao": 28,
+      "moral": 8,
+      "ecologia": 42,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 18,
+      "poder": 58,
+      "imigracao": 98,
+      "geopolitica": 82,
+      "soberania": 86,
+      "economia": 36,
+      "controle": 54,
+      "comercio": 80,
+      "religiao": 10,
+      "moral": 6,
+      "ecologia": 44,
+      "tecnociencia": 34
+    },
+    "practiceSummary": {
+      "pt": "Defendia retoricamente uma monarquia descentralizada e católica, mas Charles Maurras era agnóstico e instrumentalizou a Igreja (condenado pelo papa em 1926), atuou por milícias violentas de rua (Camelots du Roi), antissemitismo e apoio ao centralismo de Vichy.",
+      "en": "Rhetorically advocated a decentralized Catholic monarchy, yet Charles Maurras was agnostic and instrumentalized the Church (drawing a 1926 Papal condemnation), mobilized violent street militias (Camelots du Roi), promoted antisemitism, and backed Vichy’s centralization."
+    },
+    "evidence": [
+      {
+        "title": "Action Française — French nationalist royalist movement",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Action-Francaise"
+      },
+      {
+        "title": "Action Française",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Action_Fran%C3%A7aise"
+      }
+    ]
+  },
+  {
+    "id": "bolcheviques",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 6,
+      "poder": 95,
+      "imigracao": 22,
+      "geopolitica": 82,
+      "soberania": 78,
+      "economia": 95,
+      "controle": 95,
+      "comercio": 86,
+      "religiao": 97,
+      "moral": 62,
+      "ecologia": 26,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 86,
+      "poder": 24,
+      "imigracao": 14,
+      "geopolitica": 18,
+      "soberania": 22,
+      "economia": 92,
+      "controle": 88,
+      "comercio": 60,
+      "religiao": 96,
+      "moral": 74,
+      "ecologia": 30,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "Tomou o poder sob o lema Todo poder aos sovietes e Paz, Pão e Terra, mas na prática dissolveu a Assembleia Constituinte (1918), criou a polícia secreta Cheka, baniu partidos rivais, censurou a imprensa e impôs requisições forçadas no Comunismo de Guerra.",
+      "en": "Seized power promising All Power to the Soviets and Peace, Land, and Bread, yet in practice dissolved the Constituent Assembly (1918), founded the Cheka secret police, banned rival parties, censored the press, and enforced War Communism grain requisitions."
+    },
+    "evidence": [
+      {
+        "title": "Bolshevik — Russian political faction and party",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Bolshevik"
+      },
+      {
+        "title": "Cheka — Soviet secret police (1917–1922)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Cheka"
+      }
+    ]
+  },
+  {
+    "id": "mencheviques",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 78,
+      "poder": 38,
+      "imigracao": 18,
+      "geopolitica": 52,
+      "soberania": 42,
+      "economia": 72,
+      "controle": 72,
+      "comercio": 34,
+      "religiao": 92,
+      "moral": 66,
+      "ecologia": 42,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 50,
+      "representacao": 88,
+      "poder": 28,
+      "imigracao": 16,
+      "geopolitica": 24,
+      "soberania": 30,
+      "economia": 86,
+      "controle": 82,
+      "comercio": 30,
+      "religiao": 92,
+      "moral": 70,
+      "ecologia": 44,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Defendeu um partido aberto e a transição democrática antes do socialismo; no Governo Provisório de 1917 apoiou a continuidade na Primeira Guerra (defensismo revolucionário), mas na República Democrática da Geórgia (1918–1921) promoveu eleições pluripartidárias e reforma agrária.",
+      "en": "Advocated an open mass party and a democratic stage prior to socialism; in the 1917 Provisional Government backed continuing World War I (revolutionary defensism), while in the Democratic Republic of Georgia (1918–1921) enacted multiparty elections and land reform."
+    },
+    "evidence": [
+      {
+        "title": "Menshevik — Russian Social-Democratic faction",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Menshevik"
+      },
+      {
+        "title": "Democratic Republic of Georgia (1918–1921)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_Georgia"
+      }
+    ]
+  },
+  {
+    "id": "exercito-branco",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 14,
+      "poder": 86,
+      "imigracao": 80,
+      "geopolitica": 84,
+      "soberania": 42,
+      "economia": 34,
+      "controle": 48,
+      "comercio": 36,
+      "religiao": 18,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 52,
+      "poder": 56,
+      "imigracao": 76,
+      "geopolitica": 80,
+      "soberania": 88,
+      "economia": 32,
+      "controle": 44,
+      "comercio": 36,
+      "religiao": 16,
+      "moral": 10,
+      "ecologia": 30,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Prometeu não predeterminar o regime futuro até uma Assembleia Constituinte sob o lema Rússia una e indivisível, mas operou na prática ditaduras militares (Kolchak, Denikin, Wrangel), Terror Branco, pogroms, recusa da reforma agrária e forte dependência de intervenção estrangeira.",
+      "en": "Pledged not to predetermine Russia’s future regime pending a Constituent Assembly under the slogan Russia One and Invisible, yet operated military dictatorships (Kolchak, Denikin, Wrangel) marked by White Terror, pogroms, resistance to land reform, and reliance on foreign Allied intervention."
+    },
+    "evidence": [
+      {
+        "title": "White movement — Russian Civil War",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Russian-Civil-War"
+      },
+      {
+        "title": "White movement",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/White_movement"
+      }
+    ]
+  }
+]

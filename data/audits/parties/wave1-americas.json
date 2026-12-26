@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "partido-verde-eua",
+    "practiceVector": {
+      "estrutura": 70.0,
+      "representacao": 86.0,
+      "poder": 22.0,
+      "imigracao": 14.0,
+      "geopolitica": 12.0,
+      "soberania": 40.0,
+      "economia": 82.0,
+      "controle": 76.0,
+      "comercio": 72.0,
+      "religiao": 82.0,
+      "moral": 88.0,
+      "ecologia": 86.0,
+      "tecnociencia": 26.0
+    },
+    "rhetoricVector": {
+      "estrutura": 74.0,
+      "representacao": 95.0,
+      "poder": 14.0,
+      "imigracao": 8.0,
+      "geopolitica": 6.0,
+      "soberania": 35.0,
+      "economia": 92.0,
+      "controle": 85.0,
+      "comercio": 78.0,
+      "religiao": 84.0,
+      "moral": 92.0,
+      "ecologia": 96.0,
+      "tecnociencia": 20.0
+    },
+    "practiceSummary": {
+      "pt": "Sem representação legislativa federal, atua via disputas eleitorais e acesso às cédulas nos estados; em 2024, a chapa Jill Stein/Butch Ware obteve acesso a ~38–39 estados, arrecadou cerca de US$ 4 milhões e qualificou-se a fundos públicos da FEC. Combina eco-socialismo, oposição à OTAN e embargo de armas a Israel com engajamento institucional no sistema federativo americano.",
+      "en": "With no federal legislative seats, it operates through state-level ballot access drives and local town offices; in 2024 the Jill Stein/Butch Ware ticket secured ballot access in ~38–39 states, raised roughly $4M, and qualified for FEC public matching funds. It pairs eco-socialism, anti-NATO stances, and an Israel arms embargo call with pragmatic engagement in U.S. electoral rules."
+    },
+    "evidence": [
+      {
+        "title": "Presidential Election Campaign Fund — Jill Stein 2024 Matching Funds",
+        "institution": "Federal Election Commission (FEC)",
+        "year": 2024,
+        "url": "https://www.fec.gov/"
+      },
+      {
+        "title": "2024 Green Party Platform & Ballot Access Tracker",
+        "institution": "Green Party of the United States",
+        "year": 2024,
+        "url": "https://www.gp.org/"
+      }
+    ]
+  },
+  {
+    "id": "partido-comunista-dos-eua",
+    "practiceVector": {
+      "estrutura": 40.0,
+      "representacao": 76.0,
+      "poder": 34.0,
+      "imigracao": 14.0,
+      "geopolitica": 22.0,
+      "soberania": 44.0,
+      "economia": 72.0,
+      "controle": 74.0,
+      "comercio": 64.0,
+      "religiao": 78.0,
+      "moral": 84.0,
+      "ecologia": 66.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 88.0,
+      "poder": 24.0,
+      "imigracao": 8.0,
+      "geopolitica": 12.0,
+      "soberania": 40.0,
+      "economia": 96.0,
+      "controle": 92.0,
+      "comercio": 74.0,
+      "religiao": 82.0,
+      "moral": 90.0,
+      "ecologia": 68.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Apesar da retórica marxista-leninista anticapitalista, na prática não lança chapa presidencial própria há décadas. Em sua 32ª Convenção Nacional (2024, Chicago), adotou estratégia de 'frente popular' voltada a derrotar Trump e o Projeto 2025, alinhando-se funcionalmente a coalizões do Partido Democrata, sindicatos e pautas como o PRO Act e direitos reprodutivos.",
+      "en": "Despite revolutionary Marxist-Leninist rhetoric, in practice it has not run an independent presidential ticket in decades. At its 32nd National Convention (Chicago, 2024), it adopted a 'popular front' resolution focused on defeating Donald Trump and Project 2025, functionally aligning with Democratic Party coalitions, labor unions, the PRO Act, and reproductive rights."
+    },
+    "evidence": [
+      {
+        "title": "32nd National Convention — Resolution on the 2024 Elections",
+        "institution": "Communist Party USA (CPUSA)",
+        "year": 2024,
+        "url": "https://www.cpusa.org/"
+      },
+      {
+        "title": "Coverage of CPUSA 32nd National Convention in Chicago",
+        "institution": "People's World",
+        "year": 2024,
+        "url": "https://peoplesworld.org/"
+      }
+    ]
+  },
+  {
+    "id": "partido-comunista-americano",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 18.0,
+      "poder": 82.0,
+      "imigracao": 76.0,
+      "geopolitica": 74.0,
+      "soberania": 78.0,
+      "economia": 82.0,
+      "controle": 84.0,
+      "comercio": 86.0,
+      "religiao": 42.0,
+      "moral": 12.0,
+      "ecologia": 18.0,
+      "tecnociencia": 80.0
+    },
+    "rhetoricVector": {
+      "estrutura": 10.0,
+      "representacao": 48.0,
+      "poder": 74.0,
+      "imigracao": 72.0,
+      "geopolitica": 64.0,
+      "soberania": 82.0,
+      "economia": 95.0,
+      "controle": 92.0,
+      "comercio": 88.0,
+      "religiao": 48.0,
+      "moral": 15.0,
+      "ecologia": 20.0,
+      "tecnociencia": 84.0
+    },
+    "practiceSummary": {
+      "pt": "Cisão do CPUSA fundada em julho de 2024 por Haz Al-Din e Jackson Hinkle sob a bandeira do 'comunismo MAGA'. Na prática atua principalmente em ecossistemas digitais e transmissões online, combinando conservadorismo social explícito (anti-LGBTQ+, antifeminismo) com apoio a regimes autoritários multipolares como Rússia, Irã, Coreia do Norte e Venezuela.",
+      "en": "A July 2024 split from the CPUSA led by Haz Al-Din and Jackson Hinkle promoting 'MAGA Communism.' In practice it operates primarily as a digital media and streaming network combining explicit social conservatism (anti-LGBTQ+, anti-feminist) with backing for authoritarian multipolar regimes including Russia, Iran, North Korea, and Venezuela."
+    },
+    "evidence": [
+      {
+        "title": "American Communist Party (2024) — Profile & Factional Origins",
+        "institution": "Wikipedia / Secondary Documentation",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/American_Communist_Party_(2024)"
+      },
+      {
+        "title": "Analysis of MAGA Communism and the ACP Split",
+        "institution": "Cosmonaut Magazine",
+        "year": 2024,
+        "url": "https://cosmonautmag.com/"
+      }
+    ]
+  },
+  {
+    "id": "america-first-fuentes",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 12.0,
+      "poder": 82.0,
+      "imigracao": 98.0,
+      "geopolitica": 56.0,
+      "soberania": 84.0,
+      "economia": 38.0,
+      "controle": 62.0,
+      "comercio": 92.0,
+      "religiao": 4.0,
+      "moral": 3.0,
+      "ecologia": 30.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 30.0,
+      "poder": 74.0,
+      "imigracao": 97.0,
+      "geopolitica": 42.0,
+      "soberania": 88.0,
+      "economia": 40.0,
+      "controle": 60.0,
+      "comercio": 94.0,
+      "religiao": 2.0,
+      "moral": 3.0,
+      "ecologia": 34.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Rede extremista liderada por Nick Fuentes (movimento Groyper), classificada por ADL e SPLC como nacionalista branca, antissemita e iliberal. Na prática emprega entrismo digital e em eventos universitários conservadores para promover restrição migratória total, integralismo católico estrito, oposição a direitos civis progressistas e isolacionismo contra ajuda a Israel e Ucrânia.",
+      "en": "An extremist network led by Nick Fuentes (the Groyper movement), classified by the ADL and SPLC as white nationalist, antisemitic, and illiberal. In practice it uses digital mobilization and entryism at conservative campus events to push total immigration restriction, strict Catholic integralism, hostility to civil rights progressivism, and opposition to foreign aid for Israel and Ukraine."
+    },
+    "evidence": [
+      {
+        "title": "Far-Right Extremism & America First / Groyper Assessment",
+        "institution": "Just Security",
+        "year": 2024,
+        "url": "https://www.justsecurity.org/"
+      },
+      {
+        "title": "Groyper Entryism and Online Far-Right Mobilization",
+        "institution": "Institute for Strategic Dialogue (ISD)",
+        "year": 2024,
+        "url": "https://www.isdglobal.org/"
+      }
+    ]
+  },
+  {
+    "id": "dsa-eua",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 86.0,
+      "poder": 24.0,
+      "imigracao": 6.0,
+      "geopolitica": 10.0,
+      "soberania": 34.0,
+      "economia": 84.0,
+      "controle": 80.0,
+      "comercio": 66.0,
+      "religiao": 82.0,
+      "moral": 95.0,
+      "ecologia": 76.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 56.0,
+      "representacao": 92.0,
+      "poder": 16.0,
+      "imigracao": 2.0,
+      "geopolitica": 5.0,
+      "soberania": 30.0,
+      "economia": 95.0,
+      "controle": 90.0,
+      "comercio": 72.0,
+      "religiao": 82.0,
+      "moral": 97.0,
+      "ecologia": 82.0,
+      "tecnociencia": 40.0
+    },
+    "practiceSummary": {
+      "pt": "Não opera como partido próprio nas cédulas; atua elegendo candidatos pelo Partido Democrata no Congresso ('Squad') e em municípios (como a vitória municipal de Zohran Mamdani em Nova York em 2025). Na prática, parlamentares apoiados votam com os democratas na maioria das pautas sindicais e climáticas, mas rompem firmemente contra pacotes militares incondicionais a Israel.",
+      "en": "It does not hold an independent ballot line, instead endorsing Democratic candidates in Congress ('The Squad') and local races (including Zohran Mamdani's 2025 NYC mayoral win). In practice, endorsed lawmakers vote with the Democratic caucus on most labor and climate bills while breaking sharply against unconditional military aid to Israel."
+    },
+    "evidence": [
+      {
+        "title": "AFL-CIO Legislative Scorecard — House Progressive Voting Records",
+        "institution": "AFL-CIO",
+        "year": 2025,
+        "url": "https://aflcio.org/"
+      },
+      {
+        "title": "Analysis of DSA Municipal and Congressional Gains",
+        "institution": "Brookings Institution",
+        "year": 2025,
+        "url": "https://www.brookings.edu/"
+      }
+    ]
+  },
+  {
+    "id": "partido-liberal-do-canada",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 86.0,
+      "poder": 34.0,
+      "imigracao": 34.0,
+      "geopolitica": 52.0,
+      "soberania": 48.0,
+      "economia": 54.0,
+      "controle": 48.0,
+      "comercio": 42.0,
+      "religiao": 68.0,
+      "moral": 78.0,
+      "ecologia": 46.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 58.0,
+      "representacao": 88.0,
+      "poder": 28.0,
+      "imigracao": 22.0,
+      "geopolitica": 46.0,
+      "soberania": 38.0,
+      "economia": 58.0,
+      "controle": 56.0,
+      "comercio": 40.0,
+      "religiao": 70.0,
+      "moral": 84.0,
+      "ecologia": 74.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Forte divergência ambiental entre discurso e prática: o governo Trudeau comprou e concluiu a expansão do oleoduto Trans Mountain (TMX). Após assumir em 2025 e vencer eleição minoritária, Mark Carney revogou a taxa federal de carbono ao consumidor, admitiu o não cumprimento das metas de 2030 e acelerou corredores energéticos via legislação de grandes projetos.",
+      "en": "Marked climate rhetoric-versus-practice gap: the Trudeau government bought and completed the Trans Mountain Pipeline Expansion (TMX). After taking over in 2025 and winning a minority government, Mark Carney scrapped the federal consumer carbon tax, conceded missing 2030 emissions targets, and fast-tracked energy and resource corridors under major-projects legislation."
+    },
+    "evidence": [
+      {
+        "title": "Canada Energy & Major Projects Announcements",
+        "institution": "Prime Minister of Canada",
+        "year": 2025,
+        "url": "https://www.pm.gc.ca/"
+      },
+      {
+        "title": "Canada Country Assessment — Emissions Policy & TMX Record",
+        "institution": "Climate Action Tracker",
+        "year": 2025,
+        "url": "https://climateactiontracker.org/"
+      }
+    ]
+  },
+  {
+    "id": "partido-conservador-do-canada",
+    "practiceVector": {
+      "estrutura": 66.0,
+      "representacao": 87.0,
+      "poder": 44.0,
+      "imigracao": 58.0,
+      "geopolitica": 64.0,
+      "soberania": 56.0,
+      "economia": 26.0,
+      "controle": 24.0,
+      "comercio": 36.0,
+      "religiao": 46.0,
+      "moral": 40.0,
+      "ecologia": 28.0,
+      "tecnociencia": 74.0
+    },
+    "rhetoricVector": {
+      "estrutura": 68.0,
+      "representacao": 89.0,
+      "poder": 48.0,
+      "imigracao": 64.0,
+      "geopolitica": 66.0,
+      "soberania": 62.0,
+      "economia": 22.0,
+      "controle": 18.0,
+      "comercio": 34.0,
+      "religiao": 44.0,
+      "moral": 38.0,
+      "ecologia": 24.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "Sob Pierre Poilievre ('Canada First', 2025), combinou oposição ferrenha à taxa de carbono com propostas de corte de 15% no imposto de renda, redução de 70% no déficit federal e desregulamentação habitacional. Na imigração, passou a vincular metas migratórias à oferta de moradias e restringir trabalhadores temporários, mantendo apoio à imigração econômica qualificada.",
+      "en": "Under Pierre Poilievre ('Canada First', 2025), it combined its 'Axe the Tax' campaign against carbon pricing with proposals for a 15% income tax cut, a 70% deficit reduction, and housing deregulation. On immigration, it shifted toward tying population growth to housing capacity and capping temporary foreign workers while retaining support for skilled economic immigration."
+    },
+    "evidence": [
+      {
+        "title": "Canada First — For a Change (2025 Election Platform)",
+        "institution": "Conservative Party of Canada",
+        "year": 2025,
+        "url": "https://www.conservative.ca/"
+      },
+      {
+        "title": "Analysis of Conservative Immigration & Fiscal Record",
+        "institution": "CBC News",
+        "year": 2025,
+        "url": "https://www.cbc.ca/"
+      }
+    ]
+  },
+  {
+    "id": "partido-republicano-de-chile",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 74.0,
+      "poder": 68.0,
+      "imigracao": 88.0,
+      "geopolitica": 58.0,
+      "soberania": 52.0,
+      "economia": 16.0,
+      "controle": 16.0,
+      "comercio": 20.0,
+      "religiao": 14.0,
+      "moral": 8.0,
+      "ecologia": 24.0,
+      "tecnociencia": 66.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 84.0,
+      "poder": 66.0,
+      "imigracao": 90.0,
+      "geopolitica": 56.0,
+      "soberania": 56.0,
+      "economia": 14.0,
+      "controle": 14.0,
+      "comercio": 18.0,
+      "religiao": 12.0,
+      "moral": 7.0,
+      "ecologia": 26.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Dominou o Conselho Constitucional de 2023 produzindo um texto conservador rejeitado em plebiscito. Em dezembro de 2025, José Antonio Kast venceu o segundo turno presidencial com mais de 58% dos votos (recorde histórico), assumindo em março de 2026 com agenda de lei e ordem, deportações de imigrantes irregulares, ortodoxia pró-mercado e conservadorismo moral católico.",
+      "en": "It dominated the 2023 Constitutional Council, producing a conservative draft rejected by voters. In December 2025, José Antonio Kast won the presidential runoff with over 58% of the vote (a record total), taking office in March 2026 on a strict law-and-order, anti-illegal-immigration, free-market, and traditional Catholic social agenda."
+    },
+    "evidence": [
+      {
+        "title": "Chile's 2023 Constitutional Process & Conservative Turn",
+        "institution": "Americas Quarterly",
+        "year": 2024,
+        "url": "https://www.americasquarterly.org/"
+      },
+      {
+        "title": "2025 Chilean Presidential Election — Runoff Victory of José Antonio Kast",
+        "institution": "Latin America Reports",
+        "year": 2025,
+        "url": "https://latinamericareports.com/"
+      }
+    ]
+  },
+  {
+    "id": "frente-amplio-chile",
+    "practiceVector": {
+      "estrutura": 44.0,
+      "representacao": 88.0,
+      "poder": 46.0,
+      "imigracao": 24.0,
+      "geopolitica": 34.0,
+      "soberania": 34.0,
+      "economia": 62.0,
+      "controle": 56.0,
+      "comercio": 36.0,
+      "religiao": 84.0,
+      "moral": 88.0,
+      "ecologia": 60.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 56.0,
+      "representacao": 93.0,
+      "poder": 28.0,
+      "imigracao": 12.0,
+      "geopolitica": 22.0,
+      "soberania": 38.0,
+      "economia": 80.0,
+      "controle": 72.0,
+      "comercio": 46.0,
+      "religiao": 88.0,
+      "moral": 94.0,
+      "ecologia": 78.0,
+      "tecnociencia": 38.0
+    },
+    "practiceSummary": {
+      "pt": "Forte moderação governamental sob Gabriel Boric (2022–2026) frente ao programa original: manteve e renovou continuamente o Estado de Exceção militarizado na Araucanía, endureceu leis penais e reforçou o financiamento policial. Na reforma previdenciária aprovada em 2025, abandonou a extinção total das AFPs privadas para fechar um modelo misto com contribuição patronal gradual.",
+      "en": "Substantial pragmatic moderation under Gabriel Boric (2022–2026) compared to its original platform: it repeatedly renewed the militarized State of Exception in Araucanía, toughened crime laws, and boosted police funding. In the landmark 2025 pension reform, it dropped its pledge to abolish private AFPs in favor of a mixed system with phased employer contributions."
+    },
+    "evidence": [
+      {
+        "title": "Reforma de Pensiones — Ley Promulgada en Marzo de 2025",
+        "institution": "Gobierno de Chile",
+        "year": 2025,
+        "url": "https://www.gob.cl/"
+      },
+      {
+        "title": "Chile's Pragmatic Pension Compromise Under Boric",
+        "institution": "Americas Quarterly",
+        "year": 2025,
+        "url": "https://www.americasquarterly.org/"
+      }
+    ]
+  },
+  {
+    "id": "pnl-chile",
+    "practiceVector": {
+      "estrutura": 56.0,
+      "representacao": 62.0,
+      "poder": 66.0,
+      "imigracao": 88.0,
+      "geopolitica": 68.0,
+      "soberania": 56.0,
+      "economia": 8.0,
+      "controle": 12.0,
+      "comercio": 14.0,
+      "religiao": 22.0,
+      "moral": 6.0,
+      "ecologia": 20.0,
+      "tecnociencia": 74.0
+    },
+    "rhetoricVector": {
+      "estrutura": 74.0,
+      "representacao": 76.0,
+      "poder": 44.0,
+      "imigracao": 84.0,
+      "geopolitica": 64.0,
+      "soberania": 54.0,
+      "economia": 4.0,
+      "controle": 6.0,
+      "comercio": 10.0,
+      "religiao": 24.0,
+      "moral": 6.0,
+      "ecologia": 22.0,
+      "tecnociencia": 78.0
+    },
+    "practiceSummary": {
+      "pt": "Fundado em 2024 por Johannes Kaiser (~14% no 1º turno presidencial de 2025), exibe tensão entre o rótulo 'libertário' e sua prática parlamentar: embora defenda minarquismo econômico, cortes de impostos e porte de armas, vota por forte coerção penal ('mano dura'), fronteiras fechadas, proibição irrestrita do aborto e manifesta simpatia histórica pelo golpe de 1973.",
+      "en": "Founded in 2024 by Johannes Kaiser (~14% in the 2025 presidential first round), it shows tension between its 'libertarian' label and legislative record: while advocating economic minarchism, tax cuts, and civilian gun rights, it pushes harsh penal enforcement ('mano dura'), closed borders, total abortion bans, and open sympathy for the 1973 military coup."
+    },
+    "evidence": [
+      {
+        "title": "National Libertarian Party (Chile) — 2025 Campaign & Profile",
+        "institution": "Associated Press (AP)",
+        "year": 2025,
+        "url": "https://apnews.com/"
+      },
+      {
+        "title": "Partido Nacional Libertario — Programa y Principios",
+        "institution": "Partido Nacional Libertario (PNL)",
+        "year": 2025,
+        "url": "https://nacionallibertario.cl/"
+      }
+    ]
+  },
+  {
+    "id": "ezln",
+    "practiceVector": {
+      "estrutura": 94.0,
+      "representacao": 92.0,
+      "poder": 18.0,
+      "imigracao": 6.0,
+      "geopolitica": 14.0,
+      "soberania": 52.0,
+      "economia": 84.0,
+      "controle": 68.0,
+      "comercio": 84.0,
+      "religiao": 66.0,
+      "moral": 78.0,
+      "ecologia": 90.0,
+      "tecnociencia": 10.0
+    },
+    "rhetoricVector": {
+      "estrutura": 96.0,
+      "representacao": 98.0,
+      "poder": 10.0,
+      "imigracao": 4.0,
+      "geopolitica": 8.0,
+      "soberania": 44.0,
+      "economia": 86.0,
+      "controle": 66.0,
+      "comercio": 88.0,
+      "religiao": 66.0,
+      "moral": 82.0,
+      "ecologia": 92.0,
+      "tecnociencia": 8.0
+    },
+    "practiceSummary": {
+      "pt": "Entre novembro de 2023 e 2024, dissolveu os MAREZ e as Juntas de Bom Governo após autocrítica sobre hierarquias incipientes e escalada da violência de cartéis em Chiapas. Reestruturou a autonomia indígena em milhares de Governos Autônomos Locais (GAL) subordinados diretamente às assembleias comunitárias, reforçando autodefesa territorial e agroecologia local.",
+      "en": "Between November 2023 and 2024, it dissolved its MAREZ municipalities and Good Government Councils following self-criticism of incipient hierarchies and escalating cartel violence in Chiapas. It reorganized Indigenous autonomy into thousands of hyper-local Autonomous Local Governments (GAL) directly accountable to village assemblies, prioritizing territorial defense and agroecology."
+    },
+    "evidence": [
+      {
+        "title": "Comunicados sobre la Reorganización de la Autonomía Zapatista (GAL / CGAZ)",
+        "institution": "Enlace Zapatista (EZLN)",
+        "year": 2023,
+        "url": "https://enlacezapatista.ezln.org.mx/"
+      },
+      {
+        "title": "Zapatistas Restructure Autonomous Communities Amid Cartel Violence",
+        "institution": "PBS NewsHour",
+        "year": 2024,
+        "url": "https://www.pbs.org/"
+      }
+    ]
+  },
+  {
+    "id": "partido-comunista-de-cuba",
+    "practiceVector": {
+      "estrutura": 6.0,
+      "representacao": 6.0,
+      "poder": 94.0,
+      "imigracao": 60.0,
+      "geopolitica": 54.0,
+      "soberania": 76.0,
+      "economia": 82.0,
+      "controle": 92.0,
+      "comercio": 84.0,
+      "religiao": 84.0,
+      "moral": 72.0,
+      "ecologia": 34.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 10.0,
+      "representacao": 82.0,
+      "poder": 52.0,
+      "imigracao": 36.0,
+      "geopolitica": 24.0,
+      "soberania": 82.0,
+      "economia": 98.0,
+      "controle": 96.0,
+      "comercio": 86.0,
+      "religiao": 88.0,
+      "moral": 82.0,
+      "ecologia": 56.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Contraste extremo entre discurso e realidade: proclama-se 'democracia participativa socialista', mas o Artigo 5 da Constituição impõe monopólio de partido único, sem oposição legal nem imprensa livre (Freedom House: 9–10/100, Não Livre; V-Dem: ~5,7/100). Aprova leis sociais progressistas (Código das Famílias, 2022) enquanto reprime protestos e permite que o conglomerado militar GAESA domine turismo e câmbio ao lado de mipymes privadas.",
+      "en": "Extreme rhetoric-versus-reality gap: it proclaims itself a 'participatory socialist democracy,' yet Article 5 enforces a one-party monopoly with no legal opposition or free press (Freedom House: 9–10/100, Not Free; V-Dem: ~5.7/100). It passed the progressive 2022 Family Code while jailing protesters, and military conglomerate GAESA dominates tourism and forex alongside expanding private mipymes."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World — Cuba Country Report",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/cuba/freedom-world"
+      },
+      {
+        "title": "V-Dem Liberal Democracy Index — Cuba",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "nuevas-ideas",
+    "practiceVector": {
+      "estrutura": 6.0,
+      "representacao": 18.0,
+      "poder": 92.0,
+      "imigracao": 76.0,
+      "geopolitica": 58.0,
+      "soberania": 64.0,
+      "economia": 30.0,
+      "controle": 44.0,
+      "comercio": 32.0,
+      "religiao": 26.0,
+      "moral": 10.0,
+      "ecologia": 18.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 12.0,
+      "representacao": 76.0,
+      "poder": 74.0,
+      "imigracao": 72.0,
+      "geopolitica": 52.0,
+      "soberania": 72.0,
+      "economia": 34.0,
+      "controle": 40.0,
+      "comercio": 28.0,
+      "religiao": 24.0,
+      "moral": 12.0,
+      "ecologia": 26.0,
+      "tecnociencia": 88.0
+    },
+    "practiceSummary": {
+      "pt": "Forte erosão democrática sob Nayib Bukele: apesar da retórica modernizadora e anticorrupção, obteve supermaioria (56/60 cadeiras) e reeleição em 2024 (~85%) após a Suprema Corte aparelhar a interpretação da proibição constitucional. Mantém estado de exceção contínuo desde 2022 com mais de 80 mil prisões sem devido processo. Na economia, o acordo de US$ 1,4 bi com o FMI (fev/2025) recuou a obrigatoriedade do Bitcoin.",
+      "en": "Severe democratic backsliding under Nayib Bukele: despite modernization and anti-corruption rhetoric, it holds a 56/60 legislative supermajority and secured his 2024 re-election (~85%) after a stacked Supreme Court bypassed the constitutional term limit. An ongoing state of exception since 2022 has produced 80,000+ arrests without due process. Economically, the Feb 2025 $1.4B IMF deal rolled back mandatory Bitcoin acceptance."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World — El Salvador Country Report",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/el-salvador/freedom-world"
+      },
+      {
+        "title": "IMF Executive Board Approves 40-Month US$1.4 Billion EFF for El Salvador",
+        "institution": "International Monetary Fund (IMF)",
+        "year": 2025,
+        "url": "https://www.imf.org/"
+      }
+    ]
+  },
+  {
+    "id": "centro-democratico",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 74.0,
+      "poder": 64.0,
+      "imigracao": 56.0,
+      "geopolitica": 74.0,
+      "soberania": 48.0,
+      "economia": 30.0,
+      "controle": 30.0,
+      "comercio": 28.0,
+      "religiao": 32.0,
+      "moral": 24.0,
+      "ecologia": 32.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 80.0,
+      "poder": 66.0,
+      "imigracao": 58.0,
+      "geopolitica": 76.0,
+      "soberania": 52.0,
+      "economia": 26.0,
+      "controle": 24.0,
+      "comercio": 24.0,
+      "religiao": 30.0,
+      "moral": 22.0,
+      "ecologia": 36.0,
+      "tecnociencia": 60.0
+    },
+    "practiceSummary": {
+      "pt": "Principal bloco de oposição de direita a Gustavo Petro em 2024–2025: votou em bloco contra as reformas da previdência, trabalho, saúde e tributária (contribuindo para arquivar a saúde e a lei de financiamento) e judicializou procedimentos na Corte Constitucional. Mantém herança uribista de segurança militarizada, defesa de fundos privados (AFP/EPS) e estímulo à iniciativa privada.",
+      "en": "The main right-wing opposition bloc to Gustavo Petro in 2024–2025: it voted uniformly against his pension, labor, healthcare, and tax reforms (helping sink the health bill and financing law) and challenged procedural defects before the Constitutional Court. It preserves Uribe's legacy of militarized security, defense of private AFP/EPS insurers, and pro-business policy."
+    },
+    "evidence": [
+      {
+        "title": "Coverage of Colombian Congressional Votes on Labor & Tax Reforms",
+        "institution": "El País",
+        "year": 2025,
+        "url": "https://elpais.com/"
+      },
+      {
+        "title": "Petro's Reforms and Opposition Pushback in Colombia",
+        "institution": "Americas Quarterly",
+        "year": 2025,
+        "url": "https://www.americasquarterly.org/"
+      }
+    ]
+  },
+  {
+    "id": "pacto-historico",
+    "practiceVector": {
+      "estrutura": 42.0,
+      "representacao": 78.0,
+      "poder": 40.0,
+      "imigracao": 22.0,
+      "geopolitica": 30.0,
+      "soberania": 54.0,
+      "economia": 74.0,
+      "controle": 74.0,
+      "comercio": 62.0,
+      "religiao": 68.0,
+      "moral": 80.0,
+      "ecologia": 74.0,
+      "tecnociencia": 30.0
+    },
+    "rhetoricVector": {
+      "estrutura": 48.0,
+      "representacao": 86.0,
+      "poder": 30.0,
+      "imigracao": 18.0,
+      "geopolitica": 22.0,
+      "soberania": 58.0,
+      "economia": 88.0,
+      "controle": 84.0,
+      "comercio": 68.0,
+      "religiao": 72.0,
+      "moral": 84.0,
+      "ecologia": 86.0,
+      "tecnociencia": 26.0
+    },
+    "practiceSummary": {
+      "pt": "No governo Gustavo Petro (2022–2026), suspendeu novos contratos de exploração de petróleo e gás e promulgou em 2025 a reforma trabalhista (Lei 2466) ampliando adicionais noturnos/feriados e contratos indefinidos. Na previdência, negociou modelo multipilar preservando AFPs privadas acima de 2,3 salários mínimos; após derrota da saúde no Senado, recorreu a intervenções administrativas em EPS.",
+      "en": "In government under Gustavo Petro (2022–2026), it halted new oil and gas exploration contracts and enacted the sweeping 2025 Labor Reform (Law 2466) expanding night/holiday surcharges and permanent contracts. On pensions, it settled on a multipillar model preserving private AFPs above 2.3 minimum wages; after the health bill stalled in the Senate, it escalated administrative interventions in EPS insurers."
+    },
+    "evidence": [
+      {
+        "title": "Colombia Enacts Labor Reform (Law 2466 of 2025)",
+        "institution": "KPMG",
+        "year": 2025,
+        "url": "https://kpmg.com/"
+      },
+      {
+        "title": "2025 Investment Climate Statement — Colombia (Energy & Hydrocarbons)",
+        "institution": "U.S. Department of State",
+        "year": 2025,
+        "url": "https://www.state.gov/"
+      }
+    ]
+  },
+  {
+    "id": "union-por-la-patria",
+    "practiceVector": {
+      "estrutura": 46.0,
+      "representacao": 74.0,
+      "poder": 62.0,
+      "imigracao": 54.0,
+      "geopolitica": 28.0,
+      "soberania": 58.0,
+      "economia": 78.0,
+      "controle": 86.0,
+      "comercio": 84.0,
+      "religiao": 54.0,
+      "moral": 74.0,
+      "ecologia": 52.0,
+      "tecnociencia": 38.0
+    },
+    "rhetoricVector": {
+      "estrutura": 52.0,
+      "representacao": 82.0,
+      "poder": 48.0,
+      "imigracao": 44.0,
+      "geopolitica": 22.0,
+      "soberania": 64.0,
+      "economia": 82.0,
+      "controle": 76.0,
+      "comercio": 78.0,
+      "religiao": 56.0,
+      "moral": 78.0,
+      "ecologia": 60.0,
+      "tecnociencia": 42.0
+    },
+    "practiceSummary": {
+      "pt": "A gestão peronista/kirchnerista Fernández-Massa (2019–2023) deixou inflação anual acima de 200%, reservas líquidas negativas no BCRA e um rígido 'cepo cambiario' com múltiplas taxas de câmbio, limite de US$ 200/mês e travas administrativas a importações (SIRA). Em 2024–2025, atuou como oposição quase absoluta no Congresso (~1% de apoio às leis de Milei).",
+      "en": "The Peronist/Kirchnerist Fernández-Massa administration (2019–2023) exited office with >200% annual inflation, deeply negative net central bank reserves, and a strict 'cepo cambiario' featuring multiple exchange rates, $200/month purchase caps, and SIRA import rationing. In 2024–2025 it voted nearly unanimously against Milei's agenda (~1% support)."
+    },
+    "evidence": [
+      {
+        "title": "Comunicados y Evolución de Controles Cambiarios (2023–2025)",
+        "institution": "Banco Central de la República Argentina (BCRA)",
+        "year": 2025,
+        "url": "https://www.bcra.gob.ar/"
+      },
+      {
+        "title": "Índice de Apoyo Legislativo en el Congreso Argentino",
+        "institution": "Universidad Torcuato Di Tella (UTDT)",
+        "year": 2024,
+        "url": "https://www.utdt.edu/"
+      }
+    ]
+  },
+  {
+    "id": "union-civica-radical",
+    "practiceVector": {
+      "estrutura": 50.0,
+      "representacao": 84.0,
+      "poder": 44.0,
+      "imigracao": 36.0,
+      "geopolitica": 38.0,
+      "soberania": 40.0,
+      "economia": 48.0,
+      "controle": 44.0,
+      "comercio": 40.0,
+      "religiao": 58.0,
+      "moral": 64.0,
+      "ecologia": 50.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 56.0,
+      "representacao": 90.0,
+      "poder": 36.0,
+      "imigracao": 30.0,
+      "geopolitica": 34.0,
+      "soberania": 38.0,
+      "economia": 60.0,
+      "controle": 54.0,
+      "comercio": 44.0,
+      "religiao": 58.0,
+      "moral": 68.0,
+      "ecologia": 54.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Partido centrista historicamente social-liberal que se dividiu profundamente em 2024–2025 diante de Javier Milei: em média deu ~55% de apoio legislativo a medidas como a Ley Bases e o pacote fiscal (suavizando privatizações como Aerolíneas Argentinas), mas sofreu cisão quando deputados apoiaram vetos presidenciais sobre pensões e universidades, levando a expulsões internas.",
+      "en": "A historic centrist social-liberal party that fractured deeply in 2024–2025 under Javier Milei: it averaged ~55% legislative support for flagship measures like the Ley Bases and fiscal package (trimming privatization targets like Aerolíneas Argentinas), before splitting when rebel deputies backed Milei's pension and university vetoes, triggering expulsions."
+    },
+    "evidence": [
+      {
+        "title": "Análisis de Votaciones Nominales — Ley Bases y Paquete Fiscal",
+        "institution": "Universidad Torcuato Di Tella (UTDT)",
+        "year": 2024,
+        "url": "https://www.utdt.edu/"
+      },
+      {
+        "title": "Fact-Check of Congressional Votes on Ley Bases",
+        "institution": "Chequeado",
+        "year": 2024,
+        "url": "https://chequeado.com/"
+      }
+    ]
+  },
+  {
+    "id": "anr-colorado",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 44.0,
+      "poder": 74.0,
+      "imigracao": 66.0,
+      "geopolitica": 46.0,
+      "soberania": 48.0,
+      "economia": 28.0,
+      "controle": 38.0,
+      "comercio": 36.0,
+      "religiao": 24.0,
+      "moral": 12.0,
+      "ecologia": 34.0,
+      "tecnociencia": 40.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 76.0,
+      "poder": 62.0,
+      "imigracao": 62.0,
+      "geopolitica": 44.0,
+      "soberania": 52.0,
+      "economia": 24.0,
+      "controle": 30.0,
+      "comercio": 32.0,
+      "religiao": 20.0,
+      "moral": 10.0,
+      "ecologia": 42.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "Hegemonia quase ininterrupta desde 1947 sustentada por redes clientelistas e baixa independência judicial. Sob Santiago Peña (2023–) e forte influência do presidente partidário Horacio Cartes (sancionado pelos EUA por corrupção), usou maiorias legislativas em 2024–2025 para expulsar oposição do Congresso e aprovar controles restritivos sobre ONGs, deteriorando o espaço cívico.",
+      "en": "Nearly uninterrupted dominance since 1947 sustained by clientelist networks and weak judicial independence. Under President Santiago Peña (2023–) and party boss Horacio Cartes (U.S.-sanctioned for significant corruption), legislative majorities in 2024–2025 expelled opposition lawmakers and passed restrictive NGO oversight laws, squeezing civic space."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World — Paraguay Country Report",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/paraguay/freedom-world"
+      },
+      {
+        "title": "Bertelsmann Transformation Index (BTI) — Paraguay",
+        "institution": "Bertelsmann Stiftung",
+        "year": 2024,
+        "url": "https://bti-project.org/"
+      }
+    ]
+  },
+  {
+    "id": "pri",
+    "practiceVector": {
+      "estrutura": 32.0,
+      "representacao": 38.0,
+      "poder": 66.0,
+      "imigracao": 48.0,
+      "geopolitica": 30.0,
+      "soberania": 42.0,
+      "economia": 44.0,
+      "controle": 46.0,
+      "comercio": 34.0,
+      "religiao": 56.0,
+      "moral": 34.0,
+      "ecologia": 38.0,
+      "tecnociencia": 50.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 76.0,
+      "poder": 52.0,
+      "imigracao": 44.0,
+      "geopolitica": 26.0,
+      "soberania": 56.0,
+      "economia": 62.0,
+      "controle": 58.0,
+      "comercio": 50.0,
+      "religiao": 58.0,
+      "moral": 42.0,
+      "ecologia": 46.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Forte divergência histórica: sob retórica de 'nacionalismo revolucionário', governou por 71 anos com corporativismo clientelista e guinou ao neoliberalismo nos anos 1980–90 (privatizações e NAFTA). Sob Alejandro 'Alito' Moreno, despencou para mínima histórica nas eleições de 2024 em meio a denúncias de controle interno autoritário e opôs-se à reforma judicial do MORENA.",
+      "en": "Classic historical divergence: behind 'revolutionary nationalist' rhetoric, it held power for 71 years through corporatist clientelism before pivoting to neoliberalism in the 1980s–90s (privatizations and NAFTA). Under Alejandro 'Alito' Moreno, it collapsed to historic lows in the 2024 elections amid internal authoritarian control allegations while opposing MORENA's judicial reform."
+    },
+    "evidence": [
+      {
+        "title": "Institutional Revolutionary Party (PRI) — Historical Overview",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Mexico 2024 Election Results & Judicial Reform Analysis",
+        "institution": "Wilson Center",
+        "year": 2024,
+        "url": "https://www.wilsoncenter.org/"
+      }
+    ]
+  },
+  {
+    "id": "pan",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 76.0,
+      "poder": 46.0,
+      "imigracao": 56.0,
+      "geopolitica": 52.0,
+      "soberania": 42.0,
+      "economia": 24.0,
+      "controle": 24.0,
+      "comercio": 20.0,
+      "religiao": 26.0,
+      "moral": 26.0,
+      "ecologia": 32.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 66.0,
+      "representacao": 82.0,
+      "poder": 48.0,
+      "imigracao": 58.0,
+      "geopolitica": 50.0,
+      "soberania": 40.0,
+      "economia": 20.0,
+      "controle": 18.0,
+      "comercio": 18.0,
+      "religiao": 24.0,
+      "moral": 24.0,
+      "ecologia": 36.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Principal partido de oposição conservadora no México pós-eleição de 2024: votou em bloco contra a reforma judicial do MORENA (eleição popular de juízes), defendeu órgãos reguladores autônomos, energia privada e o USMCA/nearshoring. Na segurança, criticou tanto 'abrazos, no balazos' quanto a militarização permanente da Guarda Nacional, priorizando polícias locais.",
+      "en": "Mexico's primary conservative opposition party after the 2024 election: it voted unanimously against MORENA's judicial overhaul (popular election of judges) and defended autonomous regulators, private energy investment, and USMCA/nearshoring. On security, it opposed both 'abrazos, no balazos' and permanent military control of the National Guard, favoring local policing."
+    },
+    "evidence": [
+      {
+        "title": "Mexico's 2024 Elections & Constitutional Reform Battles",
+        "institution": "Americas Society / Council of the Americas (AS/COA)",
+        "year": 2024,
+        "url": "https://www.as-coa.org/"
+      },
+      {
+        "title": "Constitutional Analysis of Mexico's 2024 Judicial Reform",
+        "institution": "Verfassungsblog",
+        "year": 2024,
+        "url": "https://verfassungsblog.de/"
+      }
+    ]
+  }
+]

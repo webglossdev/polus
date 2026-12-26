@@ -35,6 +35,7 @@ const writeJson = (rel, data) => {
 };
 
 const round1 = (x) => Math.round(Math.max(0, Math.min(100, x)) * 10) / 10;
+const roundDelta = (x) => Math.round(Math.max(-100, Math.min(100, x)) * 10) / 10;
 
 // ── 1. Definição Canônica dos 13 Eixos (PT + 6 Locales) ─────────────────────────
 const AXES_PT = [
@@ -206,8 +207,8 @@ const OVERRIDES = {
     'partido-novo': { ecologia: 40, tecnociencia: 76, geopolitica: 36, soberania: 38 },
     'partido-dos-trabalhadores': { ecologia: 54, tecnociencia: 62, geopolitica: 32, soberania: 64 },
     'partido-liberal-brasil': { ecologia: 22, tecnociencia: 60, geopolitica: 64, soberania: 74 },
-    'verdes-alemanha': { ecologia: 89, tecnociencia: 36, geopolitica: 44, soberania: 18 },
-    'partido-verde-reino-unido': { ecologia: 91, tecnociencia: 34, geopolitica: 18, soberania: 22 }
+    'verdes-alemanha': { ecologia: 73, tecnociencia: 36, geopolitica: 52, soberania: 18 },
+    'partido-verde-reino-unido': { ecologia: 91, tecnociencia: 28, geopolitica: 18, soberania: 24 }
   }
 };
 
@@ -276,15 +277,21 @@ function migrateProfilesAndEvidence(profileFile, evidenceFile, idKey, kind) {
   const profVecMap = new Map(newProfs.map((p) => [p[idKey], p.vector]));
   const newEvs = evs.map((ev) => {
     const id = ev[idKey];
+    const hasV2Rhetoric =
+      ev.audited === true &&
+      ev.rhetoricVector?.ecologia !== undefined &&
+      ev.rhetoricVector?.tecnociencia !== undefined &&
+      ev.rhetoricVector?.geopolitica !== undefined &&
+      ev.rhetoricVector?.soberania !== undefined;
     const practiceVector = profVecMap.get(id) ?? convertVec12To13(ev.practiceVector, kind, id);
-    const rhetoricVector = convertVec12To13(ev.rhetoricVector, kind, id);
+    const rhetoricVector = convertVec12To13(ev.rhetoricVector, hasV2Rhetoric ? null : kind, id);
     // Recalcular divergências nos 13 eixos
     const divergentAxes = [];
     let totalAbsDelta = 0;
     for (const ax of axisIds) {
       const r = rhetoricVector[ax] ?? 50;
       const p = practiceVector[ax] ?? 50;
-      const d = round1(p - r);
+      const d = roundDelta(p - r);
       totalAbsDelta += Math.abs(d);
       if (Math.abs(d) >= 8) {
         divergentAxes.push({

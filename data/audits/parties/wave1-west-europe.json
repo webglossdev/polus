@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "partido-popular-espanha",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 80,
+      "poder": 62,
+      "imigracao": 64,
+      "geopolitica": 60,
+      "soberania": 44,
+      "economia": 30,
+      "controle": 30,
+      "comercio": 30,
+      "religiao": 34,
+      "moral": 36,
+      "ecologia": 34,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 84,
+      "poder": 66,
+      "imigracao": 70,
+      "geopolitica": 62,
+      "soberania": 48,
+      "economia": 22,
+      "controle": 24,
+      "comercio": 26,
+      "religiao": 32,
+      "moral": 34,
+      "ecologia": 38,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Principal partido de centro-direita espanhol (EPP), opôs-se em 2024–2025 aos orçamentos do governo PSOE–Sumar defendendo cortes de IRS/IVA, mas manteve a reforma trabalhista anterior e votou pela admissão inicial da ILP de regularização de imigrantes antes de endurecer emendas. No poder regional e nacional, combina unitarismo constitucional, apoio à OTAN/UE e política fiscal moderadamente conservadora.",
+      "en": "Spain's main center-right EPP party opposed PSOE–Sumar budgets in 2024–2025 while demanding income and VAT cuts, yet largely kept the inherited labor framework intact and initially voted to admit the 2024 migrant regularization petition before delaying it with stricter amendments. In regional and national office, it combines constitutional unitarism, pro-NATO/EU alignment, and moderate fiscal conservatism."
+    },
+    "evidence": [
+      {
+        "title": "Chapel Hill Expert Survey (CHES) — Spain Party Positioning (PP)",
+        "institution": "CHES Europe",
+        "year": 2024,
+        "url": "https://www.chesdata.eu/"
+      },
+      {
+        "title": "V-Dem / V-Party Comparative Dataset — Partido Popular (Spain)",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "podemos",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 88,
+      "poder": 30,
+      "imigracao": 14,
+      "geopolitica": 18,
+      "soberania": 42,
+      "economia": 86,
+      "controle": 84,
+      "comercio": 70,
+      "religiao": 84,
+      "moral": 90,
+      "ecologia": 72,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 94,
+      "poder": 24,
+      "imigracao": 10,
+      "geopolitica": 12,
+      "soberania": 48,
+      "economia": 94,
+      "controle": 92,
+      "comercio": 78,
+      "religiao": 88,
+      "moral": 94,
+      "ecologia": 78,
+      "tecnociencia": 34
+    },
+    "practiceSummary": {
+      "pt": "Após romper com o grupo parlamentar do Sumar em dezembro de 2023 e migrar para o Grupo Misto no Congresso dos Deputados, o Podemos manteve votos pró-salário mínimo, leis feministas e controle de aluguéis, mas endureceu a oposição ao aumento de gastos militares e a pacotes orçamentários do PSOE. Na coalizão 2020–2023, aprovou a Lei de Habitação e a Lei Trans com concessões moderadas frente à retórica antissistema.",
+      "en": "After breaking away from Sumar's parliamentary group into the Mixed Group in December 2023, Podemos continued backing minimum-wage hikes, feminist legislation, and rent controls while increasingly withholding support over PSOE defense spending and budgets. During the 2020–2023 coalition, it enacted the Housing Law and Trans Law with pragmatic compromises compared to its anti-establishment rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Manifesto Project (MARPOR) — Podemos Electoral and Legislative Corpus",
+        "institution": "WZB Berlin / MARPOR",
+        "year": 2024,
+        "url": "https://manifesto-project.wzb.eu/"
+      },
+      {
+        "title": "V-Dem / V-Party Comparative Dataset — Podemos (Spain)",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "nucleo-nacional",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 12,
+      "poder": 82,
+      "imigracao": 98,
+      "geopolitica": 78,
+      "soberania": 82,
+      "economia": 56,
+      "controle": 72,
+      "comercio": 88,
+      "religiao": 24,
+      "moral": 6,
+      "ecologia": 36,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 6,
+      "representacao": 14,
+      "poder": 74,
+      "imigracao": 99,
+      "geopolitica": 82,
+      "soberania": 84,
+      "economia": 60,
+      "controle": 76,
+      "comercio": 90,
+      "religiao": 22,
+      "moral": 6,
+      "ecologia": 38,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Organização espanhola de extrema-direita neonazista surgida nos protestos contra a anistia em Madri (2023–2024), investigada em abril de 2025 pela Guarda Civil e remetida à Promotoria de Crimes de Ódio por vídeo de militantes encapuzados incitando 'defesa ativa' contra imigrantes. Atua com estrutura hierárquica, propaganda de remigração e ação de rua extraparlamentar.",
+      "en": "Spanish neo-Nazi far-right group born from the 2023–2024 anti-amnesty protests in Madrid; in April 2025 Spain's Guardia Civil opened a hate-speech investigation and referred a hooded-militant video calling for 'active defense' against immigrants to the Hate Crimes Prosecutor. Operates with a hierarchical structure, remigration propaganda, and extraparliamentary street activism."
+    },
+    "evidence": [
+      {
+        "title": "La Guardia Civil investiga a Núcleo Nacional por un vídeo contra los migrantes",
+        "institution": "RTVE",
+        "year": 2025,
+        "url": "https://www.rtve.es/"
+      },
+      {
+        "title": "Núcleo Nacional — Background and Legal Proceedings",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://es.wikipedia.org/wiki/N%C3%BAcleo_Nacional"
+      }
+    ]
+  },
+  {
+    "id": "comunion-tradicionalista-carlista",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 34,
+      "poder": 58,
+      "imigracao": 80,
+      "geopolitica": 50,
+      "soberania": 64,
+      "economia": 56,
+      "controle": 64,
+      "comercio": 76,
+      "religiao": 2,
+      "moral": 6,
+      "ecologia": 52,
+      "tecnociencia": 24
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 30,
+      "poder": 56,
+      "imigracao": 82,
+      "geopolitica": 52,
+      "soberania": 66,
+      "economia": 58,
+      "controle": 68,
+      "comercio": 78,
+      "religiao": 1,
+      "moral": 4,
+      "ecologia": 54,
+      "tecnociencia": 20
+    },
+    "practiceSummary": {
+      "pt": "Partido carlista espanhol refundado em 1986 sob o lema 'Deus, Pátria, Foros, Rei'. Embora participe marginalmente de disputas eleitorais e atos civis em um Estado democrático, mantém atuação extraparlamentar coerente com o catolicismo integrista, o foralismo regionalista histórico e a rejeição doutrinária ao liberalismo parlamentar e ao laicismo.",
+      "en": "Spanish Carlist traditionalist party refounded in 1986 under the motto 'God, Fatherland, Fueros, King'. While operating marginally within a democratic constitutional framework, its civic activism and platform consistently advocate integralist Catholicism, historic regional fueros, and doctrinal rejection of parliamentary liberalism and secularism."
+    },
+    "evidence": [
+      {
+        "title": "Comunión Tradicionalista Carlista — Programa Oficial",
+        "institution": "CTC Spain",
+        "year": 2024,
+        "url": "https://carlistas.es/"
+      },
+      {
+        "title": "Comunión Tradicionalista Carlista (1986) — Profile",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://es.wikipedia.org/wiki/Comuni%C3%B3n_Tradicionalista_Carlista_(1986)"
+      }
+    ]
+  },
+  {
+    "id": "sumar",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 22,
+      "geopolitica": 34,
+      "soberania": 38,
+      "economia": 72,
+      "controle": 72,
+      "comercio": 48,
+      "religiao": 78,
+      "moral": 88,
+      "ecologia": 66,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 88,
+      "poder": 28,
+      "imigracao": 16,
+      "geopolitica": 24,
+      "soberania": 42,
+      "economia": 78,
+      "controle": 78,
+      "comercio": 54,
+      "religiao": 80,
+      "moral": 90,
+      "ecologia": 74,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Parceiro minoritário no governo de Pedro Sánchez desde novembro de 2023 (com Yolanda Díaz no Ministério do Trabalho), o Sumar aprovou aumentos consecutivos do salário mínimo e promoveu o projeto de redução da jornada para 37,5h, mas endossou compromissos de coalizão com o PSOE em política externa, gastos militares e controle fiscal europeu, moderando sua retórica pacifista e redistributiva.",
+      "en": "As junior partner in Pedro Sánchez's cabinet since November 2023 with Yolanda Díaz leading the Labor Ministry, Sumar delivered consecutive minimum-wage increases and pushed a 37.5-hour workweek bill, while accepting PSOE coalition compromises on foreign policy, defense commitments, and EU fiscal rules that tempered its pacifist and redistributive rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "La Moncloa — Coalition Government Policy Record (PSOE–Sumar)",
+        "institution": "Government of Spain",
+        "year": 2024,
+        "url": "https://www.lamoncloa.gob.es/"
+      },
+      {
+        "title": "Chapel Hill Expert Survey (CHES) — Spain Left Coalition",
+        "institution": "CHES Europe",
+        "year": 2024,
+        "url": "https://www.chesdata.eu/"
+      }
+    ]
+  },
+  {
+    "id": "die-linke",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 88,
+      "poder": 26,
+      "imigracao": 14,
+      "geopolitica": 16,
+      "soberania": 42,
+      "economia": 88,
+      "controle": 84,
+      "comercio": 66,
+      "religiao": 82,
+      "moral": 88,
+      "ecologia": 70,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 50,
+      "representacao": 92,
+      "poder": 22,
+      "imigracao": 12,
+      "geopolitica": 10,
+      "soberania": 46,
+      "economia": 92,
+      "controle": 88,
+      "comercio": 72,
+      "religiao": 84,
+      "moral": 90,
+      "ecologia": 76,
+      "tecnociencia": 34
+    },
+    "practiceSummary": {
+      "pt": "Após a cisão da BSW, o Die Linke recuperou representação expressiva no Bundestag em fevereiro de 2025 (8,8%) sob Heidi Reichinnek. Na prática parlamentar, votou sistematicamente contra pacotes extraordinários de rearmamento da OTAN e isenções do freio da dívida voltadas à defesa, defendendo que o fim da Schuldenbremse financie habitação social, saúde e taxação de grandes fortunas.",
+      "en": "Following the BSW split, Die Linke staged a surprise comeback in the February 2025 Bundestag election (8.8%) under Heidi Reichinnek. In parliamentary practice, it consistently voted against NATO-linked rearmament packages and defense-only exemptions to the constitutional debt brake, demanding fiscal space exclusively for social housing, healthcare, and wealth taxation."
+    },
+    "evidence": [
+      {
+        "title": "2025 German Federal Election Results — Bundestag Composition",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/2025_German_federal_election"
+      },
+      {
+        "title": "V-Dem / V-Party Comparative Dataset — Die Linke (Germany)",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "verdes-alemanha",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 88,
+      "poder": 36,
+      "imigracao": 34,
+      "geopolitica": 52,
+      "soberania": 18,
+      "economia": 62,
+      "controle": 64,
+      "comercio": 32,
+      "religiao": 78,
+      "moral": 86,
+      "ecologia": 73,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 60,
+      "representacao": 90,
+      "poder": 28,
+      "imigracao": 18,
+      "geopolitica": 34,
+      "soberania": 18,
+      "economia": 68,
+      "controle": 68,
+      "comercio": 36,
+      "religiao": 80,
+      "moral": 88,
+      "ecologia": 90,
+      "tecnociencia": 32
+    },
+    "practiceSummary": {
+      "pt": "No governo semáforo (SPD–Verdes–FDP, 2021–2025), a Aliança 90/Os Verdes divergiu fortemente de sua retórica pacifista e verde pura: Annalena Baerbock defendeu envio de armamentos pesados à Ucrânia e a meta de 2% da OTAN, enquanto Robert Habeck autorizou terminais emergenciais de GNL, reativação temporária de termelétricas a carvão e endurecimento do pacto europeu de asilo (CEAS), mantendo porém o fim da energia nuclear em 2023.",
+      "en": "In Germany's 2021–2025 traffic-light coalition (SPD–Greens–FDP), Alliance 90/The Greens diverged sharply from its pacifist and pure-green rhetoric: Annalena Baerbock championed heavy arms deliveries to Ukraine and the 2% NATO target, while Robert Habeck oversaw emergency LNG terminals, temporary coal-plant reactivations, and tighter EU asylum rules (CEAS), though maintaining the 2023 nuclear phase-out."
+    },
+    "evidence": [
+      {
+        "title": "Germany's Traffic Light Coalition Energy and Climate Policy Record",
+        "institution": "Carbon Brief",
+        "year": 2024,
+        "url": "https://www.carbonbrief.org/"
+      },
+      {
+        "title": "V-Dem / V-Party Comparative Dataset — Bündnis 90/Die Grünen",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "fdp",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 86,
+      "poder": 28,
+      "imigracao": 48,
+      "geopolitica": 50,
+      "soberania": 36,
+      "economia": 22,
+      "controle": 18,
+      "comercio": 14,
+      "religiao": 78,
+      "moral": 70,
+      "ecologia": 38,
+      "tecnociencia": 80
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 88,
+      "poder": 22,
+      "imigracao": 46,
+      "geopolitica": 52,
+      "soberania": 38,
+      "economia": 16,
+      "controle": 14,
+      "comercio": 10,
+      "religiao": 80,
+      "moral": 72,
+      "ecologia": 44,
+      "tecnociencia": 84
+    },
+    "practiceSummary": {
+      "pt": "Como ministro das Finanças do governo semáforo (2021–2024), Christian Lindner manteve rigorosamente o freio constitucional da dívida (Schuldenbremse), barrando novos gastos climáticos e sociais até a demissão que derrubou a coalizão em novembro de 2024. Defendeu desregulação, digitalização, livre-comércio e tecnologia neutra, mas cedeu parcialmente ao gasto público emergencial durante a crise energética antes de sair do Bundestag em 2025.",
+      "en": "As Finance Minister in the 2021–2024 traffic-light coalition, Christian Lindner strictly enforced Germany's constitutional debt brake (Schuldenbremse), blocking expanded climate and welfare borrowing until his dismissal collapsed the government in November 2024. The FDP backed deregulation, free trade, and tech neutrality, though it accepted emergency energy subsidies before losing Bundestag representation in 2025."
+    },
+    "evidence": [
+      {
+        "title": "Germany's Coalition Collapse and the Debt Brake Dispute",
+        "institution": "Chatham House",
+        "year": 2024,
+        "url": "https://www.chathamhouse.org/"
+      },
+      {
+        "title": "2024 German Government Crisis — Timeline and Outcome",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/2024_German_government_crisis"
+      }
+    ]
+  },
+  {
+    "id": "partido-pirata-alemanha",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 94,
+      "poder": 14,
+      "imigracao": 18,
+      "geopolitica": 22,
+      "soberania": 30,
+      "economia": 70,
+      "controle": 54,
+      "comercio": 30,
+      "religiao": 86,
+      "moral": 82,
+      "ecologia": 58,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 96,
+      "poder": 10,
+      "imigracao": 16,
+      "geopolitica": 20,
+      "soberania": 28,
+      "economia": 74,
+      "controle": 56,
+      "comercio": 28,
+      "religiao": 88,
+      "moral": 84,
+      "ecologia": 60,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "No Parlamento Europeu (2019–2024, grupo Verdes/ALE), o eurodeputado Patrick Breyer traduziu a plataforma do PIRATEN em atuação jurídica e legislativa concreta contra o projeto 'Chat Control' de varredura de mensagens criptografadas, contra a retenção massiva de dados e a favor de privacidade digital e transparência, mantendo alta coerência entre discurso e voto mesmo após perder a cadeira em junho de 2024.",
+      "en": "In the 2019–2024 European Parliament (Greens/EFA group), Pirate Party MEP Patrick Breyer translated the party's platform into sustained legislative and legal opposition against the EU 'Chat Control' scanning proposal, indiscriminate data retention, and surveillance programs, maintaining high vote-to-rhetoric coherence on civil liberties before losing the seat in June 2024."
+    },
+    "evidence": [
+      {
+        "title": "Digital Rights and Anti-Chat-Control Parliamentary Record (2019–2024)",
+        "institution": "Patrick Breyer MEP",
+        "year": 2024,
+        "url": "https://www.patrick-breyer.de/"
+      },
+      {
+        "title": "Patrick Breyer — European Parliament Record",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Patrick_Breyer"
+      }
+    ]
+  },
+  {
+    "id": "csu",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 78,
+      "poder": 70,
+      "imigracao": 78,
+      "geopolitica": 58,
+      "soberania": 50,
+      "economia": 36,
+      "controle": 38,
+      "comercio": 42,
+      "religiao": 26,
+      "moral": 30,
+      "ecologia": 38,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 80,
+      "poder": 74,
+      "imigracao": 82,
+      "geopolitica": 60,
+      "soberania": 54,
+      "economia": 32,
+      "controle": 34,
+      "comercio": 40,
+      "religiao": 24,
+      "moral": 28,
+      "ecologia": 36,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Governando a Baviera sob Markus Söder, a CSU sustentou postura rígida em controles fronteiriços, segurança interna e valores democrata-cristãos. Apesar de forte retórica em 2023–2024 pela reativação imediata das usinas nucleares alemãs, Söder recuou na prática nas negociações de coalizão pós-eleições de fevereiro de 2025, reconhecendo que o retorno nuclear não era viável e concentrando-se em P&D de fusão.",
+      "en": "Governing Bavaria under Markus Söder, the CSU upheld strict border controls, internal security policing, and Christian-democratic social conservatism. Although Söder campaigned aggressively in 2023–2024 to restart Germany's shuttered nuclear reactors, he pragmatically abandoned immediate nuclear reactivation during post-February 2025 federal coalition talks, pivoting toward regional fusion research."
+    },
+    "evidence": [
+      {
+        "title": "Clean Energy Wire — Germany's Nuclear Phase-Out and CSU Debate",
+        "institution": "Clean Energy Wire",
+        "year": 2024,
+        "url": "https://www.cleanenergywire.org/"
+      },
+      {
+        "title": "Christian Social Union in Bavaria — Party Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Christian_Social_Union_in_Bavaria"
+      }
+    ]
+  },
+  {
+    "id": "la-france-insoumise",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 86,
+      "poder": 30,
+      "imigracao": 18,
+      "geopolitica": 28,
+      "soberania": 56,
+      "economia": 90,
+      "controle": 88,
+      "comercio": 80,
+      "religiao": 86,
+      "moral": 86,
+      "ecologia": 74,
+      "tecnociencia": 30
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 94,
+      "poder": 24,
+      "imigracao": 14,
+      "geopolitica": 20,
+      "soberania": 64,
+      "economia": 96,
+      "controle": 92,
+      "comercio": 86,
+      "religiao": 90,
+      "moral": 88,
+      "ecologia": 80,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "Principal força da coalizão Novo Fronte Popular (NFP) formada nas eleições legislativas antecipadas de 2024, a LFI votou sistematicamente na Assembleia Nacional pela revogação da reforma da previdência de 2023, contra tratados de livre-comércio (como UE–Mercosul) e contra aumentos orçamentários vinculados à OTAN. Na prática, adota euroceticismo brando ('desobediência seletiva') em vez de defender saída imediata da UE.",
+      "en": "As the largest bloc in France's 2024 New Popular Front (NFP) alliance, LFI deputies consistently voted in the National Assembly to repeal the 2023 pension reform, oppose EU free-trade deals like EU–Mercosur, and resist NATO-linked military expansions. In practice, it pursues soft Euroscepticism ('selective disobedience' of EU treaties) rather than demanding an immediate Frexit."
+    },
+    "evidence": [
+      {
+        "title": "La France Insoumise — Ideological and Parliamentary Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/La_France_Insoumise"
+      },
+      {
+        "title": "Manifesto Project (MARPOR) — France Radical Left Corpus",
+        "institution": "WZB Berlin / MARPOR",
+        "year": 2024,
+        "url": "https://manifesto-project.wzb.eu/"
+      }
+    ]
+  },
+  {
+    "id": "les-identitaires",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 62,
+      "poder": 54,
+      "imigracao": 97,
+      "geopolitica": 58,
+      "soberania": 66,
+      "economia": 52,
+      "controle": 62,
+      "comercio": 88,
+      "religiao": 50,
+      "moral": 14,
+      "ecologia": 50,
+      "tecnociencia": 32
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 72,
+      "poder": 46,
+      "imigracao": 98,
+      "geopolitica": 60,
+      "soberania": 68,
+      "economia": 54,
+      "controle": 66,
+      "comercio": 90,
+      "religiao": 52,
+      "moral": 12,
+      "ecologia": 54,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Movimento identitário francês focado em ação midiática e remigração contra a imigração não europeia e o Islã. Em março de 2021, sua ala juvenil Génération Identitaire foi oficialmente dissolvida pelo governo francês — decisão mantida pelo Conseil d'État — sob fundamento de atuar como milícia privada em fronteiras dos Alpes/Pirenéus e incitar discriminação e ódio.",
+      "en": "French identitarian movement focused on remigration and anti-Islam activism. In March 2021 its youth wing Génération Identitaire was formally dissolved by French decree—upheld by the Conseil d'État—for operating like a private militia conducting border patrols in the Alps and Pyrenees and for inciting hatred and discrimination against migrants."
+    },
+    "evidence": [
+      {
+        "title": "Conseil d'État Ruling Upholding Dissolution of Génération Identitaire",
+        "institution": "Conseil d'État (France)",
+        "year": 2021,
+        "url": "https://www.conseil-etat.fr/"
+      },
+      {
+        "title": "Les Identitaires — History and Dissolution Record",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Les_Identitaires"
+      }
+    ]
+  },
+  {
+    "id": "les-republicains",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 78,
+      "poder": 70,
+      "imigracao": 80,
+      "geopolitica": 64,
+      "soberania": 66,
+      "economia": 32,
+      "controle": 36,
+      "comercio": 58,
+      "religiao": 64,
+      "moral": 32,
+      "ecologia": 36,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 80,
+      "poder": 74,
+      "imigracao": 84,
+      "geopolitica": 66,
+      "soberania": 70,
+      "economia": 28,
+      "controle": 32,
+      "comercio": 62,
+      "religiao": 66,
+      "moral": 30,
+      "ecologia": 34,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Integrando o governo Michel Barnier em setembro de 2024 com Bruno Retailleau no Ministério do Interior, os Republicanos (LR) endureceram a prática migratória por meio de circulares restritivas de naturalização e admissão ao trabalho, priorização de execuções de OQTF e propostas senatoriais para ampliar detenção administrativa. Combinam laicidade republicana firme, gaullismo intergovernamental e liberalismo fiscal moderado.",
+      "en": "Joining Michel Barnier's cabinet in September 2024 with Bruno Retailleau as Interior Minister, Les Républicains tightened immigration enforcement via restrictive circulars on naturalization and work permits, accelerated deportation orders (OQTF), and Senate pushes to extend administrative detention. The party pairs firm republican laïcité with intergovernmental EU conservatism and moderate market economics."
+    },
+    "evidence": [
+      {
+        "title": "Bruno Retailleau — Directives sur l'immigration et l'ordre public",
+        "institution": "Vie-Publique (France)",
+        "year": 2025,
+        "url": "https://www.vie-publique.fr/"
+      },
+      {
+        "title": "Les Républicains — Groupes Parlementaires et Propositions Immigration",
+        "institution": "Les Républicains",
+        "year": 2025,
+        "url": "https://republicains.fr/"
+      }
+    ]
+  },
+  {
+    "id": "reconquete",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 56,
+      "poder": 68,
+      "imigracao": 98,
+      "geopolitica": 66,
+      "soberania": 64,
+      "economia": 28,
+      "controle": 40,
+      "comercio": 74,
+      "religiao": 26,
+      "moral": 6,
+      "ecologia": 22,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 58,
+      "poder": 72,
+      "imigracao": 99,
+      "geopolitica": 68,
+      "soberania": 68,
+      "economia": 24,
+      "controle": 38,
+      "comercio": 76,
+      "religiao": 24,
+      "moral": 6,
+      "ecologia": 20,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Partido de extrema-direita fundado por Éric Zemmour, superou o limiar de 5% nas eleições europeias de junho de 2024 (5,47%, lista 'La France fière' liderada por Marion Maréchal). Atua no Parlamento Europeu em oposição frontal ao Pacto Verde europeu e às cotas migratórias, defendendo imigração zero, identidade civilizacional cristã, energia nuclear e desregulação combinada a protecionismo nacional.",
+      "en": "Far-right party founded by Éric Zemmour that cleared the 5% threshold in the June 2024 European Parliament elections (5.47% under Marion Maréchal). In Brussels it opposes the EU Green Deal and migration compacts outright, campaigning on zero non-European immigration, Christian civilizational identity, nuclear power expansion, domestic deregulation, and national economic preference."
+    },
+    "evidence": [
+      {
+        "title": "Élections européennes 2024 — Résultats officiels France",
+        "institution": "Ministère de l'Intérieur",
+        "year": 2024,
+        "url": "https://www.interieur.gouv.fr/"
+      },
+      {
+        "title": "Chapel Hill Expert Survey (CHES) — France Far-Right Positioning",
+        "institution": "CHES Europe",
+        "year": 2024,
+        "url": "https://www.chesdata.eu/"
+      }
+    ]
+  },
+  {
+    "id": "partido-democratico-italia",
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 86,
+      "poder": 40,
+      "imigracao": 28,
+      "geopolitica": 46,
+      "soberania": 32,
+      "economia": 70,
+      "controle": 62,
+      "comercio": 34,
+      "religiao": 66,
+      "moral": 82,
+      "ecologia": 62,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 88,
+      "poder": 36,
+      "imigracao": 22,
+      "geopolitica": 40,
+      "soberania": 28,
+      "economia": 74,
+      "controle": 66,
+      "comercio": 36,
+      "religiao": 68,
+      "moral": 86,
+      "ecologia": 68,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Sob Elly Schlein, o PD (grupo S&D no Parlamento Europeu) manteve votos pró-Ucrânia e de apoio à integração europeia, enquanto na oposição italiana combateu os centros offshore de asilo na Albânia, defendeu salário mínimo legal de €9/h, ampliação da saúde pública e reforma de cidadania (ius scholae). Em governos anteriores, adotou compromissos fiscais europeus mais centristas do que seu discurso atual.",
+      "en": "Under Elly Schlein, Italy's PD (S&D group in the European Parliament) maintained pro-Ukraine and pro-EU voting records while opposing the Meloni government's offshore Albania asylum centers, championing a €9/hour statutory minimum wage, defending public healthcare funding, and pushing citizenship reform (ius scholae). Compared with its rhetoric, past PD governments reflected more centrist EU fiscal compromises."
+    },
+    "evidence": [
+      {
+        "title": "Democratic Party (Italy) — Leadership and Legislative Stance",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Democratic_Party_(Italy)"
+      },
+      {
+        "title": "HowTheyVote.eu — S&D / PD European Parliament Voting Records",
+        "institution": "HowTheyVote.eu",
+        "year": 2024,
+        "url": "https://howtheyvote.eu/"
+      }
+    ]
+  },
+  {
+    "id": "movimento-5-estrelas",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 86,
+      "poder": 42,
+      "imigracao": 44,
+      "geopolitica": 24,
+      "soberania": 50,
+      "economia": 76,
+      "controle": 78,
+      "comercio": 72,
+      "religiao": 70,
+      "moral": 72,
+      "ecologia": 68,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 95,
+      "poder": 36,
+      "imigracao": 40,
+      "geopolitica": 18,
+      "soberania": 54,
+      "economia": 80,
+      "controle": 82,
+      "comercio": 74,
+      "religiao": 72,
+      "moral": 76,
+      "ecologia": 74,
+      "tecnociencia": 24
+    },
+    "practiceSummary": {
+      "pt": "Reconfigurado como 'progressista independente' por voto interno no fim de 2024 sob Giuseppe Conte (após rompimento formal com Beppe Grillo), o M5S concentrou sua ação em 2024–2025 na defesa da renda de cidadania (Reddito di Cittadinanza), salário mínimo e protestos em Estrasburgo contra envio de armas à Ucrânia e planos de rearmamento da UE. Na prática governativa de 2018–2021, porém, governou tanto com a Lega quanto com o PD e apoiou decretos migratórios restritivos na primeira gestão.",
+      "en": "Realigned as 'independent progressives' in a late-2024 internal vote under Giuseppe Conte after breaking formally with Beppe Grillo, M5S focused in 2024–2025 on defending the Citizens' Income, backing a minimum wage, and protesting EU rearmament and weapons shipments to Ukraine in Strasbourg. Historically in office (2018–2021), however, it governed with both the League and the PD and initially backed stricter migration decrees."
+    },
+    "evidence": [
+      {
+        "title": "Five Star Movement — 2024 Realignment and Foreign Policy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Five_Star_Movement"
+      },
+      {
+        "title": "V-Dem / V-Party Comparative Dataset — Movimento 5 Stelle (Italy)",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "forza-italia",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 80,
+      "poder": 48,
+      "imigracao": 62,
+      "geopolitica": 54,
+      "soberania": 34,
+      "economia": 28,
+      "controle": 30,
+      "comercio": 28,
+      "religiao": 30,
+      "moral": 38,
+      "ecologia": 38,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 82,
+      "poder": 44,
+      "imigracao": 60,
+      "geopolitica": 52,
+      "soberania": 32,
+      "economia": 22,
+      "controle": 24,
+      "comercio": 24,
+      "religiao": 28,
+      "moral": 36,
+      "ecologia": 40,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Liderada por Antonio Tajani (vice-premiê e chanceler no governo Meloni), a Forza Italia (EPP) funciona como âncora europeísta e atlantista da coalizão de direita italiana, garantindo apoio contínuo à Ucrânia, alinhamento às metas da OTAN e diplomacia exportadora. No plano doméstico, respaldou decretos migratórios e de segurança da coalizão, mantendo prudência fiscal junto a Bruxelas.",
+      "en": "Led by Antonio Tajani (Deputy PM and Foreign Minister in the Meloni cabinet), Forza Italia (EPP) acts as the pro-EU and Atlanticist anchor of Italy's right-wing coalition, guaranteeing continued aid to Ukraine, alignment with NATO spending commitments, and export-oriented economic diplomacy. Domestically it backed the coalition's stricter security and migration decrees while maintaining fiscal prudence with Brussels."
+    },
+    "evidence": [
+      {
+        "title": "Ministry of Foreign Affairs (Italy) — EU, NATO and Ukraine Policy Statements",
+        "institution": "MAECI Italy",
+        "year": 2025,
+        "url": "https://www.esteri.it/"
+      },
+      {
+        "title": "Forza Italia — Leadership and Meloni Coalition Role",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Forza_Italia_(2013)"
+      }
+    ]
+  },
+  {
+    "id": "reform-uk",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 82,
+      "poder": 54,
+      "imigracao": 90,
+      "geopolitica": 64,
+      "soberania": 78,
+      "economia": 32,
+      "controle": 26,
+      "comercio": 36,
+      "religiao": 38,
+      "moral": 32,
+      "ecologia": 20,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 86,
+      "poder": 52,
+      "imigracao": 92,
+      "geopolitica": 68,
+      "soberania": 82,
+      "economia": 28,
+      "controle": 22,
+      "comercio": 34,
+      "religiao": 36,
+      "moral": 30,
+      "ecologia": 16,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Liderado por Nigel Farage com plataforma 'Our Contract with You' na eleição geral britânica de 2024, o Reform UK defende congelamento da imigração não essencial, saída da Convenção Europeia de Direitos Humanos (ECHR), revogação integral das metas Net Zero e expansão de petróleo e gás domésticos. Propõe cortes de impostos e desregulação, mantendo porém o NHS gratuito no ponto de uso com uso de capacidade privada.",
+      "en": "Led by Nigel Farage under the 2024 UK general election platform 'Our Contract with You', Reform UK campaigns on freezing non-essential immigration, leaving the European Convention on Human Rights (ECHR), scrapping Net Zero targets, and expanding domestic oil and gas extraction. It favors deregulation and tax cuts while pledging to keep the NHS free at the point of delivery using private-sector capacity."
+    },
+    "evidence": [
+      {
+        "title": "Reform UK — Our Contract with You (2024 General Election Platform)",
+        "institution": "Reform UK",
+        "year": 2024,
+        "url": "https://www.reformparty.uk/"
+      },
+      {
+        "title": "Chapel Hill Expert Survey (CHES) — United Kingdom Party Positioning",
+        "institution": "CHES Europe",
+        "year": 2024,
+        "url": "https://www.chesdata.eu/"
+      }
+    ]
+  },
+  {
+    "id": "liberais-democratas-reino-unido",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 88,
+      "poder": 28,
+      "imigracao": 26,
+      "geopolitica": 42,
+      "soberania": 28,
+      "economia": 54,
+      "controle": 46,
+      "comercio": 20,
+      "religiao": 78,
+      "moral": 82,
+      "ecologia": 60,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 90,
+      "poder": 24,
+      "imigracao": 22,
+      "geopolitica": 38,
+      "soberania": 24,
+      "economia": 58,
+      "controle": 48,
+      "comercio": 18,
+      "religiao": 78,
+      "moral": 84,
+      "ecologia": 64,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Sob Ed Davey após o expressivo avanço de 2024, os Liberais Democratas priorizaram no Parlamento assistência social gratuita para idosos, financiamento via tributação bancária/ganhos de capital, reaproximação com o Mercado Único e união aduaneira da UE e criação de um Conselho Europeu de Segurança junto à OTAN. Na coalizão 2010–2015 com os Conservadores, aceitaram austeridade fiscal mais severa que sua retórica atual.",
+      "en": "Under Ed Davey following their major 2024 seat gains, the Liberal Democrats prioritized free personal social care funded by bank and capital-gains taxes, closer alignment with the EU Single Market and customs union, and a European Security Council working alongside NATO. In the 2010–2015 coalition with the Conservatives, however, they executed steeper fiscal austerity than their current rhetoric suggests."
+    },
+    "evidence": [
+      {
+        "title": "Liberal Democrats — For a Fair Deal (2024 Manifesto & Social Care Policy)",
+        "institution": "Liberal Democrats UK",
+        "year": 2024,
+        "url": "https://www.libdems.org.uk/"
+      },
+      {
+        "title": "UK Parliament — Voting Record and Parliamentary Activity",
+        "institution": "UK Parliament",
+        "year": 2025,
+        "url": "https://www.parliament.uk/"
+      }
+    ]
+  },
+  {
+    "id": "sinn-fein",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 38,
+      "geopolitica": 24,
+      "soberania": 44,
+      "economia": 76,
+      "controle": 74,
+      "comercio": 56,
+      "religiao": 76,
+      "moral": 76,
+      "ecologia": 62,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 88,
+      "poder": 30,
+      "imigracao": 30,
+      "geopolitica": 20,
+      "soberania": 46,
+      "economia": 80,
+      "controle": 78,
+      "comercio": 60,
+      "religiao": 78,
+      "moral": 80,
+      "ecologia": 68,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "Liderando o executivo de poder compartilhado em Stormont (Michelle O'Neill como Primeira-Ministra) e principal oposição no Dáil (39 cadeiras em novembro de 2024 sob Mary Lou McDonald), o Sinn Féin combina agenda de habitação pública e controle de aluguéis com postura pragmática de 'engajamento crítico' na UE. Diante da crise de moradia em 2024, moderou sua retórica migratória exigindo gestão ligada à capacidade de infraestrutura local.",
+      "en": "Leading the restored Stormont power-sharing Executive under First Minister Michelle O'Neill and serving as main opposition in the Dáil (39 seats in November 2024 under Mary Lou McDonald), Sinn Féin pairs public housing and rent-control advocacy with 'critical engagement' toward the EU. Facing housing pressures in 2024, it moderated its migration stance to emphasize infrastructure capacity and community consultation."
+    },
+    "evidence": [
+      {
+        "title": "2024 Irish General Election — Results and Policy Context",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/2024_Irish_general_election"
+      },
+      {
+        "title": "Sinn Féin — Policy Platform on Housing, EU and All-Island Governance",
+        "institution": "Sinn Féin",
+        "year": 2024,
+        "url": "https://www.sinnfein.ie/"
+      }
+    ]
+  },
+  {
+    "id": "plaid-cymru",
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 86,
+      "poder": 28,
+      "imigracao": 22,
+      "geopolitica": 22,
+      "soberania": 28,
+      "economia": 80,
+      "controle": 74,
+      "comercio": 36,
+      "religiao": 76,
+      "moral": 80,
+      "ecologia": 70,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 92,
+      "representacao": 88,
+      "poder": 26,
+      "imigracao": 20,
+      "geopolitica": 20,
+      "soberania": 26,
+      "economia": 82,
+      "controle": 76,
+      "comercio": 34,
+      "religiao": 76,
+      "moral": 82,
+      "ecologia": 76,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "Partido nacionalista galês de centro-esquerda no Senedd, defende a independência de Gales, devolução do Crown Estate para retenção local de receitas de energia eólica offshore e meta de emissões líquidas zero até 2040. Prioriza propriedade pública e comunitária em renováveis (Trydan Gwyrdd Cymru), serviços públicos e língua galesa, mantendo resistência à expansão de grandes usinas nucleares.",
+      "en": "Wales's center-left nationalist party in the Senedd campaigns for Welsh independence, devolution of the Crown Estate to retain offshore wind revenues locally, and a 2040 net-zero target. It prioritizes public and community renewable ownership (Trydan Gwyrdd Cymru), strong public services, and the Welsh language while remaining cautious toward large-scale nuclear expansion."
+    },
+    "evidence": [
+      {
+        "title": "Plaid Cymru — Energy Independence and Crown Estate Devolution Policy",
+        "institution": "Plaid Cymru",
+        "year": 2024,
+        "url": "https://www.partyof.wales/"
+      },
+      {
+        "title": "UK Parliament — Welsh Energy and Devolution Debates",
+        "institution": "UK Parliament",
+        "year": 2024,
+        "url": "https://www.parliament.uk/"
+      }
+    ]
+  },
+  {
+    "id": "dup",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 78,
+      "poder": 66,
+      "imigracao": 74,
+      "geopolitica": 62,
+      "soberania": 58,
+      "economia": 34,
+      "controle": 36,
+      "comercio": 42,
+      "religiao": 10,
+      "moral": 12,
+      "ecologia": 36,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 82,
+      "poder": 68,
+      "imigracao": 76,
+      "geopolitica": 64,
+      "soberania": 64,
+      "economia": 30,
+      "controle": 32,
+      "comercio": 40,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 34,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Após dois anos de boicote às instituições de Stormont em protesto contra o Protocolo da Irlanda do Norte, o DUP (sob Gavin Robinson) retornou ao governo compartilhado no início de 2024 mediante o pacote 'Safeguarding the Union' associado ao Windsor Framework, aceitando parte do alinhamento comercial pragmático. Mantém oposição firme às leis de aborto e casamento igualitário aprovadas por Westminster em 2019 e defesa de valores protestantes conservadores.",
+      "en": "After a two-year boycott of Stormont over the post-Brexit Northern Ireland Protocol, the DUP (under Gavin Robinson) returned to power-sharing in early 2024 following the 'Safeguarding the Union' command paper linked to the Windsor Framework, pragmatically accepting modified trade checks. It remains staunchly opposed to Westminster's 2019 liberalization of abortion and same-sex marriage in Northern Ireland and upholds evangelical social conservatism."
+    },
+    "evidence": [
+      {
+        "title": "House of Commons Library — Safeguarding the Union and Windsor Framework",
+        "institution": "UK Parliament",
+        "year": 2024,
+        "url": "https://www.parliament.uk/"
+      },
+      {
+        "title": "Democratic Unionist Party — Platform and Stormont Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Democratic_Unionist_Party"
+      }
+    ]
+  },
+  {
+    "id": "partido-verde-reino-unido",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 90,
+      "poder": 24,
+      "imigracao": 12,
+      "geopolitica": 18,
+      "soberania": 24,
+      "economia": 84,
+      "controle": 76,
+      "comercio": 62,
+      "religiao": 80,
+      "moral": 88,
+      "ecologia": 91,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 92,
+      "poder": 22,
+      "imigracao": 10,
+      "geopolitica": 14,
+      "soberania": 22,
+      "economia": 86,
+      "controle": 78,
+      "comercio": 65,
+      "religiao": 82,
+      "moral": 90,
+      "ecologia": 94,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "Na oposição britânica (quatro deputados eleitos em julho de 2024: Carla Denyer, Adrian Ramsay, Ellie Chowns e Siân Berry), o Partido Verde da Inglaterra e Gales preserva linha ecológica e pacifista sem concessões de governo: defende cancelamento unilateral do programa nuclear Trident, adesão ao tratado da ONU contra armas nucleares (TPNW), cessar-fogo permanente e embargo de armas a Israel, imposto sobre fortunas e princípio da precaução rigoroso contra energia nuclear civil.",
+      "en": "In UK parliamentary opposition with four MPs elected in July 2024 (Carla Denyer, Adrian Ramsay, Ellie Chowns, and Siân Berry), the Green Party of England and Wales maintains an uncompromised eco-pacifist stance: unilateral cancellation of the Trident nuclear deterrent, signing the UN TPNW treaty, a permanent Gaza ceasefire and arms embargo on Israel, wealth taxation, and strict precautionary opposition to civil nuclear power, alongside qualified NATO support."
+    },
+    "evidence": [
+      {
+        "title": "UK General Election 2024 — Green Party Wins Four Seats",
+        "institution": "The Guardian",
+        "year": 2024,
+        "url": "https://www.theguardian.com/"
+      },
+      {
+        "title": "Green Party of England and Wales — 2024 Defence and Trident Policy",
+        "institution": "Green Party (GPEW)",
+        "year": 2024,
+        "url": "https://greenparty.org.uk/"
+      }
+    ]
+  },
+  {
+    "id": "snp",
+    "practiceVector": {
+      "estrutura": 76,
+      "representacao": 86,
+      "poder": 38,
+      "imigracao": 26,
+      "geopolitica": 28,
+      "soberania": 34,
+      "economia": 72,
+      "controle": 66,
+      "comercio": 36,
+      "religiao": 66,
+      "moral": 78,
+      "ecologia": 56,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 88,
+      "poder": 34,
+      "imigracao": 22,
+      "geopolitica": 24,
+      "soberania": 32,
+      "economia": 76,
+      "controle": 68,
+      "comercio": 34,
+      "religiao": 68,
+      "moral": 82,
+      "ecologia": 68,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "No governo escocês em 2024–2025 sob John Swinney, o SNP enfrentou restrições orçamentárias e impôs controles emergenciais de gastos, ao mesmo tempo em que criticou duramente o imposto britânico de 78% sobre lucros extraordinários de petróleo e gás no Mar do Norte para proteger empregos regionais — afastando-se da retórica climática mais rígida da era Sturgeon —, embora mantenha bloqueio firme a novas usinas nucleares na Escócia.",
+      "en": "Governing Scotland in 2024–2025 under John Swinney, the SNP imposed emergency budget controls while sharply criticizing Westminster's 78% North Sea oil and gas windfall tax to protect regional jobs—softening its earlier climate rhetoric against fossil-fuel extraction—while maintaining its longstanding opposition to new nuclear power stations in Scotland."
+    },
+    "evidence": [
+      {
+        "title": "Scottish Government — 2024–25 Budget and Fiscal Sustainability Updates",
+        "institution": "Scottish Government",
+        "year": 2024,
+        "url": "https://www.gov.scot/"
+      },
+      {
+        "title": "SNP — North Sea Energy Transition and Windfall Tax Statements",
+        "institution": "Scottish National Party",
+        "year": 2024,
+        "url": "https://www.snp.org/"
+      }
+    ]
+  },
+  {
+    "id": "psd-portugal",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 86,
+      "poder": 44,
+      "imigracao": 58,
+      "geopolitica": 48,
+      "soberania": 38,
+      "economia": 34,
+      "controle": 34,
+      "comercio": 26,
+      "religiao": 58,
+      "moral": 44,
+      "ecologia": 42,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 88,
+      "poder": 42,
+      "imigracao": 54,
+      "geopolitica": 48,
+      "soberania": 36,
+      "economia": 28,
+      "controle": 28,
+      "comercio": 22,
+      "religiao": 56,
+      "moral": 42,
+      "ecologia": 44,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Liderando o governo minoritário da Aliança Democrática desde 2024 sob Luís Montenegro, o PSD aprovou a revogação da 'manifestação de interesse' para imigração turística, aplicou cortes graduais de IRS e negociou reduções do IRC no Orçamento do Estado de 2025. Embora adote discurso de choque fiscal liberal, negociou compromissos com o PS para preservar excedente orçamentário e estabilidade junto à UE.",
+      "en": "Leading Portugal's minority Democratic Alliance (AD) government since 2024 under Luís Montenegro, the PSD repealed the 'manifestation of interest' residency loophole, enacted targeted personal income tax (IRS) cuts, and pursued corporate tax (IRC) reductions in the 2025 state budget while negotiating compromises with the Socialist Party (PS) to safeguard fiscal surpluses and EU rules."
+    },
+    "evidence": [
+      {
+        "title": "Orçamento do Estado 2025 e Plano de Ação para as Migrações",
+        "institution": "República Portuguesa",
+        "year": 2024,
+        "url": "https://www.portugal.gov.pt/"
+      },
+      {
+        "title": "Partido Social Democrata — Programa da Aliança Democrática",
+        "institution": "PSD Portugal",
+        "year": 2025,
+        "url": "https://www.psd.pt/"
+      }
+    ]
+  },
+  {
+    "id": "pvv",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 76,
+      "poder": 62,
+      "imigracao": 96,
+      "geopolitica": 60,
+      "soberania": 72,
+      "economia": 48,
+      "controle": 40,
+      "comercio": 66,
+      "religiao": 66,
+      "moral": 54,
+      "ecologia": 32,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 80,
+      "poder": 60,
+      "imigracao": 99,
+      "geopolitica": 64,
+      "soberania": 78,
+      "economia": 54,
+      "controle": 42,
+      "comercio": 72,
+      "religiao": 68,
+      "moral": 56,
+      "ecologia": 30,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Principal partido do gabinete Schoof (julho de 2024 a junho de 2025) após vencer as eleições de 2023, o PVV de Geert Wilders comandou a pasta de Asilo e Migração e abandonou propostas imediatas de Nexit para viabilizar a coalizão com VVD, NSC e BBB. Em junho de 2025, derrubou o próprio governo ao exigir assinatura imediata de um plano de 10 pontos para bloquear novos pedidos de asilo e deportar sírios, contrariando normas europeias e constitucionais.",
+      "en": "The largest party in the Netherlands' Schoof cabinet (July 2024–June 2025) after winning the 2023 election, Geert Wilders's PVV controlled the Asylum and Migration ministry and softened immediate Nexit demands to govern alongside VVD, NSC, and BBB. On June 3, 2025, Wilders collapsed the coalition over partners' refusal to sign a 10-point plan halting new asylum claims and expanding deportations."
+    },
+    "evidence": [
+      {
+        "title": "Cabinet Schoof Resignation After PVV Coalition Withdrawal (June 2025)",
+        "institution": "Government of the Netherlands",
+        "year": 2025,
+        "url": "https://www.government.nl/"
+      },
+      {
+        "title": "Geert Wilders Pulls PVV Out of Dutch Coalition Over Asylum Plan",
+        "institution": "The Guardian",
+        "year": 2025,
+        "url": "https://www.theguardian.com/"
+      }
+    ]
+  },
+  {
+    "id": "fpo",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 74,
+      "poder": 58,
+      "imigracao": 92,
+      "geopolitica": 38,
+      "soberania": 62,
+      "economia": 48,
+      "controle": 38,
+      "comercio": 76,
+      "religiao": 24,
+      "moral": 14,
+      "ecologia": 38,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 78,
+      "poder": 56,
+      "imigracao": 94,
+      "geopolitica": 34,
+      "soberania": 66,
+      "economia": 52,
+      "controle": 40,
+      "comercio": 78,
+      "religiao": 22,
+      "moral": 12,
+      "ecologia": 40,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Vencedor inédito das eleições legislativas austríacas de setembro de 2024 (~29%) sob Herbert Kickl, o FPÖ integrou o grupo Patriots for Europe no Parlamento Europeu e bloqueou negociações de coalizão em 2025 ao exigir controle rígido de fronteiras, 'remigração' e suspensão de sanções da UE contra a Rússia sob argumento de neutralidade constitucional estrita.",
+      "en": "Historic winner of Austria's September 2024 National Council election (~29%) under Herbert Kickl, the FPÖ joined the Patriots for Europe group in Brussels and saw 2025 coalition talks collapse over its demands for strict border curbs, 'remigration', and reversing EU sanctions on Russia in the name of strict constitutional neutrality."
+    },
+    "evidence": [
+      {
+        "title": "Freedom Party of Austria (FPÖ) — 2024 Election and Neutrality Stance",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Freedom_Party_of_Austria"
+      },
+      {
+        "title": "Austria's Constitutional Neutrality and FPÖ Foreign Policy Analysis",
+        "institution": "Verfassungsblog",
+        "year": 2025,
+        "url": "https://verfassungsblog.de/"
+      }
+    ]
+  },
+  {
+    "id": "casa-de-liechtenstein",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 52,
+      "poder": 40,
+      "imigracao": 66,
+      "geopolitica": 15,
+      "soberania": 30,
+      "economia": 18,
+      "controle": 18,
+      "comercio": 14,
+      "religiao": 18,
+      "moral": 18,
+      "ecologia": 46,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 66,
+      "poder": 38,
+      "imigracao": 64,
+      "geopolitica": 16,
+      "soberania": 28,
+      "economia": 20,
+      "controle": 18,
+      "comercio": 14,
+      "religiao": 18,
+      "moral": 20,
+      "ecologia": 50,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Monarquia semiconstitucional reinante (príncipe Hans-Adam II e regente Alois), dotada desde o referendo de 2003 de amplos poderes reais de veto sobre leis do Landtag e referendos populares, nomeação de juízes e dissolução do parlamento — razão pela qual a Freedom House e a Comissão de Veneza apontam teto relevante à democracia parlamentar, apesar de fortes liberdades civis. Combina neutralidade militar, catolicismo institucional, conservadorismo moral e economia financeira ultra-aberta de baixos impostos.",
+      "en": "Reigning semi-constitutional princely dynasty (Prince Hans-Adam II and Regent Hereditary Prince Alois) empowered by the 2003 constitutional referendum with sweeping real veto powers over Landtag laws and popular referendums, judicial appointments, and dissolving parliament—placing a clear ceiling on parliamentary democracy noted by Freedom House and the Venice Commission despite strong civil liberties. It pairs military neutrality, institutional Catholicism, moral conservatism, and an ultra-open, low-tax financial center."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2024 — Liechtenstein (Monarchic Veto Assessment)",
+        "institution": "Freedom House",
+        "year": 2024,
+        "url": "https://freedomhouse.org/country/liechtenstein/freedom-world/2024"
+      },
+      {
+        "title": "Princely House of Liechtenstein — Constitutional Role and Governance",
+        "institution": "Fürstenhaus Liechtenstein",
+        "year": 2024,
+        "url": "https://www.fuerstenhaus.li/"
+      }
+    ]
+  }
+]

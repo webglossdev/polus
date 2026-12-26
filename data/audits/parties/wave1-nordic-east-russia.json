@@ -1,0 +1,767 @@
+[
+  {
+    "id": "democratas-da-suecia",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 76,
+      "poder": 70,
+      "imigracao": 88,
+      "geopolitica": 68,
+      "soberania": 64,
+      "economia": 44,
+      "controle": 34,
+      "comercio": 36,
+      "religiao": 50,
+      "moral": 34,
+      "ecologia": 28,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 80,
+      "poder": 74,
+      "imigracao": 90,
+      "geopolitica": 64,
+      "soberania": 74,
+      "economia": 56,
+      "controle": 44,
+      "comercio": 44,
+      "religiao": 46,
+      "moral": 32,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "No Acordo de Tidö (2022–2024), o SD viabilizou o governo Moderaterna em troca da guinada restritiva em asilo, zonas de revista policial, escutas preventivas, corte na mistura de biocombustíveis e expansão nuclear. Na prática, moderou o euroceticismo (abandonando o 'Swexit' imediato), apoiou a adesão à OTAN e votou orçamentos de corte de impostos mais liberais do que sua retórica de 'bem-estar chauvinista'.",
+      "en": "Under the 2022–2024 Tidö Agreement, SD propped up the Moderaterna-led government in exchange for a paradigm shift restricting asylum, expanding stop-and-search zones and preventative wiretapping, slashing biofuel blending quotas, and backing nuclear expansion. In practice, it muted its EU exit rhetoric, backed NATO accession, and supported more market-liberal tax-cut budgets than its welfare-chauvinist messaging suggests."
+    },
+    "evidence": [
+      {
+        "title": "The Tidö Agreement: A Paradigm Shift in Swedish Migration, Crime and Energy Policy",
+        "institution": "Government Offices of Sweden",
+        "year": 2023,
+        "url": "https://www.government.se/"
+      },
+      {
+        "title": "Sweden's Tidö Agreement and Rule-of-Law Implications for Migration Policy",
+        "institution": "Civil Rights Defenders",
+        "year": 2024,
+        "url": "https://crd.org/"
+      }
+    ]
+  },
+  {
+    "id": "socialdemokraterna",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 86,
+      "poder": 62,
+      "imigracao": 68,
+      "geopolitica": 64,
+      "soberania": 36,
+      "economia": 66,
+      "controle": 50,
+      "comercio": 36,
+      "religiao": 82,
+      "moral": 80,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 86,
+      "poder": 54,
+      "imigracao": 60,
+      "geopolitica": 50,
+      "soberania": 38,
+      "economia": 74,
+      "controle": 56,
+      "comercio": 40,
+      "religiao": 82,
+      "moral": 80,
+      "ecologia": 62,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Em 2022, o governo de Magdalena Andersson rompeu décadas de não alinhamento militar ao formalizar o pedido de adesão à OTAN (concluída em março de 2024) e elevar os gastos de defesa rumo a 2% do PIB. Na política doméstica, manteve vistos temporários de asilo herdados da crise de 2015, endureceu regras penais contra gangues e operou disciplina fiscal mais moderada que o discurso redistributivo histórico.",
+      "en": "In 2022, Magdalena Andersson's government reversed decades of military non-alignment by applying for NATO membership (completed March 2024) and ramping up defense spending toward 2% of GDP. Domestically, it preserved the post-2015 temporary-permit asylum regime, backed tougher gang-crime penalties, and governed with tighter fiscal discipline than its traditional redistributive rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Sweden Officially Joins NATO (March 2024)",
+        "institution": "NATO",
+        "year": 2024,
+        "url": "https://www.nato.int/"
+      },
+      {
+        "title": "Swedish Social Democrats' Policy Shift on NATO and Immigration",
+        "institution": "European Council on Foreign Relations (ECFR)",
+        "year": 2023,
+        "url": "https://ecfr.eu/"
+      }
+    ]
+  },
+  {
+    "id": "moderaterna",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 84,
+      "poder": 68,
+      "imigracao": 82,
+      "geopolitica": 68,
+      "soberania": 38,
+      "economia": 30,
+      "controle": 28,
+      "comercio": 26,
+      "religiao": 70,
+      "moral": 54,
+      "ecologia": 28,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 87,
+      "poder": 60,
+      "imigracao": 72,
+      "geopolitica": 60,
+      "soberania": 36,
+      "economia": 24,
+      "controle": 24,
+      "comercio": 24,
+      "religiao": 70,
+      "moral": 58,
+      "ecologia": 38,
+      "tecnociencia": 75
+    },
+    "practiceSummary": {
+      "pt": "Liderando a coalizão Tidö com apoio parlamentar do SD, o governo de Ulf Kristersson endureceu significativamente a política migratória (deportações, requisitos de renda e cidadania), aprovou zonas de revista policial sem suspeita individualizada e testemunhas anônimas, reduziu metas obrigatórias de biocombustíveis em 2024 e criou garantias estatais de crédito para novos reatores nucleares e SMRs.",
+      "en": "Leading the Tidö coalition with SD parliamentary backing, Ulf Kristersson's government sharply tightened asylum and reunification rules, enacted stop-and-search zones and anonymous witness laws, cut mandatory biofuel quotas in 2024, and introduced state-backed credit guarantees for new large-scale and SMR nuclear reactors."
+    },
+    "evidence": [
+      {
+        "title": "Swedish Government Policy Statement — Security, Migration and Energy Reforms",
+        "institution": "Government Offices of Sweden",
+        "year": 2024,
+        "url": "https://www.government.se/"
+      },
+      {
+        "title": "Assessment of Sweden's Migration and Criminal Justice Proposals",
+        "institution": "PICUM",
+        "year": 2024,
+        "url": "https://picum.org/"
+      }
+    ]
+  },
+  {
+    "id": "arbeiderpartiet",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 88,
+      "poder": 42,
+      "imigracao": 60,
+      "geopolitica": 64,
+      "soberania": 44,
+      "economia": 68,
+      "controle": 58,
+      "comercio": 36,
+      "religiao": 66,
+      "moral": 78,
+      "ecologia": 36,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 88,
+      "poder": 34,
+      "imigracao": 56,
+      "geopolitica": 54,
+      "soberania": 42,
+      "economia": 70,
+      "controle": 60,
+      "comercio": 36,
+      "religiao": 66,
+      "moral": 80,
+      "ecologia": 60,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "O governo de Jonas Gahr Støre preservou o controle estatal do setor energético e do fundo soberano enquanto ampliou licenças de exploração de petróleo e gás na plataforma continental norueguesa para suprir a Europa pós-2022. Também elevou o orçamento militar rumo à meta de 2% do PIB da OTAN, aprofundou a integração de defesa com os EUA e manteve imigração regulada, gerando forte descompasso ecológico frente à retórica verde.",
+      "en": "Jonas Gahr Støre's government maintained state control over petroleum and the sovereign wealth fund while continuing oil and gas licensing on the Norwegian Continental Shelf as a key European energy supplier post-2022. It raised defense spending toward NATO's 2% GDP target, expanded U.S. defense integration, and kept regulated asylum rules, diverging on ecology from its green transition rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Norway's Long-Term Defense Plan and Petroleum Policy Overview",
+        "institution": "Government of Norway (Regjeringen)",
+        "year": 2024,
+        "url": "https://www.regjeringen.no/en/"
+      },
+      {
+        "title": "Norway Under the Støre Government: Energy, NATO and Centre-Left Governance",
+        "institution": "Centre for Eastern Studies (OSW)",
+        "year": 2023,
+        "url": "https://www.osw.waw.pl/"
+      }
+    ]
+  },
+  {
+    "id": "fremskrittspartiet",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 82,
+      "poder": 60,
+      "imigracao": 80,
+      "geopolitica": 70,
+      "soberania": 50,
+      "economia": 38,
+      "controle": 32,
+      "comercio": 38,
+      "religiao": 64,
+      "moral": 28,
+      "ecologia": 22,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 82,
+      "poder": 62,
+      "imigracao": 86,
+      "geopolitica": 68,
+      "soberania": 64,
+      "economia": 20,
+      "controle": 20,
+      "comercio": 34,
+      "religiao": 62,
+      "moral": 26,
+      "ecologia": 18,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Durante a coalizão com Erna Solberg (2013–2020), o FrP aplicou restrições severas de asilo, apoiou a expansão petrolífera e defendeu gastos elevados de defesa na OTAN. Contudo, na prática orçamentária, aceitou maior uso das receitas do fundo soberano para infraestrutura e bem-estar nórdico e operou pragmaticamente dentro das regras do Espaço Econômico Europeu (EEE), moderando seu discurso libertário e eurocético.",
+      "en": "In Erna Solberg's coalition (2013–2020), FrP enforced strict asylum rules, backed petroleum expansion, and strongly supported NATO defense commitments. Fiscally, however, it accepted substantial sovereign wealth fund spending on infrastructure and the Nordic welfare state and worked pragmatically within EEA rules, moderating its small-state libertarian and euroskeptic rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Solberg Government Coalition Record (2013–2021)",
+        "institution": "Government of Norway (Regjeringen)",
+        "year": 2021,
+        "url": "https://www.regjeringen.no/en/"
+      },
+      {
+        "title": "Norwegian Political Parties on Oil, Climate and Defence",
+        "institution": "Centre for Eastern Studies (OSW)",
+        "year": 2023,
+        "url": "https://www.osw.waw.pl/"
+      }
+    ]
+  },
+  {
+    "id": "lei-e-justica",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 44,
+      "poder": 78,
+      "imigracao": 88,
+      "geopolitica": 82,
+      "soberania": 80,
+      "economia": 70,
+      "controle": 74,
+      "comercio": 64,
+      "religiao": 10,
+      "moral": 5,
+      "ecologia": 26,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 70,
+      "poder": 70,
+      "imigracao": 86,
+      "geopolitica": 78,
+      "soberania": 82,
+      "economia": 68,
+      "controle": 70,
+      "comercio": 64,
+      "religiao": 10,
+      "moral": 8,
+      "ecologia": 32,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Entre 2015 e 2023, o PiS alegou democratizar o Judiciário, mas na prática enfraqueceu a independência judicial via captura do Tribunal Constitucional e criação da Câmara Disciplinar da Suprema Corte, gerando processo do Artigo 7º e multas do TJUE. Promulgou os programas universais Rodzina 500+/800+, endureceu a proibição ao aborto em 2020 via Tribunal Constitucional, ergueu barreira na fronteira com Belarus e ampliou gastos militares em apoio à Ucrânia.",
+      "en": "From 2015 to 2023, PiS framed its judicial overhaul as democratic accountability, yet in practice undermined judicial independence via Constitutional Tribunal capture and the Supreme Court Disciplinary Chamber, triggering EU Article 7 proceedings and CJEU fines. It enacted universal 500+/800+ child transfers, restricted abortion via the 2020 Tribunal ruling, built the Belarus border barrier, and surged defense spending."
+    },
+    "evidence": [
+      {
+        "title": "Rule of Law Report & Article 7(1) TEU Proceedings — Poland",
+        "institution": "European Commission",
+        "year": 2024,
+        "url": "https://commission.europa.eu/"
+      },
+      {
+        "title": "Poland's 2020 Constitutional Tribunal Abortion Ruling Assessment",
+        "institution": "International Federation for Human Rights (FIDH)",
+        "year": 2021,
+        "url": "https://www.fidh.org/"
+      }
+    ]
+  },
+  {
+    "id": "koalicja-obywatelska",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 78,
+      "poder": 58,
+      "imigracao": 78,
+      "geopolitica": 82,
+      "soberania": 36,
+      "economia": 44,
+      "controle": 38,
+      "comercio": 26,
+      "religiao": 50,
+      "moral": 58,
+      "ecologia": 46,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 86,
+      "poder": 42,
+      "imigracao": 52,
+      "geopolitica": 76,
+      "soberania": 32,
+      "economia": 34,
+      "controle": 32,
+      "comercio": 24,
+      "religiao": 50,
+      "moral": 68,
+      "ecologia": 50,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "No poder desde o fim de 2023, o governo de Donald Tusk desbloqueou fundos europeus e buscou recompor freios institucionais, mas enfrentou forte paralisia de coabitação. Na prática, endureceu substancialmente a política migratória ao aprovar em 2025 a suspensão temporária do direito de asilo na fronteira com Belarus, manteve os benefícios sociais 800+ do PiS e preservou gastos militares próximos de 4% do PIB.",
+      "en": "In power since late 2023, Donald Tusk's government unlocked EU funds and pursued rule-of-law repairs amid severe cohabitation gridlock. In practice, it pivoted hard on migration by enacting the controversial 2025 temporary asylum suspension at the Belarus border, retained PiS's 800+ child benefit, and kept defense spending near 4% of GDP."
+    },
+    "evidence": [
+      {
+        "title": "Poland Migration Strategy 2025–2030 and Temporary Asylum Suspension",
+        "institution": "Notes from Poland",
+        "year": 2025,
+        "url": "https://notesfrompoland.com/"
+      },
+      {
+        "title": "Poland's New Asylum Suspension Law Raises Serious Human Rights Concerns",
+        "institution": "Amnesty International",
+        "year": 2025,
+        "url": "https://www.amnesty.org/"
+      }
+    ]
+  },
+  {
+    "id": "rozwoj-plus",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 52,
+      "poder": 70,
+      "imigracao": 82,
+      "geopolitica": 78,
+      "soberania": 58,
+      "economia": 56,
+      "controle": 62,
+      "comercio": 56,
+      "religiao": 26,
+      "moral": 18,
+      "ecologia": 28,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 76,
+      "poder": 62,
+      "imigracao": 80,
+      "geopolitica": 76,
+      "soberania": 56,
+      "economia": 40,
+      "controle": 46,
+      "comercio": 52,
+      "religiao": 24,
+      "moral": 20,
+      "ecologia": 34,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Lançado em 2026 por Mateusz Morawiecki após racha com o PiS (cerca de 40 deputados), o Rozwój Plus projeta uma direita conservadora moderada, pró-negócios e tecnológica. Contudo, a prática governamental de Morawiecki como premiê do PiS (2017–2023) envolveu respaldo à reforma judicial em atrito com a UE, forte intervencionismo estatal/fiscal e linha dura em fronteiras e defesa.",
+      "en": "Launched in 2026 by Mateusz Morawiecki after breaking with PiS (~40 MPs forming an independent club), Rozwój Plus pitches a moderate, pro-business, tech-focused conservatism. Yet Morawiecki's governing record as PiS prime minister (2017–2023) included backing judicial reforms that clashed with the EU, active state-capitalist fiscal intervention, strict border controls, and heavy defense expansion."
+    },
+    "evidence": [
+      {
+        "title": "Former Polish PM Morawiecki Splits from PiS to Lead Rozwój Plus Club",
+        "institution": "Notes from Poland",
+        "year": 2026,
+        "url": "https://notesfrompoland.com/"
+      },
+      {
+        "title": "Realignment on the Polish Right: The Rise of Rozwój Plus",
+        "institution": "Friedrich Naumann Foundation (FNF)",
+        "year": 2026,
+        "url": "https://www.freiheit.org/"
+      }
+    ]
+  },
+  {
+    "id": "syriza",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 82,
+      "poder": 36,
+      "imigracao": 28,
+      "geopolitica": 32,
+      "soberania": 32,
+      "economia": 54,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 78,
+      "moral": 80,
+      "ecologia": 54,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 88,
+      "poder": 28,
+      "imigracao": 22,
+      "geopolitica": 24,
+      "soberania": 56,
+      "economia": 84,
+      "controle": 80,
+      "comercio": 62,
+      "religiao": 82,
+      "moral": 82,
+      "ecologia": 66,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Caso emblemático de divergência entre retórica e prática: eleito em janeiro de 2015 prometendo reverter a austeridade e barrar privatizações, e após vitória do 'Não' (61%) no referendo de julho, o governo Tsipras assinou o Terceiro Memorando (€86 bi) em agosto. Na prática, executou cortes de pensões, metas rígidas de superávit primário de 3,5% do PIB e privatizou o porto de Pireu, aeroportos regionais e redes elétricas.",
+      "en": "A textbook rhetoric-versus-practice reversal: elected in January 2015 to end Troika austerity and halt privatizations, and after winning a 61% 'No' referendum in July, Alexis Tsipras signed the €86 billion Third Bailout Memorandum in August. In office (2015–2019), Syriza enacted pension cuts, 3.5% GDP primary surplus targets, and major privatizations including Piraeus port and 14 regional airports."
+    },
+    "evidence": [
+      {
+        "title": "Third Economic Adjustment Programme for Greece (2015–2018)",
+        "institution": "European Commission",
+        "year": 2018,
+        "url": "https://commission.europa.eu/"
+      },
+      {
+        "title": "Greece's 2015 Bailout Capitulation and Fiscal Surplus Record",
+        "institution": "Debt Justice UK",
+        "year": 2018,
+        "url": "https://debtjustice.org.uk/"
+      }
+    ]
+  },
+  {
+    "id": "batalhao-azov",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 56,
+      "poder": 74,
+      "imigracao": 82,
+      "geopolitica": 92,
+      "soberania": 70,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 56,
+      "religiao": 56,
+      "moral": 18,
+      "ecologia": 28,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 46,
+      "poder": 76,
+      "imigracao": 84,
+      "geopolitica": 90,
+      "soberania": 80,
+      "economia": 50,
+      "controle": 62,
+      "comercio": 64,
+      "religiao": 54,
+      "moral": 16,
+      "ecologia": 28,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Originado em 2014 como milícia voluntária com fundadores de extrema-direita, o Azov foi formalmente integrado à Guarda Nacional da Ucrânia em 2015 como a 12ª Brigada de Operações Especiais. Na prática contemporânea, atua subordinado ao comando militar de um Estado democrático em guerra, passou na triagem de direitos humanos (Leahy vetting) dos EUA em junho de 2024 e foca intensamente em guerra tecnológica e defesa soberana.",
+      "en": "Founded in 2014 as a volunteer militia with far-right roots, Azov was formally integrated into Ukraine's National Guard in 2015 as the 12th Special Operations Brigade. Today it operates under regular Ukrainian command, passed U.S. State Department Leahy human-rights vetting in June 2024 (lifting the decade-old weapons ban), and operates as a high-tech frontline defense unit."
+    },
+    "evidence": [
+      {
+        "title": "US Lifts Ban on Weapons and Training for Ukraine's Azov Brigade",
+        "institution": "Al Jazeera",
+        "year": 2024,
+        "url": "https://www.aljazeera.com/"
+      },
+      {
+        "title": "US State Department Clears 12th Special Forces Brigade Azov Under Leahy Vetting",
+        "institution": "The Washington Post",
+        "year": 2024,
+        "url": "https://www.washingtonpost.com/"
+      }
+    ]
+  },
+  {
+    "id": "partido-comunista-da-russia",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 14,
+      "poder": 88,
+      "imigracao": 80,
+      "geopolitica": 90,
+      "soberania": 90,
+      "economia": 72,
+      "controle": 76,
+      "comercio": 84,
+      "religiao": 46,
+      "moral": 14,
+      "ecologia": 26,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 46,
+      "poder": 70,
+      "imigracao": 76,
+      "geopolitica": 80,
+      "soberania": 82,
+      "economia": 88,
+      "controle": 88,
+      "comercio": 86,
+      "religiao": 52,
+      "moral": 16,
+      "ecologia": 30,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Embora se apresente retoricamente como oposição comunista defensora dos trabalhadores e da estatização, o PCFR opera como 'oposição sistêmica' alinhada ao Kremlin. Na Duma, votou unanimemente pela anexação ilegal de quatro regiões ucranianas em outubro de 2022, aprovou orçamentos de guerra, leis de censura ('fakes' sobre o Exército) e expansão da lei de 'agentes estrangeiros', silenciando dissidências internas antiguerra.",
+      "en": "Despite rhetorical claims as a communist opposition championing workers and nationalization, the CPRF functions as Kremlin-managed systemic opposition. In the State Duma it voted unanimously for the October 2022 illegal annexations of four Ukrainian regions, backed wartime budgets, censorship ('army fakes') laws, and expanded 'foreign agent' repression while silencing internal anti-war dissent."
+    },
+    "evidence": [
+      {
+        "title": "Russia's Systemic Opposition in Wartime: Voting Loyalty to the Kremlin",
+        "institution": "German Institute for International and Security Affairs (SWP)",
+        "year": 2024,
+        "url": "https://www.swp-berlin.org/"
+      },
+      {
+        "title": "State Duma Unanimously Ratifies Annexation of Donetsk, Luhansk, Kherson and Zaporizhzhia",
+        "institution": "Anadolu Agency",
+        "year": 2022,
+        "url": "https://www.aa.com.tr/"
+      }
+    ]
+  },
+  {
+    "id": "yabloko",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 90,
+      "poder": 24,
+      "imigracao": 34,
+      "geopolitica": 16,
+      "soberania": 26,
+      "economia": 52,
+      "controle": 44,
+      "comercio": 26,
+      "religiao": 76,
+      "moral": 64,
+      "ecologia": 66,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 92,
+      "poder": 24,
+      "imigracao": 34,
+      "geopolitica": 16,
+      "soberania": 26,
+      "economia": 54,
+      "controle": 44,
+      "comercio": 24,
+      "religiao": 76,
+      "moral": 64,
+      "ecologia": 66,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "Único partido registrado na Rússia com plataforma explicitamente antiguerra, o Yabloko mantém alta coerência entre discurso e prática: opôs-se às guerras da Chechênia, à anexação da Crimeia e à invasão da Ucrânia. Em retaliação, sofreu dura repressão estatal, com prisão de dirigentes (como Lev Shlosberg condenado a 11 anos) e proibição pela Suprema Corte de disputar as eleições à Duma de setembro de 2026.",
+      "en": "The only officially registered party in Russia with an explicit anti-war platform, Yabloko maintains high rhetoric-practice coherence, having opposed the Chechen wars, the 2014 Crimea annexation, and the Ukraine invasion. In retaliation, the Kremlin escalated repression, sentencing deputy chair Lev Shlosberg to 11 years in prison and barring Yabloko from the September 2026 State Duma elections."
+    },
+    "evidence": [
+      {
+        "title": "EU Response to Barring of Yabloko and Crackdown on Anti-War Opposition",
+        "institution": "Council of the European Union",
+        "year": 2026,
+        "url": "https://www.consilium.europa.eu/"
+      },
+      {
+        "title": "Russia: Intensified Repression Against Yabloko Party Leadership",
+        "institution": "Amnesty International",
+        "year": 2026,
+        "url": "https://www.amnesty.org/"
+      }
+    ]
+  },
+  {
+    "id": "ldpr",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 90,
+      "geopolitica": 95,
+      "soberania": 92,
+      "economia": 64,
+      "controle": 74,
+      "comercio": 86,
+      "religiao": 38,
+      "moral": 12,
+      "ecologia": 26,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 24,
+      "poder": 82,
+      "imigracao": 90,
+      "geopolitica": 94,
+      "soberania": 90,
+      "economia": 68,
+      "controle": 78,
+      "comercio": 86,
+      "religiao": 38,
+      "moral": 14,
+      "ecologia": 28,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Apesar da sigla 'Liberal-Democrata', o LDPR atua como partido ultranacionalista de oposição sistêmica totalmente subordinado ao Kremlin. Na Duma, votou em bloco com a Rússia Unida pela anexação ilegal das quatro províncias ucranianas (2022), defendeu mobilização militar ainda mais agressiva e apoiou sistematicamente leis de censura, 'agentes estrangeiros' e endurecimento autoritário doméstico.",
+      "en": "Despite 'Liberal Democratic' in its name, LDPR is an ultranationalist systemic-opposition party fully aligned with the Kremlin. In the State Duma it voted in lockstep with United Russia for the October 2022 illegal annexations, pushed for harsher military escalation, and backed sweeping wartime censorship and 'foreign agent' repression laws."
+    },
+    "evidence": [
+      {
+        "title": "Systemic Opposition and Authoritarian Consolidation in Russia's State Duma",
+        "institution": "German Institute for International and Security Affairs (SWP)",
+        "year": 2024,
+        "url": "https://www.swp-berlin.org/"
+      },
+      {
+        "title": "Russian State Duma Elections and Kremlin-Managed Parties",
+        "institution": "Foreign Policy Research Institute (FPRI)",
+        "year": 2026,
+        "url": "https://www.fpri.org/"
+      }
+    ]
+  },
+  {
+    "id": "russia-justa",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 12,
+      "poder": 88,
+      "imigracao": 90,
+      "geopolitica": 92,
+      "soberania": 90,
+      "economia": 68,
+      "controle": 74,
+      "comercio": 78,
+      "religiao": 34,
+      "moral": 14,
+      "ecologia": 28,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 48,
+      "poder": 72,
+      "imigracao": 88,
+      "geopolitica": 84,
+      "soberania": 84,
+      "economia": 82,
+      "controle": 80,
+      "comercio": 76,
+      "religiao": 36,
+      "moral": 16,
+      "ecologia": 32,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Apresentando-se retoricamente como 'esquerda patriótica' pró-bem-estar e justiça tributária, o Rússia Justa integra a oposição sistêmica pró-Kremlin. Na prática parlamentar, votou unanimemente pela anexação dos territórios ucranianos em 2022, apoiou orçamentos de guerra, leis draconianas de censura e restrição a opositores, e adotou discurso belicista a favor da escalada militar na Ucrânia.",
+      "en": "Marketed rhetorically as a 'patriotic left' party favoring welfare and progressive taxation, A Just Russia serves as loyal systemic opposition. In parliament it voted unanimously for the October 2022 Ukrainian annexations, supported war budgets, backed harsh censorship and 'foreign agent' laws, and actively championed military escalation."
+    },
+    "evidence": [
+      {
+        "title": "Systemic Opposition Parties and Unanimous Annexation Vote in the State Duma",
+        "institution": "German Institute for International and Security Affairs (SWP)",
+        "year": 2024,
+        "url": "https://www.swp-berlin.org/"
+      },
+      {
+        "title": "State Duma Ratification of Annexation Treaties (October 2022)",
+        "institution": "Anadolu Agency",
+        "year": 2022,
+        "url": "https://www.aa.com.tr/"
+      }
+    ]
+  },
+  {
+    "id": "novas-pessoas",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 16,
+      "poder": 80,
+      "imigracao": 78,
+      "geopolitica": 82,
+      "soberania": 84,
+      "economia": 48,
+      "controle": 52,
+      "comercio": 56,
+      "religiao": 58,
+      "moral": 30,
+      "ecologia": 32,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 62,
+      "poder": 42,
+      "imigracao": 70,
+      "geopolitica": 48,
+      "soberania": 50,
+      "economia": 36,
+      "controle": 30,
+      "comercio": 42,
+      "religiao": 64,
+      "moral": 38,
+      "ecologia": 38,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Criado em 2020 com retórica pró-pequenos negócios, regionalismo e eleição de prefeitos, o Novas Pessoas exibe forte divergência entre discurso moderado e prática legislativa. Como oposição sistêmica na Duma, votou a favor da anexação ilegal de Donetsk, Luhansk, Kherson e Zaporizhzhia em 2022 (sendo alvo de sanções da UE), apoiou créditos de guerra e chancelou a legislação repressiva do Kremlin.",
+      "en": "Launched in 2020 with urban, pro-SME, and regionalist messaging, New People exhibits one of the sharpest rhetoric-versus-practice gaps in the dataset. As Kremlin-managed systemic opposition, it voted for the 2022 illegal annexation of four Ukrainian regions (prompting EU sanctions), backed wartime military budgets, and supported domestic repression laws."
+    },
+    "evidence": [
+      {
+        "title": "EU Restrictive Measures Citing New People Party Support for Ukraine Annexation",
+        "institution": "Official Journal of the European Union",
+        "year": 2023,
+        "url": "https://eur-lex.europa.eu/"
+      },
+      {
+        "title": "Analysis of Russia's Systemic Opposition in the State Duma",
+        "institution": "UK Parliament — House of Commons Library",
+        "year": 2023,
+        "url": "https://commonslibrary.parliament.uk/"
+      }
+    ]
+  }
+]

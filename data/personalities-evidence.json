@@ -3756,7 +3756,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 99,
+    "coherenceScore": 97.3,
     "rhetoricVector": {
       "estrutura": 10.4,
       "representacao": 24.5,
@@ -3868,7 +3868,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 96.1,
     "rhetoricVector": {
       "estrutura": 32.5,
       "representacao": 62.5,
@@ -3899,7 +3899,14 @@
       "ecologia": 63.1,
       "tecnociencia": 27.5
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 86.3,
+        "practiceLeftPercent": 70,
+        "delta": -16.3
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente da Bolívia (2006–2019): combinou renegociação de contratos/estatização parcial de hidrocarbonetos (YPFB) e bônus sociais com estabilidade fiscal e preservação do agronegócio e bancos privados (`economia` `86.3 -> 70.0`).",
       "en": "President of Bolivia (2006–2019): paired hydrocarbon contract renegotiation (YPFB) and cash transfers with macroeconomic stability and private agribusiness/banking (`economia` `86.3 -> 70.0`)."
@@ -6276,7 +6283,7 @@
     "category": "economista",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 83.7,
+    "coherenceScore": 77.5,
     "rhetoricVector": {
       "estrutura": 75,
       "representacao": 65,
@@ -6313,6 +6320,12 @@
         "rhetoricLeftPercent": 27.5,
         "practiceLeftPercent": 62,
         "delta": 34.5
+      },
+      {
+        "axisId": "estrutura",
+        "rhetoricLeftPercent": 75,
+        "practiceLeftPercent": 48,
+        "delta": -27
       },
       {
         "axisId": "geopolitica",
@@ -6867,7 +6880,7 @@
     "category": "religioso",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 96.8,
     "rhetoricVector": {
       "estrutura": 63.7,
       "representacao": 88.8,
@@ -6898,7 +6911,14 @@
       "ecologia": 77.4,
       "tecnociencia": 18.8
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 87.5,
+        "practiceLeftPercent": 76,
+        "delta": -11.5
+      }
+    ],
     "practiceSummary": {
       "pt": "Teólogo da Libertação: critica o capitalismo excludente com base ética cristã, ecologia integral e cooperativismo comunitário sem propor centralização estatal totalitária (`economia` `87.5 -> 76.0`).",
       "en": "Liberation theologian: critiques exclusionary capitalism from Christian ethics, integral ecology and community cooperatives without advocating Soviet central planning (`economia` `87.5 -> 76.0`)."
@@ -7147,7 +7167,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 97,
     "rhetoricVector": {
       "estrutura": 37.5,
       "representacao": 81.2,
@@ -7178,7 +7198,20 @@
       "ecologia": 57,
       "tecnociencia": 52.5
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 90,
+        "practiceLeftPercent": 80,
+        "delta": -10
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 90,
+        "practiceLeftPercent": 82,
+        "delta": -8
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente do Chile (1970–1973, Unidad Popular): nacionalizou a grande mineração de cobre, expandiu a área social e a reforma agrária dentro das instituições constitucionais até o golpe de 1973 (`economia` `90.0 -> 80.0`).",
       "en": "President of Chile (1970–1973): nationalized copper mines and expanded state enterprise and land reform within constitutional institutions until the 1973 coup (`economia` `90.0 -> 80.0`)."
@@ -7259,7 +7292,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 92,
+    "coherenceScore": 90.5,
     "rhetoricVector": {
       "estrutura": 25,
       "representacao": 38.8,
@@ -7676,7 +7709,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 97.5,
+    "coherenceScore": 89.4,
     "rhetoricVector": {
       "estrutura": 30,
       "representacao": 77.5,
@@ -7708,6 +7741,18 @@
       "tecnociencia": 45
     },
     "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 78.8,
+        "practiceLeftPercent": 62,
+        "delta": -16.8
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 78.8,
+        "practiceLeftPercent": 62,
+        "delta": -16.8
+      },
       {
         "axisId": "estrutura",
         "rhetoricLeftPercent": 30,
@@ -7745,7 +7790,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 93.1,
+    "coherenceScore": 86.2,
     "rhetoricVector": {
       "estrutura": 12.5,
       "representacao": 31.2,
@@ -7788,6 +7833,18 @@
         "rhetoricLeftPercent": 76,
         "practiceLeftPercent": 92,
         "delta": 16
+      },
+      {
+        "axisId": "moral",
+        "rhetoricLeftPercent": 31.2,
+        "practiceLeftPercent": 18,
+        "delta": -13.2
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 31.2,
+        "practiceLeftPercent": 20,
+        "delta": -11.2
       }
     ],
     "practiceSummary": {
@@ -9158,7 +9215,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 94,
+    "coherenceScore": 90.9,
     "rhetoricVector": {
       "estrutura": 42.6,
       "representacao": 84.7,
@@ -9239,7 +9296,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 91.3,
+    "coherenceScore": 89.8,
     "rhetoricVector": {
       "estrutura": 31.9,
       "representacao": 51.3,
@@ -9320,7 +9377,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 97.1,
+    "coherenceScore": 96.6,
     "rhetoricVector": {
       "estrutura": 32.5,
       "representacao": 70,
@@ -9383,7 +9440,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 96.1,
+    "coherenceScore": 94.9,
     "rhetoricVector": {
       "estrutura": 36.2,
       "representacao": 75,
@@ -9452,7 +9509,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 96.8,
+    "coherenceScore": 96,
     "rhetoricVector": {
       "estrutura": 6.2,
       "representacao": 11.2,
@@ -9515,7 +9572,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 92.5,
+    "coherenceScore": 91.8,
     "rhetoricVector": {
       "estrutura": 15,
       "representacao": 21.2,
@@ -9584,7 +9641,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 95.9,
     "rhetoricVector": {
       "estrutura": 36.2,
       "representacao": 73.8,
@@ -9615,7 +9672,14 @@
       "ecologia": 48.4,
       "tecnociencia": 51.2
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 80,
+        "practiceLeftPercent": 68,
+        "delta": -12
+      }
+    ],
     "practiceSummary": {
       "pt": "As Reformas de Base (agrária, bancária, educacional, tributária e remessa de lucros) e o Plano Trienal de Celso Furtado representavam reformismo trabalhista dentro do capitalismo nacional, não coletivização soviética (`economia` `80.0 -> 68.0`).",
       "en": "The 1963–1964 Basic Reforms and Celso Furtado’s Triennial Plan constituted nationalist-labor reformism within a capitalist mixed economy, not Soviet collectivization (`economia` `80.0 -> 68.0`)."
@@ -9640,7 +9704,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 90.7,
+    "coherenceScore": 85.1,
     "rhetoricVector": {
       "estrutura": 65,
       "representacao": 87.5,
@@ -9683,6 +9747,18 @@
         "rhetoricLeftPercent": 38.8,
         "practiceLeftPercent": 52,
         "delta": 13.2
+      },
+      {
+        "axisId": "estrutura",
+        "rhetoricLeftPercent": 65,
+        "practiceLeftPercent": 52,
+        "delta": -13
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 88.8,
+        "practiceLeftPercent": 76,
+        "delta": -12.8
       },
       {
         "axisId": "geopolitica",
@@ -9771,7 +9847,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 94.8,
+    "coherenceScore": 91.3,
     "rhetoricVector": {
       "estrutura": 40,
       "representacao": 76.2,
@@ -9803,6 +9879,12 @@
       "tecnociencia": 48.8
     },
     "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 63.7,
+        "practiceLeftPercent": 52,
+        "delta": -11.7
+      },
       {
         "axisId": "geopolitica",
         "rhetoricLeftPercent": 41.5,
@@ -10008,7 +10090,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 98.6,
+    "coherenceScore": 90.2,
     "rhetoricVector": {
       "estrutura": 65,
       "representacao": 86.2,
@@ -10039,7 +10121,26 @@
       "ecologia": 71.8,
       "tecnociencia": 35
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 71.2,
+        "practiceLeftPercent": 56,
+        "delta": -15.2
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 58.8,
+        "practiceLeftPercent": 44,
+        "delta": -14.8
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 73.8,
+        "practiceLeftPercent": 60,
+        "delta": -13.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente do Uruguai (2010–2015, Frente Amplio): governou mantendo ortodoxia fiscal e abertura a investimentos externos (Astori), combinadas com direitos trabalhistas e agenda moral progressista (legalização da cannabis/casamento igualitário) (`economia` `73.8 -> 60.0`, `comercio` `58.8 -> 44.0`).",
       "en": "President of Uruguay (2010–2015): kept fiscal discipline and open FDI alongside labor protections and pioneering social rights reforms (`economia` `73.8 -> 60.0`, `comercio` `58.8 -> 44.0`)."
@@ -10232,7 +10333,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 92.1,
+    "coherenceScore": 88.7,
     "rhetoricVector": {
       "estrutura": 75,
       "representacao": 75,
@@ -10264,6 +10365,12 @@
       "tecnociencia": 71.2
     },
     "divergentAxes": [
+      {
+        "axisId": "estrutura",
+        "rhetoricLeftPercent": 75,
+        "practiceLeftPercent": 58,
+        "delta": -17
+      },
       {
         "axisId": "poder",
         "rhetoricLeftPercent": 53.8,
@@ -10357,7 +10464,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 96.2,
+    "coherenceScore": 95.2,
     "rhetoricVector": {
       "estrutura": 47.5,
       "representacao": 73.8,
@@ -11876,7 +11983,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 97.1,
+    "coherenceScore": 94.8,
     "rhetoricVector": {
       "estrutura": 22.5,
       "representacao": 31.2,
@@ -11926,7 +12033,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 97.6,
+    "coherenceScore": 86.4,
     "rhetoricVector": {
       "estrutura": 25,
       "representacao": 46,
@@ -11957,7 +12064,32 @@
       "ecologia": 41.1,
       "tecnociencia": 54
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 57.5,
+        "practiceLeftPercent": 40,
+        "delta": -17.5
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 46,
+        "practiceLeftPercent": 32,
+        "delta": -14
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 65,
+        "practiceLeftPercent": 52,
+        "delta": -13
+      },
+      {
+        "axisId": "tecnociencia",
+        "rhetoricLeftPercent": 65,
+        "practiceLeftPercent": 54,
+        "delta": -11
+      }
+    ],
     "practiceSummary": {
       "pt": "No Segundo Reinado (1840–1889), exerceu pessoalmente o Poder Moderador alternando gabinetes sob voto censitário, Estado confessional católico (padroado) e economia agroexportadora baseada no escravismo até 1888 (`economia` `57.5 -> 40.0`, `representacao` `46.0 -> 32.0`).",
       "en": "During the Second Reign (1840–1889), exercised personal Moderating Power over census-suffrage cabinets, an established Catholic state and an agrarian slave economy until 1888 (`economia` `57.5 -> 40.0`, `representacao` `46.0 -> 32.0`)."
@@ -11982,7 +12114,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 93.8,
     "rhetoricVector": {
       "estrutura": 18.8,
       "representacao": 40,
@@ -12013,7 +12145,20 @@
       "ecologia": 29.3,
       "tecnociencia": 62.5
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 85,
+        "practiceLeftPercent": 64,
+        "delta": -21
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 93.8,
+        "practiceLeftPercent": 78,
+        "delta": -15.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente da Argentina (1946–1955 e 1973–1974): implementou nacionalismo trabalhista corporativista (Plan Quinquenal, IAPI, direitos sociais da CGT) preservando a propriedade privada nacional e capital industrial, não coletivismo comunista de 94% (`economia` `85.0 -> 64.0`, `controle` `93.8 -> 78.0`).",
       "en": "President of Argentina (1946–1955 & 1973–1974): enacted nationalist labor corporatism and trade boards (IAPI) while keeping domestic private enterprise intact (`economia` `85.0 -> 64.0`, `controle` `93.8 -> 78.0`)."
@@ -13046,7 +13191,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 93.5,
     "rhetoricVector": {
       "estrutura": 17.5,
       "representacao": 55,
@@ -13077,7 +13222,20 @@
       "ecologia": 39.1,
       "tecnociencia": 57.5
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 91.2,
+        "practiceLeftPercent": 70,
+        "delta": -21.2
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 91.2,
+        "practiceLeftPercent": 74,
+        "delta": -17.2
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente do México (1934–1940): nacionalizou o petróleo (Pemex) e expandiu ejidos agrários com forte setor privado nacional remanescente dentro do regime pós-revolucionário do PRM/PRI (`economia` `91.2 -> 70.0`).",
       "en": "President of Mexico (1934–1940): nationalized oil (Pemex) and expanded agrarian ejidos alongside a large domestic private sector (`economia` `91.2 -> 70.0`)."
@@ -13158,7 +13316,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 99.2,
+    "coherenceScore": 97.8,
     "rhetoricVector": {
       "estrutura": 37.5,
       "representacao": 73.8,
@@ -13382,7 +13540,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 95.6,
+    "coherenceScore": 95.5,
     "rhetoricVector": {
       "estrutura": 13.8,
       "representacao": 20,
@@ -14453,7 +14611,7 @@
     "category": "ativista",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 96.8,
+    "coherenceScore": 96.4,
     "rhetoricVector": {
       "estrutura": 24.8,
       "representacao": 66.8,
@@ -14510,7 +14668,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 92.7,
+    "coherenceScore": 92.2,
     "rhetoricVector": {
       "estrutura": 55.7,
       "representacao": 71.6,
@@ -14865,7 +15023,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 96,
     "rhetoricVector": {
       "estrutura": 46.2,
       "representacao": 74,
@@ -14896,7 +15054,20 @@
       "ecologia": 51.7,
       "tecnociencia": 61.9
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 71.1,
+        "practiceLeftPercent": 58,
+        "delta": -13.1
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 66.3,
+        "practiceLeftPercent": 58,
+        "delta": -8.3
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente do Governo da Espanha (2018–presente): combinou aumento do salário mínimo e reforma trabalhista de contratação com cumprimento das regras fiscais da Zona do Euro, fundos NextGenEU e alinhamento à OTAN (`controle` `71.1 -> 58.0`).",
       "en": "Prime Minister of Spain (2018–present): paired minimum-wage hikes and labor contract reform with Eurozone fiscal targets, NextGenEU investment and NATO alignment (`controle` `71.1 -> 58.0`)."
@@ -16937,7 +17108,7 @@
     "category": "ativista",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 96.1,
+    "coherenceScore": 88.3,
     "rhetoricVector": {
       "estrutura": 26.2,
       "representacao": 67.5,
@@ -16974,6 +17145,18 @@
         "rhetoricLeftPercent": 28.7,
         "practiceLeftPercent": 52,
         "delta": 23.3
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 88.8,
+        "practiceLeftPercent": 66,
+        "delta": -22.8
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 70,
+        "practiceLeftPercent": 62,
+        "delta": -8
       }
     ],
     "practiceSummary": {
@@ -17056,7 +17239,7 @@
     "category": "ativista",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 90.3,
+    "coherenceScore": 87.9,
     "rhetoricVector": {
       "estrutura": 32.5,
       "representacao": 68.8,
@@ -17635,7 +17818,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 97.4,
+    "coherenceScore": 93.1,
     "rhetoricVector": {
       "estrutura": 32.5,
       "representacao": 71.2,
@@ -17667,6 +17850,12 @@
       "tecnociencia": 38.8
     },
     "divergentAxes": [
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 71.2,
+        "practiceLeftPercent": 46,
+        "delta": -25.2
+      },
       {
         "axisId": "controle",
         "rhetoricLeftPercent": 67.5,
@@ -17978,7 +18167,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 96.2,
     "rhetoricVector": {
       "estrutura": 47.5,
       "representacao": 73.8,
@@ -18009,7 +18198,14 @@
       "ecologia": 40,
       "tecnociencia": 63.7
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 58.8,
+        "practiceLeftPercent": 48,
+        "delta": -10.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Quatro vezes governador de São Paulo pelo PSDB (foco em PPPs, equilíbrio fiscal e concessões) e Vice-Presidente/Ministro do MDIC em Lula III (Nova Indústria Brasil e acordos comerciais), refletindo centro pragmático (`controle` `58.8 -> 48.0`).",
       "en": "Four-term São Paulo governor (PPPs, fiscal balance) and Vice-President/MDIC Minister in Lula III (industrial policy and trade diplomacy), reflecting pragmatic centrism (`controle` `58.8 -> 48.0`)."
@@ -18482,7 +18678,7 @@
     "category": "economista",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 95.7,
+    "coherenceScore": 92.7,
     "rhetoricVector": {
       "estrutura": 66.2,
       "representacao": 57.5,
@@ -18519,6 +18715,12 @@
         "rhetoricLeftPercent": 28.7,
         "practiceLeftPercent": 54,
         "delta": 25.3
+      },
+      {
+        "axisId": "estrutura",
+        "rhetoricLeftPercent": 66.2,
+        "practiceLeftPercent": 58,
+        "delta": -8.2
       }
     ],
     "practiceSummary": {
@@ -18545,7 +18747,7 @@
     "category": "ativista",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 94.6,
+    "coherenceScore": 93,
     "rhetoricVector": {
       "estrutura": 37.5,
       "representacao": 86.2,
@@ -18588,6 +18790,12 @@
         "rhetoricLeftPercent": 45,
         "practiceLeftPercent": 56,
         "delta": 11
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 77.5,
+        "practiceLeftPercent": 68,
+        "delta": -9.5
       }
     ],
     "practiceSummary": {
@@ -18670,7 +18878,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 97,
+    "coherenceScore": 96.8,
     "rhetoricVector": {
       "estrutura": 51.2,
       "representacao": 76.2,
@@ -18795,7 +19003,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 94.3,
+    "coherenceScore": 94,
     "rhetoricVector": {
       "estrutura": 58.8,
       "representacao": 75,
@@ -18870,7 +19078,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 94.2,
     "rhetoricVector": {
       "estrutura": 52.1,
       "representacao": 79.9,
@@ -18901,7 +19109,20 @@
       "ecologia": 51.5,
       "tecnociencia": 60.7
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 72.2,
+        "practiceLeftPercent": 58,
+        "delta": -14.2
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 70.3,
+        "practiceLeftPercent": 58,
+        "delta": -12.3
+      }
+    ],
     "practiceSummary": {
       "pt": "Como Ministro da Fazenda (2023–2026), formulou e executou o Novo Arcabouço Fiscal, a Reforma Tributária sobre o consumo (IVA Dual) e marcos de PPPs e crédito privado, caracterizando social-democracia fiscalmente moderada (`controle` ajustado de `72.2` para `58.0`).",
       "en": "As Minister of Finance (2023–2026), authored and implemented Brazil’s New Fiscal Framework, Dual VAT tax reform and PPP/credit frameworks, reflecting moderate fiscal social democracy (`controle` `72.2 -> 58.0`)."
@@ -19598,7 +19819,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 96.2,
+    "coherenceScore": 95.4,
     "rhetoricVector": {
       "estrutura": 37.9,
       "representacao": 78.7,
@@ -20277,7 +20498,7 @@
     "category": "intelectual",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 93.2,
     "rhetoricVector": {
       "estrutura": 68.8,
       "representacao": 86.2,
@@ -20308,7 +20529,26 @@
       "ecologia": 61.4,
       "tecnociencia": 42.5
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 87.5,
+        "practiceLeftPercent": 72,
+        "delta": -15.5
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 68.8,
+        "practiceLeftPercent": 58,
+        "delta": -10.8
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 73.8,
+        "practiceLeftPercent": 64,
+        "delta": -9.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Filósofo da educação crítica (Pedagogia do Oprimido) e Secretário Municipal de Educação em São Paulo (1989–1991): socialismo democrático, gestão participativa escolar e descentralização pedagógica, distinto de planejamento econômico centralizado (`economia` `87.5 -> 72.0`).",
       "en": "Critical pedagogy theorist and São Paulo Education Secretary (1989–1991): democratic socialism and participatory school governance rather than central economic command (`economia` `87.5 -> 72.0`)."
@@ -20333,7 +20573,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 94.5,
+    "coherenceScore": 93.6,
     "rhetoricVector": {
       "estrutura": 71.2,
       "representacao": 61.3,
@@ -23202,7 +23442,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 98.6,
+    "coherenceScore": 95.5,
     "rhetoricVector": {
       "estrutura": 49.8,
       "representacao": 82.3,
@@ -23234,6 +23474,12 @@
       "tecnociencia": 48.8
     },
     "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 66.3,
+        "practiceLeftPercent": 54,
+        "delta": -12.3
+      },
       {
         "axisId": "geopolitica",
         "rhetoricLeftPercent": 45.9,
@@ -25692,7 +25938,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 97.6,
+    "coherenceScore": 90.8,
     "rhetoricVector": {
       "estrutura": 29.5,
       "representacao": 74,
@@ -25724,6 +25970,18 @@
       "tecnociencia": 65.3
     },
     "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 84.1,
+        "practiceLeftPercent": 62,
+        "delta": -22.1
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 82.2,
+        "practiceLeftPercent": 64,
+        "delta": -18.2
+      },
       {
         "axisId": "representacao",
         "rhetoricLeftPercent": 74,
@@ -27435,7 +27693,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 97.6,
+    "coherenceScore": 93.5,
     "rhetoricVector": {
       "estrutura": 46.2,
       "representacao": 89.4,
@@ -27468,6 +27726,12 @@
     },
     "divergentAxes": [
       {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 70.3,
+        "practiceLeftPercent": 56,
+        "delta": -14.3
+      },
+      {
         "axisId": "poder",
         "rhetoricLeftPercent": 36.5,
         "practiceLeftPercent": 48,
@@ -27498,7 +27762,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 98.1,
+    "coherenceScore": 90.9,
     "rhetoricVector": {
       "estrutura": 42.6,
       "representacao": 85.9,
@@ -27531,10 +27795,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 83.4,
+        "practiceLeftPercent": 66,
+        "delta": -17.4
+      },
+      {
         "axisId": "poder",
         "rhetoricLeftPercent": 30.6,
         "practiceLeftPercent": 42,
         "delta": 11.4
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 72.9,
+        "practiceLeftPercent": 62,
+        "delta": -10.9
       }
     ],
     "practiceSummary": {
@@ -27953,7 +28229,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 97,
+    "coherenceScore": 93.1,
     "rhetoricVector": {
       "estrutura": 33.1,
       "representacao": 85.9,
@@ -27990,6 +28266,12 @@
         "rhetoricLeftPercent": 36.7,
         "practiceLeftPercent": 52,
         "delta": 15.3
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 65.1,
+        "practiceLeftPercent": 52,
+        "delta": -13.1
       }
     ],
     "practiceSummary": {
@@ -29640,7 +29922,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 96.5,
+    "coherenceScore": 86.7,
     "rhetoricVector": {
       "estrutura": 62.9,
       "representacao": 87,
@@ -29677,6 +29959,30 @@
         "rhetoricLeftPercent": 45.2,
         "practiceLeftPercent": 66,
         "delta": 20.8
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 71,
+        "practiceLeftPercent": 56,
+        "delta": -15
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 59.1,
+        "practiceLeftPercent": 46,
+        "delta": -13.1
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 68.8,
+        "practiceLeftPercent": 56,
+        "delta": -12.8
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 57,
+        "practiceLeftPercent": 45.6,
+        "delta": -11.4
       }
     ],
     "practiceSummary": {
@@ -32055,7 +32361,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 93.3,
     "rhetoricVector": {
       "estrutura": 36.7,
       "representacao": 78.7,
@@ -32086,7 +32392,20 @@
       "ecologia": 42.7,
       "tecnociencia": 65.3
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 73.4,
+        "practiceLeftPercent": 60,
+        "delta": -13.4
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 70.3,
+        "practiceLeftPercent": 58,
+        "delta": -12.3
+      }
+    ],
     "practiceSummary": {
       "pt": "Após nacionalizações em 1981–1982, promoveu o tournant de la rigueur em 1983, reprivatizações parciais, desregulamentação financeira e liderança do Tratado de Maastricht (mercado único e euro), consolidando o social-liberalismo europeu (`controle` `73.4 -> 60.0`).",
       "en": "Following 1981 nationalizations, pivoted via the 1983 tournant de la rigueur toward disinflation, financial liberalization and the Maastricht Treaty (`controle` `73.4 -> 60.0`)."
@@ -32111,7 +32430,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 98.4,
+    "coherenceScore": 92.3,
     "rhetoricVector": {
       "estrutura": 24.8,
       "representacao": 77.5,
@@ -32142,7 +32461,26 @@
       "ecologia": 43.8,
       "tecnociencia": 52.4
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 54.4,
+        "practiceLeftPercent": 42,
+        "delta": -12.4
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 53.3,
+        "practiceLeftPercent": 44,
+        "delta": -9.3
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 53.2,
+        "practiceLeftPercent": 44,
+        "delta": -9.2
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente gaullista de centro-direita na França (1995–2007): liderou grandes privatizações (France Télécom, Air France, Thomson, bancos), cortes no imposto de renda/fortuna e endurecimento securitário preservando a base previdenciária (`economia` `54.4 -> 42.0`, `controle` `53.3 -> 44.0`).",
       "en": "Center-right Gaullist President of France (1995–2007): enacted major privatizations (France Télécom, Air France, state banks), tax cuts and stricter policing while preserving core welfare protections (`economia` `54.4 -> 42.0`, `controle` `53.3 -> 44.0`)."
@@ -32621,7 +32959,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 93.7,
     "rhetoricVector": {
       "estrutura": 64.9,
       "representacao": 61.4,
@@ -32652,7 +32990,14 @@
       "ecologia": 32.6,
       "tecnociencia": 63
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 61.4,
+        "practiceLeftPercent": 24,
+        "delta": -37.4
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente (1898–1902): institucionalizou a oligárquica Política dos Governadores e a Comissão Verificadora de Poderes — mecanismo de degola eleitoral da República Velha (`representacao` `61.4 -> 24.0`).",
       "en": "President (1898–1902): institutionalized the oligarchic Politics of the Governors and electoral credential-stripping system of the Old Republic (`representacao` `61.4 -> 24.0`)."
@@ -32671,7 +33016,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 92.1,
     "rhetoricVector": {
       "estrutura": 15.1,
       "representacao": 32.9,
@@ -32702,7 +33047,26 @@
       "ecologia": 27,
       "tecnociencia": 66.5
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 66.1,
+        "practiceLeftPercent": 48,
+        "delta": -18.1
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 81.4,
+        "practiceLeftPercent": 64,
+        "delta": -17.4
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 32.9,
+        "practiceLeftPercent": 22,
+        "delta": -10.9
+      }
+    ],
     "practiceSummary": {
       "pt": "Segundo presidente do Brasil (1891–1894): consolidou o regime republicano pelo estado de sítio e repressão militar, praticando dirigismo alfandegário e tabelamento urbano sem coletivismo econômico (`economia` `66.1 -> 48.0`, `representacao` `32.9 -> 22.0`).",
       "en": "Second President of Brazil (1891–1894): consolidated the Republic via state-of-siege rule alongside urban price caps and tariffs within a private agrarian economy (`economia` `66.1 -> 48.0`, `representacao` `32.9 -> 22.0`)."
@@ -35353,7 +35717,7 @@
     "category": "intelectual",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 96.1,
     "rhetoricVector": {
       "estrutura": 28.3,
       "representacao": 77.5,
@@ -35384,7 +35748,20 @@
       "ecologia": 47.2,
       "tecnociencia": 67.7
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 93.7,
+        "practiceLeftPercent": 80,
+        "delta": -13.7
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 85.3,
+        "practiceLeftPercent": 76,
+        "delta": -9.3
+      }
+    ],
     "practiceSummary": {
       "pt": "Romancista de Vidas Secas e Memórias do Cárcere, ex-prefeito de Palmeira dos Índios e crítico da censura do Estado Novo: obra literária e adesão posterior ao PCB (`economia` `93.7 -> 80.0`).",
       "en": "Author of Vidas Secas and Memórias do Cárcere, former mayor and critic of Estado Novo censorship whose late works reflect Marxist humanism (`economia` `93.7 -> 80.0`)."
@@ -35739,7 +36116,7 @@
     "category": "intelectual",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 96.4,
     "rhetoricVector": {
       "estrutura": 25.9,
       "representacao": 68.6,
@@ -35770,7 +36147,14 @@
       "ecologia": 46,
       "tecnociencia": 70.1
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 96,
+        "practiceLeftPercent": 82,
+        "delta": -14
+      }
+    ],
     "practiceSummary": {
       "pt": "Arquiteto modernista de Brasília e militante histórico do PCB: perfil calibrado a partir de sua obra urbanística/cívica e declarações políticas publicadas (`economia` `96.0 -> 82.0`).",
       "en": "Modernist architect of Brasília and lifelong PCB member: calibrated from published civic architecture and political writings (`economia` `96.0 -> 82.0`)."
@@ -36069,7 +36453,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 91.6,
     "rhetoricVector": {
       "estrutura": 51,
       "representacao": 81.1,
@@ -36100,7 +36484,26 @@
       "ecologia": 41.4,
       "tecnociencia": 55.8
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 66.9,
+        "practiceLeftPercent": 52,
+        "delta": -14.9
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 70.7,
+        "practiceLeftPercent": 56,
+        "delta": -14.7
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 66.1,
+        "practiceLeftPercent": 52,
+        "delta": -14.1
+      }
+    ],
     "practiceSummary": {
       "pt": "Presidente (1992–1994) que lançou o Plano Real e concluiu privatizações siderúrgicas relevantes (CSN, Usiminas, Acesita), equilibrando nacionalismo trabalhista moderado com estabilização monetária ortodoxa (`controle` `70.7 -> 56.0`).",
       "en": "President (1992–1994) who launched the Real Plan and completed steel privatizations (CSN, Usiminas), balancing moderate nationalism with orthodox monetary stabilization (`controle` `70.7 -> 56.0`)."
@@ -36194,7 +36597,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 96.5,
+    "coherenceScore": 94.9,
     "rhetoricVector": {
       "estrutura": 73.2,
       "representacao": 35.2,
@@ -36231,6 +36634,12 @@
         "rhetoricLeftPercent": 7.5,
         "practiceLeftPercent": 24,
         "delta": 16.5
+      },
+      {
+        "axisId": "representacao",
+        "rhetoricLeftPercent": 35.2,
+        "practiceLeftPercent": 26,
+        "delta": -9.2
       }
     ],
     "practiceSummary": {
@@ -36251,7 +36660,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 97.6,
+    "coherenceScore": 95.6,
     "rhetoricVector": {
       "estrutura": 21.1,
       "representacao": 17.4,
@@ -36288,6 +36697,12 @@
         "rhetoricLeftPercent": 17.4,
         "practiceLeftPercent": 28,
         "delta": 10.6
+      },
+      {
+        "axisId": "poder",
+        "rhetoricLeftPercent": 86.2,
+        "practiceLeftPercent": 78,
+        "delta": -8.2
       }
     ],
     "practiceSummary": {
@@ -37714,7 +38129,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 92.9,
     "rhetoricVector": {
       "estrutura": 59.3,
       "representacao": 88.2,
@@ -37745,7 +38160,26 @@
       "ecologia": 47,
       "tecnociencia": 52.4
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 73.4,
+        "practiceLeftPercent": 60,
+        "delta": -13.4
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 70.5,
+        "practiceLeftPercent": 58,
+        "delta": -12.5
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 69.1,
+        "practiceLeftPercent": 58,
+        "delta": -11.1
+      }
+    ],
     "practiceSummary": {
       "pt": "Líder da resistência democrática do MDB e presidente da Assembleia Constituinte de 1988, articulou pactos entre alas reformistas, centristas e liberais moderadas na Constituição Cidadã (`controle` `73.4 -> 60.0`).",
       "en": "Leader of MDB democratic opposition and 1988 Constituent Assembly President, brokering pacts across social reformists and moderate liberals in the 1988 Constitution (`controle` `73.4 -> 60.0`)."
@@ -37889,7 +38323,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 96.6,
     "rhetoricVector": {
       "estrutura": 39,
       "representacao": 81.1,
@@ -37920,7 +38354,14 @@
       "ecologia": 41.1,
       "tecnociencia": 70.1
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 60.3,
+        "practiceLeftPercent": 52,
+        "delta": -8.3
+      }
+    ],
     "practiceSummary": {
       "pt": "Economista formado na tradição cepalina e governador/ministro pelo PSDB: instituiu a política de medicamentos genéricos e forte regulação sanitária, combinadas em São Paulo com concessões rodoviárias e responsabilidade fiscal.",
       "en": "CEPAL-trained economist and PSDB minister/governor: created generic drugs regulation and public health campaigns alongside Sao Paulo highway concessions and fiscal balance."
@@ -37945,7 +38386,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 91.1,
     "rhetoricVector": {
       "estrutura": 55.7,
       "representacao": 82.3,
@@ -37976,7 +38417,26 @@
       "ecologia": 33.2,
       "tecnociencia": 56
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 79.3,
+        "practiceLeftPercent": 62,
+        "delta": -17.3
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 73.9,
+        "practiceLeftPercent": 58,
+        "delta": -15.9
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 71.7,
+        "practiceLeftPercent": 58,
+        "delta": -13.7
+      }
+    ],
     "practiceSummary": {
       "pt": "Governador do RJ (1999–2002) com perfil assistencialista popular (Restaurante Popular, Cheque Cidadão) associado a conservadorismo evangélico, não a planejamento socialista (`controle` `79.3 -> 62.0`).",
       "en": "Rio de Janeiro Governor (1999–2002) pairing populist social transfers with evangelical social conservatism rather than socialist planning (`controle` `79.3 -> 62.0`)."
@@ -38611,7 +39071,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 97,
+    "coherenceScore": 96.7,
     "rhetoricVector": {
       "estrutura": 65.2,
       "representacao": 63.2,
@@ -38674,7 +39134,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 93.7,
     "rhetoricVector": {
       "estrutura": 45,
       "representacao": 81.1,
@@ -38705,7 +39165,26 @@
       "ecologia": 42.9,
       "tecnociencia": 53.6
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 69.8,
+        "practiceLeftPercent": 56,
+        "delta": -13.8
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 64.3,
+        "practiceLeftPercent": 52,
+        "delta": -12.3
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 62.1,
+        "practiceLeftPercent": 54,
+        "delta": -8.1
+      }
+    ],
     "practiceSummary": {
       "pt": "Articulador moderado do PSD, ex-Primeiro-Ministro (1961–1962) e líder da transição democrática da Nova República, pautado por conciliação institucional e economia mista equilibrada (`controle` `69.8 -> 56.0`).",
       "en": "Moderate PSD statesman, Prime Minister (1961–1962) and architect of the New Republic transition, favoring institutional conciliation and balanced mixed economy (`controle` `69.8 -> 56.0`)."
@@ -38786,7 +39265,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 95.2,
     "rhetoricVector": {
       "estrutura": 48.6,
       "representacao": 89.4,
@@ -38817,7 +39296,20 @@
       "ecologia": 49.8,
       "tecnociencia": 47.5
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 82.2,
+        "practiceLeftPercent": 68,
+        "delta": -14.2
+      },
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 84.1,
+        "practiceLeftPercent": 70,
+        "delta": -14.1
+      }
+    ],
     "practiceSummary": {
       "pt": "Três vezes governador de Pernambuco (PST/PMDB/PSB): mediou o Acordo do Campo, promoveu sindicalização rural e eletrificação estadual dentro da ordem capitalista mista (`economia` `82.2 -> 68.0`).",
       "en": "Three-term Pernambuco Governor: brokered rural labor pacts and state infrastructure/electrification within a mixed economy (`economia` `82.2 -> 68.0`)."
@@ -40516,7 +41008,7 @@
     "category": "economista",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 98.9,
+    "coherenceScore": 98.8,
     "rhetoricVector": {
       "estrutura": 23.5,
       "representacao": 21,
@@ -41300,7 +41792,7 @@
     "category": "ativista",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 95.3,
     "rhetoricVector": {
       "estrutura": 45,
       "representacao": 93,
@@ -41331,7 +41823,20 @@
       "ecologia": 63.8,
       "tecnociencia": 45.2
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "controle",
+        "rhetoricLeftPercent": 78.1,
+        "practiceLeftPercent": 64,
+        "delta": -14.1
+      },
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 83.4,
+        "practiceLeftPercent": 70,
+        "delta": -13.4
+      }
+    ],
     "practiceSummary": {
       "pt": "Líder da Democracia Corintiana e apoiador das Diretas Já: defensor da autogestão democrática, dos direitos trabalhistas e da social-democracia petista histórica, distinto de economia estatizada de 83% (`economia` `83.4 -> 70.0`).",
       "en": "Leader of Democracia Corinthiana and Diretas Já activist: championed workplace self-governance, democracy and reformist social democracy (`economia` `83.4 -> 70.0`)."
@@ -42358,7 +42863,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 96.8,
     "rhetoricVector": {
       "estrutura": 41.5,
       "representacao": 79,
@@ -42389,7 +42894,14 @@
       "ecologia": 57.1,
       "tecnociencia": 50
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 73.5,
+        "practiceLeftPercent": 64,
+        "delta": -9.5
+      }
+    ],
     "practiceSummary": {
       "pt": "Executou a Nova Matriz Econômica (crédito subsidiado via BNDES, desonerações e controle de tarifas de energia/combustíveis) ao mesmo tempo em que realizou concessões privadas de aeroportos, rodovias e pré-sal e adotou o ajuste fiscal de 2015 (`economia` ajustado de `73.5` para `64.0`).",
       "en": "Paired the New Economic Matrix (BNDES subsidized credit, tax breaks, regulated energy/fuel tariffs) with private concessions in airports/highways/pre-salt and the 2015 fiscal adjustment (`economia` `73.5 -> 64.0`)."
@@ -42470,7 +42982,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": true,
-    "coherenceScore": 100,
+    "coherenceScore": 97.3,
     "rhetoricVector": {
       "estrutura": 68,
       "representacao": 92,
@@ -42501,7 +43013,14 @@
       "ecologia": 63.6,
       "tecnociencia": 50
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "economia",
+        "rhetoricLeftPercent": 84,
+        "practiceLeftPercent": 74,
+        "delta": -10
+      }
+    ],
     "practiceSummary": {
       "pt": "Ex-prefeita de São Paulo (1989–1992) e deputada federal (PSOL): defendeu socialismo democrático, tarifa zero e participação popular na alocação orçamentária dentro da legalidade democrática (`economia` `84.0 -> 74.0`).",
       "en": "Former Mayor of São Paulo (1989–1992) and PSOL federal deputy: championed democratic socialism, public transit equity and participatory budgeting within constitutional rule (`economia` `84.0 -> 74.0`)."
@@ -42526,7 +43045,7 @@
     "category": "ativista",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 99.3,
+    "coherenceScore": 89.6,
     "rhetoricVector": {
       "estrutura": 72,
       "representacao": 91,
@@ -42557,7 +43076,20 @@
       "ecologia": 66.4,
       "tecnociencia": 54
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 14.1,
+        "delta": -35.9
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 53.2,
+        "practiceLeftPercent": 34,
+        "delta": -19.2
+      }
+    ],
     "practiceSummary": {
       "pt": "Personalidade brasileira calibrada a partir de sua produção intelectual, atuação pública documentada e verbetes historiográficos da FGV CPDOC.",
       "en": "Brazilian figure calibrated from published works, documented civic action and FGV CPDOC historical archives."
@@ -42582,7 +43114,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 98.6,
+    "coherenceScore": 90.4,
     "rhetoricVector": {
       "estrutura": 64,
       "representacao": 90,
@@ -42615,6 +43147,18 @@
     },
     "divergentAxes": [
       {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 20.5,
+        "delta": -29.5
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 52.4,
+        "practiceLeftPercent": 37.4,
+        "delta": -15
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 58,
@@ -42645,7 +43189,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 96.3,
+    "coherenceScore": 91.3,
     "rhetoricVector": {
       "estrutura": 56,
       "representacao": 86,
@@ -42682,6 +43226,18 @@
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 72,
         "delta": 22
+      },
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 37.5,
+        "delta": -12.5
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 57.6,
+        "practiceLeftPercent": 45.5,
+        "delta": -12.1
       }
     ],
     "practiceSummary": {
@@ -42708,7 +43264,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 97.6,
+    "coherenceScore": 94.2,
     "rhetoricVector": {
       "estrutura": 61,
       "representacao": 85,
@@ -42745,6 +43301,12 @@
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 64,
         "delta": 14
+      },
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 40.4,
+        "delta": -9.6
       }
     ],
     "practiceSummary": {
@@ -42771,7 +43333,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 97,
+    "coherenceScore": 82.8,
     "rhetoricVector": {
       "estrutura": 78,
       "representacao": 89,
@@ -42803,6 +43365,24 @@
       "tecnociencia": 18
     },
     "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 16.1,
+        "delta": -33.9
+      },
+      {
+        "axisId": "tecnociencia",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 18,
+        "delta": -32
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 54.8,
+        "practiceLeftPercent": 36.8,
+        "delta": -18
+      },
       {
         "axisId": "ecologia",
         "rhetoricLeftPercent": 65.4,
@@ -42903,7 +43483,7 @@
     "category": "politico",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 95.6,
+    "coherenceScore": 94.2,
     "rhetoricVector": {
       "estrutura": 52,
       "representacao": 62,
@@ -42940,6 +43520,12 @@
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 64.6,
         "delta": 14.6
+      },
+      {
+        "axisId": "tecnociencia",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 42,
+        "delta": -8
       }
     ],
     "practiceSummary": {
@@ -42966,7 +43552,7 @@
     "category": "filosofo",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 99.7,
+    "coherenceScore": 91.1,
     "rhetoricVector": {
       "estrutura": 66,
       "representacao": 90,
@@ -42997,7 +43583,20 @@
       "ecologia": 65.8,
       "tecnociencia": 52
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 17.5,
+        "delta": -32.5
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 53.2,
+        "practiceLeftPercent": 36.4,
+        "delta": -16.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Personalidade brasileira calibrada a partir de sua produção intelectual, atuação pública documentada e verbetes historiográficos da FGV CPDOC.",
       "en": "Brazilian figure calibrated from published works, documented civic action and FGV CPDOC historical archives."
@@ -43022,7 +43621,7 @@
     "category": "intelectual",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 100,
+    "coherenceScore": 90.9,
     "rhetoricVector": {
       "estrutura": 70,
       "representacao": 90,
@@ -43053,7 +43652,20 @@
       "ecologia": 67.3,
       "tecnociencia": 50
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 15.4,
+        "delta": -34.6
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 54.8,
+        "practiceLeftPercent": 35.6,
+        "delta": -19.2
+      }
+    ],
     "practiceSummary": {
       "pt": "Personalidade brasileira calibrada a partir de sua produção intelectual, atuação pública documentada e verbetes historiográficos da FGV CPDOC.",
       "en": "Brazilian figure calibrated from published works, documented civic action and FGV CPDOC historical archives."
@@ -43078,7 +43690,7 @@
     "category": "ativista",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 95.6,
+    "coherenceScore": 88.2,
     "rhetoricVector": {
       "estrutura": 58,
       "representacao": 91,
@@ -43115,6 +43727,18 @@
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 76,
         "delta": 26
+      },
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 27.6,
+        "delta": -22.4
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 63.9,
+        "practiceLeftPercent": 49.6,
+        "delta": -14.3
       }
     ],
     "practiceSummary": {
@@ -43141,7 +43765,7 @@
     "category": "economista",
     "brazilian": true,
     "audited": false,
-    "coherenceScore": 97.3,
+    "coherenceScore": 91.3,
     "rhetoricVector": {
       "estrutura": 44,
       "representacao": 84,
@@ -43174,10 +43798,28 @@
     },
     "divergentAxes": [
       {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 32.7,
+        "delta": -17.3
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 66,
         "delta": 16
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 60.4,
+        "practiceLeftPercent": 50.8,
+        "delta": -9.6
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 57.9,
+        "practiceLeftPercent": 49.1,
+        "delta": -8.8
       }
     ],
     "practiceSummary": {
@@ -43204,7 +43846,7 @@
     "category": "teorico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 98.3,
+    "coherenceScore": 87.4,
     "rhetoricVector": {
       "estrutura": 72,
       "representacao": 90,
@@ -43237,6 +43879,18 @@
     },
     "divergentAxes": [
       {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 11.8,
+        "delta": -38.2
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 54,
+        "practiceLeftPercent": 33,
+        "delta": -21
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 60,
@@ -43267,7 +43921,7 @@
     "category": "filosofo",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 99.3,
+    "coherenceScore": 93.2,
     "rhetoricVector": {
       "estrutura": 78,
       "representacao": 92,
@@ -43298,7 +43952,26 @@
       "ecologia": 65.9,
       "tecnociencia": 42
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 30.8,
+        "delta": -19.2
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 47.6,
+        "practiceLeftPercent": 39.2,
+        "delta": -8.4
+      },
+      {
+        "axisId": "tecnociencia",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 42,
+        "delta": -8
+      }
+    ],
     "practiceSummary": {
       "pt": "Pensador, ativista ou figura intelectual calibrada pelas obras originais publicadas, tratados filosóficos e historiografia acadêmica (SEP / OpenAlex).",
       "en": "Thinker, activist or intellectual calibrated from primary published works, philosophical treatises and academic historiography (SEP / OpenAlex)."
@@ -43323,7 +43996,7 @@
     "category": "filosofo",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 97.6,
+    "coherenceScore": 89.5,
     "rhetoricVector": {
       "estrutura": 52,
       "representacao": 82,
@@ -43356,10 +44029,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 22.8,
+        "delta": -27.2
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 64,
         "delta": 14
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 51.6,
+        "practiceLeftPercent": 38.4,
+        "delta": -13.2
       }
     ],
     "practiceSummary": {
@@ -43386,7 +44071,7 @@
     "category": "teorico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 99,
+    "coherenceScore": 86.5,
     "rhetoricVector": {
       "estrutura": 96,
       "representacao": 92,
@@ -43417,7 +44102,20 @@
       "ecologia": 67.9,
       "tecnociencia": 56
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 6,
+        "delta": -44
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 49.2,
+        "practiceLeftPercent": 22.8,
+        "delta": -26.4
+      }
+    ],
     "practiceSummary": {
       "pt": "Pensador, ativista ou figura intelectual calibrada pelas obras originais publicadas, tratados filosóficos e historiografia acadêmica (SEP / OpenAlex).",
       "en": "Thinker, activist or intellectual calibrated from primary published works, philosophical treatises and academic historiography (SEP / OpenAlex)."
@@ -43442,7 +44140,7 @@
     "category": "filosofo",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 92.9,
+    "coherenceScore": 86.3,
     "rhetoricVector": {
       "estrutura": 74,
       "representacao": 72,
@@ -43479,6 +44177,18 @@
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 92,
         "delta": 42
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 62.7,
+        "practiceLeftPercent": 39.6,
+        "delta": -23.1
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 33.2,
+        "practiceLeftPercent": 20,
+        "delta": -13.2
       }
     ],
     "practiceSummary": {
@@ -43505,7 +44215,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 88.4,
+    "coherenceScore": 86.5,
     "rhetoricVector": {
       "estrutura": 24,
       "representacao": 78,
@@ -43554,6 +44264,12 @@
         "rhetoricLeftPercent": 37.2,
         "practiceLeftPercent": 54,
         "delta": 16.8
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 39.4,
+        "practiceLeftPercent": 28.4,
+        "delta": -11
       }
     ],
     "practiceSummary": {
@@ -43580,7 +44296,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 97.8,
+    "coherenceScore": 95.2,
     "rhetoricVector": {
       "estrutura": 68,
       "representacao": 86,
@@ -43617,6 +44333,12 @@
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 62,
         "delta": 12
+      },
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 41.6,
+        "delta": -8.4
       }
     ],
     "practiceSummary": {
@@ -43643,7 +44365,7 @@
     "category": "economista",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 100,
+    "coherenceScore": 94.2,
     "rhetoricVector": {
       "estrutura": 88,
       "representacao": 92,
@@ -43674,7 +44396,20 @@
       "ecologia": 60.6,
       "tecnociencia": 50
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 26.8,
+        "delta": -23.2
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 46,
+        "practiceLeftPercent": 35.2,
+        "delta": -10.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Economista calibrado diretamente a partir de suas obras teóricas publicadas, modelos macroeconômicos e história do pensamento econômico (HET / OpenAlex).",
       "en": "Economist calibrated directly from published theoretical treatises, models and History of Economic Thought archives (HET / OpenAlex)."
@@ -43699,7 +44434,7 @@
     "category": "economista",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 98,
+    "coherenceScore": 91.1,
     "rhetoricVector": {
       "estrutura": 46,
       "representacao": 80,
@@ -43732,10 +44467,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 26.8,
+        "delta": -23.2
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 62,
         "delta": 12
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 55.6,
+        "practiceLeftPercent": 44.8,
+        "delta": -10.8
       }
     ],
     "practiceSummary": {
@@ -43762,7 +44509,7 @@
     "category": "economista",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 95.6,
+    "coherenceScore": 88.6,
     "rhetoricVector": {
       "estrutura": 48,
       "representacao": 86,
@@ -43799,6 +44546,18 @@
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 76,
         "delta": 26
+      },
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 30.2,
+        "delta": -19.8
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 60.7,
+        "practiceLeftPercent": 46.4,
+        "delta": -14.3
       }
     ],
     "practiceSummary": {
@@ -43825,7 +44584,7 @@
     "category": "economista",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 95.6,
+    "coherenceScore": 89.9,
     "rhetoricVector": {
       "estrutura": 58,
       "representacao": 86,
@@ -43862,6 +44621,18 @@
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 76,
         "delta": 26
+      },
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 35.5,
+        "delta": -14.5
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 62.6,
+        "practiceLeftPercent": 48.3,
+        "delta": -14.3
       }
     ],
     "practiceSummary": {
@@ -43888,7 +44659,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 90.9,
+    "coherenceScore": 89,
     "rhetoricVector": {
       "estrutura": 18,
       "representacao": 38,
@@ -43933,6 +44704,12 @@
         "delta": 20
       },
       {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 43.4,
+        "practiceLeftPercent": 32.4,
+        "delta": -11
+      },
+      {
         "axisId": "soberania",
         "rhetoricLeftPercent": 61.2,
         "practiceLeftPercent": 72,
@@ -43963,7 +44740,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 88.8,
+    "coherenceScore": 87.1,
     "rhetoricVector": {
       "estrutura": 26,
       "representacao": 76,
@@ -44012,6 +44789,12 @@
         "rhetoricLeftPercent": 53.2,
         "practiceLeftPercent": 68.8,
         "delta": 15.6
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 48.4,
+        "practiceLeftPercent": 38.5,
+        "delta": -9.9
       }
     ],
     "practiceSummary": {
@@ -44038,7 +44821,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 99.3,
+    "coherenceScore": 93,
     "rhetoricVector": {
       "estrutura": 34,
       "representacao": 88,
@@ -44069,7 +44852,20 @@
       "ecologia": 57.7,
       "tecnociencia": 54
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 25.5,
+        "delta": -24.5
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 44.4,
+        "practiceLeftPercent": 33.6,
+        "delta": -10.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Governante ou liderança política avaliada por decisões concretas de Estado, decretos, guerras, tratados e séries comparadas (Archigos e V-Dem).",
       "en": "Ruler or political leader calibrated from concrete state acts, decrees, wars, treaties and comparative datasets (Archigos & V-Dem)."
@@ -44094,7 +44890,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": true,
-    "coherenceScore": 95.5,
+    "coherenceScore": 91.5,
     "rhetoricVector": {
       "estrutura": 38,
       "representacao": 72,
@@ -44127,10 +44923,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "imigracao",
+        "rhetoricLeftPercent": 88,
+        "practiceLeftPercent": 76,
+        "delta": -12
+      },
+      {
         "axisId": "geopolitica",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 62,
         "delta": 12
+      },
+      {
+        "axisId": "comercio",
+        "rhetoricLeftPercent": 56,
+        "practiceLeftPercent": 44,
+        "delta": -12
       }
     ],
     "practiceSummary": {
@@ -44157,7 +44965,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 99.4,
+    "coherenceScore": 90.2,
     "rhetoricVector": {
       "estrutura": 58,
       "representacao": 90,
@@ -44188,7 +44996,20 @@
       "ecologia": 70.2,
       "tecnociencia": 44
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 18.1,
+        "delta": -31.9
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 51.6,
+        "practiceLeftPercent": 34.8,
+        "delta": -16.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Governante ou liderança política avaliada por decisões concretas de Estado, decretos, guerras, tratados e séries comparadas (Archigos e V-Dem).",
       "en": "Ruler or political leader calibrated from concrete state acts, decrees, wars, treaties and comparative datasets (Archigos & V-Dem)."
@@ -44213,7 +45034,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 98.6,
+    "coherenceScore": 92.1,
     "rhetoricVector": {
       "estrutura": 44,
       "representacao": 89,
@@ -44246,6 +45067,18 @@
     },
     "divergentAxes": [
       {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 26.8,
+        "delta": -23.2
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 45.2,
+        "practiceLeftPercent": 34.4,
+        "delta": -10.8
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 58,
@@ -44276,7 +45109,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 99,
+    "coherenceScore": 94.5,
     "rhetoricVector": {
       "estrutura": 38,
       "representacao": 68,
@@ -44307,7 +45140,14 @@
       "ecologia": 54.5,
       "tecnociencia": 56
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 34.1,
+        "delta": -15.9
+      }
+    ],
     "practiceSummary": {
       "pt": "Governante ou liderança política avaliada por decisões concretas de Estado, decretos, guerras, tratados e séries comparadas (Archigos e V-Dem).",
       "en": "Ruler or political leader calibrated from concrete state acts, decrees, wars, treaties and comparative datasets (Archigos & V-Dem)."
@@ -44332,7 +45172,7 @@
     "category": "politico",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 98,
+    "coherenceScore": 91.2,
     "rhetoricVector": {
       "estrutura": 48,
       "representacao": 86,
@@ -44365,10 +45205,22 @@
     },
     "divergentAxes": [
       {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 26.2,
+        "delta": -23.8
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 62,
         "delta": 12
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 44.4,
+        "practiceLeftPercent": 34.8,
+        "delta": -9.6
       }
     ],
     "practiceSummary": {
@@ -44395,7 +45247,7 @@
     "category": "filosofo",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 97,
+    "coherenceScore": 90.1,
     "rhetoricVector": {
       "estrutura": 64,
       "representacao": 90,
@@ -44428,10 +45280,28 @@
     },
     "divergentAxes": [
       {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 28.8,
+        "delta": -21.2
+      },
+      {
         "axisId": "tecnociencia",
         "rhetoricLeftPercent": 50,
         "practiceLeftPercent": 68,
         "delta": 18
+      },
+      {
+        "axisId": "ecologia",
+        "rhetoricLeftPercent": 65.1,
+        "practiceLeftPercent": 55.2,
+        "delta": -9.9
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 46.8,
+        "practiceLeftPercent": 37.2,
+        "delta": -9.6
       }
     ],
     "practiceSummary": {
@@ -44458,7 +45328,7 @@
     "category": "filosofo",
     "brazilian": false,
     "audited": false,
-    "coherenceScore": 100,
+    "coherenceScore": 89.3,
     "rhetoricVector": {
       "estrutura": 76,
       "representacao": 90,
@@ -44489,7 +45359,20 @@
       "ecologia": 70.3,
       "tecnociencia": 50
     },
-    "divergentAxes": [],
+    "divergentAxes": [
+      {
+        "axisId": "geopolitica",
+        "rhetoricLeftPercent": 50,
+        "practiceLeftPercent": 9.4,
+        "delta": -40.6
+      },
+      {
+        "axisId": "soberania",
+        "rhetoricLeftPercent": 53.2,
+        "practiceLeftPercent": 30.4,
+        "delta": -22.8
+      }
+    ],
     "practiceSummary": {
       "pt": "Pensador, ativista ou figura intelectual calibrada pelas obras originais publicadas, tratados filosóficos e historiografia acadêmica (SEP / OpenAlex).",
       "en": "Thinker, activist or intellectual calibrated from primary published works, philosophical treatises and academic historiography (SEP / OpenAlex)."
