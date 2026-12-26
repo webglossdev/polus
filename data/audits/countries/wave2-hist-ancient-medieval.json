@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "atenas-democratica",
+    "practiceVector": {
+      "estrutura": 32.0,
+      "representacao": 48.0,
+      "poder": 72.0,
+      "imigracao": 84.0,
+      "geopolitica": 82.0,
+      "soberania": 68.0,
+      "economia": 52.0,
+      "controle": 58.0,
+      "comercio": 22.0,
+      "religiao": 16.0,
+      "moral": 24.0,
+      "ecologia": 38.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 86.0,
+      "poder": 44.0,
+      "imigracao": 62.0,
+      "geopolitica": 52.0,
+      "soberania": 56.0,
+      "economia": 46.0,
+      "controle": 48.0,
+      "comercio": 18.0,
+      "religiao": 22.0,
+      "moral": 32.0,
+      "ecologia": 42.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Atenas praticou democracia direta e sorteio de cargos entre cidadãos homens adultos, mas excluiu mulheres, metecos e escravos da vida política, o que reduz sua representação efetiva para nível intermediário (~48). Na política externa, transformou a Liga de Delos em império tributário coercitivo (como na destruição de Melos em 416 a.C.), elevando militarismo e controle.",
+      "en": "Athens practiced direct democracy and sortition among adult male citizens, yet excluded women, metics, and enslaved people from political life, placing effective representation in the middle range (~48). Externally, it turned the Delian League into a coercive tributary empire (e.g., the destruction of Melos in 416 BCE), raising militarism and policing scores."
+    },
+    "evidence": [
+      {
+        "title": "Ancient Greek Civilization — Classical Athens & Delian League",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/ancient-Greece/Classical-Greek-civilization"
+      },
+      {
+        "title": "Athenian Democracy",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Athenian_Democracy/"
+      }
+    ]
+  },
+  {
+    "id": "esparta",
+    "practiceVector": {
+      "estrutura": 16.0,
+      "representacao": 16.0,
+      "poder": 92.0,
+      "imigracao": 96.0,
+      "geopolitica": 94.0,
+      "soberania": 86.0,
+      "economia": 66.0,
+      "controle": 80.0,
+      "comercio": 92.0,
+      "religiao": 14.0,
+      "moral": 22.0,
+      "ecologia": 46.0,
+      "tecnociencia": 26.0
+    },
+    "rhetoricVector": {
+      "estrutura": 20.0,
+      "representacao": 32.0,
+      "poder": 72.0,
+      "imigracao": 84.0,
+      "geopolitica": 78.0,
+      "soberania": 82.0,
+      "economia": 62.0,
+      "controle": 74.0,
+      "comercio": 86.0,
+      "religiao": 12.0,
+      "moral": 28.0,
+      "ecologia": 52.0,
+      "tecnociencia": 30.0
+    },
+    "practiceSummary": {
+      "pt": "Esparta combinava diarquia, Gerúsia e éforos em uma oligarquia militar rígida que submetia a maioria hilota por meio de vigilância, terror sazonal (Kripteia) e economia agrícola controlada. Praticava xenelasia (expulsão periódica de estrangeiros) e desencorajava o comércio exterior com moeda de ferro.",
+      "en": "Sparta combined a dual kingship, Gerousia, and ephors into a rigid military oligarchy that subjugated its helot majority via policing, seasonal terror (Krypteia), and a tightly controlled agrarian system. It practiced xenelasia (periodic expulsion of foreigners) and discouraged external trade through iron currency."
+    },
+    "evidence": [
+      {
+        "title": "Sparta — Ancient Greek City-State & Institutions",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Sparta"
+      },
+      {
+        "title": "Sparta",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/sparta/"
+      }
+    ]
+  },
+  {
+    "id": "imperio-macedonico",
+    "practiceVector": {
+      "estrutura": 34.0,
+      "representacao": 6.0,
+      "poder": 78.0,
+      "imigracao": 42.0,
+      "geopolitica": 92.0,
+      "soberania": 76.0,
+      "economia": 46.0,
+      "controle": 66.0,
+      "comercio": 38.0,
+      "religiao": 28.0,
+      "moral": 30.0,
+      "ecologia": 38.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 30.0,
+      "representacao": 10.0,
+      "poder": 60.0,
+      "imigracao": 26.0,
+      "geopolitica": 68.0,
+      "soberania": 70.0,
+      "economia": 44.0,
+      "controle": 58.0,
+      "comercio": 34.0,
+      "religiao": 30.0,
+      "moral": 36.0,
+      "ecologia": 40.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Sob Filipe II e Alexandre III, a Macedônia operou como monarquia militar conquistadora e autocrática, mantendo satrapias herdadas dos aquemênidas para governar territórios vastos. Apesar do discurso de fusão helenístico-persa, apoiou-se na força armada permanente, fundação de colônias gregas e lealdade pessoal dos generais.",
+      "en": "Under Philip II and Alexander III, Macedon operated as an autocratic conquest monarchy that retained Achaemenid satrapies to administer vast territories. Despite rhetoric of Greco-Persian fusion, rule rested on a standing army, Greek colonial foundations, and the personal loyalty of Macedonian generals."
+    },
+    "evidence": [
+      {
+        "title": "Alexander the Great — Macedonian Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Alexander-the-Great"
+      },
+      {
+        "title": "Macedon",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/macedon/"
+      }
+    ]
+  },
+  {
+    "id": "imperio-romano",
+    "practiceVector": {
+      "estrutura": 32.0,
+      "representacao": 8.0,
+      "poder": 80.0,
+      "imigracao": 52.0,
+      "geopolitica": 78.0,
+      "soberania": 74.0,
+      "economia": 44.0,
+      "controle": 62.0,
+      "comercio": 28.0,
+      "religiao": 18.0,
+      "moral": 18.0,
+      "ecologia": 36.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 28.0,
+      "poder": 56.0,
+      "imigracao": 42.0,
+      "geopolitica": 46.0,
+      "soberania": 70.0,
+      "economia": 40.0,
+      "controle": 50.0,
+      "comercio": 26.0,
+      "religiao": 22.0,
+      "moral": 20.0,
+      "ecologia": 40.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "A despeito da retórica augustana de restauração republicana e Pax Romana, o Império Romano foi uma autocracia militarizada sustentada por leis de lesa-majestade, tributação provincial e exército permanente. Combinava comércio mediterrâneo amplo e autonomia municipal local com dirigismo crescente no Baixo Império (ex.: Édito dos Preços de Diocleciano).",
+      "en": "Despite Augustan rhetoric of a restored republic and Pax Romana, the Roman Empire functioned as a militarized autocracy backed by treason laws, provincial taxation, and a standing army. It paired broad Mediterranean trade and local municipal autonomy with rising late-imperial intervention (e.g., Diocletian’s Edict on Maximum Prices)."
+    },
+    "evidence": [
+      {
+        "title": "Roman Empire — Government, Economy, and Society",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Roman-Empire"
+      },
+      {
+        "title": "Roman Empire",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Roman_Empire/"
+      }
+    ]
+  },
+  {
+    "id": "roma-republicana",
+    "practiceVector": {
+      "estrutura": 30.0,
+      "representacao": 36.0,
+      "poder": 68.0,
+      "imigracao": 58.0,
+      "geopolitica": 88.0,
+      "soberania": 72.0,
+      "economia": 28.0,
+      "controle": 38.0,
+      "comercio": 36.0,
+      "religiao": 22.0,
+      "moral": 22.0,
+      "ecologia": 40.0,
+      "tecnociencia": 50.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 68.0,
+      "poder": 44.0,
+      "imigracao": 52.0,
+      "geopolitica": 56.0,
+      "soberania": 68.0,
+      "economia": 32.0,
+      "controle": 36.0,
+      "comercio": 34.0,
+      "religiao": 26.0,
+      "moral": 26.0,
+      "ecologia": 42.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Embora celebrada como sistema misto equilibrado (SPQR), a República Romana era uma oligarquia timocrática na qual assembleias centuriatas ponderadas por riqueza e o Senado patrício-plebeu concentravam poder real. Expansionismo militar contínuo, escravização em larga escala e disputa sobre terras públicas marcaram o período.",
+      "en": "Although celebrated as a balanced mixed constitution (SPQR), the Roman Republic operated as a timocratic oligarchy in which wealth-weighted centuriate assemblies and the Senate held decisive power. Continuous military expansion, mass enslavement, and struggles over public land defined the era."
+    },
+    "evidence": [
+      {
+        "title": "Roman Republic — Constitution and Expansion",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Roman-Republic"
+      },
+      {
+        "title": "Roman Republic",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Roman_Republic/"
+      }
+    ]
+  },
+  {
+    "id": "imperio-persa-aquemenida",
+    "practiceVector": {
+      "estrutura": 72.0,
+      "representacao": 8.0,
+      "poder": 64.0,
+      "imigracao": 30.0,
+      "geopolitica": 78.0,
+      "soberania": 74.0,
+      "economia": 52.0,
+      "controle": 62.0,
+      "comercio": 38.0,
+      "religiao": 32.0,
+      "moral": 26.0,
+      "ecologia": 34.0,
+      "tecnociencia": 66.0
+    },
+    "rhetoricVector": {
+      "estrutura": 68.0,
+      "representacao": 14.0,
+      "poder": 44.0,
+      "imigracao": 22.0,
+      "geopolitica": 50.0,
+      "soberania": 72.0,
+      "economia": 48.0,
+      "controle": 56.0,
+      "comercio": 36.0,
+      "religiao": 36.0,
+      "moral": 28.0,
+      "ecologia": 38.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "O Império Aquemênida governou dezenas de povos sob monarquia absoluta do Rei dos Reis, mas delegou ampla autonomia administrativa a satrapias regionais fiscalizadas pela Estrada Real e por inspetores. Praticou tolerância religiosa e cultural pragmática (como no retorno dos exilados judaicos), combinada a campanhas militares expansionistas.",
+      "en": "The Achaemenid Empire ruled dozens of peoples under the absolute King of Kings while delegating broad administrative autonomy to regional satraps linked by the Royal Road and inspectors. It combined pragmatic religious and cultural tolerance (e.g., returning Judean exiles) with major expansionist warfare."
+    },
+    "evidence": [
+      {
+        "title": "Achaemenid Empire — Ancient Iranian Dynasty",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Achaemenian-dynasty"
+      },
+      {
+        "title": "Achaemenid Empire",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Achaemenid_Empire/"
+      }
+    ]
+  },
+  {
+    "id": "antigo-egito",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 6.0,
+      "poder": 78.0,
+      "imigracao": 64.0,
+      "geopolitica": 64.0,
+      "soberania": 68.0,
+      "economia": 68.0,
+      "controle": 76.0,
+      "comercio": 52.0,
+      "religiao": 4.0,
+      "moral": 22.0,
+      "ecologia": 44.0,
+      "tecnociencia": 42.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 10.0,
+      "poder": 50.0,
+      "imigracao": 58.0,
+      "geopolitica": 46.0,
+      "soberania": 66.0,
+      "economia": 64.0,
+      "controle": 70.0,
+      "comercio": 48.0,
+      "religiao": 2.0,
+      "moral": 24.0,
+      "ecologia": 58.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "Ao longo dos períodos unificados do vale do Nilo, o Antigo Egito operou como monarquia sagrada apoiada em burocracia central de escribas, celeiros estatais e grandes domínios de templos. O discurso oficial invocava a harmonia cósmica (Maat), enquanto a prática exigia tributos em espécie, corveia agrícola/edilícia e forte fusão trono-templo.",
+      "en": "During unified periods along the Nile, Ancient Egypt operated as a sacred monarchy backed by a central scribal bureaucracy, state granaries, and powerful temple estates. Official ideology invoked cosmic harmony (Ma’at), whereas practice relied on in-kind taxation, corvée labor, and deep throne-temple fusion."
+    },
+    "evidence": [
+      {
+        "title": "Ancient Egypt — Government and Economy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/ancient-Egypt"
+      },
+      {
+        "title": "Ancient Egypt",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/egypt/"
+      }
+    ]
+  },
+  {
+    "id": "reino-de-israel",
+    "practiceVector": {
+      "estrutura": 38.0,
+      "representacao": 14.0,
+      "poder": 72.0,
+      "imigracao": 72.0,
+      "geopolitica": 76.0,
+      "soberania": 74.0,
+      "economia": 54.0,
+      "controle": 60.0,
+      "comercio": 62.0,
+      "religiao": 4.0,
+      "moral": 12.0,
+      "ecologia": 48.0,
+      "tecnociencia": 20.0
+    },
+    "rhetoricVector": {
+      "estrutura": 42.0,
+      "representacao": 26.0,
+      "poder": 54.0,
+      "imigracao": 68.0,
+      "geopolitica": 60.0,
+      "soberania": 74.0,
+      "economia": 52.0,
+      "controle": 56.0,
+      "comercio": 60.0,
+      "religiao": 0.0,
+      "moral": 10.0,
+      "ecologia": 54.0,
+      "tecnociencia": 18.0
+    },
+    "practiceSummary": {
+      "pt": "A monarquia unificada hebraica (c. 1047–930 a.C., cuja extensão exata é debatida pela arqueologia) centralizou cultos em Jerusalém e substituiu gradualmente levas tribais por corveia real, fortificações e tributação sobre os vizinhos sob Davi e Salomão. O regime legitimava-se estritamente pela aliança religiosa e pela lei da Torá.",
+      "en": "The united Hebrew monarchy (c. 1047–930 BCE, whose exact scale remains debated archaeologically) centralized worship in Jerusalem and gradually replaced tribal levies with royal corvée labor, fortifications, and tribute from neighbors under David and Solomon. Rule was strictly legitimized through covenant theology and Torah law."
+    },
+    "evidence": [
+      {
+        "title": "Israel — United Monarchy Period",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Israel-ancient-kingdom"
+      },
+      {
+        "title": "Kingdom of Israel",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Kingdom_of_Israel/"
+      }
+    ]
+  },
+  {
+    "id": "imperio-maurya",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 12.0,
+      "poder": 82.0,
+      "imigracao": 46.0,
+      "geopolitica": 74.0,
+      "soberania": 72.0,
+      "economia": 68.0,
+      "controle": 82.0,
+      "comercio": 54.0,
+      "religiao": 28.0,
+      "moral": 24.0,
+      "ecologia": 42.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 18.0,
+      "poder": 38.0,
+      "imigracao": 34.0,
+      "geopolitica": 24.0,
+      "soberania": 68.0,
+      "economia": 62.0,
+      "controle": 72.0,
+      "comercio": 48.0,
+      "religiao": 44.0,
+      "moral": 32.0,
+      "ecologia": 66.0,
+      "tecnociencia": 60.0
+    },
+    "practiceSummary": {
+      "pt": "O Império Maurya construiu uma burocracia centralizada, rede de espionagem e monopólios estatais sobre minas, florestas e sal descritos no Arthashastra. Embora os éditos tardios de Ashoka pregassem não violência (ahimsa), tolerância religiosa e bem-estar após a sangrenta conquista de Kalinga, o aparato coercitivo e militar imperial permaneceu robusto.",
+      "en": "The Maurya Empire built a centralized bureaucracy, espionage network, and state monopolies over mines, forests, and salt described in the Arthashastra. Although Ashoka’s later edicts promoted non-violence (ahimsa), religious tolerance, and welfare after the bloody conquest of Kalinga, the imperial coercive and military apparatus remained substantial."
+    },
+    "evidence": [
+      {
+        "title": "Mauryan Empire — Ancient Indian State",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Mauryan-Empire"
+      },
+      {
+        "title": "Maurya Empire",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Maurya_Empire/"
+      }
+    ]
+  },
+  {
+    "id": "imperio-gupta",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 18.0,
+      "poder": 64.0,
+      "imigracao": 46.0,
+      "geopolitica": 72.0,
+      "soberania": 60.0,
+      "economia": 32.0,
+      "controle": 36.0,
+      "comercio": 28.0,
+      "religiao": 14.0,
+      "moral": 14.0,
+      "ecologia": 36.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 58.0,
+      "representacao": 22.0,
+      "poder": 48.0,
+      "imigracao": 40.0,
+      "geopolitica": 56.0,
+      "soberania": 58.0,
+      "economia": 34.0,
+      "controle": 36.0,
+      "comercio": 28.0,
+      "religiao": 12.0,
+      "moral": 18.0,
+      "ecologia": 40.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "O Império Gupta governou o norte da Índia de forma descentralizada, apoiando-se em reis tributários locais e fortes guildas mercantis ligadas ao comércio do Oceano Índico. Embora promovesse grandes avanços em matemática, astronomia e literatura em sânscrito, consolidou a ortodoxia brâmane e enrijeceu a hierarquia de castas.",
+      "en": "The Gupta Empire ruled northern India through decentralized governance relying on tributary rulers and vigorous merchant guilds connected to Indian Ocean trade. While fostering major advances in mathematics, astronomy, and Sanskrit literature, it consolidated Brahmanical orthodoxy and hardened caste hierarchies."
+    },
+    "evidence": [
+      {
+        "title": "Gupta Dynasty — History and Achievements",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Gupta-dynasty"
+      },
+      {
+        "title": "Gupta Empire",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Gupta_Empire/"
+      }
+    ]
+  },
+  {
+    "id": "imperio-bizantino",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 8.0,
+      "poder": 82.0,
+      "imigracao": 66.0,
+      "geopolitica": 76.0,
+      "soberania": 72.0,
+      "economia": 54.0,
+      "controle": 74.0,
+      "comercio": 56.0,
+      "religiao": 4.0,
+      "moral": 10.0,
+      "ecologia": 36.0,
+      "tecnociencia": 46.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 14.0,
+      "poder": 56.0,
+      "imigracao": 54.0,
+      "geopolitica": 50.0,
+      "soberania": 44.0,
+      "economia": 50.0,
+      "controle": 66.0,
+      "comercio": 50.0,
+      "religiao": 2.0,
+      "moral": 12.0,
+      "ecologia": 38.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Bizâncio funcionou como autocracia cesaropapista apoiada em burocracia central, temas militares e forte controle regulatório de preços e guildas (Livro do Eparca), além de monopólios estatais como o da seda. Apesar do ideal universalista de sinfonia entre Igreja e Império, manteve repressão a heresias e vigilância política rígida.",
+      "en": "Byzantium functioned as a Caesaropapist autocracy backed by central bureaucracy, military themes, and strict guild and price controls (Book of the Eparch), alongside state monopolies such as silk. Despite its universalist ideal of symphonia between Church and Empire, it enforced strict anti-heresy policing and political surveillance."
+    },
+    "evidence": [
+      {
+        "title": "Byzantine Empire — Administration and Economy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Byzantine-Empire"
+      },
+      {
+        "title": "Byzantine Empire",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Byzantine_Empire/"
+      }
+    ]
+  },
+  {
+    "id": "califado-omiada",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 8.0,
+      "poder": 80.0,
+      "imigracao": 74.0,
+      "geopolitica": 86.0,
+      "soberania": 72.0,
+      "economia": 46.0,
+      "controle": 60.0,
+      "comercio": 34.0,
+      "religiao": 10.0,
+      "moral": 8.0,
+      "ecologia": 32.0,
+      "tecnociencia": 50.0
+    },
+    "rhetoricVector": {
+      "estrutura": 20.0,
+      "representacao": 12.0,
+      "poder": 58.0,
+      "imigracao": 32.0,
+      "geopolitica": 66.0,
+      "soberania": 68.0,
+      "economia": 44.0,
+      "controle": 56.0,
+      "comercio": 32.0,
+      "religiao": 4.0,
+      "moral": 10.0,
+      "ecologia": 34.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "O Califado Omíada (661–750) impôs sucessão dinástica e administração arabizada em Damasco, privilegiando a elite árabe sobre os convertidos não árabes (mawali) — o que gerou forte atrito com o ideal igualitário da umma. Expandiu-se por campanhas militares contínuas da Ibéria à Ásia Central, mantendo tributação diferenciada (jizya) sobre dhimmis.",
+      "en": "The Umayyad Caliphate (661–750) established dynastic succession and an Arabized administration in Damascus, privileging Arab elites over non-Arab converts (mawali) in tension with the egalitarian ideal of the umma. It expanded through continuous military campaigns from Iberia to Central Asia while levying differential taxes (jizya) on dhimmis."
+    },
+    "evidence": [
+      {
+        "title": "Umayyad Dynasty — History and Governance",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history"
+      },
+      {
+        "title": "Umayyad Caliphate",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Umayyad_Caliphate/"
+      }
+    ]
+  },
+  {
+    "id": "califado-abassida",
+    "practiceVector": {
+      "estrutura": 34.0,
+      "representacao": 10.0,
+      "poder": 78.0,
+      "imigracao": 42.0,
+      "geopolitica": 68.0,
+      "soberania": 56.0,
+      "economia": 42.0,
+      "controle": 48.0,
+      "comercio": 22.0,
+      "religiao": 8.0,
+      "moral": 12.0,
+      "ecologia": 30.0,
+      "tecnociencia": 70.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 22.0,
+      "poder": 54.0,
+      "imigracao": 26.0,
+      "geopolitica": 48.0,
+      "soberania": 52.0,
+      "economia": 40.0,
+      "controle": 46.0,
+      "comercio": 20.0,
+      "religiao": 4.0,
+      "moral": 14.0,
+      "ecologia": 32.0,
+      "tecnociencia": 78.0
+    },
+    "practiceSummary": {
+      "pt": "Os Abássidas incorporaram elites persas e ampliaram a integração de não árabes, fomentando comércio de longa distância e a produção científica da Casa da Sabedoria em Bagdá. Na prática política, porém, mantiveram corte autocrática com períodos de inquisição doutrinária (Mihna) e progressiva fragmentação em emirados autônomos.",
+      "en": "The Abbasids incorporated Persian elites and broadened integration of non-Arabs, fostering long-distance trade and scientific inquiry at Baghdad’s House of Wisdom. In political practice, however, they maintained an autocratic court with episodes of doctrinal inquisition (Mihna) and gradual fragmentation into autonomous emirates."
+    },
+    "evidence": [
+      {
+        "title": "Abbasid Caliphate — History and Golden Age",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Abbasid-caliphate"
+      },
+      {
+        "title": "Abbasid Dynasty",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+      }
+    ]
+  },
+  {
+    "id": "sacro-imperio-romano-germanico",
+    "practiceVector": {
+      "estrutura": 92.0,
+      "representacao": 28.0,
+      "poder": 62.0,
+      "imigracao": 62.0,
+      "geopolitica": 52.0,
+      "soberania": 42.0,
+      "economia": 40.0,
+      "controle": 46.0,
+      "comercio": 58.0,
+      "religiao": 18.0,
+      "moral": 12.0,
+      "ecologia": 44.0,
+      "tecnociencia": 36.0
+    },
+    "rhetoricVector": {
+      "estrutura": 48.0,
+      "representacao": 32.0,
+      "poder": 52.0,
+      "imigracao": 54.0,
+      "geopolitica": 44.0,
+      "soberania": 30.0,
+      "economia": 38.0,
+      "controle": 42.0,
+      "comercio": 52.0,
+      "religiao": 4.0,
+      "moral": 10.0,
+      "ecologia": 46.0,
+      "tecnociencia": 36.0
+    },
+    "practiceSummary": {
+      "pt": "Apesar da retórica de império cristão universal herdeiro de Roma, o Sacro Império funcionou como federação extremamente fragmentada de principados, bispados e Cidades Livres sob imperador eleito. A fragmentação aduaneira e de guildas elevou barreiras internas, e conflitos confessionais levaram a compromissos territoriais (Augsburgo 1555, Vestfália 1648).",
+      "en": "Despite rhetoric of a universal Christian empire inheriting Rome, the Holy Roman Empire functioned as an extremely fragmented federation of principalities, bishoprics, and Free Imperial Cities under an elected emperor. Patchwork tolls and guilds raised internal barriers, while confessional wars produced territorial compromises (Augsburg 1555, Westphalia 1648)."
+    },
+    "evidence": [
+      {
+        "title": "Holy Roman Empire — Structure and Decentralization",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Holy-Roman-Empire"
+      },
+      {
+        "title": "Holy Roman Empire",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Holy_Roman_Empire/"
+      }
+    ]
+  },
+  {
+    "id": "estados-papais",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 6.0,
+      "poder": 84.0,
+      "imigracao": 78.0,
+      "geopolitica": 56.0,
+      "soberania": 64.0,
+      "economia": 56.0,
+      "controle": 72.0,
+      "comercio": 72.0,
+      "religiao": 0.0,
+      "moral": 8.0,
+      "ecologia": 42.0,
+      "tecnociencia": 28.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 10.0,
+      "poder": 42.0,
+      "imigracao": 62.0,
+      "geopolitica": 22.0,
+      "soberania": 34.0,
+      "economia": 38.0,
+      "controle": 58.0,
+      "comercio": 62.0,
+      "religiao": 0.0,
+      "moral": 6.0,
+      "ecologia": 46.0,
+      "tecnociencia": 30.0
+    },
+    "practiceSummary": {
+      "pt": "Como Estado temporal do Papado, os Estados Papais combinaram monarquia absoluta clerical e direito canônico com censura (Índice de Livros Proibidos), Inquisição e confinamento de judeus em guetos (a partir de 1555). Na prática externa, envolveram-se repetidamente em guerras italianas por meio de exércitos mercenários e alianças.",
+      "en": "As the temporal domain of the Papacy, the Papal States combined absolute clerical monarchy and canon law with censorship (Index of Forbidden Books), the Inquisition, and ghetto confinement of Jews (from 1555). Externally, they repeatedly engaged in Italian warfare using mercenary forces and shifting alliances."
+    },
+    "evidence": [
+      {
+        "title": "Papal States — Italian Historical Territory",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Papal-States"
+      },
+      {
+        "title": "Papal States",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Papal_States"
+      }
+    ]
+  },
+  {
+    "id": "republica-de-veneza",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 26.0,
+      "poder": 78.0,
+      "imigracao": 48.0,
+      "geopolitica": 72.0,
+      "soberania": 68.0,
+      "economia": 42.0,
+      "controle": 68.0,
+      "comercio": 44.0,
+      "religiao": 38.0,
+      "moral": 30.0,
+      "ecologia": 32.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 58.0,
+      "poder": 36.0,
+      "imigracao": 42.0,
+      "geopolitica": 50.0,
+      "soberania": 66.0,
+      "economia": 32.0,
+      "controle": 44.0,
+      "comercio": 18.0,
+      "religiao": 40.0,
+      "moral": 34.0,
+      "ecologia": 34.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Embora celebrada como a Sereníssima república mista, após a Serrata de 1297 Veneza era uma oligarquia patrícia hereditária policiada pelo secreto Conselho dos Dez. Combinava comércio mediterrâneo pragmático (incluindo relativa autonomia frente a Roma) com o Arsenal estatal, comboios regulamentados e poder naval expansionista.",
+      "en": "Though celebrated as the Serenissima mixed republic, after the 1297 Serrata Venice was a hereditary patrician oligarchy policed by the secretive Council of Ten. It paired pragmatic Mediterranean commerce (including relative autonomy from Rome) with the state-run Arsenal shipyard, regulated convoys, and expansionist naval power."
+    },
+    "evidence": [
+      {
+        "title": "Venice — History of the Republic",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Venice/History"
+      },
+      {
+        "title": "Republic of Venice",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Republic_of_Venice/"
+      }
+    ]
+  },
+  {
+    "id": "florenca-renascentista",
+    "practiceVector": {
+      "estrutura": 48.0,
+      "representacao": 32.0,
+      "poder": 66.0,
+      "imigracao": 64.0,
+      "geopolitica": 62.0,
+      "soberania": 58.0,
+      "economia": 22.0,
+      "controle": 36.0,
+      "comercio": 28.0,
+      "religiao": 28.0,
+      "moral": 30.0,
+      "ecologia": 30.0,
+      "tecnociencia": 76.0
+    },
+    "rhetoricVector": {
+      "estrutura": 50.0,
+      "representacao": 66.0,
+      "poder": 36.0,
+      "imigracao": 54.0,
+      "geopolitica": 46.0,
+      "soberania": 56.0,
+      "economia": 24.0,
+      "controle": 30.0,
+      "comercio": 26.0,
+      "religiao": 30.0,
+      "moral": 36.0,
+      "ecologia": 32.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "A Florença renascentista exibiu instituições republicanas e retórica de humanismo cívico, mas a partir de 1434 operou sob predomínio informal dos Médici, com exílio e confisco de facções rivais. Sua economia assentava-se em bancos privados sofisticados e indústria têxtil, sustentando amplo mecenato artístico e científico.",
+      "en": "Renaissance Florence maintained republican institutions and civic-humanist rhetoric, yet from 1434 operated under informal Medici dominance, featuring exile and property confiscation of rival factions. Its economy rested on sophisticated private banking and textile manufacturing, financing extensive artistic and scientific patronage."
+    },
+    "evidence": [
+      {
+        "title": "Florence — History and the Medici",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Florence/History"
+      },
+      {
+        "title": "Medici Family",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Medici_Family/"
+      }
+    ]
+  },
+  {
+    "id": "islandia-medieval",
+    "practiceVector": {
+      "estrutura": 96.0,
+      "representacao": 54.0,
+      "poder": 20.0,
+      "imigracao": 62.0,
+      "geopolitica": 40.0,
+      "soberania": 34.0,
+      "economia": 20.0,
+      "controle": 16.0,
+      "comercio": 28.0,
+      "religiao": 32.0,
+      "moral": 18.0,
+      "ecologia": 62.0,
+      "tecnociencia": 26.0
+    },
+    "rhetoricVector": {
+      "estrutura": 96.0,
+      "representacao": 82.0,
+      "poder": 14.0,
+      "imigracao": 56.0,
+      "geopolitica": 24.0,
+      "soberania": 28.0,
+      "economia": 18.0,
+      "controle": 14.0,
+      "comercio": 26.0,
+      "religiao": 34.0,
+      "moral": 20.0,
+      "ecologia": 64.0,
+      "tecnociencia": 26.0
+    },
+    "practiceSummary": {
+      "pt": "A Mancomunidade Islandesa (930–1262) constituiu rara ordem policêntrica sem poder executivo central, resolvendo litígios no Althing por arbitragem e execução privada. Na prática, porém, a concentração de goðorð em poucas famílias poderosas (sobretudo na Era dos Sturlungar) e a exclusão de escravos e mulheres limitavam sua democracia efetiva.",
+      "en": "The Icelandic Commonwealth (930–1262) formed a rare polycentric order without a central executive, settling disputes at the Althing through arbitration and private enforcement. In practice, concentration of goðorð titles among powerful families (especially in the Sturlunga Age) and exclusion of thralls and women limited its effective democracy."
+    },
+    "evidence": [
+      {
+        "title": "Iceland — Commonwealth Period (930–1262)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Iceland/History"
+      },
+      {
+        "title": "Althing",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Althing/"
+      }
+    ]
+  },
+  {
+    "id": "rus-de-kiev",
+    "practiceVector": {
+      "estrutura": 70.0,
+      "representacao": 28.0,
+      "poder": 64.0,
+      "imigracao": 46.0,
+      "geopolitica": 74.0,
+      "soberania": 60.0,
+      "economia": 38.0,
+      "controle": 50.0,
+      "comercio": 30.0,
+      "religiao": 14.0,
+      "moral": 18.0,
+      "ecologia": 38.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 60.0,
+      "representacao": 32.0,
+      "poder": 50.0,
+      "imigracao": 42.0,
+      "geopolitica": 48.0,
+      "soberania": 48.0,
+      "economia": 38.0,
+      "controle": 48.0,
+      "comercio": 28.0,
+      "religiao": 4.0,
+      "moral": 16.0,
+      "ecologia": 40.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "A Rus' de Kiev estruturou-se como federação dinástica de principados ruríquidas frequentemente rivais, combinando poder principesco com assembleias urbanas locais (veche) em cidades como Novgorod e Kiev. A economia apoiava-se no comércio fluvial entre o Báltico e Constantinopla, enquanto a Igreja Ortodoxa (adotada em 988) conferia unidade cultural.",
+      "en": "Kievan Rus' operated as a dynastic federation of frequently rival Rurikid principalities, pairing princely authority with local urban assemblies (veche) in cities such as Novgorod and Kyiv. Its economy thrived on riverine trade between the Baltic and Constantinople, while the Orthodox Church (adopted in 988) provided cultural cohesion."
+    },
+    "evidence": [
+      {
+        "title": "Kyivan Rus — Medieval East Slavic State",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Kyivan-Rus"
+      },
+      {
+        "title": "Kievan Rus",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Kievan_Rus/"
+      }
+    ]
+  },
+  {
+    "id": "imperio-mongol",
+    "practiceVector": {
+      "estrutura": 42.0,
+      "representacao": 8.0,
+      "poder": 84.0,
+      "imigracao": 36.0,
+      "geopolitica": 96.0,
+      "soberania": 72.0,
+      "economia": 38.0,
+      "controle": 44.0,
+      "comercio": 20.0,
+      "religiao": 52.0,
+      "moral": 18.0,
+      "ecologia": 44.0,
+      "tecnociencia": 42.0
+    },
+    "rhetoricVector": {
+      "estrutura": 36.0,
+      "representacao": 16.0,
+      "poder": 62.0,
+      "imigracao": 28.0,
+      "geopolitica": 46.0,
+      "soberania": 66.0,
+      "economia": 36.0,
+      "controle": 42.0,
+      "comercio": 18.0,
+      "religiao": 58.0,
+      "moral": 20.0,
+      "ecologia": 48.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "Sob Gengis Khan e sucessores, o Império Mongol combinou campanhas de conquista devastadoras e destruição de cidades rebeldes com tolerância religiosa genuína e isenção fiscal para clérigos de diversas fés. Protegeu as rotas da Rota da Seda por meio do sistema postal Yam e acabou fragmentado em canatos regionais (uluses).",
+      "en": "Under Genghis Khan and his successors, the Mongol Empire paired devastating conquest warfare and the destruction of resisting cities with genuine religious tolerance and tax exemptions for clergy of diverse faiths. It safeguarded Silk Road commerce through the Yam postal relay system before fragmenting into regional khanates (uluses)."
+    },
+    "evidence": [
+      {
+        "title": "Mongol Empire — Expansion and Governance",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Mongol-empire"
+      },
+      {
+        "title": "Mongol Empire",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Mongol_Empire/"
+      }
+    ]
+  },
+  {
+    "id": "reino-de-jerusalem",
+    "practiceVector": {
+      "estrutura": 72.0,
+      "representacao": 24.0,
+      "poder": 74.0,
+      "imigracao": 72.0,
+      "geopolitica": 92.0,
+      "soberania": 62.0,
+      "economia": 28.0,
+      "controle": 50.0,
+      "comercio": 26.0,
+      "religiao": 2.0,
+      "moral": 6.0,
+      "ecologia": 36.0,
+      "tecnociencia": 42.0
+    },
+    "rhetoricVector": {
+      "estrutura": 66.0,
+      "representacao": 28.0,
+      "poder": 48.0,
+      "imigracao": 62.0,
+      "geopolitica": 60.0,
+      "soberania": 52.0,
+      "economia": 28.0,
+      "controle": 46.0,
+      "comercio": 24.0,
+      "religiao": 0.0,
+      "moral": 6.0,
+      "ecologia": 38.0,
+      "tecnociencia": 42.0
+    },
+    "practiceSummary": {
+      "pt": "O Reino de Jerusalém foi uma monarquia feudal cruzada altamente descentralizada, na qual a Alta Corte dos barões e as ordens militares (Templários, Hospitalários) limitavam o rei. Embora a minoria franca latina impusesse guerra santa constante e supremacia confessional, mantinha comércio pragmático com portos italianos e caravanas levantinas.",
+      "en": "The Kingdom of Jerusalem was a heavily decentralized crusader feudal monarchy in which the High Court of barons and military orders (Templars, Hospitallers) constrained the king. While the Latin Frankish minority waged constant holy war and upheld confessional supremacy, it engaged in pragmatic trade with Italian ports and Levantine caravans."
+    },
+    "evidence": [
+      {
+        "title": "Kingdom of Jerusalem — Crusader State",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Kingdom-of-Jerusalem"
+      },
+      {
+        "title": "Kingdom of Jerusalem",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Kingdom_of_Jerusalem/"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-franca",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 12.0,
+      "poder": 82.0,
+      "imigracao": 76.0,
+      "geopolitica": 82.0,
+      "soberania": 80.0,
+      "economia": 48.0,
+      "controle": 68.0,
+      "comercio": 68.0,
+      "religiao": 8.0,
+      "moral": 8.0,
+      "ecologia": 30.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 16.0,
+      "poder": 50.0,
+      "imigracao": 64.0,
+      "geopolitica": 56.0,
+      "soberania": 76.0,
+      "economia": 44.0,
+      "controle": 60.0,
+      "comercio": 60.0,
+      "religiao": 4.0,
+      "moral": 8.0,
+      "ecologia": 32.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Entre 843 e 1792, o Reino da França evoluiu do feudalismo fragmentado à centralização absolutista, consolidada sob Luís XIV com o mercantilismo de Colbert, monopólios reais e tributos pesados (taille, gabelle). Na prática religiosa e civil, perseguiu minorias após a revogação do Édito de Nantes (1685) e travou guerras hegemônicas recorrentes na Europa.",
+      "en": "Between 843 and 1792, the Kingdom of France evolved from fragmented feudalism to absolutist centralization, consolidated under Louis XIV with Colbertist mercantilism, royal monopolies, and heavy taxes (taille, gabelle). In religious and civil practice, it persecuted minorities after revoking the Edict of Nantes (1685) and fought recurrent hegemonic wars in Europe."
+    },
+    "evidence": [
+      {
+        "title": "France — The Ancien Régime and Absolutism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/France/The-ancien-regime"
+      },
+      {
+        "title": "Kingdom of France",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_France"
+      }
+    ]
+  },
+  {
+    "id": "reino-de-castela",
+    "practiceVector": {
+      "estrutura": 42.0,
+      "representacao": 14.0,
+      "poder": 86.0,
+      "imigracao": 88.0,
+      "geopolitica": 84.0,
+      "soberania": 84.0,
+      "economia": 46.0,
+      "controle": 74.0,
+      "comercio": 76.0,
+      "religiao": 2.0,
+      "moral": 6.0,
+      "ecologia": 32.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 18.0,
+      "poder": 56.0,
+      "imigracao": 66.0,
+      "geopolitica": 62.0,
+      "soberania": 78.0,
+      "economia": 42.0,
+      "controle": 64.0,
+      "comercio": 68.0,
+      "religiao": 2.0,
+      "moral": 6.0,
+      "ecologia": 34.0,
+      "tecnociencia": 48.0
+    },
+    "practiceSummary": {
+      "pt": "Após a consolidação sobre as Cortes (sobretudo depois dos Comuneros em 1521), a Coroa de Castela combinou expansão imperial com a Inquisição Espanhola e as expulsões de judeus (1492) e mouriscos (1609). Na economia, instituiu forte controle regulatório e mercantilista via Casa de Contratación e privilégios da Mesta.",
+      "en": "After asserting dominance over the Cortes (especially following the 1521 Comuneros revolt), the Crown of Castile paired imperial expansion with the Spanish Inquisition and expulsions of Jews (1492) and Moriscos (1609). Economically, it enforced heavy mercantilist control via the Casa de Contratación and Mesta privileges."
+    },
+    "evidence": [
+      {
+        "title": "Castile — Historical Region and Kingdom",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Castile-region-Spain"
+      },
+      {
+        "title": "Crown of Castile",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Crown_of_Castile"
+      }
+    ]
+  },
+  {
+    "id": "coroa-de-aragao",
+    "practiceVector": {
+      "estrutura": 76.0,
+      "representacao": 28.0,
+      "poder": 74.0,
+      "imigracao": 62.0,
+      "geopolitica": 74.0,
+      "soberania": 68.0,
+      "economia": 38.0,
+      "controle": 46.0,
+      "comercio": 32.0,
+      "religiao": 8.0,
+      "moral": 10.0,
+      "ecologia": 34.0,
+      "tecnociencia": 50.0
+    },
+    "rhetoricVector": {
+      "estrutura": 78.0,
+      "representacao": 38.0,
+      "poder": 46.0,
+      "imigracao": 54.0,
+      "geopolitica": 54.0,
+      "soberania": 64.0,
+      "economia": 36.0,
+      "controle": 42.0,
+      "comercio": 28.0,
+      "religiao": 4.0,
+      "moral": 10.0,
+      "ecologia": 36.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "A Coroa de Aragão operou como monarquia composta genuinamente descentralizada, na qual Aragão, Catalunha e Valência preservavam leis (fueros/usatges) e Cortes próprias que limitavam a tributação régia. Sua expansão naval no Mediterrâneo apoiava-se em direito marítimo comercial (Consulado do Mar), embora subordinada posteriormente à ortodoxia católica.",
+      "en": "The Crown of Aragon functioned as a genuinely decentralized composite monarchy in which Aragon, Catalonia, and Valencia kept distinct laws (fueros/usatges) and Cortes constraining royal taxation. Its Mediterranean naval expansion rested on commercial maritime law (Consulate of the Sea), though later bound to Catholic orthodoxy."
+    },
+    "evidence": [
+      {
+        "title": "Crown of Aragon — History and Institutions",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Aragon-region-Spain"
+      },
+      {
+        "title": "Crown of Aragon",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Crown_of_Aragon"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-hungria",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 24.0,
+      "poder": 74.0,
+      "imigracao": 58.0,
+      "geopolitica": 72.0,
+      "soberania": 66.0,
+      "economia": 44.0,
+      "controle": 58.0,
+      "comercio": 54.0,
+      "religiao": 24.0,
+      "moral": 14.0,
+      "ecologia": 36.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 50.0,
+      "representacao": 30.0,
+      "poder": 52.0,
+      "imigracao": 50.0,
+      "geopolitica": 56.0,
+      "soberania": 64.0,
+      "economia": 40.0,
+      "controle": 52.0,
+      "comercio": 50.0,
+      "religiao": 12.0,
+      "moral": 14.0,
+      "ecologia": 38.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "O Reino da Hungria desenvolveu constitucionalismo nobiliárquico (Bula Dourada de 1222 e Dieta) que limitava a Coroa, mas restringia severamente os servos após a revolta camponesa de 1514 (Tripartitum). Ao longo da era moderna, combinou monopólios régios de mineração, guerras de fronteira contra os otomanos e relativa coexistência confessional na Transilvânia.",
+      "en": "The Kingdom of Hungary developed noble constitutionalism (the 1222 Golden Bull and Diet) constraining the Crown, while severely restricting serfs after the 1514 peasant revolt (Tripartitum). Across the early modern era, it combined royal mining monopolies, frontier warfare against the Ottomans, and relative confessional coexistence in Transylvania."
+    },
+    "evidence": [
+      {
+        "title": "Hungary — The Medieval Kingdom",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Hungary/The-kingdom-of-Hungary-to-1526"
+      },
+      {
+        "title": "Kingdom of Hungary",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-escocia",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 24.0,
+      "poder": 72.0,
+      "imigracao": 54.0,
+      "geopolitica": 72.0,
+      "soberania": 76.0,
+      "economia": 38.0,
+      "controle": 56.0,
+      "comercio": 52.0,
+      "religiao": 10.0,
+      "moral": 8.0,
+      "ecologia": 34.0,
+      "tecnociencia": 50.0
+    },
+    "rhetoricVector": {
+      "estrutura": 56.0,
+      "representacao": 38.0,
+      "poder": 44.0,
+      "imigracao": 48.0,
+      "geopolitica": 52.0,
+      "soberania": 82.0,
+      "economia": 36.0,
+      "controle": 48.0,
+      "comercio": 46.0,
+      "religiao": 6.0,
+      "moral": 8.0,
+      "ecologia": 36.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Até a União de 1707, a Escócia combinou autonomia clânica e feudal, Parlamento dos Três Estados e forte retórica soberanista (Declaração de Arbroath de 1320). Após a Reforma de 1560, a Kirk presbiteriana impôs disciplina moral rígida, enquanto os burgos reais mantinham privilégios comerciais regulados e guerras fronteiriças recorrentes.",
+      "en": "Until the 1707 Union, Scotland combined clan and feudal autonomy, a Parliament of the Three Estates, and strong sovereignty rhetoric (1320 Declaration of Arbroath). Following the 1560 Reformation, the Presbyterian Kirk enforced strict moral discipline, while royal burghs maintained regulated trade privileges amid recurrent border warfare."
+    },
+    "evidence": [
+      {
+        "title": "Scotland — Kingdom of Scotland and Union of 1707",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Scotland/History"
+      },
+      {
+        "title": "Kingdom of Scotland",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Scotland"
+      }
+    ]
+  },
+  {
+    "id": "imperio-etiope",
+    "practiceVector": {
+      "estrutura": 44.0,
+      "representacao": 10.0,
+      "poder": 84.0,
+      "imigracao": 74.0,
+      "geopolitica": 66.0,
+      "soberania": 78.0,
+      "economia": 46.0,
+      "controle": 54.0,
+      "comercio": 62.0,
+      "religiao": 4.0,
+      "moral": 6.0,
+      "ecologia": 34.0,
+      "tecnociencia": 38.0
+    },
+    "rhetoricVector": {
+      "estrutura": 36.0,
+      "representacao": 18.0,
+      "poder": 56.0,
+      "imigracao": 64.0,
+      "geopolitica": 48.0,
+      "soberania": 84.0,
+      "economia": 42.0,
+      "controle": 48.0,
+      "comercio": 56.0,
+      "religiao": 2.0,
+      "moral": 6.0,
+      "ecologia": 36.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "O Império Etíope combinava legitimidade salomônica e Igreja Ortodoxa estatal com autonomia prática de senhores regionais (ras) em um sistema fundiário feudal (rist/gult) marcado por servidão e escravidão persistentes até o século XX. A vitória em Adwa (1896) consolidou sua soberania, mas o regime permaneceu autocrático até o golpe de 1974.",
+      "en": "The Ethiopian Empire paired Solomonic legitimacy and an Orthodox state church with practical autonomy for regional lords (ras) within a feudal land system (rist/gult) marked by serfdom and slavery persisting into the 20th century. Victory at Adwa (1896) cemented sovereignty, yet rule remained autocratic until the 1974 coup."
+    },
+    "evidence": [
+      {
+        "title": "Ethiopia — Solomonic Dynasty and Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Ethiopia/History"
+      },
+      {
+        "title": "Ethiopian Empire",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+      }
+    ]
+  },
+  {
+    "id": "liga-hanseatica",
+    "practiceVector": {
+      "estrutura": 94.0,
+      "representacao": 28.0,
+      "poder": 56.0,
+      "imigracao": 72.0,
+      "geopolitica": 52.0,
+      "soberania": 34.0,
+      "economia": 18.0,
+      "controle": 56.0,
+      "comercio": 54.0,
+      "religiao": 22.0,
+      "moral": 12.0,
+      "ecologia": 34.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 94.0,
+      "representacao": 40.0,
+      "poder": 38.0,
+      "imigracao": 60.0,
+      "geopolitica": 28.0,
+      "soberania": 28.0,
+      "economia": 16.0,
+      "controle": 28.0,
+      "comercio": 16.0,
+      "religiao": 20.0,
+      "moral": 14.0,
+      "ecologia": 36.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "A Liga Hanseática foi uma rede confederada de cidades livres e guildas sem Estado central, governada localmente por oligarquias patrícias. Embora defendesse a retórica do livre trânsito mercantil, na prática impunha monopólios rígidos, privilégios excludentes em seus kontore e bloqueios navais ou guerras contra rivais no Báltico e Mar do Norte.",
+      "en": "The Hanseatic League was a confederal network of free cities and merchant guilds without a central state, governed locally by patrician oligarchies. Although invoking rhetoric of free mercantile passage, in practice it enforced strict monopolies, exclusionary kontor privileges, and naval blockades or warfare against rivals across the Baltic and North Seas."
+    },
+    "evidence": [
+      {
+        "title": "Hanseatic League — Organization and Trade Monopolies",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Hanseatic-League"
+      },
+      {
+        "title": "Hanseatic League",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Hanseatic_League/"
+      }
+    ]
+  },
+  {
+    "id": "confederacao-helvetica",
+    "practiceVector": {
+      "estrutura": 94.0,
+      "representacao": 52.0,
+      "poder": 40.0,
+      "imigracao": 46.0,
+      "geopolitica": 58.0,
+      "soberania": 42.0,
+      "economia": 42.0,
+      "controle": 38.0,
+      "comercio": 50.0,
+      "religiao": 22.0,
+      "moral": 16.0,
+      "ecologia": 48.0,
+      "tecnociencia": 42.0
+    },
+    "rhetoricVector": {
+      "estrutura": 96.0,
+      "representacao": 78.0,
+      "poder": 26.0,
+      "imigracao": 38.0,
+      "geopolitica": 36.0,
+      "soberania": 38.0,
+      "economia": 40.0,
+      "controle": 32.0,
+      "comercio": 42.0,
+      "religiao": 26.0,
+      "moral": 18.0,
+      "ecologia": 50.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "A Antiga Confederação Suíça (1291–1798) manteve soberania cantonal extrema e ausência de governo central forte, mas sua prática combinava assembleias rurais diretas (Landsgemeinde) com oligarquias patrícias urbanas e bailiados sujeitos sem direitos políticos. Destacava-se pelo sistema de milícias, exportação de mercenários e guerras confessionais entre cantões.",
+      "en": "The Old Swiss Confederacy (1291–1798) maintained extreme cantonal sovereignty without a strong central government, yet combined rural direct assemblies (Landsgemeinde) with urban patrician oligarchies and subject bailiwicks lacking political rights. It was marked by citizen militias, mercenary exports, and confessional wars between cantons."
+    },
+    "evidence": [
+      {
+        "title": "Switzerland — The Old Confederation (1291–1798)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Switzerland/The-Old-Confederation"
+      },
+      {
+        "title": "Old Swiss Confederacy",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Old_Swiss_Confederacy"
+      }
+    ]
+  },
+  {
+    "id": "tibete",
+    "practiceVector": {
+      "estrutura": 48.0,
+      "representacao": 10.0,
+      "poder": 76.0,
+      "imigracao": 92.0,
+      "geopolitica": 26.0,
+      "soberania": 62.0,
+      "economia": 36.0,
+      "controle": 62.0,
+      "comercio": 84.0,
+      "religiao": 2.0,
+      "moral": 18.0,
+      "ecologia": 62.0,
+      "tecnociencia": 10.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 16.0,
+      "poder": 34.0,
+      "imigracao": 82.0,
+      "geopolitica": 14.0,
+      "soberania": 56.0,
+      "economia": 28.0,
+      "controle": 36.0,
+      "comercio": 76.0,
+      "religiao": 0.0,
+      "moral": 24.0,
+      "ecologia": 72.0,
+      "tecnociencia": 10.0
+    },
+    "practiceSummary": {
+      "pt": "Entre 1913 e 1950, o Tibete de fato independente operou como teocracia budista sob o Dalai Lama e o conselho Kashag, sustentada por propriedades monásticas e aristocráticas nas quais servos hereditários (miser) eram vinculados à terra. Mantinha fechamento deliberado de fronteiras, comércio fortemente restrito e resistência sistemática à modernização tecnológica.",
+      "en": "Between 1913 and 1950, de facto independent Tibet operated as a Buddhist theocracy under the Dalai Lama and the Kashag council, supported by monastic and aristocratic estates tying hereditary serfs (miser) to the land. It maintained deliberate border closures, heavily restricted trade, and systematic resistance to technological modernization."
+    },
+    "evidence": [
+      {
+        "title": "Tibet — History and Theocratic Government (1913–1950)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Tibet/History"
+      },
+      {
+        "title": "Tibet (1912–1951)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Tibet_(1912%E2%80%931951)"
+      }
+    ]
+  }
+]

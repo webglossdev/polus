@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "rojava",
+    "practiceVector": {
+      "estrutura": 82.0,
+      "representacao": 46.0,
+      "poder": 58.0,
+      "imigracao": 28.0,
+      "geopolitica": 62.0,
+      "soberania": 52.0,
+      "economia": 68.0,
+      "controle": 64.0,
+      "comercio": 62.0,
+      "religiao": 78.0,
+      "moral": 68.0,
+      "ecologia": 42.0,
+      "tecnociencia": 36.0
+    },
+    "rhetoricVector": {
+      "estrutura": 95.0,
+      "representacao": 88.0,
+      "poder": 25.0,
+      "imigracao": 15.0,
+      "geopolitica": 32.0,
+      "soberania": 45.0,
+      "economia": 82.0,
+      "controle": 70.0,
+      "comercio": 60.0,
+      "religiao": 85.0,
+      "moral": 85.0,
+      "ecologia": 82.0,
+      "tecnociencia": 35.0
+    },
+    "practiceSummary": {
+      "pt": "A Administração Autônoma Democrática do Norte e Leste da Síria (DAANES/Rojava) mantém autogestão multiétnica, laicismo jurídico e paridade de gênero acima da média regional, mas a prática de guerra impõe limites severos ao discurso do confederalismo democrático: comando militar centralizado nas FDS/Asayish, recrutamento, restrições a opositores, dependência de receitas petrolíferas locais e negociações tensas de integração com Damasco após 2025.",
+      "en": "The Democratic Autonomous Administration of North and East Syria (DAANES/Rojava) sustains multi-ethnic self-rule, legal secularism, and gender parity above regional norms, yet wartime realities sharply constrain its democratic confederalist rhetoric through centralized SDF/Asayish security control, conscription, limits on dissent, reliance on local oil revenues, and tense 2025–2026 integration talks with Damascus."
+    },
+    "evidence": [
+      {
+        "title": "Syria: Integration Agreement between Damascus and the SDF / Northeast Administration",
+        "institution": "Rojava Information Center",
+        "year": 2025,
+        "url": "https://rojavainformationcenter.org/"
+      },
+      {
+        "title": "World Report 2025 — Syria (Northeast Syria / SDF and AANES governance)",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/syria"
+      }
+    ]
+  },
+  {
+    "id": "ira",
+    "practiceVector": {
+      "estrutura": 14.0,
+      "representacao": 9.0,
+      "poder": 94.0,
+      "imigracao": 80.0,
+      "geopolitica": 74.0,
+      "soberania": 84.0,
+      "economia": 72.0,
+      "controle": 84.0,
+      "comercio": 88.0,
+      "religiao": 3.0,
+      "moral": 6.0,
+      "ecologia": 28.0,
+      "tecnociencia": 46.0
+    },
+    "rhetoricVector": {
+      "estrutura": 20.0,
+      "representacao": 38.0,
+      "poder": 65.0,
+      "imigracao": 60.0,
+      "geopolitica": 58.0,
+      "soberania": 88.0,
+      "economia": 74.0,
+      "controle": 76.0,
+      "comercio": 82.0,
+      "religiao": 4.0,
+      "moral": 8.0,
+      "ecologia": 40.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Classificado como Não Livre pela Freedom House 2025 (11/100; PR 4, CL 7) e autocracia fechada pelo V-Dem, o Irã submete eleições e parlamento ao veto clerical do Líder Supremo e do Conselho dos Guardiães. A economia combina sanções, dirigismo estatal e forte peso da Guarda Revolucionária (IRGC), enquanto a imposição coercitiva da sharia e repressões pós-2022 mantêm liberdades civis em patamar mínimo.",
+      "en": "Rated Not Free by Freedom House 2025 (11/100; PR 4, CL 7) and a closed autocracy by V-Dem, Iran subordinates elections and parliament to clerical vetting by the Supreme Leader and Guardian Council. Sanctions, state dirigisme, and IRGC economic dominance shape its closed economy, while coercive sharia enforcement and post-2022 crackdowns keep civil liberties near the floor."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Iran",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/iran/freedom-world/2025"
+      },
+      {
+        "title": "V-Dem Democracy Report 2025 — Middle East and North Africa",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://www.v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "arabia-saudita",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 5.0,
+      "poder": 93.0,
+      "imigracao": 78.0,
+      "geopolitica": 78.0,
+      "soberania": 64.0,
+      "economia": 62.0,
+      "controle": 66.0,
+      "comercio": 44.0,
+      "religiao": 8.0,
+      "moral": 14.0,
+      "ecologia": 18.0,
+      "tecnociencia": 78.0
+    },
+    "rhetoricVector": {
+      "estrutura": 16.0,
+      "representacao": 15.0,
+      "poder": 68.0,
+      "imigracao": 68.0,
+      "geopolitica": 62.0,
+      "soberania": 62.0,
+      "economia": 44.0,
+      "controle": 46.0,
+      "comercio": 30.0,
+      "religiao": 10.0,
+      "moral": 26.0,
+      "ecologia": 52.0,
+      "tecnociencia": 88.0
+    },
+    "practiceSummary": {
+      "pt": "Monarquia absoluta Não Livre na Freedom House 2025 (9/100; PR 1, CL 8), a Arábia Saudita combina ausência total de competição eleitoral e vigilância severa com o capitalismo de Estado da Visão 2030 (PIF e Aramco). Gastos militares atingem 6,5% do PIB (SIPRI 2025), a cidadania permanece fechada a imigrantes e reformas sociais pontuais elevam apenas marginalmente a moral frente à base legal confessional.",
+      "en": "Rated Not Free by Freedom House 2025 (9/100; PR 1, CL 8), Saudi Arabia pairs absolute monarchy, zero electoral competition, and pervasive surveillance with Vision 2030 state capitalism led by the PIF and Aramco. Military spending reached 6.5% of GDP (SIPRI 2025), citizenship stays closed to migrants, and selective social openings only slightly nudge moral scores above its confessional legal base."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Saudi Arabia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database (Saudi Arabia 2024–2025)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "emirados-arabes-unidos",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 9.0,
+      "poder": 86.0,
+      "imigracao": 52.0,
+      "geopolitica": 66.0,
+      "soberania": 52.0,
+      "economia": 46.0,
+      "controle": 36.0,
+      "comercio": 18.0,
+      "religiao": 24.0,
+      "moral": 26.0,
+      "ecologia": 22.0,
+      "tecnociencia": 84.0
+    },
+    "rhetoricVector": {
+      "estrutura": 62.0,
+      "representacao": 22.0,
+      "poder": 58.0,
+      "imigracao": 32.0,
+      "geopolitica": 48.0,
+      "soberania": 45.0,
+      "economia": 32.0,
+      "controle": 26.0,
+      "comercio": 14.0,
+      "religiao": 35.0,
+      "moral": 38.0,
+      "ecologia": 58.0,
+      "tecnociencia": 92.0
+    },
+    "practiceSummary": {
+      "pt": "Federação de sete emirados hereditários classificada como Não Livre pela Freedom House 2025 (18/100; PR 5, CL 13), os Emirados Árabes Unidos unem repressão política e vigilância digital a baixa barreira comercial, forte investimento estatal em IA/energia nuclear (G42, MGX, Barakah) e fundos soberanos (Mubadala, ADNOC). A população é majoritariamente estrangeira, mas o acesso à cidadania permanece muito restrito.",
+      "en": "A federation of seven hereditary emirates rated Not Free by Freedom House 2025 (18/100; PR 5, CL 13), the UAE combines political repression and digital surveillance with low trade barriers, state-backed AI and nuclear drives (G42, MGX, Barakah), and sovereign wealth capitalism (Mubadala, ADNOC). Expatriates form the vast majority of residents yet naturalization remains tightly restricted."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — United Arab Emirates",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2025"
+      },
+      {
+        "title": "Gulf Economic Update: Smart Spending, Stronger Outcomes",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/region/mena"
+      }
+    ]
+  },
+  {
+    "id": "dubai",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 8.0,
+      "poder": 85.0,
+      "imigracao": 42.0,
+      "geopolitica": 56.0,
+      "soberania": 44.0,
+      "economia": 38.0,
+      "controle": 28.0,
+      "comercio": 10.0,
+      "religiao": 28.0,
+      "moral": 30.0,
+      "ecologia": 16.0,
+      "tecnociencia": 86.0
+    },
+    "rhetoricVector": {
+      "estrutura": 65.0,
+      "representacao": 18.0,
+      "poder": 55.0,
+      "imigracao": 25.0,
+      "geopolitica": 40.0,
+      "soberania": 38.0,
+      "economia": 22.0,
+      "controle": 20.0,
+      "comercio": 6.0,
+      "religiao": 38.0,
+      "moral": 42.0,
+      "ecologia": 52.0,
+      "tecnociencia": 94.0
+    },
+    "practiceSummary": {
+      "pt": "Emirado autocrático governado pela dinastia Al Maktoum dentro da federação dos EAU, Dubai aprofunda a abertura comercial e migratória funcional (zonas francas, tarifas mínimas, visto dourado) e adota flexibilidade civil pragmática para residentes estrangeiros. Ainda assim, não há eleições locais, a crítica política é criminalizada e conglomerados públicos (Emirates, DP World, Dubai Holding) ancoram seu capitalismo de Estado.",
+      "en": "An autocratic emirate ruled by the Al Maktoum dynasty within the UAE federation, Dubai deepens commercial and functional expat openness (free zones, near-zero tariffs, golden visas) alongside pragmatic civil norms for foreigners. Yet it holds no local elections, criminalizes political dissent, and relies on state-linked champions (Emirates, DP World, Dubai Holding) under a tightly policed order."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — United Arab Emirates (Dubai emirate context)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2025"
+      },
+      {
+        "title": "United Arab Emirates — IMF Article IV Consultation",
+        "institution": "International Monetary Fund (IMF)",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/ARE"
+      }
+    ]
+  },
+  {
+    "id": "catar",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 9.0,
+      "poder": 84.0,
+      "imigracao": 74.0,
+      "geopolitica": 44.0,
+      "soberania": 46.0,
+      "economia": 60.0,
+      "controle": 52.0,
+      "comercio": 32.0,
+      "religiao": 10.0,
+      "moral": 12.0,
+      "ecologia": 18.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 14.0,
+      "representacao": 22.0,
+      "poder": 58.0,
+      "imigracao": 54.0,
+      "geopolitica": 32.0,
+      "soberania": 38.0,
+      "economia": 45.0,
+      "controle": 42.0,
+      "comercio": 24.0,
+      "religiao": 14.0,
+      "moral": 20.0,
+      "ecologia": 50.0,
+      "tecnociencia": 76.0
+    },
+    "practiceSummary": {
+      "pt": "Não Livre na Freedom House 2025 (25/100; PR 7, CL 18), o Catar reverteu em 2024 as eleições limitadas do Conselho da Shura, reforçando o poder absoluto do emir. A economia rentista de gás (QatarEnergy e QIA) financia amplo bem-estar aos nacionais e mediação diplomática ativa, enquanto trabalhadores migrantes permanecem sem direitos políticos e com cidadania praticamente inacessível.",
+      "en": "Rated Not Free by Freedom House 2025 (25/100; PR 7, CL 18), Qatar abolished limited Shura Council elections in 2024, further consolidating the Emir's absolute rule. Its LNG rentier model (QatarEnergy and QIA) underpins generous citizen welfare and active diplomatic mediation, while migrant workers remain barred from political rights and citizenship stays largely closed."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Qatar",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/qatar/freedom-world/2025"
+      },
+      {
+        "title": "Qatar — IMF Article IV Staff Report",
+        "institution": "International Monetary Fund (IMF)",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/QAT"
+      }
+    ]
+  },
+  {
+    "id": "libano",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 42.0,
+      "poder": 58.0,
+      "imigracao": 62.0,
+      "geopolitica": 56.0,
+      "soberania": 36.0,
+      "economia": 34.0,
+      "controle": 44.0,
+      "comercio": 38.0,
+      "religiao": 36.0,
+      "moral": 34.0,
+      "ecologia": 36.0,
+      "tecnociencia": 46.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 68.0,
+      "poder": 38.0,
+      "imigracao": 48.0,
+      "geopolitica": 38.0,
+      "soberania": 48.0,
+      "economia": 32.0,
+      "controle": 38.0,
+      "comercio": 28.0,
+      "religiao": 42.0,
+      "moral": 44.0,
+      "ecologia": 46.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "Parcialmente Livre na Freedom House 2025 (~41/100), mas em deterioração apontada pelo V-Dem e pelo conflito de 2024 no sul, o Líbano é um Estado unitário confessional marcado por clientelismo sectário, paralisia institucional e presença armada do Hezbollah fora do monopólio estatal. Sua economia dolarizada e altamente informal convive com tribunais religiosos de estatuto pessoal e sociedade civil relativamente plural.",
+      "en": "Rated Partly Free by Freedom House 2025 (~41/100) yet flagged for decay by V-Dem and hit by the 2024 war, Lebanon operates as a unitary confessional state hampered by sectarian patronage, institutional paralysis, and Hezbollah's autonomous armed power. Its collapsed, dollarized market economy coexists with sectarian personal-status courts and a comparatively pluralistic civil society."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Lebanon",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/lebanon/freedom-world/2025"
+      },
+      {
+        "title": "V-Dem Democracy Report 2025 — Lebanon and MENA trends",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://www.v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "siria",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 14.0,
+      "poder": 84.0,
+      "imigracao": 58.0,
+      "geopolitica": 58.0,
+      "soberania": 52.0,
+      "economia": 46.0,
+      "controle": 52.0,
+      "comercio": 48.0,
+      "religiao": 18.0,
+      "moral": 16.0,
+      "ecologia": 26.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 52.0,
+      "poder": 48.0,
+      "imigracao": 42.0,
+      "geopolitica": 40.0,
+      "soberania": 56.0,
+      "economia": 36.0,
+      "controle": 38.0,
+      "comercio": 30.0,
+      "religiao": 24.0,
+      "moral": 26.0,
+      "ecologia": 36.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Após a queda de Bashar al-Assad em dezembro de 2024, a Declaração Constitucional de março de 2025 e o Governo de Transição liderado por Ahmed al-Sharaa concentraram fortes poderes presidenciais, aboliram o cargo de primeiro-ministro e mantiveram a jurisprudência islâmica como fonte principal da legislação. Apesar da retórica de inclusão e reconstrução econômica pró-mercado, ministérios de segurança seguem sob ex-quadros do HTS e a Freedom House 2025 registra 5/100 (Não Livre).",
+      "en": "Following Bashar al-Assad's December 2024 fall, the March 2025 Constitutional Declaration and Transitional Government under Ahmed al-Sharaa concentrated sweeping presidential powers, abolished the premiership, and kept Islamic jurisprudence as a main legal source. Despite inclusive and pro-reconstruction rhetoric, core security portfolios remain dominated by former HTS figures and Freedom House 2025 scores Syria 5/100 (Not Free)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Syria",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/syria/freedom-world/2025"
+      },
+      {
+        "title": "Syria's 2025 Constitutional Declaration and Transitional Governance Analysis",
+        "institution": "International IDEA",
+        "year": 2025,
+        "url": "https://www.idea.int/news-media/news"
+      }
+    ]
+  },
+  {
+    "id": "palestina",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 16.0,
+      "poder": 86.0,
+      "imigracao": 66.0,
+      "geopolitica": 62.0,
+      "soberania": 54.0,
+      "economia": 54.0,
+      "controle": 66.0,
+      "comercio": 62.0,
+      "religiao": 24.0,
+      "moral": 18.0,
+      "ecologia": 26.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 20.0,
+      "representacao": 58.0,
+      "poder": 45.0,
+      "imigracao": 52.0,
+      "geopolitica": 46.0,
+      "soberania": 72.0,
+      "economia": 58.0,
+      "controle": 54.0,
+      "comercio": 48.0,
+      "religiao": 32.0,
+      "moral": 28.0,
+      "ecologia": 38.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Territorialmente fragmentada sob ocupação militar e guerra devastadora em Gaza, a Palestina aparece como Não Livre na Freedom House 2025 tanto na Cisjordânia (22/100) quanto em Gaza (2/100; PR 0, CL 2). A Autoridade Palestina governa sem eleições nacionais desde 2006, com restrições de segurança e economia fortemente dependente de ajuda externa e sujeita a bloqueios comerciais severos.",
+      "en": "Territorially fragmented under military occupation and devastating war in Gaza, Palestine is rated Not Free by Freedom House 2025 in both the West Bank (22/100) and Gaza Strip (2/100; PR 0, CL 2). The Palestinian Authority rules without national elections since 2006, constrained by severe security coercion, aid dependence, and strict external trade controls."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — West Bank",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/west-bank/freedom-world/2025"
+      },
+      {
+        "title": "Freedom in the World 2025 — Gaza Strip",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/gaza-strip/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "egito-atual",
+    "practiceVector": {
+      "estrutura": 8.0,
+      "representacao": 14.0,
+      "poder": 92.0,
+      "imigracao": 72.0,
+      "geopolitica": 64.0,
+      "soberania": 60.0,
+      "economia": 64.0,
+      "controle": 72.0,
+      "comercio": 60.0,
+      "religiao": 18.0,
+      "moral": 18.0,
+      "ecologia": 26.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 14.0,
+      "representacao": 42.0,
+      "poder": 62.0,
+      "imigracao": 58.0,
+      "geopolitica": 52.0,
+      "soberania": 66.0,
+      "economia": 50.0,
+      "controle": 52.0,
+      "comercio": 42.0,
+      "religiao": 22.0,
+      "moral": 24.0,
+      "ecologia": 42.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Classificado como Não Livre pela Freedom House 2025 (18/100; PR 6, CL 12) e autocracia eleitoral pelo V-Dem, o Egito opera como república presidencialista fortemente tutelada pelas Forças Armadas. O aparelho de segurança mantém milhares de presos políticos e censura ampla, enquanto conglomerados militares e empresas estatais seguem centrais na economia apesar das metas de reforma acordadas com o FMI.",
+      "en": "Rated Not Free by Freedom House 2025 (18/100; PR 6, CL 12) and an electoral autocracy by V-Dem, Egypt functions as a military-backed presidential regime. Security agencies enforce widespread censorship and political detention, while military conglomerates and state enterprises remain deeply entrenched despite IMF-backed reform commitments."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Egypt",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/egypt/freedom-world/2025"
+      },
+      {
+        "title": "Arab Republic of Egypt — IMF Extended Fund Facility Review",
+        "institution": "International Monetary Fund (IMF)",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/EGY"
+      }
+    ]
+  },
+  {
+    "id": "afeganistao",
+    "practiceVector": {
+      "estrutura": 14.0,
+      "representacao": 2.0,
+      "poder": 96.0,
+      "imigracao": 88.0,
+      "geopolitica": 64.0,
+      "soberania": 78.0,
+      "economia": 46.0,
+      "controle": 66.0,
+      "comercio": 62.0,
+      "religiao": 1.0,
+      "moral": 2.0,
+      "ecologia": 28.0,
+      "tecnociencia": 16.0
+    },
+    "rhetoricVector": {
+      "estrutura": 12.0,
+      "representacao": 5.0,
+      "poder": 82.0,
+      "imigracao": 84.0,
+      "geopolitica": 54.0,
+      "soberania": 88.0,
+      "economia": 42.0,
+      "controle": 62.0,
+      "comercio": 54.0,
+      "religiao": 1.0,
+      "moral": 2.0,
+      "ecologia": 32.0,
+      "tecnociencia": 22.0
+    },
+    "practiceSummary": {
+      "pt": "Sob o Emirado Islâmico do Talibã, o Afeganistão figura entre os países mais fechados do mundo na Freedom House 2025 (6/100; PR 1, CL 5). A Lei de Promoção da Virtude e Prevenção do Vício de 2024 consolida a teocracia clerical e a exclusão total de mulheres e meninas da educação, do trabalho e da vida pública, sob extremo isolamento diplomático e economia de subsistência dependente de ajuda humanitária.",
+      "en": "Under the Taliban's Islamic Emirate, Afghanistan ranks among the world's most repressive polities in Freedom House 2025 (6/100; PR 1, CL 5). The 2024 Vice and Virtue Law codifies strict clerical theocracy and the sweeping exclusion of women and girls from education, work, and public life, amid deep diplomatic isolation and an aid-dependent subsistence economy."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Afghanistan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/afghanistan/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Afghanistan",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/afghanistan"
+      }
+    ]
+  },
+  {
+    "id": "marrocos",
+    "practiceVector": {
+      "estrutura": 20.0,
+      "representacao": 34.0,
+      "poder": 74.0,
+      "imigracao": 66.0,
+      "geopolitica": 58.0,
+      "soberania": 52.0,
+      "economia": 48.0,
+      "controle": 54.0,
+      "comercio": 36.0,
+      "religiao": 16.0,
+      "moral": 20.0,
+      "ecologia": 44.0,
+      "tecnociencia": 56.0
+    },
+    "rhetoricVector": {
+      "estrutura": 34.0,
+      "representacao": 56.0,
+      "poder": 48.0,
+      "imigracao": 50.0,
+      "geopolitica": 44.0,
+      "soberania": 46.0,
+      "economia": 40.0,
+      "controle": 42.0,
+      "comercio": 28.0,
+      "religiao": 20.0,
+      "moral": 28.0,
+      "ecologia": 62.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Parcialmente Livre na Freedom House 2025 (37/100; PR 13, CL 24), o Marrocos mantém parlamento eleito sob efetiva primazia executiva e religiosa do rei Mohammed VI. Os gastos militares giram em torno de 3,5% do PIB (SIPRI 2025) diante da disputa do Saara Ocidental, enquanto a economia combina fortes laços comerciais com a UE, holdings ligadas à Coroa e investimentos crescentes em energia solar.",
+      "en": "Rated Partly Free by Freedom House 2025 (37/100; PR 13, CL 24), Morocco holds parliamentary elections under the overriding executive and religious authority of King Mohammed VI. Defense spending sits near 3.5% of GDP (SIPRI 2025) amid the Western Sahara dispute, while the economy blends strong EU trade integration, palace-linked holdings, and expanding solar energy capacity."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Morocco",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/morocco/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database (Morocco 2024–2025)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "bahrein",
+    "practiceVector": {
+      "estrutura": 9.0,
+      "representacao": 10.0,
+      "poder": 90.0,
+      "imigracao": 58.0,
+      "geopolitica": 64.0,
+      "soberania": 46.0,
+      "economia": 42.0,
+      "controle": 38.0,
+      "comercio": 20.0,
+      "religiao": 14.0,
+      "moral": 22.0,
+      "ecologia": 24.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 14.0,
+      "representacao": 34.0,
+      "poder": 60.0,
+      "imigracao": 44.0,
+      "geopolitica": 48.0,
+      "soberania": 42.0,
+      "economia": 32.0,
+      "controle": 28.0,
+      "comercio": 14.0,
+      "religiao": 22.0,
+      "moral": 30.0,
+      "ecologia": 42.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Classificado como Não Livre pela Freedom House 2025 (12/100; PR 2, CL 10), o Bahrein é uma monarquia sunita sobre maioria xiita com partidos oposicionistas banidos, prisão de dissidentes e rígida vigilância policial. Em contraste com o fechamento político, mantém um dos ambientes financeiros e comerciais mais abertos do Golfo e alinhamento estratégico estreito com a Arábia Saudita e os Estados Unidos.",
+      "en": "Rated Not Free by Freedom House 2025 (12/100; PR 2, CL 10), Bahrain's Sunni monarchy rules over a Shia majority with banned opposition parties, imprisoned dissidents, and tight policing. In sharp contrast to its political closure, it maintains one of the Gulf's most open financial and trade hubs alongside close security alignment with Saudi Arabia and the United States."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Bahrain",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/bahrain/freedom-world/2025"
+      },
+      {
+        "title": "Bahrain — IMF Article IV Consultation",
+        "institution": "International Monetary Fund (IMF)",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/BHR"
+      }
+    ]
+  },
+  {
+    "id": "oma",
+    "practiceVector": {
+      "estrutura": 16.0,
+      "representacao": 14.0,
+      "poder": 82.0,
+      "imigracao": 72.0,
+      "geopolitica": 60.0,
+      "soberania": 36.0,
+      "economia": 58.0,
+      "controle": 58.0,
+      "comercio": 38.0,
+      "religiao": 10.0,
+      "moral": 10.0,
+      "ecologia": 24.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 28.0,
+      "poder": 58.0,
+      "imigracao": 58.0,
+      "geopolitica": 32.0,
+      "soberania": 30.0,
+      "economia": 44.0,
+      "controle": 44.0,
+      "comercio": 28.0,
+      "religiao": 14.0,
+      "moral": 16.0,
+      "ecologia": 48.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Sultanato absoluto classificado como Não Livre pela Freedom House 2025 (24/100; PR 6, CL 18), Omã concentra autoridade executiva e legislativa no sultão Haitham bin Tariq e restringe imprensa e associação. Embora célebre pela mediação diplomática neutra, mantém gasto militar elevado (5,7% do PIB no SIPRI 2025) e economia ancorada em estatais de hidrocarbonetos em diversificação gradual.",
+      "en": "An absolute sultanate rated Not Free by Freedom House 2025 (24/100; PR 6, CL 18), Oman concentrates executive and legislative authority in Sultan Haitham bin Tariq while restricting speech and assembly. Despite its reputation for neutral diplomatic mediation, military spending stands at 5.7% of GDP (SIPRI 2025) and state hydrocarbon firms anchor its gradual diversification."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Oman",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/oman/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database (Oman 2024–2025)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "kuwait",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 16.0,
+      "poder": 84.0,
+      "imigracao": 84.0,
+      "geopolitica": 58.0,
+      "soberania": 42.0,
+      "economia": 68.0,
+      "controle": 66.0,
+      "comercio": 36.0,
+      "religiao": 10.0,
+      "moral": 10.0,
+      "ecologia": 20.0,
+      "tecnociencia": 56.0
+    },
+    "rhetoricVector": {
+      "estrutura": 14.0,
+      "representacao": 36.0,
+      "poder": 56.0,
+      "imigracao": 72.0,
+      "geopolitica": 44.0,
+      "soberania": 40.0,
+      "economia": 54.0,
+      "controle": 52.0,
+      "comercio": 28.0,
+      "religiao": 12.0,
+      "moral": 14.0,
+      "ecologia": 38.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Rebaixado de Parcialmente Livre para Não Livre na Freedom House 2025 (31/100; queda de 7 pontos, PR 7, CL 24), o Kuwait sofreu em maio de 2024 a dissolução da Assembleia Nacional e suspensão de artigos constitucionais por até quatro anos, seguida por revogações em massa de cidadania (dezenas de milhares de afetados) e repressão a críticos. Mantém forte gasto de bem-estar estatal financiado pelo petróleo e defesa em 4,7% do PIB (SIPRI 2025).",
+      "en": "Downgraded from Partly Free to Not Free by Freedom House 2025 (31/100; down 7 points, PR 7, CL 24), Kuwait saw its emir dissolve the National Assembly and suspend constitutional articles for up to four years in May 2024, followed by mass citizenship revocations and prosecutions of critics. Its oil-funded welfare state remains heavily centralized with military spending at 4.7% of GDP (SIPRI 2025)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Kuwait",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/kuwait/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database (Kuwait 2024–2025)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "jordania",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 30.0,
+      "poder": 76.0,
+      "imigracao": 64.0,
+      "geopolitica": 62.0,
+      "soberania": 40.0,
+      "economia": 50.0,
+      "controle": 54.0,
+      "comercio": 36.0,
+      "religiao": 14.0,
+      "moral": 16.0,
+      "ecologia": 28.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 52.0,
+      "poder": 48.0,
+      "imigracao": 46.0,
+      "geopolitica": 46.0,
+      "soberania": 38.0,
+      "economia": 40.0,
+      "controle": 42.0,
+      "comercio": 26.0,
+      "religiao": 18.0,
+      "moral": 24.0,
+      "ecologia": 44.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Promovida para Parcialmente Livre pela Freedom House 2025 (34/100) após reformas eleitorais que ampliaram a representação partidária, a Jordânia segue sendo uma monarquia executiva onde o rei mantém veto sobre governo e Senado, enquanto leis de cibercrime restringem dissidência. O orçamento militar alcança 4,6% do PIB (SIPRI 2025) e a economia depende de ajuda externa, comércio aberto e ajustes com o FMI.",
+      "en": "Upgraded to Partly Free by Freedom House 2025 (34/100) after electoral reforms modestly expanded party representation, Jordan remains an executive monarchy where the king retains veto power over cabinet and Senate, while cybercrime statutes curb dissent. Military spending stands at 4.6% of GDP (SIPRI 2025) alongside an aid-reliant mixed economy under IMF programs."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Jordan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/jordan/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database (Jordan 2024–2025)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "iraque",
+    "practiceVector": {
+      "estrutura": 46.0,
+      "representacao": 38.0,
+      "poder": 78.0,
+      "imigracao": 68.0,
+      "geopolitica": 52.0,
+      "soberania": 46.0,
+      "economia": 68.0,
+      "controle": 72.0,
+      "comercio": 54.0,
+      "religiao": 14.0,
+      "moral": 10.0,
+      "ecologia": 24.0,
+      "tecnociencia": 46.0
+    },
+    "rhetoricVector": {
+      "estrutura": 58.0,
+      "representacao": 64.0,
+      "poder": 46.0,
+      "imigracao": 56.0,
+      "geopolitica": 42.0,
+      "soberania": 52.0,
+      "economia": 56.0,
+      "controle": 54.0,
+      "comercio": 42.0,
+      "religiao": 18.0,
+      "moral": 16.0,
+      "ecologia": 34.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Classificado como Não Livre pela Freedom House 2025 (31/100; PR 16, CL 15), o Iraque combina federalismo parlamentar com autonomia curda real e eleições regulares, porém minadas por patronagem sectária, corrupção e milícias armadas ligadas ao Estado. A economia é fortemente estatizada pelo petróleo (gastos militares em 2,4% do PIB no SIPRI 2025) e partidos religiosos condicionam fortemente a agenda moral.",
+      "en": "Rated Not Free by Freedom House 2025 (31/100; PR 16, CL 15), Iraq pairs parliamentary federalism and genuine Kurdish regional autonomy with regular elections undermined by sectarian patronage, corruption, and armed state-linked militias. Oil revenues drive a heavily state-dominated economy (defense at 2.4% of GDP, SIPRI 2025), while religious factions strongly shape social legislation."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Iraq",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/iraq/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database (Iraq 2024–2025)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "tunisia",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 28.0,
+      "poder": 76.0,
+      "imigracao": 76.0,
+      "geopolitica": 38.0,
+      "soberania": 56.0,
+      "economia": 72.0,
+      "controle": 74.0,
+      "comercio": 62.0,
+      "religiao": 32.0,
+      "moral": 28.0,
+      "ecologia": 36.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 62.0,
+      "poder": 44.0,
+      "imigracao": 64.0,
+      "geopolitica": 34.0,
+      "soberania": 64.0,
+      "economia": 68.0,
+      "controle": 66.0,
+      "comercio": 54.0,
+      "religiao": 36.0,
+      "moral": 36.0,
+      "ecologia": 46.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "A Tunísia registrou uma das maiores quedas globais na Freedom House 2025 (42/100; -7 pontos, Parcialmente Livre) e é apontada pelo V-Dem como caso emblemático de autocratização rápida. Sob Kaïs Saïed (2021–2024), o parlamento foi esvaziado, rivais foram presos ou excluídos da eleição presidencial de 2024 e o Decreto 54 ampliou a censura. A economia mantém forte peso de estatais e subsídios, mas o código familiar segue mais laico que a média regional.",
+      "en": "Tunisia suffered one of the steepest global drops in Freedom House 2025 (42/100; down 7 points, Partly Free) and is cited by V-Dem as a hallmark episode of rapid autocratization. Under Kais Saied (2021–2024), parliament was hollowed out, rivals were jailed or barred from the 2024 election, and Decree 54 widened censorship. State-owned firms and subsidies still dominate an economy paired with a comparatively secular family code."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Tunisia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/tunisia/freedom-world/2025"
+      },
+      {
+        "title": "V-Dem Democracy Report 2025 — Autocratization Episodes (Tunisia)",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://www.v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "iemen",
+    "practiceVector": {
+      "estrutura": 52.0,
+      "representacao": 8.0,
+      "poder": 90.0,
+      "imigracao": 76.0,
+      "geopolitica": 82.0,
+      "soberania": 62.0,
+      "economia": 38.0,
+      "controle": 58.0,
+      "comercio": 62.0,
+      "religiao": 4.0,
+      "moral": 6.0,
+      "ecologia": 26.0,
+      "tecnociencia": 24.0
+    },
+    "rhetoricVector": {
+      "estrutura": 48.0,
+      "representacao": 36.0,
+      "poder": 58.0,
+      "imigracao": 66.0,
+      "geopolitica": 70.0,
+      "soberania": 72.0,
+      "economia": 46.0,
+      "controle": 52.0,
+      "comercio": 50.0,
+      "religiao": 6.0,
+      "moral": 8.0,
+      "ecologia": 34.0,
+      "tecnociencia": 32.0
+    },
+    "practiceSummary": {
+      "pt": "Classificado como Não Livre pela Freedom House 2025 (10/100; PR 1, CL 9), o Iêmen permanece fraturado pela guerra civil entre os houthis zaiditas no norte (marcados por repressão teocrática e ataques no Mar Vermelho) e o governo internacionalmente reconhecido no sul. A ausência de Estado funcional unificado, detenções arbitrárias e crise humanitária reduzem drasticamente liberdades civis e capacidade tecnocientífica.",
+      "en": "Rated Not Free by Freedom House 2025 (10/100; PR 1, CL 9), Yemen remains fractured by civil war between Zaydi Houthi authorities in the north (enforcing theocratic repression and mounting Red Sea attacks) and the internationally recognized government in the south. Institutional collapse, arbitrary detentions, and humanitarian crisis severely depress civil liberties and technological capacity."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Yemen",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/yemen/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Yemen",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/yemen"
+      }
+    ]
+  },
+  {
+    "id": "argelia",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 20.0,
+      "poder": 88.0,
+      "imigracao": 80.0,
+      "geopolitica": 84.0,
+      "soberania": 70.0,
+      "economia": 76.0,
+      "controle": 78.0,
+      "comercio": 80.0,
+      "religiao": 18.0,
+      "moral": 14.0,
+      "ecologia": 26.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 48.0,
+      "poder": 56.0,
+      "imigracao": 68.0,
+      "geopolitica": 56.0,
+      "soberania": 76.0,
+      "economia": 68.0,
+      "controle": 66.0,
+      "comercio": 68.0,
+      "religiao": 22.0,
+      "moral": 20.0,
+      "ecologia": 40.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Não Livre na Freedom House 2025 (31/100), a Argélia mantém regime republicano dominado pelo estamento militar-segurancista, com forte repressão pós-Hirak a jornalistas, ONGs e opositores. Apresenta o maior esforço militar relativo da região no SIPRI 2025 (8,8% do PIB), doutrina soberanista não alinhada e economia estatal altamente protecionista centrada na Sonatrach e em amplos subsídios.",
+      "en": "Rated Not Free by Freedom House 2025 (31/100), Algeria operates as a military-backed republic enforcing post-Hirak crackdowns on journalists, NGOs, and political opposition. It posts the region's highest defense burden at 8.8% of GDP (SIPRI 2025), alongside a staunchly non-aligned sovereignty doctrine and a protectionist, state-dominated hydrocarbon economy anchored by Sonatrach."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Algeria",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/algeria/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database (Algeria 2024–2025)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  }
+]

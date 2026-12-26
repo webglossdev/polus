@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "uniao-europeia",
+    "practiceVector": {
+      "estrutura": 74.0,
+      "representacao": 76.5,
+      "poder": 44.0,
+      "imigracao": 52.0,
+      "geopolitica": 42.5,
+      "soberania": 12.0,
+      "economia": 54.0,
+      "controle": 68.5,
+      "comercio": 36.0,
+      "religiao": 76.0,
+      "moral": 74.0,
+      "ecologia": 69.0,
+      "tecnociencia": 38.0
+    },
+    "rhetoricVector": {
+      "estrutura": 72.0,
+      "representacao": 88.0,
+      "poder": 34.0,
+      "imigracao": 36.0,
+      "geopolitica": 35.0,
+      "soberania": 18.0,
+      "economia": 48.0,
+      "controle": 48.0,
+      "comercio": 24.0,
+      "religiao": 78.0,
+      "moral": 82.0,
+      "ecologia": 76.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "A UE opera como integração supranacional profunda (soberania baixa), combinando mercado interno aberto com forte peso regulatório (AI Act em vigor em 2024–2025, RGPD, DMA/DSA) e proteção ambiental externa (CBAM definitivo em 2026). Gasto público médio dos Estados-membros atingiu 49,2% do PIB em 2024 (Eurostat). Na prática migratória, o Pacto de Migração e Asilo de 2024 endureceu triagem e retorno em fronteiras externas, afastando-se da retórica cosmopolita.",
+      "en": "The EU operates as deep supranational integration (low sovereignty score), pairing an open internal market with heavy regulatory reach (AI Act phased in 2024–2025, GDPR, DMA/DSA) and external green border adjustments (CBAM definitive regime in 2026). Average member-state government expenditure stood at 49.2% of GDP in 2024 (Eurostat). In migration practice, the 2024 Pact on Migration and Asylum tightened external screening and returns, diverging from cosmopolitan rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Government Finance Statistics — General Government Expenditure (% of GDP, 2024)",
+        "institution": "Eurostat",
+        "year": 2025,
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Government_finance_statistics"
+      },
+      {
+        "title": "EU AI Act Implementation Timeline & Pact on Migration and Asylum Framework",
+        "institution": "European Commission",
+        "year": 2025,
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      }
+    ]
+  },
+  {
+    "id": "liechtenstein",
+    "practiceVector": {
+      "estrutura": 78.0,
+      "representacao": 56.5,
+      "poder": 32.0,
+      "imigracao": 64.0,
+      "geopolitica": 12.0,
+      "soberania": 38.0,
+      "economia": 26.0,
+      "controle": 24.0,
+      "comercio": 22.0,
+      "religiao": 40.0,
+      "moral": 50.0,
+      "ecologia": 52.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 78.0,
+      "representacao": 76.0,
+      "poder": 28.0,
+      "imigracao": 52.0,
+      "geopolitica": 15.0,
+      "soberania": 42.0,
+      "economia": 28.0,
+      "controle": 26.0,
+      "comercio": 22.0,
+      "religiao": 46.0,
+      "moral": 58.0,
+      "ecologia": 56.0,
+      "tecnociencia": 60.0
+    },
+    "practiceSummary": {
+      "pt": "Classificado como 'Livre' pela Freedom House (90/100 em 2025: PR 33/40, CL 57/60), o principado mantém uma peculiar monarquia semiconstitucional: desde a reforma de 2003, o príncipe detém veto legislativo e poder de dissolução, rebaixando a representação democrática efetiva frente à retórica constitucional. Em contrapartida, os municípios possuem direito constitucional de secessão e o país combina ausência de exército, baixa carga tributária e cotas estritas de residência.",
+      "en": "Rated 'Free' by Freedom House (90/100 in 2025: PR 33/40, CL 57/60), the principality operates a distinctive semi-constitutional monarchy: since 2003 reforms, the prince retains legislative veto and dissolution powers, pulling effective representation well below standard democratic rhetoric. Conversely, municipalities hold a constitutional right to secede, and the state pairs no standing army with low taxation and strict residency quotas."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Liechtenstein",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/liechtenstein/freedom-world/2025"
+      },
+      {
+        "title": "Constitution of the Principality of Liechtenstein — Princely & Municipal Powers",
+        "institution": "Venice Commission / Council of Europe",
+        "year": 2024,
+        "url": "https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-AD(2002)032-e"
+      }
+    ]
+  },
+  {
+    "id": "paises-baixos",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 86.0,
+      "poder": 38.0,
+      "imigracao": 63.0,
+      "geopolitica": 48.0,
+      "soberania": 32.0,
+      "economia": 45.0,
+      "controle": 44.0,
+      "comercio": 22.0,
+      "religiao": 76.0,
+      "moral": 83.0,
+      "ecologia": 56.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 89.0,
+      "poder": 30.0,
+      "imigracao": 44.0,
+      "geopolitica": 42.0,
+      "soberania": 24.0,
+      "economia": 42.0,
+      "controle": 38.0,
+      "comercio": 18.0,
+      "religiao": 78.0,
+      "moral": 86.0,
+      "ecologia": 66.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Com 97/100 na Freedom House (2025), os Países Baixos seguem sendo polo mercantil e progressista, com gasto público em 44,6% do PIB (Eurostat 2024) e defesa subindo para ~2,2% do PIB em 2025 (SIPRI). Na prática migratória, porém, o gabinete Schoof (PVV/VVD/NSC/BBB, 2024–2025) impôs controles de fronteira e tentou leis de asilo restritivas antes de cair em junho de 2025, levando a eleições antecipadas em outubro de 2025 (empate D66/PVV).",
+      "en": "Scoring 97/100 in Freedom House (2025), the Netherlands remains an open trade hub and socially progressive democracy, with government spending at 44.6% of GDP (Eurostat 2024) and defense rising to ~2.2% of GDP in 2025 (SIPRI). On migration, however, the Schoof cabinet (PVV/VVD/NSC/BBB, 2024–2025) introduced border checks and pursued hardline asylum curbs before collapsing in June 2025, triggering October 2025 snap elections."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Netherlands",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/netherlands/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database — Netherlands (2024–2025)",
+        "institution": "Stockholm International Peace Research Institute (SIPRI)",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "irlanda",
+    "practiceVector": {
+      "estrutura": 32.0,
+      "representacao": 87.0,
+      "poder": 36.0,
+      "imigracao": 42.0,
+      "geopolitica": 14.0,
+      "soberania": 28.0,
+      "economia": 30.0,
+      "controle": 34.0,
+      "comercio": 18.0,
+      "religiao": 68.0,
+      "moral": 73.0,
+      "ecologia": 54.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 40.0,
+      "representacao": 90.0,
+      "poder": 32.0,
+      "imigracao": 34.0,
+      "geopolitica": 18.0,
+      "soberania": 20.0,
+      "economia": 44.0,
+      "controle": 40.0,
+      "comercio": 22.0,
+      "religiao": 70.0,
+      "moral": 76.0,
+      "ecologia": 66.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Democracia liberal plena (97/100 na Freedom House 2025), a Irlanda mantém gasto público próximo a 22–23% do PIB (distorcido pelo PIB inflado por multinacionais) e baixíssima despesa militar (~0,2% do PIB, SIPRI 2025). Embora alinhe seu discurso à solidariedade fiscal europeia, funciona na prática como hub corporativo de baixa tributação para big techs e farmacêuticas, com estado unitário fortemente centralizado em Dublin.",
+      "en": "A full liberal democracy (97/100 in Freedom House 2025), Ireland records government spending around 22–23% of GDP (reflecting multinational-inflated GDP) and minimal defense outlays (~0.2% of GDP, SIPRI 2025). Despite rhetoric aligned with EU fiscal solidarity, it operates in practice as a low-tax corporate hub for tech and pharmaceutical multinationals within a strongly centralized unitary state."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Ireland",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/ireland/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database — Ireland (2024–2025)",
+        "institution": "Stockholm International Peace Research Institute (SIPRI)",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "vaticano",
+    "practiceVector": {
+      "estrutura": 12.0,
+      "representacao": 8.0,
+      "poder": 62.0,
+      "imigracao": 54.0,
+      "geopolitica": 8.0,
+      "soberania": 45.0,
+      "economia": 68.0,
+      "controle": 66.0,
+      "comercio": 36.0,
+      "religiao": 1.5,
+      "moral": 11.0,
+      "ecologia": 58.0,
+      "tecnociencia": 26.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 22.0,
+      "poder": 42.0,
+      "imigracao": 16.0,
+      "geopolitica": 5.0,
+      "soberania": 26.0,
+      "economia": 64.0,
+      "controle": 58.0,
+      "comercio": 38.0,
+      "religiao": 2.0,
+      "moral": 16.0,
+      "ecologia": 76.0,
+      "tecnociencia": 30.0
+    },
+    "practiceSummary": {
+      "pt": "Única monarquia eletiva absoluta e teocrática da Europa, o Vaticano concentra poderes executivo, legislativo e judicial no Papa (com a eleição de Leão XIV em maio de 2025 e ajustes administrativos à Lei Fundamental). Não há eleições populares nem separação Igreja-Estado, divergindo drasticamente de seu discurso diplomático global de inclusão e acolhimento migratório; a cidadania é estritamente funcional e temporária, e a doutrina moral segue altamente tradicionalista.",
+      "en": "Europe's sole absolute elective theocracy, Vatican City concentrates executive, legislative, and judicial authority in the Pope (under Leo XIV since May 2025, with administrative updates to its Fundamental Law). With no popular elections and zero church-state separation, internal governance diverges sharply from global humanitarian and pro-migrant diplomacy; citizenship is strictly functional and doctrinal morality remains strongly traditionalist."
+    },
+    "evidence": [
+      {
+        "title": "Fundamental Law of Vatican City State (Constitutional Governance Structure)",
+        "institution": "Vatican City State Governorate",
+        "year": 2025,
+        "url": "https://www.vaticanstate.va/en/"
+      },
+      {
+        "title": "Global Catholic Report — Governance and Administrative Reforms under Pope Leo XIV",
+        "institution": "Holy See Press Office",
+        "year": 2025,
+        "url": "https://press.vatican.va/content/salastampa/en.html"
+      }
+    ]
+  },
+  {
+    "id": "monaco",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 54.0,
+      "poder": 56.0,
+      "imigracao": 62.0,
+      "geopolitica": 14.0,
+      "soberania": 32.0,
+      "economia": 22.0,
+      "controle": 28.0,
+      "comercio": 18.0,
+      "religiao": 30.0,
+      "moral": 44.0,
+      "ecologia": 46.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 74.0,
+      "poder": 46.0,
+      "imigracao": 48.0,
+      "geopolitica": 16.0,
+      "soberania": 34.0,
+      "economia": 26.0,
+      "controle": 32.0,
+      "comercio": 20.0,
+      "religiao": 36.0,
+      "moral": 50.0,
+      "ecologia": 68.0,
+      "tecnociencia": 62.0
+    },
+    "practiceSummary": {
+      "pt": "Classificado como 'Livre' pela Freedom House (82/100 em 2025), Mônaco exibe forte assimetria entre direitos civis (57/60) e direitos políticos (25/40): o Príncipe Soberano detém poder executivo central, iniciativa legislativa exclusiva e nomeia o Ministro de Estado, limitando o parlamento eleito. O catolicismo é religião oficial, a tributação direta de renda é nula e o acesso à cidadania é extremamente restritivo, contrastando com a vitrine diplomática de sustentabilidade oceânica.",
+      "en": "Rated 'Free' by Freedom House (82/100 in 2025), Monaco shows a sharp gap between civil liberties (57/60) and political rights (25/40): the Sovereign Prince holds central executive power, exclusive legislative initiative, and appoints the Minister of State, constraining the elected council. Catholicism is the state religion, personal income tax is zero, and naturalization is highly restrictive, contrasting with Monaco's green-diplomacy branding."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Monaco",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/monaco/freedom-world/2025"
+      },
+      {
+        "title": "MONEYVAL Mutual Evaluation Report — Principality of Monaco",
+        "institution": "Council of Europe (MONEYVAL)",
+        "year": 2024,
+        "url": "https://www.coe.int/en/web/moneyval/jurisdictions/monaco"
+      }
+    ]
+  },
+  {
+    "id": "luxemburgo",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 86.0,
+      "poder": 34.0,
+      "imigracao": 30.0,
+      "geopolitica": 24.0,
+      "soberania": 22.0,
+      "economia": 46.5,
+      "controle": 38.0,
+      "comercio": 16.0,
+      "religiao": 68.0,
+      "moral": 76.0,
+      "ecologia": 54.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 88.0,
+      "poder": 30.0,
+      "imigracao": 26.0,
+      "geopolitica": 22.0,
+      "soberania": 18.0,
+      "economia": 48.0,
+      "controle": 40.0,
+      "comercio": 18.0,
+      "religiao": 70.0,
+      "moral": 78.0,
+      "ecologia": 64.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Grão-ducado altamente integrado à UE e com quase metade da população residente estrangeira, Luxemburgo alia democracia parlamentar consolidada, transporte público gratuito e gasto estatal em ~46,9% do PIB (Eurostat/IMF 2024) a um robusto setor financeiro internacional de baixa tributação efetiva. As despesas de defesa permanecem abaixo de 1% do PIB (0,9% em 2025, SIPRI), apesar da pressão da OTAN.",
+      "en": "Deeply integrated into the EU with nearly half its resident population foreign-born, Luxembourg blends consolidated parliamentary democracy, free public transit, and government spending around 46.9% of GDP (Eurostat/IMF 2024) with an international financial hub offering competitive effective corporate tax structures. Defense outlays remain below 1% of GDP (0.9% in 2025, SIPRI) despite NATO commitments."
+    },
+    "evidence": [
+      {
+        "title": "SIPRI Military Expenditure Database — Luxembourg (2024–2025)",
+        "institution": "Stockholm International Peace Research Institute (SIPRI)",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      },
+      {
+        "title": "OECD Economic Surveys: Luxembourg 2024",
+        "institution": "OECD",
+        "year": 2024,
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-luxembourg-2024_c018d86b-en.html"
+      }
+    ]
+  },
+  {
+    "id": "catalunha",
+    "practiceVector": {
+      "estrutura": 74.0,
+      "representacao": 82.0,
+      "poder": 32.0,
+      "imigracao": 38.0,
+      "geopolitica": 24.0,
+      "soberania": 32.0,
+      "economia": 58.0,
+      "controle": 58.0,
+      "comercio": 32.0,
+      "religiao": 74.0,
+      "moral": 82.0,
+      "ecologia": 60.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 88.0,
+      "representacao": 86.0,
+      "poder": 24.0,
+      "imigracao": 30.0,
+      "geopolitica": 20.0,
+      "soberania": 48.0,
+      "economia": 62.0,
+      "controle": 56.0,
+      "comercio": 30.0,
+      "religiao": 76.0,
+      "moral": 84.0,
+      "ecologia": 68.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "A Catalunha dispõe de ampla autonomia legislativa em saúde, educação e polícia (Mossos d'Esquadra), mas segue enquadrada na Constituição espanhola sem soberania fiscal foral nem direito de secessão. Após as eleições regionais de maio de 2024, o socialista Salvador Illa (PSC) assumiu a Generalitat em agosto com apoio de ERC, encerrando a maioria parlamentar pró-independência e priorizando serviços públicos, negociação de financiamento singular e moderação constitucional.",
+      "en": "Catalonia exercises broad devolved authority over healthcare, education, and policing (Mossos d'Esquadra), yet remains bound by the Spanish Constitution without full foral fiscal sovereignty or a legal secession path. Following the May 2024 regional election, Socialist Salvador Illa (PSC) took office in August with ERC backing, ending the pro-independence parliamentary majority and pivoting toward public services and negotiated fiscal reform."
+    },
+    "evidence": [
+      {
+        "title": "Regional Election Results & Investiture of Salvador Illa (2024)",
+        "institution": "Generalitat de Catalunya",
+        "year": 2024,
+        "url": "https://govern.cat/salapremsa/en"
+      },
+      {
+        "title": "Regional Authority Index (RAI) — Spain Autonomous Communities",
+        "institution": "University of North Carolina at Chapel Hill",
+        "year": 2024,
+        "url": "https://garymarks.web.unc.edu/data/regional-authority/"
+      }
+    ]
+  },
+  {
+    "id": "austria",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 81.5,
+      "poder": 42.0,
+      "imigracao": 68.0,
+      "geopolitica": 34.0,
+      "soberania": 36.0,
+      "economia": 56.0,
+      "controle": 52.0,
+      "comercio": 36.0,
+      "religiao": 60.0,
+      "moral": 64.0,
+      "ecologia": 60.0,
+      "tecnociencia": 40.0
+    },
+    "rhetoricVector": {
+      "estrutura": 62.0,
+      "representacao": 85.0,
+      "poder": 36.0,
+      "imigracao": 54.0,
+      "geopolitica": 22.0,
+      "soberania": 34.0,
+      "economia": 58.0,
+      "controle": 48.0,
+      "comercio": 34.0,
+      "religiao": 64.0,
+      "moral": 66.0,
+      "ecologia": 66.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "República federal (Freedom House ~93/100 em 2025) com alto gasto estatal (~52–53% do PIB e déficit de -4,7% em 2024), a Áustria mantém retórica de neutralidade militar permanente, mas na prática ampliou o gasto em defesa (1,1% do PIB em 2025, SIPRI) e endureceu o alinhamento com sanções europeias sob a coalizão ÖVP–SPÖ–NEOS (Christian Stocker, março de 2025). Na imigração, o governo suspendeu reunificação familiar para refugiados e endureceu controles de asilo.",
+      "en": "A federal republic (Freedom House ~93/100 in 2025) with high public spending (~52–53% of GDP and a -4.7% deficit in 2024), Austria preserves neutrality rhetoric yet raised defense spending to 1.1% of GDP in 2025 (SIPRI) and hardened its alignment with EU Russia sanctions under Christian Stocker's ÖVP–SPÖ–NEOS coalition (March 2025). On migration, the government suspended refugee family reunification and tightened asylum controls."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Austria",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/austria/freedom-world/2025"
+      },
+      {
+        "title": "IMF Article IV Consultation — Austria (2024–2025 Fiscal Indicators)",
+        "institution": "International Monetary Fund (IMF)",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/AUT"
+      }
+    ]
+  },
+  {
+    "id": "islandia",
+    "practiceVector": {
+      "estrutura": 34.0,
+      "representacao": 86.0,
+      "poder": 28.0,
+      "imigracao": 44.0,
+      "geopolitica": 10.0,
+      "soberania": 42.0,
+      "economia": 54.0,
+      "controle": 48.0,
+      "comercio": 36.0,
+      "religiao": 66.0,
+      "moral": 80.0,
+      "ecologia": 66.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 40.0,
+      "representacao": 89.0,
+      "poder": 26.0,
+      "imigracao": 34.0,
+      "geopolitica": 8.0,
+      "soberania": 38.0,
+      "economia": 58.0,
+      "controle": 46.0,
+      "comercio": 30.0,
+      "religiao": 70.0,
+      "moral": 84.0,
+      "ecologia": 74.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Democracia nórdica consolidada (95/100 na Freedom House 2025), a Islândia não possui exército permanente (0% do PIB em defesa no SIPRI), mas integra a OTAN e o Espaço Econômico Europeu (EEE), mantendo fora da UE a soberania sobre pesca e política agrícola protecionista. A economia combina estado de bem-estar robusto e matriz elétrica quase 100% renovável (geotérmica/hidrelétrica), com leve endurecimento recente nas regras de asilo.",
+      "en": "A consolidated Nordic democracy (95/100 in Freedom House 2025), Iceland maintains no standing army (0% of GDP in SIPRI defense data) while belonging to NATO and the EEA, staying outside the EU to protect fisheries sovereignty and agricultural tariffs. Its economy pairs a strong welfare state and near-100% renewable power (geothermal and hydro) with modestly tightened asylum processing rules."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Iceland",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/iceland/freedom-world/2025"
+      },
+      {
+        "title": "OECD Economic Surveys: Iceland 2025",
+        "institution": "OECD",
+        "year": 2025,
+        "url": "https://www.oecd.org/en/topics/sub-issues/economic-surveys.html"
+      }
+    ]
+  },
+  {
+    "id": "belgica",
+    "practiceVector": {
+      "estrutura": 76.0,
+      "representacao": 83.5,
+      "poder": 40.0,
+      "imigracao": 54.0,
+      "geopolitica": 44.0,
+      "soberania": 24.0,
+      "economia": 62.0,
+      "controle": 52.0,
+      "comercio": 26.0,
+      "religiao": 64.0,
+      "moral": 80.0,
+      "ecologia": 58.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 72.0,
+      "representacao": 86.0,
+      "poder": 34.0,
+      "imigracao": 38.0,
+      "geopolitica": 38.0,
+      "soberania": 20.0,
+      "economia": 60.0,
+      "controle": 48.0,
+      "comercio": 22.0,
+      "religiao": 68.0,
+      "moral": 82.0,
+      "ecologia": 66.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "Federação altamente descentralizada (96/100 na Freedom House 2025) e sediada no coração da UE, a Bélgica mantém gasto público muito elevado (54,1% do PIB em 2024, Eurostat) e defesa subindo para 2,0% do PIB em 2025 (SIPRI). A coalizão 'Arizona' liderada por Bart De Wever (N-VA, empossada em fevereiro de 2025) endureceu normas de asilo/reunificação familiar e buscou consolidação fiscal de €10 bi, refletindo tensão crônica entre Flandres e Valônia.",
+      "en": "A deeply decentralized federation (96/100 in Freedom House 2025) at the EU's institutional core, Belgium sustains very high government spending (54.1% of GDP in 2024, Eurostat) and raised defense outlays to 2.0% of GDP in 2025 (SIPRI). The 'Arizona' coalition led by N-VA's Bart De Wever (sworn in February 2025) tightened asylum and family-reunification rules and pursued €10B in fiscal consolidation amid ongoing Flemish-Walloon friction."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Belgium",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/belgium/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database — Belgium (2024–2025)",
+        "institution": "Stockholm International Peace Research Institute (SIPRI)",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "suica-zug",
+    "practiceVector": {
+      "estrutura": 88.0,
+      "representacao": 89.0,
+      "poder": 28.0,
+      "imigracao": 56.0,
+      "geopolitica": 24.0,
+      "soberania": 48.0,
+      "economia": 22.0,
+      "controle": 16.0,
+      "comercio": 16.0,
+      "religiao": 50.0,
+      "moral": 56.0,
+      "ecologia": 40.0,
+      "tecnociencia": 82.0
+    },
+    "rhetoricVector": {
+      "estrutura": 90.0,
+      "representacao": 91.0,
+      "poder": 24.0,
+      "imigracao": 48.0,
+      "geopolitica": 20.0,
+      "soberania": 52.0,
+      "economia": 20.0,
+      "controle": 14.0,
+      "comercio": 14.0,
+      "religiao": 54.0,
+      "moral": 58.0,
+      "ecologia": 48.0,
+      "tecnociencia": 85.0
+    },
+    "practiceSummary": {
+      "pt": "Dentro do federalismo suíço e da democracia direta cantonal, o cantão de Zug pratica uma das menores tributações corporativas e pessoais da Europa, operando o ecossistema 'Crypto Valley' e aceitando pagamento de impostos em bitcoin/ether. Ao mesmo tempo, responde à implementação do imposto mínimo global da OCDE (Pilar Dois) com subsídios compensatórios de P&D e inovação, mantendo alta abertura comercial e restrições suíças de imigração para não-europeus.",
+      "en": "Within Swiss federalism and cantonal direct democracy, Zug maintains among Europe's lowest corporate and personal tax rates, anchors the 'Crypto Valley' ecosystem, and accepts tax payments in bitcoin and ether. Facing the OECD Pillar Two global minimum tax, the canton adapted with innovation and R&D location incentives while preserving trade openness and Swiss residency caps for non-EU nationals."
+    },
+    "evidence": [
+      {
+        "title": "Canton of Zug — Tax Policy & Crypto Valley Official Framework",
+        "institution": "Kanton Zug Financial Directorate",
+        "year": 2025,
+        "url": "https://www.zg.ch/behoerden/finanzdirektion"
+      },
+      {
+        "title": "OECD Economic Surveys: Switzerland 2024",
+        "institution": "OECD",
+        "year": 2024,
+        "url": "https://www.oecd.org/en/topics/sub-issues/economic-surveys.html"
+      }
+    ]
+  },
+  {
+    "id": "baviera",
+    "practiceVector": {
+      "estrutura": 74.0,
+      "representacao": 82.0,
+      "poder": 56.0,
+      "imigracao": 68.0,
+      "geopolitica": 46.0,
+      "soberania": 42.0,
+      "economia": 40.0,
+      "controle": 38.0,
+      "comercio": 32.0,
+      "religiao": 34.0,
+      "moral": 42.0,
+      "ecologia": 46.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 82.0,
+      "representacao": 84.0,
+      "poder": 60.0,
+      "imigracao": 74.0,
+      "geopolitica": 50.0,
+      "soberania": 50.0,
+      "economia": 36.0,
+      "controle": 34.0,
+      "comercio": 28.0,
+      "religiao": 30.0,
+      "moral": 38.0,
+      "ecologia": 48.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Principal estado industrial e exportador do sul alemão sob domínio histórico da CSU, a Baviera combina ampla autonomia federativa com a Lei Policial (PAG) mais rigorosa da Alemanha, exigência de crucifixos em repartições estaduais e política migratória restritiva. Na prática econômica, depende fortemente da integração ao mercado único europeu e da transição tecnológica da indústria automotiva e aeroespacial, contrapondo-se às diretrizes verdes mais estritas de Berlim.",
+      "en": "Germany's industrial southern powerhouse historically led by the CSU, Bavaria combines strong federal autonomy with Germany's toughest policing law (PAG), mandatory crucifix displays in state buildings, and restrictive migration stances. Economically, it relies deeply on the EU single market and high-tech industrial policy (automotive, aerospace, AI) while resisting stricter federal environmental mandates from Berlin."
+    },
+    "evidence": [
+      {
+        "title": "Bavarian State Government — Economic & High-Tech Agenda Bavaria",
+        "institution": "Bayerische Staatskanzlei",
+        "year": 2025,
+        "url": "https://www.bayern.de/"
+      },
+      {
+        "title": "Regional Authority Index (RAI) — Germany Länder",
+        "institution": "University of North Carolina at Chapel Hill",
+        "year": 2024,
+        "url": "https://garymarks.web.unc.edu/data/regional-authority/"
+      }
+    ]
+  },
+  {
+    "id": "escocia",
+    "practiceVector": {
+      "estrutura": 70.0,
+      "representacao": 82.0,
+      "poder": 36.0,
+      "imigracao": 34.0,
+      "geopolitica": 32.0,
+      "soberania": 32.0,
+      "economia": 66.0,
+      "controle": 60.0,
+      "comercio": 34.0,
+      "religiao": 64.0,
+      "moral": 76.0,
+      "ecologia": 64.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 86.0,
+      "representacao": 86.0,
+      "poder": 30.0,
+      "imigracao": 24.0,
+      "geopolitica": 22.0,
+      "soberania": 24.0,
+      "economia": 74.0,
+      "controle": 64.0,
+      "comercio": 30.0,
+      "religiao": 66.0,
+      "moral": 82.0,
+      "ecologia": 74.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Com parlamento devolvido (Holyrood), sistema jurídico próprio e alíquotas progressivas de imposto de renda mais altas que a Inglaterra, a Escócia oferece ensino superior gratuito e políticas sociais amplas. Contudo, imigração, defesa, comércio e autorização de novo referendo seguem controlados por Westminster, limitando a distância real entre o discurso pró-UE/independentista do SNP e o marco fiscal e migratório britânico.",
+      "en": "With a devolved parliament (Holyrood), distinct legal system, and steeper progressive income tax bands than England, Scotland funds tuition-free university and broad social services. However, immigration, defense, trade, and referendum authorization remain reserved to Westminster, constraining how far SNP pro-EU and independence rhetoric translates into autonomous policy practice."
+    },
+    "evidence": [
+      {
+        "title": "Devolution in Scotland — Powers and Fiscal Framework",
+        "institution": "Institute for Government",
+        "year": 2025,
+        "url": "https://www.instituteforgovernment.org.uk/explainer/devolution-scotland"
+      },
+      {
+        "title": "Scottish Budget 2025–26",
+        "institution": "Scottish Government",
+        "year": 2025,
+        "url": "https://www.gov.scot/budget/"
+      }
+    ]
+  },
+  {
+    "id": "madrid",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 81.0,
+      "poder": 46.0,
+      "imigracao": 44.0,
+      "geopolitica": 46.0,
+      "soberania": 44.0,
+      "economia": 30.0,
+      "controle": 24.0,
+      "comercio": 20.0,
+      "religiao": 52.0,
+      "moral": 50.0,
+      "ecologia": 40.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 54.0,
+      "representacao": 82.0,
+      "poder": 50.0,
+      "imigracao": 52.0,
+      "geopolitica": 52.0,
+      "soberania": 50.0,
+      "economia": 20.0,
+      "controle": 16.0,
+      "comercio": 14.0,
+      "religiao": 46.0,
+      "moral": 42.0,
+      "ecologia": 34.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Comunidade autônoma governada pelo Partido Popular sob Isabel Díaz Ayuso, Madrid aplica fortes cortes em impostos regionais (patrimônio, herança e IR autônomo), ampla liberdade comercial de horários e escolha escolar, atraindo capital e imigrantes qualificados latino-americanos. Na prática, entretanto, opera dentro do marco trabalhista, previdenciário e regulatório nacional da Espanha e da UE, moderando o alcance de sua retórica ultraliberal.",
+      "en": "Governed by the People's Party under Isabel Díaz Ayuso, the Community of Madrid implements aggressive regional tax cuts (wealth, inheritance, and regional income tax bands), flexible retail hours, and school choice, drawing capital and Latin American migration. In practice, however, it operates within national Spanish and EU labor, pension, and regulatory rules, tempering its libertarian-leaning rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Regional Fiscal Autonomy & Tax Competitiveness — Community of Madrid",
+        "institution": "Comunidad de Madrid",
+        "year": 2025,
+        "url": "https://www.comunidad.madrid/"
+      },
+      {
+        "title": "Índice de Competitividad Fiscal Autonómica",
+        "institution": "Fundación para el Avance de la Libertad / Tax Foundation",
+        "year": 2024,
+        "url": "https://taxfoundation.org/"
+      }
+    ]
+  },
+  {
+    "id": "grecia",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 72.0,
+      "poder": 62.0,
+      "imigracao": 76.0,
+      "geopolitica": 64.0,
+      "soberania": 42.0,
+      "economia": 48.0,
+      "controle": 44.0,
+      "comercio": 30.0,
+      "religiao": 30.0,
+      "moral": 54.0,
+      "ecologia": 48.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 82.0,
+      "poder": 46.0,
+      "imigracao": 64.0,
+      "geopolitica": 56.0,
+      "soberania": 34.0,
+      "economia": 42.0,
+      "controle": 36.0,
+      "comercio": 26.0,
+      "religiao": 34.0,
+      "moral": 58.0,
+      "ecologia": 58.0,
+      "tecnociencia": 48.0
+    },
+    "practiceSummary": {
+      "pt": "Com 85/100 na Freedom House (2025), a Grécia registra os maiores gastos militares da UE ocidental (3,0% do PIB em 2025, SIPRI), forte disciplina fiscal pós-resgate (gasto público em ~48% do PIB e superávits primários em 2024–2025) e legalizou o casamento igualitário em 2024 apesar da oposição da Igreja Ortodoxa. Por outro lado, escândalos de vigilância, pressão sobre a mídia e relatos reiterados de devoluções sumárias (pushbacks) na fronteira rebaixam sua prática em poder, representação e imigração.",
+      "en": "Scoring 85/100 in Freedom House (2025), Greece leads Western EU peers in defense spending (3.0% of GDP in 2025, SIPRI), maintains post-bailout fiscal surpluses (~48% of GDP expenditure), and legalized same-sex marriage in 2024 despite Orthodox Church opposition. Conversely, spyware controversies, media-freedom pressures, and persistent reports of border pushbacks weigh down its practice scores on rights, representation, and migration."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Greece",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/greece/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database — Greece (2024–2025)",
+        "institution": "Stockholm International Peace Research Institute (SIPRI)",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "inglaterra",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 77.0,
+      "poder": 54.0,
+      "imigracao": 58.0,
+      "geopolitica": 64.0,
+      "soberania": 60.0,
+      "economia": 48.0,
+      "controle": 46.0,
+      "comercio": 28.0,
+      "religiao": 56.0,
+      "moral": 68.0,
+      "ecologia": 52.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 82.0,
+      "poder": 48.0,
+      "imigracao": 66.0,
+      "geopolitica": 66.0,
+      "soberania": 68.0,
+      "economia": 46.0,
+      "controle": 42.0,
+      "comercio": 22.0,
+      "religiao": 54.0,
+      "moral": 70.0,
+      "ecologia": 58.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Sem parlamento próprio e governada diretamente por Westminster, a Inglaterra permanece fortemente centralizada, apesar da devolução assimétrica a Escócia e Gales. O sistema de saúde público (NHS) convive com serviços financeiros desregulados na City de Londres, gasto militar robusto (~2,3% do PIB no Reino Unido) e política pós-Brexit soberanista. A restrição migratória retórica convive com altos níveis históricos de imigração legal para serviços e universidades.",
+      "en": "With no devolved parliament of its own and governed directly by Westminster, England remains highly centralized within the UK's asymmetric settlement. The publicly run NHS coexists with a deregulated financial hub in the City of London, robust defense spending (~2.3% of UK GDP), and post-Brexit sovereignty. Restrictive migration rhetoric contrasts with persistently high legal inflows for services and higher education."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — United Kingdom",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/united-kingdom/freedom-world/2025"
+      },
+      {
+        "title": "OECD Economic Surveys: United Kingdom 2024",
+        "institution": "OECD",
+        "year": 2024,
+        "url": "https://www.oecd.org/en/topics/sub-issues/economic-surveys.html"
+      }
+    ]
+  },
+  {
+    "id": "pais-basco",
+    "practiceVector": {
+      "estrutura": 84.0,
+      "representacao": 84.0,
+      "poder": 34.0,
+      "imigracao": 36.0,
+      "geopolitica": 22.0,
+      "soberania": 36.0,
+      "economia": 56.0,
+      "controle": 48.0,
+      "comercio": 30.0,
+      "religiao": 68.0,
+      "moral": 74.0,
+      "ecologia": 58.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 88.0,
+      "representacao": 86.0,
+      "poder": 30.0,
+      "imigracao": 30.0,
+      "geopolitica": 18.0,
+      "soberania": 44.0,
+      "economia": 58.0,
+      "controle": 46.0,
+      "comercio": 28.0,
+      "religiao": 70.0,
+      "moral": 76.0,
+      "ecologia": 64.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "O País Basco detém um dos maiores graus de autonomia fiscal efetiva da Europa graças ao 'Concierto Económico' foral, arrecadando diretamente quase todos os impostos e transferindo uma quota negociada ('cupo') a Madri. Combinando forte indústria exportadora, saúde e polícia próprias (Ertzaintza) e governo de coalizão moderada PNV–PSE após 2024, a região supera a Catalunha em poder fiscal real, mantendo porém defesa e comércio sob jurisdição espanhola e europeia.",
+      "en": "The Basque Country enjoys one of Europe's highest levels of effective fiscal autonomy via its historic 'Concierto Económico', collecting nearly all taxes directly and remitting a negotiated quota ('cupo') to Madrid. Combining export-oriented industry, devolved healthcare and policing (Ertzaintza), and a moderate PNV–PSE coalition after 2024, it exceeds Catalonia in real fiscal power while remaining within Spanish and EU defense and trade frameworks."
+    },
+    "evidence": [
+      {
+        "title": "The Basque Economic Agreement (Concierto Económico) — Official Overview",
+        "institution": "Eusko Jaurlaritza / Basque Government",
+        "year": 2025,
+        "url": "https://www.euskadi.eus/"
+      },
+      {
+        "title": "Regional Authority Index (RAI) — Spain Foral Communities",
+        "institution": "University of North Carolina at Chapel Hill",
+        "year": 2024,
+        "url": "https://garymarks.web.unc.edu/data/regional-authority/"
+      }
+    ]
+  },
+  {
+    "id": "malta",
+    "practiceVector": {
+      "estrutura": 20.0,
+      "representacao": 76.0,
+      "poder": 48.0,
+      "imigracao": 60.0,
+      "geopolitica": 18.0,
+      "soberania": 34.0,
+      "economia": 40.0,
+      "controle": 44.0,
+      "comercio": 22.0,
+      "religiao": 26.0,
+      "moral": 48.0,
+      "ecologia": 42.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 84.0,
+      "poder": 38.0,
+      "imigracao": 48.0,
+      "geopolitica": 16.0,
+      "soberania": 28.0,
+      "economia": 46.0,
+      "controle": 46.0,
+      "comercio": 24.0,
+      "religiao": 30.0,
+      "moral": 60.0,
+      "ecologia": 54.0,
+      "tecnociencia": 62.0
+    },
+    "practiceSummary": {
+      "pt": "Avaliada em 87/100 pela Freedom House (2025), Malta combina neutralidade constitucional e gasto militar baixo (0,5% do PIB, SIPRI 2025) com gasto público inferior a 40% do PIB (Eurostat) e economia voltada a jogos online, serviços financeiros e turismo. Apesar da vanguarda legal em direitos LGBT+, preserva uma das leis de aborto mais restritivas da UE sob o governo trabalhista de Robert Abela, mantendo influência institucional católica e baixa fiscalização de corrupção.",
+      "en": "Scored 87/100 by Freedom House (2025), Malta pairs constitutional neutrality and low defense spending (0.5% of GDP, SIPRI 2025) with public expenditure below 40% of GDP (Eurostat) and an economy anchored in iGaming, financial services, and tourism. Despite leading EU LGBT+ equality rankings, Robert Abela's Labour government retains one of the EU's strictest abortion bans amid ongoing Catholic influence and governance concerns."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Malta",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/malta/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database — Malta (2024–2025)",
+        "institution": "Stockholm International Peace Research Institute (SIPRI)",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "chipre",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 79.0,
+      "poder": 52.0,
+      "imigracao": 68.0,
+      "geopolitica": 50.0,
+      "soberania": 42.0,
+      "economia": 40.0,
+      "controle": 44.0,
+      "comercio": 24.0,
+      "religiao": 28.0,
+      "moral": 42.0,
+      "ecologia": 46.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 84.0,
+      "poder": 44.0,
+      "imigracao": 54.0,
+      "geopolitica": 44.0,
+      "soberania": 34.0,
+      "economia": 46.0,
+      "controle": 46.0,
+      "comercio": 24.0,
+      "religiao": 32.0,
+      "moral": 48.0,
+      "ecologia": 56.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "República presidencialista dividida de fato desde 1974 (91/100 na Freedom House 2025), Chipre mantém gasto público abaixo de 40% do PIB (Eurostat) como hub regional de serviços financeiros e marítimos, e gasto militar de ~1,6% do PIB em 2025 (SIPRI). Sob Nikos Christodoulides, endureceu fortemente o asilo (suspensão de pedidos sírios em 2024 e aumento de repatriações). Enquanto o discurso oficial propõe federação bizonal, o governo permanece unitário nas áreas controladas.",
+      "en": "A presidential republic de facto divided since 1974 (91/100 in Freedom House 2025), Cyprus keeps government spending under 40% of GDP (Eurostat) as a maritime and financial services hub, with defense outlays around 1.6% of GDP in 2025 (SIPRI). Under Nikos Christodoulides, it sharply tightened asylum (suspending Syrian applications in 2024 and accelerating returns). While officially backing a bizonal federation, governance remains unitary in controlled areas."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Cyprus",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/cyprus/freedom-world/2025"
+      },
+      {
+        "title": "Government Finance Statistics — Cyprus Ratio (<40% GDP)",
+        "institution": "Eurostat",
+        "year": 2025,
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Government_finance_statistics"
+      }
+    ]
+  },
+  {
+    "id": "pais-de-gales",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 82.0,
+      "poder": 34.0,
+      "imigracao": 30.0,
+      "geopolitica": 28.0,
+      "soberania": 38.0,
+      "economia": 68.0,
+      "controle": 64.0,
+      "comercio": 36.0,
+      "religiao": 74.0,
+      "moral": 78.0,
+      "ecologia": 66.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 74.0,
+      "representacao": 86.0,
+      "poder": 28.0,
+      "imigracao": 22.0,
+      "geopolitica": 20.0,
+      "soberania": 36.0,
+      "economia": 76.0,
+      "controle": 68.0,
+      "comercio": 36.0,
+      "religiao": 76.0,
+      "moral": 82.0,
+      "ecologia": 74.0,
+      "tecnociencia": 46.0
+    },
+    "practiceSummary": {
+      "pt": "Com Senedd ampliado para 96 assentos, o País de Gales viveu uma mudança histórica nas eleições de maio de 2026: o Plaid Cymru (Rhun ap Iorwerth) obteve 43 cadeiras e formou governo minoritário, encerrando décadas de predomínio trabalhista. A prática galesa enfatiza saúde pública gratuita (sem copagamento de receitas), bilinguismo galês-inglês e regulação ambiental/urbana mais rígida, embora defesa, imigração e comércio continuem reservados a Westminster.",
+      "en": "With an expanded 96-seat Senedd, Wales experienced a historic shift in the May 2026 elections: Plaid Cymru (Rhun ap Iorwerth) won 43 seats and formed a minority government, ending decades of Welsh Labour dominance. Policy practice emphasizes free public healthcare (zero prescription charges), Welsh-English bilingualism, and tighter environmental and urban rules, though defense, migration, and trade remain reserved to Westminster."
+    },
+    "evidence": [
+      {
+        "title": "Devolution in Wales — Senedd Expansion & Reserved Powers",
+        "institution": "Institute for Government",
+        "year": 2026,
+        "url": "https://www.instituteforgovernment.org.uk/explainer/devolution-wales"
+      },
+      {
+        "title": "Senedd Election 2026 — Official Briefing & Results",
+        "institution": "UK Parliament (House of Commons Library)",
+        "year": 2026,
+        "url": "https://commonslibrary.parliament.uk/"
+      }
+    ]
+  },
+  {
+    "id": "flandres",
+    "practiceVector": {
+      "estrutura": 76.0,
+      "representacao": 83.0,
+      "poder": 46.0,
+      "imigracao": 70.0,
+      "geopolitica": 42.0,
+      "soberania": 36.0,
+      "economia": 44.0,
+      "controle": 40.0,
+      "comercio": 18.0,
+      "religiao": 68.0,
+      "moral": 70.0,
+      "ecologia": 46.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 86.0,
+      "representacao": 84.0,
+      "poder": 50.0,
+      "imigracao": 78.0,
+      "geopolitica": 46.0,
+      "soberania": 48.0,
+      "economia": 34.0,
+      "controle": 34.0,
+      "comercio": 16.0,
+      "religiao": 70.0,
+      "moral": 70.0,
+      "ecologia": 42.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Região mais rica e exportadora da Bélgica, ancorada no porto de Antuérpia e no polo químico-farmacêutico, Flandres combina forte identidade linguística e voto nacionalista (N-VA/Vlaams Belang) com ampla autonomia em educação, emprego e cultura. Embora seu discurso defenda confederalismo e estado menor, na prática ainda integra o sistema federal de transferências fiscais e proteção social belga (54,1% do PIB nacional) sob forte coordenação europeia.",
+      "en": "Belgium's wealthier, export-driven region anchored by the Port of Antwerp and chemical-pharma clusters, Flanders combines strong linguistic identity and nationalist voting (N-VA, Vlaams Belang) with extensive autonomy over education, employment, and culture. While rhetoric favors confederalism and a leaner state, in practice it remains integrated into Belgium's federal fiscal-transfer and welfare framework (54.1% of national GDP)."
+    },
+    "evidence": [
+      {
+        "title": "Flanders State of the Art — Regional Economic & Export Profile",
+        "institution": "Flanders Investment & Trade",
+        "year": 2025,
+        "url": "https://www.flandersinvestmentandtrade.com/en"
+      },
+      {
+        "title": "Regional Authority Index (RAI) — Belgium Regions & Communities",
+        "institution": "University of North Carolina at Chapel Hill",
+        "year": 2024,
+        "url": "https://garymarks.web.unc.edu/data/regional-authority/"
+      }
+    ]
+  },
+  {
+    "id": "veneto",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 81.0,
+      "poder": 46.0,
+      "imigracao": 72.0,
+      "geopolitica": 44.0,
+      "soberania": 42.0,
+      "economia": 40.0,
+      "controle": 38.0,
+      "comercio": 30.0,
+      "religiao": 30.0,
+      "moral": 34.0,
+      "ecologia": 50.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 82.0,
+      "representacao": 84.0,
+      "poder": 50.0,
+      "imigracao": 80.0,
+      "geopolitica": 46.0,
+      "soberania": 50.0,
+      "economia": 32.0,
+      "controle": 30.0,
+      "comercio": 26.0,
+      "religiao": 26.0,
+      "moral": 28.0,
+      "ecologia": 48.0,
+      "tecnociencia": 46.0
+    },
+    "practiceSummary": {
+      "pt": "Região industrial de PMEs exportadoras no nordeste italiano sob domínio da Liga, o Veneto aprovou em 2017 um referendo massivo por autonomia fiscal e apoiou a Lei Calderoli (Lei 86/2024). Contudo, a sentença 192/2024 da Corte Constitucional italiana limitou severamente a devolução fiscal até a definição parlamentar dos níveis essenciais de prestação (LEPs). Assim, a autonomia efetiva permanece bem abaixo da retórica autonomista regional.",
+      "en": "An export-oriented SME powerhouse in northeastern Italy governed by the Lega, Veneto held a 2017 referendum backing fiscal devolution and supported the Calderoli Law (Law No. 86/2024). However, Italian Constitutional Court Ruling No. 192/2024 sharply curbed wholesale transfers until Parliament defines Essential Levels of Performance (LEPs). Effective regional autonomy therefore lags significantly behind local autonomist rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Judgment No. 192/2024 on Differentiated Autonomy (Law No. 86/2024)",
+        "institution": "Corte Costituzionale della Repubblica Italiana",
+        "year": 2024,
+        "url": "https://www.cortecostituzionale.it/"
+      },
+      {
+        "title": "Regione del Veneto — Institutional Profile & Autonomy Agreements",
+        "institution": "Regione del Veneto",
+        "year": 2025,
+        "url": "https://www.regione.veneto.it/"
+      }
+    ]
+  }
+]

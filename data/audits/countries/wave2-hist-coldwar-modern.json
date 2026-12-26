@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "uniao-sovietica-urss",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 4,
+      "poder": 96,
+      "imigracao": 78,
+      "geopolitica": 86,
+      "soberania": 80,
+      "economia": 96,
+      "controle": 97,
+      "comercio": 84,
+      "religiao": 95,
+      "moral": 42,
+      "ecologia": 22,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 82,
+      "poder": 34,
+      "imigracao": 18,
+      "geopolitica": 24,
+      "soberania": 32,
+      "economia": 98,
+      "controle": 96,
+      "comercio": 78,
+      "religiao": 96,
+      "moral": 68,
+      "ecologia": 40,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Apesar de uma constituição nominalmente federal e de se autodeclarar 'democracia dos trabalhadores', a URSS (1922–1991) operou como ditadura altamente centralizada de partido único sob o PCUS, sustentada pela KGB/NKVD, Gulag, censura total, economia planificada pelo Gosplan e perseguição religiosa. Na prática, manteve grande aparato militar e corrida espacial, com grave degradação ambiental (ex.: Mar de Aral e Chernobyl).",
+      "en": "Despite a nominally federal constitution and 'workers' democracy' rhetoric, the USSR (1922–1991) operated as a highly centralized one-party dictatorship under the CPSU, backed by the NKVD/KGB, Gulag, total censorship, Gosplan central planning, and religious persecution. In practice it maintained massive military spending and space acceleration alongside severe ecological neglect (e.g., Aral Sea, Chernobyl)."
+    },
+    "evidence": [
+      {
+        "title": "Soviet Union — History, Economy, Government & Collapse",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/place/Soviet-Union"
+      },
+      {
+        "title": "Cold War International History Project — Soviet Union Collection",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/theme/soviet-union"
+      }
+    ]
+  },
+  {
+    "id": "alemanha-oriental",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 4,
+      "poder": 98,
+      "imigracao": 92,
+      "geopolitica": 74,
+      "soberania": 68,
+      "economia": 92,
+      "controle": 94,
+      "comercio": 80,
+      "religiao": 86,
+      "moral": 50,
+      "ecologia": 24,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 30,
+      "geopolitica": 22,
+      "soberania": 48,
+      "economia": 95,
+      "controle": 94,
+      "comercio": 74,
+      "religiao": 88,
+      "moral": 70,
+      "ecologia": 42,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Batizada de 'República Democrática Alemã' (1949–1990), a Alemanha Oriental foi um Estado policial de partido único (SED) submetido à tutela soviética. A Stasi manteve uma das mais densas redes de vigilância da história e o Muro de Berlim (1961–1989) impediu a emigração em massa, enquanto a indústria estatal baseada em linhito gerou severa poluição.",
+      "en": "Named the 'German Democratic Republic' (1949–1990), East Germany was a one-party police state (SED) under Soviet hegemony. The Stasi operated one of history's densest surveillance networks and the Berlin Wall (1961–1989) forcibly blocked emigration, while lignite-heavy state industry caused severe pollution."
+    },
+    "evidence": [
+      {
+        "title": "East Germany — Historical Overview & Stasi State",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/place/East-Germany"
+      },
+      {
+        "title": "Stasi Records Archive — Historical Overview",
+        "institution": "German Federal Archives (Bundesarchiv)",
+        "year": 2024,
+        "url": "https://www.stasi-unterlagen-archiv.de/en/"
+      }
+    ]
+  },
+  {
+    "id": "hungria-de-kadar",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 10,
+      "poder": 78,
+      "imigracao": 76,
+      "geopolitica": 60,
+      "soberania": 64,
+      "economia": 74,
+      "controle": 78,
+      "comercio": 60,
+      "religiao": 82,
+      "moral": 42,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 76,
+      "poder": 40,
+      "imigracao": 34,
+      "geopolitica": 28,
+      "soberania": 52,
+      "economia": 88,
+      "controle": 88,
+      "comercio": 68,
+      "religiao": 84,
+      "moral": 60,
+      "ecologia": 40,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Após esmagar a Revolução de 1956 com apoio soviético e executar milhares, János Kádár consolidou um regime de partido único mais brando ('comunismo goulash'). A partir do Novo Mecanismo Econômico (1968), permitiu pequenas empresas privadas e certa autonomia de preços e consumo, mantendo porém o monopólio político e o alinhamento ao Pacto de Varsóvia até 1989.",
+      "en": "After crushing the 1956 Revolution with Soviet backing, János Kádár consolidated a softer one-party dictatorship ('goulash communism'). Through the 1968 New Economic Mechanism, Hungary allowed limited private enterprise, decentralized pricing, and consumer goods while preserving the Communist Party's political monopoly and Warsaw Pact alignment until 1989."
+    },
+    "evidence": [
+      {
+        "title": "János Kádár — Communist Leader of Hungary",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Janos-Kadar"
+      },
+      {
+        "title": "Hungary in the Cold War",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/theme/hungarian-revolution-1956"
+      }
+    ]
+  },
+  {
+    "id": "polonia-socialista",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 10,
+      "poder": 86,
+      "imigracao": 80,
+      "geopolitica": 64,
+      "soberania": 68,
+      "economia": 78,
+      "controle": 86,
+      "comercio": 68,
+      "religiao": 64,
+      "moral": 34,
+      "ecologia": 24,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 78,
+      "poder": 38,
+      "imigracao": 34,
+      "geopolitica": 26,
+      "soberania": 54,
+      "economia": 92,
+      "controle": 92,
+      "comercio": 72,
+      "religiao": 80,
+      "moral": 58,
+      "ecologia": 38,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "A República Popular da Polônia (1947–1989) foi uma ditadura de partido único subordinada ao Pacto de Varsóvia, que reprimiu greves operárias e impôs lei marcial em 1981 contra o Solidariedade. Diferenciou-se do bloco soviético por manter a agricultura majoritariamente privada e pela forte influência social da Igreja Católica.",
+      "en": "The Polish People's Republic (1947–1989) was a one-party Warsaw Pact dictatorship that crushed workers' uprisings and imposed martial law in 1981 against Solidarity. Unlike most Soviet bloc states, it left most agriculture in private hands and faced an autonomous, influential Catholic Church."
+    },
+    "evidence": [
+      {
+        "title": "Poland — Communist Rule and Solidarity",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/place/Poland/History"
+      },
+      {
+        "title": "Solidarity and the 1981 Martial Law Crisis",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/theme/polish-crisis-1980-1981"
+      }
+    ]
+  },
+  {
+    "id": "iugoslavia-socialista",
+    "practiceVector": {
+      "estrutura": 70,
+      "representacao": 16,
+      "poder": 76,
+      "imigracao": 36,
+      "geopolitica": 54,
+      "soberania": 64,
+      "economia": 76,
+      "controle": 66,
+      "comercio": 52,
+      "religiao": 76,
+      "moral": 48,
+      "ecologia": 30,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 86,
+      "representacao": 76,
+      "poder": 36,
+      "imigracao": 16,
+      "geopolitica": 28,
+      "soberania": 46,
+      "economia": 88,
+      "controle": 74,
+      "comercio": 50,
+      "religiao": 82,
+      "moral": 66,
+      "ecologia": 42,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Sob Tito e a Liga dos Comunistas, a Iugoslávia Socialista (1945–1992) rompeu com Moscou em 1948, liderou o Movimento dos Não Alinhados e descentralizou efetivamente o poder entre repúblicas (sobretudo após a Constituição de 1974) e empresas em autogestão. Ainda assim, manteve partido único, polícia política (UDBA) e repressão a dissidentes como Milovan Đilas.",
+      "en": "Under Tito and the League of Communists, Socialist Yugoslavia (1945–1992) broke with Moscow in 1948, co-led the Non-Aligned Movement, and genuinely decentralized authority to its republics (especially under the 1974 Constitution) and self-managed enterprises. Nevertheless, it remained a one-party state backed by the UDBA secret police and jailed dissidents."
+    },
+    "evidence": [
+      {
+        "title": "Yugoslavia — Tito and the Socialist Federal Republic",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/place/Yugoslavia-former-federated-nation-1929-2003"
+      },
+      {
+        "title": "Socialist Federal Republic of Yugoslavia",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia"
+      }
+    ]
+  },
+  {
+    "id": "china-maoista",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 3,
+      "poder": 98,
+      "imigracao": 86,
+      "geopolitica": 78,
+      "soberania": 86,
+      "economia": 96,
+      "controle": 96,
+      "comercio": 90,
+      "religiao": 94,
+      "moral": 44,
+      "ecologia": 20,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 28,
+      "imigracao": 36,
+      "geopolitica": 32,
+      "soberania": 80,
+      "economia": 98,
+      "controle": 96,
+      "comercio": 88,
+      "religiao": 96,
+      "moral": 76,
+      "ecologia": 34,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Entre 1949 e 1976, a China sob Mao Zedong foi um regime totalitário de partido único com coletivização agrária radical, isolamento externo e mobilização violenta das massas. O Grande Salto Adiante gerou fome catastrófica (dezenas de milhões de mortos) e a Revolução Cultural destruiu universidades, perseguindo cientistas e intelectuais apesar do programa nuclear ('Duas Bombas, Um Satélite').",
+      "en": "From 1949 to 1976, Mao Zedong's China was a totalitarian one-party state featuring radical collectivization, autarkic isolation, and violent mass campaigns. The Great Leap Forward caused a catastrophic famine (tens of millions dead), and the Cultural Revolution dismantled universities and persecuted intellectuals even as the state pursued nuclear weapons."
+    },
+    "evidence": [
+      {
+        "title": "Cultural Revolution & Great Leap Forward",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/event/Cultural-Revolution"
+      },
+      {
+        "title": "China in the Cold War — Maoist Era",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2024,
+        "url": "https://digitalarchive.wilsoncenter.org/theme/china-and-cold-war"
+      }
+    ]
+  },
+  {
+    "id": "camboja-do-khmer-vermelho-pol-pot",
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 0,
+      "poder": 100,
+      "imigracao": 98,
+      "geopolitica": 78,
+      "soberania": 94,
+      "economia": 99,
+      "controle": 99,
+      "comercio": 98,
+      "religiao": 98,
+      "moral": 28,
+      "ecologia": 52,
+      "tecnociencia": 5
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 74,
+      "poder": 32,
+      "imigracao": 80,
+      "geopolitica": 40,
+      "soberania": 94,
+      "economia": 99,
+      "controle": 99,
+      "comercio": 98,
+      "religiao": 98,
+      "moral": 60,
+      "ecologia": 76,
+      "tecnociencia": 18
+    },
+    "practiceSummary": {
+      "pt": "A Kampuchea Democrática do Khmer Vermelho (1975–1979) impôs um dos regimes mais extremos da história: aboliu dinheiro, mercados, propriedade privada, escolas e religiões, esvaziou cidades à força e executou um genocídio que matou cerca de 1,7 a 2 milhões de pessoas (quase um quarto da população), combinando terror total e rejeição violenta à ciência moderna.",
+      "en": "The Khmer Rouge's 'Democratic Kampuchea' (1975–1979) imposed one of history's most extreme regimes: abolishing money, markets, private property, schools, and religion, forcibly emptying cities, and committing a genocide killing roughly 1.7–2 million people (nearly a quarter of the population) amid violent anti-intellectualism."
+    },
+    "evidence": [
+      {
+        "title": "Cambodia 1975–1979 — Khmer Rouge Genocide",
+        "institution": "United States Holocaust Memorial Museum (USHMM)",
+        "year": 2024,
+        "url": "https://www.ushmm.org/genocide-prevention/countries/cambodia"
+      },
+      {
+        "title": "Khmer Rouge — History & Ideology",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/topic/Khmer-Rouge"
+      }
+    ]
+  },
+  {
+    "id": "cuba-de-fidel-castro",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 5,
+      "poder": 92,
+      "imigracao": 82,
+      "geopolitica": 70,
+      "soberania": 78,
+      "economia": 94,
+      "controle": 95,
+      "comercio": 78,
+      "religiao": 84,
+      "moral": 46,
+      "ecologia": 38,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 80,
+      "poder": 34,
+      "imigracao": 24,
+      "geopolitica": 30,
+      "soberania": 86,
+      "economia": 96,
+      "controle": 95,
+      "comercio": 74,
+      "religiao": 82,
+      "moral": 72,
+      "ecologia": 60,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Entre 1959 e 2008, Fidel Castro instituiu uma ditadura de partido único (PCC) apoiada em Comitês de Defesa da Revolução, censura à imprensa, prisão de dissidentes e controle estrito da emigração. Embora tenha expandido saúde e alfabetização universais, estatizou quase toda a economia e concentrou poder absoluto por quase cinco décadas, em contraste direto com a retórica de 'poder popular'.",
+      "en": "From 1959 to 2008, Fidel Castro established a one-party dictatorship (PCC) enforced by Committees for the Defense of the Revolution, press censorship, imprisonment of dissidents, and strict exit controls. While expanding universal health and literacy, the regime nationalized nearly the entire economy and centralized power for nearly five decades, contradicting its 'people's power' rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Fidel Castro — Rule, Economy & Repression",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Fidel-Castro"
+      },
+      {
+        "title": "Cuba — Human Rights Record (Historical Archive)",
+        "institution": "Human Rights Watch",
+        "year": 2024,
+        "url": "https://www.hrw.org/americas/cuba"
+      }
+    ]
+  },
+  {
+    "id": "venezuela-de-chavez",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 26,
+      "poder": 74,
+      "imigracao": 42,
+      "geopolitica": 58,
+      "soberania": 76,
+      "economia": 86,
+      "controle": 92,
+      "comercio": 82,
+      "religiao": 46,
+      "moral": 40,
+      "ecologia": 32,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 28,
+      "geopolitica": 36,
+      "soberania": 88,
+      "economia": 92,
+      "controle": 88,
+      "comercio": 78,
+      "religiao": 50,
+      "moral": 64,
+      "ecologia": 66,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Apesar do discurso de 'democracia participativa' e descentralização comunal, Hugo Chávez (1999–2013) consolidou um autoritarismo competitivo: copou o Judiciário (TSJ) e o órgão eleitoral (CNE), governou por leis habilitantes, fechou veículos críticos como a RCTV e centralizou receitas petrolíferas. Na economia, estatizações, controle de câmbio e tabelamentos expandiram severamente o dirigismo estatal.",
+      "en": "Despite 'participatory democracy' and communal decentralization rhetoric, Hugo Chávez (1999–2013) consolidated competitive authoritarianism: packing the Supreme Court (TSJ) and electoral council (CNE), ruling via enabling decrees, shutting critical media like RCTV, and centralizing oil rents. Economically, nationalizations, exchange controls, and price caps sharply expanded state dirigisme."
+    },
+    "evidence": [
+      {
+        "title": "A Decade Under Chávez: Political Intolerance and Lost Opportunities",
+        "institution": "Human Rights Watch",
+        "year": 2008,
+        "url": "https://www.hrw.org/report/2008/09/18/decade-under-chavez/political-intolerance-and-lost-opportunities-advancing-human"
+      },
+      {
+        "title": "Hugo Chávez — Presidency & Bolivarian Revolution",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Hugo-Chavez"
+      }
+    ]
+  },
+  {
+    "id": "chile-de-allende",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 70,
+      "poder": 44,
+      "imigracao": 36,
+      "geopolitica": 28,
+      "soberania": 64,
+      "economia": 84,
+      "controle": 88,
+      "comercio": 76,
+      "religiao": 66,
+      "moral": 60,
+      "ecologia": 46,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 86,
+      "poder": 28,
+      "imigracao": 26,
+      "geopolitica": 22,
+      "soberania": 76,
+      "economia": 92,
+      "controle": 90,
+      "comercio": 78,
+      "religiao": 68,
+      "moral": 68,
+      "ecologia": 52,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Eleito democraticamente em 1970, Salvador Allende manteve o Congresso, tribunais e imprensa oposicionista abertos, mas enfrentou aguda crise constitucional e hiperinflação em 1972–1973 ao usar brechas legais ('resquicios legales') para avançar estatizações do cobre, bancos e reforma agrária antes do golpe militar de setembro de 1973.",
+      "en": "Democratically elected in 1970, Salvador Allende preserved Congress, courts, and opposition press, yet entered severe constitutional conflict and hyperinflation by 1972–1973 while using legal loopholes ('resquicios legales') to nationalize copper, banks, and estates until the September 1973 military coup."
+    },
+    "evidence": [
+      {
+        "title": "Salvador Allende — Presidency & Unidad Popular",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Salvador-Allende"
+      },
+      {
+        "title": "Chile and the United States: Declassified Documents 1970–1973",
+        "institution": "National Security Archive",
+        "year": 2024,
+        "url": "https://nsarchive.gwu.edu/project/chile-documentation-project"
+      }
+    ]
+  },
+  {
+    "id": "chile-de-pinochet",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 5,
+      "poder": 92,
+      "imigracao": 72,
+      "geopolitica": 72,
+      "soberania": 54,
+      "economia": 16,
+      "controle": 18,
+      "comercio": 18,
+      "religiao": 26,
+      "moral": 8,
+      "ecologia": 24,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 44,
+      "poder": 68,
+      "imigracao": 66,
+      "geopolitica": 68,
+      "soberania": 72,
+      "economia": 10,
+      "controle": 10,
+      "comercio": 12,
+      "religiao": 20,
+      "moral": 6,
+      "ecologia": 26,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "A ditadura de Augusto Pinochet (1973–1990) combinou brutal repressão política (DINA/CNI, milhares de assassinatos e desaparecimentos, fechamento do Congresso) com reformas neoliberais pioneiras conduzidas pelos 'Chicago Boys': privatizações amplas, previdência privada e abertura tarifária radical — mantendo porém a mineradora estatal CODELCO sob controle do Estado.",
+      "en": "Augusto Pinochet's dictatorship (1973–1990) paired brutal political repression (DINA/CNI, thousands killed or disappeared, dissolved Congress) with pioneering neoliberal reforms led by the 'Chicago Boys': sweeping privatizations, private pensions, and radical tariff cuts—while notably keeping state copper giant CODELCO nationalized."
+    },
+    "evidence": [
+      {
+        "title": "Augusto Pinochet — Military Rule & Economic Reforms",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Augusto-Pinochet"
+      },
+      {
+        "title": "Report of the Chilean National Commission on Truth and Reconciliation (Rettig Report)",
+        "institution": "United States Institute of Peace",
+        "year": 1991,
+        "url": "https://www.usip.org/publications/1990/05/truth-commission-chile-90"
+      }
+    ]
+  },
+  {
+    "id": "argentina-regime-militar",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 3,
+      "poder": 96,
+      "imigracao": 78,
+      "geopolitica": 84,
+      "soberania": 74,
+      "economia": 38,
+      "controle": 54,
+      "comercio": 46,
+      "religiao": 12,
+      "moral": 6,
+      "ecologia": 20,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 34,
+      "poder": 74,
+      "imigracao": 72,
+      "geopolitica": 82,
+      "soberania": 84,
+      "economia": 22,
+      "controle": 24,
+      "comercio": 28,
+      "religiao": 10,
+      "moral": 4,
+      "ecologia": 22,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "O Processo de Reorganização Nacional (1976–1983) dissolveu o Congresso, instaurou terrorismo de Estado com centros clandestinos de detenção e milhares de desaparecidos, e levou o país à Guerra das Malvinas (1982). Na economia, embora retoricamente liberal (Martínez de Hoz), manteve grandes estatais, forte déficit e endividamento externo crescente.",
+      "en": "Argentina's National Reorganization Process (1976–1983) dissolved Congress, waged state terror through clandestine detention centers and thousands of forced disappearances, and launched the 1982 Falklands/Malvinas War. Despite free-market rhetoric under Martínez de Hoz, it retained major state firms, fiscal deficits, and surging external debt."
+    },
+    "evidence": [
+      {
+        "title": "Dirty War — Argentine Military Junta (1976–1983)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/event/Dirty-War"
+      },
+      {
+        "title": "Argentina Documentation Project",
+        "institution": "National Security Archive",
+        "year": 2024,
+        "url": "https://nsarchive.gwu.edu/project/argentina-documentation-project"
+      }
+    ]
+  },
+  {
+    "id": "peru-fujimorista",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 22,
+      "poder": 82,
+      "imigracao": 64,
+      "geopolitica": 68,
+      "soberania": 52,
+      "economia": 24,
+      "controle": 24,
+      "comercio": 24,
+      "religiao": 46,
+      "moral": 28,
+      "ecologia": 28,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 66,
+      "poder": 64,
+      "imigracao": 56,
+      "geopolitica": 58,
+      "soberania": 58,
+      "economia": 18,
+      "controle": 18,
+      "comercio": 20,
+      "religiao": 48,
+      "moral": 34,
+      "ecologia": 34,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Alberto Fujimori (1990–2000) realizou o autogolpe de 1992, fechando o Congresso e submetendo o Judiciário, enquanto o serviço secreto (SIN) de Vladimiro Montesinos cooptava mídia e políticos por suborno. Combinou privatizações e estabilização neoliberal ('Fujishock') com repressão brutal no combate ao Sendero Luminoso e esterilizações forçadas de mulheres indígenas.",
+      "en": "Alberto Fujimori (1990–2000) executed the 1992 self-coup, dissolving Congress and subordinating courts, while Vladimiro Montesinos's SIN intelligence service bought off media and politicians. It paired radical neoliberal stabilization and privatizations ('Fujishock') with harsh counterinsurgency abuses and forced sterilizations of indigenous women."
+    },
+    "evidence": [
+      {
+        "title": "Alberto Fujimori — Presidency, Self-Coup & Legacy",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Alberto-Fujimori"
+      },
+      {
+        "title": "Peru: Human Rights Developments Under Fujimori",
+        "institution": "Human Rights Watch",
+        "year": 2024,
+        "url": "https://www.hrw.org/americas/peru"
+      }
+    ]
+  },
+  {
+    "id": "egito-de-nasser",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 10,
+      "poder": 86,
+      "imigracao": 70,
+      "geopolitica": 78,
+      "soberania": 82,
+      "economia": 82,
+      "controle": 84,
+      "comercio": 78,
+      "religiao": 62,
+      "moral": 28,
+      "ecologia": 26,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 72,
+      "poder": 36,
+      "imigracao": 30,
+      "geopolitica": 42,
+      "soberania": 88,
+      "economia": 90,
+      "controle": 88,
+      "comercio": 80,
+      "religiao": 64,
+      "moral": 48,
+      "ecologia": 34,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Gamal Abdel Nasser (1954–1970) liderou uma autocracia militar-burocrática de partido único (União Socialista Árabe), apoiada pelo aparato policial (mukhabarat), censura e prisão de comunistas e da Irmandade Muçulmana. Nacionalizou o Canal de Suez, bancos e grandes indústrias, expandindo educação e saúde públicas enquanto mantinha o Islã submetido à tutela estatal.",
+      "en": "Gamal Abdel Nasser (1954–1970) ruled Egypt as a one-party military-bureaucratic autocracy (Arab Socialist Union), relying on the mukhabarat, censorship, and imprisonment of both communists and the Muslim Brotherhood. He nationalized the Suez Canal, banks, and major industry while keeping religious institutions under state control."
+    },
+    "evidence": [
+      {
+        "title": "Gamal Abdel Nasser — Arab Nationalism & Rule",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Gamal-Abdel-Nasser"
+      },
+      {
+        "title": "Nasserism and the Egyptian State",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser"
+      }
+    ]
+  },
+  {
+    "id": "libia-de-gaddafi",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 4,
+      "poder": 94,
+      "imigracao": 68,
+      "geopolitica": 80,
+      "soberania": 86,
+      "economia": 88,
+      "controle": 90,
+      "comercio": 76,
+      "religiao": 34,
+      "moral": 24,
+      "ecologia": 30,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 74,
+      "representacao": 92,
+      "poder": 28,
+      "imigracao": 34,
+      "geopolitica": 40,
+      "soberania": 92,
+      "economia": 94,
+      "controle": 88,
+      "comercio": 78,
+      "religiao": 32,
+      "moral": 44,
+      "ecologia": 46,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Apesar do 'Livro Verde' proclamar a Jamahiriya como 'democracia direta sem partidos', Muammar Gaddafi (1969–2011) governou como ditador personalista apoiado em Comitês Revolucionários, execuções públicas de dissidentes, massacre de Abu Salim (1996) e financiamento a grupos armados externos, sustentado pelo monopólio estatal sobre as receitas petrolíferas.",
+      "en": "Although the Green Book proclaimed the Jamahiriya a 'direct democracy without parties', Muammar Gaddafi (1969–2011) ruled as a personalist dictator backed by Revolutionary Committees, public executions of dissidents, the 1996 Abu Salim prison massacre, and foreign militancy, all funded by a state oil monopoly."
+    },
+    "evidence": [
+      {
+        "title": "Muammar al-Qaddafi — Dictatorship & the Jamahiriya",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Muammar-al-Qaddafi"
+      },
+      {
+        "title": "Libya — Legacy of Repression under Gaddafi",
+        "institution": "Human Rights Watch",
+        "year": 2024,
+        "url": "https://www.hrw.org/middle-east/n-africa/libya"
+      }
+    ]
+  },
+  {
+    "id": "siria-de-assad",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 4,
+      "poder": 95,
+      "imigracao": 76,
+      "geopolitica": 84,
+      "soberania": 78,
+      "economia": 72,
+      "controle": 78,
+      "comercio": 68,
+      "religiao": 68,
+      "moral": 28,
+      "ecologia": 32,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 70,
+      "poder": 36,
+      "imigracao": 30,
+      "geopolitica": 42,
+      "soberania": 86,
+      "economia": 82,
+      "controle": 82,
+      "comercio": 72,
+      "religiao": 76,
+      "moral": 46,
+      "ecologia": 38,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "A Síria baathista sob Hafez al-Assad (1971–2000) consolidou um Estado policial dinástico e sectário sustentado por múltiplas agências de inteligência, estado de emergência permanente e esmagamento brutal da oposição, exemplificado pelo massacre de Hama (1982). Combinou secularismo oficial baathista contra islamistas com economia fortemente controlada pelo Estado e clientelismo militar.",
+      "en": "Ba'athist Syria under Hafez al-Assad (1971–2000) consolidated a dynastic police state backed by overlapping intelligence agencies, permanent emergency law, and brutal repression exemplified by the 1982 Hama massacre. It paired official Ba'athist secularism against Islamists with a heavily state-controlled, military-patronage economy."
+    },
+    "evidence": [
+      {
+        "title": "Hafez al-Assad — Ba'athist Rule in Syria",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Hafiz-al-Assad"
+      },
+      {
+        "title": "Syria — Human Rights Record",
+        "institution": "Human Rights Watch",
+        "year": 2024,
+        "url": "https://www.hrw.org/middle-east/n-africa/syria"
+      }
+    ]
+  },
+  {
+    "id": "iraque-baathista",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 2,
+      "poder": 98,
+      "imigracao": 82,
+      "geopolitica": 92,
+      "soberania": 92,
+      "economia": 86,
+      "controle": 90,
+      "comercio": 86,
+      "religiao": 48,
+      "moral": 18,
+      "ecologia": 18,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 68,
+      "poder": 38,
+      "imigracao": 36,
+      "geopolitica": 54,
+      "soberania": 94,
+      "economia": 88,
+      "controle": 88,
+      "comercio": 82,
+      "religiao": 40,
+      "moral": 34,
+      "ecologia": 26,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Sob o Partido Baath e Saddam Hussein (1968–2003), o Iraque tornou-se uma das ditaduras totalitárias mais violentas do século XX, recorrendo a armas químicas e campanhas genocidas contra curdos (Anfal/Halabja, 1988), guerras contra o Irã e o Kuwait e polícia secreta onipresente. A economia dependia de receitas petrolíferas estatizadas e sanções severas nos anos 1990.",
+      "en": "Under the Ba'ath Party and Saddam Hussein (1968–2003), Iraq became a hyper-violent totalitarian police state that deployed chemical weapons and waged genocidal campaigns against Kurds (Anfal/Halabja, 1988), fought wars against Iran and Kuwait, and crushed dissent. Its economy relied on nationalized oil revenues and suffered severe 1990s sanctions."
+    },
+    "evidence": [
+      {
+        "title": "Saddam Hussein — Ba'athist Iraq & Conflicts",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Saddam-Hussein"
+      },
+      {
+        "title": "Genocide in Iraq: The Anfal Campaign Against the Kurds",
+        "institution": "Human Rights Watch",
+        "year": 1993,
+        "url": "https://www.hrw.org/reports/1993/iraqanfal/"
+      }
+    ]
+  },
+  {
+    "id": "africa-do-sul-do-apartheid",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 10,
+      "poder": 93,
+      "imigracao": 96,
+      "geopolitica": 74,
+      "soberania": 80,
+      "economia": 38,
+      "controle": 74,
+      "comercio": 68,
+      "religiao": 16,
+      "moral": 6,
+      "ecologia": 28,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 46,
+      "poder": 68,
+      "imigracao": 92,
+      "geopolitica": 64,
+      "soberania": 84,
+      "economia": 30,
+      "controle": 46,
+      "comercio": 50,
+      "religiao": 14,
+      "moral": 4,
+      "ecologia": 30,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "O regime do apartheid (1948–1994) restringiu cidadania plena e voto à minoria branca, segregando cerca de 80% da população em bantustões, leis de passe e remoções forçadas, sob forte aparelho policial (BOSS), detenções sem julgamento e censura. Embora se apresentasse como bastião ocidental anticomunista, dirigia o mercado de trabalho racializado e protegeu estatais estratégicas sob sanções.",
+      "en": "The apartheid regime (1948–1994) restricted full citizenship and voting to the white minority, segregating roughly 80% of the population via Bantustans, pass laws, and forced removals enforced by secret police, detentions without trial, and censorship. Presenting itself as an anti-communist Western bulwark, it heavily regulated racialized labor and kept strategic SOEs under sanctions."
+    },
+    "evidence": [
+      {
+        "title": "Apartheid — History, Laws & Dismantling",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/topic/apartheid"
+      },
+      {
+        "title": "Truth and Reconciliation Commission of South Africa Report",
+        "institution": "South African Department of Justice",
+        "year": 1998,
+        "url": "https://www.justice.gov.za/trc/"
+      }
+    ]
+  },
+  {
+    "id": "rodesia",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 12,
+      "poder": 86,
+      "imigracao": 92,
+      "geopolitica": 78,
+      "soberania": 78,
+      "economia": 32,
+      "controle": 60,
+      "comercio": 64,
+      "religiao": 26,
+      "moral": 16,
+      "ecologia": 34,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 52,
+      "poder": 64,
+      "imigracao": 84,
+      "geopolitica": 70,
+      "soberania": 86,
+      "economia": 26,
+      "controle": 38,
+      "comercio": 44,
+      "religiao": 22,
+      "moral": 14,
+      "ecologia": 36,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Após a Declaração Unilateral de Independência (1965–1979), o governo de Ian Smith manteve o poder numa minoria branca por sufrágio censitário e segregação fundiária, apesar da retórica de 'padrões civilizacionais' não raciais. Sob sanções da ONU, impôs controle estatal de câmbio e substituição de importações enquanto travava violenta guerra civil (Bush War).",
+      "en": "Following its Unilateral Declaration of Independence (1965–1979), Ian Smith's Rhodesia preserved white minority rule through property-restricted franchise and land segregation, despite rhetoric of non-racial 'civilized standards'. Under UN sanctions it imposed tight exchange controls and import substitution while fighting a brutal Bush War."
+    },
+    "evidence": [
+      {
+        "title": "Rhodesia — Unilateral Declaration of Independence",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/place/Rhodesia"
+      },
+      {
+        "title": "Rhodesia (1965–1979)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Rhodesia"
+      }
+    ]
+  },
+  {
+    "id": "africa-do-sul-de-mandela",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 36,
+      "imigracao": 28,
+      "geopolitica": 28,
+      "soberania": 38,
+      "economia": 46,
+      "controle": 38,
+      "comercio": 32,
+      "religiao": 62,
+      "moral": 68,
+      "ecologia": 52,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 88,
+      "poder": 24,
+      "imigracao": 22,
+      "geopolitica": 22,
+      "soberania": 34,
+      "economia": 62,
+      "controle": 54,
+      "comercio": 38,
+      "religiao": 64,
+      "moral": 76,
+      "ecologia": 56,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "A presidência de Nelson Mandela (1994–1999) inaugurou eleições multirraciais, governo de unidade nacional, a Comissão da Verdade e Reconciliação e a Constituição de 1996 (pioneira ao proibir discriminação por orientação sexual). Embora o CNA mantivesse retórica redistributiva (RDP), adotou na prática o programa macroeconômico GEAR, focado em disciplina fiscal e abertura comercial.",
+      "en": "Nelson Mandela's presidency (1994–1999) launched multiracial democracy, a Government of National Unity, the Truth and Reconciliation Commission, and the 1996 Constitution (pioneering protections against sexual-orientation discrimination). Despite redistributive RDP rhetoric, practice shifted toward fiscal discipline and trade liberalization under the 1996 GEAR program."
+    },
+    "evidence": [
+      {
+        "title": "Nelson Mandela — Presidency & Post-Apartheid Transition",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Nelson-Mandela"
+      },
+      {
+        "title": "Constitution of the Republic of South Africa (1996)",
+        "institution": "Government of South Africa",
+        "year": 1996,
+        "url": "https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-1"
+      }
+    ]
+  },
+  {
+    "id": "burkina-faso-de-sankara",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 18,
+      "poder": 74,
+      "imigracao": 44,
+      "geopolitica": 46,
+      "soberania": 78,
+      "economia": 76,
+      "controle": 78,
+      "comercio": 76,
+      "religiao": 64,
+      "moral": 60,
+      "ecologia": 58,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 50,
+      "representacao": 76,
+      "poder": 34,
+      "imigracao": 30,
+      "geopolitica": 28,
+      "soberania": 88,
+      "economia": 86,
+      "controle": 82,
+      "comercio": 80,
+      "religiao": 68,
+      "moral": 76,
+      "ecologia": 70,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Entre 1983 e 1987, Thomas Sankara realizou campanhas notáveis de vacinação, reflorestamento, combate à corrupção, proibição da mutilação genital feminina e emancipação das mulheres. Contudo, chegou e se manteve no poder sem eleições multipartidárias, proibiu sindicatos independentes e greves de professores e usou Tribunais Populares Revolucionários contra opositores.",
+      "en": "From 1983 to 1987, Thomas Sankara drove major vaccination, reforestation, anti-corruption, and women's emancipation campaigns (banning FGM). Yet he governed without multiparty elections, banned independent trade unions and teachers' strikes, and prosecuted opponents before Popular Revolutionary Tribunals."
+    },
+    "evidence": [
+      {
+        "title": "Thomas Sankara — Revolutionary Leader of Burkina Faso",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Thomas-Sankara"
+      },
+      {
+        "title": "Thomas Sankara — Policies & Governance",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Thomas_Sankara"
+      }
+    ]
+  },
+  {
+    "id": "tanzania-de-nyerere",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 20,
+      "poder": 76,
+      "imigracao": 48,
+      "geopolitica": 42,
+      "soberania": 68,
+      "economia": 84,
+      "controle": 86,
+      "comercio": 78,
+      "religiao": 58,
+      "moral": 28,
+      "ecologia": 42,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 68,
+      "poder": 34,
+      "imigracao": 26,
+      "geopolitica": 26,
+      "soberania": 78,
+      "economia": 88,
+      "controle": 84,
+      "comercio": 76,
+      "religiao": 62,
+      "moral": 42,
+      "ecologia": 52,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Julius Nyerere (1964–1985) elevou a alfabetização e promoveu coesão nacional em suaíli sob o socialismo ujamaa. Na prática, porém, consolidou um Estado de partido único (TANU/CCM) com Lei de Detenção Preventiva e conduziu a coletivização forçada de milhões de camponeses em aldeias ujamaa na década de 1970, resultando em grave queda da produção agrícola.",
+      "en": "Julius Nyerere (1964–1985) boosted literacy and forged national cohesion in Swahili under ujamaa socialism. In practice, however, he built a one-party state (TANU/CCM) backed by the Preventive Detention Act and forcibly relocated millions of peasants into collective ujamaa villages in the 1970s, triggering severe agricultural decline."
+    },
+    "evidence": [
+      {
+        "title": "Julius Nyerere — Ujamaa & One-Party State",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Julius-Nyerere"
+      },
+      {
+        "title": "Ujamaa — Tanzanian Collectivization",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ujamaa"
+      }
+    ]
+  },
+  {
+    "id": "mocambique-de-samora-machel",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 8,
+      "poder": 90,
+      "imigracao": 68,
+      "geopolitica": 72,
+      "soberania": 78,
+      "economia": 92,
+      "controle": 90,
+      "comercio": 82,
+      "religiao": 86,
+      "moral": 42,
+      "ecologia": 24,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 76,
+      "poder": 36,
+      "imigracao": 32,
+      "geopolitica": 34,
+      "soberania": 84,
+      "economia": 95,
+      "controle": 92,
+      "comercio": 80,
+      "religiao": 88,
+      "moral": 68,
+      "ecologia": 38,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Após a independência, Samora Machel e a Frelimo (1975–1986) estabeleceram um Estado marxista-leninista de partido único com estatizações amplas, aldeias comunais obrigatórias, restrições severas às igrejas e campos de reeducação (além da Operação Produção em 1983). O país mergulhou em devastadora guerra civil contra a Renamo, forçando a guinada realista do Acordo de Nkomati (1984).",
+      "en": "After independence, Samora Machel and Frelimo (1975–1986) established a Marxist-Leninist one-party state featuring broad nationalizations, forced communal villages, curbs on churches, and re-education camps (including Operation Production in 1983). Devastating civil war against Renamo forced a pragmatic turn with the 1984 Nkomati Accord."
+    },
+    "evidence": [
+      {
+        "title": "Samora Machel — Presidency & Civil War",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Samora-Machel"
+      },
+      {
+        "title": "People's Republic of Mozambique",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/People%27s_Republic_of_Mozambique"
+      }
+    ]
+  },
+  {
+    "id": "coreia-do-sul-de-park-chung-hee",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 10,
+      "poder": 88,
+      "imigracao": 82,
+      "geopolitica": 80,
+      "soberania": 64,
+      "economia": 38,
+      "controle": 78,
+      "comercio": 46,
+      "religiao": 54,
+      "moral": 14,
+      "ecologia": 22,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 48,
+      "poder": 64,
+      "imigracao": 76,
+      "geopolitica": 74,
+      "soberania": 72,
+      "economia": 28,
+      "controle": 62,
+      "comercio": 36,
+      "religiao": 52,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Park Chung Hee (1961–1979) promoveu rápida industrialização exportadora por meio de planejamento estatal rigoroso, crédito subsidiado dirigido aos chaebols e empresas estratégicas (como a POSCO). Politicamente, governou sob forte autoritarismo (especialmente após a Constituição Yushin de 1972), usando a KCIA, censura e repressão brutal a sindicatos e oposição.",
+      "en": "Park Chung Hee (1961–1979) drove rapid export-led industrialization through strict state planning, state-directed credit to private chaebols, and strategic SOEs like POSCO. Politically, he ruled through harsh authoritarianism (especially under the 1972 Yushin Constitution), deploying the KCIA, censorship, and brutal suppression of labor and dissent."
+    },
+    "evidence": [
+      {
+        "title": "Park Chung-Hee — Economic Miracle & Authoritarian Rule",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Park-Chung-Hee"
+      },
+      {
+        "title": "Yushin Constitution (1972)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Yushin_Constitution"
+      }
+    ]
+  },
+  {
+    "id": "taiwan-do-kuomintang",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 10,
+      "poder": 88,
+      "imigracao": 84,
+      "geopolitica": 82,
+      "soberania": 74,
+      "economia": 48,
+      "controle": 70,
+      "comercio": 50,
+      "religiao": 60,
+      "moral": 14,
+      "ecologia": 22,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 52,
+      "poder": 62,
+      "imigracao": 76,
+      "geopolitica": 78,
+      "soberania": 80,
+      "economia": 40,
+      "controle": 58,
+      "comercio": 42,
+      "religiao": 60,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Entre 1949 e 1987, o Kuomintang manteve Taiwan sob uma das leis marciais mais longas do mundo ('Terror Branco'), com partido único, censura e prisão/execução de milhares de dissidentes. Na economia, combinou reforma agrária, empresas estatais herdadas do período colonial e forte dirigismo exportador que criou uma rede dinâmica de pequenas e médias empresas industriais.",
+      "en": "From 1949 to 1987, the Kuomintang ruled Taiwan under one of history's longest martial law periods ('White Terror'), imposing one-party control, censorship, and thousands of political imprisonments and executions. Economically, it paired land reform and large state enterprises with export-oriented dirigisme fostering dynamic private SMEs."
+    },
+    "evidence": [
+      {
+        "title": "White Terror (Taiwan) — Martial Law Era",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/White_Terror_(Taiwan)"
+      },
+      {
+        "title": "Taiwan — Kuomintang Rule & Industrialization",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/place/Taiwan/The-Republic-of-China"
+      }
+    ]
+  },
+  {
+    "id": "japao-do-alto-crescimento",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 74,
+      "poder": 28,
+      "imigracao": 80,
+      "geopolitica": 18,
+      "soberania": 52,
+      "economia": 38,
+      "controle": 68,
+      "comercio": 58,
+      "religiao": 64,
+      "moral": 22,
+      "ecologia": 28,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 80,
+      "poder": 26,
+      "imigracao": 72,
+      "geopolitica": 12,
+      "soberania": 48,
+      "economia": 30,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 68,
+      "moral": 26,
+      "ecologia": 34,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Entre 1955 e 1973, o Japão operou como democracia constitucional estável com domínio eleitoral do PLD, baixíssimos gastos militares (~1% do PIB sob o Artigo 9) e amplas liberdades civis. No campo econômico, combinou propriedade privada e empreendedorismo com forte coordenação industrial do MITI, crédito dirigido e barreiras tarifárias/não tarifárias para proteger setores nascentes.",
+      "en": "From 1955 to 1973, Japan functioned as a stable constitutional democracy under LDP electoral dominance, very low defense spending (~1% of GDP under Article 9), and broad civil liberties. Economically, it paired private ownership with heavy MITI industrial coordination, directed credit, and tariff/non-tariff barriers shielding domestic sectors."
+    },
+    "evidence": [
+      {
+        "title": "Japanese Economic Miracle (1955–1973)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Japanese_economic_miracle"
+      },
+      {
+        "title": "Japan — Postwar Recovery and High Growth",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/place/Japan/Economic-growth"
+      }
+    ]
+  },
+  {
+    "id": "indonesia-de-suharto",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 84,
+      "geopolitica": 68,
+      "soberania": 64,
+      "economia": 38,
+      "controle": 58,
+      "comercio": 46,
+      "religiao": 28,
+      "moral": 14,
+      "ecologia": 20,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 50,
+      "poder": 62,
+      "imigracao": 70,
+      "geopolitica": 54,
+      "soberania": 68,
+      "economia": 28,
+      "controle": 44,
+      "comercio": 36,
+      "religiao": 26,
+      "moral": 12,
+      "ecologia": 28,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "A 'Nova Ordem' de Suharto (1966–1998) nasceu dos massacres anticomunistas de 1965–1966 e manteve controle autoritário através do exército, do partido oficial Golkar e da repressão brutal em Timor-Leste. Embora tenha aberto espaço a tecnocratas liberais e capital externo, a economia foi marcada por forte capitalismo de compadrio familiar e rápida exploração florestal.",
+      "en": "Suharto's 'New Order' (1966–1998) emerged from the 1965–1966 anti-communist mass killings and maintained authoritarian rule via the military, official Golkar party, and brutal occupation of East Timor. Although it welcomed liberal technocrats and foreign investment, the economy was dominated by family crony capitalism and rapid deforestation."
+    },
+    "evidence": [
+      {
+        "title": "Suharto — New Order & Authoritarian Rule",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Suharto"
+      },
+      {
+        "title": "New Order (Indonesia)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/New_Order_(Indonesia)"
+      }
+    ]
+  },
+  {
+    "id": "franca-de-gaulle",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 68,
+      "poder": 44,
+      "imigracao": 54,
+      "geopolitica": 68,
+      "soberania": 76,
+      "economia": 58,
+      "controle": 74,
+      "comercio": 56,
+      "religiao": 64,
+      "moral": 24,
+      "ecologia": 30,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 76,
+      "poder": 42,
+      "imigracao": 50,
+      "geopolitica": 70,
+      "soberania": 86,
+      "economia": 52,
+      "controle": 68,
+      "comercio": 52,
+      "religiao": 66,
+      "moral": 22,
+      "ecologia": 32,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "A Quinta República de Charles de Gaulle (1958–1969) manteve democracia eleitoral e Estado de direito na metrópole, apesar de poderes presidenciais reforçados, plebiscitos e medidas de exceção durante a Guerra da Argélia. Executou independência nuclear ('force de frappe'), saída do comando militar da OTAN e planejamento indicativo dirigista, aceitando porém a integração comercial da CEE.",
+      "en": "Charles de Gaulle's Fifth Republic (1958–1969) preserved electoral democracy and the rule of law in metropolitan France, despite strengthened presidential powers, plebiscites, and emergency measures during the Algerian War. He pursued independent nuclear deterrence ('force de frappe'), withdrew from NATO's integrated command, and practiced indicative planning while embracing EEC trade integration."
+    },
+    "evidence": [
+      {
+        "title": "Charles de Gaulle — Fifth Republic Presidency",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Charles-de-Gaulle-president-of-France"
+      },
+      {
+        "title": "French Fifth Republic",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/French_Fifth_Republic"
+      }
+    ]
+  },
+  {
+    "id": "eua-de-reagan",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 78,
+      "poder": 56,
+      "imigracao": 46,
+      "geopolitica": 82,
+      "soberania": 68,
+      "economia": 32,
+      "controle": 24,
+      "comercio": 42,
+      "religiao": 26,
+      "moral": 14,
+      "ecologia": 26,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 86,
+      "poder": 44,
+      "imigracao": 42,
+      "geopolitica": 78,
+      "soberania": 72,
+      "economia": 14,
+      "controle": 12,
+      "comercio": 18,
+      "religiao": 20,
+      "moral": 10,
+      "ecologia": 24,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Apesar do discurso de Estado mínimo e livre-comércio absoluto, o governo Ronald Reagan (1981–1989) elevou fortemente os gastos militares (~6% do PIB) e gerou déficits federais recordes que mantiveram a despesa pública próxima de níveis prévios; no comércio, impôs cotas 'voluntárias' a carros japoneses e tarifas sobre motocicletas, aço e semicondutores. Também ampliou a guerra às drogas e o encarceramento, mantendo sólida democracia constitucional.",
+      "en": "Despite small-government and pure free-trade rhetoric, the Reagan administration (1981–1989) surged defense spending (~6% of GDP) and ran record federal deficits that kept total government outlays substantial; on trade, it imposed Japanese auto quotas and tariffs on motorcycles, steel, and semiconductors. It also expanded the war on drugs while operating within a robust constitutional democracy."
+    },
+    "evidence": [
+      {
+        "title": "Ronald Reagan — Economic Policy, Defense & Trade",
+        "institution": "Encyclopædia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Ronald-Reagan"
+      },
+      {
+        "title": "Reaganomics — Fiscal & Regulatory Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Reaganomics"
+      }
+    ]
+  },
+  {
+    "id": "nova-zelandia-de-roger-douglas",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 84,
+      "poder": 32,
+      "imigracao": 34,
+      "geopolitica": 24,
+      "soberania": 34,
+      "economia": 32,
+      "controle": 18,
+      "comercio": 14,
+      "religiao": 68,
+      "moral": 72,
+      "ecologia": 56,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 86,
+      "poder": 28,
+      "imigracao": 32,
+      "geopolitica": 20,
+      "soberania": 36,
+      "economia": 26,
+      "controle": 14,
+      "comercio": 12,
+      "religiao": 70,
+      "moral": 74,
+      "ecologia": 60,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Entre 1984 e 1990, o quarto governo trabalhista (David Lange / Roger Douglas) executou uma das mais radicais guinadas pró-mercado de uma democracia ocidental ('Rogernomics'): aboliu subsídios agrícolas, flutuou o câmbio, privatizou estatais, reduziu tarifas e criou autonomia do banco central. Ao mesmo tempo, preservou a democracia parlamentar, legislou a política antinuclear e descriminalizou a homossexualidade (1986).",
+      "en": "From 1984 to 1990, New Zealand's Fourth Labour Government (David Lange / Roger Douglas) executed one of the most radical free-market shifts in a Western democracy ('Rogernomics'): eliminating farm subsidies, floating the currency, privatizing SOEs, slashing tariffs, and enshrining central bank independence. Simultaneously it preserved parliamentary democracy, enacted its nuclear-free policy, and decriminalized homosexuality (1986)."
+    },
+    "evidence": [
+      {
+        "title": "Rogernomics — Economic Reforms in New Zealand",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Rogernomics"
+      },
+      {
+        "title": "Fourth Labour Government of New Zealand (1984–1990)",
+        "institution": "Te Ara — The Encyclopedia of New Zealand",
+        "year": 2024,
+        "url": "https://teara.govt.nz/en/labour-party"
+      }
+    ]
+  }
+]

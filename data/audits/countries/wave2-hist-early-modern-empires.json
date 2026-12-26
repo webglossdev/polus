@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "imperio-otomano",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 10,
+      "poder": 74,
+      "imigracao": 26,
+      "geopolitica": 78,
+      "soberania": 88,
+      "economia": 46,
+      "controle": 66,
+      "comercio": 44,
+      "religiao": 18,
+      "moral": 14,
+      "ecologia": 38,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 6,
+      "poder": 64,
+      "imigracao": 22,
+      "geopolitica": 82,
+      "soberania": 94,
+      "economia": 40,
+      "controle": 58,
+      "comercio": 36,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 44,
+      "tecnociencia": 32
+    },
+    "practiceSummary": {
+      "pt": "O Império Otomano combinava autocracia dinástica do sultão-califa com descentralização provincial efetiva (timars, eyalets e vilayets semi-autônomos) e pluralismo jurídico confessional via sistema millet para cristãos e judeus, sob primazia islâmica e imposto jizya. Na prática, era potência militar expansionista com regulação de guildas e monopólios fiscais, mas comércio externo relativamente aberto por capitulações.",
+      "en": "The Ottoman Empire combined dynastic autocracy under the sultan-caliph with substantial provincial decentralization (timars and semi-autonomous eyalets/vilayets) and confessional legal pluralism via the millet system for Christians and Jews, under Islamic primacy and the jizya tax. In practice it was an expansionist military state with guild regulation and fiscal monopolies, yet relatively open external trade through capitulations."
+    },
+    "evidence": [
+      {
+        "title": "Ottoman Empire — Millet System, Timar Administration, and Imperial Governance",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Ottoman-Empire"
+      },
+      {
+        "title": "Historical Statistics of the World Economy (Ottoman & Eastern Mediterranean Trade)",
+        "institution": "Maddison Project Database (University of Groningen)",
+        "year": 2023,
+        "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/"
+      }
+    ]
+  },
+  {
+    "id": "espanha-habsburgos",
+    "practiceVector": {
+      "estrutura": 64,
+      "representacao": 8,
+      "poder": 82,
+      "imigracao": 92,
+      "geopolitica": 88,
+      "soberania": 82,
+      "economia": 44,
+      "controle": 74,
+      "comercio": 84,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 26,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 4,
+      "poder": 74,
+      "imigracao": 96,
+      "geopolitica": 90,
+      "soberania": 76,
+      "economia": 34,
+      "controle": 66,
+      "comercio": 82,
+      "religiao": 2,
+      "moral": 4,
+      "ecologia": 34,
+      "tecnociencia": 20
+    },
+    "practiceSummary": {
+      "pt": "A Espanha dos Habsburgos (1516–1700) operava como monarquia composta altamente descentralizada entre Castela, Aragão, Países Baixos e vice-reinos americanos, mas sob forte coerção confessional (Inquisição, estatutos de limpeza de sangue e expulsão dos mouriscos em 1609). Na prática fiscal, mantinha monopólio comercial sevilhano (Casa de Contratación), guerras contínuas em múltiplas frentes e repetidas quebras soberanas da coroa.",
+      "en": "Habsburg Spain (1516–1700) functioned as a composite monarchy with significant autonomy across Castile, Aragon, the Low Countries, and American viceroyalties, paired with intense confessional coercion (Inquisition, purity-of-blood statutes, and expulsion of Moriscos in 1609). Fiscally it enforced the Seville trade monopoly (Casa de Contratación), fought protracted multi-front wars, and suffered repeated sovereign defaults."
+    },
+    "evidence": [
+      {
+        "title": "Spain — The Habsburg Era, Inquisition, and Composite Monarchy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Spain/The-Habsburg-period"
+      },
+      {
+        "title": "Spanish Inquisition — Institutional History and Confessional Enforcement",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Spanish-Inquisition"
+      }
+    ]
+  },
+  {
+    "id": "imperio-portugues",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 8,
+      "poder": 76,
+      "imigracao": 70,
+      "geopolitica": 78,
+      "soberania": 86,
+      "economia": 48,
+      "controle": 74,
+      "comercio": 84,
+      "religiao": 10,
+      "moral": 12,
+      "ecologia": 20,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 6,
+      "poder": 66,
+      "imigracao": 78,
+      "geopolitica": 82,
+      "soberania": 88,
+      "economia": 38,
+      "controle": 68,
+      "comercio": 82,
+      "religiao": 4,
+      "moral": 6,
+      "ecologia": 30,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "O Império Português combinava absolutismo monárquico e padroado católico/Inquisição com uma rede marítima descentralizada de feitorias, capitanias e enclaves coloniais dependente do exclusivo metropolitano e do tráfico atlântico de escravizados. Apesar do discurso centralizador régio, o poder local de câmaras e oligarquias coloniais era amplo; a economia extrativa predatória de pau-brasil, açúcar e ouro conviveu com vanguarda náutica e cartográfica.",
+      "en": "The Portuguese Empire combined royal absolutism and Catholic Padroado/Inquisition enforcement with a decentralized maritime network of trading posts, captaincies, and colonies reliant on mercantilist monopoly and the transatlantic slave trade. Despite centralizing royal rhetoric, local municipal councils and colonial elites exercised wide autonomy; extractive sugar, timber, and gold cycles coexisted with pioneering nautical science."
+    },
+    "evidence": [
+      {
+        "title": "Portugal — Maritime Empire, Absolutism, and Colonial Trade Monopolies",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Portugal/The-era-of-the-discoveries"
+      },
+      {
+        "title": "Portuguese Empire — Historical Overview (1415–1822)",
+        "institution": "World History Encyclopedia",
+        "year": 2023,
+        "url": "https://www.worldhistory.org/Portuguese_Empire/"
+      }
+    ]
+  },
+  {
+    "id": "republica-holandesa",
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 42,
+      "poder": 34,
+      "imigracao": 30,
+      "geopolitica": 64,
+      "soberania": 76,
+      "economia": 20,
+      "controle": 34,
+      "comercio": 26,
+      "religiao": 52,
+      "moral": 42,
+      "ecologia": 32,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 92,
+      "representacao": 56,
+      "poder": 24,
+      "imigracao": 24,
+      "geopolitica": 48,
+      "soberania": 74,
+      "economia": 16,
+      "controle": 24,
+      "comercio": 16,
+      "religiao": 60,
+      "moral": 48,
+      "ecologia": 38,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "As Províncias Unidas formavam uma confederação extremamente descentralizada (Estados-Gerais sob regra de unanimidade), governada por oligarquia urbana de regentes em vez de sufrágio amplo. Na prática, aliavam relativa tolerância religiosa doméstica, mercado de capitais avançado e comércio aberto à coerção imperialista e monopólios armados da VOC e WIC na Ásia e no Atlântico.",
+      "en": "The United Provinces operated as an intensely decentralized confederation (States-General requiring unanimity), ruled by an urban regent oligarchy rather than broad suffrage. In practice they paired relative domestic religious toleration, advanced capital markets, and open commerce with armed mercantile monopolies and violent colonial extraction through the VOC and WIC."
+    },
+    "evidence": [
+      {
+        "title": "Dutch Republic — Federal Structure, Regent Oligarchy, and Commercial Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Dutch-Republic"
+      },
+      {
+        "title": "Dutch East India Company (VOC) — Armed Monopoly and Colonial Trade",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Dutch-East-India-Company"
+      }
+    ]
+  },
+  {
+    "id": "genebra-calvinista",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 28,
+      "poder": 88,
+      "imigracao": 48,
+      "geopolitica": 42,
+      "soberania": 88,
+      "economia": 38,
+      "controle": 78,
+      "comercio": 46,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 52,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 40,
+      "poder": 82,
+      "imigracao": 34,
+      "geopolitica": 36,
+      "soberania": 86,
+      "economia": 34,
+      "controle": 70,
+      "comercio": 42,
+      "religiao": 2,
+      "moral": 2,
+      "ecologia": 56,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "A Genebra sob João Calvino (1541–1564) era uma cidade-república oligárquica na qual o Consistório e as Ordonnances Ecclésiastiques exerciam vigilância e punição rigorosas sobre costumes, vestuário, dança, blasfêmia e heresia (como a execução de Miguel Servet em 1553). Embora acolhesse refugiados protestantes, exigia estrita conformidade doutrinária e regulava fortemente preços, juros e moral pública.",
+      "en": "Geneva under John Calvin (1541–1564) was an oligarchic city-republic where the Consistory and Ecclesiastical Ordinances enforced pervasive policing of morality, dress, blasphemy, and heresy (culminating in the 1553 execution of Michael Servetus). Although it welcomed Protestant refugees, it demanded strict doctrinal conformity and tightly regulated prices, usury, and civic conduct."
+    },
+    "evidence": [
+      {
+        "title": "John Calvin — The Consistory and Ecclesiastical Ordinances in Geneva",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/John-Calvin"
+      },
+      {
+        "title": "History of Geneva — Reformation and Republican Governance",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Geneva-Switzerland"
+      }
+    ]
+  },
+  {
+    "id": "comunidade-da-inglaterra",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 68,
+      "geopolitica": 86,
+      "soberania": 88,
+      "economia": 34,
+      "controle": 64,
+      "comercio": 74,
+      "religiao": 14,
+      "moral": 8,
+      "ecologia": 32,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 68,
+      "poder": 52,
+      "imigracao": 56,
+      "geopolitica": 70,
+      "soberania": 84,
+      "economia": 28,
+      "controle": 48,
+      "comercio": 66,
+      "religiao": 26,
+      "moral": 12,
+      "ecologia": 36,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "A Comunidade da Inglaterra e o Protetorado de Oliver Cromwell (1649–1660) invocavam soberania parlamentar e liberdade protestante, mas governaram na prática como ditadura militar puritana com dissolução do Parlamento, governo dos Majores-Generais, censura e moralismo rígido. Externamente, impôs os Atos de Navegação mercantilistas, brutal repressão na Irlanda (Drogheda, Wexford) e guerra naval contra a Holanda.",
+      "en": "The Commonwealth of England and Oliver Cromwell's Protectorate (1649–1660) invoked parliamentary sovereignty and Protestant liberty, yet operated in practice as a Puritan military dictatorship dissolving Parliament, ruling via Major-Generals, and enforcing strict moral policing. Externally it enacted mercantilist Navigation Acts, brutally suppressed Ireland (Drogheda and Wexford), and waged naval war against the Dutch."
+    },
+    "evidence": [
+      {
+        "title": "Commonwealth of England — Interregnum and the Protectorate",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Commonwealth-English-history"
+      },
+      {
+        "title": "Oliver Cromwell — Military Rule, Ireland, and Foreign Policy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Oliver-Cromwell"
+      }
+    ]
+  },
+  {
+    "id": "imperio-sueco",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 22,
+      "poder": 74,
+      "imigracao": 76,
+      "geopolitica": 92,
+      "soberania": 88,
+      "economia": 48,
+      "controle": 70,
+      "comercio": 76,
+      "religiao": 12,
+      "moral": 16,
+      "ecologia": 28,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 28,
+      "poder": 62,
+      "imigracao": 78,
+      "geopolitica": 86,
+      "soberania": 90,
+      "economia": 40,
+      "controle": 62,
+      "comercio": 74,
+      "religiao": 6,
+      "moral": 12,
+      "ecologia": 34,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "O Império Sueco (1611–1721) constituiu um dos mais eficientes Estados fiscal-militares da Europa moderna: recrutamento compulsório (indelningsverk), controle férreo da Igreja luterana, burocracia centralizada e guerras contínuas pelo domínio do Báltico (Guerra dos Trinta Anos e Grande Guerra do Norte). Embora mantivesse o Riksdag dos quatro estamentos, Carlos XI e Carlos XII consolidaram o absolutismo real.",
+      "en": "The Swedish Empire (1611–1721) built one of early modern Europe's most effective fiscal-military states: conscription (indelningsverk), tight Lutheran state-church control, centralized bureaucracy, and sustained warfare for Baltic dominance (Thirty Years' War and Great Northern War). Although the four-estate Riksdag existed, Charles XI and Charles XII consolidated royal absolutism."
+    },
+    "evidence": [
+      {
+        "title": "Sweden — Age of Greatness (1611–1718) and Fiscal-Military State",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Sweden/The-era-of-greatness-1611-1718"
+      },
+      {
+        "title": "Great Northern War — Collapse of Swedish Baltic Hegemony",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Great-Northern-War"
+      }
+    ]
+  },
+  {
+    "id": "suecia-finlandia",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 44,
+      "poder": 46,
+      "imigracao": 62,
+      "geopolitica": 54,
+      "soberania": 82,
+      "economia": 40,
+      "controle": 58,
+      "comercio": 64,
+      "religiao": 20,
+      "moral": 28,
+      "ecologia": 38,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 54,
+      "poder": 36,
+      "imigracao": 60,
+      "geopolitica": 46,
+      "soberania": 80,
+      "economia": 34,
+      "controle": 48,
+      "comercio": 56,
+      "religiao": 24,
+      "moral": 34,
+      "ecologia": 42,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Entre 1721 e 1809, a Suécia-Finlândia viveu a Era da Liberdade — com supremacia parlamentar do Riksdag e pioneira Lei de Liberdade de Imprensa (1766) — seguida pela restauração autocrática esclarecida de Gustavo III (1772). Na prática, manteve protecionismo mercantilista (Produtoplacat), ortodoxia luterana estatal e administração unificada com a Finlândia até a perda desta para a Rússia.",
+      "en": "Between 1721 and 1809, Sweden-Finland experienced the Age of Liberty—marked by Riksdag parliamentary supremacy and the pioneering 1766 Freedom of the Press Act—followed by Gustav III's enlightened absolutist coup (1772). In practice it retained mercantilist navigation restrictions (Produktplakatet), Lutheran state orthodoxy, and unified governance with Finland until its loss to Russia."
+    },
+    "evidence": [
+      {
+        "title": "Sweden — The Age of Liberty and the Gustavian Era (1721–1809)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Sweden/The-Age-of-Liberty-1718-72"
+      },
+      {
+        "title": "Gustav III — Constitutional Coup and Enlightened Absolutism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Gustav-III"
+      }
+    ]
+  },
+  {
+    "id": "polonia-lituania",
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 24,
+      "poder": 52,
+      "imigracao": 28,
+      "geopolitica": 54,
+      "soberania": 80,
+      "economia": 28,
+      "controle": 34,
+      "comercio": 36,
+      "religiao": 46,
+      "moral": 18,
+      "ecologia": 38,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 92,
+      "representacao": 76,
+      "poder": 20,
+      "imigracao": 22,
+      "geopolitica": 42,
+      "soberania": 88,
+      "economia": 22,
+      "controle": 24,
+      "comercio": 28,
+      "religiao": 54,
+      "moral": 24,
+      "ecologia": 42,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "A Comunidade Polaco-Lituana proclamava a 'Liberdade Dourada' com rei eleito, Sejm e liberum veto, mas na prática o direito político restringia-se à szlachta (cerca de 8%–10% da população), enquanto a maioria camponesa permanecia sob servidão rígida. Sua confederação altamente descentralizada e a relativa tolerância religiosa inicial (Confederação de Varsóvia, 1573) deram lugar à paralisia estatal e às partilhas externas.",
+      "en": "The Polish-Lithuanian Commonwealth celebrated 'Golden Liberty' with an elected king, Sejm, and liberum veto, yet political rights belonged strictly to the szlachta nobility (roughly 8–10% of the population) while the peasant majority endured harsh serfdom. Its extreme decentralization and initial religious toleration (Warsaw Confederation, 1573) eroded into institutional paralysis and foreign partitions."
+    },
+    "evidence": [
+      {
+        "title": "Polish-Lithuanian Commonwealth — Golden Liberty, Sejm, and Partitions",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Poland/The-Commonwealth-1569-1795"
+      },
+      {
+        "title": "Liberum Veto and Noble Oligarchy in Early Modern Poland",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/liberum-veto"
+      }
+    ]
+  },
+  {
+    "id": "japao-tokugawa",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 6,
+      "poder": 86,
+      "imigracao": 98,
+      "geopolitica": 36,
+      "soberania": 98,
+      "economia": 44,
+      "controle": 80,
+      "comercio": 96,
+      "religiao": 26,
+      "moral": 8,
+      "ecologia": 58,
+      "tecnociencia": 26
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 4,
+      "poder": 78,
+      "imigracao": 98,
+      "geopolitica": 42,
+      "soberania": 98,
+      "economia": 38,
+      "controle": 74,
+      "comercio": 96,
+      "religiao": 20,
+      "moral": 4,
+      "ecologia": 60,
+      "tecnociencia": 20
+    },
+    "practiceSummary": {
+      "pt": "O xogunato Tokugawa (1603–1868) governava o Japão por meio do sistema bakuhan — equilíbrio feudal descentralizado entre o xogum em Edo e os daimyos regionais, controlado por alternância obrigatória de residência (sankin-kōtai). Na prática, impôs isolamento externo severo (sakoku), proibição violenta do cristianismo, estratificação rígida de classes e, notavelmente, rigorosa conservação florestal estatal contra o desmatamento.",
+      "en": "The Tokugawa Shogunate (1603–1868) ruled Japan via the bakuhan system—a decentralized feudal balance between the Edo shogunate and regional daimyo disciplined by alternate attendance (sankin-kōtai). In practice it enforced strict maritime seclusion (sakoku), brutal suppression of Christianity, rigid class hierarchy, and notably proactive state forestry conservation that halted deforestation."
+    },
+    "evidence": [
+      {
+        "title": "Tokugawa Period — Bakuhan System, Sakoku, and Social Order",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Tokugawa-period"
+      },
+      {
+        "title": "Sakoku — Maritime Seclusion Policy of Tokugawa Japan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/sakoku"
+      }
+    ]
+  },
+  {
+    "id": "china-qing",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 6,
+      "poder": 82,
+      "imigracao": 80,
+      "geopolitica": 68,
+      "soberania": 94,
+      "economia": 44,
+      "controle": 72,
+      "comercio": 84,
+      "religiao": 30,
+      "moral": 8,
+      "ecologia": 38,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 4,
+      "poder": 74,
+      "imigracao": 76,
+      "geopolitica": 54,
+      "soberania": 98,
+      "economia": 38,
+      "controle": 66,
+      "comercio": 88,
+      "religiao": 26,
+      "moral": 4,
+      "ecologia": 46,
+      "tecnociencia": 22
+    },
+    "practiceSummary": {
+      "pt": "A dinastia Qing (1644–1912) uniu autocracia imperial manchu, burocracia meritocrática confuciana e forte expansão territorial até Tibete e Xinjiang, impondo marcas de lealdade étnica (corte de cabelo obrigatório) e censura literária. Economicamente manteve o sistema de Cantão (forte restrição ao comércio marítimo) até ser forçada a abrir portos pelas Guerras do Ópio, enfrentando depois colapso fiscal e rebeliões massivas.",
+      "en": "The Qing dynasty (1644–1912) fused Manchu imperial autocracy with the Confucian examination bureaucracy and major territorial expansion into Tibet and Xinjiang, enforcing ethnic loyalty markers (queue mandate) and literary censorship. Economically it restricted maritime trade to the Canton system until the Opium Wars forced treaty ports open, later suffering fiscal strain and massive rebellions."
+    },
+    "evidence": [
+      {
+        "title": "Qing Dynasty — Imperial Governance, Canton System, and Opium Wars",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Qing-dynasty"
+      },
+      {
+        "title": "Canton System — Qing Regulation of Foreign Maritime Trade",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Canton-system"
+      }
+    ]
+  },
+  {
+    "id": "imperio-cajar",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 8,
+      "poder": 74,
+      "imigracao": 64,
+      "geopolitica": 54,
+      "soberania": 64,
+      "economia": 38,
+      "controle": 58,
+      "comercio": 42,
+      "religiao": 10,
+      "moral": 8,
+      "ecologia": 34,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 6,
+      "poder": 72,
+      "imigracao": 68,
+      "geopolitica": 68,
+      "soberania": 90,
+      "economia": 34,
+      "controle": 54,
+      "comercio": 56,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 40,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "O Império Cajar (1789–1925) reivindicava soberania absoluta do Xá e centralidade do clero xiita, mas na prática enfrentava fraca capacidade estatal, forte autonomia de confederações tribais e profunda erosão da soberania por concessões econômicas e esferas de influência britânicas e russas (incluindo o Acordo de 1907). Somente no fim do período surgiu a Revolução Constitucional (1905–1911), rapidamente fragilizada.",
+      "en": "The Qajar Empire (1789–1925) claimed absolute royal sovereignty and Shiite clerical authority, yet in practice suffered weak administrative capacity, high autonomy among tribal confederations, and severe sovereignty erosion through British and Russian concessions and spheres of influence (including the 1907 Convention). Only late in the era did the Constitutional Revolution (1905–1911) briefly challenge autocracy."
+    },
+    "evidence": [
+      {
+        "title": "Qajar Dynasty — Governance, Foreign Concessions, and Constitutional Revolution",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Qajar-dynasty"
+      },
+      {
+        "title": "Iran — The Qajar Period and Anglo-Russian Rivalry",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Iran/The-Qajar-dynasty"
+      }
+    ]
+  },
+  {
+    "id": "treze-colonias",
+    "practiceVector": {
+      "estrutura": 80,
+      "representacao": 36,
+      "poder": 48,
+      "imigracao": 52,
+      "geopolitica": 58,
+      "soberania": 42,
+      "economia": 20,
+      "controle": 44,
+      "comercio": 72,
+      "religiao": 34,
+      "moral": 18,
+      "ecologia": 18,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 64,
+      "poder": 28,
+      "imigracao": 38,
+      "geopolitica": 44,
+      "soberania": 52,
+      "economia": 16,
+      "controle": 30,
+      "comercio": 44,
+      "religiao": 40,
+      "moral": 24,
+      "ecologia": 26,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "As Treze Colônias (c. 1732–1776) combinavam assembleias representativas locais e forte discurso de direitos dos colonos com exclusão política de mulheres, povos indígenas e africanos escravizados (base da economia de plantation no Sul). Eram subordinadas à soberania da Coroa britânica e às restrições mercantilistas dos Atos de Navegação, embora o contrabando atenuasse parcialmente o protecionismo metropolitano.",
+      "en": "The Thirteen Colonies (c. 1732–1776) combined active local assemblies and strong rhetoric of English liberties with the exclusion of women, Indigenous peoples, and enslaved Africans (the backbone of Southern plantation economies). They remained legally subordinate to British Crown sovereignty and mercantilist Navigation Acts, even as widespread smuggling partially blunted imperial trade controls."
+    },
+    "evidence": [
+      {
+        "title": "American Colonies — Assemblies, Slavery, and Imperial Navigation Acts",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/American-colonies"
+      },
+      {
+        "title": "Navigation Acts — British Mercantilist Trade Controls",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Navigation-Acts"
+      }
+    ]
+  },
+  {
+    "id": "vice-reino-da-nova-espanha",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 6,
+      "poder": 78,
+      "imigracao": 80,
+      "geopolitica": 64,
+      "soberania": 24,
+      "economia": 44,
+      "controle": 78,
+      "comercio": 88,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 18,
+      "tecnociencia": 30
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 4,
+      "poder": 68,
+      "imigracao": 86,
+      "geopolitica": 68,
+      "soberania": 18,
+      "economia": 38,
+      "controle": 72,
+      "comercio": 88,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 26,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "O Vice-reino da Nova Espanha (1535–1821) era entidade colonial dependente da Coroa espanhola, governada por vice-rei e audiências sob patronato régio e Inquisição. Na prática, estruturava-se em sociedade hierárquica de castas, mineração intensiva de prata (com impacto ecológico severo pelo uso de mercúrio), haciendas e monopólio comercial metropolitano (Galeão de Manila e frotas de Veracruz).",
+      "en": "The Viceroyalty of New Spain (1535–1821) operated as a colonial dependency of the Spanish Crown ruled by viceroy and audiencias under royal patronage and the Inquisition. In practice it relied on a rigid caste hierarchy, intensive silver mining (with heavy ecological damage from mercury amalgamation), haciendas, and tight metropolitan trade monopolies (Manila Galleon and Veracruz fleets)."
+    },
+    "evidence": [
+      {
+        "title": "Viceroyalty of New Spain — Colonial Administration and Silver Economy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Viceroyalty-of-New-Spain"
+      },
+      {
+        "title": "Mexico — Colonial Period and the Caste System",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Mexico/Expansion-of-Spanish-rule"
+      }
+    ]
+  },
+  {
+    "id": "prussia",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 66,
+      "geopolitica": 94,
+      "soberania": 88,
+      "economia": 52,
+      "controle": 74,
+      "comercio": 62,
+      "religiao": 38,
+      "moral": 16,
+      "ecologia": 26,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 22,
+      "poder": 72,
+      "imigracao": 64,
+      "geopolitica": 88,
+      "soberania": 90,
+      "economia": 44,
+      "controle": 66,
+      "comercio": 56,
+      "religiao": 46,
+      "moral": 20,
+      "ecologia": 32,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "O Reino da Prússia (1701–1918) sintetizou o Estado burocrático-militar europeu: alto investimento bélico permanente, serviço militar obrigatório, administração cameralista disciplinada e primazia dos Junkers. Combinava tolerância religiosa pragmática (acolhendo huguenotes) e pioneirismo educacional/científico com censura, sistema eleitoral de três classes pós-1849 e liderança militarizada na unificação alemã.",
+      "en": "The Kingdom of Prussia (1701–1918) epitomized the European bureaucratic-military state: high standing-army expenditure, conscription, disciplined cameralist administration, and Junker dominance. It paired pragmatic religious toleration (welcoming Huguenots) and educational/scientific leadership with censorship, the unequal three-class franchise after 1849, and militarized leadership of German unification."
+    },
+    "evidence": [
+      {
+        "title": "Prussia — Military State, Cameralism, and German Unification",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Prussia"
+      },
+      {
+        "title": "Frederick II — Enlightened Absolutism and Prussian Statecraft",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Frederick-II-king-of-Prussia"
+      }
+    ]
+  },
+  {
+    "id": "imperio-russo-czarista",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 4,
+      "poder": 92,
+      "imigracao": 82,
+      "geopolitica": 88,
+      "soberania": 92,
+      "economia": 48,
+      "controle": 78,
+      "comercio": 76,
+      "religiao": 10,
+      "moral": 6,
+      "ecologia": 24,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 2,
+      "poder": 84,
+      "imigracao": 86,
+      "geopolitica": 84,
+      "soberania": 96,
+      "economia": 40,
+      "controle": 72,
+      "comercio": 74,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 30,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "O Império Russo dos Romanov (1613–1917) operava sob autocracia absoluta do czar ('Ortodoxia, Autocracia e Nacionalidade'), polícia secreta (Okhrana), censura rigorosa e servidão agrária até 1861. Na prática, conduziu russificação forçada e restrições antissemitas (Zona de Assentamento), mantendo expansão militar constante, protecionismo tarifário industrializador tardio e forte controle estatal sobre a Igreja Ortodoxa.",
+      "en": "The Romanov Russian Empire (1613–1917) functioned under absolute tsarist autocracy ('Orthodoxy, Autocracy, and Nationality'), secret policing (Okhrana), strict censorship, and serfdom until 1861. In practice it pursued forced Russification and antisemitic restrictions (Pale of Settlement), sustained military expansion, late industrializing tariff protection, and tight state control over the Orthodox Church."
+    },
+    "evidence": [
+      {
+        "title": "Russian Empire — Autocracy, Serfdom, and Russification",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Russian-Empire"
+      },
+      {
+        "title": "Okhrana — Tsarist Secret Police and Political Repression",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Okhrana"
+      }
+    ]
+  },
+  {
+    "id": "imperio-austriaco",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 10,
+      "poder": 84,
+      "imigracao": 64,
+      "geopolitica": 74,
+      "soberania": 80,
+      "economia": 44,
+      "controle": 70,
+      "comercio": 66,
+      "religiao": 16,
+      "moral": 10,
+      "ecologia": 30,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 6,
+      "poder": 74,
+      "imigracao": 66,
+      "geopolitica": 68,
+      "soberania": 78,
+      "economia": 38,
+      "controle": 62,
+      "comercio": 62,
+      "religiao": 10,
+      "moral": 6,
+      "ecologia": 34,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "O Império Austríaco (1804–1867), especialmente sob o sistema Metternich e o neoabsolutismo pós-1848, articulava vigilância policial, censura, repressão a movimentos liberais e primazia católica (Concordata de 1855). Embora oficialmente centralizado em Viena, administrava um mosaico multiétnico com fortes tensões húngaras, italianas e eslavas, e mantinha barreiras protecionistas fora do Zollverein alemão.",
+      "en": "The Austrian Empire (1804–1867), particularly under the Metternich system and post-1848 neo-absolutism, enforced police surveillance, censorship, suppression of liberal movements, and Catholic primacy (1855 Concordat). Though formally centralized in Vienna, it governed a multi-ethnic mosaic marked by Hungarian, Italian, and Slavic resistance, and kept protective tariffs outside the German Zollverein."
+    },
+    "evidence": [
+      {
+        "title": "Austrian Empire — Metternich System and Neo-Absolutism (1804–1867)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Austrian-Empire"
+      },
+      {
+        "title": "Klemens von Metternich — Concert of Europe and Conservative Repression",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Klemens-von-Metternich"
+      }
+    ]
+  },
+  {
+    "id": "imperio-austro-hungaro",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 34,
+      "poder": 62,
+      "imigracao": 54,
+      "geopolitica": 72,
+      "soberania": 78,
+      "economia": 44,
+      "controle": 62,
+      "comercio": 56,
+      "religiao": 28,
+      "moral": 20,
+      "ecologia": 30,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 44,
+      "poder": 52,
+      "imigracao": 46,
+      "geopolitica": 64,
+      "soberania": 76,
+      "economia": 38,
+      "controle": 54,
+      "comercio": 50,
+      "religiao": 24,
+      "moral": 22,
+      "ecologia": 34,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "O Império Austro-Húngaro (1867–1918) funcionava como monarquia dual federalizada (Cisleitânia e Transleitânia) unida por monarca, exército e finanças comuns. Na prática, havia forte assimetria: sufrágio universal masculino na Áustria desde 1907 contrastava com sufrágio censitário e magiarização agressiva na Hungria. Combinava modernização industrial e científica em Viena/Budapeste com militarização crescente até 1914.",
+      "en": "Austria-Hungary (1867–1918) operated as a dual federalized monarchy (Cisleithania and Transleithania) sharing a monarch, army, and foreign/fiscal ministries. In practice stark asymmetries persisted: universal male suffrage in Austria from 1907 contrasted with restricted franchise and aggressive Magyarization in Hungary. Industrial and scientific dynamism in Vienna/Budapest coexisted with rising militarization before 1914."
+    },
+    "evidence": [
+      {
+        "title": "Austria-Hungary — Dual Monarchy, Ausgleich of 1867, and Nationalities",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Austria-Hungary"
+      },
+      {
+        "title": "V-Dem Historical Dataset — Austria and Hungary Representation Series",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-irlanda",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 76,
+      "geopolitica": 58,
+      "soberania": 22,
+      "economia": 30,
+      "controle": 64,
+      "comercio": 74,
+      "religiao": 10,
+      "moral": 12,
+      "ecologia": 26,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 42,
+      "poder": 62,
+      "imigracao": 72,
+      "geopolitica": 52,
+      "soberania": 38,
+      "economia": 26,
+      "controle": 52,
+      "comercio": 66,
+      "religiao": 6,
+      "moral": 10,
+      "ecologia": 32,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "O Reino da Irlanda (1542–1800) era formalmente um reino separado com Parlamento em Dublin, mas na prática permanecia subordinado à Coroa e ao Parlamento britânicos (Lei de Poynings). As Leis Penais excluíam a maioria católica de cargos públicos, voto e plena propriedade da terra em favor da minoria anglicana (Protestant Ascendancy), sob restrições comerciais britânicas até o Ato de União de 1800.",
+      "en": "The Kingdom of Ireland (1542–1800) was formally a separate kingdom with a Dublin Parliament, yet remained practically subordinate to the British Crown and Parliament (Poynings' Law). The Penal Laws excluded the Catholic majority from office, voting, and full land ownership in favor of the Anglican minority (Protestant Ascendancy), under British trade restrictions until the 1800 Act of Union."
+    },
+    "evidence": [
+      {
+        "title": "Ireland — The Kingdom of Ireland, Penal Laws, and Protestant Ascendancy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Ireland/The-17th-century"
+      },
+      {
+        "title": "Penal Laws — Legal Disenfranchisement of Irish Catholics",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Penal-Laws"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-dinamarca-e-noruega",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 8,
+      "poder": 72,
+      "imigracao": 72,
+      "geopolitica": 64,
+      "soberania": 86,
+      "economia": 44,
+      "controle": 68,
+      "comercio": 72,
+      "religiao": 12,
+      "moral": 14,
+      "ecologia": 34,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 6,
+      "poder": 62,
+      "imigracao": 74,
+      "geopolitica": 60,
+      "soberania": 88,
+      "economia": 38,
+      "controle": 62,
+      "comercio": 68,
+      "religiao": 6,
+      "moral": 10,
+      "ecologia": 38,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "A união real da Dinamarca-Noruega (1537–1814) codificou o absolutismo mais formalizado da Europa (Kongeloven de 1665), centralizado em Copenhague sob a Igreja estatal luterana. Na prática, cobrava o pedágio estratégico do estreito de Øresund, mantinha monopólios comerciais régios na Islândia e nas colônias e combinou servidão rural dinamarquesa (stavnsbånd) com reformas agrárias iluministas no fim do século XVIII.",
+      "en": "The Denmark-Norway union (1537–1814) codified early modern Europe's most explicit absolutism (the 1665 Lex Regia/Kongeloven), centralized in Copenhagen under a Lutheran state church. In practice it extracted strategic Sound Dues at Øresund, enforced royal trade monopolies over Iceland and colonies, and combined Danish rural serfdom (stavnsbånd) with late-18th-century enlightened agrarian reforms."
+    },
+    "evidence": [
+      {
+        "title": "Denmark — Absolutism, Kongeloven, and the Union with Norway",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Denmark/The-era-of-absolutism"
+      },
+      {
+        "title": "Norway — Union with Denmark (1536–1814)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Norway/Union-with-Denmark"
+      }
+    ]
+  },
+  {
+    "id": "eleitorado-de-hanover",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 18,
+      "poder": 58,
+      "imigracao": 54,
+      "geopolitica": 54,
+      "soberania": 48,
+      "economia": 36,
+      "controle": 52,
+      "comercio": 46,
+      "religiao": 26,
+      "moral": 22,
+      "ecologia": 38,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 24,
+      "poder": 48,
+      "imigracao": 52,
+      "geopolitica": 48,
+      "soberania": 56,
+      "economia": 32,
+      "controle": 44,
+      "comercio": 40,
+      "religiao": 28,
+      "moral": 26,
+      "ecologia": 42,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "O Eleitorado de Hanôver (1692–1814) integrou o Sacro Império em união pessoal com a Coroa britânica a partir de 1714, o que limitava sua autonomia diplomática efetiva ao subordiná-lo a rivalidades anglo-francesas. Internamente era governado por aristocracia e estamentos locais luteranos, destacando-se como polo do Iluminismo acadêmico germânico (Universidade de Göttingen, fundada em 1737) com repressão moderada.",
+      "en": "The Electorate of Hanover (1692–1814) belonged to the Holy Roman Empire in personal union with the British Crown from 1714, curbing its diplomatic autonomy by tying it to Anglo-French conflicts. Internally it was run by Lutheran estates and landed elites, emerging as a leading hub of the German academic Enlightenment (University of Göttingen, founded 1737) with comparatively moderate repression."
+    },
+    "evidence": [
+      {
+        "title": "Hanover — Electorate and Personal Union with Great Britain",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Hanover-historical-state-Germany"
+      },
+      {
+        "title": "University of Göttingen — German Enlightenment Scholarship",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/University-of-Gottingen"
+      }
+    ]
+  },
+  {
+    "id": "grao-ducado-da-toscana",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 18,
+      "poder": 44,
+      "imigracao": 46,
+      "geopolitica": 34,
+      "soberania": 64,
+      "economia": 32,
+      "controle": 44,
+      "comercio": 36,
+      "religiao": 34,
+      "moral": 34,
+      "ecologia": 46,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 26,
+      "poder": 28,
+      "imigracao": 42,
+      "geopolitica": 28,
+      "soberania": 68,
+      "economia": 28,
+      "controle": 36,
+      "comercio": 28,
+      "religiao": 38,
+      "moral": 40,
+      "ecologia": 50,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "O Grão-Ducado da Toscana (1569–1859), especialmente sob Pedro Leopoldo de Habsburgo-Lorena no século XVIII, tornou-se referência do despotismo esclarecido europeu: aboliu formalmente a pena de morte e a tortura (Código Leopoldino de 1786), reduziu privilégios eclesiásticos e liberalizou o comércio de grãos. Ainda assim, permaneceu monarquia autocrática sem parlamento efetivo e vulnerável à tutela austríaca após 1815.",
+      "en": "The Grand Duchy of Tuscany (1569–1859), notably under Peter Leopold of Habsburg-Lorraine in the 18th century, became a benchmark of enlightened absolutism: it formally abolished capital punishment and torture (1786 Leopoldine Code), curbed ecclesiastical privileges, and liberalized grain trade. Yet it remained an autocratic monarchy without an effective parliament and reliant on Austrian backing after 1815."
+    },
+    "evidence": [
+      {
+        "title": "Grand Duchy of Tuscany — Medici and Habsburg-Lorraine Reformism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Tuscany"
+      },
+      {
+        "title": "Leopold II — The 1786 Penal Code and Tuscan Abolition of Torture",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Leopold-II-Holy-Roman-emperor"
+      }
+    ]
+  },
+  {
+    "id": "reino-de-napoles",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 6,
+      "poder": 76,
+      "imigracao": 72,
+      "geopolitica": 58,
+      "soberania": 58,
+      "economia": 40,
+      "controle": 66,
+      "comercio": 72,
+      "religiao": 10,
+      "moral": 8,
+      "ecologia": 32,
+      "tecnociencia": 30
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 4,
+      "poder": 68,
+      "imigracao": 74,
+      "geopolitica": 62,
+      "soberania": 70,
+      "economia": 36,
+      "controle": 60,
+      "comercio": 68,
+      "religiao": 6,
+      "moral": 4,
+      "ecologia": 38,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "O Reino de Nápoles (1282–1816), sobretudo sob os Bourbons, manteve estrutura agrária semifeudal (latifúndio), forte poder católico e absolutismo régio com violentas repressões contrarrevolucionárias (como o colapso da República Partenopeia em 1799). Na prática, sua soberania oscilou sob tutela espanhola, austríaca e napoleônica, com tarifas protecionistas e baixa industrialização fora da capital.",
+      "en": "The Kingdom of Naples (1282–1816), particularly under Bourbon rule, sustained a semi-feudal agrarian structure (latifundia), strong Catholic authority, and royal absolutism backed by harsh counter-revolutionary repression (such as crushing the 1799 Parthenopean Republic). In practice its sovereignty fluctuated under Spanish, Austrian, and Napoleonic influence, with protective tariffs and limited industrialization."
+    },
+    "evidence": [
+      {
+        "title": "Kingdom of Naples — Bourbon Rule and Counter-Revolution",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Kingdom-of-Naples"
+      },
+      {
+        "title": "Kingdom of the Two Sicilies — Origins in Bourbon Naples and Sicily",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Kingdom-of-the-Two-Sicilies"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-sardenha",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 38,
+      "poder": 54,
+      "imigracao": 54,
+      "geopolitica": 72,
+      "soberania": 72,
+      "economia": 38,
+      "controle": 46,
+      "comercio": 36,
+      "religiao": 46,
+      "moral": 34,
+      "ecologia": 30,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 52,
+      "poder": 42,
+      "imigracao": 48,
+      "geopolitica": 66,
+      "soberania": 78,
+      "economia": 32,
+      "controle": 38,
+      "comercio": 28,
+      "religiao": 54,
+      "moral": 40,
+      "ecologia": 34,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "O Reino da Sardenha-Piemonte (1720–1861), sob o Estatuto Albertino (1848) e as reformas de Camillo di Cavour na década de 1850, converteu-se em monarquia constitucional censitária, laicizou bens eclesiásticos (Leis Siccardi), reduziu tarifas comerciais e expandiu ferrovias. Na prática, articulou diplomacia ofensiva e aliança com a França de Napoleão III para liderar militarmente a unificação italiana.",
+      "en": "The Kingdom of Sardinia-Piedmont (1720–1861), under the 1848 Statuto Albertino and Camillo di Cavour's 1850s reforms, became a census-based constitutional monarchy, curbed church privileges (Siccardi Laws), cut tariffs, and expanded railways. In practice it leveraged assertive diplomacy and alliance with Napoleon III's France to lead Italian unification through war."
+    },
+    "evidence": [
+      {
+        "title": "Kingdom of Sardinia — Piedmont, Statuto Albertino, and Cavour",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Kingdom-of-Sardinia"
+      },
+      {
+        "title": "Camillo Benso, Count of Cavour — Liberal Reforms and Risorgimento",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Camillo-Benso-conte-di-Cavour"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-baviera",
+    "practiceVector": {
+      "estrutura": 70,
+      "representacao": 34,
+      "poder": 58,
+      "imigracao": 62,
+      "geopolitica": 54,
+      "soberania": 44,
+      "economia": 44,
+      "controle": 58,
+      "comercio": 44,
+      "religiao": 20,
+      "moral": 16,
+      "ecologia": 38,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 40,
+      "poder": 50,
+      "imigracao": 64,
+      "geopolitica": 48,
+      "soberania": 64,
+      "economia": 38,
+      "controle": 50,
+      "comercio": 40,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 42,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "O Reino da Baviera (1805–1918) adotou constituição bicameral em 1818 e preservou forte autonomia regional, exército próprio em tempos de paz, correio e identidade católica conservadora mesmo após integrar o Império Alemão em 1871. Na prática, participou do Zollverein aduaneiro alemão, resistiu parcialmente ao Kulturkampf de Bismarck e cedeu soberania externa e monetária à federação imperial.",
+      "en": "The Kingdom of Bavaria (1805–1918) adopted a bicameral constitution in 1818 and retained substantial regional autonomy, a peacetime army, postal services, and conservative Catholic identity even after joining the German Empire in 1871. In practice it participated in the Zollverein customs union, partially resisted Bismarck's Kulturkampf, and ceded foreign and monetary sovereignty to Berlin."
+    },
+    "evidence": [
+      {
+        "title": "Bavaria — Kingdom, Constitutional Autonomy, and German Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Bavaria"
+      },
+      {
+        "title": "Zollverein — German Customs Union and Economic Integration",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Zollverein"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-saxonia",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 36,
+      "poder": 62,
+      "imigracao": 56,
+      "geopolitica": 54,
+      "soberania": 38,
+      "economia": 40,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 34,
+      "moral": 28,
+      "ecologia": 24,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 44,
+      "poder": 52,
+      "imigracao": 54,
+      "geopolitica": 48,
+      "soberania": 48,
+      "economia": 34,
+      "controle": 46,
+      "comercio": 32,
+      "religiao": 36,
+      "moral": 32,
+      "ecologia": 28,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "O Reino da Saxônia (1806–1918) tornou-se um dos polos industriais, têxteis, mecânicos e mineiros mais avançados da Europa Central, com população majoritariamente luterana sob dinastia católica. Na prática, manteve instituições parlamentares com restrições censitárias (incluindo o endurecimento eleitoral de 1896 contra o crescimento social-democrata), forte policiamento industrial e integração aduaneira/política ao Império Alemão.",
+      "en": "The Kingdom of Saxony (1806–1918) emerged as one of Central Europe's most advanced industrial, textile, mechanical, and mining hubs, with a predominantly Lutheran population under a Catholic dynasty. In practice it maintained parliamentary institutions alongside restrictive voting rules (including the 1896 franchise crackdown against rising Social Democrats), industrial policing, and full integration into the German Empire."
+    },
+    "evidence": [
+      {
+        "title": "Saxony — Industrialization and the Kingdom within the German Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Saxony-historical-region-Europe"
+      },
+      {
+        "title": "German Empire — Federal States and Imperial Governance (1871–1918)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Germany/The-empire-1871-1918"
+      }
+    ]
+  },
+  {
+    "id": "reino-do-nepal",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 8,
+      "poder": 78,
+      "imigracao": 82,
+      "geopolitica": 60,
+      "soberania": 76,
+      "economia": 44,
+      "controle": 70,
+      "comercio": 76,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 46,
+      "tecnociencia": 24
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 10,
+      "poder": 70,
+      "imigracao": 84,
+      "geopolitica": 66,
+      "soberania": 92,
+      "economia": 40,
+      "controle": 66,
+      "comercio": 78,
+      "religiao": 4,
+      "moral": 6,
+      "ecologia": 52,
+      "tecnociencia": 24
+    },
+    "practiceSummary": {
+      "pt": "O Reino do Nepal (1768–2008) estruturou-se como monarquia hindu himalaica baseada no código de castas (Muluki Ain de 1854), que atravessou a autocracia hereditária dos primeiros-ministros Rana (1846–1951) e o regime sem partidos Panchayat (1960–1990). Embora nunca formalmente colonizado, cedeu território e autonomia externa parcial após a Guerra Anglo-Nepalesa (Tratado de Sugauli, 1816), mantendo isolamento comercial prolongado.",
+      "en": "The Kingdom of Nepal (1768–2008) was structured as a Hindu Himalayan monarchy codified by caste hierarchy (1854 Muluki Ain), spanning the hereditary Rana oligarchy (1846–1951) and the partyless Panchayat system (1960–1990). Though never formally colonized, it ceded territory and some external autonomy after the Anglo-Nepalese War (1816 Treaty of Sugauli) while maintaining prolonged trade isolation."
+    },
+    "evidence": [
+      {
+        "title": "Nepal — Shah Unification, Rana Regime, and Constitutional History",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Nepal/History"
+      },
+      {
+        "title": "Treaty of Sugauli — Anglo-Nepalese War Settlement (1816)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Treaty-of-Sugauli"
+      }
+    ]
+  },
+  {
+    "id": "reino-unido-vitoriano-imperio-britanico",
+    "practiceVector": {
+      "estrutura": 66,
+      "representacao": 42,
+      "poder": 62,
+      "imigracao": 54,
+      "geopolitica": 88,
+      "soberania": 86,
+      "economia": 20,
+      "controle": 30,
+      "comercio": 14,
+      "religiao": 40,
+      "moral": 18,
+      "ecologia": 12,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 74,
+      "poder": 34,
+      "imigracao": 38,
+      "geopolitica": 64,
+      "soberania": 80,
+      "economia": 14,
+      "controle": 20,
+      "comercio": 8,
+      "religiao": 42,
+      "moral": 22,
+      "ecologia": 18,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "O Império Britânico vitoriano (1837–1901) apresenta forte divergência entre metrópole e colônias: internamente, expandiu o parlamentarismo (reformas de 1867 e 1884), adotou livre-comércio unilateral (revogação das Corn Laws em 1846) e liderou a industrialização movida a carvão. Na prática imperial, porém, impôs governo autocrático a milhões de súditos sem voto, travou as Guerras do Ópio e reprimiu revoltas com extrema violência.",
+      "en": "The Victorian British Empire (1837–1901) exhibited a stark metropole-colony divide: domestically it broadened parliamentary suffrage (1867 and 1884 Reform Acts), enacted unilateral free trade (1846 Corn Laws repeal), and pioneered coal-powered industrialization. Across its empire, however, it ruled hundreds of millions without voting rights, waged the Opium Wars, and crushed uprisings with severe force."
+    },
+    "evidence": [
+      {
+        "title": "British Empire — Victorian Expansion, Free Trade, and Imperial Rule",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/British-Empire"
+      },
+      {
+        "title": "Corn Laws — Repeal and British Free-Trade Policy (1846)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Corn-Law-British-history"
+      }
+    ]
+  },
+  {
+    "id": "raj-britanico",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 10,
+      "poder": 86,
+      "imigracao": 76,
+      "geopolitica": 78,
+      "soberania": 12,
+      "economia": 30,
+      "controle": 58,
+      "comercio": 28,
+      "religiao": 46,
+      "moral": 18,
+      "ecologia": 18,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 30,
+      "poder": 60,
+      "imigracao": 60,
+      "geopolitica": 58,
+      "soberania": 18,
+      "economia": 22,
+      "controle": 44,
+      "comercio": 16,
+      "religiao": 56,
+      "moral": 28,
+      "ecologia": 24,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "O Raj Britânico (1858–1947) substituiu a Companhia das Índias Orientais pelo domínio direto da Coroa via vice-rei e serviço civil, integrando mais de 500 estados principescos indiretos. Embora construísse ferrovias e telégrafos, operava como extração colonial sem soberania indiana, com repressão violenta (Massacre de Amritsar, 1919), leis de sedição, fomes agravadas por políticas exportadoras e partilha sangrenta em 1947.",
+      "en": "The British Raj (1858–1947) replaced East India Company rule with direct Crown governance under a viceroy and civil service alongside over 500 princely states. While building railways and telegraphs, it operated as a colonial extraction regime devoid of Indian sovereignty, enforcing sedition laws, violent repression (1919 Amritsar massacre), export-linked famines, and the traumatic 1947 Partition."
+    },
+    "evidence": [
+      {
+        "title": "British Raj — Direct Crown Rule, Colonial Economy, and Partition",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/British-raj"
+      },
+      {
+        "title": "Massacre of Amritsar (1919) — Colonial Coercion in British India",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Jallianwala-Bagh-Massacre"
+      }
+    ]
+  },
+  {
+    "id": "primeira-republica-francesa",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 18,
+      "poder": 92,
+      "imigracao": 80,
+      "geopolitica": 94,
+      "soberania": 92,
+      "economia": 48,
+      "controle": 78,
+      "comercio": 76,
+      "religiao": 88,
+      "moral": 60,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 84,
+      "poder": 24,
+      "imigracao": 44,
+      "geopolitica": 54,
+      "soberania": 90,
+      "economia": 44,
+      "controle": 58,
+      "comercio": 56,
+      "religiao": 92,
+      "moral": 76,
+      "ecologia": 34,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "A Primeira República Francesa (1792–1804) exemplifica a maior distância entre retórica e prática da época: proclamou direitos do homem e sufrágio universal (Constituição de 1793, jamais aplicada), mas governou sob o Terror do Comitê de Salvação Pública, a Lei dos Suspeitos, execuções sumárias, repressão na Vendeia e golpe do 18 Brumário. Impôs unitarismo férreo, descristianização, tabela de preços (Maximum) e levée en masse militar.",
+      "en": "The French First Republic (1792–1804) exemplifies the era's widest rhetoric-practice gap: it proclaimed universal rights and democracy (the unimplemented 1793 Constitution), yet governed through the Reign of Terror under the Committee of Public Safety, the Law of Suspects, mass executions, the Vendée suppression, and the 18 Brumaire coup. It enforced rigid unitarism, dechristianization, price controls (Law of the Maximum), and mass military conscription (levée en masse)."
+    },
+    "evidence": [
+      {
+        "title": "First Republic of France — Reign of Terror, Directory, and Consulate",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/First-Republic-French-history"
+      },
+      {
+        "title": "Reign of Terror — Committee of Public Safety and Revolutionary Coercion",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Reign-of-Terror"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "tchequia",
+    "practiceVector": {
+      "estrutura": 32.0,
+      "representacao": 84.0,
+      "poder": 29.0,
+      "imigracao": 64.0,
+      "geopolitica": 45.0,
+      "soberania": 42.0,
+      "economia": 42.8,
+      "controle": 38.0,
+      "comercio": 30.0,
+      "religiao": 82.0,
+      "moral": 63.0,
+      "ecologia": 52.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 90.0,
+      "poder": 25.0,
+      "imigracao": 66.0,
+      "geopolitica": 48.0,
+      "soberania": 48.0,
+      "economia": 38.0,
+      "controle": 33.0,
+      "comercio": 25.0,
+      "religiao": 84.0,
+      "moral": 65.0,
+      "ecologia": 54.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Democracia parlamentar consolidada (Freedom House 95/100; V-Dem LDI 0,794), fortemente secular e industrializada. Mantém adesão plena à UE e à OTAN com gastos militares próximos de 1,84% do PIB, postura migratória cautelosa fora do fluxo ucraniano e dependência persistente de carvão e energia nuclear na transição energética.",
+      "en": "Consolidated parliamentary democracy (Freedom House 95/100; V-Dem LDI 0.794), highly secular and industrialized. Fully integrated into the EU and NATO with defense spending around 1.84% of GDP, cautious asylum stance outside Ukrainian refugees, and continued reliance on coal and nuclear energy."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Czechia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/czechia/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Liberal Democracy Index",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "estonia",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 88.0,
+      "poder": 27.0,
+      "imigracao": 62.0,
+      "geopolitica": 64.0,
+      "soberania": 39.0,
+      "economia": 43.6,
+      "controle": 24.0,
+      "comercio": 20.0,
+      "religiao": 80.0,
+      "moral": 70.0,
+      "ecologia": 50.0,
+      "tecnociencia": 78.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 93.0,
+      "poder": 22.0,
+      "imigracao": 60.0,
+      "geopolitica": 66.0,
+      "soberania": 35.0,
+      "economia": 36.0,
+      "controle": 20.0,
+      "comercio": 18.0,
+      "religiao": 82.0,
+      "moral": 73.0,
+      "ecologia": 56.0,
+      "tecnociencia": 84.0
+    },
+    "practiceSummary": {
+      "pt": "República parlamentar digital e líder democrática do Leste Europeu (Freedom House 96/100; V-Dem LDI 0,837). Aprovou o casamento igualitário em 2024 e investe 3,37% do PIB em defesa (SIPRI), mas mantém exigências linguísticas estritas para a minoria russófona e forte dependência histórica de xisto betuminoso.",
+      "en": "Digital parliamentary republic and top Eastern European democracy (Freedom House 96/100; V-Dem LDI 0.837). Enacted same-sex marriage in 2024 and spends 3.37% of GDP on defense (SIPRI), while maintaining strict language requirements for its Russophone minority and legacy oil-shale energy challenges."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Estonia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/estonia/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database 2024",
+        "institution": "Stockholm International Peace Research Institute",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "eslovenia",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 76.0,
+      "poder": 31.0,
+      "imigracao": 56.0,
+      "geopolitica": 34.0,
+      "soberania": 32.0,
+      "economia": 46.5,
+      "controle": 52.0,
+      "comercio": 30.0,
+      "religiao": 69.0,
+      "moral": 69.0,
+      "ecologia": 60.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 34.0,
+      "representacao": 86.0,
+      "poder": 26.0,
+      "imigracao": 52.0,
+      "geopolitica": 30.0,
+      "soberania": 28.0,
+      "economia": 50.0,
+      "controle": 48.0,
+      "comercio": 26.0,
+      "religiao": 72.0,
+      "moral": 73.0,
+      "ecologia": 65.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Democracia parlamentar da zona do euro com elevado gasto social (46,5% do PIB segundo o FMI), casamento igualitário e fortes salvaguardas civis (Freedom House 97/100). Seu índice V-Dem LDI (0,589) reflete tensões institucionais residuais na mídia pública e no Judiciário, além de orçamento militar contido (1,54% do PIB).",
+      "en": "Eurozone parliamentary democracy with high social expenditure (46.5% of GDP per IMF), same-sex marriage, and strong civil liberties (Freedom House 97/100). Its V-Dem LDI (0.589) reflects residual institutional friction in public media and the judiciary, alongside modest defense spending (1.54% of GDP)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Slovenia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/slovenia/freedom-world/2025"
+      },
+      {
+        "title": "World Economic Outlook: General Government Expenditure (Slovenia)",
+        "institution": "International Monetary Fund",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Data"
+      }
+    ]
+  },
+  {
+    "id": "eslovaquia",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 61.0,
+      "poder": 58.0,
+      "imigracao": 76.0,
+      "geopolitica": 36.0,
+      "soberania": 58.0,
+      "economia": 47.1,
+      "controle": 52.0,
+      "comercio": 34.0,
+      "religiao": 34.0,
+      "moral": 30.0,
+      "ecologia": 40.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 30.0,
+      "representacao": 79.0,
+      "poder": 44.0,
+      "imigracao": 80.0,
+      "geopolitica": 32.0,
+      "soberania": 68.0,
+      "economia": 54.0,
+      "controle": 56.0,
+      "comercio": 38.0,
+      "religiao": 30.0,
+      "moral": 26.0,
+      "ecologia": 44.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Membro da UE e da OTAN (2,03% do PIB em defesa), mas em deterioração institucional desde 2023 sob Robert Fico: extinção da Procuradoria Especial anticorrupção, reforma do código penal, pressão sobre a mídia pública e atrito com Bruxelas (V-Dem LDI 0,573; Freedom House 88/100).",
+      "en": "EU and NATO member (2.03% of GDP in defense) experiencing institutional backsliding since 2023 under Robert Fico: dissolution of the Special Prosecutor's Office, criminal code overhauls, pressure on public broadcasting, and friction with Brussels (V-Dem LDI 0.573; Freedom House 88/100)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Slovakia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/slovakia/freedom-world/2025"
+      },
+      {
+        "title": "Rule of Law and Criminal Code Reforms in Slovakia",
+        "institution": "Carnegie Endowment for International Peace",
+        "year": 2024,
+        "url": "https://carnegieendowment.org/"
+      }
+    ]
+  },
+  {
+    "id": "lituania",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 78.0,
+      "poder": 36.0,
+      "imigracao": 67.0,
+      "geopolitica": 64.0,
+      "soberania": 42.0,
+      "economia": 40.0,
+      "controle": 38.0,
+      "comercio": 26.0,
+      "religiao": 52.0,
+      "moral": 44.0,
+      "ecologia": 49.0,
+      "tecnociencia": 60.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 88.0,
+      "poder": 30.0,
+      "imigracao": 64.0,
+      "geopolitica": 68.0,
+      "soberania": 38.0,
+      "economia": 38.0,
+      "controle": 34.0,
+      "comercio": 22.0,
+      "religiao": 54.0,
+      "moral": 48.0,
+      "ecologia": 54.0,
+      "tecnociencia": 65.0
+    },
+    "practiceSummary": {
+      "pt": "República semipresidencialista báltica com democracia consolidada (Freedom House 90/100; V-Dem LDI 0,712). Elevou gastos militares a 3,08% do PIB diante da ameaça russa e bielorrussa, endureceu o controle de fronteiras contra migração instrumentalizada e mantém tradição católica moderada com lento avanço em direitos civis.",
+      "en": "Baltic semi-presidential republic with consolidated democracy (Freedom House 90/100; V-Dem LDI 0.712). Raised defense spending to 3.08% of GDP amid Russian and Belarusian threats, tightened border controls against weaponized migration, and combines Catholic heritage with gradual civil-rights expansion."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Lithuania",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/lithuania/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database 2024",
+        "institution": "Stockholm International Peace Research Institute",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "letonia",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 80.0,
+      "poder": 38.0,
+      "imigracao": 74.0,
+      "geopolitica": 67.0,
+      "soberania": 41.0,
+      "economia": 44.5,
+      "controle": 39.0,
+      "comercio": 25.0,
+      "religiao": 64.0,
+      "moral": 48.0,
+      "ecologia": 48.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 89.0,
+      "poder": 32.0,
+      "imigracao": 70.0,
+      "geopolitica": 70.0,
+      "soberania": 37.0,
+      "economia": 40.0,
+      "controle": 35.0,
+      "comercio": 21.0,
+      "religiao": 66.0,
+      "moral": 52.0,
+      "ecologia": 54.0,
+      "tecnociencia": 63.0
+    },
+    "practiceSummary": {
+      "pt": "Democracia parlamentar da UE e da OTAN (Freedom House 89/100; V-Dem LDI 0,751), com orçamento de defesa de 3,61% do PIB (SIPRI) e retomada do serviço militar. Aprovou uniões civis em 2024, mas mantém restrições severas de cidadania e língua a parte expressiva da população russófona.",
+      "en": "EU and NATO parliamentary democracy (Freedom House 89/100; V-Dem LDI 0.751) with defense spending at 3.61% of GDP (SIPRI) and reinstated conscription. Legalized civil partnerships in 2024 while retaining strict citizenship and language restrictions affecting a large Russophone population."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Latvia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/latvia/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database 2024",
+        "institution": "Stockholm International Peace Research Institute",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "bielorrussia",
+    "practiceVector": {
+      "estrutura": 8.0,
+      "representacao": 5.0,
+      "poder": 95.0,
+      "imigracao": 74.0,
+      "geopolitica": 78.0,
+      "soberania": 76.0,
+      "economia": 70.0,
+      "controle": 79.0,
+      "comercio": 76.0,
+      "religiao": 42.0,
+      "moral": 20.0,
+      "ecologia": 24.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 62.0,
+      "poder": 55.0,
+      "imigracao": 64.0,
+      "geopolitica": 46.0,
+      "soberania": 88.0,
+      "economia": 74.0,
+      "controle": 70.0,
+      "comercio": 62.0,
+      "religiao": 46.0,
+      "moral": 22.0,
+      "ecologia": 42.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Autocracia fechada sob Alexander Lukashenko (Freedom House 7/100; 0/40 em direitos políticos). Mantém presos políticos, censura total, eleições sem competição real e alinhamento militar com a Rússia, em forte contraste com o discurso oficial de democracia soberana e estabilidade social.",
+      "en": "Closed autocracy under Alexander Lukashenko (Freedom House 7/100; 0/40 on political rights). Enforces political imprisonment, total media censorship, non-competitive elections, and military alignment with Russia, sharply contradicting official rhetoric of sovereign democracy and social stability."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Belarus",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/belarus/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Autocratization Trends",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "armenia",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 54.0,
+      "poder": 52.0,
+      "imigracao": 64.0,
+      "geopolitica": 72.0,
+      "soberania": 54.0,
+      "economia": 44.0,
+      "controle": 44.0,
+      "comercio": 36.0,
+      "religiao": 35.0,
+      "moral": 28.0,
+      "ecologia": 39.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 76.0,
+      "poder": 40.0,
+      "imigracao": 56.0,
+      "geopolitica": 48.0,
+      "soberania": 46.0,
+      "economia": 40.0,
+      "controle": 38.0,
+      "comercio": 28.0,
+      "religiao": 32.0,
+      "moral": 34.0,
+      "ecologia": 46.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Democracia eleitoral frágil (Freedom House 54/100; V-Dem LDI ~0,42) que busca aproximação com a UE após congelar a participação na OTSC. Elevou gastos militares para 6,09% do PIB (SIPRI) depois da perda de Nagorno-Karabakh em 2023, mantendo forte influência cultural da Igreja Apostólica Armênia.",
+      "en": "Fragile electoral democracy (Freedom House 54/100; V-Dem LDI ~0.42) pivoting toward the EU after freezing CSTO participation. Military spending surged to 6.09% of GDP (SIPRI) following the 2023 loss of Nagorno-Karabakh, alongside strong cultural influence of the Armenian Apostolic Church."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Armenia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/armenia/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database 2024",
+        "institution": "Stockholm International Peace Research Institute",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "georgia",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 44.0,
+      "poder": 67.0,
+      "imigracao": 74.0,
+      "geopolitica": 42.0,
+      "soberania": 64.0,
+      "economia": 28.0,
+      "controle": 30.0,
+      "comercio": 20.0,
+      "religiao": 18.0,
+      "moral": 16.0,
+      "ecologia": 34.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 78.0,
+      "poder": 42.0,
+      "imigracao": 72.0,
+      "geopolitica": 34.0,
+      "soberania": 76.0,
+      "economia": 24.0,
+      "controle": 24.0,
+      "comercio": 16.0,
+      "religiao": 16.0,
+      "moral": 14.0,
+      "ecologia": 42.0,
+      "tecnociencia": 60.0
+    },
+    "practiceSummary": {
+      "pt": "Sofreu acentuado retrocesso democrático em 2024 (Freedom House 51/100): aprovação da lei de 'agentes estrangeiros', repressão a protestos massivos, eleições parlamentares contestadas e suspensão do processo de adesão à UE. Contrasta economia muito aberta com forte conservadorismo ortodoxo e guinada soberanista do partido Sonho Georgiano.",
+      "en": "Experienced sharp democratic backsliding in 2024 (Freedom House 51/100): passage of the 'foreign agents' law, crackdown on mass protests, disputed parliamentary elections, and suspension of EU accession talks. Contrasts a highly open market economy with strong Orthodox conservatism and Georgian Dream's sovereigntist turn."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Georgia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/georgia/freedom-world/2025"
+      },
+      {
+        "title": "Georgia's Foreign Influence Law and EU Accession Suspension",
+        "institution": "UK Parliament Research Briefings",
+        "year": 2024,
+        "url": "https://commonslibrary.parliament.uk/"
+      }
+    ]
+  },
+  {
+    "id": "albania",
+    "practiceVector": {
+      "estrutura": 19.0,
+      "representacao": 63.0,
+      "poder": 55.0,
+      "imigracao": 44.0,
+      "geopolitica": 46.0,
+      "soberania": 38.0,
+      "economia": 35.0,
+      "controle": 46.0,
+      "comercio": 26.0,
+      "religiao": 66.0,
+      "moral": 44.0,
+      "ecologia": 38.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 82.0,
+      "poder": 38.0,
+      "imigracao": 38.0,
+      "geopolitica": 44.0,
+      "soberania": 32.0,
+      "economia": 34.0,
+      "controle": 40.0,
+      "comercio": 22.0,
+      "religiao": 70.0,
+      "moral": 50.0,
+      "ecologia": 46.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "República parlamentar laica, membro da OTAN e candidata à UE (Freedom House 69/100). Embora apresente convivência inter-religiosa pacífica e abertura comercial, enfrenta corrupção sistêmica, concentração de poder sob o Partido Socialista e reformas judiciais ainda incompletas.",
+      "en": "Secular parliamentary republic, NATO member, and EU candidate (Freedom House 69/100). Despite peaceful interfaith coexistence and trade openness, it struggles with systemic corruption, power concentration under the Socialist Party, and incomplete judicial reforms."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Albania",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/albania/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Western Balkans",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "daguestao",
+    "practiceVector": {
+      "estrutura": 14.0,
+      "representacao": 10.0,
+      "poder": 94.0,
+      "imigracao": 82.0,
+      "geopolitica": 80.0,
+      "soberania": 78.0,
+      "economia": 68.0,
+      "controle": 80.0,
+      "comercio": 72.0,
+      "religiao": 10.0,
+      "moral": 6.0,
+      "ecologia": 26.0,
+      "tecnociencia": 44.0
+    },
+    "rhetoricVector": {
+      "estrutura": 58.0,
+      "representacao": 54.0,
+      "poder": 62.0,
+      "imigracao": 68.0,
+      "geopolitica": 70.0,
+      "soberania": 72.0,
+      "economia": 64.0,
+      "controle": 68.0,
+      "comercio": 64.0,
+      "religiao": 38.0,
+      "moral": 8.0,
+      "ecologia": 38.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "República constitucionalmente autônoma da Federação Russa (avaliada sob a Rússia na Freedom House: 12/100), mas na prática estritamente tutelada por Moscou, com forte dependência de subsídios federais, repressão securitária severa, política de clãs e tradicionalismo islâmico profundo.",
+      "en": "Constitutionally autonomous republic of the Russian Federation (evaluated under Russia in Freedom House: 12/100), yet tightly controlled by Moscow in practice, heavily dependent on federal subsidies, marked by severe security repression, clan politics, and deep Islamic traditionalism."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Russia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/russia/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025: Russia",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/russia"
+      }
+    ]
+  },
+  {
+    "id": "servia",
+    "practiceVector": {
+      "estrutura": 20.0,
+      "representacao": 47.0,
+      "poder": 70.0,
+      "imigracao": 74.0,
+      "geopolitica": 56.0,
+      "soberania": 64.0,
+      "economia": 54.0,
+      "controle": 64.0,
+      "comercio": 36.0,
+      "religiao": 22.0,
+      "moral": 24.0,
+      "ecologia": 32.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 80.0,
+      "poder": 44.0,
+      "imigracao": 70.0,
+      "geopolitica": 42.0,
+      "soberania": 68.0,
+      "economia": 48.0,
+      "controle": 52.0,
+      "comercio": 28.0,
+      "religiao": 26.0,
+      "moral": 28.0,
+      "ecologia": 44.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Regime híbrido/autocracia eleitoral sob Aleksandar Vučić (Freedom House 56/100), com forte captura da mídia, eleições criticadas e grandes protestos cívicos e estudantis em 2024–2025. Mantém neutralidade militar formal com gastos de 2,76% do PIB (SIPRI) e equilíbrio pragmático entre UE, Rússia e China.",
+      "en": "Hybrid regime/electoral autocracy under Aleksandar Vučić (Freedom House 56/100), marked by severe media capture, criticized elections, and large civic and student protests in 2024–2025. Maintains formal military neutrality with 2.76% of GDP defense spending (SIPRI) and pragmatic balancing between the EU, Russia, and China."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Serbia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/serbia/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database 2024",
+        "institution": "Stockholm International Peace Research Institute",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "romenia",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 63.0,
+      "poder": 50.0,
+      "imigracao": 60.0,
+      "geopolitica": 54.0,
+      "soberania": 44.0,
+      "economia": 39.9,
+      "controle": 48.0,
+      "comercio": 32.0,
+      "religiao": 28.0,
+      "moral": 28.0,
+      "ecologia": 44.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 82.0,
+      "poder": 36.0,
+      "imigracao": 56.0,
+      "geopolitica": 56.0,
+      "soberania": 40.0,
+      "economia": 40.0,
+      "controle": 42.0,
+      "comercio": 28.0,
+      "religiao": 30.0,
+      "moral": 30.0,
+      "ecologia": 50.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Membro da UE e da OTAN (2,17% do PIB em defesa; gasto público de 39,9% do PIB pelo FMI). Combinou solidez euro-atlântica com crise institucional após a anulação da eleição presidencial de 2024 por suspeitas de interferência externa (Freedom House 83/100; V-Dem LDI 0,464).",
+      "en": "EU and NATO member (2.17% of GDP in defense; 39.9% of GDP government expenditure per IMF). Combines Euro-Atlantic alignment with institutional crisis following the annulment of the 2024 presidential election over alleged foreign interference (Freedom House 83/100; V-Dem LDI 0.464)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Romania",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/romania/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Liberal Democracy Index",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "bulgaria",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 61.0,
+      "poder": 52.0,
+      "imigracao": 76.0,
+      "geopolitica": 46.0,
+      "soberania": 44.0,
+      "economia": 36.7,
+      "controle": 44.0,
+      "comercio": 30.0,
+      "religiao": 40.0,
+      "moral": 22.0,
+      "ecologia": 42.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 78.0,
+      "poder": 38.0,
+      "imigracao": 74.0,
+      "geopolitica": 42.0,
+      "soberania": 42.0,
+      "economia": 38.0,
+      "controle": 38.0,
+      "comercio": 26.0,
+      "religiao": 42.0,
+      "moral": 24.0,
+      "ecologia": 48.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "Membro da UE e da OTAN (2,01% do PIB em defesa; gasto público enxuto de 36,7% do PIB), mas afetada por instabilidade parlamentar crônica, influência oligárquica, corrupção judicial e leis conservadoras contra temas de gênero aprovadas em 2024 (Freedom House 74/100; V-Dem LDI 0,499).",
+      "en": "EU and NATO member (2.01% of GDP in defense; lean 36.7% of GDP public spending), yet hindered by chronic parliamentary instability, oligarchic influence, judicial corruption, and conservative anti-gender legislation passed in 2024 (Freedom House 74/100; V-Dem LDI 0.499)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Bulgaria",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/bulgaria/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Liberal Democracy Index",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "croacia",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 71.0,
+      "poder": 42.0,
+      "imigracao": 64.0,
+      "geopolitica": 50.0,
+      "soberania": 40.0,
+      "economia": 48.0,
+      "controle": 50.0,
+      "comercio": 32.0,
+      "religiao": 26.0,
+      "moral": 34.0,
+      "ecologia": 50.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 84.0,
+      "poder": 34.0,
+      "imigracao": 62.0,
+      "geopolitica": 52.0,
+      "soberania": 38.0,
+      "economia": 44.0,
+      "controle": 44.0,
+      "comercio": 26.0,
+      "religiao": 28.0,
+      "moral": 36.0,
+      "ecologia": 56.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "Membro pleno da UE, euro, Schengen e OTAN (2,02% do PIB em defesa; gasto público de 48,0% do PIB pelo FMI). Mantém eleições livres (Freedom House 82/100), mas enfrenta críticas por domínio partidário da HDZ sobre instituições judiciais (V-Dem LDI 0,593) e forte controle migratório nas fronteiras balcânicas.",
+      "en": "Full member of the EU, eurozone, Schengen, and NATO (2.02% of GDP in defense; 48.0% of GDP government expenditure per IMF). Holds free elections (Freedom House 82/100) but faces criticism over HDZ's institutional dominance affecting judicial independence (V-Dem LDI 0.593) and harsh Balkan border policing."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Croatia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/croatia/freedom-world/2025"
+      },
+      {
+        "title": "World Economic Outlook: General Government Expenditure (Croatia)",
+        "institution": "International Monetary Fund",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Data"
+      }
+    ]
+  },
+  {
+    "id": "bosnia",
+    "practiceVector": {
+      "estrutura": 80.0,
+      "representacao": 50.0,
+      "poder": 55.0,
+      "imigracao": 58.0,
+      "geopolitica": 32.0,
+      "soberania": 32.0,
+      "economia": 43.3,
+      "controle": 52.0,
+      "comercio": 36.0,
+      "religiao": 48.0,
+      "moral": 28.0,
+      "ecologia": 42.0,
+      "tecnociencia": 36.0
+    },
+    "rhetoricVector": {
+      "estrutura": 82.0,
+      "representacao": 76.0,
+      "poder": 38.0,
+      "imigracao": 50.0,
+      "geopolitica": 28.0,
+      "soberania": 50.0,
+      "economia": 46.0,
+      "controle": 46.0,
+      "comercio": 30.0,
+      "religiao": 50.0,
+      "moral": 34.0,
+      "ecologia": 48.0,
+      "tecnociencia": 44.0
+    },
+    "practiceSummary": {
+      "pt": "Federação extremamente descentralizada pós-Dayton, dividida entre a Federação da Bósnia e Herzegovina e a República Srpska, sob supervisão do Alto Representante Internacional (OHR). Vetos étnicos, ameaças secessionistas e corrupção limitam a governança democrática (Freedom House 52/100; gasto público de 43,3% do PIB).",
+      "en": "Highly decentralized post-Dayton federation split between the Federation of Bosnia and Herzegovina and Republika Srpska, overseen by the Office of the High Representative (OHR). Ethnic vetoes, secessionist threats, and corruption constrain democratic governance (Freedom House 52/100; 43.3% of GDP public spending)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Bosnia and Herzegovina",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/bosnia-and-herzegovina/freedom-world/2025"
+      },
+      {
+        "title": "World Economic Outlook: General Government Expenditure (Bosnia and Herzegovina)",
+        "institution": "International Monetary Fund",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Data"
+      }
+    ]
+  },
+  {
+    "id": "kosovo",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 60.0,
+      "poder": 50.0,
+      "imigracao": 44.0,
+      "geopolitica": 42.0,
+      "soberania": 48.0,
+      "economia": 44.0,
+      "controle": 42.0,
+      "comercio": 28.0,
+      "religiao": 66.0,
+      "moral": 36.0,
+      "ecologia": 38.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 82.0,
+      "poder": 34.0,
+      "imigracao": 38.0,
+      "geopolitica": 38.0,
+      "soberania": 44.0,
+      "economia": 46.0,
+      "controle": 38.0,
+      "comercio": 24.0,
+      "religiao": 70.0,
+      "moral": 44.0,
+      "ecologia": 46.0,
+      "tecnociencia": 60.0
+    },
+    "practiceSummary": {
+      "pt": "República parlamentar laica com eleições competitivas (Freedom House 61/100), mas soberania contestada pela Sérvia e dependente de presença internacional da OTAN (KFOR). Persistem tensões étnicas no norte de maioria sérvia e desafios na consolidação do Estado de direito.",
+      "en": "Secular parliamentary republic with competitive elections (Freedom House 61/100), but contested sovereignty vis-à-vis Serbia and reliance on NATO's KFOR peacekeeping presence. Ethnic tensions in the Serb-majority north and rule-of-law gaps remain persistent challenges."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Kosovo",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/kosovo/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Western Balkans",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "moldavia",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 59.0,
+      "poder": 52.0,
+      "imigracao": 52.0,
+      "geopolitica": 32.0,
+      "soberania": 38.0,
+      "economia": 46.0,
+      "controle": 46.0,
+      "comercio": 32.0,
+      "religiao": 33.0,
+      "moral": 24.0,
+      "ecologia": 40.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 80.0,
+      "poder": 36.0,
+      "imigracao": 46.0,
+      "geopolitica": 28.0,
+      "soberania": 30.0,
+      "economia": 44.0,
+      "controle": 40.0,
+      "comercio": 26.0,
+      "religiao": 34.0,
+      "moral": 30.0,
+      "ecologia": 48.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Democracia eleitoral em transição pró-europeia (Freedom House 60/100; V-Dem LDI 0,449), aprovou por margem estreita o referendo constitucional da UE em 2024. Enfrenta ingerência russa, corrupção estrutural e perda de controle territorial de fato sobre a região separatista da Transnístria.",
+      "en": "Electoral democracy pursuing EU accession (Freedom House 60/100; V-Dem LDI 0.449) that narrowly passed a 2024 EU constitutional referendum. Faces Russian interference, entrenched corruption, and lack of de facto control over the breakaway Transnistria region."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Moldova",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/moldova/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Liberal Democracy Index",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "montenegro",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 66.0,
+      "poder": 44.0,
+      "imigracao": 56.0,
+      "geopolitica": 40.0,
+      "soberania": 36.0,
+      "economia": 44.0,
+      "controle": 44.0,
+      "comercio": 30.0,
+      "religiao": 44.0,
+      "moral": 34.0,
+      "ecologia": 52.0,
+      "tecnociencia": 40.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 82.0,
+      "poder": 34.0,
+      "imigracao": 52.0,
+      "geopolitica": 38.0,
+      "soberania": 30.0,
+      "economia": 42.0,
+      "controle": 40.0,
+      "comercio": 26.0,
+      "religiao": 48.0,
+      "moral": 40.0,
+      "ecologia": 60.0,
+      "tecnociencia": 46.0
+    },
+    "practiceSummary": {
+      "pt": "Membro da OTAN e candidato avançado à UE que adota o euro unilateralmente (Freedom House 68/100). Após o fim do longo domínio do DPS, vive coalizões fragmentadas, polarização identitária entre grupos pró-montenegrinos e pró-sérvios e influência crescente da Igreja Ortodoxa Sérvia.",
+      "en": "NATO member and front-running EU candidate unilaterally using the euro (Freedom House 68/100). Following the end of long DPS rule, it experiences fragmented coalitions, identity polarization between pro-Montenegrin and pro-Serb blocs, and growing Serbian Orthodox Church influence."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Montenegro",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/montenegro/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Western Balkans",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "macedonia-do-norte",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 64.0,
+      "poder": 48.0,
+      "imigracao": 50.0,
+      "geopolitica": 42.0,
+      "soberania": 42.0,
+      "economia": 42.0,
+      "controle": 46.0,
+      "comercio": 25.0,
+      "religiao": 48.0,
+      "moral": 26.0,
+      "ecologia": 40.0,
+      "tecnociencia": 46.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 80.0,
+      "poder": 36.0,
+      "imigracao": 46.0,
+      "geopolitica": 38.0,
+      "soberania": 44.0,
+      "economia": 40.0,
+      "controle": 42.0,
+      "comercio": 22.0,
+      "religiao": 50.0,
+      "moral": 30.0,
+      "ecologia": 48.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "República parlamentar multiétnica e membro da OTAN (Freedom House 67/100). Enfrenta bloqueio bilateral da Bulgária nas negociações de adesão à UE, corrupção persistente e reformas judiciais lentas, enquanto equilibra o arranjo consociativo com a minoria albanesa.",
+      "en": "Multiethnic parliamentary republic and NATO member (Freedom House 67/100). Faces bilateral Bulgarian blockage in EU accession talks, persistent corruption, and slow judicial reforms while maintaining consociational power-sharing with its Albanian minority."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: North Macedonia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/north-macedonia/freedom-world/2025"
+      },
+      {
+        "title": "Democracy Report 2025: Western Balkans",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "azerbaijao",
+    "practiceVector": {
+      "estrutura": 12.0,
+      "representacao": 6.0,
+      "poder": 92.0,
+      "imigracao": 72.0,
+      "geopolitica": 80.0,
+      "soberania": 68.0,
+      "economia": 56.0,
+      "controle": 74.0,
+      "comercio": 54.0,
+      "religiao": 74.0,
+      "moral": 18.0,
+      "ecologia": 20.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 60.0,
+      "poder": 54.0,
+      "imigracao": 60.0,
+      "geopolitica": 56.0,
+      "soberania": 76.0,
+      "economia": 48.0,
+      "controle": 58.0,
+      "comercio": 40.0,
+      "religiao": 76.0,
+      "moral": 24.0,
+      "ecologia": 52.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Autocracia dinástica petrolífera da família Aliyev (Freedom House 7/100; 0/40 em direitos políticos). Embora tenha sediado a COP29 e defenda discurso secular modernizador, mantém repressão dura a jornalistas e opositores, economia dependente de hidrocarbonetos e gastos militares de 5,08% do PIB (SIPRI).",
+      "en": "Dynastic petro-autocracy ruled by the Aliyev family (Freedom House 7/100; 0/40 on political rights). Despite hosting COP29 and promoting secular modernization rhetoric, it enforces harsh repression of journalists and opposition, relies on hydrocarbons, and spends 5.08% of GDP on defense (SIPRI)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Azerbaijan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/azerbaijan/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database 2024",
+        "institution": "Stockholm International Peace Research Institute",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "uzbequistao",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 12.0,
+      "poder": 88.0,
+      "imigracao": 80.0,
+      "geopolitica": 42.0,
+      "soberania": 64.0,
+      "economia": 50.0,
+      "controle": 72.0,
+      "comercio": 56.0,
+      "religiao": 74.0,
+      "moral": 12.0,
+      "ecologia": 24.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 64.0,
+      "poder": 50.0,
+      "imigracao": 66.0,
+      "geopolitica": 36.0,
+      "soberania": 66.0,
+      "economia": 40.0,
+      "controle": 48.0,
+      "comercio": 36.0,
+      "religiao": 76.0,
+      "moral": 20.0,
+      "ecologia": 46.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Autocracia consolidada sob Shavkat Mirziyoyev (Freedom House 12/100). Promoveu reformas econômicas e abertura parcial ao investimento externo (gasto público ~27,6% do PIB segundo o FMI), mas preserva ausência de oposição real, censura digital, repressão no Caracalpaquistão e controle estatal laico rígido sobre o islã.",
+      "en": "Consolidated autocracy under Shavkat Mirziyoyev (Freedom House 12/100). Advanced economic reforms and partial foreign-investment opening (public spending ~27.6% of GDP per IMF), yet maintains no genuine opposition, digital censorship, repression in Karakalpakstan, and strict secular state control over Islam."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Uzbekistan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/uzbekistan/freedom-world/2025"
+      },
+      {
+        "title": "World Economic Outlook: General Government Expenditure (Uzbekistan)",
+        "institution": "International Monetary Fund",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Data"
+      }
+    ]
+  },
+  {
+    "id": "cazaquistao",
+    "practiceVector": {
+      "estrutura": 14.0,
+      "representacao": 18.0,
+      "poder": 82.0,
+      "imigracao": 58.0,
+      "geopolitica": 44.0,
+      "soberania": 56.0,
+      "economia": 48.0,
+      "controle": 64.0,
+      "comercio": 46.0,
+      "religiao": 60.0,
+      "moral": 18.0,
+      "ecologia": 24.0,
+      "tecnociencia": 70.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 68.0,
+      "poder": 46.0,
+      "imigracao": 50.0,
+      "geopolitica": 36.0,
+      "soberania": 60.0,
+      "economia": 42.0,
+      "controle": 48.0,
+      "comercio": 34.0,
+      "religiao": 64.0,
+      "moral": 26.0,
+      "ecologia": 46.0,
+      "tecnociencia": 78.0
+    },
+    "practiceSummary": {
+      "pt": "Autocracia eleitoral presidencialista sob Kassym-Jomart Tokayev (Freedom House 23/100). Apesar das promessas pós-2022 de um 'Cazaquistão Justo', mantém fortes limites a partidos independentes, protestos e imprensa, enquanto equilibra energia nuclear/extrativa e diplomacia multivetorial entre Rússia, China e Ocidente.",
+      "en": "Presidential electoral autocracy under Kassym-Jomart Tokayev (Freedom House 23/100). Despite post-2022 pledges of a 'Just Kazakhstan,' strict curbs persist on independent parties, protests, and media, alongside hydrocarbon/nuclear expansion and multi-vector diplomacy balancing Russia, China, and the West."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Kazakhstan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/kazakhstan/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025: Kazakhstan",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/kazakhstan"
+      }
+    ]
+  },
+  {
+    "id": "quirguistao",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 22.0,
+      "poder": 80.0,
+      "imigracao": 60.0,
+      "geopolitica": 42.0,
+      "soberania": 54.0,
+      "economia": 46.0,
+      "controle": 56.0,
+      "comercio": 38.0,
+      "religiao": 44.0,
+      "moral": 15.0,
+      "ecologia": 38.0,
+      "tecnociencia": 40.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 66.0,
+      "poder": 46.0,
+      "imigracao": 54.0,
+      "geopolitica": 36.0,
+      "soberania": 60.0,
+      "economia": 42.0,
+      "controle": 46.0,
+      "comercio": 32.0,
+      "religiao": 48.0,
+      "moral": 20.0,
+      "ecologia": 46.0,
+      "tecnociencia": 48.0
+    },
+    "practiceSummary": {
+      "pt": "Passou por rápida centralização autoritária sob Sadyr Japarov, caindo para a categoria 'Não Livre' (Freedom House 26/100). Em 2024 aprovou lei de 'representantes estrangeiros' contra ONGs e fechou ou pressionou veículos independentes, distanciando-se do histórico relativo pluralismo pós-soviético.",
+      "en": "Underwent rapid authoritarian centralization under Sadyr Japarov, dropping into 'Not Free' territory (Freedom House 26/100). In 2024 it enacted a 'foreign representatives' NGO law and closed or pressured independent media outlets, retreating from its historical post-Soviet relative pluralism."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Kyrgyzstan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/kyrgyzstan/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025: Kyrgyzstan",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/kyrgyzstan"
+      }
+    ]
+  },
+  {
+    "id": "tadjiquistao",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 4.0,
+      "poder": 95.0,
+      "imigracao": 78.0,
+      "geopolitica": 54.0,
+      "soberania": 64.0,
+      "economia": 54.0,
+      "controle": 74.0,
+      "comercio": 56.0,
+      "religiao": 64.0,
+      "moral": 10.0,
+      "ecologia": 26.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 56.0,
+      "poder": 56.0,
+      "imigracao": 66.0,
+      "geopolitica": 42.0,
+      "soberania": 70.0,
+      "economia": 48.0,
+      "controle": 58.0,
+      "comercio": 44.0,
+      "religiao": 66.0,
+      "moral": 18.0,
+      "ecologia": 44.0,
+      "tecnociencia": 62.0
+    },
+    "practiceSummary": {
+      "pt": "Ditadura dinástica de Emomali Rahmon desde 1992 (Freedom House 5/100; 0/40 em direitos políticos). Bane partidos oposicionistas, reprime severamente dissidentes em Gorno-Badakhshan e impõe restrições legais ao hijab e à prática islâmica pública sob um Estado formalmente secular e unitário.",
+      "en": "Dynastic dictatorship under Emomali Rahmon since 1992 (Freedom House 5/100; 0/40 on political rights). Bans opposition parties, harshly represses dissent in Gorno-Badakhshan, and enforces legal bans on the hijab and public Islamic expression under a formally secular unitary state."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Tajikistan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/tajikistan/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025: Tajikistan",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/tajikistan"
+      }
+    ]
+  },
+  {
+    "id": "turcomenistao",
+    "practiceVector": {
+      "estrutura": 6.0,
+      "representacao": 2.0,
+      "poder": 98.0,
+      "imigracao": 88.0,
+      "geopolitica": 36.0,
+      "soberania": 82.0,
+      "economia": 78.0,
+      "controle": 88.0,
+      "comercio": 84.0,
+      "religiao": 52.0,
+      "moral": 8.0,
+      "ecologia": 18.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 16.0,
+      "representacao": 58.0,
+      "poder": 56.0,
+      "imigracao": 70.0,
+      "geopolitica": 18.0,
+      "soberania": 88.0,
+      "economia": 68.0,
+      "controle": 70.0,
+      "comercio": 66.0,
+      "religiao": 56.0,
+      "moral": 16.0,
+      "ecologia": 42.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Uma das autocracias mais fechadas do mundo (Freedom House 1/100; 0/40 em direitos políticos), sob sucessão dinástica da família Berdimuhamedow. Exercita controle total sobre mídia, internet, fronteiras e receitas de gás natural exportado majoritariamente à China, contrastando radicalmente com a retórica oficial de 'neutralidade positiva' e prosperidade.",
+      "en": "One of the world's most closed autocracies (Freedom House 1/100; 0/40 on political rights), ruled dynastically by the Berdimuhamedow family. Exercises total control over media, internet, borders, and natural-gas revenues exported mainly to China, starkly contradicting official rhetoric of 'positive neutrality' and prosperity."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Turkmenistan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/turkmenistan/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025: Turkmenistan",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/turkmenistan"
+      }
+    ]
+  }
+]

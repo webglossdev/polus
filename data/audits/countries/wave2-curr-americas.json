@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "bolivia",
+    "practiceVector": {
+      "estrutura": 33.5,
+      "representacao": 58.5,
+      "poder": 55.5,
+      "imigracao": 34,
+      "geopolitica": 29,
+      "soberania": 48.5,
+      "economia": 65.5,
+      "controle": 78,
+      "comercio": 71,
+      "religiao": 49,
+      "moral": 42.5,
+      "ecologia": 51,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 55,
+      "representacao": 76,
+      "poder": 42,
+      "imigracao": 25,
+      "geopolitica": 20,
+      "soberania": 62,
+      "economia": 74,
+      "controle": 72,
+      "comercio": 64,
+      "religiao": 56,
+      "moral": 58,
+      "ecologia": 82,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "A Bolívia viveu em 2025 severa crise de reservas e combustíveis, racha entre Arce e Morales no MAS e a eleição de Rodrigo Paz, encerrando quase duas décadas de hegemonia estatista. O Estado mantém amplos subsídios, controle cambial e empresas públicas, enquanto o desmatamento amazônico contraria o discurso da Mãe Terra.",
+      "en": "Bolivia experienced a severe reserve and fuel crisis in 2025, an open MAS split between Arce and Morales, and the election of centrist Rodrigo Paz ending nearly two decades of MAS dominance. Heavy subsidies, FX controls, and state firms persist, while Amazon deforestation contradicts Mother Earth rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Bolivia (65/100, Partly Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "V-Dem 2025 Liberal Democracy Index: Bolivia (~0.35)",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      },
+      {
+        "title": "World Economic Outlook & Fiscal Indicators: Bolivia",
+        "institution": "IMF",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Data"
+      }
+    ]
+  },
+  {
+    "id": "cuba",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 7.5,
+      "poder": 93.5,
+      "imigracao": 52,
+      "geopolitica": 68,
+      "soberania": 78,
+      "economia": 89,
+      "controle": 91,
+      "comercio": 84,
+      "religiao": 76,
+      "moral": 68.5,
+      "ecologia": 42,
+      "tecnociencia": 45
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 84,
+      "poder": 30,
+      "imigracao": 22,
+      "geopolitica": 26,
+      "soberania": 85,
+      "economia": 92,
+      "controle": 88,
+      "comercio": 76,
+      "religiao": 80,
+      "moral": 82,
+      "ecologia": 64,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Autocracia de partido único (Freedom House 10/100; V-Dem ~0.06) com presos políticos, censura digital e monopólio de moeda forte pelo conglomerado militar GAESA (>70% da economia) em meio a apagões e êxodo migratório. Contrasta com o Código de Famílias de 2022, que ampliou direitos LGBT+ e familiares.",
+      "en": "One-party closed autocracy (Freedom House 10/100; V-Dem ~0.06) marked by political prisoners, digital censorship, and hard-currency dominance by the military conglomerate GAESA amid severe blackouts and mass emigration. This contrasts with the 2022 Family Code expanding LGBT+ and family rights."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Cuba (10/100, Not Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "World Report 2025: Cuba — Repression of Dissent",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025"
+      },
+      {
+        "title": "V-Dem 2025 Liberal Democracy Index: Cuba (~0.06)",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "costa-rica",
+    "practiceVector": {
+      "estrutura": 28.5,
+      "representacao": 84,
+      "poder": 46,
+      "imigracao": 39.5,
+      "geopolitica": 7,
+      "soberania": 26.5,
+      "economia": 53.5,
+      "controle": 48,
+      "comercio": 29.5,
+      "religiao": 34,
+      "moral": 59,
+      "ecologia": 88.5,
+      "tecnociencia": 57
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 90,
+      "poder": 38,
+      "imigracao": 32,
+      "geopolitica": 4,
+      "soberania": 22,
+      "economia": 50,
+      "controle": 44,
+      "comercio": 24,
+      "religiao": 36,
+      "moral": 62,
+      "ecologia": 95,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Democracia liberal consolidada (Freedom House 91/100; V-Dem ~0.81), sem exército permanente desde 1948 (SIPRI 0% PIB) e com 98,6% de eletricidade renovável em 2025. Sob Rodrigo Chaves, porém, enfrenta atritos entre Executivo e poderes independentes, aperto fiscal e escalada de homicídios ligada ao narcotráfico.",
+      "en": "Consolidated liberal democracy (Freedom House 91/100; V-Dem ~0.81) with no standing army since 1948 (SIPRI 0% GDP) and 98.6% renewable electricity in 2025. Under Rodrigo Chaves, however, institutional friction with courts and Congress, fiscal pressure, and gang-related homicides (~17/100k) have intensified."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Costa Rica (91/100, Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database: Costa Rica (No Standing Army)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://milex.sipri.org/sipri"
+      },
+      {
+        "title": "Yale Environmental Performance Index: Costa Rica",
+        "institution": "Yale Center for Environmental Law & Policy",
+        "year": 2024,
+        "url": "https://epi.yale.edu/"
+      }
+    ]
+  },
+  {
+    "id": "panama",
+    "practiceVector": {
+      "estrutura": 29,
+      "representacao": 75.5,
+      "poder": 51,
+      "imigracao": 42,
+      "geopolitica": 18.5,
+      "soberania": 34.5,
+      "economia": 33.5,
+      "controle": 29.5,
+      "comercio": 21.5,
+      "religiao": 45,
+      "moral": 43,
+      "ecologia": 48.5,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 44,
+      "imigracao": 36,
+      "geopolitica": 14,
+      "soberania": 48,
+      "economia": 32,
+      "controle": 26,
+      "comercio": 18,
+      "religiao": 44,
+      "moral": 44,
+      "ecologia": 60,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Sem exército permanente (abolido em 1990), economia dolarizada e hub logístico aberto ao comércio global. Sob José Raúl Mulino, destacou-se a firme defesa da soberania do Canal, a aproximação comercial ao Mercosul e o impasse econômico/ambiental pós-fechamento da mina Cobre Panamá.",
+      "en": "With no standing army since 1990, Panama runs a dollarized, open logistics and banking hub. Under José Raúl Mulino, policy emphasized defending Canal sovereignty, closer Mercosur ties, and managing the fiscal and arbitration fallout from the Cobre Panamá mine closure."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Panama (83/100, Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database: Panama (No Standing Army)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://milex.sipri.org/sipri"
+      }
+    ]
+  },
+  {
+    "id": "peru",
+    "practiceVector": {
+      "estrutura": 35,
+      "representacao": 55,
+      "poder": 64.5,
+      "imigracao": 56,
+      "geopolitica": 37.5,
+      "soberania": 39,
+      "economia": 39.5,
+      "controle": 36.5,
+      "comercio": 29.5,
+      "religiao": 36,
+      "moral": 33,
+      "ecologia": 44,
+      "tecnociencia": 47
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 74,
+      "poder": 52,
+      "imigracao": 44,
+      "geopolitica": 32,
+      "soberania": 45,
+      "economia": 42,
+      "controle": 38,
+      "comercio": 30,
+      "religiao": 38,
+      "moral": 38,
+      "ecologia": 58,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Instabilidade institucional crônica, erosão de freios e contrapesos (V-Dem ~0.51) e protestos da Geração Z em 2025 culminaram no impeachment de Dina Boluarte em outubro. Na economia, preserva Banco Central autônomo, baixa dívida pública e abertura comercial ancorada na mineração.",
+      "en": "Chronic executive-legislative instability, eroding checks and balances (V-Dem ~0.51), and 2025 Gen Z protests culminated in Dina Boluarte’s impeachment in October. Macroeconomically, Peru retains an independent central bank, low debt, and an open mining-export model."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Peru (67/100, Partly Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "V-Dem 2025 Liberal Democracy Index: Peru (~0.51)",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "paraguai",
+    "practiceVector": {
+      "estrutura": 24.5,
+      "representacao": 51.5,
+      "poder": 62,
+      "imigracao": 51,
+      "geopolitica": 36,
+      "soberania": 44,
+      "economia": 34.5,
+      "controle": 28.5,
+      "comercio": 34.5,
+      "religiao": 31,
+      "moral": 30.5,
+      "ecologia": 38.5,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 72,
+      "poder": 50,
+      "imigracao": 46,
+      "geopolitica": 30,
+      "soberania": 48,
+      "economia": 32,
+      "controle": 26,
+      "comercio": 30,
+      "religiao": 30,
+      "moral": 28,
+      "ecologia": 52,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Democracia eleitoral com baixa independência judicial e corrupção estrutural (Freedom House 63/100; V-Dem ~0.38). Adota modelo de baixos impostos e abertura ao agronegócio sob forte conservadorismo moral e religioso, com baixa despesa militar (0,3%–0,5% PIB) e pressão sobre o Chaco.",
+      "en": "Electoral democracy constrained by weak judicial independence and entrenched corruption (Freedom House 63/100; V-Dem ~0.38). Maintains a low-tax, pro-agribusiness model alongside conservative moral and religious norms, low military outlays (0.3%–0.5% GDP), and Chaco deforestation pressure."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Paraguay (63/100, Partly Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "V-Dem 2025 Liberal Democracy Index: Paraguay (~0.38)",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "equador",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 62.5,
+      "poder": 73.5,
+      "imigracao": 35,
+      "geopolitica": 46.5,
+      "soberania": 36.5,
+      "economia": 48.5,
+      "controle": 43.5,
+      "comercio": 32.5,
+      "religiao": 51,
+      "moral": 42,
+      "ecologia": 52,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 78,
+      "poder": 62,
+      "imigracao": 30,
+      "geopolitica": 42,
+      "soberania": 40,
+      "economia": 46,
+      "controle": 40,
+      "comercio": 26,
+      "religiao": 52,
+      "moral": 46,
+      "ecologia": 66,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Reeleito em 2025, Daniel Noboa manteve o decreto de conflito armado interno e sucessivos estados de exceção contra gangues, elevando a militarização urbana (SIPRI ~2% PIB) e alertas da HRW sobre detenções arbitrárias. A economia dolarizada combina ajuste fiscal com crise energética.",
+      "en": "Re-elected in 2025, Daniel Noboa maintained the internal armed conflict decree and repeated states of exception against gangs, expanding urban militarization (~2% GDP) and drawing HRW warnings over arbitrary detentions. The dollarized economy pairs fiscal tightening with power-grid crises."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Ecuador (65/100, Partly Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "World Report 2025: Ecuador — Internal Armed Conflict & Rights",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025"
+      }
+    ]
+  },
+  {
+    "id": "jamaica",
+    "practiceVector": {
+      "estrutura": 23.5,
+      "representacao": 76,
+      "poder": 64,
+      "imigracao": 48,
+      "geopolitica": 31,
+      "soberania": 37,
+      "economia": 42,
+      "controle": 40,
+      "comercio": 36,
+      "religiao": 22,
+      "moral": 22.5,
+      "ecologia": 38,
+      "tecnociencia": 55
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 82,
+      "poder": 54,
+      "imigracao": 42,
+      "geopolitica": 26,
+      "soberania": 40,
+      "economia": 40,
+      "controle": 38,
+      "comercio": 32,
+      "religiao": 24,
+      "moral": 28,
+      "ecologia": 52,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Em setembro de 2025, Andrew Holness (JLP) conquistou um inédito terceiro mandato consecutivo em democracia eleitoral estável (Freedom House 80/100; V-Dem ~0.68). Combina disciplina fiscal orientada ao mercado com criminalidade violenta elevada e normas religiosas e morais fortemente conservadoras.",
+      "en": "In September 2025, Andrew Holness (JLP) won a historic third consecutive term in a stable electoral democracy (Freedom House 80/100; V-Dem ~0.68). Policy pairs market-oriented fiscal consolidation with high violent crime, tough policing, and strongly conservative religious and moral norms."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Jamaica (80/100, Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database: Jamaica (~0.5%–0.7% GDP)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://milex.sipri.org/sipri"
+      }
+    ]
+  },
+  {
+    "id": "guiana",
+    "practiceVector": {
+      "estrutura": 27,
+      "representacao": 68.5,
+      "poder": 56.5,
+      "imigracao": 44,
+      "geopolitica": 47.5,
+      "soberania": 42,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 37.5,
+      "religiao": 24,
+      "moral": 28,
+      "ecologia": 33.5,
+      "tecnociencia": 58.5
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 78,
+      "poder": 48,
+      "imigracao": 38,
+      "geopolitica": 34,
+      "soberania": 46,
+      "economia": 52,
+      "controle": 54,
+      "comercio": 34,
+      "religiao": 26,
+      "moral": 32,
+      "ecologia": 70,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "O boom offshore no bloco Stabroek (até ~900 mil barris/dia em 2025) impulsionou o maior crescimento global do PIB e ampliou receitas no fundo soberano, mas tensiona o discurso florestal de baixo carbono. Disputa fronteiriça com a Venezuela elevou o gasto militar em ritmo recorde no SIPRI.",
+      "en": "The Stabroek offshore oil boom (~900k bpd in 2025) drove world-leading GDP growth and Natural Resource Fund inflows, creating tension with low-carbon forest pledges. Border tensions with Venezuela spurred one of the sharpest military-spending surges tracked by SIPRI."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Guyana (74/100, Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "SIPRI Military Expenditure Trends: Guyana Surge",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://milex.sipri.org/sipri"
+      }
+    ]
+  },
+  {
+    "id": "suriname",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 76.5,
+      "poder": 47,
+      "imigracao": 36,
+      "geopolitica": 30.5,
+      "soberania": 37.5,
+      "economia": 52.5,
+      "controle": 58.5,
+      "comercio": 39,
+      "religiao": 36,
+      "moral": 40.5,
+      "ecologia": 54,
+      "tecnociencia": 53
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 42,
+      "imigracao": 30,
+      "geopolitica": 26,
+      "soberania": 42,
+      "economia": 56,
+      "controle": 54,
+      "comercio": 35,
+      "religiao": 38,
+      "moral": 44,
+      "ecologia": 68,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "As eleições de maio de 2025 levaram Jennifer Geerlings-Simons (NDP) à presidência por coalizão parlamentar, consolidando alternância democrática (Freedom House 80/100). Recupera-se do ajuste fiscal pós-FMI às vésperas da produção offshore de petróleo, mantendo ampla cobertura florestal.",
+      "en": "May 2025 elections led a parliamentary coalition to elect Jennifer Geerlings-Simons (NDP) as Suriname’s first female president, reinforcing democratic turnover (Freedom House 80/100). The country emerges from IMF-backed austerity ahead of offshore oil output while retaining vast forest cover."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Suriname (80/100, Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "IMF Extended Fund Facility Review: Suriname",
+        "institution": "IMF",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Data"
+      }
+    ]
+  },
+  {
+    "id": "chiapas",
+    "practiceVector": {
+      "estrutura": 92,
+      "representacao": 83,
+      "poder": 24,
+      "imigracao": 30,
+      "geopolitica": 16,
+      "soberania": 45,
+      "economia": 85,
+      "controle": 64,
+      "comercio": 81,
+      "religiao": 52,
+      "moral": 67,
+      "ecologia": 79.5,
+      "tecnociencia": 22
+    },
+    "rhetoricVector": {
+      "estrutura": 96,
+      "representacao": 95,
+      "poder": 12,
+      "imigracao": 18,
+      "geopolitica": 10,
+      "soberania": 55,
+      "economia": 90,
+      "controle": 58,
+      "comercio": 85,
+      "religiao": 58,
+      "moral": 74,
+      "ecologia": 90,
+      "tecnociencia": 18
+    },
+    "practiceSummary": {
+      "pt": "Após dissolver os antigos MAREZ e JBG no fim de 2023, o EZLN reorganizou sua autonomia em assembleias comunitárias hiperlocais (GAL, CGAZ e ACGAZ) ao longo de 2024–2025 para resistir à escalada de violência de cartéis em Chiapas. Mantém terra coletiva, agroecologia e economia anticapitalista.",
+      "en": "After dissolving the former MAREZ and JBG bodies in late 2023, the EZLN reorganized autonomy into hyper-local village assemblies (GAL, CGAZ, and ACGAZ) through 2024–2025 to endure escalating cartel violence in Chiapas. Communities sustain collective land, agroecology, and anticapitalist self-rule."
+    },
+    "evidence": [
+      {
+        "title": "Enlace Zapatista Communiqués: Reorganization into GAL/CGAZ/ACGAZ",
+        "institution": "Enlace Zapatista",
+        "year": 2025,
+        "url": "https://enlacezapatista.ezln.org.mx/"
+      },
+      {
+        "title": "World Report 2025: Mexico — Cartel Violence in Chiapas",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025"
+      }
+    ]
+  },
+  {
+    "id": "porto-rico",
+    "practiceVector": {
+      "estrutura": 63.5,
+      "representacao": 74,
+      "poder": 40.5,
+      "imigracao": 41,
+      "geopolitica": 37,
+      "soberania": 36.5,
+      "economia": 57,
+      "controle": 57.5,
+      "comercio": 32,
+      "religiao": 44,
+      "moral": 48,
+      "ecologia": 50.5,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 74,
+      "representacao": 82,
+      "poder": 36,
+      "imigracao": 36,
+      "geopolitica": 32,
+      "soberania": 40,
+      "economia": 54,
+      "controle": 52,
+      "comercio": 28,
+      "religiao": 44,
+      "moral": 50,
+      "ecologia": 58,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Território não incorporado dos EUA com cidadania e eleições locais (governadora Jenniffer González), mas sem voto pleno no Congresso e sob tutela da junta fiscal federal PROMESA. Enfrenta crise energética crônica, reestruturação de dívida pública e elevada dependência de transferências federais.",
+      "en": "Unincorporated U.S. territory with local elections (Governor Jenniffer González) but no voting representation in Congress and ongoing fiscal oversight by the federal PROMESA board. Governance faces chronic power-grid failures, debt restructuring, and high reliance on federal transfers."
+    },
+    "evidence": [
+      {
+        "title": "World Bank Open Data: Puerto Rico Macroeconomic Indicators",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "title": "Economic Freedom of North America: Puerto Rico Jurisdiction",
+        "institution": "Fraser Institute",
+        "year": 2024,
+        "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
+      }
+    ]
+  },
+  {
+    "id": "quebec",
+    "practiceVector": {
+      "estrutura": 74.5,
+      "representacao": 87.5,
+      "poder": 36.5,
+      "imigracao": 61.5,
+      "geopolitica": 31,
+      "soberania": 48,
+      "economia": 65.5,
+      "controle": 60.5,
+      "comercio": 49,
+      "religiao": 79.5,
+      "moral": 75.5,
+      "ecologia": 64,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 82,
+      "representacao": 90,
+      "poder": 32,
+      "imigracao": 64,
+      "geopolitica": 26,
+      "soberania": 56,
+      "economia": 68,
+      "controle": 58,
+      "comercio": 46,
+      "religiao": 84,
+      "moral": 78,
+      "ecologia": 72,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Província de ampla autonomia no Canadá que combina estado de bem-estar social-democrata e matriz hidrelétrica limpa com forte identidade francófona. A Lei 21 de laicidade estatal foi sustentada via cláusula derrogatória e acompanhada por limites mais rígidos de imigração e valores comuns.",
+      "en": "Highly autonomous Canadian province pairing a social-democratic welfare model and clean hydro grid with strong Francophone protection. Bill 21 secularism rules were upheld via the notwithstanding clause alongside tighter immigration caps tied to French language and shared values."
+    },
+    "evidence": [
+      {
+        "title": "Supreme Court of Canada: Bill 21 Secularism Challenge",
+        "institution": "Supreme Court of Canada",
+        "year": 2025,
+        "url": "https://www.scc-csc.ca/"
+      },
+      {
+        "title": "Economic Freedom of North America: Canadian Provinces (Quebec)",
+        "institution": "Fraser Institute",
+        "year": 2024,
+        "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
+      }
+    ]
+  },
+  {
+    "id": "groenlandia",
+    "practiceVector": {
+      "estrutura": 84.5,
+      "representacao": 85,
+      "poder": 34,
+      "imigracao": 49,
+      "geopolitica": 29,
+      "soberania": 46.5,
+      "economia": 72,
+      "controle": 62.5,
+      "comercio": 39.5,
+      "religiao": 53,
+      "moral": 64.5,
+      "ecologia": 58.5,
+      "tecnociencia": 39.5
+    },
+    "rhetoricVector": {
+      "estrutura": 90,
+      "representacao": 88,
+      "poder": 30,
+      "imigracao": 44,
+      "geopolitica": 22,
+      "soberania": 62,
+      "economia": 74,
+      "controle": 58,
+      "comercio": 36,
+      "religiao": 54,
+      "moral": 66,
+      "ecologia": 68,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Território autônomo do Reino da Dinamarca que elegeu em março de 2025 o partido Demokraatit (Jens-Frederik Nielsen) sob pressão geopolítica dos EUA no Ártico. Equilibra bem-estar social subsidiado por Copenhague e proteção ambiental com debate pragmático sobre mineração e independência gradual.",
+      "en": "Autonomous territory of the Kingdom of Denmark whose March 2025 election brought Jens-Frederik Nielsen’s Demokraatit to power amid heightened U.S. Arctic interest. Balances a Danish-subsidized Nordic welfare state and conservation with pragmatic debate over mineral development and gradual independence."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Denmark / Self-Governing Territories",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "OECD Arctic & Regional Governance Data",
+        "institution": "OECD",
+        "year": 2025,
+        "url": "https://www.oecd.org/"
+      }
+    ]
+  },
+  {
+    "id": "eua-california",
+    "practiceVector": {
+      "estrutura": 75,
+      "representacao": 84,
+      "poder": 33.5,
+      "imigracao": 19,
+      "geopolitica": 30,
+      "soberania": 31,
+      "economia": 63.5,
+      "controle": 62,
+      "comercio": 27.5,
+      "religiao": 72,
+      "moral": 85,
+      "ecologia": 72.5,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 88,
+      "poder": 26,
+      "imigracao": 14,
+      "geopolitica": 26,
+      "soberania": 28,
+      "economia": 66,
+      "controle": 64,
+      "comercio": 24,
+      "religiao": 76,
+      "moral": 88,
+      "ecologia": 82,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "48º no Tax Foundation 2025 e entre os últimos no Fraser/Cato em liberdade econômica, com alta carga tributária e regulação ambiental/trabalhista intensa. Lidera legislação estadual de segurança em IA, proteção ao aborto (shield laws), restrições a armas e metas de energia 100% limpa.",
+      "en": "Ranked 48th in the 2025 Tax Foundation Index and near the bottom in Fraser/Cato economic freedom due to high taxes and extensive business/environmental rules. Leads the nation in state AI safety laws, abortion shield protections, strict gun controls, and 100% clean-energy mandates."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: California (#48)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "Freedom in the 50 States: California Profile",
+        "institution": "Cato Institute",
+        "year": 2025,
+        "url": "https://www.freedominthe50states.org/"
+      }
+    ]
+  },
+  {
+    "id": "eua-texas",
+    "practiceVector": {
+      "estrutura": 80.5,
+      "representacao": 73,
+      "poder": 50.5,
+      "imigracao": 74,
+      "geopolitica": 73,
+      "soberania": 60,
+      "economia": 17.5,
+      "controle": 19,
+      "comercio": 36,
+      "religiao": 32,
+      "moral": 22.5,
+      "ecologia": 34.5,
+      "tecnociencia": 71
+    },
+    "rhetoricVector": {
+      "estrutura": 86,
+      "representacao": 80,
+      "poder": 42,
+      "imigracao": 80,
+      "geopolitica": 76,
+      "soberania": 68,
+      "economia": 14,
+      "controle": 14,
+      "comercio": 32,
+      "religiao": 28,
+      "moral": 18,
+      "ecologia": 26,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "7º no Tax Foundation 2025 e destaque de liberdade econômica (Fraser/Cato), sem imposto de renda estadual, porte livre de armas e proibição quase total ao aborto. Paradoxalmente, lidera a capacidade eólica e solar dos EUA via mercado livre ao lado de expansão de gás natural e data centers.",
+      "en": "Ranked 7th in the 2025 Tax Foundation Index with strong Fraser/Cato economic freedom, no personal income tax, permitless gun carry, and a near-total abortion ban. Paradoxically leads U.S. utility-scale wind and solar output via market incentives alongside major gas and data-center buildouts."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Texas (#7)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "State Policy Tracker: Texas Abortion Restrictions",
+        "institution": "Guttmacher Institute",
+        "year": 2025,
+        "url": "https://www.guttmacher.org/state-policy"
+      }
+    ]
+  },
+  {
+    "id": "eua-nova-york",
+    "practiceVector": {
+      "estrutura": 69.5,
+      "representacao": 81.5,
+      "poder": 41.5,
+      "imigracao": 18.5,
+      "geopolitica": 39,
+      "soberania": 36.5,
+      "economia": 64.5,
+      "controle": 58,
+      "comercio": 25,
+      "religiao": 67.5,
+      "moral": 82,
+      "ecologia": 63.5,
+      "tecnociencia": 56.5
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 14,
+      "geopolitica": 35,
+      "soberania": 32,
+      "economia": 68,
+      "controle": 60,
+      "comercio": 22,
+      "religiao": 70,
+      "moral": 86,
+      "ecologia": 74,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Último lugar (50º) no Tax Foundation 2025 e piso no Fraser/Cato em liberdade econômica por impostos elevados, gasto público robusto e controles habitacionais/regulatórios. Protege direitos reprodutivos, impõe leis rígidas de armas e metas climáticas agressivas de descarbonização.",
+      "en": "Ranked 50th (last) in the 2025 Tax Foundation Index and bottom tier in Fraser/Cato economic freedom due to high taxes, large public spending, and rent/business regulations. Protects reproductive rights with shield laws, enforces strict gun rules, and pursues aggressive net-zero targets."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: New York (#50)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "Economic Freedom of North America: New York",
+        "institution": "Fraser Institute",
+        "year": 2024,
+        "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
+      }
+    ]
+  },
+  {
+    "id": "eua-new-hampshire",
+    "practiceVector": {
+      "estrutura": 84,
+      "representacao": 82.5,
+      "poder": 17,
+      "imigracao": 58,
+      "geopolitica": 34,
+      "soberania": 33,
+      "economia": 15,
+      "controle": 16,
+      "comercio": 28,
+      "religiao": 71,
+      "moral": 64,
+      "ecologia": 53,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 88,
+      "representacao": 86,
+      "poder": 12,
+      "imigracao": 60,
+      "geopolitica": 30,
+      "soberania": 30,
+      "economia": 10,
+      "controle": 10,
+      "comercio": 24,
+      "religiao": 74,
+      "moral": 68,
+      "ecologia": 58,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "6º no Tax Foundation 2025 e líder histórico de liberdade econômica no Fraser Institute, sem imposto geral de renda nem de vendas. Combina baixa intervenção estatal, porte livre de armas e pragmatismo fiscal com autonomia individual relativamente ampla em costumes.",
+      "en": "Ranked 6th in the 2025 Tax Foundation Index and a perennial #1 U.S. state in Fraser Institute economic freedom, with no broad-based income or sales tax. Pairs minimal state intervention and permitless gun carry with relatively liberal personal autonomy on social issues."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: New Hampshire (#6)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "Economic Freedom of North America: New Hampshire (#1 U.S.)",
+        "institution": "Fraser Institute",
+        "year": 2024,
+        "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
+      }
+    ]
+  },
+  {
+    "id": "eua-washington-dc",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 71,
+      "poder": 49,
+      "imigracao": 32,
+      "geopolitica": 71.5,
+      "soberania": 58,
+      "economia": 44,
+      "controle": 52,
+      "comercio": 40,
+      "religiao": 59,
+      "moral": 78,
+      "ecologia": 58.5,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 88,
+      "poder": 38,
+      "imigracao": 24,
+      "geopolitica": 68,
+      "soberania": 54,
+      "economia": 52,
+      "controle": 54,
+      "comercio": 36,
+      "religiao": 64,
+      "moral": 84,
+      "ecologia": 68,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Distrito federal sem status de estado nem representação com voto no Congresso, sujeito a revisões federais de leis e orçamento. Combina forte peso do setor público federal e aparato de defesa com políticas locais progressistas em aborto, armas, clima e direitos civis.",
+      "en": "Federal district lacking statehood and voting representation in Congress, leaving local laws and budgets subject to federal oversight. Combines a dominant federal government and defense footprint with progressive municipal policies on abortion, guns, climate, and civil rights."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: United States (Civic & Representation Context)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      },
+      {
+        "title": "U.S. EIA District of Columbia Energy Profile",
+        "institution": "U.S. Energy Information Administration",
+        "year": 2025,
+        "url": "https://www.eia.gov/"
+      }
+    ]
+  },
+  {
+    "id": "eua-massachusetts",
+    "practiceVector": {
+      "estrutura": 66.5,
+      "representacao": 84.5,
+      "poder": 34,
+      "imigracao": 24.5,
+      "geopolitica": 34.5,
+      "soberania": 38,
+      "economia": 59.5,
+      "controle": 58.5,
+      "comercio": 36,
+      "religiao": 72,
+      "moral": 84,
+      "ecologia": 61.5,
+      "tecnociencia": 65.5
+    },
+    "rhetoricVector": {
+      "estrutura": 70,
+      "representacao": 88,
+      "poder": 28,
+      "imigracao": 20,
+      "geopolitica": 30,
+      "soberania": 34,
+      "economia": 62,
+      "controle": 60,
+      "comercio": 32,
+      "religiao": 75,
+      "moral": 86,
+      "ecologia": 70,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "41º no Tax Foundation 2025 (incluindo sobretaxa sobre altas rendas) e forte regulação trabalhista/saúde. Destaca-se por polo global de biotecnologia e universidades de P&D, leis rígidas de armas, proteção ampla ao aborto e metas ambiciosas de descarbonização.",
+      "en": "Ranked 41st in the 2025 Tax Foundation Index (with a millionaire surtax) and extensive health/labor regulation. Stands out as a global biotech and R&D hub pairing strict gun laws, robust abortion protections, and ambitious decarbonization mandates."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Massachusetts (#41)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "WIPO Global Innovation Index: U.S. Innovation Clusters (Boston)",
+        "institution": "WIPO",
+        "year": 2024,
+        "url": "https://www.wipo.int/global_innovation_index/"
+      }
+    ]
+  },
+  {
+    "id": "eua-florida",
+    "practiceVector": {
+      "estrutura": 79,
+      "representacao": 67.5,
+      "poder": 47,
+      "imigracao": 76,
+      "geopolitica": 72,
+      "soberania": 61.5,
+      "economia": 21,
+      "controle": 20.5,
+      "comercio": 42,
+      "religiao": 34,
+      "moral": 23,
+      "ecologia": 34.5,
+      "tecnociencia": 67
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 76,
+      "poder": 40,
+      "imigracao": 82,
+      "geopolitica": 76,
+      "soberania": 68,
+      "economia": 16,
+      "controle": 16,
+      "comercio": 38,
+      "religiao": 30,
+      "moral": 18,
+      "ecologia": 28,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "4º no Tax Foundation 2025 e topo no Fraser/Cato em liberdade econômica, sem imposto de renda estadual. Combina desregulação de negócios, porte livre de armas e fiscalidade enxuta com restrição de aborto em 6 semanas, endurecimento migratório e agenda cultural conservadora.",
+      "en": "Ranked 4th in the 2025 Tax Foundation Index and top-5 in Fraser economic freedom with no state income tax. Pairs business deregulation, low government consumption, and permitless gun carry with a 6-week abortion ban, tough immigration rules, and conservative cultural laws."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Florida (#4)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "State Policy Tracker: Florida 6-Week Abortion Ban",
+        "institution": "Guttmacher Institute",
+        "year": 2025,
+        "url": "https://www.guttmacher.org/state-policy"
+      }
+    ]
+  },
+  {
+    "id": "eua-wyoming",
+    "practiceVector": {
+      "estrutura": 84,
+      "representacao": 80.5,
+      "poder": 26.5,
+      "imigracao": 70,
+      "geopolitica": 56,
+      "soberania": 42,
+      "economia": 9,
+      "controle": 12.5,
+      "comercio": 31,
+      "religiao": 37.5,
+      "moral": 30.5,
+      "ecologia": 36.5,
+      "tecnociencia": 60.5
+    },
+    "rhetoricVector": {
+      "estrutura": 88,
+      "representacao": 84,
+      "poder": 20,
+      "imigracao": 74,
+      "geopolitica": 58,
+      "soberania": 46,
+      "economia": 6,
+      "controle": 8,
+      "comercio": 28,
+      "religiao": 34,
+      "moral": 26,
+      "ecologia": 26,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "1º lugar no Tax Foundation 2025, sem imposto de renda nem corporativo, porte livre de armas e menor intervenção estatal do país. Economia profundamente ancorada na extração de carvão, petróleo e gás, com resistência a metas federais climáticas e legislação conservadora.",
+      "en": "Ranked #1 in the 2025 Tax Foundation Index, with no individual or corporate income tax, permitless gun carry, and minimal state regulation. Economy remains deeply tied to coal, oil, and gas extraction alongside opposition to federal climate mandates."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Wyoming (#1)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "U.S. EIA Wyoming Energy & Production Profile",
+        "institution": "U.S. Energy Information Administration",
+        "year": 2025,
+        "url": "https://www.eia.gov/"
+      }
+    ]
+  },
+  {
+    "id": "eua-vermont",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 87,
+      "poder": 26.5,
+      "imigracao": 26.5,
+      "geopolitica": 31.5,
+      "soberania": 48,
+      "economia": 70.5,
+      "controle": 64,
+      "comercio": 58,
+      "religiao": 77,
+      "moral": 79.5,
+      "ecologia": 75.5,
+      "tecnociencia": 32
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 90,
+      "poder": 20,
+      "imigracao": 20,
+      "geopolitica": 26,
+      "soberania": 44,
+      "economia": 76,
+      "controle": 68,
+      "comercio": 60,
+      "religiao": 80,
+      "moral": 84,
+      "ecologia": 86,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "43º no Tax Foundation 2025 por tributação progressiva elevada e gasto público acima da média estadual. Combina forte tradição de assembleias locais (town meetings), proteção constitucional ao aborto, legislação ambiental estrita e perfil mais cauteloso diante de tecnologia extrativa e industrial.",
+      "en": "Ranked 43rd in the 2025 Tax Foundation Index due to high progressive taxes and expansive state spending. Pairs local town-meeting democracy with constitutional abortion protections, strict climate/land-use rules, and a more precautionary posture toward heavy industry."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Vermont (#43)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "Economic Freedom of North America: Vermont",
+        "institution": "Fraser Institute",
+        "year": 2024,
+        "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
+      }
+    ]
+  },
+  {
+    "id": "eua-utah",
+    "practiceVector": {
+      "estrutura": 73.5,
+      "representacao": 80.5,
+      "poder": 42.5,
+      "imigracao": 43,
+      "geopolitica": 58.5,
+      "soberania": 51,
+      "economia": 26.5,
+      "controle": 28.5,
+      "comercio": 32,
+      "religiao": 21,
+      "moral": 16,
+      "ecologia": 36.5,
+      "tecnociencia": 65
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 46,
+      "geopolitica": 60,
+      "soberania": 54,
+      "economia": 22,
+      "controle": 24,
+      "comercio": 28,
+      "religiao": 18,
+      "moral": 14,
+      "ecologia": 40,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Estado de imposto de renda plano competitivo e alta liberdade econômica no Cato/Fraser, combinando energia diversificada e forte ecossistema de tecnologia (Silicon Slopes). Por outro lado, mantém conservadorismo religioso e moral pronunciado e pioneirismo em restrições de redes/IA para menores.",
+      "en": "Features a competitive flat income tax and strong Cato/Fraser economic freedom, combining diversified energy with a dynamic tech hub (Silicon Slopes). Balances that with pronounced religious-moral conservatism and pioneering child-safety laws regulating minors’ access to social media and AI."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the 50 States: Utah Profile",
+        "institution": "Cato Institute",
+        "year": 2025,
+        "url": "https://www.freedominthe50states.org/"
+      },
+      {
+        "title": "2025 State Tax Competitiveness Index: Utah (Top 15)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      }
+    ]
+  },
+  {
+    "id": "eua-alasca",
+    "practiceVector": {
+      "estrutura": 79.5,
+      "representacao": 84,
+      "poder": 27.5,
+      "imigracao": 43,
+      "geopolitica": 65,
+      "soberania": 54,
+      "economia": 44.5,
+      "controle": 34.5,
+      "comercio": 34,
+      "religiao": 58,
+      "moral": 47,
+      "ecologia": 42.5,
+      "tecnociencia": 57.5
+    },
+    "rhetoricVector": {
+      "estrutura": 86,
+      "representacao": 88,
+      "poder": 20,
+      "imigracao": 46,
+      "geopolitica": 68,
+      "soberania": 58,
+      "economia": 42,
+      "controle": 28,
+      "comercio": 30,
+      "religiao": 62,
+      "moral": 52,
+      "ecologia": 38,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "3º no Tax Foundation 2025 sem imposto de renda nem imposto estadual sobre vendas, com economia dependente de petróleo e distribuição do dividendo do Fundo Permanente. Apresenta perfil híbrido libertário: porte livre de armas combinado com proteção judicial ao aborto pela cláusula de privacidade.",
+      "en": "Ranked 3rd in the 2025 Tax Foundation Index with no income or state sales tax, reliant on oil revenues and Permanent Fund Dividends. Displays a distinct libertarian hybrid: permitless gun carry alongside court-protected abortion access grounded in the state constitution’s privacy clause."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Alaska (#3)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "U.S. EIA Alaska Oil & Energy Profile",
+        "institution": "U.S. Energy Information Administration",
+        "year": 2025,
+        "url": "https://www.eia.gov/"
+      }
+    ]
+  },
+  {
+    "id": "eua-pensilvania",
+    "practiceVector": {
+      "estrutura": 68.5,
+      "representacao": 84.5,
+      "poder": 41,
+      "imigracao": 49,
+      "geopolitica": 59.5,
+      "soberania": 62,
+      "economia": 51,
+      "controle": 48,
+      "comercio": 60,
+      "religiao": 50,
+      "moral": 46.5,
+      "ecologia": 43.5,
+      "tecnociencia": 60.5
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 86,
+      "poder": 36,
+      "imigracao": 52,
+      "geopolitica": 62,
+      "soberania": 64,
+      "economia": 48,
+      "controle": 44,
+      "comercio": 58,
+      "religiao": 50,
+      "moral": 48,
+      "ecologia": 48,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Estado-pêndulo industrial com imposto de renda estadual plano moderado e forte presença de gás natural (Marcellus Shale) e geração nuclear. Equilibra sindicatos urbanos e políticas sociais moderadas com pressões protecionistas na manufatura e no aço.",
+      "en": "Industrial swing state featuring a moderate flat income tax and major natural gas (Marcellus Shale) and nuclear power production. Balances unionized urban centers and moderate social policies with manufacturing and steel-sector trade pressures."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Pennsylvania",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "U.S. EIA Pennsylvania Natural Gas & Nuclear Profile",
+        "institution": "U.S. Energy Information Administration",
+        "year": 2025,
+        "url": "https://www.eia.gov/"
+      }
+    ]
+  },
+  {
+    "id": "eua-illinois",
+    "practiceVector": {
+      "estrutura": 63,
+      "representacao": 84,
+      "poder": 38,
+      "imigracao": 26.5,
+      "geopolitica": 47,
+      "soberania": 52,
+      "economia": 64.5,
+      "controle": 58.5,
+      "comercio": 42.5,
+      "religiao": 60,
+      "moral": 71,
+      "ecologia": 55,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 86,
+      "poder": 32,
+      "imigracao": 22,
+      "geopolitica": 44,
+      "soberania": 48,
+      "economia": 66,
+      "controle": 58,
+      "comercio": 38,
+      "religiao": 62,
+      "moral": 74,
+      "ecologia": 64,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Estado democrata com forte carga tributária/previdenciária e posição inferior no Tax Foundation 2025. Mantém proteção robusta ao aborto, leis rígidas de armas, metas de descarbonização e pioneirismo regulatório em IA comercial e trabalhista (incluindo veto a chatbots de terapia por IA).",
+      "en": "Democratic-leaning state burdened by high taxes, pension obligations, and a lower-tier 2025 Tax Foundation rank. Upholds strong abortion protections, strict gun laws, decarbonization goals, and targeted AI workplace/consumer rules including bans on AI therapy chatbots."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Illinois",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "State Policy Tracker: Illinois Reproductive Rights",
+        "institution": "Guttmacher Institute",
+        "year": 2025,
+        "url": "https://www.guttmacher.org/state-policy"
+      }
+    ]
+  },
+  {
+    "id": "eua-alabama",
+    "practiceVector": {
+      "estrutura": 79.5,
+      "representacao": 70.5,
+      "poder": 67,
+      "imigracao": 80,
+      "geopolitica": 76.5,
+      "soberania": 62,
+      "economia": 16.5,
+      "controle": 21,
+      "comercio": 41,
+      "religiao": 17,
+      "moral": 14.5,
+      "ecologia": 30,
+      "tecnociencia": 62.5
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 76,
+      "poder": 58,
+      "imigracao": 84,
+      "geopolitica": 78,
+      "soberania": 66,
+      "economia": 12,
+      "controle": 16,
+      "comercio": 38,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Estado profundamente conservador com proibição quase total ao aborto, porte livre de armas e forte influência religiosa na legislação e na cultura pública. Apresenta baixos impostos estaduais e incentivos à indústria automotiva e aeroespacial, priorizando energia fóssil sobre metas climáticas.",
+      "en": "Deeply conservative state with a near-total abortion ban, permitless gun carry, and strong religious influence in public law. Combines low state taxes and incentives for auto/aerospace manufacturing with fossil-fuel prioritization over climate mandates."
+    },
+    "evidence": [
+      {
+        "title": "State Policy Tracker: Alabama Near-Total Abortion Ban",
+        "institution": "Guttmacher Institute",
+        "year": 2025,
+        "url": "https://www.guttmacher.org/state-policy"
+      },
+      {
+        "title": "2025 State Tax Competitiveness Index: Alabama",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      }
+    ]
+  },
+  {
+    "id": "eua-arizona",
+    "practiceVector": {
+      "estrutura": 74.5,
+      "representacao": 77.5,
+      "poder": 48,
+      "imigracao": 71,
+      "geopolitica": 48.5,
+      "soberania": 40,
+      "economia": 24.5,
+      "controle": 25,
+      "comercio": 37.5,
+      "religiao": 62,
+      "moral": 54,
+      "ecologia": 38.5,
+      "tecnociencia": 75.5
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 82,
+      "poder": 42,
+      "imigracao": 74,
+      "geopolitica": 46,
+      "soberania": 42,
+      "economia": 22,
+      "controle": 22,
+      "comercio": 34,
+      "religiao": 64,
+      "moral": 56,
+      "ecologia": 44,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Líder em liberdade geral no ranking Cato Freedom in the 50 States, com imposto de renda plano competitivo e forte atração de fábricas de semicondutores e energia solar. Estado-pêndulo que equilibra fronteira pressionada e porte livre de armas com avanços em direitos reprodutivos.",
+      "en": "Ranks at the top of Cato’s Freedom in the 50 States index with a competitive flat income tax and booming semiconductor and solar investment. Swing state balancing border-security pressures and permitless carry with expanded reproductive-rights protections."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the 50 States: Arizona (#1 Overall)",
+        "institution": "Cato Institute",
+        "year": 2025,
+        "url": "https://www.freedominthe50states.org/"
+      },
+      {
+        "title": "2025 State Tax Competitiveness Index: Arizona",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      }
+    ]
+  },
+  {
+    "id": "eua-minnesota",
+    "practiceVector": {
+      "estrutura": 55.5,
+      "representacao": 85,
+      "poder": 28,
+      "imigracao": 31,
+      "geopolitica": 31,
+      "soberania": 46,
+      "economia": 64.5,
+      "controle": 56,
+      "comercio": 56,
+      "religiao": 58,
+      "moral": 68.5,
+      "ecologia": 56.5,
+      "tecnociencia": 63.5
+    },
+    "rhetoricVector": {
+      "estrutura": 60,
+      "representacao": 88,
+      "poder": 22,
+      "imigracao": 26,
+      "geopolitica": 26,
+      "soberania": 42,
+      "economia": 68,
+      "controle": 58,
+      "comercio": 54,
+      "religiao": 62,
+      "moral": 74,
+      "ecologia": 66,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Na faixa inferior (bottom 10) do Tax Foundation 2025 por tributos progressivos e forte investimento público em educação e rede social. Combina proteção legal ampla ao aborto e atendimento de gênero com meta estadual de eletricidade 100% livre de carbono até 2040.",
+      "en": "Bottom-10 in the 2025 Tax Foundation Index due to progressive taxes and strong public spending on education and social programs. Pairs statutory protections and insurance coverage for abortion and gender-affirming care with a 100% carbon-free electricity mandate by 2040."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Minnesota (Bottom 10)",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "State Policy Tracker: Minnesota Reproductive Rights Protections",
+        "institution": "Guttmacher Institute",
+        "year": 2025,
+        "url": "https://www.guttmacher.org/state-policy"
+      }
+    ]
+  },
+  {
+    "id": "eua-oregon",
+    "practiceVector": {
+      "estrutura": 67.5,
+      "representacao": 86.5,
+      "poder": 25,
+      "imigracao": 24.5,
+      "geopolitica": 22.5,
+      "soberania": 36,
+      "economia": 56,
+      "controle": 47.5,
+      "comercio": 48,
+      "religiao": 91,
+      "moral": 87,
+      "ecologia": 77.5,
+      "tecnociencia": 31
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 90,
+      "poder": 18,
+      "imigracao": 18,
+      "geopolitica": 18,
+      "soberania": 32,
+      "economia": 60,
+      "controle": 50,
+      "comercio": 46,
+      "religiao": 94,
+      "moral": 90,
+      "ecologia": 84,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Estado de forte secularismo público e progressismo cultural, com proteção ampla ao aborto, legislação ambiental rigorosa e metas de eletricidade limpa até 2040. Combina ausência de imposto sobre vendas com alíquotas progressivas altas de renda e regulação urbana/ambiental expressiva.",
+      "en": "Strongly secular and culturally progressive state with broad abortion protections, strict land-use and environmental rules, and a 2040 clean-electricity target. Combines no state sales tax with high progressive income tax rates and active regulatory oversight."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Oregon",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "Freedom in the 50 States: Oregon Profile",
+        "institution": "Cato Institute",
+        "year": 2025,
+        "url": "https://www.freedominthe50states.org/"
+      }
+    ]
+  },
+  {
+    "id": "eua-nevada",
+    "practiceVector": {
+      "estrutura": 75.5,
+      "representacao": 86,
+      "poder": 29,
+      "imigracao": 33.5,
+      "geopolitica": 68,
+      "soberania": 51,
+      "economia": 23,
+      "controle": 29.5,
+      "comercio": 25.5,
+      "religiao": 71.5,
+      "moral": 69.5,
+      "ecologia": 48.5,
+      "tecnociencia": 73.5
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 88,
+      "poder": 24,
+      "imigracao": 30,
+      "geopolitica": 66,
+      "soberania": 48,
+      "economia": 20,
+      "controle": 26,
+      "comercio": 22,
+      "religiao": 74,
+      "moral": 72,
+      "ecologia": 52,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Sem imposto de renda estadual pessoal nem corporativo, destacando-se em liberdade fiscal e pessoal (Cato/Tax Foundation) com setores de turismo, mineração e data centers desregulados. Mantém aborto legal protegido, secularismo elevado e expansão rápida de energia solar.",
+      "en": "Lacks both individual and corporate income taxes, ranking high in fiscal and personal freedom (Cato/Tax Foundation) with deregulated hospitality, mining, and data-center sectors. Retains protected abortion access, strong secularism, and rapid solar-energy expansion."
+    },
+    "evidence": [
+      {
+        "title": "2025 State Tax Competitiveness Index: Nevada",
+        "institution": "Tax Foundation",
+        "year": 2025,
+        "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
+      },
+      {
+        "title": "Freedom in the 50 States: Nevada Profile",
+        "institution": "Cato Institute",
+        "year": 2025,
+        "url": "https://www.freedominthe50states.org/"
+      }
+    ]
+  }
+]

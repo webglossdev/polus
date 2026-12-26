@@ -191,7 +191,7 @@ const OVERRIDES = {
   },
   country: {
     brasil: { ecologia: 58, tecnociencia: 54, geopolitica: 29, soberania: 58 },
-    'costa-rica': { ecologia: 91, tecnociencia: 56, geopolitica: 8, soberania: 28 },
+    'costa-rica': { ecologia: 88.5, tecnociencia: 57, geopolitica: 7, soberania: 26.5 },
     franca: { ecologia: 74, tecnociencia: 80, geopolitica: 68, soberania: 24 },
     alemanha: { ecologia: 78, tecnociencia: 52, geopolitica: 46, soberania: 20 },
     noruega: { ecologia: 82, tecnociencia: 72, geopolitica: 48, soberania: 36 },
@@ -199,7 +199,7 @@ const OVERRIDES = {
     suica: { ecologia: 79, tecnociencia: 78, geopolitica: 44, soberania: 62 },
     'estados-unidos': { ecologia: 42, tecnociencia: 91, geopolitica: 86, soberania: 68 },
     china: { ecologia: 46, tecnociencia: 88, geopolitica: 76, soberania: 84 },
-    butao: { ecologia: 92, tecnociencia: 28, geopolitica: 24, soberania: 68 },
+    butao: { ecologia: 94, tecnociencia: 31, geopolitica: 22, soberania: 62 },
     singapura: { ecologia: 62, tecnociencia: 94, geopolitica: 60, soberania: 54 }
   },
   party: {

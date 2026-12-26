@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "coreia-do-norte",
+    "practiceVector": {
+      "estrutura": 1,
+      "representacao": 1,
+      "poder": 99,
+      "imigracao": 98,
+      "geopolitica": 98,
+      "soberania": 96,
+      "economia": 96,
+      "controle": 97,
+      "comercio": 96,
+      "religiao": 92,
+      "moral": 12,
+      "ecologia": 18,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 2,
+      "representacao": 45,
+      "poder": 85,
+      "imigracao": 96,
+      "geopolitica": 94,
+      "soberania": 99,
+      "economia": 99,
+      "controle": 99,
+      "comercio": 95,
+      "religiao": 95,
+      "moral": 28,
+      "ecologia": 40,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Ditadura totalitária hereditária (Kim Jong-un) sem oposição, com vigilância massiva, prisões políticas, economia estatal planificada (tolerância marginal a mercados jangmadang), arsenal nuclear e autarquia sob sanções; nota 3/100 no Freedom House 2025.",
+      "en": "Hereditary totalitarian dictatorship (Kim Jong-un) with no opposition, pervasive surveillance, prison camps, centrally planned state economy (marginal jangmadang market tolerance), nuclear arsenal, and severe autarky; scored 3/100 in Freedom House 2025."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — North Korea",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/north-korea/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — North Korea",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/north-korea"
+      }
+    ]
+  },
+  {
+    "id": "vietna",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 14,
+      "poder": 84,
+      "imigracao": 68,
+      "geopolitica": 52,
+      "soberania": 62,
+      "economia": 52,
+      "controle": 64,
+      "comercio": 26,
+      "religiao": 74,
+      "moral": 38,
+      "ecologia": 34,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 48,
+      "poder": 72,
+      "imigracao": 60,
+      "geopolitica": 40,
+      "soberania": 68,
+      "economia": 78,
+      "controle": 76,
+      "comercio": 28,
+      "religiao": 82,
+      "moral": 48,
+      "ecologia": 58,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Estado de partido único (Partido Comunista do Vietnã) com censura rigorosa e repressão a dissidentes (20/100 no Freedom House 2025), contrastado por ampla abertura comercial via acordos de livre-comércio (CPTPP, RCEP, EVFTA), defesa em 2,2% do PIB e forte atração de manufatura exportadora.",
+      "en": "One-party Communist state with strict censorship and repression of dissent (20/100 in Freedom House 2025), paired with extensive FTA integration (CPTPP, RCEP, EVFTA), 2.2% GDP defense spending, and strong export-manufacturing openness."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Vietnam",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/vietnam/freedom-world/2025"
+      },
+      {
+        "title": "EU–Vietnam Free Trade Agreement Overview",
+        "institution": "European Commission",
+        "year": 2025,
+        "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/vietnam/eu-vietnam-agreement_en"
+      }
+    ]
+  },
+  {
+    "id": "indonesia",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 56,
+      "poder": 64,
+      "imigracao": 58,
+      "geopolitica": 36,
+      "soberania": 56,
+      "economia": 46,
+      "controle": 58,
+      "comercio": 56,
+      "religiao": 30,
+      "moral": 26,
+      "ecologia": 32,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 72,
+      "poder": 56,
+      "imigracao": 46,
+      "geopolitica": 30,
+      "soberania": 62,
+      "economia": 58,
+      "controle": 62,
+      "comercio": 52,
+      "religiao": 40,
+      "moral": 34,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Democracia eleitoral descentralizada mas pressionada por oligarquia dinástica, restrições a liberdades civis e criminalização moral no novo Código Penal (56/100 no Freedom House 2025); mantém política externa não alinhada (defesa ~1,0% PIB), estatais estratégicas e nacionalismo de minerais (níquel).",
+      "en": "Decentralized electoral democracy strained by dynastic politics, shrinking civil liberties, and moral restrictions in the revised penal code (56/100 in Freedom House 2025); maintains non-aligned diplomacy (~1.0% GDP defense), strategic SOEs, and downstream mineral nationalism."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Indonesia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/indonesia/freedom-world/2025"
+      },
+      {
+        "title": "Indonesia Economic Prospects",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/indonesia/overview"
+      }
+    ]
+  },
+  {
+    "id": "hong-kong",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 24,
+      "poder": 78,
+      "imigracao": 42,
+      "geopolitica": 44,
+      "soberania": 56,
+      "economia": 16,
+      "controle": 20,
+      "comercio": 8,
+      "religiao": 68,
+      "moral": 46,
+      "ecologia": 38,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 52,
+      "poder": 56,
+      "imigracao": 40,
+      "geopolitica": 36,
+      "soberania": 44,
+      "economia": 18,
+      "controle": 18,
+      "comercio": 6,
+      "religiao": 72,
+      "moral": 50,
+      "ecologia": 52,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "A erosão acelerada de \"Um País, Dois Sistemas\" sob a Lei de Segurança Nacional (2020) e a Portaria do Artigo 23 (março de 2024) rebaixou o território para 41/100 no Freedom House 2025, com censura e prisões de opositores, mas preservou o regime de porto livre, baixa tributação e centro financeiro global.",
+      "en": "Rapid erosion of \"One Country, Two Systems\" under the 2020 National Security Law and March 2024 Article 23 Ordinance pushed Hong Kong to 41/100 in Freedom House 2025 with opposition crackdowns, while preserving its free-port, low-tax financial hub model."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Hong Kong",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/hong-kong/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — China / Hong Kong",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/china"
+      }
+    ]
+  },
+  {
+    "id": "filipinas",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 58,
+      "poder": 68,
+      "imigracao": 58,
+      "geopolitica": 44,
+      "soberania": 48,
+      "economia": 38,
+      "controle": 44,
+      "comercio": 42,
+      "religiao": 24,
+      "moral": 30,
+      "ecologia": 36,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 72,
+      "poder": 62,
+      "imigracao": 50,
+      "geopolitica": 48,
+      "soberania": 54,
+      "economia": 42,
+      "controle": 46,
+      "comercio": 38,
+      "religiao": 28,
+      "moral": 32,
+      "ecologia": 52,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Democracia eleitoral marcada por clãs dinásticos e violência contra ativistas e jornalistas (58/100 no Freedom House 2025); economia orientada ao mercado e remessas, forte influência católica na moral pública (sem divórcio legal) e modernização defensiva (~1,3% PIB) em aliança com os EUA no Mar da China Meridional.",
+      "en": "Electoral democracy dominated by political dynasties with persistent threats to activists and journalists (58/100 in Freedom House 2025); market- and remittance-driven economy, strong Catholic influence in family law, and growing maritime defense modernization (~1.3% GDP)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Philippines",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/philippines/freedom-world/2025"
+      },
+      {
+        "title": "Philippines Economic Update",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/philippines/overview"
+      }
+    ]
+  },
+  {
+    "id": "tailandia",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 32,
+      "poder": 72,
+      "imigracao": 66,
+      "geopolitica": 42,
+      "soberania": 50,
+      "economia": 40,
+      "controle": 48,
+      "comercio": 38,
+      "religiao": 32,
+      "moral": 60,
+      "ecologia": 38,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 60,
+      "poder": 64,
+      "imigracao": 56,
+      "geopolitica": 36,
+      "soberania": 52,
+      "economia": 46,
+      "controle": 50,
+      "comercio": 36,
+      "religiao": 34,
+      "moral": 64,
+      "ecologia": 54,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Rebaixada para \"Não Livre\" (34/100) no Freedom House 2025 após a dissolução judicial do partido Move Forward e rigorosas leis de lesa-majestade; contrasta o tutelamento monárquico-militar com o avanço histórico da legalização do casamento igualitário (em vigor desde janeiro de 2025) e defesa estável (~1,0–1,1% PIB).",
+      "en": "Downgraded to \"Not Free\" (34/100) in Freedom House 2025 after the judicial dissolution of the Move Forward Party and strict lèse-majesté enforcement; contrasts military-monarchy tutelage with landmark same-sex marriage legalization (effective January 2025) and modest defense spending (~1.0–1.1% GDP)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Thailand",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/thailand/freedom-world/2025"
+      },
+      {
+        "title": "Thailand Enacts Marriage Equality Act (January 2025)",
+        "institution": "UN OHCHR",
+        "year": 2025,
+        "url": "https://www.ohchr.org/en/press-releases/2025/01/thailand-un-experts-welcome-landmark-marriage-equality-act"
+      }
+    ]
+  },
+  {
+    "id": "malasia",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 52,
+      "poder": 68,
+      "imigracao": 62,
+      "geopolitica": 34,
+      "soberania": 54,
+      "economia": 48,
+      "controle": 54,
+      "comercio": 34,
+      "religiao": 22,
+      "moral": 18,
+      "ecologia": 40,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 66,
+      "poder": 60,
+      "imigracao": 54,
+      "geopolitica": 30,
+      "soberania": 56,
+      "economia": 52,
+      "controle": 56,
+      "comercio": 30,
+      "religiao": 26,
+      "moral": 22,
+      "ecologia": 54,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Federação monárquica multiétnica com alternância competitiva mas leis de sedição, censura digital e status confessional islâmico (53/100 no Freedom House 2025); mantém fortes políticas afirmativas bumiputera, penalização moral de minorias LGBT+, economia aberta a semicondutores e defesa de ~1,0% do PIB.",
+      "en": "Multiethnic federal constitutional monarchy with competitive elections yet sedition laws, digital curbs, and Islam as official religion (53/100 in Freedom House 2025); retains bumiputera policies, strict moral policing, an open semiconductor-export economy, and ~1.0% GDP defense spending."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Malaysia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/malaysia/freedom-world/2025"
+      },
+      {
+        "title": "Malaysia Economic Monitor",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/malaysia/overview"
+      }
+    ]
+  },
+  {
+    "id": "taiwan",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 90,
+      "poder": 32,
+      "imigracao": 46,
+      "geopolitica": 58,
+      "soberania": 56,
+      "economia": 40,
+      "controle": 44,
+      "comercio": 28,
+      "religiao": 78,
+      "moral": 80,
+      "ecologia": 48,
+      "tecnociencia": 88
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 92,
+      "poder": 30,
+      "imigracao": 40,
+      "geopolitica": 54,
+      "soberania": 52,
+      "economia": 44,
+      "controle": 46,
+      "comercio": 26,
+      "religiao": 80,
+      "moral": 84,
+      "ecologia": 62,
+      "tecnociencia": 92
+    },
+    "practiceSummary": {
+      "pt": "Democracia liberal consolidada de alto desempenho (94/100 no Freedom House 2025), pioneira asiática em casamento igualitário e adoção conjunta (2023); potência global em semicondutores com P&D em ~3,8% do PIB, serviço militar ampliado e gastos de defesa em 2,1% do PIB (US$ 18,2 bi em 2025).",
+      "en": "High-performing consolidated liberal democracy (94/100 in Freedom House 2025) and Asia’s pioneer in marriage equality and joint adoption (2023); semiconductor powerhouse spending ~3.8% of GDP on R&D and 2.1% of GDP on defense ($18.2B in 2025) amid cross-strait tensions."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Taiwan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/taiwan/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database 2025",
+        "institution": "Stockholm International Peace Research Institute",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "butao",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 68,
+      "poder": 52,
+      "imigracao": 76,
+      "geopolitica": 22,
+      "soberania": 62,
+      "economia": 50,
+      "controle": 62,
+      "comercio": 60,
+      "religiao": 24,
+      "moral": 42,
+      "ecologia": 94,
+      "tecnociencia": 31
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 76,
+      "poder": 46,
+      "imigracao": 72,
+      "geopolitica": 16,
+      "soberania": 68,
+      "economia": 56,
+      "controle": 64,
+      "comercio": 58,
+      "religiao": 26,
+      "moral": 46,
+      "ecologia": 96,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Promovido a \"Livre\" (68/100, +5 pontos) no Freedom House 2025 após eleições competitivas e alternância pacífica em sua monarquia constitucional budista; referência global carbono-negativa com mandato constitucional de >=60% de cobertura florestal (>70% real), Felicidade Interna Bruta e modernização cautelosa (Cidade de Gelephu).",
+      "en": "Upgraded to \"Free\" (68/100, +5) in Freedom House 2025 after competitive elections and peaceful power transfer in its Buddhist constitutional monarchy; world-leading carbon-negative state with a >=60% constitutional forest mandate (>70% actual), Gross National Happiness, and cautious modernization (Gelephu Mindfulness City)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Bhutan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/bhutan/freedom-world/2025"
+      },
+      {
+        "title": "Bhutan Country Overview — Carbon-Negative Growth",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/bhutan/overview"
+      }
+    ]
+  },
+  {
+    "id": "macau",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 16,
+      "poder": 76,
+      "imigracao": 46,
+      "geopolitica": 42,
+      "soberania": 58,
+      "economia": 22,
+      "controle": 36,
+      "comercio": 14,
+      "religiao": 64,
+      "moral": 42,
+      "ecologia": 32,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 44,
+      "poder": 58,
+      "imigracao": 42,
+      "geopolitica": 34,
+      "soberania": 48,
+      "economia": 24,
+      "controle": 30,
+      "comercio": 12,
+      "religiao": 68,
+      "moral": 46,
+      "ecologia": 48,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Região Administrativa Especial alinhada politicamente a Pequim, com lei de segurança nacional revisada, desqualificação de candidatos opositores e forte autocensura; combina autocracia política com regime tributário baixo, livre circulação comercial e economia hiperdependente de cassinos (44,6% do VAB em 2025).",
+      "en": "Special Administrative Region politically aligned with Beijing featuring a tightened national security law, candidate vetting, and broad self-censorship; pairs authoritarian political control with low taxes, open trade, and a casino-dependent economy (44.6% of GVA in 2025)."
+    },
+    "evidence": [
+      {
+        "title": "Gaming Sector Share of Gross Value Added (2025)",
+        "institution": "Statistics and Census Service (DSEC) Macau",
+        "year": 2025,
+        "url": "https://www.dsec.gov.mo/en-US/"
+      },
+      {
+        "title": "Freedom in the World 2025 — China",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/china/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "paquistao",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 28,
+      "poder": 86,
+      "imigracao": 82,
+      "geopolitica": 82,
+      "soberania": 74,
+      "economia": 46,
+      "controle": 66,
+      "comercio": 62,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 22,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 62,
+      "poder": 72,
+      "imigracao": 74,
+      "geopolitica": 76,
+      "soberania": 78,
+      "economia": 52,
+      "controle": 64,
+      "comercio": 54,
+      "religiao": 10,
+      "moral": 14,
+      "ecologia": 40,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "República islâmica federal sob tutela efetiva do estamento militar, marcada por repressão ao PTI, censura e interferência judicial (32/100 no Freedom House 2025); gastos militares de 2,9% do PIB (~US$ 11,9 bi em 2025) mais arsenal nuclear, leis de blasfêmia severas e ajuste fiscal sob programa do FMI.",
+      "en": "Federal Islamic republic under entrenched military tutelage marked by crackdowns on the PTI, censorship, and judicial pressure (32/100 in Freedom House 2025); spends 2.9% of GDP on defense (~$11.9B in 2025) with a nuclear deterrent, harsh blasphemy laws, and ongoing IMF fiscal adjustment."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Pakistan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/pakistan/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Pakistan",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/pakistan"
+      }
+    ]
+  },
+  {
+    "id": "sri-lanka",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 58,
+      "poder": 64,
+      "imigracao": 68,
+      "geopolitica": 40,
+      "soberania": 48,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 48,
+      "religiao": 18,
+      "moral": 28,
+      "ecologia": 46,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 74,
+      "poder": 56,
+      "imigracao": 60,
+      "geopolitica": 32,
+      "soberania": 52,
+      "economia": 60,
+      "controle": 62,
+      "comercio": 44,
+      "religiao": 22,
+      "moral": 34,
+      "ecologia": 60,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "A eleição presidencial de setembro de 2024 de Anura Kumara Dissanayake (JVP/NPP) rompeu o domínio das elites tradicionais e elevou o país para 58/100 (+4) no Freedom House 2025; mantém estado unitário com primazia constitucional ao budismo, combate à corrupção e reestruturação da dívida sob o programa de US$ 2,9 bi do FMI.",
+      "en": "The September 2024 election of Anura Kumara Dissanayake (JVP/NPP) broke traditional elite dominance and lifted Sri Lanka to 58/100 (+4) in Freedom House 2025; retains a unitary state with constitutional priority for Buddhism while pursuing anti-corruption reforms and debt restructuring under its $2.9B IMF program."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Sri Lanka",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/sri-lanka/freedom-world/2025"
+      },
+      {
+        "title": "Sri Lanka Extended Fund Facility Review",
+        "institution": "International Monetary Fund",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/LKA"
+      }
+    ]
+  },
+  {
+    "id": "mianmar",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 4,
+      "poder": 97,
+      "imigracao": 90,
+      "geopolitica": 92,
+      "soberania": 84,
+      "economia": 58,
+      "controle": 80,
+      "comercio": 82,
+      "religiao": 10,
+      "moral": 12,
+      "ecologia": 18,
+      "tecnociencia": 32
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 36,
+      "poder": 86,
+      "imigracao": 86,
+      "geopolitica": 84,
+      "soberania": 90,
+      "economia": 54,
+      "controle": 74,
+      "comercio": 72,
+      "religiao": 12,
+      "moral": 16,
+      "ecologia": 32,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Junta militar (SAC) imersa em guerra civil devastadora contra organizações étnicas armadas e PDFs, com recrutamento forçado desde 2024, milhões de deslocados e colapso institucional (4/100 no Freedom House 2025); gastos militares saltaram para 6,6% do PIB (SIPRI 2024) sob sanções e isolamento internacional.",
+      "en": "Military junta (SAC) locked in a devastating civil war against ethnic armed organizations and PDFs, enforcing conscription since 2024 with millions displaced and severe institutional collapse (4/100 in Freedom House 2025); defense spending surged to 6.6% of GDP (SIPRI 2024) amid sanctions and isolation."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Myanmar",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/myanmar/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Myanmar",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/myanmar"
+      }
+    ]
+  },
+  {
+    "id": "shenzhen",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 66,
+      "geopolitica": 52,
+      "soberania": 64,
+      "economia": 42,
+      "controle": 58,
+      "comercio": 26,
+      "religiao": 92,
+      "moral": 42,
+      "ecologia": 48,
+      "tecnociencia": 90
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 42,
+      "poder": 74,
+      "imigracao": 52,
+      "geopolitica": 40,
+      "soberania": 56,
+      "economia": 48,
+      "controle": 52,
+      "comercio": 20,
+      "religiao": 94,
+      "moral": 48,
+      "ecologia": 66,
+      "tecnociencia": 96
+    },
+    "practiceSummary": {
+      "pt": "Zona Econômica Especial subordinada integralmente ao controle político do PCC (vigilância digital, ausência de oposição e censura), mas destacada na China pelo dinamismo do setor privado de alta tecnologia (Huawei, Tencent, BYD), exportações abertas, eletrificação urbana e aceleração extrema em IA e hardware.",
+      "en": "Special Economic Zone fully under CCP political control (digital surveillance, no opposition, censorship), yet China’s flagship private high-tech and export powerhouse (Huawei, Tencent, BYD), combining open trade, rapid urban electrification, and intense AI/hardware acceleration."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — China",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/china/freedom-world/2025"
+      },
+      {
+        "title": "Global Innovation Index 2025 — Science & Technology Clusters (Shenzhen–Hong Kong–Guangzhou)",
+        "institution": "WIPO",
+        "year": 2025,
+        "url": "https://www.wipo.int/en/web/global-innovation-index"
+      }
+    ]
+  },
+  {
+    "id": "chongqing",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 10,
+      "poder": 92,
+      "imigracao": 72,
+      "geopolitica": 58,
+      "soberania": 68,
+      "economia": 68,
+      "controle": 80,
+      "comercio": 48,
+      "religiao": 92,
+      "moral": 28,
+      "ecologia": 32,
+      "tecnociencia": 80
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 44,
+      "poder": 78,
+      "imigracao": 66,
+      "geopolitica": 48,
+      "soberania": 68,
+      "economia": 78,
+      "controle": 82,
+      "comercio": 44,
+      "religiao": 94,
+      "moral": 34,
+      "ecologia": 52,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "Município de administração direta subordinado a Pequim, com vigilância estrita e controle do PCC; contrasta com Shenzhen pelo maior peso de empresas estatais, planejamento industrial pesado (automotivo, eletrônicos, logística ferroviária para a Europa) e dirigismo creditício e imobiliário estatal.",
+      "en": "Direct-administered municipality under tight CCP political and surveillance control; contrasts with Shenzhen via heavier state-owned enterprise presence, dirigiste industrial planning (autos, electronics, rail corridors to Europe), and state-led credit allocation."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — China",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/china/freedom-world/2025"
+      },
+      {
+        "title": "China Economic Update",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/china/overview"
+      }
+    ]
+  },
+  {
+    "id": "bangladesh",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 46,
+      "poder": 68,
+      "imigracao": 70,
+      "geopolitica": 38,
+      "soberania": 54,
+      "economia": 48,
+      "controle": 60,
+      "comercio": 54,
+      "religiao": 24,
+      "moral": 20,
+      "ecologia": 30,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 72,
+      "poder": 54,
+      "imigracao": 62,
+      "geopolitica": 32,
+      "soberania": 58,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 48,
+      "religiao": 32,
+      "moral": 28,
+      "ecologia": 48,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Após a queda de Sheikh Hasina em agosto de 2024, o governo interino do Nobel Muhammad Yunus conduziu reformas institucionais e preparação eleitoral, elevando o país a 45/100 (+5) no Freedom House 2025; persistem fragilidades econômicas, tensões contra a Awami League e minorias, e dependência do setor têxtil exportador.",
+      "en": "Following Sheikh Hasina’s August 2024 ouster, Nobel laureate Muhammad Yunus’s interim government launched institutional reforms and election prep, lifting Bangladesh to 45/100 (+5) in Freedom House 2025; economic pressures, Awami League bans, minority tensions, and garment-export reliance persist."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Bangladesh",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/bangladesh/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Bangladesh",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/bangladesh"
+      }
+    ]
+  },
+  {
+    "id": "maldivas",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 44,
+      "poder": 72,
+      "imigracao": 78,
+      "geopolitica": 32,
+      "soberania": 62,
+      "economia": 46,
+      "controle": 62,
+      "comercio": 34,
+      "religiao": 4,
+      "moral": 12,
+      "ecologia": 62,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 66,
+      "poder": 60,
+      "imigracao": 70,
+      "geopolitica": 24,
+      "soberania": 66,
+      "economia": 50,
+      "controle": 60,
+      "comercio": 30,
+      "religiao": 6,
+      "moral": 16,
+      "ecologia": 84,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "República presidencialista insular de religião oficial islâmica estrita (cidadania exclusiva a muçulmanos) e pressões crescentes sobre mídia e judiciário (43/100 no Freedom House 2025); altamente vulnerável ao nível do mar, combina forte retórica climática multilateral com economia dependente de turismo de luxo e endividamento externo.",
+      "en": "Insular presidential republic mandating Islam as the sole citizen religion with mounting pressure on media and courts (43/100 in Freedom House 2025); acutely vulnerable to sea-level rise, it pairs assertive climate diplomacy with a luxury-tourism economy and elevated external debt."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Maldives",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/maldives/freedom-world/2025"
+      },
+      {
+        "title": "Maldives Development Update",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/maldives/overview"
+      }
+    ]
+  },
+  {
+    "id": "laos",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 10,
+      "poder": 86,
+      "imigracao": 74,
+      "geopolitica": 40,
+      "soberania": 56,
+      "economia": 56,
+      "controle": 76,
+      "comercio": 44,
+      "religiao": 52,
+      "moral": 28,
+      "ecologia": 30,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 44,
+      "poder": 74,
+      "imigracao": 66,
+      "geopolitica": 32,
+      "soberania": 62,
+      "economia": 76,
+      "controle": 78,
+      "comercio": 40,
+      "religiao": 60,
+      "moral": 38,
+      "ecologia": 52,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Regime unipartidário (Partido Revolucionário Popular do Laos) entre os mais fechados do mundo (13/100 no Freedom House 2025), sem mídia independente ou oposição legal; economia fortemente endividada com a China, baseada em megabarragens hidrelétricas e mineração, sob controle estatal e abertura comercial regional (RCEP).",
+      "en": "Single-party state (Lao People’s Revolutionary Party) among the world’s least free (13/100 in Freedom House 2025) with no independent media or legal opposition; heavily indebted to China, reliant on hydropower dams and mining under state control alongside regional RCEP trade."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Laos",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/laos/freedom-world/2025"
+      },
+      {
+        "title": "Lao Economic Monitor",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/lao/overview"
+      }
+    ]
+  },
+  {
+    "id": "camboja",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 18,
+      "poder": 84,
+      "imigracao": 76,
+      "geopolitica": 46,
+      "soberania": 60,
+      "economia": 28,
+      "controle": 44,
+      "comercio": 26,
+      "religiao": 24,
+      "moral": 22,
+      "ecologia": 24,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 52,
+      "poder": 68,
+      "imigracao": 68,
+      "geopolitica": 36,
+      "soberania": 66,
+      "economia": 36,
+      "controle": 48,
+      "comercio": 24,
+      "religiao": 26,
+      "moral": 26,
+      "ecologia": 46,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Autocracia dinástica de partido dominante (CPP, sucessão de Hun Sen para Hun Manet) com desmantelamento da oposição e censura severa (23/100 no Freedom House 2025); economia de mercado patrimonialista altamente aberta ao comércio (acordos bilaterais e comércio com a China de ~US$ 19,7 bi) mas fraco estado de direito.",
+      "en": "Dynastic dominant-party autocracy (CPP, Hun Sen to Hun Manet transition) marked by dismantled opposition and severe media curbs (23/100 in Freedom House 2025); patrimonial market economy open to trade (~$19.7B China trade) yet weak rule of law (58.7 Heritage IEF)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Cambodia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/cambodia/freedom-world/2025"
+      },
+      {
+        "title": "2025 Index of Economic Freedom — Cambodia",
+        "institution": "The Heritage Foundation",
+        "year": 2025,
+        "url": "https://www.heritage.org/index/pages/country-pages/cambodia"
+      }
+    ]
+  },
+  {
+    "id": "brunei",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 84,
+      "geopolitica": 62,
+      "soberania": 66,
+      "economia": 58,
+      "controle": 62,
+      "comercio": 48,
+      "religiao": 4,
+      "moral": 6,
+      "ecologia": 36,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 24,
+      "poder": 82,
+      "imigracao": 80,
+      "geopolitica": 48,
+      "soberania": 68,
+      "economia": 60,
+      "controle": 62,
+      "comercio": 44,
+      "religiao": 4,
+      "moral": 8,
+      "ecologia": 54,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Sultanato absoluto islâmico (Hassanal Bolkiah) sem eleições nacionais e com código penal Sharia (27/100 no Freedom House 2025); mantém elevado gasto de defesa (~3,7% do PIB, SIPRI 2024), estado de bem-estar financiado por petróleo e gás sem imposto de renda pessoal e rígido conservadorismo moral.",
+      "en": "Absolute Islamic sultanate (Hassanal Bolkiah) with no national elections and a Sharia penal code (27/100 in Freedom House 2025); sustains high defense spending (~3.7% of GDP, SIPRI 2024), hydrocarbon-funded welfare without personal income tax, and strict moral conservatism."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Brunei",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/brunei/freedom-world/2025"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database — Brunei",
+        "institution": "Stockholm International Peace Research Institute",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      }
+    ]
+  },
+  {
+    "id": "timor-leste",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 72,
+      "poder": 46,
+      "imigracao": 52,
+      "geopolitica": 22,
+      "soberania": 44,
+      "economia": 62,
+      "controle": 56,
+      "comercio": 38,
+      "religiao": 22,
+      "moral": 28,
+      "ecologia": 42,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 78,
+      "poder": 42,
+      "imigracao": 46,
+      "geopolitica": 18,
+      "soberania": 46,
+      "economia": 66,
+      "controle": 58,
+      "comercio": 34,
+      "religiao": 26,
+      "moral": 34,
+      "ecologia": 58,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Jovem democracia semipresidencialista consolidada no Sudeste Asiático (72/100, status \"Livre\" no Freedom House 2025) com eleições limpas e alternância pacífica; economia altamente dependente do Fundo Petrolífero e gasto público, forte influência cultural católica e integração multilateral (CPLP, OMC e adesão à ASEAN).",
+      "en": "Young semipresidential democracy standing out in Southeast Asia (72/100, \"Free\" in Freedom House 2025) with credible elections and peaceful transfers; economy heavily dependent on its Petroleum Fund and public spending, strong Catholic cultural imprint, and active multilateralism (CPLP, WTO, ASEAN accession)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Timor-Leste",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/timor-leste/freedom-world/2025"
+      },
+      {
+        "title": "Timor-Leste Economic Report",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/timorleste/overview"
+      }
+    ]
+  },
+  {
+    "id": "nepal",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 62,
+      "poder": 56,
+      "imigracao": 56,
+      "geopolitica": 28,
+      "soberania": 52,
+      "economia": 52,
+      "controle": 62,
+      "comercio": 56,
+      "religiao": 48,
+      "moral": 46,
+      "ecologia": 62,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 74,
+      "poder": 48,
+      "imigracao": 48,
+      "geopolitica": 22,
+      "soberania": 56,
+      "economia": 64,
+      "controle": 64,
+      "comercio": 50,
+      "religiao": 60,
+      "moral": 54,
+      "ecologia": 74,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "República federal laica (constituição de 2015) com coalizões instáveis mas eleições competitivas (62/100 no Freedom House 2025); pioneira sul-asiática no reconhecimento registral de uniões do mesmo sexo, dependente de remessas externas e hidreletricidade, equilibrando diplomacia entre Índia e China.",
+      "en": "Secular federal republic (2015 constitution) with unstable coalitions yet competitive elections (62/100 in Freedom House 2025); South Asian pioneer in registering same-sex unions, reliant on remittances and hydropower, balancing diplomacy between India and China."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Nepal",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/nepal/freedom-world/2025"
+      },
+      {
+        "title": "Nepal Development Update",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/nepal/overview"
+      }
+    ]
+  },
+  {
+    "id": "bali",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 58,
+      "poder": 60,
+      "imigracao": 62,
+      "geopolitica": 32,
+      "soberania": 54,
+      "economia": 40,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 22,
+      "moral": 30,
+      "ecologia": 48,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 68,
+      "poder": 52,
+      "imigracao": 54,
+      "geopolitica": 26,
+      "soberania": 56,
+      "economia": 44,
+      "controle": 54,
+      "comercio": 34,
+      "religiao": 24,
+      "moral": 36,
+      "ecologia": 70,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Província indonésia de maioria hindu inserida no marco eleitoral nacional (56/100 Freedom House 2025), com governança tradicional local (desa adat) e economia fortemente baseada em turismo internacional; equilibra discurso ecológico (Tri Hita Karana, combate ao plástico) com pressão de sobre-turismo e desenvolvimento costeiro.",
+      "en": "Hindu-majority Indonesian province within the national electoral framework (56/100 Freedom House 2025), featuring customary village councils (desa adat) and an economy anchored by global tourism; balances ecological rhetoric (Tri Hita Karana, plastic bans) with overtourism and coastal development pressures."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Indonesia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/indonesia/freedom-world/2025"
+      },
+      {
+        "title": "Regional Economy & Tourism Report — Bali Province",
+        "institution": "Statistics Indonesia (BPS)",
+        "year": 2025,
+        "url": "https://bali.bps.go.id/"
+      }
+    ]
+  },
+  {
+    "id": "tamil-nadu",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 66,
+      "poder": 58,
+      "imigracao": 46,
+      "geopolitica": 46,
+      "soberania": 56,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 44,
+      "religiao": 68,
+      "moral": 58,
+      "ecologia": 46,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 78,
+      "poder": 48,
+      "imigracao": 40,
+      "geopolitica": 42,
+      "soberania": 58,
+      "economia": 60,
+      "controle": 62,
+      "comercio": 42,
+      "religiao": 78,
+      "moral": 68,
+      "ecologia": 62,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Estado indiano sob governo dravidiano (DMK) inserido na democracia federal indiana (63/100 Freedom House 2025); destaca-se pelo forte polo manufatureiro/eletrônico e de energia renovável, defesa vigorosa do federalismo linguístico e fiscal, política social robusta e secularismo racionalista de herança dravidiana.",
+      "en": "Indian state governed by the Dravidian DMK within India’s federal framework (63/100 Freedom House 2025); stands out for its electronics/auto manufacturing and renewable energy hub, assertive linguistic and fiscal federalism, broad welfare programs, and secular social-justice tradition."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — India",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/india/freedom-world/2025"
+      },
+      {
+        "title": "State Finances: A Study of Budgets (Tamil Nadu)",
+        "institution": "Reserve Bank of India",
+        "year": 2025,
+        "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
+      }
+    ]
+  },
+  {
+    "id": "kerala",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 68,
+      "poder": 52,
+      "imigracao": 36,
+      "geopolitica": 36,
+      "soberania": 52,
+      "economia": 68,
+      "controle": 68,
+      "comercio": 58,
+      "religiao": 60,
+      "moral": 56,
+      "ecologia": 62,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 82,
+      "representacao": 82,
+      "poder": 42,
+      "imigracao": 30,
+      "geopolitica": 28,
+      "soberania": 54,
+      "economia": 80,
+      "controle": 76,
+      "comercio": 60,
+      "religiao": 74,
+      "moral": 66,
+      "ecologia": 74,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Estado indiano governado pela coalizão de esquerda LDF dentro da federação (63/100 Freedom House 2025); referência em saúde, alfabetização e descentralização municipal (panchayats), com pluralismo religioso histórico (hindus, muçulmanos, cristãos), forte gasto social e restrições estruturais à atração de indústria pesada.",
+      "en": "Indian state led by the Left Democratic Front (LDF) within the federal system (63/100 Freedom House 2025); benchmark for literacy, healthcare, and panchayat decentralization, marked by multi-religious pluralism, heavy welfare spending, and persistent constraints on private industrial expansion."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — India",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/india/freedom-world/2025"
+      },
+      {
+        "title": "State Finances: A Study of Budgets (Kerala)",
+        "institution": "Reserve Bank of India",
+        "year": 2025,
+        "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
+      }
+    ]
+  },
+  {
+    "id": "gujarat",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 56,
+      "poder": 72,
+      "imigracao": 66,
+      "geopolitica": 60,
+      "soberania": 64,
+      "economia": 26,
+      "controle": 34,
+      "comercio": 34,
+      "religiao": 20,
+      "moral": 22,
+      "ecologia": 34,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 68,
+      "poder": 64,
+      "imigracao": 60,
+      "geopolitica": 58,
+      "soberania": 66,
+      "economia": 24,
+      "controle": 30,
+      "comercio": 30,
+      "religiao": 18,
+      "moral": 20,
+      "ecologia": 52,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Estado indiano governado continuamente pelo BJP e estreitamente alinhado a Nova Déli (63/100 Freedom House 2025); combina modelo mercantil pró-negócios, portos privados, polos petroquímicos e de semicondutores com forte conservadorismo moral/proibição de álcool, agenda hindutva e policiamento rígido.",
+      "en": "Indian state continuously governed by the BJP in tight alignment with New Delhi (63/100 Freedom House 2025); pairs a pro-business mercantilist model, private ports, and semiconductor/petrochemical hubs with strong Hindutva identity, alcohol prohibition, and firm policing."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — India",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/india/freedom-world/2025"
+      },
+      {
+        "title": "State Finances: A Study of Budgets (Gujarat)",
+        "institution": "Reserve Bank of India",
+        "year": 2025,
+        "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
+      }
+    ]
+  },
+  {
+    "id": "punjab",
+    "practiceVector": {
+      "estrutura": 70,
+      "representacao": 64,
+      "poder": 62,
+      "imigracao": 56,
+      "geopolitica": 58,
+      "soberania": 56,
+      "economia": 60,
+      "controle": 64,
+      "comercio": 64,
+      "religiao": 28,
+      "moral": 28,
+      "ecologia": 26,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 76,
+      "poder": 52,
+      "imigracao": 48,
+      "geopolitica": 50,
+      "soberania": 58,
+      "economia": 66,
+      "controle": 66,
+      "comercio": 68,
+      "religiao": 32,
+      "moral": 34,
+      "ecologia": 44,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Estado indiano de maioria sikh governado pelo AAP dentro da federação (63/100 Freedom House 2025); economia agrária dependente de subsídios elétricos e preços mínimos garantidos (MSP), marcada por forte pressão ambiental de aquíferos/queima de restolho, identidade federalista assertiva e segurança de fronteira com o Paquistão.",
+      "en": "Sikh-majority Indian state governed by the AAP within the federal union (63/100 Freedom House 2025); agrarian economy dependent on power subsidies and Minimum Support Prices (MSP), facing groundwater depletion and stubble burning alongside assertive federalism and Pakistan border security."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — India",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/india/freedom-world/2025"
+      },
+      {
+        "title": "State Finances: A Study of Budgets (Punjab)",
+        "institution": "Reserve Bank of India",
+        "year": 2025,
+        "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
+      }
+    ]
+  },
+  {
+    "id": "caxemira",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 38,
+      "poder": 88,
+      "imigracao": 78,
+      "geopolitica": 86,
+      "soberania": 76,
+      "economia": 58,
+      "controle": 68,
+      "comercio": 68,
+      "religiao": 24,
+      "moral": 18,
+      "ecologia": 46,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 68,
+      "poder": 56,
+      "imigracao": 62,
+      "geopolitica": 68,
+      "soberania": 66,
+      "economia": 60,
+      "controle": 62,
+      "comercio": 58,
+      "religiao": 34,
+      "moral": 26,
+      "ecologia": 62,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Território da União após a revogação do Artigo 370 (2019); eleições de 2024 restauraram governo eleito (Omar Abdullah) e elevaram a nota para 38/100 (\"Parcialmente Livre\") no Freedom House 2025, mas o Vice-Governador nomeado por Nova Déli retém polícia, ordem pública e forte presença militar/CRPF.",
+      "en": "Union Territory since the 2019 abrogation of Article 370; the 2024 assembly election restored an elected government (Omar Abdullah) and lifted Kashmir to 38/100 (\"Partly Free\") in Freedom House 2025, yet New Delhi’s Lieutenant Governor retains police, public order, and heavy military/CRPF deployment."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Indian Kashmir",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/indian-kashmir/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — India (Jammu and Kashmir)",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/india"
+      }
+    ]
+  },
+  {
+    "id": "bengala-ocidental",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 60,
+      "poder": 64,
+      "imigracao": 42,
+      "geopolitica": 44,
+      "soberania": 54,
+      "economia": 62,
+      "controle": 64,
+      "comercio": 56,
+      "religiao": 50,
+      "moral": 48,
+      "ecologia": 42,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 80,
+      "representacao": 76,
+      "poder": 50,
+      "imigracao": 34,
+      "geopolitica": 38,
+      "soberania": 56,
+      "economia": 70,
+      "controle": 68,
+      "comercio": 54,
+      "religiao": 64,
+      "moral": 56,
+      "ecologia": 58,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Estado indiano governado pelo Trinamool Congress (Mamata Banerjee) dentro da federação (63/100 Freedom House 2025); caracteriza-se por confronto federalista aberto com Nova Déli sobre verbas, programas populistas de transferência de renda, discurso secular-pluralista e incidentes recorrentes de violência política local.",
+      "en": "Indian state led by the Trinamool Congress (Mamata Banerjee) within the federal union (63/100 Freedom House 2025); marked by sharp federal friction with New Delhi over fiscal transfers, populist cash-welfare schemes, secular-pluralist outreach, and recurring local political violence."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — India",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/india/freedom-world/2025"
+      },
+      {
+        "title": "State Finances: A Study of Budgets (West Bengal)",
+        "institution": "Reserve Bank of India",
+        "year": 2025,
+        "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
+      }
+    ]
+  }
+]

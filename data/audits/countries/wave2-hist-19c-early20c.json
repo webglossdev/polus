@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "imperio-napoleonico",
+    "practiceVector": {
+      "estrutura": 4,
+      "representacao": 4.5,
+      "poder": 92.5,
+      "imigracao": 70,
+      "geopolitica": 97.5,
+      "soberania": 89,
+      "economia": 42,
+      "controle": 68,
+      "comercio": 78,
+      "religiao": 46,
+      "moral": 21,
+      "ecologia": 22,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 28,
+      "poder": 65,
+      "imigracao": 58,
+      "geopolitica": 78,
+      "soberania": 82,
+      "economia": 45,
+      "controle": 62,
+      "comercio": 72,
+      "religiao": 62,
+      "moral": 38,
+      "ecologia": 25,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "A despeito da retórica de herdeiro da Revolução e do mérito civil, Napoleão governou por plebiscitos controlados, censura rígida, polícia secreta (Fouché), conscrição em massa e guerras contínuas pela Europa. O Código Civil (1804) consolidou a propriedade privada burguesa, mas subordinou mulheres aos maridos; o regime ainda restaurou a escravidão colonial em 1802 e impôs o Bloqueio Continental.",
+      "en": "Despite claiming the Revolutionary legacy of meritocracy and civic equality, Napoleon ruled via managed plebiscites, strict censorship, Fouché's secret police, mass conscription, and continuous European conquest. The 1804 Civil Code cemented private bourgeois property while subordinating women to husbands; the empire also maintained the 1802 restoration of colonial slavery and enforced the Continental System."
+    },
+    "evidence": [
+      {
+        "title": "Napoleonic Code",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Napoleonic-Code"
+      },
+      {
+        "title": "First French Empire",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/First_French_Empire"
+      }
+    ]
+  },
+  {
+    "id": "eua-independencia",
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 34,
+      "poder": 68,
+      "imigracao": 72,
+      "geopolitica": 56,
+      "soberania": 58,
+      "economia": 26,
+      "controle": 46,
+      "comercio": 48,
+      "religiao": 42,
+      "moral": 14,
+      "ecologia": 36,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 90,
+      "representacao": 78,
+      "poder": 32,
+      "imigracao": 42,
+      "geopolitica": 42,
+      "soberania": 56,
+      "economia": 28,
+      "controle": 38,
+      "comercio": 44,
+      "religiao": 66,
+      "moral": 36,
+      "ecologia": 38,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Os Artigos da Confederação (1777–1789) e os governos estaduais combinaram descentralização radical, liberdade religiosa na Virgínia e assembleias eleitas com restrições severas: escravidão chattel institucionalizada no Sul e em parte do Norte, exclusão política de mulheres e negros livres, voto censitário e expulsão militar de povos indígenas na fronteira.",
+      "en": "The Articles of Confederation (1777–1789) and early state constitutions paired radical decentralization, Virginia's religious freedom, and elected assemblies with deep exclusions: chattel slavery in the South and parts of the North, disenfranchisement of women and free Black people, property-based suffrage, and armed dispossession of Indigenous nations on the frontier."
+    },
+    "evidence": [
+      {
+        "title": "Articles of Confederation",
+        "institution": "National Archives",
+        "year": 2024,
+        "url": "https://www.archives.gov/milestone-documents/articles-of-confederation"
+      },
+      {
+        "title": "Articles of Confederation",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Articles-of-Confederation"
+      }
+    ]
+  },
+  {
+    "id": "gra-colombia",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 18,
+      "poder": 66,
+      "imigracao": 55,
+      "geopolitica": 74,
+      "soberania": 70,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 64,
+      "religiao": 32,
+      "moral": 22,
+      "ecologia": 42,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 52,
+      "poder": 44,
+      "imigracao": 40,
+      "geopolitica": 56,
+      "soberania": 62,
+      "economia": 50,
+      "controle": 52,
+      "comercio": 56,
+      "religiao": 46,
+      "moral": 34,
+      "ecologia": 42,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Criada por Simón Bolívar sob a Constituição de Cúcuta (1821), a Grã-Colômbia adotou forma unitária centralizada, militarizou a administração para sustentar as guerras de independência e culminou na ditadura bolivariana de 1828–1830. A abolição da escravidão ficou limitada à lei gradual de ventre livre, e a economia manteve estrutura agrária desigual com fortes tributos alfandegários.",
+      "en": "Founded by Simón Bolívar under the 1821 Constitution of Cúcuta, Gran Colombia imposed a centralized unitary state, militarized administration to sustain independence wars, and culminated in Bolívar's 1828–1830 dictatorship. Abolition was restricted to gradual free-womb legislation, while fiscal policy relied heavily on tariffs atop an unequal agrarian economy."
+    },
+    "evidence": [
+      {
+        "title": "Gran Colombia",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Gran-Colombia"
+      },
+      {
+        "title": "Gran Colombia",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
+      }
+    ]
+  },
+  {
+    "id": "eua-confederados",
+    "practiceVector": {
+      "estrutura": 84,
+      "representacao": 8.5,
+      "poder": 96,
+      "imigracao": 95,
+      "geopolitica": 88,
+      "soberania": 78,
+      "economia": 28,
+      "controle": 48,
+      "comercio": 32,
+      "religiao": 8,
+      "moral": 2,
+      "ecologia": 36,
+      "tecnociencia": 30
+    },
+    "rhetoricVector": {
+      "estrutura": 95,
+      "representacao": 45,
+      "poder": 46,
+      "imigracao": 94,
+      "geopolitica": 66,
+      "soberania": 74,
+      "economia": 18,
+      "controle": 20,
+      "comercio": 16,
+      "religiao": 8,
+      "moral": 4,
+      "ecologia": 38,
+      "tecnociencia": 32
+    },
+    "practiceSummary": {
+      "pt": "Embora invocasse soberania estadual e livre-comércio, a Confederação ergueu-se explicitamente sobre a escravidão racial perpétua (cerca de 3,5 milhões de pessoas escravizadas, ~38% da população sem direitos civis ou políticos). Na guerra, o governo de Jefferson Davis impôs conscrição compulsória, suspensão do habeas corpus, requisições de alimentos e controle estatal sobre ferrovias e suprimentos.",
+      "en": "While invoking states' rights and free trade, the Confederacy was explicitly founded on perpetual racial chattel slavery (roughly 3.5 million enslaved people, ~38% of the population stripped of all civil and political rights). In wartime, Jefferson Davis's government imposed conscription, suspended habeas corpus, requisitioned crops, and placed railroads and war production under central control."
+    },
+    "evidence": [
+      {
+        "title": "Confederate States of America",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Confederate-States-of-America"
+      },
+      {
+        "title": "Confederate States of America",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Confederate_States_of_America"
+      }
+    ]
+  },
+  {
+    "id": "eua-velho-oeste",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 40,
+      "poder": 64,
+      "imigracao": 86,
+      "geopolitica": 76,
+      "soberania": 68,
+      "economia": 18,
+      "controle": 26,
+      "comercio": 68,
+      "religiao": 36,
+      "moral": 14,
+      "ecologia": 24,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 82,
+      "representacao": 68,
+      "poder": 30,
+      "imigracao": 68,
+      "geopolitica": 52,
+      "soberania": 62,
+      "economia": 12,
+      "controle": 16,
+      "comercio": 52,
+      "religiao": 42,
+      "moral": 20,
+      "ecologia": 28,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "O período de fronteira (c. 1865–1890) combinou propriedade privada descentralizada, empreendedorismo mineiro/ferroviário e tarifas federais elevadas com violência estatal sistemática contra povos indígenas (guerras de fronteira, reservas compulsórias e Dawes Act de 1887), leis anti-asiáticas (Chinese Exclusion Act de 1882) e expansão ferroviária acelerada subsidiada por terras públicas.",
+      "en": "The frontier era (c. 1865–1890) combined decentralized private enterprise, mining/ranching booms, and high federal tariffs with systematic state violence against Indigenous peoples (Indian Wars, forced reservations, and the 1887 Dawes Act), anti-Asian exclusion (Chinese Exclusion Act of 1882), and federally subsidized railroad expansion across public lands."
+    },
+    "evidence": [
+      {
+        "title": "American frontier",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/American_frontier"
+      },
+      {
+        "title": "Dawes Act (1887)",
+        "institution": "National Archives",
+        "year": 2024,
+        "url": "https://www.archives.gov/milestone-documents/dawes-act"
+      }
+    ]
+  },
+  {
+    "id": "comuna-de-paris",
+    "practiceVector": {
+      "estrutura": 84,
+      "representacao": 68,
+      "poder": 56,
+      "imigracao": 22,
+      "geopolitica": 38,
+      "soberania": 34,
+      "economia": 78,
+      "controle": 72,
+      "comercio": 52,
+      "religiao": 92,
+      "moral": 64,
+      "ecologia": 52,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 94,
+      "representacao": 92,
+      "poder": 20,
+      "imigracao": 12,
+      "geopolitica": 14,
+      "soberania": 28,
+      "economia": 88,
+      "controle": 78,
+      "comercio": 50,
+      "religiao": 94,
+      "moral": 72,
+      "ecologia": 54,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Durante 72 dias sob cerco de Versalhes, a Comuna implementou mandatos revogáveis, separação radical Igreja-Estado, educação laica e entrega de oficinas abandonadas a cooperativas operárias. Contudo, a guerra civil produziu desvios autoritários reais: criação do Comitê de Salvação Pública, fechamento de jornais opositores, prisão e execução de reféns (incluindo o arcebispo de Paris).",
+      "en": "During 72 days under siege from Versailles, the Commune enacted recallable delegates, strict separation of church and state, secular education, and handover of abandoned workshops to worker cooperatives. Yet civil war drove real coercive turns: creation of a Committee of Public Safety, closure of opposition newspapers, and the arrest and execution of hostages including the Archbishop of Paris."
+    },
+    "evidence": [
+      {
+        "title": "Paris Commune",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Paris-Commune"
+      },
+      {
+        "title": "Paris Commune",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Paris_Commune"
+      }
+    ]
+  },
+  {
+    "id": "terceira-republica-francesa",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 56,
+      "poder": 60,
+      "imigracao": 80,
+      "geopolitica": 74,
+      "soberania": 76,
+      "economia": 36,
+      "controle": 42,
+      "comercio": 74,
+      "religiao": 86,
+      "moral": 24,
+      "ecologia": 28,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 78,
+      "poder": 42,
+      "imigracao": 58,
+      "geopolitica": 54,
+      "soberania": 70,
+      "economia": 38,
+      "controle": 38,
+      "comercio": 64,
+      "religiao": 90,
+      "moral": 34,
+      "ecologia": 30,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "A Terceira República consolidou o parlamentarismo masculino, o ensino público laico (leis Ferry) e a separação Igreja-Estado (1905), mas manteve a exclusão do voto feminino até 1944, reprimiu duramente greves e anarquistas, impôs a tarifa Méline protecionista e expandiu um vasto império colonial regido pelo Code de l'Indigénat com trabalho forçado e discriminação jurídica.",
+      "en": "The Third Republic consolidated male parliamentary democracy, secular public schooling (Ferry laws), and the 1905 church-state separation, yet denied women the vote until 1944, violently policed strikes and anarchists, enacted the protectionist Méline tariff, and ran a vast colonial empire under the discriminatory Code de l'Indigénat and forced labor."
+    },
+    "evidence": [
+      {
+        "title": "French Third Republic",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Third-Republic-French-history"
+      },
+      {
+        "title": "French Third Republic",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/French_Third_Republic"
+      }
+    ]
+  },
+  {
+    "id": "imperio-alemao",
+    "practiceVector": {
+      "estrutura": 42,
+      "representacao": 24,
+      "poder": 80,
+      "imigracao": 82,
+      "geopolitica": 84,
+      "soberania": 78,
+      "economia": 46,
+      "controle": 62,
+      "comercio": 78,
+      "religiao": 30,
+      "moral": 16,
+      "ecologia": 26,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 42,
+      "poder": 62,
+      "imigracao": 76,
+      "geopolitica": 72,
+      "soberania": 74,
+      "economia": 44,
+      "controle": 56,
+      "comercio": 72,
+      "religiao": 28,
+      "moral": 18,
+      "ecologia": 28,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "O Segundo Reich uniu estrutura federativa dominada pela Prússia (chanceler responsável apenas ao Kaiser, sistema eleitoral prussiano de três classes) a forte indústria privada cartelizada e tarifas protecionistas desde 1879. Bismarck perseguiu católicos (Kulturkampf) e socialistas (Leis Antissocialistas), enquanto criou o seguro social estatal; no exterior, conduziu o genocídio Herero e Nama e a escalada militar de 1914.",
+      "en": "The Second Reich paired a Prussian-dominated federal structure (chancellor accountable only to the Kaiser and Prussia's three-class franchise) with cartelized private industry and protective tariffs from 1879. Bismarck targeted Catholics (Kulturkampf) and socialists (Anti-Socialist Laws) while pioneering social insurance; abroad, the empire committed the Herero and Nama genocide and escalated into World War I."
+    },
+    "evidence": [
+      {
+        "title": "German Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/German-Empire"
+      },
+      {
+        "title": "German Empire",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/German_Empire"
+      }
+    ]
+  },
+  {
+    "id": "reino-de-italia",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 26,
+      "poder": 76,
+      "imigracao": 78,
+      "geopolitica": 80,
+      "soberania": 78,
+      "economia": 42,
+      "controle": 60,
+      "comercio": 74,
+      "religiao": 30,
+      "moral": 14,
+      "ecologia": 28,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 48,
+      "poder": 54,
+      "imigracao": 66,
+      "geopolitica": 64,
+      "soberania": 72,
+      "economia": 40,
+      "controle": 52,
+      "comercio": 66,
+      "religiao": 40,
+      "moral": 20,
+      "ecologia": 30,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Unificado sob a Casa de Saboia e o Estatuto Albertino, o Reino de Itália impôs centralismo piemontês, voto altamente censitário até 1912 e repressão militar contra revoltas camponesas (brigantaggio) e operárias (Bava Beccaris, 1898). Na economia combinou proteção tarifária industrial (1887) com propriedade privada e empreendeu guerras coloniais violentas na Etiópia e na Líbia antes de ceder ao fascismo em 1922.",
+      "en": "Unified under the House of Savoy and the Statuto Albertino, the Kingdom of Italy imposed Piedmontese centralism, a heavily restricted franchise until 1912, and military crackdowns on southern peasant revolts and labor unrest (1898 Milan massacre). Economically it combined protective industrial tariffs (1887) with private ownership and waged violent colonial wars in Ethiopia and Libya before yielding to fascism in 1922."
+    },
+    "evidence": [
+      {
+        "title": "Kingdom of Italy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Italy/The-liberal-state"
+      },
+      {
+        "title": "Kingdom of Italy",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-grecia",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 38,
+      "poder": 72,
+      "imigracao": 78,
+      "geopolitica": 76,
+      "soberania": 74,
+      "economia": 38,
+      "controle": 52,
+      "comercio": 70,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 34,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 62,
+      "poder": 52,
+      "imigracao": 70,
+      "geopolitica": 66,
+      "soberania": 70,
+      "economia": 36,
+      "controle": 48,
+      "comercio": 64,
+      "religiao": 14,
+      "moral": 16,
+      "ecologia": 34,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Alternando monarquia constitucional, golpes militares, a ditadura de Metaxas (1936–1941) e o regime dos Coronéis (1967–1974), o Reino da Grécia manteve a Igreja Ortodoxa como religião oficial, centralismo estatal e forte militarismo ligado à Megali Idea. A economia permaneceu majoritariamente privada, protegida por tarifas e dependente de empréstimos externos e comércio marítimo.",
+      "en": "Alternating between constitutional monarchy, military coups, Metaxas's dictatorship (1936–1941), and the Colonels' junta (1967–1974), the Kingdom of Greece upheld an official Orthodox establishment, administrative centralism, and militarism tied to the Megali Idea. The economy remained largely private, tariff-protected, and dependent on foreign credit and maritime trade."
+    },
+    "evidence": [
+      {
+        "title": "Kingdom of Greece",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Greece"
+      },
+      {
+        "title": "Greece — Modern History",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Greece/Building-the-nation-1832-1913"
+      }
+    ]
+  },
+  {
+    "id": "reino-da-bulgaria",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 20,
+      "poder": 78,
+      "imigracao": 82,
+      "geopolitica": 82,
+      "soberania": 76,
+      "economia": 48,
+      "controle": 64,
+      "comercio": 72,
+      "religiao": 18,
+      "moral": 14,
+      "ecologia": 36,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 38,
+      "poder": 58,
+      "imigracao": 74,
+      "geopolitica": 72,
+      "soberania": 72,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 66,
+      "religiao": 16,
+      "moral": 16,
+      "ecologia": 38,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "O Czarado da Bulgária (1908–1946) combinou a Constituição de Tarnovo com intervenções recorrentes da coroa, golpes militares (1923 e 1934) e a autocracia real de Boris III a partir de 1935. Participou das Guerras Balcânicas e das duas Guerras Mundiais (aliado ao Eixo em 1941), mantendo economia agrária privada com forte dirigismo estatal de guerra e Igreja Ortodoxa oficial.",
+      "en": "The Tsardom of Bulgaria (1908–1946) paired the Tarnovo Constitution with repeated royal interference, military coups (1923 and 1934), and King Boris III's personal rule from 1935. It fought in the Balkan Wars and both World Wars (joining the Axis in 1941), preserving a mostly private agrarian economy with wartime state dirigisme and an established Orthodox Church."
+    },
+    "evidence": [
+      {
+        "title": "Tsardom of Bulgaria",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Bulgaria"
+      },
+      {
+        "title": "Bulgaria — Independence to World War II",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Bulgaria/Independent-Bulgaria"
+      }
+    ]
+  },
+  {
+    "id": "japao-meiji",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 18,
+      "poder": 84,
+      "imigracao": 86,
+      "geopolitica": 84,
+      "soberania": 80,
+      "economia": 36,
+      "controle": 66,
+      "comercio": 72,
+      "religiao": 18,
+      "moral": 16,
+      "ecologia": 26,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 34,
+      "poder": 68,
+      "imigracao": 82,
+      "geopolitica": 78,
+      "soberania": 78,
+      "economia": 32,
+      "controle": 60,
+      "comercio": 68,
+      "religiao": 16,
+      "moral": 20,
+      "ecologia": 28,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "A Restauração Meiji aboliu os domínios feudais (han), criou Estado unitário centralizado, exército conscrito nacional e a Constituição de 1889 subordinando o parlamento (Dieta) ao Imperador e à oligarquia genro. Privatizou fábricas estatais deficitárias para os conglomerados zaibatsu, acelerou a industrialização e tecnologia ocidental, institucionalizou o Xintoísmo de Estado e anexou Taiwan (1895) e Coreia (1910).",
+      "en": "The Meiji Restoration abolished feudal domains (han), built a unitary centralized state with universal conscription, and enacted the 1889 Constitution placing the Diet beneath the Emperor and genro oligarchs. It privatized deficit state plants into zaibatsu conglomerates, rapidly imported Western technology and industry, institutionalized State Shinto, and annexed Taiwan (1895) and Korea (1910)."
+    },
+    "evidence": [
+      {
+        "title": "Meiji Restoration",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Meiji-Restoration"
+      },
+      {
+        "title": "Empire of Japan — Meiji period",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Meiji_era"
+      }
+    ]
+  },
+  {
+    "id": "imperio-do-japao",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 6,
+      "poder": 95,
+      "imigracao": 94,
+      "geopolitica": 97,
+      "soberania": 90,
+      "economia": 44,
+      "controle": 84,
+      "comercio": 88,
+      "religiao": 10,
+      "moral": 10,
+      "ecologia": 20,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 14,
+      "poder": 82,
+      "imigracao": 92,
+      "geopolitica": 90,
+      "soberania": 88,
+      "economia": 46,
+      "controle": 78,
+      "comercio": 84,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 22,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Na fase militarista (anos 1930–1945), o Império do Japão dissolveu partidos independentes na Associação de Assistência ao Governo Imperial (1940), impôs repressão policial brutal via Kempeitai e Tokkō e submeteu a economia à Lei de Mobilização Nacional (1938), mantendo propriedade privada dos zaibatsu sob comando bélico estatal. Sua expansão gerou atrocidades em massa na China, Coreia e Sudeste Asiático.",
+      "en": "In its militarist phase (1930s–1945), the Empire of Japan dissolved independent parties into the Imperial Rule Assistance Association (1940), enforced brutal policing through the Kempeitai and Tokkō, and placed industry under the 1938 National Mobilization Law while preserving private zaibatsu ownership. Expansionist war brought mass atrocities across China, Korea, and Southeast Asia."
+    },
+    "evidence": [
+      {
+        "title": "Empire of Japan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Empire-of-Japan"
+      },
+      {
+        "title": "Empire of Japan",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Empire_of_Japan"
+      }
+    ]
+  },
+  {
+    "id": "republica-de-weimar",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 64,
+      "poder": 48,
+      "imigracao": 56,
+      "geopolitica": 38,
+      "soberania": 44,
+      "economia": 56,
+      "controle": 60,
+      "comercio": 54,
+      "religiao": 56,
+      "moral": 60,
+      "ecologia": 48,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 82,
+      "poder": 28,
+      "imigracao": 46,
+      "geopolitica": 32,
+      "soberania": 40,
+      "economia": 58,
+      "controle": 56,
+      "comercio": 48,
+      "religiao": 60,
+      "moral": 68,
+      "ecologia": 50,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Primeira democracia parlamentar alemã com sufrágio feminino e ampla vanguarda cultural/científica (Bauhaus, Weimar cinema), a República de Weimar garantiu direitos sociais avançados e manteve um sistema federativo dos Länder. Contudo, a fragilidade institucional, a repressão com Freikorps (1919), o uso recorrente de decretos de emergência pelo Artigo 48 (1930–1933) e a hiperinflação erodiram a prática democrática.",
+      "en": "Germany's first parliamentary democracy established women's suffrage, advanced welfare protections, a federal Länder structure, and vibrant cultural/scientific life (Bauhaus, Weimar cinema). Yet structural fragility, reliance on Freikorps paramilitaries (1919), repeated emergency rule via Article 48 decrees (1930–1933), and economic crisis hollowed out democratic practice."
+    },
+    "evidence": [
+      {
+        "title": "Weimar Republic",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Weimar-Republic"
+      },
+      {
+        "title": "Weimar Republic",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/the-weimar-republic"
+      }
+    ]
+  },
+  {
+    "id": "alemanha-nazista-terceiro-reich",
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 0.5,
+      "poder": 99.5,
+      "imigracao": 99.5,
+      "geopolitica": 99,
+      "soberania": 96,
+      "economia": 44,
+      "controle": 90,
+      "comercio": 95,
+      "religiao": 46,
+      "moral": 4,
+      "ecologia": 18,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 4,
+      "representacao": 8,
+      "poder": 88,
+      "imigracao": 99.5,
+      "geopolitica": 95,
+      "soberania": 96,
+      "economia": 62,
+      "controle": 88,
+      "comercio": 94,
+      "religiao": 38,
+      "moral": 6,
+      "ecologia": 26,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Estado totalitário de partido único que aboliu o federalismo (Gleichschaltung), sindicatos independentes e o Estado de direito, instaurando terror policial (Gestapo/SS), campos de concentração e o genocídio industrializado do Holocausto (6 milhões de judeus e milhões de outros perseguidos). Na economia, ao contrário da retórica \"socialista\", reprivatizou bancos e indústrias estatais e fortaleceu cartéis privados (IG Farben, Krupp) subordinados ao planejamento bélico de comando.",
+      "en": "A single-party totalitarian state that abolished federalism (Gleichschaltung), independent unions, and rule of law, deploying Gestapo/SS terror, concentration camps, and the industrialized genocide of the Holocaust (6 million Jews and millions of others). Contrary to \"socialist\" propaganda, the regime reprivatized state banks and enterprises and empowered private cartels (IG Farben, Krupp) under rigid command war planning."
+    },
+    "evidence": [
+      {
+        "title": "Third Reich: An Overview",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/third-reich-an-overview"
+      },
+      {
+        "title": "Nazi Germany",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Germany/The-Nazi-dictatorship"
+      }
+    ]
+  },
+  {
+    "id": "italia-fascista-mussolini",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 2,
+      "poder": 94.5,
+      "imigracao": 95,
+      "geopolitica": 93,
+      "soberania": 90,
+      "economia": 46,
+      "controle": 82,
+      "comercio": 92,
+      "religiao": 18,
+      "moral": 6,
+      "ecologia": 20,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 10,
+      "poder": 84,
+      "imigracao": 92,
+      "geopolitica": 88,
+      "soberania": 88,
+      "economia": 60,
+      "controle": 80,
+      "comercio": 90,
+      "religiao": 16,
+      "moral": 6,
+      "ecologia": 24,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "A ditadura fascista de Mussolini eliminou partidos opositores e imprensa livre, criou a polícia política OVRA e o Tribunal Especial, impôs as Leis Raciais antissemitas (1938) e travou guerras de conquista brutal (Etiópia com gás mostarda, Bálcãs, 2ª Guerra). Seu corporativismo preservou a propriedade privada de grandes industriais e agrários, recorrendo ao IRI (1933) apenas para salvar bancos e indústrias na crise.",
+      "en": "Mussolini's fascist dictatorship abolished opposition parties and the free press, built the OVRA secret police and Special Tribunal, enacted the antisemitic 1938 Racial Laws, and waged brutal wars of conquest (including poison gas in Ethiopia). Corporatism preserved private industrial and agrarian ownership, deploying the IRI holding (1933) pragmatically to bail out distressed banks and firms."
+    },
+    "evidence": [
+      {
+        "title": "Fascism in Italy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Italy/The-fascist-era"
+      },
+      {
+        "title": "Fascist Italy (1922–1943)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Fascist_Italy_(1922%E2%80%931943)"
+      }
+    ]
+  },
+  {
+    "id": "espanha-primo-de-rivera",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 8.5,
+      "poder": 86,
+      "imigracao": 78,
+      "geopolitica": 76,
+      "soberania": 78,
+      "economia": 48,
+      "controle": 78,
+      "comercio": 88,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 28,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 20,
+      "poder": 72,
+      "imigracao": 74,
+      "geopolitica": 70,
+      "soberania": 76,
+      "economia": 52,
+      "controle": 74,
+      "comercio": 84,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 30,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Apoiado pelo rei Afonso XIII, Miguel Primo de Rivera suspendeu a Constituição de 1876, dissolveu as Cortes, impôs censura prévia e reprimiu o anarquismo da CNT e o catalanismo. Na economia adotou protecionismo severo, monopólios estatais setoriais (CAMPSA), obras públicas em rodovias e barragens e comitês paritários corporativistas sem abolir o capitalismo privado; no Marrocos conduziu a guerra do Rif.",
+      "en": "Backed by King Alfonso XIII, Miguel Primo de Rivera suspended the 1876 Constitution, dissolved the Cortes, imposed press censorship, and suppressed CNT anarchists and Catalan autonomy. Policy combined steep protectionism, state monopolies (CAMPSA), public highway/dam works, and corporatist labor arbitration alongside private capital, plus the violent Rif War in Morocco."
+    },
+    "evidence": [
+      {
+        "title": "Dictatorship of Primo de Rivera",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Dictatorship_of_Primo_de_Rivera"
+      },
+      {
+        "title": "Miguel Primo de Rivera",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Miguel-Primo-de-Rivera"
+      }
+    ]
+  },
+  {
+    "id": "segunda-republica-espanhola",
+    "practiceVector": {
+      "estrutura": 42,
+      "representacao": 66,
+      "poder": 62,
+      "imigracao": 48,
+      "geopolitica": 42,
+      "soberania": 48,
+      "economia": 64,
+      "controle": 68,
+      "comercio": 64,
+      "religiao": 86,
+      "moral": 58,
+      "ecologia": 38,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 84,
+      "poder": 38,
+      "imigracao": 36,
+      "geopolitica": 28,
+      "soberania": 42,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 58,
+      "religiao": 90,
+      "moral": 68,
+      "ecologia": 40,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "A Segunda República introduziu sufrágio feminino (1931), divórcio, estatuto de autonomia da Catalunha e secularização radical do ensino e da Igreja. Na prática, enfrentou aguda polarização e violência política (repressão da Revolução das Astúrias em 1934, queima de igrejas e execuções extrajudiciais durante a Guerra Civil em 1936–1939), além de crescente intervenção econômica de guerra.",
+      "en": "The Second Republic introduced women's suffrage (1931), divorce, Catalan autonomy, and sweeping secularization of education and the Church. In practice, acute polarization eroded civil order—marked by violent suppression of the 1934 Asturian uprising, anticlerical violence, extrajudicial killings during the 1936–1939 Civil War, and expanding wartime state economic controls."
+    },
+    "evidence": [
+      {
+        "title": "Second Spanish Republic",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Spain/The-Second-Republic"
+      },
+      {
+        "title": "Second Spanish Republic",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Second_Spanish_Republic"
+      }
+    ]
+  },
+  {
+    "id": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
+    "practiceVector": {
+      "estrutura": 84,
+      "representacao": 62,
+      "poder": 54,
+      "imigracao": 24,
+      "geopolitica": 58,
+      "soberania": 42,
+      "economia": 84,
+      "controle": 68,
+      "comercio": 58,
+      "religiao": 94,
+      "moral": 68,
+      "ecologia": 60,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 96,
+      "representacao": 92,
+      "poder": 8,
+      "imigracao": 12,
+      "geopolitica": 16,
+      "soberania": 32,
+      "economia": 90,
+      "controle": 56,
+      "comercio": 50,
+      "religiao": 96,
+      "moral": 78,
+      "ecologia": 66,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Durante a Revolução Espanhola (1936–1939), sindicatos da CNT-FAI coletivizaram fábricas e terras agrícolas em Aragão e na Catalunha sob comitês assembleares, abolindo parcialmente o dinheiro em zonas rurais. Na prática de guerra civil, porém, patrulhas de controle, tribunais revolucionários, requisições compulsórias, repressão anticlerical (execução de padres e civis acusados de fascismo) e disciplina miliciana afastaram o regime da retórica libertária sem coerção.",
+      "en": "During the Spanish Revolution (1936–1939), CNT-FAI unions collectivized factories and farmland in Aragon and Catalonia under assembly committees, locally abolishing money in some villages. Under civil-war pressures, however, control patrols, revolutionary tribunals, forced requisitions, anticlerical killings, and militia discipline diverged sharply from pure anti-coercive libertarian rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Spanish Revolution of 1936",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Spanish_Revolution_of_1936"
+      },
+      {
+        "title": "Spanish Civil War",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Spanish-Civil-War"
+      }
+    ]
+  },
+  {
+    "id": "espanha-franquista",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 1.5,
+      "poder": 95,
+      "imigracao": 92,
+      "geopolitica": 74,
+      "soberania": 72,
+      "economia": 42,
+      "controle": 76,
+      "comercio": 80,
+      "religiao": 2,
+      "moral": 4,
+      "ecologia": 32,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 10,
+      "poder": 82,
+      "imigracao": 88,
+      "geopolitica": 68,
+      "soberania": 74,
+      "economia": 46,
+      "controle": 70,
+      "comercio": 76,
+      "religiao": 2,
+      "moral": 4,
+      "ecologia": 34,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Ditadura nacional-católica que baniu partidos e sindicatos independentes, suprimiu idiomas regionais (catalão, basco, galego) e executou dezenas de milhares de opositores no pós-guerra sob tribunais militares e polícia política. Preservou a propriedade privada capitalista; após fracasso da autarquia inicial (INI), o Plano de Estabilização de 1959 abriu parcialmente a economia ao mercado e ao turismo mantendo rígido autoritarismo político.",
+      "en": "A National-Catholic dictatorship that banned opposition parties and free unions, suppressed regional languages (Catalan, Basque, Galician), and executed tens of thousands of postwar dissidents via military courts and secret police. Private capitalist property remained intact; after initial autarky failed, the 1959 Stabilization Plan liberalized trade and tourism while preserving rigid political repression."
+    },
+    "evidence": [
+      {
+        "title": "Francoist Spain",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Spain/Francos-Spain-1939-75"
+      },
+      {
+        "title": "Francoist Spain",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
+      }
+    ]
+  },
+  {
+    "id": "franca-de-vichy",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 2,
+      "poder": 95,
+      "imigracao": 96,
+      "geopolitica": 58,
+      "soberania": 44,
+      "economia": 46,
+      "controle": 82,
+      "comercio": 88,
+      "religiao": 8,
+      "moral": 4,
+      "ecologia": 40,
+      "tecnociencia": 30
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 12,
+      "poder": 80,
+      "imigracao": 90,
+      "geopolitica": 38,
+      "soberania": 62,
+      "economia": 50,
+      "controle": 76,
+      "comercio": 84,
+      "religiao": 8,
+      "moral": 4,
+      "ecologia": 44,
+      "tecnociencia": 34
+    },
+    "practiceSummary": {
+      "pt": "Regime autoritário colaboracionista liderado pelo marechal Pétain sob ocupação alemã, Vichy substituiu \"Liberdade, Igualdade, Fraternidade\" por \"Trabalho, Família, Pátria\", dissolveu o parlamento e criou a polícia paramilitar Milice. Promulgou voluntariamente o Estatuto dos Judeus (1940) e organizou deportações (Vel' d'Hiv, 1942) para campos de extermínio nazistas, mantendo propriedade privada sob corporativismo agrário e dirigismo de guerra.",
+      "en": "An authoritarian collaborationist regime under Marshal Pétain during German occupation, Vichy replaced \"Liberté, Égalité, Fraternité\" with \"Travail, Famille, Patrie,\" dissolved parliament, and deployed the paramilitary Milice. It enacted antisemitic Jewish Statutes (1940) and organized deportations (Vel' d'Hiv, 1942) to Nazi death camps while retaining private property under agrarian corporatism and wartime dirigisme."
+    },
+    "evidence": [
+      {
+        "title": "Vichy France",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/vichy-france"
+      },
+      {
+        "title": "Vichy France",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Vichy-France"
+      }
+    ]
+  },
+  {
+    "id": "portugal-estado-novo",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 2.5,
+      "poder": 93,
+      "imigracao": 86,
+      "geopolitica": 76,
+      "soberania": 76,
+      "economia": 44,
+      "controle": 74,
+      "comercio": 82,
+      "religiao": 6,
+      "moral": 5,
+      "ecologia": 40,
+      "tecnociencia": 30
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 12,
+      "poder": 78,
+      "imigracao": 82,
+      "geopolitica": 68,
+      "soberania": 74,
+      "economia": 48,
+      "controle": 70,
+      "comercio": 78,
+      "religiao": 6,
+      "moral": 5,
+      "ecologia": 44,
+      "tecnociencia": 34
+    },
+    "practiceSummary": {
+      "pt": "A ditadura corporativa de António de Oliveira Salazar manteve partido único (União Nacional), censura prévia rígida e a polícia política PIDE/DGS, prendendo, torturando e enviando opositores para o Tarrafal. Preservou economia privada cartelizada com protecionismo colonial, tradicionalismo católico (\"Deus, Pátria e Família\") e travou uma longa e sangrenta Guerra Colonial em Angola, Moçambique e Guiné-Bissau (1961–1974).",
+      "en": "António de Oliveira Salazar's corporatist dictatorship enforced a single party (National Union), strict censorship, and the PIDE/DGS secret police, detaining and torturing dissidents at prisons like Tarrafal. It retained cartelized private capitalism under colonial protectionism, Catholic traditionalism (\"God, Fatherland, Family\"), and waged a protracted Colonial War in Angola, Mozambique, and Guinea-Bissau (1961–1974)."
+    },
+    "evidence": [
+      {
+        "title": "Estado Novo (Portugal)",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Estado_Novo_(Portugal)"
+      },
+      {
+        "title": "Portugal — The Salazar regime",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Portugal/The-Salazar-regime"
+      }
+    ]
+  },
+  {
+    "id": "austria-corporativista",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 4,
+      "poder": 91,
+      "imigracao": 80,
+      "geopolitica": 58,
+      "soberania": 66,
+      "economia": 46,
+      "controle": 74,
+      "comercio": 78,
+      "religiao": 4,
+      "moral": 6,
+      "ecologia": 38,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 14,
+      "poder": 78,
+      "imigracao": 76,
+      "geopolitica": 52,
+      "soberania": 68,
+      "economia": 52,
+      "controle": 70,
+      "comercio": 74,
+      "religiao": 4,
+      "moral": 6,
+      "ecologia": 40,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "O Ständestaat austrofascista (1934–1938), liderado por Dollfuss e Schuschnigg, fechou o parlamento, esmagou a social-democracia na guerra civil de fevereiro de 1934 e impôs partido único (Frente Patriótica) e campos de detenção (Wöllersdorf). A economia manteve propriedade privada sob organização corporativista católica inspirada na encíclica Quadragesimo Anno até a anexação nazista (Anschluss) em 1938.",
+      "en": "The Austrofascist Ständestaat (1934–1938) under Dollfuss and Schuschnigg shuttered parliament, crushed the Social Democrats in the February 1934 civil war, and imposed a single-party Fatherland Front and detention camps (Wöllersdorf). Private property remained intact under Catholic corporatist guilds modeled on Quadragesimo Anno until the 1938 Nazi Anschluss."
+    },
+    "evidence": [
+      {
+        "title": "Federal State of Austria",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+      },
+      {
+        "title": "Engelbert Dollfuss",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Engelbert-Dollfuss"
+      }
+    ]
+  },
+  {
+    "id": "romenia-legionaria",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 1.5,
+      "poder": 97.5,
+      "imigracao": 99,
+      "geopolitica": 90,
+      "soberania": 86,
+      "economia": 46,
+      "controle": 82,
+      "comercio": 86,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 42,
+      "tecnociencia": 24
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 8,
+      "poder": 86,
+      "imigracao": 98,
+      "geopolitica": 86,
+      "soberania": 86,
+      "economia": 56,
+      "controle": 78,
+      "comercio": 84,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 44,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Efêmero regime fascista clerical-militar (setembro de 1940 a janeiro de 1941) formado pelo general Ion Antonescu e a Guarda de Ferro, uniu nacionalismo ortodoxo extremo, alinhamento ao Eixo e terror paramilitar. Realizou a \"romenização\" confiscando propriedades judaicas para particulares/Estado, assassinou presos políticos (massacre de Jilava) e culminou no pogrom brutal de Bucareste em janeiro de 1941.",
+      "en": "A brief clerical-military fascist regime (September 1940–January 1941) uniting General Ion Antonescu and the Iron Guard, blending extreme Orthodox nationalism, Axis alignment, and paramilitary terror. It carried out \"Romanianization\" seizures of Jewish assets, assassinated political prisoners (Jilava massacre), and culminated in the January 1941 Bucharest pogrom."
+    },
+    "evidence": [
+      {
+        "title": "National Legionary State",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/National_Legionary_State"
+      },
+      {
+        "title": "Romania — World War II and the Iron Guard",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/romania"
+      }
+    ]
+  },
+  {
+    "id": "ucrania-territorio-livre",
+    "practiceVector": {
+      "estrutura": 86,
+      "representacao": 56,
+      "poder": 52,
+      "imigracao": 22,
+      "geopolitica": 62,
+      "soberania": 46,
+      "economia": 76,
+      "controle": 58,
+      "comercio": 66,
+      "religiao": 90,
+      "moral": 64,
+      "ecologia": 58,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 97,
+      "representacao": 90,
+      "poder": 8,
+      "imigracao": 10,
+      "geopolitica": 16,
+      "soberania": 34,
+      "economia": 84,
+      "controle": 48,
+      "comercio": 60,
+      "religiao": 92,
+      "moral": 72,
+      "ecologia": 64,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "O Território Livre makhnovista (1918–1921) articulou comunas camponesas, conselhos livres e oposição simultânea aos Brancos, nacionalistas e bolcheviques. Na prática da Guerra Civil Russa, porém, o Exército Insurgente Revolucionário recorreu a mobilizações/conscrições de fato, requisições de suprimentos, serviço de contrainteligência (kontrrazvedka) e execuções sumárias de prisioneiros e inimigos de classe.",
+      "en": "The Makhnovist Free Territory (1918–1921) fostered peasant communes, free soviets, and resistance against Whites, nationalists, and Bolsheviks alike. Under Russian Civil War conditions, however, the Revolutionary Insurgent Army relied on de facto mobilization, food requisitions, a counterintelligence unit (kontrrazvedka), and summary executions of prisoners and alleged enemies."
+    },
+    "evidence": [
+      {
+        "title": "Makhnovshchina",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Makhnovshchina"
+      },
+      {
+        "title": "Nestor Makhno",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Nestor-Makhno"
+      }
+    ]
+  },
+  {
+    "id": "turquia-de-ataturk",
+    "practiceVector": {
+      "estrutura": 4,
+      "representacao": 14,
+      "poder": 89,
+      "imigracao": 88,
+      "geopolitica": 52,
+      "soberania": 72,
+      "economia": 62,
+      "controle": 78,
+      "comercio": 86,
+      "religiao": 90,
+      "moral": 52,
+      "ecologia": 26,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 6,
+      "representacao": 46,
+      "poder": 64,
+      "imigracao": 80,
+      "geopolitica": 36,
+      "soberania": 68,
+      "economia": 62,
+      "controle": 74,
+      "comercio": 82,
+      "religiao": 94,
+      "moral": 64,
+      "ecologia": 28,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Autocracia modernizadora secular sob partido único (CHP), Atatürk aboliu o Califado (1924), adotou o Código Civil suíço, alfabeto latino e voto feminino (1934), impulsionando a indústria estatal (\"estatismo\") nos anos 1930. Ao mesmo tempo, o regime reprimiu violentamente minorias curdas (rebelião de Xeque Said e massacre de Dersim, 1937–1938), baniu jornais opositores e impôs assimilação turca forçada.",
+      "en": "A secularizing single-party autocracy (CHP), Atatürk abolished the Caliphate (1924), adopted the Swiss Civil Code, Latin alphabet, and women's suffrage (1934), and expanded state-led industry (\"etatism\") in the 1930s. Simultaneously, the state violently suppressed Kurdish identity and revolts (Sheikh Said, 1937–1938 Dersim massacres), shuttered opposition presses, and enforced rigid Turkification."
+    },
+    "evidence": [
+      {
+        "title": "Kemal Atatürk",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Kemal-Ataturk"
+      },
+      {
+        "title": "Kemalism",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Kemalism"
+      }
+    ]
+  },
+  {
+    "id": "mexico-de-cardenas",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 36,
+      "poder": 68,
+      "imigracao": 44,
+      "geopolitica": 38,
+      "soberania": 68,
+      "economia": 78,
+      "controle": 78,
+      "comercio": 78,
+      "religiao": 72,
+      "moral": 46,
+      "ecologia": 42,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 62,
+      "poder": 46,
+      "imigracao": 32,
+      "geopolitica": 28,
+      "soberania": 64,
+      "economia": 82,
+      "controle": 74,
+      "comercio": 74,
+      "religiao": 76,
+      "moral": 54,
+      "ecologia": 46,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Lázaro Cárdenas promoveu ampla reforma agrária (ejidos), nacionalizou o petróleo (Pemex, 1938) e ferrovias, acolheu refugiados republicanos espanhóis e reduziu o conflito aberto com a Igreja sem revogar a laicidade constitucional. Na política, contudo, consolidou o monopólio de poder do partido hegemônico (PRM, antecessor do PRI), cooptando sindicatos (CTM) e camponeses em uma estrutura corporativista de Estado.",
+      "en": "Lázaro Cárdenas executed sweeping land reform (ejidos), nationalized oil (Pemex, 1938) and railroads, welcomed Spanish Republican refugees, and softened church-state conflict without ending constitutional secularism. Politically, however, he consolidated the hegemonic party-state (PRM, precursor to the PRI), folding labor (CTM) and peasant leagues into a top-down corporatist structure."
+    },
+    "evidence": [
+      {
+        "title": "Lázaro Cárdenas",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Lazaro-Cardenas"
+      },
+      {
+        "title": "Mexican oil expropriation",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Mexican_oil_expropriation"
+      }
+    ]
+  },
+  {
+    "id": "eua-new-deal",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 62,
+      "poder": 66,
+      "imigracao": 78,
+      "geopolitica": 74,
+      "soberania": 56,
+      "economia": 58,
+      "controle": 78,
+      "comercio": 62,
+      "religiao": 44,
+      "moral": 24,
+      "ecologia": 34,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 82,
+      "poder": 42,
+      "imigracao": 52,
+      "geopolitica": 52,
+      "soberania": 48,
+      "economia": 60,
+      "controle": 74,
+      "comercio": 52,
+      "religiao": 52,
+      "moral": 36,
+      "ecologia": 38,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "O New Deal de Franklin D. Roosevelt ampliou drasticamente o welfare e a regulação federal (Social Security, Wagner Act, TVA, SEC) e preservou eleições competitivas. Todavia, a coalizão com democratas sulistas excluiu trabalhadores agrícolas e domésticos (maioria negra) da seguridade, manteve a segregação Jim Crow e redlining na habitação (FHA), e na 2ª Guerra internou ~120 mil nipo-americanos sem julgamento (Ordem Executiva 9066).",
+      "en": "Franklin D. Roosevelt's New Deal dramatically expanded federal welfare and regulation (Social Security, Wagner Act, TVA, SEC) while preserving competitive elections. Yet compromises with Southern Democrats excluded agricultural and domestic workers (disproportionately Black) from protections, entrenched Jim Crow and FHA redlining, and during WWII interned ~120,000 Japanese Americans without trial (Executive Order 9066)."
+    },
+    "evidence": [
+      {
+        "title": "New Deal",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/New-Deal"
+      },
+      {
+        "title": "Executive Order 9066",
+        "institution": "National Archives",
+        "year": 2024,
+        "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+      }
+    ]
+  },
+  {
+    "id": "argentina-peronista",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 32,
+      "poder": 82,
+      "imigracao": 64,
+      "geopolitica": 58,
+      "soberania": 72,
+      "economia": 80,
+      "controle": 88,
+      "comercio": 82,
+      "religiao": 30,
+      "moral": 36,
+      "ecologia": 30,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 64,
+      "poder": 58,
+      "imigracao": 54,
+      "geopolitica": 48,
+      "soberania": 70,
+      "economia": 84,
+      "controle": 84,
+      "comercio": 78,
+      "religiao": 34,
+      "moral": 42,
+      "ecologia": 32,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Juan Domingo Perón instituiu sufrágio feminino (1947), amplos direitos trabalhistas, nacionalizou ferrovias, bancos e serviços públicos e monopolizou o comércio agrícola via IAPI. Na prática institucional, porém, expropriou o jornal La Prensa, censurou oposição, interferiu na Suprema Corte (impeachment de 1947), impôs controle estatal sobre a CGT e promoveu culto à personalidade antes de ser deposto em 1955.",
+      "en": "Juan Domingo Perón enacted women's suffrage (1947), broad labor rights, nationalization of railways, banks, and utilities, and an agricultural export monopoly (IAPI). Institutionally, however, his government expropriated the newspaper La Prensa, censored opponents, purged the Supreme Court (1947 impeachment), subordinated the CGT union federation, and built a personality cult until his 1955 ouster."
+    },
+    "evidence": [
+      {
+        "title": "Juan Perón",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Juan-Peron"
+      },
+      {
+        "title": "Peronism",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Peronism"
+      }
+    ]
+  },
+  {
+    "id": "ira-pahlavi",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 8,
+      "poder": 92,
+      "imigracao": 68,
+      "geopolitica": 82,
+      "soberania": 76,
+      "economia": 60,
+      "controle": 80,
+      "comercio": 64,
+      "religiao": 68,
+      "moral": 48,
+      "ecologia": 26,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 28,
+      "poder": 70,
+      "imigracao": 58,
+      "geopolitica": 74,
+      "soberania": 78,
+      "economia": 62,
+      "controle": 76,
+      "comercio": 60,
+      "religiao": 74,
+      "moral": 58,
+      "ecologia": 28,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Após o golpe de 1953 apoiado por EUA/Reino Unido, o xá Mohammad Reza Pahlavi combinou a Revolução Branca (reforma agrária, alfabetização, sufrágio feminino em 1963) e secularização estatal financiada pelo petróleo com autocracia de partido único (Rastakhiz, 1975). A polícia secreta SAVAK reprimiu comunistas, liberais e clérigos com prisões arbitrárias e tortura sistemática até a Revolução de 1979.",
+      "en": "Following the 1953 US/UK-backed coup, Shah Mohammad Reza Pahlavi paired the White Revolution (land reform, literacy corps, women's suffrage in 1963) and oil-funded secular modernization with single-party autocracy (Rastakhiz, 1975). The SAVAK secret police crushed leftists, liberals, and clerics through arbitrary detention and systematic torture until the 1979 Revolution."
+    },
+    "evidence": [
+      {
+        "title": "Mohammad Reza Shah Pahlavi",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Mohammad-Reza-Shah-Pahlavi"
+      },
+      {
+        "title": "Pahlavi dynasty",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Pahlavi_dynasty"
+      }
+    ]
+  }
+]

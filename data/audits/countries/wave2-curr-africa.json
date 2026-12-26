@@ -1,0 +1,920 @@
+[
+  {
+    "id": "sudao",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 5,
+      "poder": 94,
+      "imigracao": 76,
+      "geopolitica": 86,
+      "soberania": 62,
+      "economia": 32,
+      "controle": 66,
+      "comercio": 64,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 26,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 32,
+      "poder": 60,
+      "imigracao": 64,
+      "geopolitica": 70,
+      "soberania": 76,
+      "economia": 42,
+      "controle": 58,
+      "comercio": 56,
+      "religiao": 18,
+      "moral": 14,
+      "ecologia": 34,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "A guerra civil entre as Forças Armadas do Sudão (SAF) e as Forças de Apoio Rápido (RSF), iniciada em 2023, colapsou o Estado, deslocou mais de 10 milhões de pessoas e gerou fome confirmada em Darfur, especialmente após o cerco de El Fasher. Embora as facções invoquem transição ou soberania nacional, a prática combina violência étnica, bloqueio de ajuda humanitária e militarização extrema (Freedom House: Não Livre; ONU/ACLED 2025).",
+      "en": "The civil war between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF) since 2023 has collapsed state authority, displaced over 10 million people, and triggered confirmed famine in Darfur, especially around the siege of El Fasher. While factions invoke sovereignty or transition, practice combines ethnic atrocities, aid obstruction, and extreme militarization (Freedom House: Not Free; UN/ACLED 2025)."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Sudan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/sudan/freedom-world/2025"
+      },
+      {
+        "title": "Sudan Conflict Monitoring and Darfur Crisis Analysis (2025)",
+        "institution": "ACLED",
+        "year": 2025,
+        "url": "https://acleddata.com/region/africa/"
+      }
+    ]
+  },
+  {
+    "id": "somalia",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 11,
+      "poder": 80,
+      "imigracao": 76,
+      "geopolitica": 54,
+      "soberania": 30,
+      "economia": 20,
+      "controle": 22,
+      "comercio": 20,
+      "religiao": 3,
+      "moral": 7.5,
+      "ecologia": 32,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 46,
+      "poder": 52,
+      "imigracao": 66,
+      "geopolitica": 48,
+      "soberania": 52,
+      "economia": 32,
+      "controle": 38,
+      "comercio": 30,
+      "religiao": 6,
+      "moral": 10,
+      "ecologia": 38,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "A Somália apresenta federalismo fragmentado na prática, com baixa autoridade do governo de Mogadíscio sobre estados-membros, Somalilândia separatista de fato e presença do Al-Shabaab. O escore da Freedom House 2025 (8/100; Direitos Políticos 2/40, Liberdades Civis 6/60) contrasta fortemente com a retórica constitucional de transição democrática e eleições universais.",
+      "en": "Somalia exhibits deeply fragmented federalism in practice, with weak central authority from Mogadishu over member states, de facto independent Somaliland, and ongoing Al-Shabaab insurgency. Its Freedom House 2025 score (8/100; Political Rights 2/40, Civil Liberties 6/60) sharply contrasts with constitutional rhetoric of democratic transition and universal elections."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Somalia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/somalia/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Somalia",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/somalia"
+      }
+    ]
+  },
+  {
+    "id": "senegal",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 73,
+      "poder": 48,
+      "imigracao": 44,
+      "geopolitica": 35,
+      "soberania": 62,
+      "economia": 56,
+      "controle": 60,
+      "comercio": 56,
+      "religiao": 46,
+      "moral": 14,
+      "ecologia": 44,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 36,
+      "imigracao": 42,
+      "geopolitica": 30,
+      "soberania": 76,
+      "economia": 70,
+      "controle": 72,
+      "comercio": 68,
+      "religiao": 56,
+      "moral": 18,
+      "ecologia": 50,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Classificado como Livre pela Freedom House 2025 (70/100), o Senegal concluiu uma alternância pacífica em 2024 com Bassirou Diomaye Faye e Ousmane Sonko (PASTEF). O governo encerrou a presença militar francesa permanente em julho de 2025, mas na política monetária e fiscal atua com pragmatismo sob programas do FMI, moderando a retórica de ruptura imediata com o franco CFA.",
+      "en": "Rated Free by Freedom House 2025 (70/100), Senegal achieved a peaceful transfer of power in 2024 to Bassirou Diomaye Faye and Ousmane Sonko (PASTEF). The administration ended France's permanent military presence in July 2025, yet manages monetary and fiscal policy pragmatically under IMF frameworks, moderating campaign rhetoric of an immediate CFA franc exit."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Senegal",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/senegal/freedom-world/2025"
+      },
+      {
+        "title": "Senegal Country Report and IMF Program Engagement (2025)",
+        "institution": "International Monetary Fund",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/SEN"
+      }
+    ]
+  },
+  {
+    "id": "nigeria",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 47,
+      "poder": 72,
+      "imigracao": 50,
+      "geopolitica": 54,
+      "soberania": 60,
+      "economia": 40,
+      "controle": 58,
+      "comercio": 64,
+      "religiao": 18,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 70,
+      "representacao": 68,
+      "poder": 50,
+      "imigracao": 46,
+      "geopolitica": 48,
+      "soberania": 64,
+      "economia": 46,
+      "controle": 52,
+      "comercio": 56,
+      "religiao": 34,
+      "moral": 14,
+      "ecologia": 38,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Parcialmente Livre na Freedom House 2025 (44/100; PR 20, CL 24), a Nigéria opera um federalismo real de 36 estados com forte autonomia subnacional — inclusive aplicação de sharia em 12 estados do norte — mas com pesada dependência fiscal do petróleo federal. Sob Bola Tinubu, o corte de subsídios aos combustíveis e a flutuação da naira reduziram o intervencionismo fiscal, mantendo barreiras comerciais e abusos policiais.",
+      "en": "Rated Partly Free by Freedom House 2025 (44/100; PR 20, CL 24), Nigeria operates a genuine 36-state federation with substantial subnational authority — including sharia in 12 northern states — alongside heavy dependence on federal oil transfers. Under Bola Tinubu, fuel subsidy cuts and naira liberalization reduced fiscal intervention, while trade barriers and security abuses persist."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Nigeria",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/nigeria/freedom-world/2025"
+      },
+      {
+        "title": "Nigeria Economic Update and Structural Reforms",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/nigeria"
+      }
+    ]
+  },
+  {
+    "id": "etiopia",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 19,
+      "poder": 86,
+      "imigracao": 54,
+      "geopolitica": 68,
+      "soberania": 64,
+      "economia": 56,
+      "controle": 68,
+      "comercio": 62,
+      "religiao": 26,
+      "moral": 14,
+      "ecologia": 38,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 54,
+      "poder": 50,
+      "imigracao": 48,
+      "geopolitica": 54,
+      "soberania": 70,
+      "economia": 48,
+      "controle": 56,
+      "comercio": 50,
+      "religiao": 38,
+      "moral": 18,
+      "ecologia": 46,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Apesar do federalismo étnico constitucional, o Partido da Prosperidade de Abiy Ahmed centraliza o poder de fato em meio ao conflito com milícias Fano em Amhara e insurgências em Oromia, com uso de drones e estados de emergência (Freedom House 2025: 18/100, Não Livre). Em julho de 2024, o governo flutuou o birr sob acordo de US$ 3,4 bilhões com o FMI, abrindo parcialmente uma economia historicamente estatal.",
+      "en": "Despite constitutional ethnic federalism, Abiy Ahmed's Prosperity Party centralizes power amid the ongoing Amhara Fano conflict and Oromia insurgencies, using drone strikes and states of emergency (Freedom House 2025: 18/100, Not Free). In July 2024, Ethiopia floated the birr under a $3.4 billion IMF program, partially liberalizing a historically state-led economy."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Ethiopia",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/ethiopia/freedom-world/2025"
+      },
+      {
+        "title": "IMF Executive Board Approves Four-Year Extended Credit Facility for Ethiopia",
+        "institution": "International Monetary Fund",
+        "year": 2024,
+        "url": "https://www.imf.org/en/Countries/ETH"
+      }
+    ]
+  },
+  {
+    "id": "rd-congo",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 22,
+      "poder": 82,
+      "imigracao": 52,
+      "geopolitica": 58,
+      "soberania": 48,
+      "economia": 44,
+      "controle": 62,
+      "comercio": 44,
+      "religiao": 28,
+      "moral": 20,
+      "ecologia": 32,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 58,
+      "poder": 48,
+      "imigracao": 46,
+      "geopolitica": 46,
+      "soberania": 66,
+      "economia": 50,
+      "controle": 58,
+      "comercio": 46,
+      "religiao": 36,
+      "moral": 24,
+      "ecologia": 46,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "A República Democrática do Congo caiu para 18/100 (Não Livre) na Freedom House 2025, com eleições marcadas por irregularidades e grave deterioração securitária no leste, onde o grupo M23 apoiado por Ruanda capturou Goma (janeiro de 2025) e Bukavu (fevereiro de 2025). A fragilidade estatal contrasta com o discurso de soberania sobre reservas estratégicas de cobalto e cobre.",
+      "en": "The Democratic Republic of the Congo scores 18/100 (Not Free) in Freedom House 2025, reflecting flawed elections and a severe security collapse in the east, where Rwanda-backed M23 rebels captured Goma (January 2025) and Bukavu (February 2025). Weak state capacity sharply contrasts with Kinshasa's sovereignty rhetoric over strategic cobalt and copper reserves."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Democratic Republic of the Congo",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/democratic-republic-congo/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Democratic Republic of the Congo",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/democratic-republic-congo"
+      }
+    ]
+  },
+  {
+    "id": "quenia",
+    "practiceVector": {
+      "estrutura": 50,
+      "representacao": 52,
+      "poder": 68,
+      "imigracao": 48,
+      "geopolitica": 42,
+      "soberania": 42,
+      "economia": 40,
+      "controle": 50,
+      "comercio": 36,
+      "religiao": 18,
+      "moral": 12,
+      "ecologia": 38,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 72,
+      "poder": 44,
+      "imigracao": 44,
+      "geopolitica": 36,
+      "soberania": 46,
+      "economia": 42,
+      "controle": 46,
+      "comercio": 32,
+      "religiao": 24,
+      "moral": 16,
+      "ecologia": 52,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "O Quênia mantém devolução constitucional efetiva em 47 condados e sociedade civil ativa, mas caiu para 49/100 (Parcialmente Livre) na Freedom House 2025 após a repressão letal aos protestos da Geração Z contra a Lei de Finanças de 2024, acompanhada de sequestros de ativistas e restrições à mídia documentados pela Human Rights Watch.",
+      "en": "Kenya maintains effective constitutional devolution across 47 counties and an active civil society, yet sits at 49/100 (Partly Free) in Freedom House 2025 following the lethal crackdown on 2024 Gen-Z Finance Bill protests, activist abductions, and media restrictions documented by Human Rights Watch."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Kenya",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/kenya/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Kenya",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/kenya"
+      }
+    ]
+  },
+  {
+    "id": "gana",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 78,
+      "poder": 44,
+      "imigracao": 48,
+      "geopolitica": 32,
+      "soberania": 44,
+      "economia": 46,
+      "controle": 50,
+      "comercio": 44,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 34,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 46,
+      "geopolitica": 28,
+      "soberania": 48,
+      "economia": 52,
+      "controle": 48,
+      "comercio": 42,
+      "religiao": 20,
+      "moral": 16,
+      "ecologia": 44,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Avaliado como Livre pela Freedom House 2025 (80/100; PR 35, CL 45), Gana consolidou mais uma alternância pacífica de poder em dezembro de 2024 com a vitória de John Mahama (NDC). Na economia, o governo seguiu a consolidação fiscal e a reestruturação da dívida externa sob o programa Extended Credit Facility do FMI, contrastando com valores sociais ainda conservadores.",
+      "en": "Rated Free by Freedom House 2025 (80/100; PR 35, CL 45), Ghana completed another peaceful transfer of power in December 2024 with John Mahama's (NDC) victory. Economically, the administration maintained fiscal consolidation and external debt restructuring under the IMF Extended Credit Facility, while social values remain conservative."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Ghana",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/ghana/freedom-world/2025"
+      },
+      {
+        "title": "Ghana Extended Credit Facility Reviews and Debt Restructuring (2025)",
+        "institution": "International Monetary Fund",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/GHA"
+      }
+    ]
+  },
+  {
+    "id": "angola",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 27,
+      "poder": 80,
+      "imigracao": 56,
+      "geopolitica": 48,
+      "soberania": 54,
+      "economia": 48,
+      "controle": 70,
+      "comercio": 56,
+      "religiao": 34,
+      "moral": 20,
+      "ecologia": 28,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 58,
+      "poder": 48,
+      "imigracao": 50,
+      "geopolitica": 40,
+      "soberania": 62,
+      "economia": 42,
+      "controle": 56,
+      "comercio": 46,
+      "religiao": 42,
+      "moral": 26,
+      "ecologia": 38,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Governada pelo MPLA desde 1975, Angola permanece Não Livre na Freedom House 2025 (28/100; PR 10, CL 18), com forte centralização no presidente João Lourenço. Em julho e agosto de 2025, protestos contra o corte de subsídios aos combustíveis resultaram na maior onda de agitação desde a guerra civil, com mais de 30 mortos e mais de 1.500 prisões.",
+      "en": "Ruled by the MPLA since 1975, Angola remains Not Free in Freedom House 2025 (28/100; PR 10, CL 18), with power heavily centralized under President João Lourenço. In July–August 2025, protests over fuel subsidy cuts triggered the worst unrest since the civil war, leaving over 30 dead and more than 1,500 arrested."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Angola",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/angola/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Angola",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/angola"
+      }
+    ]
+  },
+  {
+    "id": "mocambique",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 31,
+      "poder": 80,
+      "imigracao": 46,
+      "geopolitica": 40,
+      "soberania": 42,
+      "economia": 56,
+      "controle": 66,
+      "comercio": 44,
+      "religiao": 50,
+      "moral": 26,
+      "ecologia": 32,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 65,
+      "poder": 48,
+      "imigracao": 44,
+      "geopolitica": 36,
+      "soberania": 48,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 40,
+      "religiao": 58,
+      "moral": 30,
+      "ecologia": 42,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Moçambique (Freedom House 2025: 41/100, Parcialmente Livre) enfrentou uma grave crise pós-eleitoral após o pleito de outubro de 2024 que elegeu Daniel Chapo (Frelimo) sob fortes acusações de fraude de Venâncio Mondlane (PODEMOS). A repressão policial aos protestos deixou centenas de mortos entre 2024 e 2025 e assassinatos políticos de figuras opositoras documentados pela Human Rights Watch.",
+      "en": "Mozambique (Freedom House 2025: 41/100, Partly Free) suffered a severe post-election crisis after the October 2024 vote handed Daniel Chapo (Frelimo) victory amid major fraud allegations by Venâncio Mondlane (PODEMOS). Police crackdowns killed hundreds during 2024–2025 protests alongside targeted assassinations of opposition figures documented by Human Rights Watch."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Mozambique",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/mozambique/freedom-world/2025"
+      },
+      {
+        "title": "Mozambique Post-Election Crackdown and Political Killings (2025)",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/mozambique"
+      }
+    ]
+  },
+  {
+    "id": "ruanda",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 14,
+      "poder": 90,
+      "imigracao": 56,
+      "geopolitica": 81,
+      "soberania": 72,
+      "economia": 48,
+      "controle": 65,
+      "comercio": 42,
+      "religiao": 60,
+      "moral": 28,
+      "ecologia": 34,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 55,
+      "poder": 52,
+      "imigracao": 48,
+      "geopolitica": 48,
+      "soberania": 74,
+      "economia": 38,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 62,
+      "moral": 34,
+      "ecologia": 54,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "Em julho de 2024, Paul Kagame venceu com 99,18% dos votos após o veto a rivais reais, refletindo o controle absoluto da FPF (Freedom House 2025: 21/100, Não Livre). Ruanda alia alta capacidade estatal e investimento tecnológico a repressão severa de opositores e intervenção militar no leste da RD Congo em apoio ao M23 (Goma e Bukavu, 2025), apesar das negativas oficiais.",
+      "en": "In July 2024, Paul Kagame won 99.18% of the vote after real challengers were barred, reflecting total RPF control (Freedom House 2025: 21/100, Not Free). Rwanda pairs high state capacity and tech-driven developmentalism with harsh suppression of dissent and military backing for M23 in eastern DRC (Goma and Bukavu, 2025), despite official denials."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Rwanda",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/rwanda/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Rwanda",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/rwanda"
+      }
+    ]
+  },
+  {
+    "id": "zimbabue",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 17,
+      "poder": 88,
+      "imigracao": 72,
+      "geopolitica": 52,
+      "soberania": 64,
+      "economia": 68,
+      "controle": 84,
+      "comercio": 68,
+      "religiao": 18,
+      "moral": 9,
+      "ecologia": 28,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 56,
+      "poder": 50,
+      "imigracao": 64,
+      "geopolitica": 46,
+      "soberania": 78,
+      "economia": 64,
+      "controle": 74,
+      "comercio": 62,
+      "religiao": 22,
+      "moral": 12,
+      "ecologia": 34,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Não Livre na Freedom House 2025 (26/100; PR 9, CL 17), o Zimbábue sob Emmerson Mnangagwa e a Zanu-PF endureceu a repressão à oposição e aprovou emenda constitucional em 2026 estendendo mandatos para sete anos (até 2030) e abolindo o voto presidencial direto. Na economia, o governo lançou a moeda ZiG lastreada em ouro em 2024, mas mantém forte dirigismo estatal sobre um setor informal dolarizado.",
+      "en": "Rated Not Free in Freedom House 2025 (26/100; PR 9, CL 17), Zimbabwe under Emmerson Mnangagwa and ZANU-PF intensified opposition repression and passed a 2026 constitutional amendment extending terms to seven years (keeping him through 2030) and abolishing direct presidential elections. Economically, the gold-backed ZiG currency launched in 2024 coexists with heavy state controls and a largely dollarized informal economy."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Zimbabwe",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/zimbabwe/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Zimbabwe",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/zimbabwe"
+      }
+    ]
+  },
+  {
+    "id": "cabo-verde",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 86,
+      "poder": 32,
+      "imigracao": 38,
+      "geopolitica": 22,
+      "soberania": 30,
+      "economia": 44,
+      "controle": 48,
+      "comercio": 26,
+      "religiao": 50,
+      "moral": 50,
+      "ecologia": 46,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 89,
+      "poder": 28,
+      "imigracao": 36,
+      "geopolitica": 20,
+      "soberania": 32,
+      "economia": 46,
+      "controle": 46,
+      "comercio": 24,
+      "religiao": 52,
+      "moral": 54,
+      "ecologia": 54,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Cabo Verde lidera os indicadores democráticos da África na Freedom House 2025 (92/100; Direitos Políticos 38/40, Liberdades Civis 54/60), combinando semipresidencialismo estável, alternância regular e amplas liberdades civis. Sua economia aberta de turismo e serviços tem baixa militarização e elevada coerência entre garantias constitucionais e prática institucional.",
+      "en": "Cabo Verde tops African democracy rankings in Freedom House 2025 (92/100; Political Rights 38/40, Civil Liberties 54/60), combining stable semi-presidentialism, regular turnover, and broad civil liberties. Its open tourism- and service-based economy features minimal militarization and high coherence between constitutional guarantees and institutional practice."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Cabo Verde",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/cabo-verde/freedom-world/2025"
+      },
+      {
+        "title": "Cabo Verde Country Overview and Economic Data",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/caboverde"
+      }
+    ]
+  },
+  {
+    "id": "tanzania",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 22,
+      "poder": 84,
+      "imigracao": 54,
+      "geopolitica": 36,
+      "soberania": 48,
+      "economia": 52,
+      "controle": 66,
+      "comercio": 56,
+      "religiao": 20,
+      "moral": 11,
+      "ecologia": 38,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 62,
+      "poder": 48,
+      "imigracao": 48,
+      "geopolitica": 32,
+      "soberania": 52,
+      "economia": 50,
+      "controle": 58,
+      "comercio": 46,
+      "religiao": 28,
+      "moral": 14,
+      "ecologia": 46,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "A Tanzânia sofreu forte regressão democrática, rebaixada para Não Livre pela Freedom House 2025 (35/100; PR 11, CL 24). Nas eleições gerais de outubro de 2025, Samia Suluhu Hassan (CCM) declarou ~97–98% dos votos após desqualificação de opositores, seguida de blecaute de internet, força letal contra manifestantes jovens e acusações de traição contra centenas de detidos.",
+      "en": "Tanzania suffered severe democratic backsliding, downgraded to Not Free by Freedom House 2025 (35/100; PR 11, CL 24). In the October 2025 general election, Samia Suluhu Hassan (CCM) claimed roughly 97–98% of the vote after opposition disqualifications, followed by a nationwide internet blackout, lethal force against youth protesters, and treason charges against hundreds of detainees."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Tanzania",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/tanzania/freedom-world/2025"
+      },
+      {
+        "title": "Tanzania: Election Crackdown and Killings of Protesters (2025)",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/tanzania"
+      }
+    ]
+  },
+  {
+    "id": "costa-do-marfim",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 42,
+      "poder": 68,
+      "imigracao": 46,
+      "geopolitica": 40,
+      "soberania": 42,
+      "economia": 40,
+      "controle": 52,
+      "comercio": 38,
+      "religiao": 36,
+      "moral": 18,
+      "ecologia": 32,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 66,
+      "poder": 46,
+      "imigracao": 42,
+      "geopolitica": 36,
+      "soberania": 46,
+      "economia": 38,
+      "controle": 46,
+      "comercio": 32,
+      "religiao": 46,
+      "moral": 22,
+      "ecologia": 42,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Parcialmente Livre na Freedom House 2025 (46/100; PR 17, CL 29), a Costa do Marfim manteve crescimento econômico pró-mercado e laços estreitos com a França sob Alassane Ouattara. Contudo, a eleição presidencial de outubro de 2025 consolidou o quarto mandato de Ouattara (~90% dos votos) após a exclusão dos principais rivais Laurent Gbagbo e Tidjane Thiam, ampliando a distância entre retórica pluralista e prática.",
+      "en": "Partly Free in Freedom House 2025 (46/100; PR 17, CL 29), Côte d'Ivoire sustained pro-market growth and close ties with France under Alassane Ouattara. However, the October 2025 presidential election handed Ouattara a fourth term (~90% of the vote) after major rivals Laurent Gbagbo and Tidjane Thiam were barred, widening the gap between pluralist rhetoric and practice."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Côte d'Ivoire",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/cote-divoire/freedom-world/2025"
+      },
+      {
+        "title": "Côte d'Ivoire Economic Overview and IMF Engagement",
+        "institution": "International Monetary Fund",
+        "year": 2025,
+        "url": "https://www.imf.org/en/Countries/CIV"
+      }
+    ]
+  },
+  {
+    "id": "camaroes",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 16,
+      "poder": 85,
+      "imigracao": 54,
+      "geopolitica": 54,
+      "soberania": 54,
+      "economia": 48,
+      "controle": 64,
+      "comercio": 56,
+      "religiao": 22,
+      "moral": 16,
+      "ecologia": 28,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 52,
+      "poder": 48,
+      "imigracao": 48,
+      "geopolitica": 44,
+      "soberania": 60,
+      "economia": 46,
+      "controle": 56,
+      "comercio": 50,
+      "religiao": 34,
+      "moral": 20,
+      "ecologia": 38,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Governado por Paul Biya desde 1982, Camarões pontua apenas 15/100 (Não Livre; PR 6, CL 9) na Freedom House 2025. Na eleição presidencial de outubro de 2025, Biya (aos 92 anos) foi declarado vencedor para um oitavo mandato com 53,66% em meio a repressão a protestos em Douala e Yaoundé, somando-se ao conflito prolongado nas regiões anglófonas e à ameaça do Boko Haram no extremo norte.",
+      "en": "Ruled by Paul Biya since 1982, Cameroon scores just 15/100 (Not Free; PR 6, CL 9) in Freedom House 2025. In the October 2025 presidential election, the 92-year-old Biya was declared winner of an eighth term with 53.66% amid security crackdowns on protests in Douala and Yaoundé, alongside the prolonged Anglophone conflict and Boko Haram insurgency in the Far North."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Cameroon",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/cameroon/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Cameroon",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/cameroon"
+      }
+    ]
+  },
+  {
+    "id": "mauricia",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 81,
+      "poder": 38,
+      "imigracao": 36,
+      "geopolitica": 20,
+      "soberania": 34,
+      "economia": 48,
+      "controle": 46,
+      "comercio": 24,
+      "religiao": 34,
+      "moral": 26,
+      "ecologia": 48,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 34,
+      "geopolitica": 18,
+      "soberania": 40,
+      "economia": 52,
+      "controle": 44,
+      "comercio": 22,
+      "religiao": 40,
+      "moral": 30,
+      "ecologia": 56,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Maurícia permanece uma das democracias mais consolidadas da África na Freedom House 2025 (86/100, Livre; PR 35, CL 51). Em novembro de 2024, eleitores derrubaram o governo MSM — desgastado por escândalos e tentativa de bloquear redes sociais — em alternância pacífica que reconduziu Navin Ramgoolam com 60 de 62 cadeiras, enquanto o país revisa o acordo de soberania sobre o Arquipélago de Chagos com o Reino Unido.",
+      "en": "Mauritius remains one of Africa's strongest democracies in Freedom House 2025 (86/100, Free; PR 35, CL 51). In November 2024, voters ousted the MSM government — tarnished by scandals and an aborted social media ban — in a peaceful landslide returning Navin Ramgoolam with 60 of 62 directly elected seats while reviewing the Chagos Islands sovereignty deal with the UK."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Mauritius",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/mauritius/freedom-world/2025"
+      },
+      {
+        "title": "Mauritius Country Overview and Economic Data",
+        "institution": "World Bank",
+        "year": 2025,
+        "url": "https://www.worldbank.org/en/country/mauritius"
+      }
+    ]
+  },
+  {
+    "id": "burkina-faso",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 8.5,
+      "poder": 92.5,
+      "imigracao": 60,
+      "geopolitica": 80,
+      "soberania": 88,
+      "economia": 68,
+      "controle": 80,
+      "comercio": 75,
+      "religiao": 34,
+      "moral": 14,
+      "ecologia": 32,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 36,
+      "poder": 54,
+      "imigracao": 54,
+      "geopolitica": 74,
+      "soberania": 95,
+      "economia": 78,
+      "controle": 82,
+      "comercio": 78,
+      "religiao": 42,
+      "moral": 16,
+      "ecologia": 38,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Sob a junta militar de Ibrahim Traoré, Burkina Faso (Freedom House 2025: 25/100, Não Livre, com deterioração adicional em 2025–2026) formalizou a saída da CEDEAO (janeiro de 2025), consolidou a Aliança dos Estados do Sahel (AES) e dissolveu os partidos políticos sob a Revolução Progressista Popular (RPP). O regime também estatizou minas de ouro, abriu a refinaria estatal Raffinor-BF e deixou a EITI em 2026, sob severa repressão à imprensa e à oposição.",
+      "en": "Under Ibrahim Traoré's military junta, Burkina Faso (Freedom House 2025: 25/100, Not Free, worsening further in 2025–2026) formally exited ECOWAS (January 2025), consolidated the Alliance of Sahel States (AES), and dissolved political parties under the Popular Progressive Revolution (RPP). The regime nationalized gold mines, launched the state refinery Raffinor-BF, and exited EITI in 2026 amid severe press and opposition repression."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025 — Burkina Faso",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/burkina-faso/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025 — Burkina Faso",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/burkina-faso"
+      }
+    ]
+  }
+]
