@@ -460,19 +460,19 @@
       {
         "title": "Freedom in the World 2025: Bolivia (65/100, Partly Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "V-Dem 2025 Liberal Democracy Index: Bolivia (~0.35)",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/data/the-v-dem-dataset/"
       },
       {
         "title": "World Economic Outlook & Fiscal Indicators: Bolivia",
         "institution": "IMF",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Data"
       }
     ]
@@ -644,19 +644,19 @@
       {
         "title": "Freedom in the World 2025: Cuba (10/100, Not Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "World Report 2025: Cuba — Repression of Dissent",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025"
       },
       {
         "title": "V-Dem 2025 Liberal Democracy Index: Cuba (~0.06)",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/data/the-v-dem-dataset/"
       }
     ]
@@ -712,19 +712,19 @@
       {
         "title": "Freedom in the World 2025: Costa Rica (91/100, Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "SIPRI Military Expenditure Database: Costa Rica (No Standing Army)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://milex.sipri.org/sipri"
       },
       {
         "title": "Yale Environmental Performance Index: Costa Rica",
         "institution": "Yale Center for Environmental Law & Policy",
-        "year": 2024,
+        "year": "2024",
         "url": "https://epi.yale.edu/"
       }
     ]
@@ -1117,13 +1117,13 @@
       {
         "title": "Government Finance Statistics — General Government Expenditure (% of GDP, 2024)",
         "institution": "Eurostat",
-        "year": 2025,
+        "year": "2025",
         "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Government_finance_statistics"
       },
       {
         "title": "EU AI Act Implementation Timeline & Pact on Migration and Asylum Framework",
         "institution": "European Commission",
-        "year": 2025,
+        "year": "2025",
         "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
       }
     ]
@@ -1554,13 +1554,13 @@
       {
         "title": "Park Chung-Hee — Economic Miracle & Authoritarian Rule",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Park-Chung-Hee"
       },
       {
         "title": "Yushin Constitution (1972)",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Yushin_Constitution"
       }
     ]
@@ -1708,13 +1708,13 @@
       {
         "title": "Freedom in the World 2025 — North Korea",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/north-korea/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — North Korea",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/north-korea"
       }
     ]
@@ -1910,13 +1910,13 @@
       {
         "title": "Freedom in the World 2025 — Vietnam",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/vietnam/freedom-world/2025"
       },
       {
         "title": "EU–Vietnam Free Trade Agreement Overview",
         "institution": "European Commission",
-        "year": 2025,
+        "year": "2025",
         "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/vietnam/eu-vietnam-agreement_en"
       }
     ]
@@ -2014,13 +2014,13 @@
       {
         "title": "Freedom in the World 2025 — Indonesia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/indonesia/freedom-world/2025"
       },
       {
         "title": "Indonesia Economic Prospects",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/indonesia/overview"
       }
     ]
@@ -2174,13 +2174,13 @@
       {
         "title": "Freedom in the World 2025 — Iran",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/iran/freedom-world/2025"
       },
       {
         "title": "V-Dem Democracy Report 2025 — Middle East and North Africa",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -2290,13 +2290,13 @@
       {
         "title": "Freedom in the World 2025 — Saudi Arabia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database (Saudi Arabia 2024–2025)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -2541,13 +2541,13 @@
       {
         "title": "Ancient Greek Civilization — Classical Athens & Delian League",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/ancient-Greece/Classical-Greek-civilization"
       },
       {
         "title": "Athenian Democracy",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Athenian_Democracy/"
       }
     ]
@@ -2621,13 +2621,13 @@
       {
         "title": "Sparta — Ancient Greek City-State & Institutions",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Sparta"
       },
       {
         "title": "Sparta",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/sparta/"
       }
     ]
@@ -2701,13 +2701,13 @@
       {
         "title": "Alexander the Great — Macedonian Empire",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Alexander-the-Great"
       },
       {
         "title": "Macedon",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/macedon/"
       }
     ]
@@ -2787,13 +2787,13 @@
       {
         "title": "Roman Empire — Government, Economy, and Society",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Roman-Empire"
       },
       {
         "title": "Roman Empire",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Roman_Empire/"
       }
     ]
@@ -2879,13 +2879,13 @@
       {
         "title": "Holy Roman Empire — Structure and Decentralization",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Holy-Roman-Empire"
       },
       {
         "title": "Holy Roman Empire",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Holy_Roman_Empire/"
       }
     ]
@@ -2971,13 +2971,13 @@
       {
         "title": "Venice — History of the Republic",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Venice/History"
       },
       {
         "title": "Republic of Venice",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Republic_of_Venice/"
       }
     ]
@@ -3057,13 +3057,13 @@
       {
         "title": "Ottoman Empire — Millet System, Timar Administration, and Imperial Governance",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Ottoman-Empire"
       },
       {
         "title": "Historical Statistics of the World Economy (Ottoman & Eastern Mediterranean Trade)",
         "institution": "Maddison Project Database (University of Groningen)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/"
       }
     ]
@@ -3149,13 +3149,13 @@
       {
         "title": "British Empire — Victorian Expansion, Free Trade, and Imperial Rule",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/British-Empire"
       },
       {
         "title": "Corn Laws — Repeal and British Free-Trade Policy (1846)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Corn-Law-British-history"
       }
     ]
@@ -3339,13 +3339,13 @@
       {
         "title": "Third Reich: An Overview",
         "institution": "United States Holocaust Memorial Museum",
-        "year": 2024,
+        "year": "2024",
         "url": "https://encyclopedia.ushmm.org/content/en/article/third-reich-an-overview"
       },
       {
         "title": "Nazi Germany",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Germany/The-Nazi-dictatorship"
       }
     ]
@@ -3413,13 +3413,13 @@
       {
         "title": "Fascism in Italy",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Italy/The-fascist-era"
       },
       {
         "title": "Fascist Italy (1922–1943)",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Fascist_Italy_(1922%E2%80%931943)"
       }
     ]
@@ -3499,13 +3499,13 @@
       {
         "title": "Augusto Pinochet — Military Rule & Economic Reforms",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Augusto-Pinochet"
       },
       {
         "title": "Report of the Chilean National Commission on Truth and Reconciliation (Rettig Report)",
         "institution": "United States Institute of Peace",
-        "year": 1991,
+        "year": "1991",
         "url": "https://www.usip.org/publications/1990/05/truth-commission-chile-90"
       }
     ]
@@ -3609,13 +3609,13 @@
       {
         "title": "Soviet Union — History, Economy, Government & Collapse",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/place/Soviet-Union"
       },
       {
         "title": "Cold War International History Project — Soviet Union Collection",
         "institution": "Wilson Center Digital Archive",
-        "year": 2024,
+        "year": "2024",
         "url": "https://digitalarchive.wilsoncenter.org/theme/soviet-union"
       }
     ]
@@ -3713,13 +3713,13 @@
       {
         "title": "Cultural Revolution & Great Leap Forward",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/event/Cultural-Revolution"
       },
       {
         "title": "China in the Cold War — Maoist Era",
         "institution": "Wilson Center Digital Archive",
-        "year": 2024,
+        "year": "2024",
         "url": "https://digitalarchive.wilsoncenter.org/theme/china-and-cold-war"
       }
     ]
@@ -3817,13 +3817,13 @@
       {
         "title": "Cambodia 1975–1979 — Khmer Rouge Genocide",
         "institution": "United States Holocaust Memorial Museum (USHMM)",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.ushmm.org/genocide-prevention/countries/cambodia"
       },
       {
         "title": "Khmer Rouge — History & Ideology",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/topic/Khmer-Rouge"
       }
     ]
@@ -3927,13 +3927,13 @@
       {
         "title": "Spanish Revolution of 1936",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Spanish_Revolution_of_1936"
       },
       {
         "title": "Spanish Civil War",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Spanish-Civil-War"
       }
     ]
@@ -4013,13 +4013,13 @@
       {
         "title": "Juan Perón",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Juan-Peron"
       },
       {
         "title": "Peronism",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Peronism"
       }
     ]
@@ -4123,13 +4123,13 @@
       {
         "title": "Gamal Abdel Nasser — Arab Nationalism & Rule",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Gamal-Abdel-Nasser"
       },
       {
         "title": "Nasserism and the Egyptian State",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser"
       }
     ]
@@ -4221,13 +4221,13 @@
       {
         "title": "Apartheid — History, Laws & Dismantling",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/topic/apartheid"
       },
       {
         "title": "Truth and Reconciliation Commission of South Africa Report",
         "institution": "South African Department of Justice",
-        "year": 1998,
+        "year": "1998",
         "url": "https://www.justice.gov.za/trc/"
       }
     ]
@@ -4319,13 +4319,13 @@
       {
         "title": "Freedom in the World 2025 — Hong Kong",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/hong-kong/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — China / Hong Kong",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/china"
       }
     ]
@@ -4473,13 +4473,13 @@
       {
         "title": "Freedom in the World 2025 — Liechtenstein",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/liechtenstein/freedom-world/2025"
       },
       {
         "title": "Constitution of the Principality of Liechtenstein — Princely & Municipal Powers",
         "institution": "Venice Commission / Council of Europe",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-AD(2002)032-e"
       }
     ]
@@ -4577,13 +4577,13 @@
       {
         "title": "Syria: Integration Agreement between Damascus and the SDF / Northeast Administration",
         "institution": "Rojava Information Center",
-        "year": 2025,
+        "year": "2025",
         "url": "https://rojavainformationcenter.org/"
       },
       {
         "title": "World Report 2025 — Syria (Northeast Syria / SDF and AANES governance)",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/syria"
       }
     ]
@@ -4699,13 +4699,13 @@
       {
         "title": "Yugoslavia — Tito and the Socialist Federal Republic",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/place/Yugoslavia-former-federated-nation-1929-2003"
       },
       {
         "title": "Socialist Federal Republic of Yugoslavia",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia"
       }
     ]
@@ -4767,13 +4767,13 @@
       {
         "title": "Francoist Spain",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Spain/Francos-Spain-1939-75"
       },
       {
         "title": "Francoist Spain",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Francoist_Spain"
       }
     ]
@@ -4835,13 +4835,13 @@
       {
         "title": "Iceland — Commonwealth Period (930–1262)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Iceland/History"
       },
       {
         "title": "Althing",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Althing/"
       }
     ]
@@ -4951,13 +4951,13 @@
       {
         "title": "Freedom in the World 2025 — United Arab Emirates",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2025"
       },
       {
         "title": "Gulf Economic Update: Smart Spending, Stronger Outcomes",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/region/mena"
       }
     ]
@@ -5025,13 +5025,13 @@
       {
         "title": "Estado Novo (Portugal)",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Estado_Novo_(Portugal)"
       },
       {
         "title": "Portugal — The Salazar regime",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Portugal/The-Salazar-regime"
       }
     ]
@@ -5105,13 +5105,13 @@
       {
         "title": "Prussia — Military State, Cameralism, and German Unification",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Prussia"
       },
       {
         "title": "Frederick II — Enlightened Absolutism and Prussian Statecraft",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Frederick-II-king-of-Prussia"
       }
     ]
@@ -5283,13 +5283,13 @@
       {
         "title": "Makhnovshchina",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Makhnovshchina"
       },
       {
         "title": "Nestor Makhno",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Nestor-Makhno"
       }
     ]
@@ -5393,13 +5393,13 @@
       {
         "title": "Freedom in the World 2025: Czechia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/czechia/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Liberal Democracy Index",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -5455,13 +5455,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: California (#48)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "Freedom in the 50 States: California Profile",
         "institution": "Cato Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.freedominthe50states.org/"
       }
     ]
@@ -5529,13 +5529,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Texas (#7)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "State Policy Tracker: Texas Abortion Restrictions",
         "institution": "Guttmacher Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.guttmacher.org/state-policy"
       }
     ]
@@ -5591,13 +5591,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: New York (#50)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "Economic Freedom of North America: New York",
         "institution": "Fraser Institute",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
       }
     ]
@@ -5646,13 +5646,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: New Hampshire (#6)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "Economic Freedom of North America: New Hampshire (#1 U.S.)",
         "institution": "Fraser Institute",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
       }
     ]
@@ -5738,13 +5738,13 @@
       {
         "title": "Freedom in the World 2025: United States (Civic & Representation Context)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "U.S. EIA District of Columbia Energy Profile",
         "institution": "U.S. Energy Information Administration",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.eia.gov/"
       }
     ]
@@ -5800,13 +5800,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Massachusetts (#41)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "WIPO Global Innovation Index: U.S. Innovation Clusters (Boston)",
         "institution": "WIPO",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.wipo.int/global_innovation_index/"
       }
     ]
@@ -5960,13 +5960,13 @@
       {
         "title": "Freedom in the World 2025 — Netherlands",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/netherlands/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database — Netherlands (2024–2025)",
         "institution": "Stockholm International Peace Research Institute (SIPRI)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -6489,13 +6489,13 @@
       {
         "title": "Freedom in the World 2025 — Ireland",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/ireland/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database — Ireland (2024–2025)",
         "institution": "Stockholm International Peace Research Institute (SIPRI)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -6697,13 +6697,13 @@
       {
         "title": "Freedom in the World 2025: Belarus",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/belarus/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Autocratization Trends",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -6819,13 +6819,13 @@
       {
         "title": "Freedom in the World 2025 — Qatar",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/qatar/freedom-world/2025"
       },
       {
         "title": "Qatar — IMF Article IV Staff Report",
         "institution": "International Monetary Fund (IMF)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/QAT"
       }
     ]
@@ -6935,13 +6935,13 @@
       {
         "title": "Freedom in the World 2025 — Lebanon",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/lebanon/freedom-world/2025"
       },
       {
         "title": "V-Dem Democracy Report 2025 — Lebanon and MENA trends",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -7057,13 +7057,13 @@
       {
         "title": "Freedom in the World 2025 — Syria",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/syria/freedom-world/2025"
       },
       {
         "title": "Syria's 2025 Constitutional Declaration and Transitional Governance Analysis",
         "institution": "International IDEA",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.idea.int/news-media/news"
       }
     ]
@@ -7143,13 +7143,13 @@
       {
         "title": "Freedom in the World 2025 — Philippines",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/philippines/freedom-world/2025"
       },
       {
         "title": "Philippines Economic Update",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/philippines/overview"
       }
     ]
@@ -7229,13 +7229,13 @@
       {
         "title": "Freedom in the World 2025 — Thailand",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/thailand/freedom-world/2025"
       },
       {
         "title": "Thailand Enacts Marriage Equality Act (January 2025)",
         "institution": "UN OHCHR",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.ohchr.org/en/press-releases/2025/01/thailand-un-experts-welcome-landmark-marriage-equality-act"
       }
     ]
@@ -7315,13 +7315,13 @@
       {
         "title": "Freedom in the World 2025 — Malaysia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/malaysia/freedom-world/2025"
       },
       {
         "title": "Malaysia Economic Monitor",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/malaysia/overview"
       }
     ]
@@ -7377,13 +7377,13 @@
       {
         "title": "Freedom in the World 2025 — Taiwan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/taiwan/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database 2025",
         "institution": "Stockholm International Peace Research Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -7655,13 +7655,13 @@
       {
         "title": "Meiji Restoration",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Meiji-Restoration"
       },
       {
         "title": "Empire of Japan — Meiji period",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Meiji_era"
       }
     ]
@@ -7747,13 +7747,13 @@
       {
         "title": "Dutch Republic — Federal Structure, Regent Oligarchy, and Commercial Empire",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Dutch-Republic"
       },
       {
         "title": "Dutch East India Company (VOC) — Armed Monopoly and Colonial Trade",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Dutch-East-India-Company"
       }
     ]
@@ -7827,13 +7827,13 @@
       {
         "title": "Weimar Republic",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Weimar-Republic"
       },
       {
         "title": "Weimar Republic",
         "institution": "United States Holocaust Memorial Museum",
-        "year": 2024,
+        "year": "2024",
         "url": "https://encyclopedia.ushmm.org/content/en/article/the-weimar-republic"
       }
     ]
@@ -7937,13 +7937,13 @@
       {
         "title": "Gran Colombia",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Gran-Colombia"
       },
       {
         "title": "Gran Colombia",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
       }
     ]
@@ -8035,13 +8035,13 @@
       {
         "title": "Fundamental Law of Vatican City State (Constitutional Governance Structure)",
         "institution": "Vatican City State Governorate",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.vaticanstate.va/en/"
       },
       {
         "title": "Global Catholic Report — Governance and Administrative Reforms under Pope Leo XIV",
         "institution": "Holy See Press Office",
-        "year": 2025,
+        "year": "2025",
         "url": "https://press.vatican.va/content/salastampa/en.html"
       }
     ]
@@ -8115,13 +8115,13 @@
       {
         "title": "Freedom in the World 2025 — Monaco",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/monaco/freedom-world/2025"
       },
       {
         "title": "MONEYVAL Mutual Evaluation Report — Principality of Monaco",
         "institution": "Council of Europe (MONEYVAL)",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.coe.int/en/web/moneyval/jurisdictions/monaco"
       }
     ]
@@ -8170,13 +8170,13 @@
       {
         "title": "Freedom in the World 2025: Estonia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/estonia/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database 2024",
         "institution": "Stockholm International Peace Research Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -8232,13 +8232,13 @@
       {
         "title": "SIPRI Military Expenditure Database — Luxembourg (2024–2025)",
         "institution": "Stockholm International Peace Research Institute (SIPRI)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       },
       {
         "title": "OECD Economic Surveys: Luxembourg 2024",
         "institution": "OECD",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-luxembourg-2024_c018d86b-en.html"
       }
     ]
@@ -8294,13 +8294,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Florida (#4)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "State Policy Tracker: Florida 6-Week Abortion Ban",
         "institution": "Guttmacher Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.guttmacher.org/state-policy"
       }
     ]
@@ -8362,13 +8362,13 @@
       {
         "title": "Empire of Japan",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Empire-of-Japan"
       },
       {
         "title": "Empire of Japan",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Empire_of_Japan"
       }
     ]
@@ -8448,13 +8448,13 @@
       {
         "title": "Austria-Hungary — Dual Monarchy, Ausgleich of 1867, and Nationalities",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Austria-Hungary"
       },
       {
         "title": "V-Dem Historical Dataset — Austria and Hungary Representation Series",
         "institution": "V-Dem Institute",
-        "year": 2024,
+        "year": "2024",
         "url": "https://v-dem.net/data/the-v-dem-dataset/"
       }
     ]
@@ -8510,13 +8510,13 @@
       {
         "title": "Freedom in the World 2025 — Bhutan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/bhutan/freedom-world/2025"
       },
       {
         "title": "Bhutan Country Overview — Carbon-Negative Growth",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/bhutan/overview"
       }
     ]
@@ -8584,13 +8584,13 @@
       {
         "title": "Achaemenid Empire — Ancient Iranian Dynasty",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Achaemenian-dynasty"
       },
       {
         "title": "Achaemenid Empire",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Achaemenid_Empire/"
       }
     ]
@@ -8682,13 +8682,13 @@
       {
         "title": "Paris Commune",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Paris-Commune"
       },
       {
         "title": "Paris Commune",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Paris_Commune"
       }
     ]
@@ -8768,13 +8768,13 @@
       {
         "title": "Regional Election Results & Investiture of Salvador Illa (2024)",
         "institution": "Generalitat de Catalunya",
-        "year": 2024,
+        "year": "2024",
         "url": "https://govern.cat/salapremsa/en"
       },
       {
         "title": "Regional Authority Index (RAI) — Spain Autonomous Communities",
         "institution": "University of North Carolina at Chapel Hill",
-        "year": 2024,
+        "year": "2024",
         "url": "https://garymarks.web.unc.edu/data/regional-authority/"
       }
     ]
@@ -8848,13 +8848,13 @@
       {
         "title": "Florence — History and the Medici",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Florence/History"
       },
       {
         "title": "Medici Family",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Medici_Family/"
       }
     ]
@@ -8922,13 +8922,13 @@
       {
         "title": "Roman Republic — Constitution and Expansion",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Roman-Republic"
       },
       {
         "title": "Roman Republic",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Roman_Republic/"
       }
     ]
@@ -9050,13 +9050,13 @@
       {
         "title": "János Kádár — Communist Leader of Hungary",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Janos-Kadar"
       },
       {
         "title": "Hungary in the Cold War",
         "institution": "Wilson Center Digital Archive",
-        "year": 2024,
+        "year": "2024",
         "url": "https://digitalarchive.wilsoncenter.org/theme/hungarian-revolution-1956"
       }
     ]
@@ -9154,13 +9154,13 @@
       {
         "title": "Salvador Allende — Presidency & Unidad Popular",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Salvador-Allende"
       },
       {
         "title": "Chile and the United States: Declassified Documents 1970–1973",
         "institution": "National Security Archive",
-        "year": 2024,
+        "year": "2024",
         "url": "https://nsarchive.gwu.edu/project/chile-documentation-project"
       }
     ]
@@ -9270,13 +9270,13 @@
       {
         "title": "Thomas Sankara — Revolutionary Leader of Burkina Faso",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Thomas-Sankara"
       },
       {
         "title": "Thomas Sankara — Policies & Governance",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Thomas_Sankara"
       }
     ]
@@ -9368,13 +9368,13 @@
       {
         "title": "Confederate States of America",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Confederate-States-of-America"
       },
       {
         "title": "Confederate States of America",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Confederate_States_of_America"
       }
     ]
@@ -9466,13 +9466,13 @@
       {
         "title": "Gaming Sector Share of Gross Value Added (2025)",
         "institution": "Statistics and Census Service (DSEC) Macau",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.dsec.gov.mo/en-US/"
       },
       {
         "title": "Freedom in the World 2025 — China",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/china/freedom-world/2025"
       }
     ]
@@ -9564,13 +9564,13 @@
       {
         "title": "Papal States — Italian Historical Territory",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Papal-States"
       },
       {
         "title": "Papal States",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Papal_States"
       }
     ]
@@ -9650,13 +9650,13 @@
       {
         "title": "Byzantine Empire — Administration and Economy",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Byzantine-Empire"
       },
       {
         "title": "Byzantine Empire",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Byzantine_Empire/"
       }
     ]
@@ -9742,13 +9742,13 @@
       {
         "title": "Spain — The Habsburg Era, Inquisition, and Composite Monarchy",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Spain/The-Habsburg-period"
       },
       {
         "title": "Spanish Inquisition — Institutional History and Confessional Enforcement",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Spanish-Inquisition"
       }
     ]
@@ -9816,13 +9816,13 @@
       {
         "title": "Russian Empire — Autocracy, Serfdom, and Russification",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Russian-Empire"
       },
       {
         "title": "Okhrana — Tsarist Secret Police and Political Repression",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Okhrana"
       }
     ]
@@ -9890,13 +9890,13 @@
       {
         "title": "John Calvin — The Consistory and Ecclesiastical Ordinances in Geneva",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/John-Calvin"
       },
       {
         "title": "History of Geneva — Reformation and Republican Governance",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Geneva-Switzerland"
       }
     ]
@@ -9976,13 +9976,13 @@
       {
         "title": "Portugal — Maritime Empire, Absolutism, and Colonial Trade Monopolies",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Portugal/The-era-of-the-discoveries"
       },
       {
         "title": "Portuguese Empire — Historical Overview (1415–1822)",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Portuguese_Empire/"
       }
     ]
@@ -10044,13 +10044,13 @@
       {
         "title": "Freedom in the World 2025 — Austria",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/austria/freedom-world/2025"
       },
       {
         "title": "IMF Article IV Consultation — Austria (2024–2025 Fiscal Indicators)",
         "institution": "International Monetary Fund (IMF)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/AUT"
       }
     ]
@@ -10124,13 +10124,13 @@
       {
         "title": "German Empire",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/German-Empire"
       },
       {
         "title": "German Empire",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/German_Empire"
       }
     ]
@@ -10302,13 +10302,13 @@
       {
         "title": "East Germany — Historical Overview & Stasi State",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/place/East-Germany"
       },
       {
         "title": "Stasi Records Archive — Historical Overview",
         "institution": "German Federal Archives (Bundesarchiv)",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.stasi-unterlagen-archiv.de/en/"
       }
     ]
@@ -10370,13 +10370,13 @@
       {
         "title": "Freedom in the World 2025 — Iceland",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/iceland/freedom-world/2025"
       },
       {
         "title": "OECD Economic Surveys: Iceland 2025",
         "institution": "OECD",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.oecd.org/en/topics/sub-issues/economic-surveys.html"
       }
     ]
@@ -10530,13 +10530,13 @@
       {
         "title": "Mongol Empire — Expansion and Governance",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Mongol-empire"
       },
       {
         "title": "Mongol Empire",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Mongol_Empire/"
       }
     ]
@@ -10684,13 +10684,13 @@
       {
         "title": "Lázaro Cárdenas",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Lazaro-Cardenas"
       },
       {
         "title": "Mexican oil expropriation",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Mexican_oil_expropriation"
       }
     ]
@@ -10770,13 +10770,13 @@
       {
         "title": "Switzerland — The Old Confederation (1291–1798)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Switzerland/The-Old-Confederation"
       },
       {
         "title": "Old Swiss Confederacy",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Old_Swiss_Confederacy"
       }
     ]
@@ -10868,13 +10868,13 @@
       {
         "title": "Napoleonic Code",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Napoleonic-Code"
       },
       {
         "title": "First French Empire",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/First_French_Empire"
       }
     ]
@@ -10966,13 +10966,13 @@
       {
         "title": "Freedom in the World 2025: Armenia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/armenia/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database 2024",
         "institution": "Stockholm International Peace Research Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -11058,13 +11058,13 @@
       {
         "title": "Freedom in the World 2025: Georgia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/georgia/freedom-world/2025"
       },
       {
         "title": "Georgia's Foreign Influence Law and EU Accession Suspension",
         "institution": "UK Parliament Research Briefings",
-        "year": 2024,
+        "year": "2024",
         "url": "https://commonslibrary.parliament.uk/"
       }
     ]
@@ -11126,13 +11126,13 @@
       {
         "title": "Freedom in the World 2025 — Belgium",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/belgium/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database — Belgium (2024–2025)",
         "institution": "Stockholm International Peace Research Institute (SIPRI)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -11194,13 +11194,13 @@
       {
         "title": "Freedom in the World 2025: Panama (83/100, Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "SIPRI Military Expenditure Database: Panama (No Standing Army)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://milex.sipri.org/sipri"
       }
     ]
@@ -11274,13 +11274,13 @@
       {
         "title": "Freedom in the World 2025: Peru (67/100, Partly Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "V-Dem 2025 Liberal Democracy Index: Peru (~0.51)",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/data/the-v-dem-dataset/"
       }
     ]
@@ -11348,13 +11348,13 @@
       {
         "title": "Freedom in the World 2025: Paraguay (63/100, Partly Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "V-Dem 2025 Liberal Democracy Index: Paraguay (~0.38)",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/data/the-v-dem-dataset/"
       }
     ]
@@ -11410,13 +11410,13 @@
       {
         "title": "Freedom in the World 2025: Slovenia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/slovenia/freedom-world/2025"
       },
       {
         "title": "World Economic Outlook: General Government Expenditure (Slovenia)",
         "institution": "International Monetary Fund",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Data"
       }
     ]
@@ -11484,13 +11484,13 @@
       {
         "title": "Freedom in the World 2025: Slovakia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/slovakia/freedom-world/2025"
       },
       {
         "title": "Rule of Law and Criminal Code Reforms in Slovakia",
         "institution": "Carnegie Endowment for International Peace",
-        "year": 2024,
+        "year": "2024",
         "url": "https://carnegieendowment.org/"
       }
     ]
@@ -11588,13 +11588,13 @@
       {
         "title": "Rhodesia — Unilateral Declaration of Independence",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/place/Rhodesia"
       },
       {
         "title": "Rhodesia (1965–1979)",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Rhodesia"
       }
     ]
@@ -11656,13 +11656,13 @@
       {
         "title": "Canton of Zug — Tax Policy & Crypto Valley Official Framework",
         "institution": "Kanton Zug Financial Directorate",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.zg.ch/behoerden/finanzdirektion"
       },
       {
         "title": "OECD Economic Surveys: Switzerland 2024",
         "institution": "OECD",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.oecd.org/en/topics/sub-issues/economic-surveys.html"
       }
     ]
@@ -11742,13 +11742,13 @@
       {
         "title": "Enlace Zapatista Communiqués: Reorganization into GAL/CGAZ/ACGAZ",
         "institution": "Enlace Zapatista",
-        "year": 2025,
+        "year": "2025",
         "url": "https://enlacezapatista.ezln.org.mx/"
       },
       {
         "title": "World Report 2025: Mexico — Cartel Violence in Chiapas",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025"
       }
     ]
@@ -11810,13 +11810,13 @@
       {
         "title": "Bavarian State Government — Economic & High-Tech Agenda Bavaria",
         "institution": "Bayerische Staatskanzlei",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.bayern.de/"
       },
       {
         "title": "Regional Authority Index (RAI) — Germany Länder",
         "institution": "University of North Carolina at Chapel Hill",
-        "year": 2024,
+        "year": "2024",
         "url": "https://garymarks.web.unc.edu/data/regional-authority/"
       }
     ]
@@ -11878,13 +11878,13 @@
       {
         "title": "World Bank Open Data: Puerto Rico Macroeconomic Indicators",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://data.worldbank.org/"
       },
       {
         "title": "Economic Freedom of North America: Puerto Rico Jurisdiction",
         "institution": "Fraser Institute",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
       }
     ]
@@ -11940,13 +11940,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Wyoming (#1)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "U.S. EIA Wyoming Energy & Production Profile",
         "institution": "U.S. Energy Information Administration",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.eia.gov/"
       }
     ]
@@ -12032,13 +12032,13 @@
       {
         "title": "Alberto Fujimori — Presidency, Self-Coup & Legacy",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Alberto-Fujimori"
       },
       {
         "title": "Peru: Human Rights Developments Under Fujimori",
         "institution": "Human Rights Watch",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.hrw.org/americas/peru"
       }
     ]
@@ -12154,13 +12154,13 @@
       {
         "title": "Freedom in the World 2025 — West Bank",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/west-bank/freedom-world/2025"
       },
       {
         "title": "Freedom in the World 2025 — Gaza Strip",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/gaza-strip/freedom-world/2025"
       }
     ]
@@ -12246,13 +12246,13 @@
       {
         "title": "Devolution in Scotland — Powers and Fiscal Framework",
         "institution": "Institute for Government",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.instituteforgovernment.org.uk/explainer/devolution-scotland"
       },
       {
         "title": "Scottish Budget 2025–26",
         "institution": "Scottish Government",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.gov.scot/budget/"
       }
     ]
@@ -12720,13 +12720,13 @@
       {
         "title": "Kingdom of Jerusalem — Crusader State",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Kingdom-of-Jerusalem"
       },
       {
         "title": "Kingdom of Jerusalem",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Kingdom_of_Jerusalem/"
       }
     ]
@@ -12836,13 +12836,13 @@
       {
         "title": "Hafez al-Assad — Ba'athist Rule in Syria",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Hafiz-al-Assad"
       },
       {
         "title": "Syria — Human Rights Record",
         "institution": "Human Rights Watch",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.hrw.org/middle-east/n-africa/syria"
       }
     ]
@@ -12922,13 +12922,13 @@
       {
         "title": "Mohammad Reza Shah Pahlavi",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Mohammad-Reza-Shah-Pahlavi"
       },
       {
         "title": "Pahlavi dynasty",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Pahlavi_dynasty"
       }
     ]
@@ -13026,13 +13026,13 @@
       {
         "title": "Muammar al-Qaddafi — Dictatorship & the Jamahiriya",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Muammar-al-Qaddafi"
       },
       {
         "title": "Libya — Legacy of Repression under Gaddafi",
         "institution": "Human Rights Watch",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.hrw.org/middle-east/n-africa/libya"
       }
     ]
@@ -13136,13 +13136,13 @@
       {
         "title": "Saddam Hussein — Ba'athist Iraq & Conflicts",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Saddam-Hussein"
       },
       {
         "title": "Genocide in Iraq: The Anfal Campaign Against the Kurds",
         "institution": "Human Rights Watch",
-        "year": 1993,
+        "year": "1993",
         "url": "https://www.hrw.org/reports/1993/iraqanfal/"
       }
     ]
@@ -13222,13 +13222,13 @@
       {
         "title": "France — The Ancien Régime and Absolutism",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/France/The-ancien-regime"
       },
       {
         "title": "Kingdom of France",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Kingdom_of_France"
       }
     ]
@@ -13308,13 +13308,13 @@
       {
         "title": "Castile — Historical Region and Kingdom",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Castile-region-Spain"
       },
       {
         "title": "Crown of Castile",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Crown_of_Castile"
       }
     ]
@@ -13388,13 +13388,13 @@
       {
         "title": "Crown of Aragon — History and Institutions",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Aragon-region-Spain"
       },
       {
         "title": "Crown of Aragon",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Crown_of_Aragon"
       }
     ]
@@ -13474,13 +13474,13 @@
       {
         "title": "Hungary — The Medieval Kingdom",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Hungary/The-kingdom-of-Hungary-to-1526"
       },
       {
         "title": "Kingdom of Hungary",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
       }
     ]
@@ -13548,13 +13548,13 @@
       {
         "title": "Ancient Egypt — Government and Economy",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/ancient-Egypt"
       },
       {
         "title": "Ancient Egypt",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/egypt/"
       }
     ]
@@ -13646,13 +13646,13 @@
       {
         "title": "Freedom in the World 2025 — Pakistan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/pakistan/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Pakistan",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/pakistan"
       }
     ]
@@ -13756,13 +13756,13 @@
       {
         "title": "Freedom in the World 2025 — Egypt",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/egypt/freedom-world/2025"
       },
       {
         "title": "Arab Republic of Egypt — IMF Extended Fund Facility Review",
         "institution": "International Monetary Fund (IMF)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/EGY"
       }
     ]
@@ -13836,13 +13836,13 @@
       {
         "title": "Freedom in the World 2025 — Afghanistan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/afghanistan/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Afghanistan",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/afghanistan"
       }
     ]
@@ -13958,13 +13958,13 @@
       {
         "title": "Freedom in the World 2025 — Morocco",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/morocco/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database (Morocco 2024–2025)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -14074,13 +14074,13 @@
       {
         "title": "Freedom in the World 2025 — Bahrain",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/bahrain/freedom-world/2025"
       },
       {
         "title": "Bahrain — IMF Article IV Consultation",
         "institution": "International Monetary Fund (IMF)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/BHR"
       }
     ]
@@ -14154,13 +14154,13 @@
       {
         "title": "Freedom in the World 2025: Albania",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/albania/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Western Balkans",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -14240,13 +14240,13 @@
       {
         "title": "Abbasid Caliphate — History and Golden Age",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Abbasid-caliphate"
       },
       {
         "title": "Abbasid Dynasty",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
       }
     ]
@@ -14338,13 +14338,13 @@
       {
         "title": "Freedom in the World 2025 — Sri Lanka",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/sri-lanka/freedom-world/2025"
       },
       {
         "title": "Sri Lanka Extended Fund Facility Review",
         "institution": "International Monetary Fund",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/LKA"
       }
     ]
@@ -14436,13 +14436,13 @@
       {
         "title": "Freedom in the World 2025 — Myanmar",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/myanmar/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Myanmar",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/myanmar"
       }
     ]
@@ -14584,13 +14584,13 @@
       {
         "title": "Kemal Atatürk",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Kemal-Ataturk"
       },
       {
         "title": "Kemalism",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Kemalism"
       }
     ]
@@ -14700,13 +14700,13 @@
       {
         "title": "Freedom in the World 2025: Russia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/russia/freedom-world/2025"
       },
       {
         "title": "World Report 2025: Russia",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/russia"
       }
     ]
@@ -14780,13 +14780,13 @@
       {
         "title": "Regional Fiscal Autonomy & Tax Competitiveness — Community of Madrid",
         "institution": "Comunidad de Madrid",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.comunidad.madrid/"
       },
       {
         "title": "Índice de Competitividad Fiscal Autonómica",
         "institution": "Fundación para el Avance de la Libertad / Tax Foundation",
-        "year": 2024,
+        "year": "2024",
         "url": "https://taxfoundation.org/"
       }
     ]
@@ -14848,13 +14848,13 @@
       {
         "title": "Tokugawa Period — Bakuhan System, Sakoku, and Social Order",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Tokugawa-period"
       },
       {
         "title": "Sakoku — Maritime Seclusion Policy of Tokugawa Japan",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/sakoku"
       }
     ]
@@ -14952,13 +14952,13 @@
       {
         "title": "Freedom in the World 2025 — Senegal",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/senegal/freedom-world/2025"
       },
       {
         "title": "Senegal Country Report and IMF Program Engagement (2025)",
         "institution": "International Monetary Fund",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/SEN"
       }
     ]
@@ -15044,13 +15044,13 @@
       {
         "title": "Freedom in the World 2025 — Nigeria",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/nigeria/freedom-world/2025"
       },
       {
         "title": "Nigeria Economic Update and Structural Reforms",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/nigeria"
       }
     ]
@@ -15160,13 +15160,13 @@
       {
         "title": "Freedom in the World 2025 — Algeria",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/algeria/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database (Algeria 2024–2025)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -15240,13 +15240,13 @@
       {
         "title": "Qing Dynasty — Imperial Governance, Canton System, and Opium Wars",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Qing-dynasty"
       },
       {
         "title": "Canton System — Qing Regulation of Foreign Maritime Trade",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Canton-system"
       }
     ]
@@ -15338,13 +15338,13 @@
       {
         "title": "Freedom in the World 2025 — Greece",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/greece/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database — Greece (2024–2025)",
         "institution": "Stockholm International Peace Research Institute (SIPRI)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -15442,13 +15442,13 @@
       {
         "title": "Freedom in the World 2025: Serbia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/serbia/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database 2024",
         "institution": "Stockholm International Peace Research Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -15522,13 +15522,13 @@
       {
         "title": "Freedom in the World 2025: Ecuador (65/100, Partly Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "World Report 2025: Ecuador — Internal Armed Conflict & Rights",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025"
       }
     ]
@@ -15620,13 +15620,13 @@
       {
         "title": "Tibet — History and Theocratic Government (1913–1950)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Tibet/History"
       },
       {
         "title": "Tibet (1912–1951)",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Tibet_(1912%E2%80%931951)"
       }
     ]
@@ -15694,13 +15694,13 @@
       {
         "title": "Israel — United Monarchy Period",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Israel-ancient-kingdom"
       },
       {
         "title": "Kingdom of Israel",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Kingdom_of_Israel/"
       }
     ]
@@ -15762,13 +15762,13 @@
       {
         "title": "Freedom in the World 2025 — United Kingdom",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/united-kingdom/freedom-world/2025"
       },
       {
         "title": "OECD Economic Surveys: United Kingdom 2024",
         "institution": "OECD",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.oecd.org/en/topics/sub-issues/economic-surveys.html"
       }
     ]
@@ -15824,13 +15824,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Vermont (#43)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "Economic Freedom of North America: Vermont",
         "institution": "Fraser Institute",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
       }
     ]
@@ -15879,13 +15879,13 @@
       {
         "title": "Freedom in the 50 States: Utah Profile",
         "institution": "Cato Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.freedominthe50states.org/"
       },
       {
         "title": "2025 State Tax Competitiveness Index: Utah (Top 15)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       }
     ]
@@ -15934,13 +15934,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Alaska (#3)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "U.S. EIA Alaska Oil & Energy Profile",
         "institution": "U.S. Energy Information Administration",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.eia.gov/"
       }
     ]
@@ -16038,13 +16038,13 @@
       {
         "title": "American Colonies — Assemblies, Slavery, and Imperial Navigation Acts",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/American-colonies"
       },
       {
         "title": "Navigation Acts — British Mercantilist Trade Controls",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Navigation-Acts"
       }
     ]
@@ -16093,13 +16093,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Pennsylvania",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "U.S. EIA Pennsylvania Natural Gas & Nuclear Profile",
         "institution": "U.S. Energy Information Administration",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.eia.gov/"
       }
     ]
@@ -16155,13 +16155,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Illinois",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "State Policy Tracker: Illinois Reproductive Rights",
         "institution": "Guttmacher Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.guttmacher.org/state-policy"
       }
     ]
@@ -16229,13 +16229,13 @@
       {
         "title": "Viceroyalty of New Spain — Colonial Administration and Silver Economy",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Viceroyalty-of-New-Spain"
       },
       {
         "title": "Mexico — Colonial Period and the Caste System",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Mexico/Expansion-of-Spanish-rule"
       }
     ]
@@ -16297,13 +16297,13 @@
       {
         "title": "Freedom in the World 2025: Denmark / Self-Governing Territories",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "OECD Arctic & Regional Governance Data",
         "institution": "OECD",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.oecd.org/"
       }
     ]
@@ -16359,13 +16359,13 @@
       {
         "title": "Freedom in the World 2025: Lithuania",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/lithuania/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database 2024",
         "institution": "Stockholm International Peace Research Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -16421,13 +16421,13 @@
       {
         "title": "Freedom in the World 2025: Latvia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/latvia/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database 2024",
         "institution": "Stockholm International Peace Research Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -16489,13 +16489,13 @@
       {
         "title": "Freedom in the World 2025: Romania",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/romania/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Liberal Democracy Index",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -16557,13 +16557,13 @@
       {
         "title": "Freedom in the World 2025: Bulgaria",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/bulgaria/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Liberal Democracy Index",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -16625,13 +16625,13 @@
       {
         "title": "Freedom in the World 2025: Croatia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/croatia/freedom-world/2025"
       },
       {
         "title": "World Economic Outlook: General Government Expenditure (Croatia)",
         "institution": "International Monetary Fund",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Data"
       }
     ]
@@ -16711,13 +16711,13 @@
       {
         "title": "Freedom in the World 2025 — Cyprus",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/cyprus/freedom-world/2025"
       },
       {
         "title": "Government Finance Statistics — Cyprus Ratio (<40% GDP)",
         "institution": "Eurostat",
-        "year": 2025,
+        "year": "2025",
         "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Government_finance_statistics"
       }
     ]
@@ -16785,13 +16785,13 @@
       {
         "title": "Sweden — Age of Greatness (1611–1718) and Fiscal-Military State",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Sweden/The-era-of-greatness-1611-1718"
       },
       {
         "title": "Great Northern War — Collapse of Swedish Baltic Hegemony",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Great-Northern-War"
       }
     ]
@@ -16871,13 +16871,13 @@
       {
         "title": "Sweden — The Age of Liberty and the Gustavian Era (1721–1809)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Sweden/The-Age-of-Liberty-1718-72"
       },
       {
         "title": "Gustav III — Constitutional Coup and Enlightened Absolutism",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Gustav-III"
       }
     ]
@@ -16969,13 +16969,13 @@
       {
         "title": "Freedom in the World 2025 — China",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/china/freedom-world/2025"
       },
       {
         "title": "Global Innovation Index 2025 — Science & Technology Clusters (Shenzhen–Hong Kong–Guangzhou)",
         "institution": "WIPO",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.wipo.int/en/web/global-innovation-index"
       }
     ]
@@ -17055,13 +17055,13 @@
       {
         "title": "Freedom in the World 2025 — China",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/china/freedom-world/2025"
       },
       {
         "title": "China Economic Update",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/china/overview"
       }
     ]
@@ -17129,13 +17129,13 @@
       {
         "title": "Austrian Empire — Metternich System and Neo-Absolutism (1804–1867)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Austrian-Empire"
       },
       {
         "title": "Klemens von Metternich — Concert of Europe and Conservative Repression",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Klemens-von-Metternich"
       }
     ]
@@ -17197,13 +17197,13 @@
       {
         "title": "Supreme Court of Canada: Bill 21 Secularism Challenge",
         "institution": "Supreme Court of Canada",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.scc-csc.ca/"
       },
       {
         "title": "Economic Freedom of North America: Canadian Provinces (Quebec)",
         "institution": "Fraser Institute",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.fraserinstitute.org/studies/economic-freedom-of-north-america"
       }
     ]
@@ -17259,13 +17259,13 @@
       {
         "title": "The Basque Economic Agreement (Concierto Económico) — Official Overview",
         "institution": "Eusko Jaurlaritza / Basque Government",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.euskadi.eus/"
       },
       {
         "title": "Regional Authority Index (RAI) — Spain Foral Communities",
         "institution": "University of North Carolina at Chapel Hill",
-        "year": 2024,
+        "year": "2024",
         "url": "https://garymarks.web.unc.edu/data/regional-authority/"
       }
     ]
@@ -17351,13 +17351,13 @@
       {
         "title": "Ireland — The Kingdom of Ireland, Penal Laws, and Protestant Ascendancy",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Ireland/The-17th-century"
       },
       {
         "title": "Penal Laws — Legal Disenfranchisement of Irish Catholics",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Penal-Laws"
       }
     ]
@@ -17437,13 +17437,13 @@
       {
         "title": "Kyivan Rus — Medieval East Slavic State",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Kyivan-Rus"
       },
       {
         "title": "Kievan Rus",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Kievan_Rus/"
       }
     ]
@@ -17517,13 +17517,13 @@
       {
         "title": "Scotland — Kingdom of Scotland and Union of 1707",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Scotland/History"
       },
       {
         "title": "Kingdom of Scotland",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Kingdom_of_Scotland"
       }
     ]
@@ -17627,13 +17627,13 @@
       {
         "title": "Freedom in the World 2025 — Oman",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/oman/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database (Oman 2024–2025)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -17737,13 +17737,13 @@
       {
         "title": "Freedom in the World 2025 — Kuwait",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/kuwait/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database (Kuwait 2024–2025)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -17859,13 +17859,13 @@
       {
         "title": "Freedom in the World 2025 — Jordan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/jordan/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database (Jordan 2024–2025)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -17975,13 +17975,13 @@
       {
         "title": "Freedom in the World 2025 — Iraq",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/iraq/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database (Iraq 2024–2025)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -18073,13 +18073,13 @@
       {
         "title": "Freedom in the World 2025 — Bangladesh",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/bangladesh/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Bangladesh",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/bangladesh"
       }
     ]
@@ -18183,13 +18183,13 @@
       {
         "title": "Freedom in the World 2025 — Tunisia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/tunisia/freedom-world/2025"
       },
       {
         "title": "V-Dem Democracy Report 2025 — Autocratization Episodes (Tunisia)",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -18299,13 +18299,13 @@
       {
         "title": "Freedom in the World 2025: Uzbekistan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/uzbekistan/freedom-world/2025"
       },
       {
         "title": "World Economic Outlook: General Government Expenditure (Uzbekistan)",
         "institution": "International Monetary Fund",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Data"
       }
     ]
@@ -18415,13 +18415,13 @@
       {
         "title": "Freedom in the World 2025: Kazakhstan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/kazakhstan/freedom-world/2025"
       },
       {
         "title": "World Report 2025: Kazakhstan",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/kazakhstan"
       }
     ]
@@ -18525,13 +18525,13 @@
       {
         "title": "Freedom in the World 2025 — Yemen",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/yemen/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Yemen",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/yemen"
       }
     ]
@@ -18647,13 +18647,13 @@
       {
         "title": "Freedom in the World 2025 — Sudan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/sudan/freedom-world/2025"
       },
       {
         "title": "Sudan Conflict Monitoring and Darfur Crisis Analysis (2025)",
         "institution": "ACLED",
-        "year": 2025,
+        "year": "2025",
         "url": "https://acleddata.com/region/africa/"
       }
     ]
@@ -18751,13 +18751,13 @@
       {
         "title": "Freedom in the World 2025 — Somalia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/somalia/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Somalia",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/somalia"
       }
     ]
@@ -18843,13 +18843,13 @@
       {
         "title": "Freedom in the World 2025 — Maldives",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/maldives/freedom-world/2025"
       },
       {
         "title": "Maldives Development Update",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/maldives/overview"
       }
     ]
@@ -18959,13 +18959,13 @@
       {
         "title": "Freedom in the World 2025: Azerbaijan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/azerbaijan/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database 2024",
         "institution": "Stockholm International Peace Research Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -19045,13 +19045,13 @@
       {
         "title": "Freedom in the World 2025: Bosnia and Herzegovina",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/bosnia-and-herzegovina/freedom-world/2025"
       },
       {
         "title": "World Economic Outlook: General Government Expenditure (Bosnia and Herzegovina)",
         "institution": "International Monetary Fund",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Data"
       }
     ]
@@ -19131,13 +19131,13 @@
       {
         "title": "Freedom in the World 2025: Kosovo",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/kosovo/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Western Balkans",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -19241,13 +19241,13 @@
       {
         "title": "Freedom in the World 2025 — Laos",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/laos/freedom-world/2025"
       },
       {
         "title": "Lao Economic Monitor",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/lao/overview"
       }
     ]
@@ -19339,13 +19339,13 @@
       {
         "title": "Freedom in the World 2025 — Cambodia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/cambodia/freedom-world/2025"
       },
       {
         "title": "2025 Index of Economic Freedom — Cambodia",
         "institution": "The Heritage Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.heritage.org/index/pages/country-pages/cambodia"
       }
     ]
@@ -19425,13 +19425,13 @@
       {
         "title": "Freedom in the World 2025 — Brunei",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/brunei/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database — Brunei",
         "institution": "Stockholm International Peace Research Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -19511,13 +19511,13 @@
       {
         "title": "Freedom in the World 2025: Kyrgyzstan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/kyrgyzstan/freedom-world/2025"
       },
       {
         "title": "World Report 2025: Kyrgyzstan",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/kyrgyzstan"
       }
     ]
@@ -19627,13 +19627,13 @@
       {
         "title": "Freedom in the World 2025: Tajikistan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/tajikistan/freedom-world/2025"
       },
       {
         "title": "World Report 2025: Tajikistan",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/tajikistan"
       }
     ]
@@ -19695,13 +19695,13 @@
       {
         "title": "Freedom in the World 2025 — Timor-Leste",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/timor-leste/freedom-world/2025"
       },
       {
         "title": "Timor-Leste Economic Report",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/timorleste/overview"
       }
     ]
@@ -19811,13 +19811,13 @@
       {
         "title": "Freedom in the World 2025 — Ethiopia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/ethiopia/freedom-world/2025"
       },
       {
         "title": "IMF Executive Board Approves Four-Year Extended Credit Facility for Ethiopia",
         "institution": "International Monetary Fund",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.imf.org/en/Countries/ETH"
       }
     ]
@@ -19909,13 +19909,13 @@
       {
         "title": "Freedom in the World 2025 — Democratic Republic of the Congo",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/democratic-republic-congo/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Democratic Republic of the Congo",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/democratic-republic-congo"
       }
     ]
@@ -19995,13 +19995,13 @@
       {
         "title": "Freedom in the World 2025 — Kenya",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/kenya/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Kenya",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/kenya"
       }
     ]
@@ -20069,13 +20069,13 @@
       {
         "title": "Freedom in the World 2025 — Ghana",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/ghana/freedom-world/2025"
       },
       {
         "title": "Ghana Extended Credit Facility Reviews and Debt Restructuring (2025)",
         "institution": "International Monetary Fund",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/GHA"
       }
     ]
@@ -20179,13 +20179,13 @@
       {
         "title": "Freedom in the World 2025 — Angola",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/angola/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Angola",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/angola"
       }
     ]
@@ -20271,13 +20271,13 @@
       {
         "title": "Freedom in the World 2025 — Mozambique",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/mozambique/freedom-world/2025"
       },
       {
         "title": "Mozambique Post-Election Crackdown and Political Killings (2025)",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/mozambique"
       }
     ]
@@ -20381,13 +20381,13 @@
       {
         "title": "Freedom in the World 2025 — Rwanda",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/rwanda/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Rwanda",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/rwanda"
       }
     ]
@@ -20473,13 +20473,13 @@
       {
         "title": "Freedom in the World 2025 — Zimbabwe",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/zimbabwe/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Zimbabwe",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/zimbabwe"
       }
     ]
@@ -20559,13 +20559,13 @@
       {
         "title": "Ethiopia — Solomonic Dynasty and Empire",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Ethiopia/History"
       },
       {
         "title": "Ethiopian Empire",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
       }
     ]
@@ -20621,13 +20621,13 @@
       {
         "title": "Freedom in the World 2025 — Cabo Verde",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/cabo-verde/freedom-world/2025"
       },
       {
         "title": "Cabo Verde Country Overview and Economic Data",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/caboverde"
       }
     ]
@@ -20719,13 +20719,13 @@
       {
         "title": "Freedom in the World 2025 — Tanzania",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/tanzania/freedom-world/2025"
       },
       {
         "title": "Tanzania: Election Crackdown and Killings of Protesters (2025)",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/tanzania"
       }
     ]
@@ -20805,13 +20805,13 @@
       {
         "title": "Freedom in the World 2025 — Côte d'Ivoire",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/cote-divoire/freedom-world/2025"
       },
       {
         "title": "Côte d'Ivoire Economic Overview and IMF Engagement",
         "institution": "International Monetary Fund",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/CIV"
       }
     ]
@@ -20903,13 +20903,13 @@
       {
         "title": "Freedom in the World 2025 — Cameroon",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/cameroon/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Cameroon",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/cameroon"
       }
     ]
@@ -21025,13 +21025,13 @@
       {
         "title": "Freedom in the World 2025: Turkmenistan",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/turkmenistan/freedom-world/2025"
       },
       {
         "title": "World Report 2025: Turkmenistan",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/turkmenistan"
       }
     ]
@@ -21111,13 +21111,13 @@
       {
         "title": "Freedom in the World 2025 — Malta",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/malta/freedom-world/2025"
       },
       {
         "title": "SIPRI Military Expenditure Database — Malta (2024–2025)",
         "institution": "Stockholm International Peace Research Institute (SIPRI)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.sipri.org/databases/milex"
       }
     ]
@@ -21197,13 +21197,13 @@
       {
         "title": "Freedom in the World 2025: Moldova",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/moldova/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Liberal Democracy Index",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -21271,13 +21271,13 @@
       {
         "title": "Freedom in the World 2025: Montenegro",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/montenegro/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Western Balkans",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -21351,13 +21351,13 @@
       {
         "title": "Freedom in the World 2025: North Macedonia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/north-macedonia/freedom-world/2025"
       },
       {
         "title": "Democracy Report 2025: Western Balkans",
         "institution": "V-Dem Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://v-dem.net/publications/democracy-reports/"
       }
     ]
@@ -21431,13 +21431,13 @@
       {
         "title": "Tsardom of Bulgaria",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Kingdom_of_Bulgaria"
       },
       {
         "title": "Bulgaria — Independence to World War II",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Bulgaria/Independent-Bulgaria"
       }
     ]
@@ -21499,13 +21499,13 @@
       {
         "title": "Freedom in the World 2025: Jamaica (80/100, Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "SIPRI Military Expenditure Database: Jamaica (~0.5%–0.7% GDP)",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://milex.sipri.org/sipri"
       }
     ]
@@ -21579,13 +21579,13 @@
       {
         "title": "Freedom in the World 2025: Guyana (74/100, Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "SIPRI Military Expenditure Trends: Guyana Surge",
         "institution": "SIPRI",
-        "year": 2025,
+        "year": "2025",
         "url": "https://milex.sipri.org/sipri"
       }
     ]
@@ -21641,13 +21641,13 @@
       {
         "title": "Freedom in the World 2025: Suriname (80/100, Free)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/report/freedom-world"
       },
       {
         "title": "IMF Extended Fund Facility Review: Suriname",
         "institution": "IMF",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Data"
       }
     ]
@@ -21715,13 +21715,13 @@
       {
         "title": "Umayyad Dynasty — History and Governance",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history"
       },
       {
         "title": "Umayyad Caliphate",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Umayyad_Caliphate/"
       }
     ]
@@ -21819,13 +21819,13 @@
       {
         "title": "First Republic of France — Reign of Terror, Directory, and Consulate",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/First-Republic-French-history"
       },
       {
         "title": "Reign of Terror — Committee of Public Safety and Revolutionary Coercion",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Reign-of-Terror"
       }
     ]
@@ -21917,13 +21917,13 @@
       {
         "title": "Polish-Lithuanian Commonwealth — Golden Liberty, Sejm, and Partitions",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Poland/The-Commonwealth-1569-1795"
       },
       {
         "title": "Liberum Veto and Noble Oligarchy in Early Modern Poland",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/liberum-veto"
       }
     ]
@@ -21997,13 +21997,13 @@
       {
         "title": "Qajar Dynasty — Governance, Foreign Concessions, and Constitutional Revolution",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Qajar-dynasty"
       },
       {
         "title": "Iran — The Qajar Period and Anglo-Russian Rivalry",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Iran/The-Qajar-dynasty"
       }
     ]
@@ -22083,13 +22083,13 @@
       {
         "title": "Kingdom of Sardinia — Piedmont, Statuto Albertino, and Cavour",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Kingdom-of-Sardinia"
       },
       {
         "title": "Camillo Benso, Count of Cavour — Liberal Reforms and Risorgimento",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Camillo-Benso-conte-di-Cavour"
       }
     ]
@@ -22163,13 +22163,13 @@
       {
         "title": "Grand Duchy of Tuscany — Medici and Habsburg-Lorraine Reformism",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Tuscany"
       },
       {
         "title": "Leopold II — The 1786 Penal Code and Tuscan Abolition of Torture",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Leopold-II-Holy-Roman-emperor"
       }
     ]
@@ -22243,13 +22243,13 @@
       {
         "title": "Bavaria — Kingdom, Constitutional Autonomy, and German Empire",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Bavaria"
       },
       {
         "title": "Zollverein — German Customs Union and Economic Integration",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Zollverein"
       }
     ]
@@ -22317,13 +22317,13 @@
       {
         "title": "Saxony — Industrialization and the Kingdom within the German Empire",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Saxony-historical-region-Europe"
       },
       {
         "title": "German Empire — Federal States and Imperial Governance (1871–1918)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Germany/The-empire-1871-1918"
       }
     ]
@@ -22391,13 +22391,13 @@
       {
         "title": "Kingdom of Naples — Bourbon Rule and Counter-Revolution",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Kingdom-of-Naples"
       },
       {
         "title": "Kingdom of the Two Sicilies — Origins in Bourbon Naples and Sicily",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Kingdom-of-the-Two-Sicilies"
       }
     ]
@@ -22489,13 +22489,13 @@
       {
         "title": "Kingdom of Italy",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Italy/The-liberal-state"
       },
       {
         "title": "Kingdom of Italy",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
       }
     ]
@@ -22557,13 +22557,13 @@
       {
         "title": "Denmark — Absolutism, Kongeloven, and the Union with Norway",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Denmark/The-era-of-absolutism"
       },
       {
         "title": "Norway — Union with Denmark (1536–1814)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Norway/Union-with-Denmark"
       }
     ]
@@ -22631,13 +22631,13 @@
       {
         "title": "Hanover — Electorate and Personal Union with Great Britain",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Hanover-historical-state-Germany"
       },
       {
         "title": "University of Göttingen — German Enlightenment Scholarship",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/University-of-Gottingen"
       }
     ]
@@ -22711,13 +22711,13 @@
       {
         "title": "Kingdom of Greece",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Kingdom_of_Greece"
       },
       {
         "title": "Greece — Modern History",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Greece/Building-the-nation-1832-1913"
       }
     ]
@@ -22889,13 +22889,13 @@
       {
         "title": "Freedom in the World 2025 — Nepal",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/nepal/freedom-world/2025"
       },
       {
         "title": "Nepal Development Update",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/nepal/overview"
       }
     ]
@@ -22951,13 +22951,13 @@
       {
         "title": "Freedom in the World 2025 — Mauritius",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/mauritius/freedom-world/2025"
       },
       {
         "title": "Mauritius Country Overview and Economic Data",
         "institution": "World Bank",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.worldbank.org/en/country/mauritius"
       }
     ]
@@ -23037,13 +23037,13 @@
       {
         "title": "Freedom in the World 2025 — Indonesia",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/indonesia/freedom-world/2025"
       },
       {
         "title": "Regional Economy & Tourism Report — Bali Province",
         "institution": "Statistics Indonesia (BPS)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://bali.bps.go.id/"
       }
     ]
@@ -23135,13 +23135,13 @@
       {
         "title": "Mauryan Empire — Ancient Indian State",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Mauryan-Empire"
       },
       {
         "title": "Maurya Empire",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Maurya_Empire/"
       }
     ]
@@ -23203,13 +23203,13 @@
       {
         "title": "Gupta Dynasty — History and Achievements",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Gupta-dynasty"
       },
       {
         "title": "Gupta Empire",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Gupta_Empire/"
       }
     ]
@@ -23319,13 +23319,13 @@
       {
         "title": "British Raj — Direct Crown Rule, Colonial Economy, and Partition",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/British-raj"
       },
       {
         "title": "Massacre of Amritsar (1919) — Colonial Coercion in British India",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Jallianwala-Bagh-Massacre"
       }
     ]
@@ -23387,13 +23387,13 @@
       {
         "title": "Nepal — Shah Unification, Rana Regime, and Constitutional History",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Nepal/History"
       },
       {
         "title": "Treaty of Sugauli — Anglo-Nepalese War Settlement (1816)",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Treaty-of-Sugauli"
       }
     ]
@@ -23485,13 +23485,13 @@
       {
         "title": "Freedom in the World 2025 — India",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/india/freedom-world/2025"
       },
       {
         "title": "State Finances: A Study of Budgets (Tamil Nadu)",
         "institution": "Reserve Bank of India",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
       }
     ]
@@ -23601,13 +23601,13 @@
       {
         "title": "Freedom in the World 2025 — India",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/india/freedom-world/2025"
       },
       {
         "title": "State Finances: A Study of Budgets (Kerala)",
         "institution": "Reserve Bank of India",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
       }
     ]
@@ -23681,13 +23681,13 @@
       {
         "title": "Freedom in the World 2025 — India",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/india/freedom-world/2025"
       },
       {
         "title": "State Finances: A Study of Budgets (Gujarat)",
         "institution": "Reserve Bank of India",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
       }
     ]
@@ -23773,13 +23773,13 @@
       {
         "title": "Freedom in the World 2025 — India",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/india/freedom-world/2025"
       },
       {
         "title": "State Finances: A Study of Budgets (Punjab)",
         "institution": "Reserve Bank of India",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
       }
     ]
@@ -23895,13 +23895,13 @@
       {
         "title": "Freedom in the World 2025 — Indian Kashmir",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/indian-kashmir/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — India (Jammu and Kashmir)",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/india"
       }
     ]
@@ -24005,13 +24005,13 @@
       {
         "title": "Freedom in the World 2025 — India",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/india/freedom-world/2025"
       },
       {
         "title": "State Finances: A Study of Budgets (West Bengal)",
         "institution": "Reserve Bank of India",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=State+Finances+%3a+A+Study+of+Budgets"
       }
     ]
@@ -24115,13 +24115,13 @@
       {
         "title": "Fidel Castro — Rule, Economy & Repression",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Fidel-Castro"
       },
       {
         "title": "Cuba — Human Rights Record (Historical Archive)",
         "institution": "Human Rights Watch",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.hrw.org/americas/cuba"
       }
     ]
@@ -24225,13 +24225,13 @@
       {
         "title": "A Decade Under Chávez: Political Intolerance and Lost Opportunities",
         "institution": "Human Rights Watch",
-        "year": 2008,
+        "year": "2008",
         "url": "https://www.hrw.org/report/2008/09/18/decade-under-chavez/political-intolerance-and-lost-opportunities-advancing-human"
       },
       {
         "title": "Hugo Chávez — Presidency & Bolivarian Revolution",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Hugo-Chavez"
       }
     ]
@@ -24317,13 +24317,13 @@
       {
         "title": "French Third Republic",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Third-Republic-French-history"
       },
       {
         "title": "French Third Republic",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/French_Third_Republic"
       }
     ]
@@ -24409,13 +24409,13 @@
       {
         "title": "Freedom in the World 2025 — Burkina Faso",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/burkina-faso/freedom-world/2025"
       },
       {
         "title": "World Report 2025 — Burkina Faso",
         "institution": "Human Rights Watch",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.hrw.org/world-report/2025/country-chapters/burkina-faso"
       }
     ]
@@ -24513,13 +24513,13 @@
       {
         "title": "New Deal",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/New-Deal"
       },
       {
         "title": "Executive Order 9066",
         "institution": "National Archives",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
       }
     ]
@@ -24611,13 +24611,13 @@
       {
         "title": "American frontier",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/American_frontier"
       },
       {
         "title": "Dawes Act (1887)",
         "institution": "National Archives",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.archives.gov/milestone-documents/dawes-act"
       }
     ]
@@ -24697,13 +24697,13 @@
       {
         "title": "Devolution in Wales — Senedd Expansion & Reserved Powers",
         "institution": "Institute for Government",
-        "year": 2026,
+        "year": "2026",
         "url": "https://www.instituteforgovernment.org.uk/explainer/devolution-wales"
       },
       {
         "title": "Senedd Election 2026 — Official Briefing & Results",
         "institution": "UK Parliament (House of Commons Library)",
-        "year": 2026,
+        "year": "2026",
         "url": "https://commonslibrary.parliament.uk/"
       }
     ]
@@ -24783,13 +24783,13 @@
       {
         "title": "Second Spanish Republic",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/place/Spain/The-Second-Republic"
       },
       {
         "title": "Second Spanish Republic",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Second_Spanish_Republic"
       }
     ]
@@ -24931,13 +24931,13 @@
       {
         "title": "Vichy France",
         "institution": "United States Holocaust Memorial Museum",
-        "year": 2024,
+        "year": "2024",
         "url": "https://encyclopedia.ushmm.org/content/en/article/vichy-france"
       },
       {
         "title": "Vichy France",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/event/Vichy-France"
       }
     ]
@@ -25035,13 +25035,13 @@
       {
         "title": "Commonwealth of England — Interregnum and the Protectorate",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Commonwealth-English-history"
       },
       {
         "title": "Oliver Cromwell — Military Rule, Ireland, and Foreign Policy",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Oliver-Cromwell"
       }
     ]
@@ -25127,13 +25127,13 @@
       {
         "title": "Hanseatic League — Organization and Trade Monopolies",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Hanseatic-League"
       },
       {
         "title": "Hanseatic League",
         "institution": "World History Encyclopedia",
-        "year": 2023,
+        "year": "2023",
         "url": "https://www.worldhistory.org/Hanseatic_League/"
       }
     ]
@@ -25189,13 +25189,13 @@
       {
         "title": "State Policy Tracker: Alabama Near-Total Abortion Ban",
         "institution": "Guttmacher Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.guttmacher.org/state-policy"
       },
       {
         "title": "2025 State Tax Competitiveness Index: Alabama",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       }
     ]
@@ -25244,13 +25244,13 @@
       {
         "title": "Freedom in the 50 States: Arizona (#1 Overall)",
         "institution": "Cato Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.freedominthe50states.org/"
       },
       {
         "title": "2025 State Tax Competitiveness Index: Arizona",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       }
     ]
@@ -25306,13 +25306,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Minnesota (Bottom 10)",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "State Policy Tracker: Minnesota Reproductive Rights Protections",
         "institution": "Guttmacher Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.guttmacher.org/state-policy"
       }
     ]
@@ -25361,13 +25361,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Oregon",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "Freedom in the 50 States: Oregon Profile",
         "institution": "Cato Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.freedominthe50states.org/"
       }
     ]
@@ -25707,13 +25707,13 @@
       {
         "title": "Flanders State of the Art — Regional Economic & Export Profile",
         "institution": "Flanders Investment & Trade",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.flandersinvestmentandtrade.com/en"
       },
       {
         "title": "Regional Authority Index (RAI) — Belgium Regions & Communities",
         "institution": "University of North Carolina at Chapel Hill",
-        "year": 2024,
+        "year": "2024",
         "url": "https://garymarks.web.unc.edu/data/regional-authority/"
       }
     ]
@@ -25793,13 +25793,13 @@
       {
         "title": "Judgment No. 192/2024 on Differentiated Autonomy (Law No. 86/2024)",
         "institution": "Corte Costituzionale della Repubblica Italiana",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.cortecostituzionale.it/"
       },
       {
         "title": "Regione del Veneto — Institutional Profile & Autonomy Agreements",
         "institution": "Regione del Veneto",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.regione.veneto.it/"
       }
     ]
@@ -25909,13 +25909,13 @@
       {
         "title": "Freedom in the World 2025 — United Arab Emirates (Dubai emirate context)",
         "institution": "Freedom House",
-        "year": 2025,
+        "year": "2025",
         "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2025"
       },
       {
         "title": "United Arab Emirates — IMF Article IV Consultation",
         "institution": "International Monetary Fund (IMF)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.imf.org/en/Countries/ARE"
       }
     ]
@@ -26057,13 +26057,13 @@
       {
         "title": "Japanese Economic Miracle (1955–1973)",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Japanese_economic_miracle"
       },
       {
         "title": "Japan — Postwar Recovery and High Growth",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/place/Japan/Economic-growth"
       }
     ]
@@ -26155,13 +26155,13 @@
       {
         "title": "White Terror (Taiwan) — Martial Law Era",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/White_Terror_(Taiwan)"
       },
       {
         "title": "Taiwan — Kuomintang Rule & Industrialization",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/place/Taiwan/The-Republic-of-China"
       }
     ]
@@ -26265,13 +26265,13 @@
       {
         "title": "Suharto — New Order & Authoritarian Rule",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Suharto"
       },
       {
         "title": "New Order (Indonesia)",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/New_Order_(Indonesia)"
       }
     ]
@@ -26357,13 +26357,13 @@
       {
         "title": "Ronald Reagan — Economic Policy, Defense & Trade",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Ronald-Reagan"
       },
       {
         "title": "Reaganomics — Fiscal & Regulatory Record",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Reaganomics"
       }
     ]
@@ -26455,13 +26455,13 @@
       {
         "title": "Articles of Confederation",
         "institution": "National Archives",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.archives.gov/milestone-documents/articles-of-confederation"
       },
       {
         "title": "Articles of Confederation",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/topic/Articles-of-Confederation"
       }
     ]
@@ -26523,13 +26523,13 @@
       {
         "title": "Charles de Gaulle — Fifth Republic Presidency",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Charles-de-Gaulle-president-of-France"
       },
       {
         "title": "French Fifth Republic",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/French_Fifth_Republic"
       }
     ]
@@ -26603,13 +26603,13 @@
       {
         "title": "Nelson Mandela — Presidency & Post-Apartheid Transition",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Nelson-Mandela"
       },
       {
         "title": "Constitution of the Republic of South Africa (1996)",
         "institution": "Government of South Africa",
-        "year": 1996,
+        "year": "1996",
         "url": "https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-1"
       }
     ]
@@ -26671,13 +26671,13 @@
       {
         "title": "National Legionary State",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/National_Legionary_State"
       },
       {
         "title": "Romania — World War II and the Iron Guard",
         "institution": "United States Holocaust Memorial Museum",
-        "year": 2024,
+        "year": "2024",
         "url": "https://encyclopedia.ushmm.org/content/en/article/romania"
       }
     ]
@@ -26745,13 +26745,13 @@
       {
         "title": "Federal State of Austria",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
       },
       {
         "title": "Engelbert Dollfuss",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Engelbert-Dollfuss"
       }
     ]
@@ -26813,13 +26813,13 @@
       {
         "title": "Dictatorship of Primo de Rivera",
         "institution": "Wikipedia",
-        "year": 2024,
+        "year": "2024",
         "url": "https://en.wikipedia.org/wiki/Dictatorship_of_Primo_de_Rivera"
       },
       {
         "title": "Miguel Primo de Rivera",
         "institution": "Encyclopaedia Britannica",
-        "year": 2024,
+        "year": "2024",
         "url": "https://www.britannica.com/biography/Miguel-Primo-de-Rivera"
       }
     ]
@@ -26868,13 +26868,13 @@
       {
         "title": "2025 State Tax Competitiveness Index: Nevada",
         "institution": "Tax Foundation",
-        "year": 2025,
+        "year": "2025",
         "url": "https://taxfoundation.org/research/all/state/2025-state-tax-competitiveness-index/"
       },
       {
         "title": "Freedom in the 50 States: Nevada Profile",
         "institution": "Cato Institute",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.freedominthe50states.org/"
       }
     ]
@@ -26923,13 +26923,13 @@
       {
         "title": "Rogernomics — Economic Reforms in New Zealand",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Rogernomics"
       },
       {
         "title": "Fourth Labour Government of New Zealand (1984–1990)",
         "institution": "Te Ara — The Encyclopedia of New Zealand",
-        "year": 2024,
+        "year": "2024",
         "url": "https://teara.govt.nz/en/labour-party"
       }
     ]
@@ -27021,13 +27021,13 @@
       {
         "title": "Dirty War — Argentine Military Junta (1976–1983)",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/event/Dirty-War"
       },
       {
         "title": "Argentina Documentation Project",
         "institution": "National Security Archive",
-        "year": 2024,
+        "year": "2024",
         "url": "https://nsarchive.gwu.edu/project/argentina-documentation-project"
       }
     ]
@@ -27131,13 +27131,13 @@
       {
         "title": "Julius Nyerere — Ujamaa & One-Party State",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Julius-Nyerere"
       },
       {
         "title": "Ujamaa — Tanzanian Collectivization",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/Ujamaa"
       }
     ]
@@ -27327,13 +27327,13 @@
       {
         "title": "Poland — Communist Rule and Solidarity",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/place/Poland/History"
       },
       {
         "title": "Solidarity and the 1981 Martial Law Crisis",
         "institution": "Wilson Center Digital Archive",
-        "year": 2024,
+        "year": "2024",
         "url": "https://digitalarchive.wilsoncenter.org/theme/polish-crisis-1980-1981"
       }
     ]
@@ -27431,13 +27431,13 @@
       {
         "title": "Samora Machel — Presidency & Civil War",
         "institution": "Encyclopædia Britannica",
-        "year": 2025,
+        "year": "2025",
         "url": "https://www.britannica.com/biography/Samora-Machel"
       },
       {
         "title": "People's Republic of Mozambique",
         "institution": "Wikipedia",
-        "year": 2025,
+        "year": "2025",
         "url": "https://en.wikipedia.org/wiki/People%27s_Republic_of_Mozambique"
       }
     ]

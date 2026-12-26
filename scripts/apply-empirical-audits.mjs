@@ -132,13 +132,22 @@ function validateEvidence(evidence, label) {
       throw new Error(`${itemLabel}.url: must start with https:// (got ${JSON.stringify(item.url)})`);
     }
     const year = item.year;
-    if (year !== undefined && (typeof year !== 'number' || !Number.isInteger(year))) {
-      throw new Error(`${itemLabel}.year: expected integer year if provided (got ${JSON.stringify(year)})`);
+    let normalizedYear;
+    if (year !== undefined) {
+      if (typeof year === 'number' && Number.isInteger(year)) {
+        normalizedYear = String(year);
+      } else if (typeof year === 'string' && /^\d{4}(?:[–-]\d{4})?$/.test(year.trim())) {
+        normalizedYear = year.trim();
+      } else {
+        throw new Error(
+          `${itemLabel}.year: expected integer year or YYYY/YYYY–YYYY string if provided (got ${JSON.stringify(year)})`
+        );
+      }
     }
     const cleaned = {
       title: item.title.trim(),
       institution: item.institution.trim(),
-      ...(year !== undefined ? { year } : {}),
+      ...(normalizedYear !== undefined ? { year: normalizedYear } : {}),
       url: item.url.trim()
     };
     return cleaned;
