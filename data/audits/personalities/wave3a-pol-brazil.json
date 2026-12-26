@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "plinio-salgado",
+    "practiceVector": {
+      "estrutura": 14.0,
+      "representacao": 14.0,
+      "poder": 86.0,
+      "imigracao": 78.0,
+      "geopolitica": 74.0,
+      "soberania": 80.0,
+      "economia": 48.0,
+      "controle": 72.0,
+      "comercio": 78.0,
+      "religiao": 6.0,
+      "moral": 7.0,
+      "ecologia": 34.0,
+      "tecnociencia": 36.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 18.0,
+      "poder": 82.0,
+      "imigracao": 76.0,
+      "geopolitica": 78.0,
+      "soberania": 82.0,
+      "economia": 54.0,
+      "controle": 74.0,
+      "comercio": 82.0,
+      "religiao": 5.0,
+      "moral": 6.0,
+      "ecologia": 36.0,
+      "tecnociencia": 34.0
+    },
+    "practiceSummary": {
+      "pt": "Liderou a Ação Integralista Brasileira (1932–1937) com milícias uniformizadas e doutrina corporativista; após o fracasso do Levante de 1938 contra o Estado Novo e o exílio, adaptou-se ao jogo partidário via PRP (1945–1965), concorreu em 1955 e apoiou a ordem conservadora pós-1964 na Câmara.",
+      "en": "Led the Brazilian Integralist Action (1932–1937) with uniformed militias and corporatist doctrine; after the failed 1938 uprising against Vargas's Estado Novo and exile, adapted to electoral politics via the PRP (1945–1965), ran for president in 1955, and backed the post-1964 conservative order in Congress."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Plínio Salgado e Ação Integralista Brasileira (AIB)",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Câmara dos Deputados — Dados Abertos e Biografia Parlamentar",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/"
+      }
+    ]
+  },
+  {
+    "id": "eneas-carneiro",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 74.0,
+      "poder": 62.0,
+      "imigracao": 64.0,
+      "geopolitica": 64.0,
+      "soberania": 86.0,
+      "economia": 64.0,
+      "controle": 70.0,
+      "comercio": 78.0,
+      "religiao": 34.0,
+      "moral": 22.0,
+      "ecologia": 26.0,
+      "tecnociencia": 76.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 78.0,
+      "poder": 58.0,
+      "imigracao": 64.0,
+      "geopolitica": 72.0,
+      "soberania": 90.0,
+      "economia": 68.0,
+      "controle": 74.0,
+      "comercio": 84.0,
+      "religiao": 34.0,
+      "moral": 22.0,
+      "ecologia": 24.0,
+      "tecnociencia": 80.0
+    },
+    "practiceSummary": {
+      "pt": "Fundou o PRONA (1989) com plataforma nacionalista, intervencionista e pró-dissuasão nuclear. Eleito deputado federal recordista em 2002 (1,57 milhão de votos), teve atuação legislativa discreta e negociou a fusão do PRONA com o PL (criando o PR) em 2006 para superar a cláusula de barreira.",
+      "en": "Founded PRONA (1989) on a nationalist, interventionist, and pro-nuclear-deterrence platform. Elected federal deputy in 2002 with a record 1.57 million votes, his legislative output was modest, and he merged PRONA with the Liberal Party (forming PR) in 2006 to clear the electoral threshold."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Biografia e Histórico Eleitoral de Enéas Carneiro",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/"
+      },
+      {
+        "title": "FGV CPDOC / DHBB — PRONA e Eleições Presidenciais (1989–1998)",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      }
+    ]
+  },
+  {
+    "id": "deodoro-da-fonseca",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 15.0,
+      "poder": 84.0,
+      "imigracao": 68.0,
+      "geopolitica": 72.0,
+      "soberania": 64.0,
+      "economia": 38.0,
+      "controle": 60.0,
+      "comercio": 58.0,
+      "religiao": 64.0,
+      "moral": 18.0,
+      "ecologia": 30.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 48.0,
+      "representacao": 42.0,
+      "poder": 68.0,
+      "imigracao": 68.0,
+      "geopolitica": 68.0,
+      "soberania": 64.0,
+      "economia": 38.0,
+      "controle": 58.0,
+      "comercio": 58.0,
+      "religiao": 62.0,
+      "moral": 18.0,
+      "ecologia": 30.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Proclamou a República (1889) e separou Igreja e Estado sob a Constituição de 1891, mas governou sob o Encilhamento e protagonizou o golpe de 3 de novembro de 1891, fechando o Congresso e decretando estado de sítio até renunciar diante da reação da Marinha.",
+      "en": "Proclaimed the Republic (1889) and separated church and state under the 1891 Constitution, yet presided over the Encilhamento crisis and staged the November 3, 1891 coup dissolving Congress and declaring a state of siege before resigning under Navy pressure."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Deodoro da Fonseca e o Golpe de 3 de Novembro de 1891",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "FGV CPDOC — Primeira República e Constituição de 1891",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/"
+      }
+    ]
+  },
+  {
+    "id": "barao-do-rio-branco",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 42.0,
+      "poder": 62.0,
+      "imigracao": 58.0,
+      "geopolitica": 52.0,
+      "soberania": 66.0,
+      "economia": 32.0,
+      "controle": 38.0,
+      "comercio": 36.0,
+      "religiao": 48.0,
+      "moral": 30.0,
+      "ecologia": 28.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 44.0,
+      "poder": 58.0,
+      "imigracao": 58.0,
+      "geopolitica": 34.0,
+      "soberania": 58.0,
+      "economia": 32.0,
+      "controle": 38.0,
+      "comercio": 36.0,
+      "religiao": 48.0,
+      "moral": 30.0,
+      "ecologia": 28.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Chanceler (1902–1912) que consolidou cerca de 900 mil km² de fronteiras por arbitramento pacífico (Palmas, Amapá, Acre), mas combinou diplomacia jurídica com o reaparelhamento naval (couraçados Minas Geraes e São Paulo) e aproximação pragmática com os EUA.",
+      "en": "Foreign Minister (1902–1912) who secured roughly 900,000 km² of borders via peaceful arbitration (Palmas, Amapá, Acre), while pairing legal diplomacy with naval modernization (dreadnoughts Minas Geraes and São Paulo) and pragmatic alignment with the United States."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Barão do Rio Branco (José Maria da Silva Paranhos Júnior)",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "FUNAG — Obras do Barão do Rio Branco e Memória Diplomática",
+        "institution": "Fundação Alexandre de Gusmão (FUNAG)",
+        "year": 2024,
+        "url": "https://www.gov.br/funag/"
+      }
+    ]
+  },
+  {
+    "id": "carlos-lacerda",
+    "practiceVector": {
+      "estrutura": 56.0,
+      "representacao": 38.0,
+      "poder": 76.0,
+      "imigracao": 64.0,
+      "geopolitica": 64.0,
+      "soberania": 52.0,
+      "economia": 38.0,
+      "controle": 36.0,
+      "comercio": 36.0,
+      "religiao": 36.0,
+      "moral": 28.0,
+      "ecologia": 28.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 54.0,
+      "representacao": 68.0,
+      "poder": 54.0,
+      "imigracao": 64.0,
+      "geopolitica": 60.0,
+      "soberania": 54.0,
+      "economia": 34.0,
+      "controle": 32.0,
+      "comercio": 34.0,
+      "religiao": 36.0,
+      "moral": 30.0,
+      "ecologia": 28.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Líder da UDN e governador da Guanabara (1960–1965) que executou grandes obras urbanas e políticas de remoção de favelas sob forte retórica moralista e liberal. Apoiou ativamente o golpe militar de 1964, mas rompeu com o regime ao articular a Frente Ampla (1966–1968), sendo cassado.",
+      "en": "UDN leader and Governor of Guanabara (1960–1965) who carried out major urban infrastructure works and favela removals under moralist, liberal rhetoric. Actively backed the 1964 military coup before breaking with the regime to form the Frente Ampla (1966–1968), losing his political rights."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Carlos Lacerda e Governo da Guanabara",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "FGV CPDOC — Quarta República, UDN e Frente Ampla",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/"
+      }
+    ]
+  },
+  {
+    "id": "mario-covas",
+    "practiceVector": {
+      "estrutura": 48.0,
+      "representacao": 84.0,
+      "poder": 56.0,
+      "imigracao": 32.0,
+      "geopolitica": 36.0,
+      "soberania": 38.0,
+      "economia": 36.0,
+      "controle": 34.0,
+      "comercio": 30.0,
+      "religiao": 54.0,
+      "moral": 50.0,
+      "ecologia": 40.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 48.0,
+      "representacao": 86.0,
+      "poder": 52.0,
+      "imigracao": 32.0,
+      "geopolitica": 36.0,
+      "soberania": 40.0,
+      "economia": 54.0,
+      "controle": 50.0,
+      "comercio": 32.0,
+      "religiao": 54.0,
+      "moral": 50.0,
+      "ecologia": 42.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Cassado pelo AI-5 (1969), líder do PMDB na Constituinte (1987–1988) e cofundador do PSDB. Como governador de SP (1995–2001), contrapôs a retórica social-democrata original com duro ajuste fiscal, privatizações (Banespa, Cesp/Eletropaulo) e concessões rodoviárias.",
+      "en": "Stripped of office under AI-5 (1969), PMDB leader in the 1987–1988 Constituent Assembly, and PSDB co-founder. As São Paulo governor (1995–2001), contrasted early social-democratic rhetoric with tough fiscal austerity, privatizations (Banespa, Cesp/Eletropaulo), and highway concessions."
+    },
+    "evidence": [
+      {
+        "title": "Senado Federal — Trajetória Parlamentar e Constituinte de Mário Covas",
+        "institution": "Senado Federal",
+        "year": 2024,
+        "url": "https://www25.senado.leg.br/"
+      },
+      {
+        "title": "FGV CPDOC / DHBB — Mário Covas e Ajuste Fiscal Paulista",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      }
+    ]
+  },
+  {
+    "id": "joao-doria",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 76.0,
+      "poder": 64.0,
+      "imigracao": 28.0,
+      "geopolitica": 36.0,
+      "soberania": 38.0,
+      "economia": 30.0,
+      "controle": 52.0,
+      "comercio": 26.0,
+      "religiao": 56.0,
+      "moral": 60.0,
+      "ecologia": 42.0,
+      "tecnociencia": 78.0
+    },
+    "rhetoricVector": {
+      "estrutura": 58.0,
+      "representacao": 78.0,
+      "poder": 44.0,
+      "imigracao": 28.0,
+      "geopolitica": 36.0,
+      "soberania": 40.0,
+      "economia": 22.0,
+      "controle": 26.0,
+      "comercio": 24.0,
+      "religiao": 56.0,
+      "moral": 62.0,
+      "ecologia": 42.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Governador de SP (2019–2022) eleito com agenda de privatizações e ajuste fiscal (PL 529/2020 e concessões ferroviárias), mas na pandemia exerceu forte dirigismo sanitário via Plano São Paulo, restrições comerciais e parceria estatal Butantan–Sinovac (CoronaVac).",
+      "en": "Governor of São Paulo (2019–2022) elected on privatization and fiscal adjustment (PL 529/2020 and rail concessions), yet during the pandemic exercised strong state intervention via Plano São Paulo commercial restrictions and the public Butantan–Sinovac CoronaVac rollout."
+    },
+    "evidence": [
+      {
+        "title": "Senado Federal — CPI da Pandemia e Depoimentos sobre CoronaVac/Butantan",
+        "institution": "Senado Federal",
+        "year": 2024,
+        "url": "https://www25.senado.leg.br/"
+      },
+      {
+        "title": "FGV IBRE — Conjuntura Fiscal dos Estados e Desestatizações",
+        "institution": "FGV IBRE",
+        "year": 2024,
+        "url": "https://portalibre.fgv.br/"
+      }
+    ]
+  },
+  {
+    "id": "sergio-moro",
+    "practiceVector": {
+      "estrutura": 46.0,
+      "representacao": 64.0,
+      "poder": 76.0,
+      "imigracao": 58.0,
+      "geopolitica": 50.0,
+      "soberania": 46.0,
+      "economia": 28.0,
+      "controle": 32.0,
+      "comercio": 36.0,
+      "religiao": 46.0,
+      "moral": 36.0,
+      "ecologia": 40.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 48.0,
+      "representacao": 80.0,
+      "poder": 58.0,
+      "imigracao": 54.0,
+      "geopolitica": 46.0,
+      "soberania": 46.0,
+      "economia": 28.0,
+      "controle": 30.0,
+      "comercio": 36.0,
+      "religiao": 48.0,
+      "moral": 40.0,
+      "ecologia": 42.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Juiz federal da Operação Lava Jato (condenações e prisões preventivas amplas posteriormente alvo de nulidade e revelações da Vaza Jato). Ministro da Justiça de Bolsonaro (2019–2020), apresentou o Pacote Anticrime; eleito senador (PR) em 2022 e mantido pelo TRE-PR em 2024.",
+      "en": "Federal judge in Operation Car Wash (broad sentences and pretrial detentions later scrutinized in Vaza Jato leaks and court annulments). As Bolsonaro's Justice Minister (2019–2020), authored the Anti-Crime Package; elected senator (PR) in 2022 and cleared by TRE-PR in 2024."
+    },
+    "evidence": [
+      {
+        "title": "Senado Federal — Perfil Legislativo e Tramitação do Pacote Anticrime",
+        "institution": "Senado Federal",
+        "year": 2025,
+        "url": "https://www25.senado.leg.br/"
+      },
+      {
+        "title": "Freedom House — Freedom in the World (Brazil Judicial & Rule of Law Context)",
+        "institution": "Freedom House",
+        "year": 2024,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      }
+    ]
+  },
+  {
+    "id": "carlos-marighella",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 22.0,
+      "poder": 78.0,
+      "imigracao": 22.0,
+      "geopolitica": 82.0,
+      "soberania": 76.0,
+      "economia": 92.0,
+      "controle": 86.0,
+      "comercio": 76.0,
+      "religiao": 84.0,
+      "moral": 68.0,
+      "ecologia": 42.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 30.0,
+      "representacao": 58.0,
+      "poder": 32.0,
+      "imigracao": 22.0,
+      "geopolitica": 52.0,
+      "soberania": 72.0,
+      "economia": 94.0,
+      "controle": 86.0,
+      "comercio": 76.0,
+      "religiao": 84.0,
+      "moral": 70.0,
+      "ecologia": 44.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Deputado constituinte pelo PCB (1946, cassado em 1948), rompeu com o partido após 1964 para fundar a Ação Libertadora Nacional (ALN) e autorar o Minimanual do Guerrilheiro Urbano, conduzindo ações armadas urbanas contra a ditadura militar até ser morto em 1969.",
+      "en": "Constituent deputy for the PCB (1946, unseated in 1948) who broke with the party after 1964 to found the National Liberating Action (ALN) and write the Minimanual of the Urban Guerrilla, leading armed urban actions against the military dictatorship until his killing in 1969."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Carlos Marighella e Ação Libertadora Nacional (ALN)",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Câmara dos Deputados — Assembleia Constituinte de 1946",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/"
+      }
+    ]
+  },
+  {
+    "id": "aldo-rebelo",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 76.0,
+      "poder": 60.0,
+      "imigracao": 60.0,
+      "geopolitica": 60.0,
+      "soberania": 74.0,
+      "economia": 46.0,
+      "controle": 62.0,
+      "comercio": 62.0,
+      "religiao": 50.0,
+      "moral": 30.0,
+      "ecologia": 20.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 78.0,
+      "poder": 56.0,
+      "imigracao": 56.0,
+      "geopolitica": 56.0,
+      "soberania": 76.0,
+      "economia": 64.0,
+      "controle": 74.0,
+      "comercio": 68.0,
+      "religiao": 54.0,
+      "moral": 42.0,
+      "ecologia": 38.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Filiado ao PCdoB por 40 anos (1977–2017), presidiu a Câmara (2005–2007) e foi ministro da Defesa de Dilma. Relatou o Novo Código Florestal (2009–2010) alinhado ao agronegócio e, em 2024, integrou a gestão Ricardo Nunes em SP, aproximando-se da direita nacionalista.",
+      "en": "Member of PCdoB for 40 years (1977–2017), Chamber President (2005–2007), and Defense Minister under Rousseff. Reported the New Forest Code (2009–2010) aligned with agribusiness and joined Mayor Ricardo Nunes's administration in São Paulo in 2024, pivoting toward nationalist conservatism."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Biografia, Presidência e Relatoria do Código Florestal",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/"
+      },
+      {
+        "title": "FGV CPDOC / DHBB — Trajetória Política de Aldo Rebelo",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      }
+    ]
+  },
+  {
+    "id": "luiz-philippe-de-orleans-e-braganca",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 72.0,
+      "poder": 62.0,
+      "imigracao": 68.0,
+      "geopolitica": 68.0,
+      "soberania": 58.0,
+      "economia": 18.0,
+      "controle": 22.0,
+      "comercio": 24.0,
+      "religiao": 24.0,
+      "moral": 22.0,
+      "ecologia": 30.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 80.0,
+      "representacao": 76.0,
+      "poder": 42.0,
+      "imigracao": 66.0,
+      "geopolitica": 66.0,
+      "soberania": 52.0,
+      "economia": 16.0,
+      "controle": 20.0,
+      "comercio": 22.0,
+      "religiao": 24.0,
+      "moral": 24.0,
+      "ecologia": 32.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Deputado federal por SP desde 2019 (eleito pelo PSL e reeleito pelo PL em 2022). Combina retórica descentralizadora e liberal clássica com voto disciplinado na bancada conservadora do PL e projetos voltados a restringir decisões monocráticas do STF.",
+      "en": "Federal deputy for São Paulo since 2019 (elected via PSL, re-elected via PL in 2022). Pairs decentralizing classical-liberal rhetoric with disciplined voting inside the conservative PL caucus and bills aimed at curbing unilateral Supreme Court (STF) rulings."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Dados Abertos e Votações Nominais",
+        "institution": "Câmara dos Deputados",
+        "year": 2025,
+        "url": "https://dadosabertos.camara.leg.br/"
+      },
+      {
+        "title": "TSE — Resultados Eleitorais (2018 e 2022)",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      }
+    ]
+  },
+  {
+    "id": "eduardo-paes",
+    "practiceVector": {
+      "estrutura": 64.0,
+      "representacao": 80.0,
+      "poder": 62.0,
+      "imigracao": 26.0,
+      "geopolitica": 36.0,
+      "soberania": 42.0,
+      "economia": 54.0,
+      "controle": 52.0,
+      "comercio": 38.0,
+      "religiao": 54.0,
+      "moral": 68.0,
+      "ecologia": 52.0,
+      "tecnociencia": 56.0
+    },
+    "rhetoricVector": {
+      "estrutura": 62.0,
+      "representacao": 80.0,
+      "poder": 58.0,
+      "imigracao": 26.0,
+      "geopolitica": 36.0,
+      "soberania": 42.0,
+      "economia": 42.0,
+      "controle": 46.0,
+      "comercio": 36.0,
+      "religiao": 54.0,
+      "moral": 70.0,
+      "ecologia": 56.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Prefeito do Rio de Janeiro em múltiplos mandatos (PSD/ex-MDB). Articulou grandes PPPs e concessões olímpicas (Porto Maravilha, BRTs, VLT), porém apoiou-se fortemente em financiamento de bancos públicos (BNDES/Caixa) e em alianças pragmáticas amplas do centro à esquerda.",
+      "en": "Multi-term Mayor of Rio de Janeiro (PSD/former MDB). Executed major Olympic-era PPPs and concessions (Porto Maravilha, BRTs, VLT), while relying heavily on public bank financing (BNDES/Caixa) and broad pragmatic coalitions spanning center to center-left."
+    },
+    "evidence": [
+      {
+        "title": "FGV IBRE — Avaliação de Finanças Municipais e PPPs no Rio de Janeiro",
+        "institution": "FGV IBRE",
+        "year": 2024,
+        "url": "https://portalibre.fgv.br/"
+      },
+      {
+        "title": "Câmara dos Deputados — Histórico Parlamentar e Obras de Legado Olímpico",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/"
+      }
+    ]
+  },
+  {
+    "id": "janio-quadros",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 44.0,
+      "poder": 82.0,
+      "imigracao": 64.0,
+      "geopolitica": 40.0,
+      "soberania": 68.0,
+      "economia": 48.0,
+      "controle": 66.0,
+      "comercio": 58.0,
+      "religiao": 34.0,
+      "moral": 12.0,
+      "ecologia": 26.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 68.0,
+      "poder": 72.0,
+      "imigracao": 64.0,
+      "geopolitica": 44.0,
+      "soberania": 52.0,
+      "economia": 44.0,
+      "controle": 58.0,
+      "comercio": 56.0,
+      "religiao": 34.0,
+      "moral": 14.0,
+      "ecologia": 26.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente em 1961 eleito sob campanha moralista ('vassourinha'). Emitiu decretos erráticos proibindo biquínis e lança-perfume, adotou a Política Externa Independente (condecorando Che Guevara) e renunciou após sete meses em manobra fracassada para retornar com plenos poderes.",
+      "en": "President in 1961 elected on a moralist anti-corruption campaign. Issued erratic decrees banning bikinis and lança-perfume, pursued the Independent Foreign Policy (decorating Che Guevara), and resigned after seven months in a failed bid to return with expanded powers."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Jânio Quadros e Política Externa Independente",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Britannica — Jânio Quadros (President of Brazil)",
+        "institution": "Encyclopædia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "aecio-neves",
+    "practiceVector": {
+      "estrutura": 48.0,
+      "representacao": 82.0,
+      "poder": 54.0,
+      "imigracao": 38.0,
+      "geopolitica": 40.0,
+      "soberania": 38.0,
+      "economia": 44.0,
+      "controle": 42.0,
+      "comercio": 30.0,
+      "religiao": 48.0,
+      "moral": 54.0,
+      "ecologia": 40.0,
+      "tecnociencia": 66.0
+    },
+    "rhetoricVector": {
+      "estrutura": 50.0,
+      "representacao": 86.0,
+      "poder": 50.0,
+      "imigracao": 38.0,
+      "geopolitica": 40.0,
+      "soberania": 36.0,
+      "economia": 30.0,
+      "controle": 28.0,
+      "comercio": 26.0,
+      "religiao": 48.0,
+      "moral": 54.0,
+      "ecologia": 42.0,
+      "tecnociencia": 68.0
+    },
+    "practiceSummary": {
+      "pt": "Governador de MG (2003–2010), promoveu o 'Choque de Gestão' e equilíbrio fiscal inicial, mas enfrentou controvérsias sobre dívida estadual e despesas futuras. Candidato presidencial do PSDB em 2014 e atual deputado federal, combina retórica reformista liberal com articulação tradicional de coalizão.",
+      "en": "Governor of Minas Gerais (2003–2010) who launched the 'Management Shock' fiscal program, though critics later contested resulting state debt dynamics. 2014 PSDB presidential runner-up and federal deputy combining reformist liberal rhetoric with traditional coalition bargaining."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Dados Abertos e Votações de Aécio Neves",
+        "institution": "Câmara dos Deputados",
+        "year": 2025,
+        "url": "https://dadosabertos.camara.leg.br/"
+      },
+      {
+        "title": "FGV CPDOC / DHBB — Aécio Neves e Governo de Minas Gerais",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      }
+    ]
+  },
+  {
+    "id": "cabo-daciolo",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 76.0,
+      "poder": 56.0,
+      "imigracao": 72.0,
+      "geopolitica": 56.0,
+      "soberania": 78.0,
+      "economia": 66.0,
+      "controle": 70.0,
+      "comercio": 76.0,
+      "religiao": 8.0,
+      "moral": 10.0,
+      "ecologia": 50.0,
+      "tecnociencia": 28.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 78.0,
+      "poder": 52.0,
+      "imigracao": 74.0,
+      "geopolitica": 56.0,
+      "soberania": 82.0,
+      "economia": 72.0,
+      "controle": 74.0,
+      "comercio": 80.0,
+      "religiao": 5.0,
+      "moral": 10.0,
+      "ecologia": 52.0,
+      "tecnociencia": 26.0
+    },
+    "practiceSummary": {
+      "pt": "Líder da greve dos bombeiros do RJ (2011), foi eleito deputado federal pelo PSOL (2014), mas foi expulso em 2015 após propor PEC substituindo 'povo' por 'Deus' na Constituição e defender policiais. Concorreu à Presidência em 2018 (Patriota) com 1,34 milhão de votos e pauta teoconservadora nacionalista.",
+      "en": "Leader of the 2011 Rio firefighters' strike, elected federal deputy via PSOL (2014) before being expelled in 2015 after proposing a constitutional amendment replacing 'people' with 'God' and defending indicted officers. Ran for president in 2018 (Patriota), winning 1.34 million votes on a nationalist religious platform."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Biografia e Propostas de Cabo Daciolo",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/"
+      },
+      {
+        "title": "TSE — Resultados da Eleição Presidencial de 2018",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      }
+    ]
+  },
+  {
+    "id": "henrique-meirelles",
+    "practiceVector": {
+      "estrutura": 40.0,
+      "representacao": 82.0,
+      "poder": 48.0,
+      "imigracao": 38.0,
+      "geopolitica": 38.0,
+      "soberania": 30.0,
+      "economia": 24.0,
+      "controle": 24.0,
+      "comercio": 28.0,
+      "religiao": 52.0,
+      "moral": 52.0,
+      "ecologia": 38.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 40.0,
+      "representacao": 84.0,
+      "poder": 48.0,
+      "imigracao": 38.0,
+      "geopolitica": 38.0,
+      "soberania": 30.0,
+      "economia": 24.0,
+      "controle": 22.0,
+      "comercio": 20.0,
+      "religiao": 52.0,
+      "moral": 52.0,
+      "ecologia": 38.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Banco Central sob Lula (2003–2010), mantendo metas de inflação e juros ortodoxos durante a expansão de crédito. Como ministro da Fazenda de Temer (2016–2018), foi o arquiteto da EC 95/2016 (Teto de Gastos) e da agenda fiscal pró-mercado.",
+      "en": "Central Bank president under Lula (2003–2010), maintaining orthodox inflation targeting alongside rapid credit expansion. As Temer's Finance Minister (2016–2018), architected Constitutional Amendment 95/2016 (spending cap) and a pro-market fiscal consolidation agenda."
+    },
+    "evidence": [
+      {
+        "title": "FGV IBRE — Política Fiscal, Banco Central e Emenda Constitucional 95",
+        "institution": "FGV IBRE",
+        "year": 2024,
+        "url": "https://portalibre.fgv.br/"
+      },
+      {
+        "title": "FGV CPDOC / DHBB — Henrique Meirelles e Governo Michel Temer",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      }
+    ]
+  },
+  {
+    "id": "cleitinho-azevedo",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 72.0,
+      "poder": 62.0,
+      "imigracao": 64.0,
+      "geopolitica": 48.0,
+      "soberania": 52.0,
+      "economia": 46.0,
+      "controle": 44.0,
+      "comercio": 54.0,
+      "religiao": 24.0,
+      "moral": 20.0,
+      "ecologia": 40.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 62.0,
+      "representacao": 74.0,
+      "poder": 60.0,
+      "imigracao": 66.0,
+      "geopolitica": 48.0,
+      "soberania": 54.0,
+      "economia": 36.0,
+      "controle": 38.0,
+      "comercio": 52.0,
+      "religiao": 24.0,
+      "moral": 20.0,
+      "ecologia": 40.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Eleito senador por MG em 2022 com 4,26 milhões de votos (41,5%), projetou-se com retórica populista antissistema e fiscalização de serviços públicos. No Senado (Republicanos), vota em alinhamento majoritário com a oposição conservadora e pautas de costumes.",
+      "en": "Elected senator for Minas Gerais in 2022 with 4.26 million votes (41.5%), building his brand on populist anti-establishment rhetoric and public-service oversight. In the Senate (Republicanos), votes predominantly with the conservative opposition and traditional-values caucuses."
+    },
+    "evidence": [
+      {
+        "title": "Senado Federal — Votações Nominais e Mandato de Cleitinho Azevedo",
+        "institution": "Senado Federal",
+        "year": 2025,
+        "url": "https://www25.senado.leg.br/"
+      },
+      {
+        "title": "TSE — Resultados Oficiais das Eleições de 2022 em Minas Gerais",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      }
+    ]
+  },
+  {
+    "id": "eduardo-campos",
+    "practiceVector": {
+      "estrutura": 66.0,
+      "representacao": 88.0,
+      "poder": 62.0,
+      "imigracao": 34.0,
+      "geopolitica": 42.0,
+      "soberania": 44.0,
+      "economia": 50.0,
+      "controle": 48.0,
+      "comercio": 38.0,
+      "religiao": 50.0,
+      "moral": 48.0,
+      "ecologia": 34.0,
+      "tecnociencia": 74.0
+    },
+    "rhetoricVector": {
+      "estrutura": 66.0,
+      "representacao": 90.0,
+      "poder": 46.0,
+      "imigracao": 34.0,
+      "geopolitica": 40.0,
+      "soberania": 44.0,
+      "economia": 62.0,
+      "controle": 56.0,
+      "comercio": 40.0,
+      "religiao": 50.0,
+      "moral": 48.0,
+      "ecologia": 38.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Governador de PE (2007–2014) e líder do PSB. Combinou herança socialista e discurso de 'Nova Política' (candidato em 2014 antes do acidente aéreo fatal) com forte investimento industrial em Suape, gestão por metas e policiamento rigoroso via Pacto pela Vida.",
+      "en": "Governor of Pernambuco (2007–2014) and PSB leader. Blended socialist heritage and 'New Politics' rhetoric (2014 presidential candidate before his fatal plane crash) with major industrial incentives at Suape, results-based management, and strict policing via Pacto pela Vida."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Eduardo Campos e PSB",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Câmara dos Deputados — Histórico Parlamentar e Ministério de C&T",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/"
+      }
+    ]
+  },
+  {
+    "id": "rafael-fonteles",
+    "practiceVector": {
+      "estrutura": 52.0,
+      "representacao": 80.0,
+      "poder": 60.0,
+      "imigracao": 34.0,
+      "geopolitica": 40.0,
+      "soberania": 42.0,
+      "economia": 48.0,
+      "controle": 46.0,
+      "comercio": 32.0,
+      "religiao": 56.0,
+      "moral": 56.0,
+      "ecologia": 46.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 52.0,
+      "representacao": 80.0,
+      "poder": 58.0,
+      "imigracao": 34.0,
+      "geopolitica": 40.0,
+      "soberania": 44.0,
+      "economia": 64.0,
+      "controle": 60.0,
+      "comercio": 48.0,
+      "religiao": 56.0,
+      "moral": 56.0,
+      "ecologia": 52.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Ex-secretário da Fazenda e governador do Piauí (PT) desde 2023. Embora filiado ao PT, destaca-se pela disciplina fiscal (notas Capag A/B), uso de PPPs via Investe Piauí e agressiva atração de capital externo para megaprojetos de hidrogênio verde na ZPE de Parnaíba.",
+      "en": "Former Finance Secretary and Governor of Piauí (PT) since 2023. Despite PT affiliation, stands out for fiscal discipline (Capag A/B ratings), PPPs via Investe Piauí, and aggressive foreign-capital attraction for green-hydrogen megaprojects at the Parnaíba EPZ."
+    },
+    "evidence": [
+      {
+        "title": "FGV IBRE — Contas Estaduais e Indicadores de Capacidade de Pagamento (Capag)",
+        "institution": "FGV IBRE",
+        "year": 2025,
+        "url": "https://portalibre.fgv.br/"
+      },
+      {
+        "title": "TSE — Eleições Estaduais de 2022 (Piauí)",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      }
+    ]
+  },
+  {
+    "id": "marina-silva",
+    "practiceVector": {
+      "estrutura": 63.0,
+      "representacao": 88.5,
+      "poder": 34.0,
+      "imigracao": 28.0,
+      "geopolitica": 22.0,
+      "soberania": 33.0,
+      "economia": 56.0,
+      "controle": 60.0,
+      "comercio": 46.0,
+      "religiao": 44.0,
+      "moral": 45.0,
+      "ecologia": 89.0,
+      "tecnociencia": 36.0
+    },
+    "rhetoricVector": {
+      "estrutura": 63.0,
+      "representacao": 89.0,
+      "poder": 32.0,
+      "imigracao": 28.0,
+      "geopolitica": 22.0,
+      "soberania": 30.0,
+      "economia": 58.0,
+      "controle": 62.0,
+      "comercio": 48.0,
+      "religiao": 44.0,
+      "moral": 44.0,
+      "ecologia": 93.0,
+      "tecnociencia": 34.0
+    },
+    "practiceSummary": {
+      "pt": "Ministra do Meio Ambiente em Lula I/II e novamente em Lula III (desde 2023), combina preservação ambiental rigorosa e diplomacia climática multilateral com perfil evangélico moderado em costumes. No governo Lula III, manteve o cargo mesmo após tensões com a ala desenvolvimentista e o aval técnico do Ibama em outubro de 2025 para pesquisa petrolífera na Foz do Amazonas.",
+      "en": "Environment Minister in Lula I/II and again in Lula III (since 2023), combining strict environmental preservation and multilateral climate diplomacy with a moderate evangelical stance on social issues. Remained in Lula III despite tensions with the developmentalist wing and Ibama's October 2025 technical license for exploratory oil drilling in the Foz do Amazonas."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Marina Silva e Políticas Ambientais Federais",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Câmara dos Deputados — Debates sobre Licenciamento Ambiental e Margem Equatorial",
+        "institution": "Câmara dos Deputados",
+        "year": 2025,
+        "url": "https://www.camara.leg.br/"
+      }
+    ]
+  },
+  {
+    "id": "erika-hilton",
+    "practiceVector": {
+      "estrutura": 64.0,
+      "representacao": 86.0,
+      "poder": 20.0,
+      "imigracao": 15.0,
+      "geopolitica": 20.0,
+      "soberania": 38.0,
+      "economia": 82.0,
+      "controle": 78.0,
+      "comercio": 56.0,
+      "religiao": 88.0,
+      "moral": 96.0,
+      "ecologia": 66.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 64.0,
+      "representacao": 92.0,
+      "poder": 14.0,
+      "imigracao": 14.0,
+      "geopolitica": 20.0,
+      "soberania": 36.0,
+      "economia": 84.0,
+      "controle": 84.0,
+      "comercio": 58.0,
+      "religiao": 88.0,
+      "moral": 98.0,
+      "ecologia": 68.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Deputada federal (PSOL-SP) eleita em 2022, referência em pautas LGBT+, raciais e direitos civis. Protocolou e articulou com bancadas diversas a PEC 8/2025 pelo fim da escala 6x1, demonstrando negociação pragmática dentro do Congresso em paralelo à militância progressista.",
+      "en": "Federal deputy (PSOL-SP) elected in 2022 and a leading voice on LGBTQ+, racial, and civil-rights legislation. Authored and built broad cross-party support for PEC 8/2025 to end the 6x1 work schedule, combining radical progressive advocacy with pragmatic congressional bargaining."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — PEC 8/2025 e Dados Abertos Parlamentares",
+        "institution": "Câmara dos Deputados",
+        "year": 2025,
+        "url": "https://dadosabertos.camara.leg.br/"
+      },
+      {
+        "title": "TSE — Resultados Eleitorais de 2022 (São Paulo)",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      }
+    ]
+  },
+  {
+    "id": "tabata-amaral",
+    "practiceVector": {
+      "estrutura": 56.0,
+      "representacao": 86.0,
+      "poder": 42.0,
+      "imigracao": 32.0,
+      "geopolitica": 38.0,
+      "soberania": 36.0,
+      "economia": 40.0,
+      "controle": 40.0,
+      "comercio": 32.0,
+      "religiao": 66.0,
+      "moral": 72.0,
+      "ecologia": 50.0,
+      "tecnociencia": 74.0
+    },
+    "rhetoricVector": {
+      "estrutura": 56.0,
+      "representacao": 88.0,
+      "poder": 42.0,
+      "imigracao": 32.0,
+      "geopolitica": 38.0,
+      "soberania": 38.0,
+      "economia": 52.0,
+      "controle": 48.0,
+      "comercio": 34.0,
+      "religiao": 66.0,
+      "moral": 74.0,
+      "ecologia": 54.0,
+      "tecnociencia": 74.0
+    },
+    "practiceSummary": {
+      "pt": "Deputada federal (PSB-SP, ex-PDT) focada em educação e ciência baseada em evidências. Em 2019, desafiou a orientação fechada do PDT para votar a favor da Reforma da Previdência (PEC 6/2019), sendo suspensa e obtendo desfiliação no TSE por justa causa.",
+      "en": "Federal deputy (PSB-SP, former PDT) focused on evidence-based education and science policy. In 2019, defied PDT party whip orders to vote for the Pension Reform (PEC 6/2019), resulting in suspension and a TSE-approved departure from the party."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Votações Nominais (PEC 6/2019) e Perfil de Tabata Amaral",
+        "institution": "Câmara dos Deputados",
+        "year": 2025,
+        "url": "https://dadosabertos.camara.leg.br/"
+      },
+      {
+        "title": "TSE — Jurisprudência e Registro de Desfiliação Partidária",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      }
+    ]
+  },
+  {
+    "id": "simone-tebet",
+    "practiceVector": {
+      "estrutura": 60.0,
+      "representacao": 86.0,
+      "poder": 46.0,
+      "imigracao": 38.0,
+      "geopolitica": 40.0,
+      "soberania": 40.0,
+      "economia": 46.0,
+      "controle": 46.0,
+      "comercio": 38.0,
+      "religiao": 56.0,
+      "moral": 60.0,
+      "ecologia": 46.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 60.0,
+      "representacao": 86.0,
+      "poder": 46.0,
+      "imigracao": 38.0,
+      "geopolitica": 40.0,
+      "soberania": 40.0,
+      "economia": 38.0,
+      "controle": 42.0,
+      "comercio": 36.0,
+      "religiao": 56.0,
+      "moral": 60.0,
+      "ecologia": 56.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Ex-senadora do MDB (MS) com raízes no centro-oeste ruralista e atuação de destaque na CPI da Pandemia. Como ministra do Planejamento em Lula III (desde 2023), negociou a aprovação do Novo Arcabouço Fiscal equilibrando disciplina orçamentária e preservação de programas sociais.",
+      "en": "Former MDB senator (MS) with roots in Center-West agribusiness politics who gained prominence in the Senate's Covid inquiry. As Planning Minister in Lula III (since 2023), helped negotiate the New Fiscal Framework balancing budget discipline with social-program funding."
+    },
+    "evidence": [
+      {
+        "title": "Senado Federal — Mandato de Simone Tebet e Novo Arcabouço Fiscal",
+        "institution": "Senado Federal",
+        "year": 2025,
+        "url": "https://www25.senado.leg.br/"
+      },
+      {
+        "title": "FGV IBRE — Análise do Novo Arcabouço Fiscal Brasileiro",
+        "institution": "FGV IBRE",
+        "year": 2024,
+        "url": "https://portalibre.fgv.br/"
+      }
+    ]
+  },
+  {
+    "id": "sonia-guajajara",
+    "practiceVector": {
+      "estrutura": 76.0,
+      "representacao": 88.0,
+      "poder": 22.0,
+      "imigracao": 16.0,
+      "geopolitica": 18.0,
+      "soberania": 36.0,
+      "economia": 72.0,
+      "controle": 68.0,
+      "comercio": 58.0,
+      "religiao": 68.0,
+      "moral": 84.0,
+      "ecologia": 82.0,
+      "tecnociencia": 22.0
+    },
+    "rhetoricVector": {
+      "estrutura": 78.0,
+      "representacao": 90.0,
+      "poder": 16.0,
+      "imigracao": 16.0,
+      "geopolitica": 16.0,
+      "soberania": 38.0,
+      "economia": 82.0,
+      "controle": 74.0,
+      "comercio": 62.0,
+      "religiao": 68.0,
+      "moral": 86.0,
+      "ecologia": 92.0,
+      "tecnociencia": 18.0
+    },
+    "practiceSummary": {
+      "pt": "Primeira ministra dos Povos Indígenas do Brasil (2023–). Retomou homologações de Terras Indígenas e combate ao garimpo ilegal, mas enfrentou forte contenção institucional após a Lei 14.701/2023 (Marco Temporal) aprovada pelo Congresso e a Câmara de Conciliação do STF.",
+      "en": "Brazil's first Minister of Indigenous Peoples (2023–). Resumed indigenous-land demarcations and anti-mining enforcement, yet faced severe institutional constraints after Congress passed Law 14.701/2023 (Marco Temporal) and the STF opened a conciliation chamber."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Tramitação da Lei 14.701/2023 e MP dos Ministérios",
+        "institution": "Câmara dos Deputados",
+        "year": 2025,
+        "url": "https://www.camara.leg.br/"
+      },
+      {
+        "title": "Freedom House — Indigenous Rights & Civic Space in Brazil",
+        "institution": "Freedom House",
+        "year": 2024,
+        "url": "https://freedomhouse.org/report/freedom-world"
+      }
+    ]
+  },
+  {
+    "id": "damares-alves",
+    "practiceVector": {
+      "estrutura": 50.0,
+      "representacao": 62.0,
+      "poder": 78.0,
+      "imigracao": 72.0,
+      "geopolitica": 64.0,
+      "soberania": 60.0,
+      "economia": 28.0,
+      "controle": 36.0,
+      "comercio": 48.0,
+      "religiao": 8.0,
+      "moral": 6.0,
+      "ecologia": 36.0,
+      "tecnociencia": 40.0
+    },
+    "rhetoricVector": {
+      "estrutura": 54.0,
+      "representacao": 64.0,
+      "poder": 62.0,
+      "imigracao": 72.0,
+      "geopolitica": 64.0,
+      "soberania": 58.0,
+      "economia": 26.0,
+      "controle": 30.0,
+      "comercio": 48.0,
+      "religiao": 8.0,
+      "moral": 6.0,
+      "ecologia": 38.0,
+      "tecnociencia": 42.0
+    },
+    "practiceSummary": {
+      "pt": "Ministra da Mulher, Família e Direitos Humanos (2019–2022) e senadora (Republicanos-DF) desde 2023. Articulação constante em pautas pró-vida e autoridade familiar, liderando no Senado o PDL 3/2025 para sustar a resolução do Conanda sobre atendimento ao aborto legal.",
+      "en": "Minister of Women, Family, and Human Rights (2019–2022) and senator (Republicanos-DF) since 2023. Consistently champions pro-life and parental-authority policies, leading PDL 3/2025 in the Senate to revoke Conanda's guidelines on legal-abortion access."
+    },
+    "evidence": [
+      {
+        "title": "Senado Federal — PDL 3/2025 e Atuação de Damares Alves na CDH",
+        "institution": "Senado Federal",
+        "year": 2025,
+        "url": "https://www25.senado.leg.br/"
+      },
+      {
+        "title": "TSE — Resultados das Eleições de 2022 (Distrito Federal)",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      }
+    ]
+  },
+  {
+    "id": "ronaldo-caiado",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 64.0,
+      "poder": 78.0,
+      "imigracao": 58.0,
+      "geopolitica": 60.0,
+      "soberania": 54.0,
+      "economia": 36.0,
+      "controle": 40.0,
+      "comercio": 34.0,
+      "religiao": 28.0,
+      "moral": 16.0,
+      "ecologia": 26.0,
+      "tecnociencia": 66.0
+    },
+    "rhetoricVector": {
+      "estrutura": 58.0,
+      "representacao": 64.0,
+      "poder": 66.0,
+      "imigracao": 58.0,
+      "geopolitica": 60.0,
+      "soberania": 52.0,
+      "economia": 26.0,
+      "controle": 32.0,
+      "comercio": 30.0,
+      "religiao": 28.0,
+      "moral": 16.0,
+      "ecologia": 28.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Fundador da UDR e governador de Goiás (União Brasil) desde 2019. Priorizou policiamento ostensivo e o Batalhão Rural com forte queda de criminalidade violenta; apesar do discurso liberal ruralista, criou a contribuição estadual 'Taxa do Agro' para financiar infraestrutura viária.",
+      "en": "Founder of the ruralist UDR and Governor of Goiás (União Brasil) since 2019. Prioritized aggressive policing and the Rural Battalion, sharply cutting violent crime; despite free-market ruralist rhetoric, enacted Goiás's 'Agro Tax' levy to fund highway infrastructure."
+    },
+    "evidence": [
+      {
+        "title": "FGV CPDOC / DHBB — Ronaldo Caiado e União Democrática Ruralista (UDR)",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      },
+      {
+        "title": "Senado Federal — Histórico Parlamentar de Ronaldo Caiado",
+        "institution": "Senado Federal",
+        "year": 2024,
+        "url": "https://www25.senado.leg.br/"
+      }
+    ]
+  },
+  {
+    "id": "joao-amoedo",
+    "practiceVector": {
+      "estrutura": 66.0,
+      "representacao": 90.0,
+      "poder": 48.0,
+      "imigracao": 34.0,
+      "geopolitica": 38.0,
+      "soberania": 26.0,
+      "economia": 16.0,
+      "controle": 24.0,
+      "comercio": 10.0,
+      "religiao": 64.0,
+      "moral": 34.0,
+      "ecologia": 34.0,
+      "tecnociencia": 72.0
+    },
+    "rhetoricVector": {
+      "estrutura": 66.0,
+      "representacao": 86.0,
+      "poder": 52.0,
+      "imigracao": 34.0,
+      "geopolitica": 38.0,
+      "soberania": 26.0,
+      "economia": 12.0,
+      "controle": 22.0,
+      "comercio": 8.0,
+      "religiao": 64.0,
+      "moral": 30.0,
+      "ecologia": 32.0,
+      "tecnociencia": 72.0
+    },
+    "practiceSummary": {
+      "pt": "Cofundador e ex-presidente do Partido Novo (candidato presidencial em 2018) com agenda ultraliberal e sem fundo partidário. Em 2022, declarou voto crítico em Lula no 2º turno priorizando instituições democráticas, o que levou à sua suspensão e desfiliação do Novo.",
+      "en": "Co-founder and former president of the Novo Party (2018 presidential nominee) running an ultra-liberal, no-public-funding campaign. In 2022, pragmatically endorsed Lula in the runoff to defend democratic institutions, triggering his suspension and resignation from Novo."
+    },
+    "evidence": [
+      {
+        "title": "TSE — Registro Partidário do Novo e Eleições Presidenciais de 2018",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      },
+      {
+        "title": "FGV CPDOC — Dicionário Histórico-Biográfico e Partidos Contemporâneos",
+        "institution": "FGV CPDOC",
+        "year": 2024,
+        "url": "https://cpdoc.fgv.br/acervo/dhbb"
+      }
+    ]
+  },
+  {
+    "id": "jose-maria-eymael",
+    "practiceVector": {
+      "estrutura": 46.0,
+      "representacao": 84.0,
+      "poder": 52.0,
+      "imigracao": 42.0,
+      "geopolitica": 36.0,
+      "soberania": 48.0,
+      "economia": 54.0,
+      "controle": 52.0,
+      "comercio": 56.0,
+      "religiao": 14.0,
+      "moral": 24.0,
+      "ecologia": 48.0,
+      "tecnociencia": 40.0
+    },
+    "rhetoricVector": {
+      "estrutura": 46.0,
+      "representacao": 86.0,
+      "poder": 50.0,
+      "imigracao": 42.0,
+      "geopolitica": 36.0,
+      "soberania": 48.0,
+      "economia": 56.0,
+      "controle": 54.0,
+      "comercio": 58.0,
+      "religiao": 12.0,
+      "moral": 22.0,
+      "ecologia": 48.0,
+      "tecnociencia": 40.0
+    },
+    "practiceSummary": {
+      "pt": "Deputado federal constituinte (1987–1995), autor da emenda que incluiu 'sob a proteção de Deus' no preâmbulo da Constituição de 1988. Fundador do PSDC/DC, disputou seis eleições presidenciais (1998–2022) mantendo plataforma democrata-cristã estável e de baixa expressão eleitoral.",
+      "en": "Constituent federal deputy (1987–1995) who authored the amendment placing 'under the protection of God' in the 1988 Constitution's preamble. Founder of PSDC/DC, he contested six presidential elections (1998–2022) on a consistent, minor Christian-democratic platform."
+    },
+    "evidence": [
+      {
+        "title": "Câmara dos Deputados — Constituinte de 1988 e Emendas de José Maria Eymael",
+        "institution": "Câmara dos Deputados",
+        "year": 2024,
+        "url": "https://www.camara.leg.br/"
+      },
+      {
+        "title": "TSE — Histórico de Candidaturas Presidenciais (1998–2022)",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      }
+    ]
+  },
+  {
+    "id": "felipe-davila",
+    "practiceVector": {
+      "estrutura": 62.0,
+      "representacao": 86.0,
+      "poder": 34.0,
+      "imigracao": 36.0,
+      "geopolitica": 38.0,
+      "soberania": 32.0,
+      "economia": 16.0,
+      "controle": 18.0,
+      "comercio": 14.0,
+      "religiao": 56.0,
+      "moral": 52.0,
+      "ecologia": 40.0,
+      "tecnociencia": 78.0
+    },
+    "rhetoricVector": {
+      "estrutura": 62.0,
+      "representacao": 86.0,
+      "poder": 32.0,
+      "imigracao": 36.0,
+      "geopolitica": 38.0,
+      "soberania": 32.0,
+      "economia": 14.0,
+      "controle": 16.0,
+      "comercio": 12.0,
+      "religiao": 56.0,
+      "moral": 52.0,
+      "ecologia": 48.0,
+      "tecnociencia": 78.0
+    },
+    "practiceSummary": {
+      "pt": "Cientista político e candidato presidencial do Partido Novo em 2022. Defendeu um programa explícito de privatização de todas as estatais (incluindo a Petrobras), abertura comercial unilateral em quatro anos e adesão do Brasil à OCDE, combinado a discurso de economia verde de mercado.",
+      "en": "Political scientist and 2022 Novo Party presidential nominee. Campaigned on an explicit program to privatize all state-owned enterprises (including Petrobras), unilateral trade liberalization over four years, and OECD accession, paired with market-based green-economy rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "TSE — Plano de Governo e Resultados da Eleição Presidencial de 2022",
+        "institution": "Tribunal Superior Eleitoral (TSE)",
+        "year": 2024,
+        "url": "https://www.tse.jus.br/"
+      },
+      {
+        "title": "FGV IBRE — Debates sobre Abertura Comercial e Produtividade no Brasil",
+        "institution": "FGV IBRE",
+        "year": 2024,
+        "url": "https://portalibre.fgv.br/"
+      }
+    ]
+  }
+]

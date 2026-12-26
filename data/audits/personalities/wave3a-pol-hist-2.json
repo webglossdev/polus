@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "masaryk",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 78,
+      "poder": 36,
+      "imigracao": 42,
+      "geopolitica": 38,
+      "soberania": 34,
+      "economia": 56,
+      "controle": 50,
+      "comercio": 46,
+      "religiao": 66,
+      "moral": 58,
+      "ecologia": 46,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 86,
+      "poder": 26,
+      "imigracao": 28,
+      "geopolitica": 28,
+      "soberania": 28,
+      "economia": 58,
+      "controle": 48,
+      "comercio": 42,
+      "religiao": 70,
+      "moral": 64,
+      "ecologia": 48,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Presidiu a Primeira República da Tchecoslováquia (1918–1935) como democracia parlamentar pluralista com sufrágio feminino e alianças da Liga das Nações, mas manteve Estado unitário centralizado frente às demandas de autonomia eslovaca e sudeta e sancionou a Lei de Proteção da República (1923).",
+      "en": "Led the First Czechoslovak Republic (1918–1935) as a pluralist parliamentary democracy with women's suffrage and League of Nations alignment, yet preserved a centralized unitary state against Slovak and Sudeten autonomy demands and enacted the Law for the Protection of the Republic (1923)."
+    },
+    "evidence": [
+      {
+        "title": "Tomáš Garrigue Masaryk — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Tomas-Masaryk"
+      },
+      {
+        "title": "Czechoslovakia: First Republic (1918–1938) — V-Dem Context",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "park-chung-hee",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 82,
+      "geopolitica": 80,
+      "soberania": 64,
+      "economia": 46,
+      "controle": 82,
+      "comercio": 48,
+      "religiao": 58,
+      "moral": 14,
+      "ecologia": 28,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 30,
+      "poder": 66,
+      "imigracao": 80,
+      "geopolitica": 76,
+      "soberania": 70,
+      "economia": 52,
+      "controle": 76,
+      "comercio": 44,
+      "religiao": 56,
+      "moral": 18,
+      "ecologia": 34,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Tomou o poder no golpe militar de 1961 e instaurou a autocracia da Constituição Yushin (1972) com vigilância, tortura e execuções via KCIA. Combinou repressão severa e alistamento militar (inclusive Guerra do Vietnã) com planos quinquenais, crédito direcionado a chaebols e industrialização voltada à exportação.",
+      "en": "Seized power in the 1961 coup and imposed the Yushin Constitution (1972) dictatorship backed by KCIA surveillance, torture, and executions. Paired severe political repression and militarization (including Vietnam deployment) with Five-Year Plans, directed credit to chaebols, and export-led industrialization."
+    },
+    "evidence": [
+      {
+        "title": "Park Chung-hee — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Park-Chung-Hee"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset — South Korea",
+        "institution": "University of Rochester",
+        "year": 2024,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "samora-machel",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 14,
+      "poder": 88,
+      "imigracao": 48,
+      "geopolitica": 68,
+      "soberania": 72,
+      "economia": 92,
+      "controle": 90,
+      "comercio": 84,
+      "religiao": 88,
+      "moral": 66,
+      "ecologia": 36,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 48,
+      "poder": 54,
+      "imigracao": 28,
+      "geopolitica": 52,
+      "soberania": 80,
+      "economia": 94,
+      "controle": 90,
+      "comercio": 86,
+      "religiao": 88,
+      "moral": 74,
+      "ecologia": 42,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Primeiro presidente de Moçambique (1975–1986), comandou o regime de partido único da FRELIMO com nacionalizações amplas, campos de reeducação e a Operação Produção (1983). Combinou retórica de poder popular e igualdade de gênero com supressão de dissidência, laicização forçada e guerra civil contra a RENAMO.",
+      "en": "First president of Mozambique (1975–1986), led the one-party FRELIMO state with sweeping nationalizations, re-education camps, and Operation Production (1983). Combined people's power and gender-equality rhetoric with suppression of dissent, militant secularism, and civil war against RENAMO."
+    },
+    "evidence": [
+      {
+        "title": "Samora Machel — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Samora-Machel"
+      },
+      {
+        "title": "Mozambique Post-Independence Record — Archigos",
+        "institution": "University of Rochester",
+        "year": 2024,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "walter-ulbricht",
+    "practiceVector": {
+      "estrutura": 4,
+      "representacao": 6,
+      "poder": 96,
+      "imigracao": 86,
+      "geopolitica": 74,
+      "soberania": 58,
+      "economia": 92,
+      "controle": 94,
+      "comercio": 86,
+      "religiao": 92,
+      "moral": 40,
+      "ecologia": 18,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 40,
+      "poder": 62,
+      "imigracao": 56,
+      "geopolitica": 40,
+      "soberania": 64,
+      "economia": 94,
+      "controle": 92,
+      "comercio": 84,
+      "religiao": 90,
+      "moral": 52,
+      "ecologia": 30,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Líder stalinista da Alemanha Oriental (1949–1971), reprimiu o levante de 1953 com tanques soviéticos, ergueu o Muro de Berlim (1961) e expandiu a vigilância em massa da Stasi. Impôs economia centralmente planificada, ateísmo de Estado e forte industrialização baseada em lignito apesar do discurso de centralismo democrático.",
+      "en": "Stalinist leader of East Germany (1949–1971), crushed the 1953 uprising with Soviet tanks, built the Berlin Wall (1961), and expanded Stasi mass surveillance. Enforced central planning, state atheism, and heavy lignite industrialization despite rhetoric of democratic centralism and peace."
+    },
+    "evidence": [
+      {
+        "title": "Walter Ulbricht — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Walter-Ulbricht"
+      },
+      {
+        "title": "East Germany Institutional Indicators — V-Dem",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "ho-chi-minh",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 58,
+      "geopolitica": 84,
+      "soberania": 72,
+      "economia": 88,
+      "controle": 86,
+      "comercio": 84,
+      "religiao": 84,
+      "moral": 62,
+      "ecologia": 38,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 56,
+      "poder": 46,
+      "imigracao": 42,
+      "geopolitica": 44,
+      "soberania": 84,
+      "economia": 86,
+      "controle": 82,
+      "comercio": 80,
+      "religiao": 78,
+      "moral": 70,
+      "ecologia": 44,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Fundou a República Democrática do Vietnã em 1945 citando ideais universais de liberdade, mas consolidou um Estado marxista-leninista de partido único com censura, expurgos na reforma agrária (1953–1956) e repressão ao movimento intelectual Nhân Văn–Giai Phẩm em meio a décadas de guerra anticolonial e nacional.",
+      "en": "Founded the Democratic Republic of Vietnam in 1945 invoking universal liberty, yet built a one-party Marxist-Leninist state with censorship, violent land reform purges (1953–1956), and suppression of the Nhân Văn–Giai Phẩm movement amid decades of anti-colonial and national warfare."
+    },
+    "evidence": [
+      {
+        "title": "Ho Chi Minh — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ho-Chi-Minh"
+      },
+      {
+        "title": "Vietnam Historical Leader Record — Archigos",
+        "institution": "University of Rochester",
+        "year": 2024,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "br-ambedkar",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 86,
+      "poder": 30,
+      "imigracao": 30,
+      "geopolitica": 42,
+      "soberania": 48,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 54,
+      "religiao": 82,
+      "moral": 84,
+      "ecologia": 44,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 88,
+      "poder": 24,
+      "imigracao": 26,
+      "geopolitica": 36,
+      "soberania": 44,
+      "economia": 76,
+      "controle": 70,
+      "comercio": 54,
+      "religiao": 84,
+      "moral": 90,
+      "ecologia": 46,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Arquiteto da Constituição da Índia (1950) e ministro da Justiça, institucionalizou sufrágio universal, Estado laico, direitos fundamentais e ações afirmativas contra o sistema de castas. Defendeu socialismo de Estado moderado e direitos civis das mulheres (Hindu Code Bill) com foco em modernização e infraestrutura.",
+      "en": "Architect of India's 1950 Constitution and Law Minister, institutionalized universal suffrage, secularism, fundamental rights, and affirmative action against caste discrimination. Advocated democratic state socialism and women's legal rights (Hindu Code Bill) alongside modern infrastructure development."
+    },
+    "evidence": [
+      {
+        "title": "Bhimrao Ramji Ambedkar — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Bhimrao-Ramji-Ambedkar"
+      },
+      {
+        "title": "Constituent Assembly Debates & Constitution of India",
+        "institution": "Constitution of India Portal",
+        "year": 2024,
+        "url": "https://www.constitutionofindia.net/"
+      }
+    ]
+  },
+  {
+    "id": "thomas-sankara",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 22,
+      "poder": 76,
+      "imigracao": 32,
+      "geopolitica": 58,
+      "soberania": 78,
+      "economia": 82,
+      "controle": 72,
+      "comercio": 76,
+      "religiao": 76,
+      "moral": 72,
+      "ecologia": 74,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 58,
+      "poder": 42,
+      "imigracao": 24,
+      "geopolitica": 38,
+      "soberania": 84,
+      "economia": 84,
+      "controle": 72,
+      "comercio": 78,
+      "religiao": 78,
+      "moral": 80,
+      "ecologia": 78,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Chegou ao poder por golpe militar (1983) e governou Burkina Faso via Conselho Nacional da Revolução sem eleições competitivas, banindo greves e operando Tribunais Populares Revolucionários. Ao mesmo tempo, executou vacinação em massa, reflorestamento inédito, nacionalização da terra e reformas contra mutilação genital e casamento forçado.",
+      "en": "Took power in a 1983 military coup and ruled Burkina Faso through the National Council of the Revolution without competitive elections, banning strikes and using Popular Revolutionary Tribunals. Simultaneously executed mass vaccination, historic reforestation, land nationalization, and bans on FGM and forced marriage."
+    },
+    "evidence": [
+      {
+        "title": "Thomas Sankara — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Thomas-Sankara"
+      },
+      {
+        "title": "Burkina Faso Revolutionary Era — V-Dem Context",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "sun-yat-sen",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 40,
+      "poder": 66,
+      "imigracao": 54,
+      "geopolitica": 62,
+      "soberania": 64,
+      "economia": 66,
+      "controle": 66,
+      "comercio": 64,
+      "religiao": 66,
+      "moral": 52,
+      "ecologia": 30,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 72,
+      "poder": 42,
+      "imigracao": 40,
+      "geopolitica": 48,
+      "soberania": 56,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 62,
+      "religiao": 68,
+      "moral": 58,
+      "ecologia": 34,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Liderou a queda da dinastia Qing em 1911 e formulou os Três Princípios do Povo com retórica republicana democrática. Na prática tardia (1923–1925), reorganizou o Kuomintang em moldes leninistas de partido único sob tutela política em Guangzhou, aliando-se à URSS e priorizando ferrovias e modernização industrial.",
+      "en": "Led the 1911 collapse of the Qing dynasty and articulated the Three Principles of the People with democratic republican rhetoric. In late practice (1923–1925), reorganized the Kuomintang as a Leninist-style single-party movement under political tutelage in Guangzhou, accepting Soviet aid and prioritizing industrial modernization."
+    },
+    "evidence": [
+      {
+        "title": "Sun Yat-sen — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Sun-Yat-sen"
+      },
+      {
+        "title": "The Xinhai Revolution & Sun Yat-sen — Office of the Historian",
+        "institution": "U.S. Department of State",
+        "year": 2024,
+        "url": "https://history.state.gov/milestones/1899-1913/chinese-rev"
+      }
+    ]
+  },
+  {
+    "id": "simon-bolivar",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 22,
+      "poder": 72,
+      "imigracao": 46,
+      "geopolitica": 82,
+      "soberania": 58,
+      "economia": 56,
+      "controle": 62,
+      "comercio": 54,
+      "religiao": 36,
+      "moral": 46,
+      "ecologia": 38,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 58,
+      "poder": 40,
+      "imigracao": 32,
+      "geopolitica": 62,
+      "soberania": 42,
+      "economia": 58,
+      "controle": 56,
+      "comercio": 48,
+      "religiao": 48,
+      "moral": 62,
+      "ecologia": 40,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Liderou as guerras de independência sul-americanas (incluindo o Decreto de Guerra à Morte de 1813), rejeitou o federalismo em favor da Grã-Colômbia centralizada e assumiu a ditadura em 1828. Embora pregasse republicanismo constitucional, integração continental e abolição, governou por decretos militares e fez concessões pragmáticas à Igreja.",
+      "en": "Led South American wars of independence (including the 1813 Decree of War to the Death), rejected federalism in favor of centralized Gran Colombia, and assumed dictatorship in 1828. Despite rhetoric of constitutional republicanism, continental unity, and abolition, he governed through military decrees and pragmatic accords with the Church."
+    },
+    "evidence": [
+      {
+        "title": "Simón Bolívar — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Simon-Bolivar"
+      },
+      {
+        "title": "Gran Colombia & Bolívar Dictatorship (1828) — Library of Congress",
+        "institution": "Library of Congress",
+        "year": 2024,
+        "url": "https://www.loc.gov/item/2021667972/"
+      }
+    ]
+  },
+  {
+    "id": "francisco-franco",
+    "practiceVector": {
+      "estrutura": 4,
+      "representacao": 4,
+      "poder": 94,
+      "imigracao": 88,
+      "geopolitica": 74,
+      "soberania": 72,
+      "economia": 40,
+      "controle": 68,
+      "comercio": 66,
+      "religiao": 6,
+      "moral": 4,
+      "ecologia": 28,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 6,
+      "representacao": 18,
+      "poder": 74,
+      "imigracao": 86,
+      "geopolitica": 66,
+      "soberania": 76,
+      "economia": 42,
+      "controle": 70,
+      "comercio": 68,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 32,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Venceu a Guerra Civil Espanhola com apoio fascista e governou como ditador absoluto (1939–1975) com partido único, censura, prisões políticas, supressão de línguas regionais e nacional-catolicismo oficial. Abandonou a autarquia corporativista de 1939–1959 ao adotar o Plano de Estabilização tecnocrático pró-mercado.",
+      "en": "Won the Spanish Civil War with fascist backing and ruled as absolute dictator (1939–1975) via a single party, censorship, political prisons, suppression of regional languages, and official National Catholicism. Pivoted away from 1939–1959 corporatist autarky with the technocratic market-opening Stabilization Plan."
+    },
+    "evidence": [
+      {
+        "title": "Francisco Franco — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Francisco-Franco"
+      },
+      {
+        "title": "Spain Francoist Regime Data — V-Dem Institute",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "john-f-kennedy",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 76,
+      "poder": 52,
+      "imigracao": 36,
+      "geopolitica": 68,
+      "soberania": 42,
+      "economia": 46,
+      "controle": 56,
+      "comercio": 34,
+      "religiao": 72,
+      "moral": 58,
+      "ecologia": 40,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 28,
+      "geopolitica": 48,
+      "soberania": 38,
+      "economia": 50,
+      "controle": 56,
+      "comercio": 30,
+      "religiao": 76,
+      "moral": 68,
+      "ecologia": 44,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Exerceu presidência democrática liberal com avanço gradual em direitos civis, corte tarifário (Trade Expansion Act de 1962), tratado nuclear de 1963 e lançamento do programa Apollo. Contudo, autorizou operações secretas (Baía dos Porcos), grampos do FBI contra líderes civis e ampliou conselheiros militares no Vietnã.",
+      "en": "Led a liberal democratic presidency marked by gradual civil rights federalization, tariff cuts (Trade Expansion Act of 1962), the 1963 Test Ban Treaty, and the Apollo Moon program. Yet he authorized covert operations (Bay of Pigs), FBI wiretapping, and expanded U.S. military advisory involvement in Vietnam."
+    },
+    "evidence": [
+      {
+        "title": "John F. Kennedy — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/John-F-Kennedy"
+      },
+      {
+        "title": "Life in Brief — JFK Presidential Library",
+        "institution": "JFK Library",
+        "year": 2024,
+        "url": "https://www.jfklibrary.org/learn/about-jfk/life-of-john-f-kennedy"
+      }
+    ]
+  },
+  {
+    "id": "george-washington",
+    "practiceVector": {
+      "estrutura": 42,
+      "representacao": 66,
+      "poder": 56,
+      "imigracao": 46,
+      "geopolitica": 50,
+      "soberania": 68,
+      "economia": 36,
+      "controle": 44,
+      "comercio": 54,
+      "religiao": 66,
+      "moral": 30,
+      "ecologia": 46,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 76,
+      "poder": 34,
+      "imigracao": 36,
+      "geopolitica": 38,
+      "soberania": 74,
+      "economia": 36,
+      "controle": 40,
+      "comercio": 48,
+      "religiao": 72,
+      "moral": 38,
+      "ecologia": 48,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Consolidou o precedente constitucional de dois mandatos, a neutralidade externa e o plano financeiro federalista de Hamilton, reprimindo a Rebelião do Uísque. Apesar da retórica de liberdade republicana, manteve mais de 300 pessoas escravizadas em Mount Vernon (alforriadas apenas em testamento) e sancionou a Lei do Escravo Fugitivo de 1793.",
+      "en": "Established the two-term constitutional precedent, foreign neutrality, and Hamilton's federalist fiscal plan while suppressing the Whiskey Rebellion. Despite republican liberty rhetoric, he enslaved over 300 people at Mount Vernon (freed only in his will) and signed the Fugitive Slave Act of 1793."
+    },
+    "evidence": [
+      {
+        "title": "George Washington & Slavery — Mount Vernon",
+        "institution": "George Washington's Mount Vernon",
+        "year": 2024,
+        "url": "https://www.mountvernon.org/george-washington/slavery/"
+      },
+      {
+        "title": "George Washington — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/George-Washington"
+      }
+    ]
+  },
+  {
+    "id": "benjamin-franklin",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 74,
+      "poder": 34,
+      "imigracao": 44,
+      "geopolitica": 44,
+      "soberania": 42,
+      "economia": 38,
+      "controle": 40,
+      "comercio": 38,
+      "religiao": 76,
+      "moral": 54,
+      "ecologia": 46,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 80,
+      "poder": 24,
+      "imigracao": 38,
+      "geopolitica": 36,
+      "soberania": 38,
+      "economia": 40,
+      "controle": 38,
+      "comercio": 34,
+      "religiao": 80,
+      "moral": 64,
+      "ecologia": 46,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Diplomata decisivo na independência dos EUA e ícone científico iluminista, apoiou a Constituição de 1787, instituições cívicas e a tolerância religiosa. Possuiu pessoas escravizadas na juventude antes de libertá-las e presidir a Sociedade Abolicionista da Pensilvânia em 1787; também oscilou entre cosmopolitismo e restrições iniciais à imigração alemã.",
+      "en": "Pivotal Revolutionary diplomat and Enlightenment scientist who backed the 1787 Constitution, civic institutions, and religious tolerance. Held enslaved people earlier in life before emancipating them and chairing the Pennsylvania Abolition Society in 1787; also shifted between cosmopolitanism and early unease toward German immigration."
+    },
+    "evidence": [
+      {
+        "title": "Benjamin Franklin — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Benjamin-Franklin"
+      },
+      {
+        "title": "Benjamin Franklin's Anti-Slavery Petitions — National Archives",
+        "institution": "U.S. National Archives",
+        "year": 2024,
+        "url": "https://www.archives.gov/legislative/features/franklin"
+      }
+    ]
+  },
+  {
+    "id": "abraham-lincoln",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 68,
+      "poder": 68,
+      "imigracao": 34,
+      "geopolitica": 76,
+      "soberania": 64,
+      "economia": 48,
+      "controle": 62,
+      "comercio": 72,
+      "religiao": 52,
+      "moral": 72,
+      "ecologia": 38,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 82,
+      "poder": 38,
+      "imigracao": 30,
+      "geopolitica": 52,
+      "soberania": 62,
+      "economia": 46,
+      "controle": 56,
+      "comercio": 68,
+      "religiao": 56,
+      "moral": 74,
+      "ecologia": 42,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Preservou a União na Guerra Civil ampliando fortemente o poder federal, o protecionismo (Tarifa Morrill) e subsídios ferroviários, além de proclamar a emancipação e impulsionar a 13ª Emenda. Em tensão com sua retórica constitucional, suspendeu o habeas corpus, prendeu milhares sem julgamento e fechou jornais opositores durante o conflito.",
+      "en": "Preserved the Union in the Civil War while sharply expanding federal power, protective tariffs (Morrill Tariff), and railroad subsidies, issuing the Emancipation Proclamation and backing the 13th Amendment. In tension with his constitutional rhetoric, he suspended habeas corpus, detained thousands without trial, and suppressed hostile presses."
+    },
+    "evidence": [
+      {
+        "title": "Abraham Lincoln — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Abraham-Lincoln"
+      },
+      {
+        "title": "The Emancipation Proclamation — National Archives",
+        "institution": "U.S. National Archives",
+        "year": 2024,
+        "url": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation"
+      }
+    ]
+  },
+  {
+    "id": "james-madison",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 68,
+      "poder": 48,
+      "imigracao": 46,
+      "geopolitica": 58,
+      "soberania": 60,
+      "economia": 38,
+      "controle": 44,
+      "comercio": 58,
+      "religiao": 78,
+      "moral": 32,
+      "ecologia": 48,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 76,
+      "poder": 26,
+      "imigracao": 38,
+      "geopolitica": 42,
+      "soberania": 62,
+      "economia": 34,
+      "controle": 30,
+      "comercio": 36,
+      "religiao": 84,
+      "moral": 44,
+      "ecologia": 52,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Arquiteto da Constituição dos EUA e da Carta de Direitos, defendeu freios e contrapesos e separação entre Igreja e Estado. Na presidência, contudo, conduziu a Guerra de 1812 e sancionou o Segundo Banco dos EUA e a Tarifa protecionista de 1816; além disso, manteve cerca de 100 pessoas escravizadas em Montpelier durante toda a vida.",
+      "en": "Architect of the U.S. Constitution and Bill of Rights who championed checks and balances and church-state separation. As president, however, he waged the War of 1812 and signed both the Second Bank of the United States and the protective Tariff of 1816; he also enslaved roughly 100 people at Montpelier throughout his life."
+    },
+    "evidence": [
+      {
+        "title": "James Madison — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/James-Madison"
+      },
+      {
+        "title": "Slavery at Montpelier — James Madison's Montpelier",
+        "institution": "Montpelier Foundation",
+        "year": 2024,
+        "url": "https://www.montpelier.org/learn/slavery-at-montpelier"
+      }
+    ]
+  },
+  {
+    "id": "alexander-hamilton",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 42,
+      "poder": 68,
+      "imigracao": 66,
+      "geopolitica": 68,
+      "soberania": 62,
+      "economia": 44,
+      "controle": 60,
+      "comercio": 76,
+      "religiao": 52,
+      "moral": 44,
+      "ecologia": 30,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 48,
+      "poder": 58,
+      "imigracao": 62,
+      "geopolitica": 64,
+      "soberania": 64,
+      "economia": 46,
+      "controle": 62,
+      "comercio": 80,
+      "religiao": 52,
+      "moral": 50,
+      "ecologia": 32,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Como primeiro secretário do Tesouro, estruturou o Estado fiscal centralizado dos EUA (assunção da dívida, Primeiro Banco e tarifas protecionistas industriais). Desconfiava da democracia direta, apoiou as Leis de Estrangeiros e Sedição e articulou mobilização militar na Quasi-Guerra contra a França.",
+      "en": "As first U.S. Treasury Secretary, built a centralized fiscal state through federal debt assumption, the First Bank of the United States, and protective industrial tariffs. Distrustful of direct democracy, he backed the Alien and Sedition Acts and pushed military mobilization during the Quasi-War with France."
+    },
+    "evidence": [
+      {
+        "title": "Alexander Hamilton — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Alexander-Hamilton"
+      },
+      {
+        "title": "Alexander Hamilton's Financial Program — Digital History",
+        "institution": "University of Houston",
+        "year": 2024,
+        "url": "https://www.digitalhistory.uh.edu/disp_textbook.cfm?smtID=2&psid=2973"
+      }
+    ]
+  },
+  {
+    "id": "maximilien-robespierre",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 14,
+      "poder": 92,
+      "imigracao": 58,
+      "geopolitica": 76,
+      "soberania": 72,
+      "economia": 68,
+      "controle": 86,
+      "comercio": 74,
+      "religiao": 60,
+      "moral": 56,
+      "ecologia": 48,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 76,
+      "poder": 34,
+      "imigracao": 42,
+      "geopolitica": 52,
+      "soberania": 68,
+      "economia": 70,
+      "controle": 78,
+      "comercio": 70,
+      "religiao": 56,
+      "moral": 72,
+      "ecologia": 52,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Embora tenha iniciado a carreira pregando direitos universais e até a abolição da pena de morte (1791), liderou o Comitê de Salvação Pública durante o Terror jacobino (1793–1794), suspendendo a Constituição de 1793, controlando preços (Lei do Máximo) e promovendo execuções sumárias em massa via Tribunal Revolucionário.",
+      "en": "Though he began advocating universal rights and even abolishing the death penalty (1791), he led the Committee of Public Safety during the Reign of Terror (1793–1794), suspending the 1793 Constitution, imposing wartime price controls (Law of the Maximum), and overseeing mass executions via the Revolutionary Tribunal."
+    },
+    "evidence": [
+      {
+        "title": "Maximilien Robespierre — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Maximilien-Robespierre"
+      },
+      {
+        "title": "Reign of Terror (1793–1794) — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Reign-of-Terror"
+      }
+    ]
+  },
+  {
+    "id": "alexandre-o-grande",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 4,
+      "poder": 88,
+      "imigracao": 34,
+      "geopolitica": 98,
+      "soberania": 84,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 36,
+      "religiao": 20,
+      "moral": 46,
+      "ecologia": 38,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 6,
+      "poder": 80,
+      "imigracao": 24,
+      "geopolitica": 96,
+      "soberania": 86,
+      "economia": 46,
+      "controle": 56,
+      "comercio": 36,
+      "religiao": 14,
+      "moral": 48,
+      "ecologia": 40,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Rei absolutista da Macedônia que forjou um império tricontinental por conquista militar implacável (destruição de Tebas, Tiro e Persépolis). Na administração, promoveu fusão cultural helênico-persa (casamentos de Susa e uso de satrapias locais) e legitimou seu poder por meio de filiação divina.",
+      "en": "Absolute king of Macedon who forged a tricontinental empire through relentless military conquest (destroying Thebes, Tyre, and Persepolis). Administratively, he pursued pragmatic Hellenic-Persian cultural fusion (the Susa weddings and local satrapies) while legitimizing rule through claimed divine lineage."
+    },
+    "evidence": [
+      {
+        "title": "Alexander the Great — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Alexander-the-Great"
+      },
+      {
+        "title": "Alexander III of Macedon — World History Encyclopedia",
+        "institution": "World History Encyclopedia",
+        "year": 2024,
+        "url": "https://www.worldhistory.org/Alexander_the_Great/"
+      }
+    ]
+  },
+  {
+    "id": "napoleao-bonaparte",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 52,
+      "geopolitica": 96,
+      "soberania": 88,
+      "economia": 44,
+      "controle": 72,
+      "comercio": 84,
+      "religiao": 52,
+      "moral": 26,
+      "ecologia": 28,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 38,
+      "poder": 58,
+      "imigracao": 44,
+      "geopolitica": 82,
+      "soberania": 84,
+      "economia": 44,
+      "controle": 68,
+      "comercio": 80,
+      "religiao": 58,
+      "moral": 44,
+      "ecologia": 32,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Apresentou-se como herdeiro meritocrático da Revolução Francesa e codificou o Código Civil, mas governou como autocrata plebiscitário apoiado na polícia secreta de Fouché, censura rígida e guerras continentais. Além disso, restaurou a escravidão nas colônias francesas (Lei de 1802) e impôs o Bloqueio Continental.",
+      "en": "Cast himself as the meritocratic heir to the French Revolution and promulgated the Civil Code, yet ruled as a plebiscitary autocrat backed by Fouché's secret police, strict censorship, and continental wars. He also restored slavery in French colonies (Law of 1802) and enforced the Continental System blockade."
+    },
+    "evidence": [
+      {
+        "title": "Napoleon I — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Napoleon-I"
+      },
+      {
+        "title": "Napoleonic Code & Restoration of Slavery (1802) — Fondation Napoléon",
+        "institution": "Fondation Napoléon",
+        "year": 2024,
+        "url": "https://www.napoleon.org/en/history-of-the-two-empires/"
+      }
+    ]
+  },
+  {
+    "id": "julio-cesar",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 14,
+      "poder": 78,
+      "imigracao": 44,
+      "geopolitica": 88,
+      "soberania": 82,
+      "economia": 52,
+      "controle": 64,
+      "comercio": 54,
+      "religiao": 28,
+      "moral": 36,
+      "ecologia": 36,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 44,
+      "poder": 50,
+      "imigracao": 36,
+      "geopolitica": 76,
+      "soberania": 80,
+      "economia": 58,
+      "controle": 62,
+      "comercio": 50,
+      "religiao": 32,
+      "moral": 42,
+      "ecologia": 38,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Conquistou a Gália com enorme violência e escravização em massa, cruzou o Rubicão e dissolveu a República Romana tornando-se ditador perpétuo. Sob retórica de defensor dos populares e clemência, ampliou cidadania a provinciais, executou reformas agrárias e reformou o calendário.",
+      "en": "Conquered Gaul with massive violence and enslavement, crossed the Rubicon, and ended the Roman Republic as dictator perpetuo. Under populares rhetoric of clemency and public relief, he extended citizenship to provincials, enacted agrarian reforms, and introduced the Julian calendar."
+    },
+    "evidence": [
+      {
+        "title": "Julius Caesar — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Julius-Caesar-Roman-ruler"
+      },
+      {
+        "title": "Julius Caesar — World History Encyclopedia",
+        "institution": "World History Encyclopedia",
+        "year": 2024,
+        "url": "https://www.worldhistory.org/Julius_Caesar/"
+      }
+    ]
+  },
+  {
+    "id": "cesar-augusto",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 6,
+      "poder": 82,
+      "imigracao": 40,
+      "geopolitica": 58,
+      "soberania": 66,
+      "economia": 48,
+      "controle": 60,
+      "comercio": 34,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 30,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 42,
+      "poder": 48,
+      "imigracao": 38,
+      "geopolitica": 38,
+      "soberania": 64,
+      "economia": 46,
+      "controle": 52,
+      "comercio": 34,
+      "religiao": 12,
+      "moral": 10,
+      "ecologia": 32,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Encerrou as guerras civis e fundou o Principado romano: uma autocracia imperial mantida sob a fachada retórica de República Restaurada (res publica restituta). Consolidou a Pax Romana, a Guarda Pretoriana, leis morais rígidas (Lex Julia), revitalização do culto religioso e grandes obras de infraestrutura.",
+      "en": "Ended the civil wars and founded the Roman Principate: an imperial autocracy disguised beneath the rhetoric of a restored Republic (res publica restituta). Consolidated the Pax Romana, the Praetorian Guard, strict moral laws (Lex Julia), traditional state religion, and monumental public infrastructure."
+    },
+    "evidence": [
+      {
+        "title": "Augustus — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Augustus-Roman-emperor"
+      },
+      {
+        "title": "Augustus — World History Encyclopedia",
+        "institution": "World History Encyclopedia",
+        "year": 2024,
+        "url": "https://www.worldhistory.org/augustus/"
+      }
+    ]
+  },
+  {
+    "id": "carlos-magno",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 8,
+      "poder": 82,
+      "imigracao": 68,
+      "geopolitica": 84,
+      "soberania": 72,
+      "economia": 46,
+      "controle": 58,
+      "comercio": 56,
+      "religiao": 6,
+      "moral": 10,
+      "ecologia": 38,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 10,
+      "poder": 72,
+      "imigracao": 66,
+      "geopolitica": 72,
+      "soberania": 70,
+      "economia": 46,
+      "controle": 56,
+      "comercio": 56,
+      "religiao": 4,
+      "moral": 8,
+      "ecologia": 40,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Unificou grande parte da Europa Ocidental combinando administração feudal descentralizada (condes e missi dominici) com guerras expansionistas contínuas e cristianização forçada, como no Massacre de Verden (782). Fundiu poder imperial e Igreja Católica enquanto fomentava a educação no Renascimento Carolíngio.",
+      "en": "Unified much of Western Europe by pairing decentralized feudal administration (counts and missi dominici) with continuous expansionist wars and forced Christianization, exemplified by the Massacre of Verden (782). Fused imperial and Catholic authority while sponsoring education in the Carolingian Renaissance."
+    },
+    "evidence": [
+      {
+        "title": "Charlemagne — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Charlemagne"
+      },
+      {
+        "title": "Charlemagne — World History Encyclopedia",
+        "institution": "World History Encyclopedia",
+        "year": 2024,
+        "url": "https://www.worldhistory.org/Charlemagne/"
+      }
+    ]
+  },
+  {
+    "id": "franklin-roosevelt",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 66,
+      "poder": 72,
+      "imigracao": 62,
+      "geopolitica": 78,
+      "soberania": 34,
+      "economia": 68,
+      "controle": 78,
+      "comercio": 42,
+      "religiao": 62,
+      "moral": 50,
+      "ecologia": 52,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 82,
+      "poder": 36,
+      "imigracao": 34,
+      "geopolitica": 52,
+      "soberania": 30,
+      "economia": 70,
+      "controle": 76,
+      "comercio": 38,
+      "religiao": 64,
+      "moral": 66,
+      "ecologia": 58,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Inaugurou o New Deal, fortaleceu a Seguridade Social, reduziu tarifas via Reciprocal Trade Agreements Act (1934), lançou o Projeto Manhattan e arquitetou a ONU e Bretton Woods. Em forte contraste com a retórica das Quatro Liberdades, assinou a Ordem Executiva 9066 (internamento de ~120 mil nipo-americanos) e acomodou a coalizão Jim Crow no Congresso.",
+      "en": "Launched the New Deal, built Social Security, lowered tariffs via the 1934 Reciprocal Trade Agreements Act, initiated the Manhattan Project, and shaped the UN and Bretton Woods. In stark contrast to his Four Freedoms rhetoric, he signed Executive Order 9066 interning ~120,000 Japanese Americans and accommodated the Jim Crow coalition in Congress."
+    },
+    "evidence": [
+      {
+        "title": "Franklin D. Roosevelt — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Franklin-D-Roosevelt"
+      },
+      {
+        "title": "Executive Order 9066 — National Archives",
+        "institution": "U.S. National Archives",
+        "year": 2024,
+        "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+      }
+    ]
+  },
+  {
+    "id": "thomas-jefferson",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 66,
+      "poder": 68,
+      "imigracao": 62,
+      "geopolitica": 42,
+      "soberania": 64,
+      "economia": 30,
+      "controle": 46,
+      "comercio": 76,
+      "religiao": 86,
+      "moral": 26,
+      "ecologia": 58,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 88,
+      "representacao": 82,
+      "poder": 18,
+      "imigracao": 46,
+      "geopolitica": 28,
+      "soberania": 58,
+      "economia": 26,
+      "controle": 20,
+      "comercio": 24,
+      "religiao": 90,
+      "moral": 66,
+      "ecologia": 64,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Símbolo da divergência entre retórica e prática: escreveu que todos os homens nascem iguais e pregou governo mínimo e livre-comércio, mas manteve mais de 600 pessoas escravizadas em Monticello, impulsionou a remoção indígena, exerceu amplo poder executivo na Compra da Louisiana (1803) e impôs o coercitivo Embargo Act de 1807.",
+      "en": "An emblematic divergence between rhetoric and practice: penned universal equality and preached minimal government and free trade, yet enslaved 600+ people at Monticello, advanced Native displacement, exercised sweeping executive power in the 1803 Louisiana Purchase, and enforced the coercive Embargo Act of 1807."
+    },
+    "evidence": [
+      {
+        "title": "Thomas Jefferson & Slavery — Monticello",
+        "institution": "Thomas Jefferson Foundation",
+        "year": 2024,
+        "url": "https://www.monticello.org/slavery/"
+      },
+      {
+        "title": "Thomas Jefferson — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Thomas-Jefferson"
+      }
+    ]
+  },
+  {
+    "id": "janos-kadar",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 12,
+      "poder": 74,
+      "imigracao": 76,
+      "geopolitica": 58,
+      "soberania": 56,
+      "economia": 74,
+      "controle": 68,
+      "comercio": 62,
+      "religiao": 80,
+      "moral": 44,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 40,
+      "poder": 46,
+      "imigracao": 60,
+      "geopolitica": 42,
+      "soberania": 58,
+      "economia": 78,
+      "controle": 70,
+      "comercio": 60,
+      "religiao": 82,
+      "moral": 50,
+      "ecologia": 34,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Instalado por tanques soviéticos após o esmagamento da Revolução Húngara de 1956, conduziu expurgos e a execução de Imre Nagy. A partir dos anos 1960 adotou o Comunismo Goulash, flexibilizando parcialmente o mercado (Novo Mecanismo Econômico de 1968) e a vida cotidiana sob regime de partido único fiel ao Pacto de Varsóvia.",
+      "en": "Installed by Soviet tanks after crushing the 1956 Hungarian Revolution, oversaw mass reprisals and Imre Nagy's execution. From the 1960s he adopted Goulash Communism, partially easing central planning (1968 New Economic Mechanism) and daily controls within a one-party state loyal to the Warsaw Pact."
+    },
+    "evidence": [
+      {
+        "title": "János Kádár — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Janos-Kadar"
+      },
+      {
+        "title": "Hungary Institutional Data (1956–1988) — V-Dem",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "justiniano-i",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 4,
+      "poder": 88,
+      "imigracao": 66,
+      "geopolitica": 76,
+      "soberania": 72,
+      "economia": 52,
+      "controle": 76,
+      "comercio": 48,
+      "religiao": 4,
+      "moral": 16,
+      "ecologia": 36,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 12,
+      "poder": 78,
+      "imigracao": 64,
+      "geopolitica": 68,
+      "soberania": 74,
+      "economia": 52,
+      "controle": 74,
+      "comercio": 48,
+      "religiao": 2,
+      "moral": 14,
+      "ecologia": 38,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Imperador bizantino autocrático que esmagou os tumultos de Nika (532) matando cerca de 30 mil cidadãos e promoveu guerras de reconquista na Itália e Norte da África. Codificou o Corpus Juris Civilis, fechou a Academia de Atenas (529), perseguiu dissidentes religiosos e ergueu a Basílica de Santa Sofia.",
+      "en": "Autocratic Byzantine emperor who crushed the Nika Riots (532), killing roughly 30,000 citizens, and launched costly reconquest wars in Italy and North Africa. Codified the Corpus Juris Civilis, closed the Neoplatonic Academy of Athens (529), persecuted religious minorities, and built Hagia Sophia."
+    },
+    "evidence": [
+      {
+        "title": "Justinian I — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Justinian-I"
+      },
+      {
+        "title": "Justinian I — World History Encyclopedia",
+        "institution": "World History Encyclopedia",
+        "year": 2024,
+        "url": "https://www.worldhistory.org/Justinian_I/"
+      }
+    ]
+  },
+  {
+    "id": "filipe-ii-da-espanha",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 6,
+      "poder": 86,
+      "imigracao": 84,
+      "geopolitica": 78,
+      "soberania": 72,
+      "economia": 44,
+      "controle": 68,
+      "comercio": 68,
+      "religiao": 2,
+      "moral": 6,
+      "ecologia": 30,
+      "tecnociencia": 42
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 8,
+      "poder": 72,
+      "imigracao": 86,
+      "geopolitica": 70,
+      "soberania": 74,
+      "economia": 44,
+      "controle": 66,
+      "comercio": 68,
+      "religiao": 0,
+      "moral": 4,
+      "ecologia": 32,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Monarca absolutista burocrático que governou o Império Espanhol global com base em monopólios mercantilistas e prata colonial, enfrentando múltiplas bancarrotas. Atuou como braço armado da Contrarreforma, apoiando a Inquisição, reprimindo a Revolta Holandesa e conduzindo guerras contínuas como Lepanto e a Armada Invencível.",
+      "en": "Bureaucratic absolutist monarch who ruled a global empire via mercantilist monopolies and colonial silver amid repeated sovereign bankruptcies. Served as the armed champion of the Counter-Reformation, backing the Inquisition, harshly suppressing the Dutch Revolt, and fighting perpetual wars including Lepanto and the Spanish Armada."
+    },
+    "evidence": [
+      {
+        "title": "Philip II — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Philip-II-king-of-Spain-and-Portugal"
+      },
+      {
+        "title": "Philip II of Spain — World History Encyclopedia",
+        "institution": "World History Encyclopedia",
+        "year": 2024,
+        "url": "https://www.worldhistory.org/Philip_II_of_Spain/"
+      }
+    ]
+  },
+  {
+    "id": "pedro-o-grande",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 4,
+      "poder": 92,
+      "imigracao": 34,
+      "geopolitica": 84,
+      "soberania": 72,
+      "economia": 56,
+      "controle": 78,
+      "comercio": 66,
+      "religiao": 64,
+      "moral": 46,
+      "ecologia": 26,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 16,
+      "poder": 68,
+      "imigracao": 30,
+      "geopolitica": 76,
+      "soberania": 74,
+      "economia": 56,
+      "controle": 74,
+      "comercio": 62,
+      "religiao": 66,
+      "moral": 52,
+      "ecologia": 30,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Modernizou a Rússia por coerção autocrática: subordinou a Igreja Ortodoxa ao Estado (Santo Sínodo), impôs ocidentalização forçada, criou a Academia de Ciências e construiu São Petersburgo com trabalho servil e prisional causando dezenas de milhares de mortes. Travou a Grande Guerra do Norte e instituiu tarifas mercantilistas.",
+      "en": "Modernized Russia through autocratic coercion: subordinated the Orthodox Church to the state (Holy Synod), imposed forced Westernization, founded the Academy of Sciences, and built Saint Petersburg with coerced serf and prisoner labor at the cost of tens of thousands of lives. Waged the Great Northern War and enacted mercantilist tariffs."
+    },
+    "evidence": [
+      {
+        "title": "Peter I (Peter the Great) — Encyclopædia Britannica",
+        "institution": "Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Peter-the-Great"
+      },
+      {
+        "title": "Peter the Great — World History Encyclopedia",
+        "institution": "World History Encyclopedia",
+        "year": 2024,
+        "url": "https://www.worldhistory.org/Peter_the_Great/"
+      }
+    ]
+  }
+]

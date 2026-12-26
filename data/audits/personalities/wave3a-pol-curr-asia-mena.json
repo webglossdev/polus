@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "ocalan",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 38,
+      "poder": 68,
+      "imigracao": 24,
+      "geopolitica": 70,
+      "soberania": 55,
+      "economia": 74,
+      "controle": 68,
+      "comercio": 72,
+      "religiao": 72,
+      "moral": 76,
+      "ecologia": 70,
+      "tecnociencia": 32
+    },
+    "rhetoricVector": {
+      "estrutura": 92,
+      "representacao": 88,
+      "poder": 18,
+      "imigracao": 14,
+      "geopolitica": 22,
+      "soberania": 40,
+      "economia": 82,
+      "controle": 74,
+      "comercio": 78,
+      "religiao": 70,
+      "moral": 84,
+      "ecologia": 80,
+      "tecnociencia": 25
+    },
+    "practiceSummary": {
+      "pt": "Embora pregue confederalismo democrático, ecologia social e emancipação feminina (inspirando Rojava), na prática liderou o PKK por décadas com disciplina hierárquica, culto à personalidade e insurgência armada, até emitir em fev/2025 o apelo pelo desarmamento e dissolução do grupo (anunciada em maio/2025).",
+      "en": "While advocating democratic confederalism, social ecology, and women’s emancipation (inspiring Rojava), in practice he led the PKK for decades via strict hierarchical discipline, a personality cult, and armed insurgency before issuing a Feb 2025 call to disarm and dissolve (announced May 2025)."
+    },
+    "evidence": [
+      {
+        "title": "Abdullah Öcalan calls on PKK to lay down arms and dissolve",
+        "institution": "The Guardian",
+        "year": 2025,
+        "url": "https://www.theguardian.com/world/2025/feb/27/jailed-kurdish-leader-abdullah-ocalan-calls-on-pkk-to-lay-down-arms"
+      },
+      {
+        "title": "Kurdistan Workers’ Party (PKK) Profile & Armed Conflict Record",
+        "institution": "Council on Foreign Relations",
+        "year": 2025,
+        "url": "https://www.cfr.org/backgrounder/kurdistan-workers-party-pkk"
+      }
+    ]
+  },
+  {
+    "id": "xi-jinping",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 4,
+      "poder": 96,
+      "imigracao": 86,
+      "geopolitica": 80,
+      "soberania": 82,
+      "economia": 72,
+      "controle": 88,
+      "comercio": 58,
+      "religiao": 82,
+      "moral": 20,
+      "ecologia": 42,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 32,
+      "poder": 72,
+      "imigracao": 72,
+      "geopolitica": 52,
+      "soberania": 62,
+      "economia": 70,
+      "controle": 78,
+      "comercio": 30,
+      "religiao": 65,
+      "moral": 26,
+      "ecologia": 70,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "Aboliu limites de mandato, desmontou a liderança coletiva pós-Mao e ampliou vigilância digital e repressão em Xinjiang e Hong Kong. Na economia, reforçou estatais (SOEs) e subsídios industriais em semicondutores, EVs e IA, combinando retórica de livre-comércio e \"civilização ecológica\" com forte dirigismo e expansão de carvão.",
+      "en": "Abolished presidential term limits, dismantled post-Mao collective leadership, and expanded digital surveillance and crackdowns in Xinjiang and Hong Kong. Economically reinforced SOEs and industrial subsidies in semiconductors, EVs, and AI, pairing free-trade and \"ecological civilization\" rhetoric with heavy dirigisme and coal buildouts."
+    },
+    "evidence": [
+      {
+        "title": "Democracy Report 2025: 25 Years of Autocratization — China",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      },
+      {
+        "title": "Freedom in the World 2025: China",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/china/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "mohammed-bin-salman",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 3,
+      "poder": 94,
+      "imigracao": 76,
+      "geopolitica": 78,
+      "soberania": 74,
+      "economia": 48,
+      "controle": 72,
+      "comercio": 44,
+      "religiao": 22,
+      "moral": 32,
+      "ecologia": 22,
+      "tecnociencia": 80
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 18,
+      "poder": 64,
+      "imigracao": 60,
+      "geopolitica": 58,
+      "soberania": 62,
+      "economia": 32,
+      "controle": 44,
+      "comercio": 26,
+      "religiao": 38,
+      "moral": 44,
+      "ecologia": 58,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "Conduz modernização autoritária via Visão 2030: reduziu poderes da polícia religiosa, ampliou o acesso feminino ao trabalho e investiu via fundo soberano PIF em NEOM, turismo e IA, mantendo porém monarquia absoluta, execuções elevadas, longas penas por opinião online e repressão transnacional a dissidentes.",
+      "en": "Drives authoritarian modernization under Vision 2030: curbed the religious police, expanded women’s labor participation, and deployed the PIF sovereign fund into NEOM, tourism, and AI, while preserving absolute monarchy, high execution rates, harsh sentences for online speech, and transnational repression."
+    },
+    "evidence": [
+      {
+        "title": "World Report 2025: Saudi Arabia",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/saudi-arabia"
+      },
+      {
+        "title": "Saudi Arabia Country Report 2025",
+        "institution": "Amnesty International",
+        "year": 2025,
+        "url": "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/saudi-arabia/"
+      }
+    ]
+  },
+  {
+    "id": "benjamin-netanyahu",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 46,
+      "poder": 78,
+      "imigracao": 82,
+      "geopolitica": 92,
+      "soberania": 76,
+      "economia": 28,
+      "controle": 30,
+      "comercio": 40,
+      "religiao": 24,
+      "moral": 30,
+      "ecologia": 26,
+      "tecnociencia": 80
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 72,
+      "poder": 68,
+      "imigracao": 78,
+      "geopolitica": 86,
+      "soberania": 74,
+      "economia": 22,
+      "controle": 24,
+      "comercio": 34,
+      "religiao": 32,
+      "moral": 36,
+      "ecologia": 32,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Em governos sucessivos, combinou reformas liberalizantes (privatizações e corte de gastos) com alianças ultraconservadoras e religiosas, tentativa de reforma judicial que enfraqueceria a Suprema Corte (derrubada em jan/2024) e guerra multifronte em Gaza, Líbano e Irã, elevando o gasto militar israelense a US$ 46–48 bi segundo o SIPRI.",
+      "en": "Across multiple terms, combined market-liberalizing reforms with far-right and ultra-Orthodox coalitions, a judicial overhaul push curbing Supreme Court review (struck down Jan 2024), and multi-front war in Gaza, Lebanon, and Iran that pushed Israeli defense spending to $46–48 billion per SIPRI."
+    },
+    "evidence": [
+      {
+        "title": "SIPRI Military Expenditure Database — Israel",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/databases/milex"
+      },
+      {
+        "title": "Israel’s Supreme Court Strikes Down Key Judicial Overhaul Law",
+        "institution": "Associated Press",
+        "year": 2024,
+        "url": "https://apnews.com/article/israel-supreme-court-judicial-overhaul-netanyahu-e78b7b4e119a959712839be9f44d017b"
+      }
+    ]
+  },
+  {
+    "id": "recep-tayyip-erdogan",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 24,
+      "poder": 88,
+      "imigracao": 68,
+      "geopolitica": 82,
+      "soberania": 80,
+      "economia": 44,
+      "controle": 76,
+      "comercio": 62,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 26,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 58,
+      "poder": 72,
+      "imigracao": 58,
+      "geopolitica": 76,
+      "soberania": 82,
+      "economia": 40,
+      "controle": 56,
+      "comercio": 48,
+      "religiao": 12,
+      "moral": 12,
+      "ecologia": 38,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Converteu a Turquia em presidencialismo hiper-centralizado e autocracia eleitoral (\"Not Free\" na Freedom House). Em mar/2025, a prisão do rival Ekrem İmamoğlu provocou os maiores protestos em uma década, reprimidos com detenções em massa e censura digital; na economia, interferiu por anos na independência do Banco Central.",
+      "en": "Transformed Turkey into a hyper-centralized presidency and electoral autocracy (Freedom House \"Not Free\"). In March 2025, the arrest of rival Ekrem İmamoğlu sparked the largest protests in a decade, met with mass arrests and digital throttling; economically intervened heavily in central bank policy."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Turkey",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/turkey/freedom-world/2025"
+      },
+      {
+        "title": "Turkey: Mass Arrests After Detention of Istanbul Mayor İmamoğlu",
+        "institution": "The Guardian",
+        "year": 2025,
+        "url": "https://www.theguardian.com/world/2025/mar/19/istanbul-mayor-ekrem-imamoglu-arrested-turkey-erdogan"
+      }
+    ]
+  },
+  {
+    "id": "bashar-al-assad",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 2,
+      "poder": 97,
+      "imigracao": 74,
+      "geopolitica": 88,
+      "soberania": 76,
+      "economia": 66,
+      "controle": 80,
+      "comercio": 68,
+      "religiao": 56,
+      "moral": 26,
+      "ecologia": 22,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 34,
+      "poder": 64,
+      "imigracao": 56,
+      "geopolitica": 68,
+      "soberania": 84,
+      "economia": 52,
+      "controle": 64,
+      "comercio": 54,
+      "religiao": 64,
+      "moral": 36,
+      "ecologia": 32,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Governou a Síria como ditadura dinástica até sua queda em dez/2024. Respondeu à Primavera Árabe com guerra civil brutal, armas químicas, tortura sistemática em prisões como Sednaya e dependência militar de Rússia e Irã, enquanto abria seletivamente setores econômicos a oligarcas leais ao regime.",
+      "en": "Ruled Syria as a dynastic dictatorship until his fall in Dec 2024. Crushed the Arab Spring with brutal civil war, chemical weapons, systematic torture in prisons like Sednaya, and military reliance on Russia and Iran, while selectively privatizing sectors to regime-aligned cronies."
+    },
+    "evidence": [
+      {
+        "title": "Syria: Events of 2024 — Fall of the Assad Regime",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/syria"
+      },
+      {
+        "title": "UN Commission of Inquiry on the Syrian Arab Republic",
+        "institution": "UN OHCHR",
+        "year": 2024,
+        "url": "https://www.ohchr.org/en/hr-bodies/hrc/iici-syria/independent-international-commission"
+      }
+    ]
+  },
+  {
+    "id": "kim-jong-un",
+    "practiceVector": {
+      "estrutura": 4,
+      "representacao": 1,
+      "poder": 99,
+      "imigracao": 96,
+      "geopolitica": 92,
+      "soberania": 92,
+      "economia": 86,
+      "controle": 92,
+      "comercio": 94,
+      "religiao": 90,
+      "moral": 16,
+      "ecologia": 14,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 18,
+      "poder": 78,
+      "imigracao": 90,
+      "geopolitica": 86,
+      "soberania": 95,
+      "economia": 88,
+      "controle": 90,
+      "comercio": 90,
+      "religiao": 88,
+      "moral": 20,
+      "ecologia": 22,
+      "tecnociencia": 84
+    },
+    "practiceSummary": {
+      "pt": "Mantém regime totalitário hereditário com campos de prisioneiros políticos e vigilância absoluta. Expandiu o arsenal nuclear (50–60 ogivas segundo SIPRI), abandonou formalmente a meta de reunificação com a Coreia do Sul em 2024 e aprofundou pacto militar com a Rússia, enviando tropas e munições para a guerra na Ucrânia.",
+      "en": "Maintains a hereditary totalitarian regime with political prison camps and absolute surveillance. Expanded North Korea’s nuclear arsenal (50–60 warheads per SIPRI), formally abandoned peaceful Korean reunification in 2024, and forged a mutual defense pact with Russia, deploying troops and munitions for the Ukraine war."
+    },
+    "evidence": [
+      {
+        "title": "SIPRI Yearbook 2025: World Nuclear Forces — North Korea",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://www.sipri.org/yearbook/2025"
+      },
+      {
+        "title": "Freedom in the World 2025: North Korea",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/north-korea/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "muammar-gaddafi",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 3,
+      "poder": 94,
+      "imigracao": 60,
+      "geopolitica": 76,
+      "soberania": 84,
+      "economia": 80,
+      "controle": 86,
+      "comercio": 72,
+      "religiao": 24,
+      "moral": 24,
+      "ecologia": 28,
+      "tecnociencia": 44
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 82,
+      "poder": 32,
+      "imigracao": 40,
+      "geopolitica": 52,
+      "soberania": 86,
+      "economia": 86,
+      "controle": 74,
+      "comercio": 66,
+      "religiao": 22,
+      "moral": 32,
+      "ecologia": 38,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "A Jamahiriya prometida no Livro Verde — \"democracia direta sem partidos\" — ocultava na prática uma ditadura personalista de 42 anos apoiada em comitês revolucionários, polícia secreta e execução de dissidentes. Estatizou o petróleo e promoveu infraestrutura hídrica massiva, com abertura econômica tardia e limitada nos anos 2000.",
+      "en": "The Green Book’s Jamahiriya promise of \"direct democracy without parties\" masked a 42-year personalist dictatorship enforced by revolutionary committees, secret police, and executions of dissidents. Nationalized oil wealth and built massive water infrastructure, followed by limited late-2000s economic opening."
+    },
+    "evidence": [
+      {
+        "title": "Muammar al-Qaddafi — Historical Biography & Regime Analysis",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Muammar-al-Qaddafi"
+      },
+      {
+        "title": "Human Rights Watch: Libya — Legacy of the Gaddafi Era",
+        "institution": "Human Rights Watch",
+        "year": 2022,
+        "url": "https://www.hrw.org/middle-east/n-africa/libya"
+      }
+    ]
+  },
+  {
+    "id": "lee-teng-hui",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 78,
+      "poder": 46,
+      "imigracao": 48,
+      "geopolitica": 62,
+      "soberania": 58,
+      "economia": 40,
+      "controle": 42,
+      "comercio": 30,
+      "religiao": 48,
+      "moral": 44,
+      "ecologia": 46,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 82,
+      "poder": 40,
+      "imigracao": 46,
+      "geopolitica": 58,
+      "soberania": 62,
+      "economia": 38,
+      "controle": 38,
+      "comercio": 28,
+      "religiao": 46,
+      "moral": 44,
+      "ecologia": 48,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Conhecido como \"Sr. Democracia\", conduziu a transição pacífica de Taiwan do regime de partido único do Kuomintang para democracia multipartidária plena, encerrando disposições marciais e instituindo eleições presidenciais diretas em 1996. Combinou privatizações e integração tecnológica/comercial global com firme afirmação da identidade taiwanesa.",
+      "en": "Known as \"Mr. Democracy,\" he steered Taiwan’s peaceful transition from Kuomintang one-party rule to full multiparty democracy, ending martial-era provisions and holding the first direct presidential election in 1996. Paired privatization and global tech-trade integration with assertive Taiwanese identity."
+    },
+    "evidence": [
+      {
+        "title": "Lee Teng-hui, Former President of Taiwan Who Led Democratic Transition",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Lee-Teng-hui"
+      },
+      {
+        "title": "Taiwan’s Democratization Record in Comparative Perspective",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "saddam-hussein",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 1.5,
+      "poder": 98,
+      "imigracao": 84,
+      "geopolitica": 94,
+      "soberania": 88,
+      "economia": 82,
+      "controle": 88,
+      "comercio": 82,
+      "religiao": 42,
+      "moral": 18,
+      "ecologia": 16,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 24,
+      "poder": 72,
+      "imigracao": 72,
+      "geopolitica": 82,
+      "soberania": 90,
+      "economia": 80,
+      "controle": 80,
+      "comercio": 76,
+      "religiao": 32,
+      "moral": 20,
+      "ecologia": 22,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Ditadura totalitária do Partido Ba’ath (1979–2003): travou guerras devastadoras contra o Irã (1980–88) e invadiu o Kuwait (1990), utilizou armas químicas contra curdos na campanha Anfal e reprimiu levantes xiitas com execuções em massa. Embora originalmente laico, adotou a \"Campanha da Fé\" nos anos 1990 para reforçar legitimidade.",
+      "en": "Totalitarian Ba’athist dictatorship (1979–2003): waged devastating wars against Iran (1980–88) and invaded Kuwait (1990), deployed chemical weapons against Kurds in the Anfal campaign, and crushed Shia uprisings with mass executions. Originally secular, he pivoted to the Islamist \"Faith Campaign\" in the 1990s."
+    },
+    "evidence": [
+      {
+        "title": "Saddam Hussein — President of Iraq (1979–2003)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Saddam-Hussein"
+      },
+      {
+        "title": "Genocide in Iraq: The Anfal Campaign Against the Kurds",
+        "institution": "Human Rights Watch",
+        "year": 2020,
+        "url": "https://www.hrw.org/reports/1993/iraqanfal/"
+      }
+    ]
+  },
+  {
+    "id": "jiang-zemin",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 6,
+      "poder": 90,
+      "imigracao": 76,
+      "geopolitica": 58,
+      "soberania": 54,
+      "economia": 58,
+      "controle": 74,
+      "comercio": 40,
+      "religiao": 88,
+      "moral": 32,
+      "ecologia": 22,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 24,
+      "poder": 74,
+      "imigracao": 70,
+      "geopolitica": 46,
+      "soberania": 50,
+      "economia": 66,
+      "controle": 72,
+      "comercio": 34,
+      "religiao": 80,
+      "moral": 34,
+      "ecologia": 36,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Liderou a China (1989–2002) após Tiananmen, preservando o monopólio do PCC e desencadeando dura repressão ao Falun Gong (1999). Na economia, conduziu profunda abertura comercial, admitiu empresários no partido (\"Três Representações\") e concluiu a entrada da China na OMC em 2001.",
+      "en": "Led China (1989–2002) post-Tiananmen, preserving the CCP’s political monopoly and launching the severe crackdown on Falun Gong (1999). Economically drove deep trade opening, welcomed private entrepreneurs into the party (\"Three Represents\"), and brought China into the WTO in 2001."
+    },
+    "evidence": [
+      {
+        "title": "Jiang Zemin — Biography & Economic Opening Legacy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Jiang-Zemin"
+      },
+      {
+        "title": "China and the World Trade Organization (Accession 2001)",
+        "institution": "World Trade Organization",
+        "year": 2024,
+        "url": "https://www.wto.org/english/thewto_e/countries_e/china_e.htm"
+      }
+    ]
+  },
+  {
+    "id": "hu-jintao",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 6,
+      "poder": 86,
+      "imigracao": 74,
+      "geopolitica": 54,
+      "soberania": 52,
+      "economia": 58,
+      "controle": 72,
+      "comercio": 42,
+      "religiao": 84,
+      "moral": 32,
+      "ecologia": 34,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 26,
+      "poder": 64,
+      "imigracao": 66,
+      "geopolitica": 42,
+      "soberania": 46,
+      "economia": 64,
+      "controle": 68,
+      "comercio": 36,
+      "religiao": 78,
+      "moral": 36,
+      "ecologia": 54,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Exerceu liderança coletiva e \"ascensão pacífica\" externa (2002–2012), ampliando proteção social rural e comércio global pós-OMC. Contudo, expandiu fortemente o aparelho de censura (\"Grande Firewall\"), reprimiu protestos no Tibete (2008) e Xinjiang (2009) e encarcerou o Nobel Liu Xiaobo sob o lema de \"sociedade harmoniosa\".",
+      "en": "Practiced collective leadership and \"peaceful rise\" diplomacy (2002–2012), expanding rural welfare and post-WTO global trade. Yet sharply grew the censorship apparatus (Great Firewall), crushed unrest in Tibet (2008) and Xinjiang (2009), and jailed Nobel laureate Liu Xiaobo under the \"harmonious society\" slogan."
+    },
+    "evidence": [
+      {
+        "title": "Hu Jintao — Presidency & Domestic Control Record",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Hu-Jintao"
+      },
+      {
+        "title": "China: Tightened Internet Controls and Crackdown on Dissent Under Hu",
+        "institution": "Amnesty International",
+        "year": 2021,
+        "url": "https://www.amnesty.org/en/location/asia-and-the-pacific/east-asia/china/"
+      }
+    ]
+  },
+  {
+    "id": "naruhito",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 32,
+      "imigracao": 44,
+      "geopolitica": 18,
+      "soberania": 32,
+      "economia": 48,
+      "controle": 44,
+      "comercio": 32,
+      "religiao": 48,
+      "moral": 44,
+      "ecologia": 62,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 84,
+      "poder": 30,
+      "imigracao": 42,
+      "geopolitica": 16,
+      "soberania": 30,
+      "economia": 48,
+      "controle": 44,
+      "comercio": 32,
+      "religiao": 46,
+      "moral": 46,
+      "ecologia": 68,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Como Imperador do Japão desde 2019 sob a Constituição pacifista de 1947, exerce função estritamente cerimonial sem poder executivo ou legislativo. Seu perfil público reflete compromisso constitucional com a paz, diplomacia cultural, multilateralismo e temas de gestão sustentável da água e preservação ambiental.",
+      "en": "As Emperor of Japan since 2019 under the pacifist 1947 Constitution, he holds a strictly ceremonial role with no executive or legislative power. His public profile reflects constitutional pacifism, cultural diplomacy, multilateralism, and advocacy for sustainable water management and environmental stewardship."
+    },
+    "evidence": [
+      {
+        "title": "The Emperor — Constitutional Duties and Activities",
+        "institution": "Imperial Household Agency of Japan",
+        "year": 2025,
+        "url": "https://www.kunaicho.go.jp/e-about/seido/seido01.html"
+      },
+      {
+        "title": "Naruhito — Emperor of Japan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Naruhito"
+      }
+    ]
+  },
+  {
+    "id": "ahmed-al-sharaa",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 16,
+      "poder": 80,
+      "imigracao": 46,
+      "geopolitica": 66,
+      "soberania": 58,
+      "economia": 42,
+      "controle": 56,
+      "comercio": 44,
+      "religiao": 18,
+      "moral": 24,
+      "ecologia": 32,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 48,
+      "poder": 52,
+      "imigracao": 34,
+      "geopolitica": 44,
+      "soberania": 52,
+      "economia": 38,
+      "controle": 44,
+      "comercio": 36,
+      "religiao": 28,
+      "moral": 38,
+      "ecologia": 40,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Ex-líder do HTS que assumiu a presidência interina da Síria após a queda de Assad em dez/2024. Em mar/2025 promulgou a Declaração Constitucional de transição (5 anos), abolindo o cargo de premiê, concentrando nomeações executivas, legislativas e judiciais no presidente e definindo a jurisprudência islâmica (fiqh) como principal fonte legal.",
+      "en": "Former HTS leader who became Syria’s interim president after Assad’s fall in Dec 2024. In March 2025 he signed a five-year Constitutional Declaration abolishing the prime ministership, concentrating executive, legislative, and judicial appointments in the presidency, and designating Islamic jurisprudence (fiqh) as the main source of law."
+    },
+    "evidence": [
+      {
+        "title": "Syria: Constitutional Declaration Consolidates Executive Power",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/news/2025/03/25/syria-constitutional-declaration-falls-short-rights"
+      },
+      {
+        "title": "Syria’s 2025 Constitutional Declaration Analysis",
+        "institution": "ConstitutionNet / International IDEA",
+        "year": 2025,
+        "url": "https://constitutionnet.org/"
+      }
+    ]
+  },
+  {
+    "id": "hafez-al-assad",
+    "practiceVector": {
+      "estrutura": 5,
+      "representacao": 2,
+      "poder": 97,
+      "imigracao": 62,
+      "geopolitica": 84,
+      "soberania": 86,
+      "economia": 78,
+      "controle": 86,
+      "comercio": 76,
+      "religiao": 64,
+      "moral": 26,
+      "ecologia": 24,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 26,
+      "poder": 68,
+      "imigracao": 50,
+      "geopolitica": 70,
+      "soberania": 88,
+      "economia": 78,
+      "controle": 78,
+      "comercio": 72,
+      "religiao": 68,
+      "moral": 32,
+      "ecologia": 32,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Consolidou o Estado policial baathista na Síria (1970–2000) com domínio alauita nos serviços de inteligência e exército. O massacre de Hama (1982) contra a Irmandade Muçulmana simbolizou o uso de força letal contra oposição armada e civil; manteve economia estatizada e política externa antiocidental e de confronto estratégico com Israel.",
+      "en": "Consolidated the Ba’athist police state in Syria (1970–2000) anchored by Alawite control of military and intelligence organs. The 1982 Hama massacre against the Muslim Brotherhood exemplified lethal repression of dissent; maintained a state-dominated economy and confrontational foreign policy toward Israel and the West."
+    },
+    "evidence": [
+      {
+        "title": "Hafez al-Assad — President of Syria (1971–2000)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Hafez-al-Assad"
+      },
+      {
+        "title": "Syria: 1982 Hama Massacre Historical Documentation",
+        "institution": "Amnesty International",
+        "year": 2020,
+        "url": "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/syria/"
+      }
+    ]
+  },
+  {
+    "id": "reza-pahlavi",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 72,
+      "poder": 42,
+      "imigracao": 40,
+      "geopolitica": 64,
+      "soberania": 54,
+      "economia": 36,
+      "controle": 36,
+      "comercio": 26,
+      "religiao": 78,
+      "moral": 68,
+      "ecologia": 52,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 82,
+      "poder": 36,
+      "imigracao": 36,
+      "geopolitica": 58,
+      "soberania": 50,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 22,
+      "religiao": 82,
+      "moral": 72,
+      "ecologia": 56,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Líder oposicionista no exílio sem mandato governamental; advoga referendum constitucional, separação Estado-religião, economia de mercado integrada ao Ocidente e direitos das mulheres no Irã. Como figura simbólica herdeira da dinastia Pahlavi, suas propostas permanecem declaratórias e enfrentam resistência de facções republicanas.",
+      "en": "Exiled opposition figure with no governing office; advocates a constitutional referendum, separation of mosque and state, market-oriented economic integration, and women’s rights in Iran. As heir to the Pahlavi dynasty, his platform remains declaratory and contested by republican opposition factions."
+    },
+    "evidence": [
+      {
+        "title": "Reza Pahlavi — Biography & Exiled Opposition Role",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Reza-Pahlavi"
+      },
+      {
+        "title": "Iran Opposition Dynamics and the Pahlavi Movement",
+        "institution": "Chatham House",
+        "year": 2024,
+        "url": "https://www.chathamhouse.org/regions/middle-east-and-north-africa/iran"
+      }
+    ]
+  },
+  {
+    "id": "shigeru-ishiba",
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 80,
+      "poder": 64,
+      "imigracao": 66,
+      "geopolitica": 68,
+      "soberania": 62,
+      "economia": 50,
+      "controle": 56,
+      "comercio": 44,
+      "religiao": 54,
+      "moral": 40,
+      "ecologia": 48,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 82,
+      "poder": 60,
+      "imigracao": 62,
+      "geopolitica": 72,
+      "soberania": 66,
+      "economia": 54,
+      "controle": 58,
+      "comercio": 42,
+      "religiao": 56,
+      "moral": 42,
+      "ecologia": 52,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro do Japão (out/2024–out/2025). Defendeu revitalização regional, revisão do status das Forças de Autodefesa e ideia de \"OTAN asiática\"; na prática enfrentou governo minoritário após derrotas eleitorais do PLD e negociou acordo tarifário automotivo com os EUA antes de renunciar em set/2025.",
+      "en": "Prime Minister of Japan (Oct 2024–Oct 2025). Championed regional revitalization, Self-Defense Forces reform, and an \"Asian NATO\" concept; in practice led a minority government after LDP electoral setbacks and finalized a U.S. auto tariff deal before announcing his resignation in Sept 2025."
+    },
+    "evidence": [
+      {
+        "title": "Prime Minister of Japan — Speeches and Cabinet Statements (2024–2025)",
+        "institution": "Prime Minister’s Office of Japan (Kantei)",
+        "year": 2025,
+        "url": "https://japan.kantei.go.jp/"
+      },
+      {
+        "title": "Japan’s Shigeru Ishiba Resigns Following Election Losses",
+        "institution": "CSIS",
+        "year": 2025,
+        "url": "https://www.csis.org/programs/japan-chair"
+      }
+    ]
+  },
+  {
+    "id": "to-lam",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 4,
+      "poder": 95,
+      "imigracao": 74,
+      "geopolitica": 52,
+      "soberania": 56,
+      "economia": 54,
+      "controle": 72,
+      "comercio": 30,
+      "religiao": 74,
+      "moral": 36,
+      "ecologia": 28,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 24,
+      "poder": 74,
+      "imigracao": 64,
+      "geopolitica": 42,
+      "soberania": 52,
+      "economia": 50,
+      "controle": 62,
+      "comercio": 26,
+      "religiao": 66,
+      "moral": 40,
+      "ecologia": 46,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Ex-ministro da Segurança Pública (2016–2024), eleito Secretário-Geral do PCV em ago/2024 e Presidente do Vietnã em abr/2026, concentrando os dois maiores cargos e enfraquecendo a liderança coletiva. Ampliou o expurgo anticorrupção (\"Fornalha Ardente\") para combater desperdício estatal, mantendo repressão rígida a dissidentes e intensa abertura comercial via acordos de livre-comércio.",
+      "en": "Former Minister of Public Security (2016–2024), elected CPV General Secretary in Aug 2024 and State President in April 2026, uniting the two top posts and eroding collective leadership. Expanded the \"Blazing Furnace\" anti-corruption purge to target economic wastefulness while keeping tight repression of dissent and broad free-trade integration."
+    },
+    "evidence": [
+      {
+        "title": "Vietnam’s To Lam Consolidates Power as Party Chief and President",
+        "institution": "ISEAS – Yusof Ishak Institute (Fulcrum)",
+        "year": 2026,
+        "url": "https://fulcrum.sg/"
+      },
+      {
+        "title": "Freedom in the World 2025: Vietnam",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/vietnam/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "mohamed-bin-zayed-al-nahyan",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 4,
+      "poder": 92,
+      "imigracao": 38,
+      "geopolitica": 74,
+      "soberania": 64,
+      "economia": 32,
+      "controle": 48,
+      "comercio": 22,
+      "religiao": 32,
+      "moral": 30,
+      "ecologia": 28,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 16,
+      "poder": 64,
+      "imigracao": 28,
+      "geopolitica": 52,
+      "soberania": 56,
+      "economia": 26,
+      "controle": 36,
+      "comercio": 18,
+      "religiao": 48,
+      "moral": 44,
+      "ecologia": 62,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Presidente dos Emirados Árabes Unidos (desde 2022) e governante de fato por mais de uma década. Lidera economia hiperaberta ao comércio e tecnologia (IA, nuclear, Acordos de Abraão), combinando discurso de tolerância religiosa e clima (COP28) com estado de vigilância sofisticado, proibição de partidos e prisão de críticos.",
+      "en": "President of the UAE (since 2022) and de facto ruler for over a decade. Steers a trade- and tech-driven economy (AI, nuclear power, Abraham Accords), blending religious tolerance and climate rhetoric (COP28) with sophisticated surveillance, banned political parties, and imprisonment of critics."
+    },
+    "evidence": [
+      {
+        "title": "World Report 2025: United Arab Emirates",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/united-arab-emirates"
+      },
+      {
+        "title": "Freedom in the World 2025: United Arab Emirates",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "shinzo-abe",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 72,
+      "poder": 74,
+      "imigracao": 72,
+      "geopolitica": 76,
+      "soberania": 68,
+      "economia": 36,
+      "controle": 48,
+      "comercio": 34,
+      "religiao": 38,
+      "moral": 20,
+      "ecologia": 26,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 76,
+      "poder": 68,
+      "imigracao": 76,
+      "geopolitica": 78,
+      "soberania": 74,
+      "economia": 32,
+      "controle": 42,
+      "comercio": 28,
+      "religiao": 34,
+      "moral": 16,
+      "ecologia": 32,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Premiê mais longevo do Japão (2012–2020): executou o \"Abenomics\" (expansão monetária, gasto fiscal e reformas parciais), liderou o acordo comercial CPTPP após a saída dos EUA e aprovou leis de segurança que reinterpretaram a autodefesa coletiva. Apesar do discurso anti-imigração conservador, ampliou vistos de trabalho em 2019 devido ao envelhecimento demográfico.",
+      "en": "Japan’s longest-serving premier (2012–2020): implemented \"Abenomics\" (monetary easing, fiscal stimulus, partial structural reform), salvaged the CPTPP trade pact after U.S. withdrawal, and passed security laws enabling collective self-defense. Despite conservative rhetoric, expanded foreign worker visas in 2019 to offset aging demographics."
+    },
+    "evidence": [
+      {
+        "title": "Abe Shinzo — Prime Minister of Japan & Abenomics Legacy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Abe-Shinzo"
+      },
+      {
+        "title": "Japan’s Security Policy and Constitutional Reinterpretation",
+        "institution": "SIPRI",
+        "year": 2022,
+        "url": "https://www.sipri.org/"
+      }
+    ]
+  },
+  {
+    "id": "norodom-sihanouk",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 24,
+      "poder": 78,
+      "imigracao": 68,
+      "geopolitica": 40,
+      "soberania": 64,
+      "economia": 64,
+      "controle": 72,
+      "comercio": 66,
+      "religiao": 28,
+      "moral": 30,
+      "ecologia": 34,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 46,
+      "poder": 56,
+      "imigracao": 60,
+      "geopolitica": 32,
+      "soberania": 68,
+      "economia": 66,
+      "controle": 64,
+      "comercio": 60,
+      "religiao": 24,
+      "moral": 34,
+      "ecologia": 40,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Monarca e líder político central do Camboja pós-independência (Sangkum). Defendia \"socialismo budista\" e neutralidade não alinhada na Guerra Fria, mas na prática reprimiu a oposição esquerdista e consolidou autoritarismo personalista antes de ser deposto em 1970 e posteriormente restaurado como rei constitucional em 1993.",
+      "en": "Central monarch and political leader of post-independence Cambodia (Sangkum era). Championed \"Buddhist socialism\" and Cold War non-alignment, yet in practice repressed leftist opposition and entrenched personalist rule before being ousted in 1970 and later restored as constitutional king in 1993."
+    },
+    "evidence": [
+      {
+        "title": "Norodom Sihanouk — King and Statesman of Cambodia",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Norodom-Sihanouk"
+      },
+      {
+        "title": "Cambodia Historical Regime Context (Sangkum to Constitutional Monarchy)",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "abdullah-ii",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 24,
+      "poder": 76,
+      "imigracao": 32,
+      "geopolitica": 52,
+      "soberania": 48,
+      "economia": 40,
+      "controle": 48,
+      "comercio": 30,
+      "religiao": 28,
+      "moral": 26,
+      "ecologia": 34,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 52,
+      "poder": 56,
+      "imigracao": 26,
+      "geopolitica": 42,
+      "soberania": 46,
+      "economia": 36,
+      "controle": 42,
+      "comercio": 26,
+      "religiao": 34,
+      "moral": 36,
+      "ecologia": 46,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Rei da Jordânia desde 1999: preserva monarquia executiva semi-autoritária apesar de reformas eleitorais graduais, com restrições a protestos e à liberdade de expressão (ex.: lei de crimes cibernéticos de 2023). Mantém economia orientada ao mercado e acordos comerciais com EUA/UE, acolhendo milhões de refugiados regionais.",
+      "en": "King of Jordan since 1999: retains an executive semi-authoritarian monarchy despite incremental electoral reforms, curbing protest and speech (e.g., 2023 cybercrime law). Maintains a market-oriented economy, free-trade pacts with the U.S. and EU, and hosts millions of regional refugees."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World 2025: Jordan",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/jordan/freedom-world/2025"
+      },
+      {
+        "title": "World Report 2025: Jordan",
+        "institution": "Human Rights Watch",
+        "year": 2025,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/jordan"
+      }
+    ]
+  },
+  {
+    "id": "qaboos-bin-said",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 4,
+      "poder": 80,
+      "imigracao": 52,
+      "geopolitica": 36,
+      "soberania": 50,
+      "economia": 60,
+      "controle": 70,
+      "comercio": 38,
+      "religiao": 18,
+      "moral": 24,
+      "ecologia": 32,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 20,
+      "poder": 58,
+      "imigracao": 46,
+      "geopolitica": 26,
+      "soberania": 44,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 34,
+      "religiao": 24,
+      "moral": 30,
+      "ecologia": 44,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Sultão de Omã (1970–2020): modernizou infraestrutura, saúde e educação com receitas petrolíferas e notabilizou-se como mediador diplomático discreto (\"Suíça do Oriente Médio\") entre EUA, Irã e Iêmen. Politicamente, porém, governou como monarca absoluto sem partidos legais e com severa censura à imprensa.",
+      "en": "Sultan of Oman (1970–2020): modernized infrastructure, healthcare, and education using oil revenues and earned renown as a quiet diplomatic mediator between the U.S., Iran, and Yemen. Politically, however, he ruled as an absolute monarch banning political parties and maintaining strict press censorship."
+    },
+    "evidence": [
+      {
+        "title": "Qaboos bin Said — Sultan of Oman (1970–2020)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Qaboos-bin-Said"
+      },
+      {
+        "title": "Oman Country Assessment — Political Rights & Media Controls",
+        "institution": "Freedom House",
+        "year": 2024,
+        "url": "https://freedomhouse.org/country/oman"
+      }
+    ]
+  },
+  {
+    "id": "atal-bihari-vajpayee",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 78,
+      "poder": 62,
+      "imigracao": 56,
+      "geopolitica": 68,
+      "soberania": 62,
+      "economia": 40,
+      "controle": 44,
+      "comercio": 44,
+      "religiao": 34,
+      "moral": 26,
+      "ecologia": 32,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 82,
+      "poder": 58,
+      "imigracao": 54,
+      "geopolitica": 62,
+      "soberania": 64,
+      "economia": 38,
+      "controle": 42,
+      "comercio": 42,
+      "religiao": 30,
+      "moral": 24,
+      "ecologia": 36,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro indiano (1998–2004) que liderou coalizão pluralista da NDA: acelerou privatizações, o programa rodoviário Golden Quadrilateral e a revolução em telecomunicações. Autorizou os testes nucleares de Pokhran-II (1998) enquanto buscou distensão diplomática com o Paquistão (Declaração de Lahore), preservando instituições democráticas.",
+      "en": "Indian Prime Minister (1998–2004) leading the broad NDA coalition: accelerated privatizations, the Golden Quadrilateral highway buildout, and telecom liberalization. Authorized the 1998 Pokhran-II nuclear tests while pursuing diplomatic détente with Pakistan (Lahore Declaration), operating within democratic norms."
+    },
+    "evidence": [
+      {
+        "title": "Atal Bihari Vajpayee — Prime Minister of India",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Atal-Bihari-Vajpayee"
+      },
+      {
+        "title": "India Economic Reforms and Privatization Record (1998–2004)",
+        "institution": "World Bank",
+        "year": 2022,
+        "url": "https://www.worldbank.org/en/country/india"
+      }
+    ]
+  },
+  {
+    "id": "narendra-modi",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 46,
+      "poder": 78,
+      "imigracao": 76,
+      "geopolitica": 72,
+      "soberania": 68,
+      "economia": 40,
+      "controle": 58,
+      "comercio": 66,
+      "religiao": 22,
+      "moral": 28,
+      "ecologia": 34,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 76,
+      "poder": 64,
+      "imigracao": 70,
+      "geopolitica": 68,
+      "soberania": 70,
+      "economia": 36,
+      "controle": 48,
+      "comercio": 60,
+      "religiao": 32,
+      "moral": 30,
+      "ecologia": 54,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Desde 2014 ampliou infraestrutura física e digital (UPI, Aadhaar), programas de transferência direta e protecionismo industrial (\"Make in India\"). Em paralelo, o V-Dem reclassificou a Índia como \"autocracia eleitoral\" diante da pressão sobre mídia, oposição e minorias, além da implementação da lei de cidadania CAA excluindo muçulmanos em 2024.",
+      "en": "Since 2014 expanded physical and digital public infrastructure (UPI, Aadhaar), direct-benefit welfare, and industrial protectionism (\"Make in India\"). Concurrently, V-Dem classified India as an \"electoral autocracy\" amid pressure on media, opposition, and minorities, and 2024 implementation of the CAA excluding Muslims."
+    },
+    "evidence": [
+      {
+        "title": "Democracy Report 2025: India — Electoral Autocracy Classification",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      },
+      {
+        "title": "Freedom in the World 2025: India",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/india/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "zayed-bin-sultan-al-nahyan",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 6,
+      "poder": 78,
+      "imigracao": 34,
+      "geopolitica": 40,
+      "soberania": 46,
+      "economia": 58,
+      "controle": 64,
+      "comercio": 26,
+      "religiao": 24,
+      "moral": 26,
+      "ecologia": 40,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 24,
+      "poder": 56,
+      "imigracao": 28,
+      "geopolitica": 30,
+      "soberania": 42,
+      "economia": 54,
+      "controle": 56,
+      "comercio": 22,
+      "religiao": 32,
+      "moral": 32,
+      "ecologia": 54,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Pai fundador e primeiro presidente dos Emirados Árabes Unidos (1971–2004): unificou sete emirados numa federação estável com autonomia interna aos governantes locais, investiu receitas petrolíferas em saúde, educação e arborização do deserto e abriu o país ao comércio e mão de obra expatriada, mantendo regime monárquico sem eleições diretas.",
+      "en": "Founding father and first president of the UAE (1971–2004): united seven emirates into a stable federation preserving local ruler autonomy, channeled oil wealth into health, education, and desert greening, and opened the economy to trade and expatriate labor while governing without direct democratic elections."
+    },
+    "evidence": [
+      {
+        "title": "Zayed bin Sultan Al Nahyan — Founding President of the UAE",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Zayed-bin-Sultan-Al-Nahyan"
+      },
+      {
+        "title": "UAE Federal Formation and Economic Development Overview",
+        "institution": "World Bank",
+        "year": 2022,
+        "url": "https://www.worldbank.org/en/country/gcc"
+      }
+    ]
+  },
+  {
+    "id": "necmettin-erbakan",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 60,
+      "poder": 58,
+      "imigracao": 42,
+      "geopolitica": 60,
+      "soberania": 70,
+      "economia": 60,
+      "controle": 66,
+      "comercio": 72,
+      "religiao": 14,
+      "moral": 14,
+      "ecologia": 32,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 66,
+      "poder": 52,
+      "imigracao": 38,
+      "geopolitica": 66,
+      "soberania": 78,
+      "economia": 66,
+      "controle": 72,
+      "comercio": 82,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 36,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Primeiro premiê islamista da Turquia moderna (1996–1997) e fundador do movimento Milli Görüş. Embora pregasse ruptura radical com o FMI, fim da união aduaneira com a UE e \"Ordem Justa\" islâmica, no poder governou em coalizão pragmática, criou o grupo D-8 e manteve vínculos básicos com a OTAN até sofrer intervenção militar \"pós-moderna\" em 1997.",
+      "en": "Modern Turkey’s first Islamist prime minister (1996–1997) and founder of the Milli Görüş movement. Although preaching a radical break from the IMF, EU customs union, and an Islamic \"Just Order,\" in office he governed pragmatically in coalition, founded the D-8, and kept NATO ties until the 1997 \"post-modern coup.\""
+    },
+    "evidence": [
+      {
+        "title": "Necmettin Erbakan — Prime Minister of Turkey (1996–1997)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Necmettin-Erbakan"
+      },
+      {
+        "title": "Turkey’s 1997 Military Memorandum and Political Islam",
+        "institution": "Carnegie Endowment for International Peace",
+        "year": 2020,
+        "url": "https://carnegieendowment.org/"
+      }
+    ]
+  },
+  {
+    "id": "suharto",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 5,
+      "poder": 95,
+      "imigracao": 86,
+      "geopolitica": 76,
+      "soberania": 66,
+      "economia": 40,
+      "controle": 68,
+      "comercio": 54,
+      "religiao": 40,
+      "moral": 18,
+      "ecologia": 16,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 28,
+      "poder": 68,
+      "imigracao": 72,
+      "geopolitica": 58,
+      "soberania": 68,
+      "economia": 44,
+      "controle": 56,
+      "comercio": 44,
+      "religiao": 46,
+      "moral": 22,
+      "ecologia": 26,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Ditadura da \"Nova Ordem\" na Indonésia (1967–1998): ascendeu após expurgos anticomunistas de 1965–66 (500 mil+ mortos) e ocupou Timor-Leste (1975). Aliou repressão política severa e corrupção familiar a tecnocratas pró-mercado (\"Máfia de Berkeley\"), reduzindo pobreza extrema mas acelerando desmatamento massivo.",
+      "en": "Indonesia’s \"New Order\" dictatorship (1967–1998): took power amid the 1965–66 anti-communist purges (500,000+ killed) and occupied East Timor (1975). Paired severe political repression and family cronyism with pro-market technocrats (\"Berkeley Mafia\"), cutting extreme poverty while accelerating mass deforestation."
+    },
+    "evidence": [
+      {
+        "title": "Suharto — President of Indonesia (1967–1998)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Suharto"
+      },
+      {
+        "title": "East Timor: Truth, Justice and the Legacy of Suharto’s Occupation",
+        "institution": "Human Rights Watch",
+        "year": 2020,
+        "url": "https://www.hrw.org/asia/indonesia"
+      }
+    ]
+  },
+  {
+    "id": "osama-bin-laden",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 1.5,
+      "poder": 94,
+      "imigracao": 86,
+      "geopolitica": 96,
+      "soberania": 78,
+      "economia": 42,
+      "controle": 44,
+      "comercio": 72,
+      "religiao": 1,
+      "moral": 2,
+      "ecologia": 34,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 8,
+      "poder": 86,
+      "imigracao": 88,
+      "geopolitica": 95,
+      "soberania": 84,
+      "economia": 44,
+      "controle": 40,
+      "comercio": 76,
+      "religiao": 0.5,
+      "moral": 2,
+      "ecologia": 48,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Fundador e líder da organização terrorista transnacional Al-Qaeda (1988–2011): sem gerir um Estado soberano, impôs doutrina salafista-jihadista extremista, rejeição total à democracia e guerra assimétrica global culminando nos atentados de 11 de setembro de 2001. Suas declarações combinavam puritanismo religioso radical com críticas ocasionais ao consumismo e às emissões ocidentais.",
+      "en": "Founder and leader of the transnational terrorist group Al-Qaeda (1988–2011): without governing a sovereign state, enforced extremist Salafi-jihadist doctrine, total rejection of democracy, and global asymmetric warfare culminating in the 9/11 attacks. His statements mixed rigid religious puritanism with occasional critiques of Western consumerism and emissions."
+    },
+    "evidence": [
+      {
+        "title": "Osama bin Laden — Founder of al-Qaeda",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Osama-bin-Laden"
+      },
+      {
+        "title": "The Evolution of Al-Qaeda and Global Jihadism",
+        "institution": "Council on Foreign Relations",
+        "year": 2024,
+        "url": "https://www.cfr.org/backgrounder/al-qaeda"
+      }
+    ]
+  },
+  {
+    "id": "zhu-rongji",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 8,
+      "poder": 84,
+      "imigracao": 72,
+      "geopolitica": 50,
+      "soberania": 44,
+      "economia": 46,
+      "controle": 64,
+      "comercio": 26,
+      "religiao": 88,
+      "moral": 36,
+      "ecologia": 30,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 24,
+      "poder": 68,
+      "imigracao": 66,
+      "geopolitica": 42,
+      "soberania": 40,
+      "economia": 44,
+      "controle": 56,
+      "comercio": 22,
+      "religiao": 82,
+      "moral": 38,
+      "ecologia": 40,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Premiê tecnocrático da China (1998–2003, falecido em ago/2026): conduziu reestruturação drástica de estatais deficitárias (demitindo milhões), reformou o sistema tributário e bancário e liderou as negociações para entrada da China na OMC em 2001. Manteve estrita lealdade ao monopólio político do PCC e controle estatal de setores estratégicos.",
+      "en": "Technocratic Premier of China (1998–2003, died Aug 2026): spearheaded drastic restructuring of loss-making SOEs (laying off millions), overhauled fiscal and banking systems, and led negotiations for China’s 2001 WTO accession. Maintained strict loyalty to the CCP’s political monopoly and state control over strategic sectors."
+    },
+    "evidence": [
+      {
+        "title": "Former Chinese Premier Zhu Rongji, Architect of 1990s Reforms, Dies at 97",
+        "institution": "Associated Press",
+        "year": 2026,
+        "url": "https://apnews.com/hub/china"
+      },
+      {
+        "title": "Zhu Rongji — Premier of China & WTO Accession",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2026,
+        "url": "https://www.britannica.com/biography/Zhu-Rongji"
+      }
+    ]
+  }
+]

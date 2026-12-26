@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "imperador-jimmu",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 5,
+      "poder": 76,
+      "imigracao": 72,
+      "geopolitica": 90,
+      "soberania": 85,
+      "economia": 55,
+      "controle": 58,
+      "comercio": 65,
+      "religiao": 2,
+      "moral": 14,
+      "ecologia": 48,
+      "tecnociencia": 20
+    },
+    "rhetoricVector": {
+      "estrutura": 15,
+      "representacao": 5,
+      "poder": 68,
+      "imigracao": 70,
+      "geopolitica": 88,
+      "soberania": 85,
+      "economia": 50,
+      "controle": 55,
+      "comercio": 65,
+      "religiao": 2,
+      "moral": 14,
+      "ecologia": 55,
+      "tecnociencia": 20
+    },
+    "practiceSummary": {
+      "pt": "Figura fundadora lendária (Kojiki e Nihon Shoki): a narrativa atribui a Jimmu a expedição militar a Yamato (Jimmu Tōsei), centralização clânica sob linhagem divina de Amaterasu e base simbólica do xintoísmo estatal moderno. Por seu caráter mítico, os vetores refletem o arquétipo imperial documentado nas crônicas oficiais.",
+      "en": "Legendary founding emperor (Kojiki and Nihon Shoki): official chronicles credit Jimmu with the eastern military conquest of Yamato (Jimmu Tōsei), clan centralization under Amaterasu divine lineage, and the mythic foundation later codified into State Shinto. Because his historicity is legendary, scores reflect the imperial charter narrative."
+    },
+    "evidence": [
+      {
+        "title": "Kojiki & Nihon Shoki — Imperial Founding Chronicles",
+        "institution": "Imperial Household Agency",
+        "year": 712,
+        "url": "https://www.kunaicho.go.jp/"
+      },
+      {
+        "title": "Encyclopedia of Shinto — Emperor Jimmu & State Foundation Myth",
+        "institution": "Kokugakuin University",
+        "year": 2020,
+        "url": "https://www.kokugakuin.ac.jp/"
+      }
+    ]
+  },
+  {
+    "id": "imperador-meiji",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 24,
+      "poder": 84,
+      "imigracao": 82,
+      "geopolitica": 90,
+      "soberania": 82,
+      "economia": 44,
+      "controle": 60,
+      "comercio": 56,
+      "religiao": 10,
+      "moral": 28,
+      "ecologia": 16,
+      "tecnociencia": 86
+    },
+    "rhetoricVector": {
+      "estrutura": 15,
+      "representacao": 40,
+      "poder": 70,
+      "imigracao": 74,
+      "geopolitica": 82,
+      "soberania": 80,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 52,
+      "religiao": 12,
+      "moral": 34,
+      "ecologia": 20,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Restauração Meiji (1868–1912): a Carta do Juramento prometeu assembleias deliberativas, mas a prática consolidou Estado unitário centralizado (abolição dos han em 1871), Constituição de 1889 com soberania imperial, Lei de Paz Pública (1900), xintoísmo estatal, assimilação forçada (Ainu/Okinawa/Coreia) e guerras contra China (1894–95) e Rússia (1904–05), aliadas a industrialização acelerada.",
+      "en": "Meiji Restoration (1868–1912): despite the Charter Oath promising deliberative assemblies, practice built a centralized unitary state (1871 abolition of han domains), the 1889 Constitution under imperial sovereignty, the 1900 Public Order Police Law, State Shinto, forced assimilation, and wars against China (1894–95) and Russia (1904–05), alongside rapid industrialization."
+    },
+    "evidence": [
+      {
+        "title": "Constitution of the Empire of Japan (1889) & Imperial Rescript on Education (1890)",
+        "institution": "National Diet Library of Japan",
+        "year": 1889,
+        "url": "https://www.ndl.go.jp/"
+      },
+      {
+        "title": "Meiji Era State-Building and Military Expansion Records",
+        "institution": "Japan Center for Asian Historical Records (JACAR)",
+        "year": 1910,
+        "url": "https://www.jacar.go.jp/"
+      }
+    ]
+  },
+  {
+    "id": "oda-nobunaga",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 4,
+      "poder": 90,
+      "imigracao": 42,
+      "geopolitica": 92,
+      "soberania": 76,
+      "economia": 32,
+      "controle": 38,
+      "comercio": 30,
+      "religiao": 82,
+      "moral": 46,
+      "ecologia": 22,
+      "tecnociencia": 85
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 8,
+      "poder": 84,
+      "imigracao": 40,
+      "geopolitica": 88,
+      "soberania": 74,
+      "economia": 28,
+      "controle": 32,
+      "comercio": 26,
+      "religiao": 78,
+      "moral": 48,
+      "ecologia": 24,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Daimiô do período Sengoku (1534–1582): aliou liberalização mercantil radical (rakuichi-rakuza, abolindo guildas e pedágios sekisho) e abertura ao comércio português/jesuíta com terror militar extremo — massacrou monges do Monte Hiei (1571) e os Ikkō-ikki em Nagashima, depôs o xogunato Ashikaga e revolucionou a guerra com arcabuzes em massa em Nagashino (1575).",
+      "en": "Sengoku daimyo (1534–1582): paired radical commercial deregulation (rakuichi-rakuza abolishing guild monopolies and toll barriers) and openness to Portuguese/Jesuit trade with ruthless military terror—destroying Enryaku-ji (1571) and the Ikkō-ikki at Nagashima, deposing the Ashikaga shogunate, and pioneering massed matchlock tactics at Nagashino (1575)."
+    },
+    "evidence": [
+      {
+        "title": "Rakuichi-Rakuza Commercial Edicts & Azuchi-Momoyama Historical Records",
+        "institution": "National Diet Library of Japan",
+        "year": 1577,
+        "url": "https://www.ndl.go.jp/"
+      },
+      {
+        "title": "Oda Nobunaga — Unification and Military Campaigns",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "qin-shi-huang",
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 2,
+      "poder": 98,
+      "imigracao": 80,
+      "geopolitica": 94,
+      "soberania": 92,
+      "economia": 72,
+      "controle": 90,
+      "comercio": 84,
+      "religiao": 45,
+      "moral": 28,
+      "ecologia": 18,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 2,
+      "representacao": 3,
+      "poder": 94,
+      "imigracao": 78,
+      "geopolitica": 90,
+      "soberania": 90,
+      "economia": 70,
+      "controle": 88,
+      "comercio": 80,
+      "religiao": 42,
+      "moral": 30,
+      "ecologia": 20,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Primeiro Imperador da China (221–210 a.C.): unificou os Estados Combatentes sob autocracia legalista extrema, aboliu o feudalismo pelas comandarias centralizadas (junxian), padronizou escrita, moeda e pesos, impôs a queima de livros e perseguição a letrados (213–212 a.C.) e mobilizou corveia massiva na Grande Muralha, no Canal Lingqu e no mausoléu de terracota.",
+      "en": "First Emperor of unified China (221–210 BCE): conquered the Warring States under extreme Legalist autocracy, replaced feudalism with centralized commanderies (junxian), standardized script, currency, and measures, enforced book burning and scholar suppression (213–212 BCE), and deployed massive forced labor for the Great Wall, Lingqu Canal, and Terracotta Army."
+    },
+    "evidence": [
+      {
+        "title": "Shiji (Records of the Grand Historian) — Annals of Qin Shi Huang",
+        "institution": "Library of Congress — Chinese Rare Book Collection",
+        "year": 2024,
+        "url": "https://www.loc.gov/"
+      },
+      {
+        "title": "Qin Shi Huang — Legalism, Unification & State Centralization",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "carlos-v",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 14,
+      "poder": 84,
+      "imigracao": 68,
+      "geopolitica": 90,
+      "soberania": 76,
+      "economia": 48,
+      "controle": 72,
+      "comercio": 70,
+      "religiao": 6,
+      "moral": 8,
+      "ecologia": 28,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 12,
+      "poder": 82,
+      "imigracao": 72,
+      "geopolitica": 86,
+      "soberania": 68,
+      "economia": 48,
+      "controle": 70,
+      "comercio": 68,
+      "religiao": 2,
+      "moral": 6,
+      "ecologia": 30,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Imperador do Sacro Império e Rei da Espanha (1516–1556): pregou monarquia católica universal, mas governou um império composto altamente descentralizado (estrutura 62) entre Espanha, Países Baixos, Áustria e Américas. Esmagou os comuneros (1521), travou guerras constantes contra França, otomanos e príncipes protestantes, e teve de ceder à Paz de Augsburgo (1555).",
+      "en": "Holy Roman Emperor and King of Spain (1516–1556): proclaimed a universal Catholic monarchy yet ruled a highly decentralized composite empire across Spain, the Low Countries, Austria, and the Americas. He crushed the Castilian Comuneros (1521), waged continuous wars against France, the Ottomans, and Protestant princes, and ultimately conceded the Peace of Augsburg (1555)."
+    },
+    "evidence": [
+      {
+        "title": "Edict of Worms (1521) & Peace of Augsburg (1555)",
+        "institution": "Portal de Archivos Españoles (PARES)",
+        "year": 1555,
+        "url": "https://pares.cultura.gob.es/"
+      },
+      {
+        "title": "Charles V — Habsburg Empire & Counter-Reformation Wars",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "auguste-blanqui",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 24,
+      "poder": 76,
+      "imigracao": 42,
+      "geopolitica": 74,
+      "soberania": 64,
+      "economia": 88,
+      "controle": 82,
+      "comercio": 66,
+      "religiao": 98,
+      "moral": 62,
+      "ecologia": 40,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 48,
+      "poder": 58,
+      "imigracao": 38,
+      "geopolitica": 70,
+      "soberania": 58,
+      "economia": 92,
+      "controle": 84,
+      "comercio": 64,
+      "religiao": 99,
+      "moral": 68,
+      "ecologia": 42,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Revolucionário francês (1805–1881): nunca exerceu poder estatal, mas liderou sociedades secretas e insurreições armadas (1839, 1870) defendendo tomada elitista do poder por minoria disciplinada e ditadura revolucionária provisória — divergindo da retórica emancipatória popular e do anticlericalismo radical (\"Nem Deus nem mestre\").",
+      "en": "French revolutionary (1805–1881): never held state office, yet led secret societies and armed insurrections (1839, 1870) advocating vanguard seizure of power and a temporary revolutionary dictatorship—diverging from broader popular-emancipation rhetoric while maintaining militant atheism (\"Neither God nor master\")."
+    },
+    "evidence": [
+      {
+        "title": "Louis-Auguste Blanqui — Fonds d'Archives & Manuscripts",
+        "institution": "Bibliothèque nationale de France (BnF)",
+        "year": 2024,
+        "url": "https://www.bnf.fr/"
+      },
+      {
+        "title": "Critique sociale & Insurrectionary Socialism Profile",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "swrd-bandaranaike",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 68,
+      "poder": 60,
+      "imigracao": 78,
+      "geopolitica": 26,
+      "soberania": 76,
+      "economia": 80,
+      "controle": 78,
+      "comercio": 70,
+      "religiao": 24,
+      "moral": 34,
+      "ecologia": 50,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 78,
+      "poder": 48,
+      "imigracao": 64,
+      "geopolitica": 20,
+      "soberania": 72,
+      "economia": 84,
+      "controle": 78,
+      "comercio": 68,
+      "religiao": 32,
+      "moral": 40,
+      "ecologia": 52,
+      "tecnociencia": 42
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro do Ceilão (1956–1959): elegeu-se com plataforma democrática socialista e não alinhada (fechou bases britânicas), nacionalizou portos e ônibus, mas promulgou a Lei Sinhala Only (1956), marginalizando a minoria tâmil, impôs estado de emergência durante os tumultos de 1958 e politizou o nacionalismo budista até ser assassinado por um monge.",
+      "en": "Prime Minister of Ceylon (1956–1959): won on a democratic socialist and non-aligned platform (closing British bases), nationalized buses and the Port of Colombo, yet enacted the Sinhala Only Act (1956) marginalizing Tamils, imposed emergency rule during the 1958 riots, and fueled Buddhist nationalism until assassinated by a monk."
+    },
+    "evidence": [
+      {
+        "title": "Official Language Act No. 33 of 1956 (Sinhala Only Act)",
+        "institution": "Parliament of Sri Lanka",
+        "year": 1956,
+        "url": "https://www.parliament.lk/"
+      },
+      {
+        "title": "S.W.R.D. Bandaranaike — Nationalizations & Non-Aligned Policy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "jose-ii-da-austria",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 12,
+      "poder": 72,
+      "imigracao": 68,
+      "geopolitica": 74,
+      "soberania": 80,
+      "economia": 60,
+      "controle": 74,
+      "comercio": 80,
+      "religiao": 62,
+      "moral": 46,
+      "ecologia": 32,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 24,
+      "poder": 54,
+      "imigracao": 58,
+      "geopolitica": 66,
+      "soberania": 76,
+      "economia": 56,
+      "controle": 68,
+      "comercio": 74,
+      "religiao": 68,
+      "moral": 58,
+      "ecologia": 34,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Imperador iluminista (1780–1790): aboliu a servidão pessoal (1781), decretou a Patente de Tolerância (1781) e fechou centenas de mosteiros (josefinismo), mas combinou discurso humanitário com absolutismo burocrático, polícia secreta, imposição do alemão na administração, tarifas mercantilistas e guerra otomana, gerando revoltas na Bélgica e Hungria.",
+      "en": "Enlightened absolutist emperor (1780–1790): abolished personal serfdom (1781), issued the Patent of Toleration (1781), and dissolved hundreds of monasteries (Josephinism), yet paired humanitarian rhetoric with top-down autocracy, secret police, forced Germanization, mercantilist tariffs, and Ottoman war—provoking revolts in Belgium and Hungary."
+    },
+    "evidence": [
+      {
+        "title": "Patent of Toleration (1781) & Serfdom Abolition Patent",
+        "institution": "Austrian State Archives (Staatsarchiv)",
+        "year": 1781,
+        "url": "https://www.statearchives.gv.at/"
+      },
+      {
+        "title": "Joseph II — Josephinism & Enlightened Despotism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "rei-davi",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 18,
+      "poder": 72,
+      "imigracao": 64,
+      "geopolitica": 90,
+      "soberania": 82,
+      "economia": 44,
+      "controle": 58,
+      "comercio": 66,
+      "religiao": 4,
+      "moral": 18,
+      "ecologia": 52,
+      "tecnociencia": 20
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 24,
+      "poder": 64,
+      "imigracao": 62,
+      "geopolitica": 86,
+      "soberania": 80,
+      "economia": 44,
+      "controle": 54,
+      "comercio": 64,
+      "religiao": 2,
+      "moral": 22,
+      "ecologia": 54,
+      "tecnociencia": 22
+    },
+    "practiceSummary": {
+      "pt": "Rei de Israel (c. 1040–970 a.C.): segundo a tradição bíblica e evidências contextuais, unificou as tribos de Israel e Judá, conquistou Jerusalém como capital centralizada, travou guerras expansivas contra filisteus, moabitas, edomitas e arameus, instituiu censo e tributação estatal e vinculou a monarquia diretamente ao culto de Javé.",
+      "en": "King of Israel (c. 1040–970 BCE): according to biblical narrative and historical context, united the tribes of Israel and Judah, captured Jerusalem as a centralized capital, waged expansionist wars against Philistines, Moab, Edom, and Aram, instituted census and royal taxation, and anchored kingship directly in Yahweh worship."
+    },
+    "evidence": [
+      {
+        "title": "David — Biblical Monarchy and Ancient Near East Context",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Israelite Monarchy & Jerusalem Historical Overview",
+        "institution": "Israel Museum, Jerusalem",
+        "year": 2024,
+        "url": "https://www.imj.org.il/"
+      }
+    ]
+  },
+  {
+    "id": "lyndon-b-johnson",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 76,
+      "poder": 66,
+      "imigracao": 24,
+      "geopolitica": 84,
+      "soberania": 70,
+      "economia": 60,
+      "controle": 62,
+      "comercio": 34,
+      "religiao": 68,
+      "moral": 68,
+      "ecologia": 56,
+      "tecnociencia": 82
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 84,
+      "poder": 52,
+      "imigracao": 26,
+      "geopolitica": 60,
+      "soberania": 62,
+      "economia": 64,
+      "controle": 62,
+      "comercio": 32,
+      "religiao": 64,
+      "moral": 76,
+      "ecologia": 64,
+      "tecnociencia": 84
+    },
+    "practiceSummary": {
+      "pt": "Presidente dos EUA (1963–1969): grande divergência entre agenda doméstica e política externa. Promoveu a Grande Sociedade (Medicare/Medicaid), Civil Rights Act (1964), Voting Rights Act (1965), Immigration Act (1965) e Wilderness Act, mas escalou dramaticamente a Guerra do Vietnã (>500 mil tropas, Operação Rolling Thunder), interveio na República Dominicana (1965) e manteve vigilância COINTELPRO.",
+      "en": "US President (1963–1969): sharp divergence between domestic reform and foreign war. Enacted the Great Society (Medicare/Medicaid), Civil Rights Act (1964), Voting Rights Act (1965), Hart-Celler Immigration Act (1965), and Wilderness Act, yet massively escalated the Vietnam War (>500k troops, Rolling Thunder), intervened in the Dominican Republic (1965), and tolerated COINTELPRO surveillance."
+    },
+    "evidence": [
+      {
+        "title": "Civil Rights Act (1964), Voting Rights Act (1965) & Gulf of Tonkin Resolution",
+        "institution": "U.S. National Archives (NARA)",
+        "year": 1965,
+        "url": "https://www.archives.gov/"
+      },
+      {
+        "title": "Foreign Relations of the United States — Vietnam Escalation (1964–1968)",
+        "institution": "U.S. Department of State — Office of the Historian",
+        "year": 2024,
+        "url": "https://history.state.gov/"
+      }
+    ]
+  },
+  {
+    "id": "lachlan-macquarie",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 18,
+      "poder": 76,
+      "imigracao": 70,
+      "geopolitica": 68,
+      "soberania": 66,
+      "economia": 56,
+      "controle": 68,
+      "comercio": 44,
+      "religiao": 28,
+      "moral": 34,
+      "ecologia": 30,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 28,
+      "poder": 60,
+      "imigracao": 56,
+      "geopolitica": 54,
+      "soberania": 62,
+      "economia": 54,
+      "controle": 62,
+      "comercio": 42,
+      "religiao": 26,
+      "moral": 46,
+      "ecologia": 34,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Governador de Nova Gales do Sul (1810–1821): encerrou a junta militar, empreendeu grandes obras públicas, fundou o Bank of NSW e integrou condenados libertos (emancipistas). Contudo, governou de forma autocrática, criou escola de assimilação forçada para crianças aborígenes e ordenou a expedição punitiva que resultou no Massacre de Appin (1816).",
+      "en": "Governor of New South Wales (1810–1821): replaced military junta rule with major public works, founded the Bank of NSW, and emancipated former convicts. Yet he governed autocratically, established an assimilationist Native Institution school, and ordered the 1816 punitive expedition culminating in the Appin Massacre against Dharawal people."
+    },
+    "evidence": [
+      {
+        "title": "Governor Lachlan Macquarie — Official Papers & Dispatches",
+        "institution": "State Library of New South Wales",
+        "year": 1821,
+        "url": "https://www.sl.nsw.gov.au/"
+      },
+      {
+        "title": "Australian Dictionary of Biography — Lachlan Macquarie",
+        "institution": "Australian National University",
+        "year": 2024,
+        "url": "https://adb.anu.edu.au/"
+      }
+    ]
+  },
+  {
+    "id": "gustavo-ii-adolfo",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 22,
+      "poder": 78,
+      "imigracao": 64,
+      "geopolitica": 94,
+      "soberania": 84,
+      "economia": 48,
+      "controle": 78,
+      "comercio": 66,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 26,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 26,
+      "poder": 72,
+      "imigracao": 62,
+      "geopolitica": 86,
+      "soberania": 76,
+      "economia": 46,
+      "controle": 74,
+      "comercio": 64,
+      "religiao": 4,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Rei da Suécia (1611–1632): combinou discurso de defesa da liberdade protestante na Guerra dos Trinta Anos com expansão imperial agressiva no Báltico financiada por subsídios franceses. Modernizou a guerra (infantaria linear e artilharia móvel), centralizou a burocracia estatal com Axel Oxenstierna e reforçou a ortodoxia luterana.",
+      "en": "King of Sweden (1611–1632): paired rhetoric of defending German Protestant liberty in the Thirty Years' War with aggressive Baltic imperial expansion funded by French subsidies. He revolutionized combined-arms warfare (linear infantry and light artillery), centralized bureaucracy with Axel Oxenstierna, and enforced Lutheran orthodoxy."
+    },
+    "evidence": [
+      {
+        "title": "Gustav II Adolf — State Reorganization & Thirty Years' War",
+        "institution": "Swedish National Archives (Riksarkivet)",
+        "year": 1632,
+        "url": "https://riksarkivet.se/"
+      },
+      {
+        "title": "Gustav II Adolf — Military Reforms and Baltic Hegemony",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "carlos-x-gustavo",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 14,
+      "poder": 82,
+      "imigracao": 74,
+      "geopolitica": 95,
+      "soberania": 88,
+      "economia": 62,
+      "controle": 82,
+      "comercio": 84,
+      "religiao": 16,
+      "moral": 12,
+      "ecologia": 26,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 18,
+      "poder": 78,
+      "imigracao": 72,
+      "geopolitica": 90,
+      "soberania": 86,
+      "economia": 58,
+      "controle": 78,
+      "comercio": 80,
+      "religiao": 12,
+      "moral": 12,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Rei da Suécia (1654–1660): conduziu guerras expansionistas contínuas — invadiu e devastou a Polônia-Lituânia (Dilúvio, 1655–1660) e marchou sobre os estreitos congelados contra a Dinamarca, impondo o Tratado de Roskilde (1658). Internamente iniciou a Reduktion (1655), confiscando terras cedidas à nobreza para fortalecer o tesouro real.",
+      "en": "King of Sweden (1654–1660): waged relentless expansionist wars—invading and devastating Poland-Lithuania (the Deluge, 1655–1660) and marching across the frozen Belts to impose the Treaty of Roskilde (1658) on Denmark. Domestically he initiated the Reduktion (1655), reclaiming noble estates for the Crown."
+    },
+    "evidence": [
+      {
+        "title": "Treaty of Roskilde (1658) & The 1655 Reduktion",
+        "institution": "Swedish National Archives (Riksarkivet)",
+        "year": 1658,
+        "url": "https://riksarkivet.se/"
+      },
+      {
+        "title": "Charles X Gustav — Second Northern War",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "henrique-viii",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 74,
+      "geopolitica": 86,
+      "soberania": 88,
+      "economia": 36,
+      "controle": 76,
+      "comercio": 74,
+      "religiao": 22,
+      "moral": 12,
+      "ecologia": 26,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 14,
+      "poder": 84,
+      "imigracao": 72,
+      "geopolitica": 84,
+      "soberania": 86,
+      "economia": 38,
+      "controle": 72,
+      "comercio": 70,
+      "religiao": 10,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Rei da Inglaterra (1509–1547): inicialmente agraciado como \"Defensor da Fé\", rompeu com Roma pelo Ato de Supremacia (1534), submeteu a Igreja à Coroa, dissolveu mosteiros (vendendo terras majoritariamente à gentry privada), anexou Gales, esmagou a Peregrinação da Graça (1536) e executou dissidentes (Thomas More, Anne Boleyn, Thomas Cromwell) sob a Lei de Traição.",
+      "en": "King of England (1509–1547): originally titled \"Defender of the Faith\", he broke with Rome via the Act of Supremacy (1534), made the monarch head of the Church of England, dissolved the monasteries (selling much land to private gentry), incorporated Wales, crushed the Pilgrimage of Grace (1536), and executed dissenters under the Treasons Act."
+    },
+    "evidence": [
+      {
+        "title": "Act of Supremacy (1534) & Dissolution of the Monasteries Records",
+        "institution": "The National Archives (UK)",
+        "year": 1534,
+        "url": "https://www.nationalarchives.gov.uk/"
+      },
+      {
+        "title": "Henry VIII — Reformation Parliament & Tudor State",
+        "institution": "UK Parliament",
+        "year": 2024,
+        "url": "https://www.parliament.uk/"
+      }
+    ]
+  },
+  {
+    "id": "guilherme-ii-da-alemanha",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 18,
+      "poder": 84,
+      "imigracao": 88,
+      "geopolitica": 94,
+      "soberania": 86,
+      "economia": 56,
+      "controle": 72,
+      "comercio": 74,
+      "religiao": 16,
+      "moral": 10,
+      "ecologia": 20,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 12,
+      "poder": 86,
+      "imigracao": 90,
+      "geopolitica": 96,
+      "soberania": 88,
+      "economia": 54,
+      "controle": 70,
+      "comercio": 76,
+      "religiao": 12,
+      "moral": 8,
+      "ecologia": 22,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Imperador alemão (1888–1918): embora o Reich mantivesse estrutura federal (dominada pela Prússia) e Reichstag eleito, Guilherme II demitiu Bismarck (1890), seguiu a Weltpolitik com corrida naval contra o Reino Unido, supervisionou expansão colonial (genocídio hereró-nama), deu o \"cheque em branco\" à Áustria em 1914 e cedeu poder à ditadura militar na Primeira Guerra.",
+      "en": "German Emperor (1888–1918): within a Prussian-dominated federal empire and elected Reichstag, Wilhelm II dismissed Bismarck (1890), pursued Weltpolitik and a naval arms race against Britain, oversaw colonial brutality (Herero-Nama genocide), issued the 1914 \"blank check\" to Austria-Hungary, and ceded wartime governance to military dictatorship."
+    },
+    "evidence": [
+      {
+        "title": "Imperial Germany, Weltpolitik & World War I Records",
+        "institution": "Bundesarchiv (German Federal Archives)",
+        "year": 1918,
+        "url": "https://www.bundesarchiv.de/"
+      },
+      {
+        "title": "Wilhelm II — Biography and July Crisis",
+        "institution": "Deutsches Historisches Museum (LeMO)",
+        "year": 2024,
+        "url": "https://www.dhm.de/"
+      }
+    ]
+  },
+  {
+    "id": "constantino-o-grande",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 4,
+      "poder": 90,
+      "imigracao": 62,
+      "geopolitica": 92,
+      "soberania": 84,
+      "economia": 52,
+      "controle": 82,
+      "comercio": 68,
+      "religiao": 18,
+      "moral": 14,
+      "ecologia": 24,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 6,
+      "poder": 84,
+      "imigracao": 60,
+      "geopolitica": 88,
+      "soberania": 82,
+      "economia": 50,
+      "controle": 78,
+      "comercio": 66,
+      "religiao": 30,
+      "moral": 16,
+      "ecologia": 26,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Imperador romano (306–337): apesar da retórica de tolerância religiosa do Édito de Milão (313), privilegiou fortemente o cristianismo, convocou o Concílio de Niceia (325) e exilou dissidentes doutrinários. Reunificou o império em guerras civis, fundou Constantinopla (330), criou o solidus e vinculou hereditariamente colonos e artesãos ao Estado.",
+      "en": "Roman Emperor (306–337): despite the general religious toleration proclaimed in the Edict of Milan (313), he decisively favored Christianity, convened the Council of Nicaea (325), and exiled doctrinal dissenters. He reunified the empire through civil wars, founded Constantinople (330), introduced the solidus, and tightened hereditary economic obligations."
+    },
+    "evidence": [
+      {
+        "title": "Constantine I — Edict of Milan, Nicaea & Imperial Reforms",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Roman Imperial Coinage & Late Antique State Reorganization",
+        "institution": "British Museum",
+        "year": 2024,
+        "url": "https://www.britishmuseum.org/"
+      }
+    ]
+  },
+  {
+    "id": "vladimir-o-grande",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 8,
+      "poder": 76,
+      "imigracao": 54,
+      "geopolitica": 86,
+      "soberania": 70,
+      "economia": 56,
+      "controle": 74,
+      "comercio": 42,
+      "religiao": 2,
+      "moral": 20,
+      "ecologia": 32,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 10,
+      "poder": 70,
+      "imigracao": 52,
+      "geopolitica": 82,
+      "soberania": 68,
+      "economia": 58,
+      "controle": 70,
+      "comercio": 44,
+      "religiao": 2,
+      "moral": 22,
+      "ecologia": 34,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Grão-príncipe de Kiev (980–1015): consolidou a Rus de Kiev após guerra sucessória, adotou o cristianismo ortodoxo bizantino em 988 (derrubando ídolos pagãos e ordenando o batismo em massa no Dniepre), expandiu fortificações fronteiriças contra pechenegues e preservou o comércio fluvial com Bizâncio por meio de aliança dinástica.",
+      "en": "Grand Prince of Kievan Rus' (980–1015): unified Rus' territories following a violent succession war, converted to Byzantine Orthodox Christianity in 988 (destroying pagan idols and mandating mass baptism in the Dnieper), fortified frontiers against the Pechenegs, and deepened Dnieper trade ties with Byzantium via dynastic alliance."
+    },
+    "evidence": [
+      {
+        "title": "Vladimir I — Christianization of Kievan Rus' (988)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset — Historical Context",
+        "institution": "University of Rochester",
+        "year": 2020,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "nikita-khrushchev",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 12,
+      "poder": 84,
+      "imigracao": 78,
+      "geopolitica": 78,
+      "soberania": 78,
+      "economia": 92,
+      "controle": 90,
+      "comercio": 80,
+      "religiao": 98,
+      "moral": 36,
+      "ecologia": 18,
+      "tecnociencia": 82
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 36,
+      "poder": 62,
+      "imigracao": 48,
+      "geopolitica": 56,
+      "soberania": 68,
+      "economia": 94,
+      "controle": 90,
+      "comercio": 76,
+      "religiao": 96,
+      "moral": 42,
+      "ecologia": 28,
+      "tecnociencia": 88
+    },
+    "practiceSummary": {
+      "pt": "Líder da URSS (1953–1964): forte divergência entre retórica e prática. O Discurso Secreto (1956) denunciou Stalin e libertou presos do Gulag sob retórica de \"coexistência pacífica\", mas Khrushchev esmagou a Revolução Húngara com tanques (1956), ergueu o Muro de Berlim (1961), provocou a Crise dos Mísseis de Cuba (1962), reprimiu grevistas em Novocherkassk e fechou milhares de igrejas.",
+      "en": "Soviet leader (1953–1964): stark rhetoric-practice gap. The 1956 Secret Speech denounced Stalin and emptied Gulag camps amid \"peaceful coexistence\" rhetoric, yet Khrushchev crushed the 1956 Hungarian Revolution with tanks, built the Berlin Wall (1961), triggered the Cuban Missile Crisis (1962), suppressed Novocherkassk strikers, and shut down thousands of churches."
+    },
+    "evidence": [
+      {
+        "title": "1956 Secret Speech, Hungarian Crisis & Cuban Missile Crisis Documents",
+        "institution": "Wilson Center Digital Archive",
+        "year": 1962,
+        "url": "https://digitalarchive.wilsoncenter.org/"
+      },
+      {
+        "title": "Foreign Relations of the United States — Cuban Missile Crisis",
+        "institution": "U.S. Department of State — Office of the Historian",
+        "year": 2024,
+        "url": "https://history.state.gov/"
+      }
+    ]
+  },
+  {
+    "id": "jean-paul-marat",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 38,
+      "poder": 84,
+      "imigracao": 48,
+      "geopolitica": 70,
+      "soberania": 72,
+      "economia": 76,
+      "controle": 78,
+      "comercio": 62,
+      "religiao": 86,
+      "moral": 54,
+      "ecologia": 36,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 74,
+      "poder": 58,
+      "imigracao": 36,
+      "geopolitica": 60,
+      "soberania": 66,
+      "economia": 82,
+      "controle": 76,
+      "comercio": 56,
+      "religiao": 88,
+      "moral": 60,
+      "ecologia": 38,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Jornalista e deputado jacobino (1743–1793): em The Chains of Slavery e L'Ami du peuple exaltou a soberania popular contra a tirania, mas na prática incitou e justificou os Massacres de Setembro (1792), exigiu depuração violenta da Convenção, comitês de vigilância e tribunais revolucionários, defendendo controle de preços e requisições para os sans-culottes.",
+      "en": "Jacobin journalist and Convention deputy (1743–1793): in The Chains of Slavery and L'Ami du peuple he championed popular sovereignty against despotism, yet in action he incited and justified the September Massacres (1792), demanded the purge of Girondin deputies, surveillance committees, and summary executions alongside price controls."
+    },
+    "evidence": [
+      {
+        "title": "L'Ami du peuple — Revolutionary Periodicals Archive",
+        "institution": "Bibliothèque nationale de France (BnF)",
+        "year": 1793,
+        "url": "https://www.bnf.fr/"
+      },
+      {
+        "title": "Jean-Paul Marat — French Revolution & Montagnard Faction",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "grigory-zinoviev",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 34,
+      "geopolitica": 74,
+      "soberania": 52,
+      "economia": 92,
+      "controle": 92,
+      "comercio": 74,
+      "religiao": 98,
+      "moral": 62,
+      "ecologia": 30,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 42,
+      "poder": 74,
+      "imigracao": 18,
+      "geopolitica": 66,
+      "soberania": 40,
+      "economia": 96,
+      "controle": 92,
+      "comercio": 70,
+      "religiao": 98,
+      "moral": 68,
+      "ecologia": 32,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Comintern (1919–1926) e chefe partidário em Leningrado: retórica internacionalista proletária e de democracia soviética contrastada pela execução do Terror Vermelho, supressão de partidos rivais, apoio ao esmagamento de Kronstadt (1921) e aliança inicial com Stalin para centralizar o aparato de partido único antes de ser fuzilado no Grande Expurgo (1936).",
+      "en": "Comintern Chairman (1919–1926) and Leningrad party boss: internationalist proletarian rhetoric contrasted with enforcement of the Red Terror, suppression of rival socialist parties, backing the crushing of Kronstadt (1921), and allying with Stalin to lock in one-party apparatus control before his execution in the 1936 Moscow Show Trial."
+    },
+    "evidence": [
+      {
+        "title": "Comintern Congress Records & Bolshevik Leadership Archive",
+        "institution": "Wilson Center Digital Archive",
+        "year": 1926,
+        "url": "https://digitalarchive.wilsoncenter.org/"
+      },
+      {
+        "title": "Grigory Zinoviev — Comintern & Great Purge",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "dom-joao-iv-portugal",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 18,
+      "poder": 72,
+      "imigracao": 60,
+      "geopolitica": 72,
+      "soberania": 76,
+      "economia": 44,
+      "controle": 74,
+      "comercio": 54,
+      "religiao": 6,
+      "moral": 14,
+      "ecologia": 36,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 22,
+      "poder": 68,
+      "imigracao": 62,
+      "geopolitica": 68,
+      "soberania": 78,
+      "economia": 44,
+      "controle": 72,
+      "comercio": 56,
+      "religiao": 4,
+      "moral": 12,
+      "ecologia": 36,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Rei da Restauração (1640–1656): rompeu a União Ibérica e conduziu a guerra defensiva contra a Espanha, recorrendo frequentemente às Cortes para tributação e legitimidade. Firmou tratados comerciais estratégicos com a Inglaterra (1654), manteve o catolicismo confessional e a Inquisição, e apoiou a proteção jesuíta aos indígenas no Brasil.",
+      "en": "King of the Portuguese Restoration (1640–1656): broke the Iberian Union and waged defensive war against Spain, consulting the Cortes regularly for war taxation and legitimacy. He secured crucial commercial treaties with England (1654), upheld confessional Catholicism and the Inquisition, and backed Jesuit protection of Indigenous peoples in Brazil."
+    },
+    "evidence": [
+      {
+        "title": "Documentos da Restauração de 1640 e Cortes de Lisboa",
+        "institution": "Arquivo Nacional da Torre do Tombo",
+        "year": 1640,
+        "url": "https://antt.dglab.gov.pt/"
+      },
+      {
+        "title": "John IV of Portugal — Restoration War & Treaties",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "carlos-i-inglaterra",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 8,
+      "poder": 88,
+      "imigracao": 60,
+      "geopolitica": 74,
+      "soberania": 78,
+      "economia": 36,
+      "controle": 76,
+      "comercio": 66,
+      "religiao": 4,
+      "moral": 12,
+      "ecologia": 28,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 6,
+      "poder": 82,
+      "imigracao": 58,
+      "geopolitica": 70,
+      "soberania": 76,
+      "economia": 38,
+      "controle": 74,
+      "comercio": 64,
+      "religiao": 2,
+      "moral": 12,
+      "ecologia": 30,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Rei da Inglaterra, Escócia e Irlanda (1625–1649): governou onze anos sem Parlamento (Governo Pessoal, 1629–1640), impôs impostos extraparlamentares (Ship Money), usou a Câmara Estrelada para censura e punição, forçou o anglicanismo laudianista na Escócia e desencadeou as Guerras Civis Inglesas até sua execução por traição em 1649.",
+      "en": "King of England, Scotland, and Ireland (1625–1649): ruled eleven years without Parliament (Personal Rule, 1629–1640), levied extraparliamentary taxes (Ship Money), used the Star Chamber for censorship and repression, imposed Laudian Anglicanism on Scotland, and precipitated the English Civil Wars ending in his 1649 execution."
+    },
+    "evidence": [
+      {
+        "title": "Petition of Right (1628), Personal Rule & Trial of Charles I",
+        "institution": "UK Parliament",
+        "year": 1649,
+        "url": "https://www.parliament.uk/"
+      },
+      {
+        "title": "Charles I — Civil War & State Papers",
+        "institution": "The National Archives (UK)",
+        "year": 1649,
+        "url": "https://www.nationalarchives.gov.uk/"
+      }
+    ]
+  },
+  {
+    "id": "oliver-cromwell",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 16,
+      "poder": 86,
+      "imigracao": 44,
+      "geopolitica": 88,
+      "soberania": 80,
+      "economia": 44,
+      "controle": 66,
+      "comercio": 78,
+      "religiao": 24,
+      "moral": 12,
+      "ecologia": 38,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 58,
+      "poder": 54,
+      "imigracao": 42,
+      "geopolitica": 68,
+      "soberania": 72,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 72,
+      "religiao": 30,
+      "moral": 14,
+      "ecologia": 42,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Lorde Protetor (1653–1658): acentuada divergência entre retórica e prática. Lutou pela liberdade parlamentar contra Carlos I e readmitiu judeus na Inglaterra (1655–56), mas dissolveu o Rump Parliament à força (1653), impôs ditadura militar dos Majores-Generais, promoveu campanhas brutais na Irlanda (Drogheda e Wexford, 1649), decretou o Ato de Navegação mercantilista (1651) e fechou teatros sob moral puritana.",
+      "en": "Lord Protector (1653–1658): stark rhetoric-practice divergence. Fought for parliamentary liberty against Charles I and readmitted Jews to England (1655–56), yet forcibly dissolved the Rump Parliament (1653), imposed military dictatorship under the Major-Generals, waged brutal Irish campaigns (Drogheda and Wexford, 1649), enacted the mercantilist Navigation Act (1651), and policed Puritan morality."
+    },
+    "evidence": [
+      {
+        "title": "Instrument of Government (1653) & Protectorate Records",
+        "institution": "The National Archives (UK)",
+        "year": 1653,
+        "url": "https://www.nationalarchives.gov.uk/"
+      },
+      {
+        "title": "Oliver Cromwell — Dissolution of Parliament & Rule of the Major-Generals",
+        "institution": "UK Parliament",
+        "year": 2024,
+        "url": "https://www.parliament.uk/"
+      }
+    ]
+  },
+  {
+    "id": "francisco-i-da-austria",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 4,
+      "poder": 92,
+      "imigracao": 58,
+      "geopolitica": 76,
+      "soberania": 72,
+      "economia": 46,
+      "controle": 70,
+      "comercio": 78,
+      "religiao": 8,
+      "moral": 6,
+      "ecologia": 36,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 6,
+      "poder": 86,
+      "imigracao": 56,
+      "geopolitica": 70,
+      "soberania": 68,
+      "economia": 48,
+      "controle": 68,
+      "comercio": 76,
+      "religiao": 6,
+      "moral": 6,
+      "ecologia": 38,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "Imperador da Áustria (1804–1835): último imperador do Sacro Império, aliou-se a Metternich para erguer um Estado policial conservador pós-napoleônico — Decretos de Carlsbad (1819), censura rigorosa, vigilância policial secreta e intervenções militares do Concerto da Europa contra revoltas liberais na Itália e Alemanha, sustentado pela aliança trono-altar.",
+      "en": "Emperor of Austria (1804–1835): last Holy Roman Emperor who partnered with Metternich to build a post-Napoleonic conservative police state—enforcing the Carlsbad Decrees (1819), strict censorship, secret-police surveillance, and Concert of Europe military interventions against liberal revolts in Italy and Germany."
+    },
+    "evidence": [
+      {
+        "title": "Carlsbad Decrees (1819) & Congress of Vienna Records",
+        "institution": "Austrian State Archives (Staatsarchiv)",
+        "year": 1819,
+        "url": "https://www.statearchives.gv.at/"
+      },
+      {
+        "title": "Francis I of Austria — Metternich System & Restoration",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  },
+  {
+    "id": "per-albin-hansson",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 82,
+      "poder": 48,
+      "imigracao": 42,
+      "geopolitica": 38,
+      "soberania": 60,
+      "economia": 60,
+      "controle": 56,
+      "comercio": 40,
+      "religiao": 72,
+      "moral": 40,
+      "ecologia": 40,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 86,
+      "poder": 40,
+      "imigracao": 44,
+      "geopolitica": 28,
+      "soberania": 56,
+      "economia": 68,
+      "controle": 62,
+      "comercio": 38,
+      "religiao": 74,
+      "moral": 48,
+      "ecologia": 42,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da Suécia (1932–1946): arquiteto do Folkhemmet e do Acordo de Saltsjöbaden (1938), combinou expansão previdenciária e obras públicas anticíclicas com preservação da propriedade privada e consenso sindical-patronal. Manteve neutralidade armada pragmática na Segunda Guerra (cedendo trânsitos iniciais, mas acolhendo judeus dinamarqueses), enquanto vigoravam leis de esterilização de 1934/1941.",
+      "en": "Prime Minister of Sweden (1932–1946): architect of the Folkhemmet and the 1938 Saltsjöbaden Agreement, pairing welfare expansion and counter-cyclical public works with private industrial ownership and labor-capital consensus. He pursued pragmatic armed neutrality during WWII (making early transit concessions while later sheltering Danish Jews), alongside Sweden's 1934/1941 sterilization laws."
+    },
+    "evidence": [
+      {
+        "title": "Saltsjöbaden Agreement (1938) & Wartime Coalition Records",
+        "institution": "Swedish National Archives (Riksarkivet)",
+        "year": 1938,
+        "url": "https://riksarkivet.se/"
+      },
+      {
+        "title": "Per Albin Hansson — Swedish Welfare State Foundations",
+        "institution": "Sveriges Riksdag (Swedish Parliament)",
+        "year": 2024,
+        "url": "https://www.riksdagen.se/"
+      }
+    ]
+  },
+  {
+    "id": "tage-erlander",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 86,
+      "poder": 44,
+      "imigracao": 38,
+      "geopolitica": 48,
+      "soberania": 46,
+      "economia": 66,
+      "controle": 50,
+      "comercio": 24,
+      "religiao": 76,
+      "moral": 64,
+      "ecologia": 46,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 88,
+      "poder": 38,
+      "imigracao": 36,
+      "geopolitica": 34,
+      "soberania": 40,
+      "economia": 76,
+      "controle": 58,
+      "comercio": 24,
+      "religiao": 78,
+      "moral": 68,
+      "ecologia": 50,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da Suécia (1946–1969): consolidou o Folkhemmet universal (aposentadoria ATP de 1959, saúde pública e Programa Milhão), mas preservou >90% de propriedade industrial privada, comércio aberto (membro fundador da EFTA em 1960) e modelo Rehn-Meidner competitivo. Uniu neutralidade diplomática na ONU a defesa militar robusta e pesquisa nuclear secreta até os anos 1960.",
+      "en": "Prime Minister of Sweden (1946–1969): consolidated the universal Folkhemmet welfare state (1959 ATP pension, healthcare, Million Programme) while keeping over 90% of industry privately owned, championing open trade (EFTA co-founder, 1960), and applying the market-friendly Rehn-Meidner model. He paired UN multilateralism with armed neutrality and secret nuclear research through the 1960s."
+    },
+    "evidence": [
+      {
+        "title": "1959 ATP Pension Reform & EFTA Accession (1960)",
+        "institution": "Government Offices of Sweden",
+        "year": 1960,
+        "url": "https://www.government.se/"
+      },
+      {
+        "title": "Swedish Neutrality & Nuclear Weapons Program Declassified Archive",
+        "institution": "Wilson Center Digital Archive",
+        "year": 1968,
+        "url": "https://digitalarchive.wilsoncenter.org/"
+      }
+    ]
+  },
+  {
+    "id": "nicola-bombacci",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 8,
+      "poder": 88,
+      "imigracao": 74,
+      "geopolitica": 82,
+      "soberania": 56,
+      "economia": 78,
+      "controle": 88,
+      "comercio": 72,
+      "religiao": 70,
+      "moral": 34,
+      "ecologia": 38,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 38,
+      "poder": 64,
+      "imigracao": 54,
+      "geopolitica": 66,
+      "soberania": 68,
+      "economia": 92,
+      "controle": 90,
+      "comercio": 68,
+      "religiao": 76,
+      "moral": 40,
+      "ecologia": 40,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Cofundador do Partido Comunista Italiano (1921) convertido ao fascismo tardio: na República Social Italiana (1943–1945) manteve retórica anticapitalista e impulsionou decretos de \"socialização\" das empresas (Manifesto de Verona), mas na prática colaborou com a ditadura fascista cliente da Alemanha nazista, marcada por repressão a sindicatos livres e perseguição racial.",
+      "en": "Co-founder of the Italian Communist Party (1921) who later aligned with Mussolini: in the Italian Social Republic (1943–1945) he retained anti-capitalist rhetoric and pushed enterprise \"socialization\" decrees (Verona Manifesto), yet in practice collaborated with a Nazi-backed fascist dictatorship that crushed free unions and enforced racial persecution."
+    },
+    "evidence": [
+      {
+        "title": "Nicola Bombacci — Dizionario Biografico degli Italiani",
+        "institution": "Treccani",
+        "year": 2024,
+        "url": "https://www.treccani.it/"
+      },
+      {
+        "title": "Manifesto di Verona (1943) & Italian Social Republic Records",
+        "institution": "Archivio Centrale dello Stato",
+        "year": 1943,
+        "url": "https://acs.cultura.gov.it/"
+      }
+    ]
+  },
+  {
+    "id": "corneliu-zelea-codreanu",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 96,
+      "geopolitica": 78,
+      "soberania": 86,
+      "economia": 64,
+      "controle": 72,
+      "comercio": 84,
+      "religiao": 2,
+      "moral": 6,
+      "ecologia": 46,
+      "tecnociencia": 24
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 20,
+      "poder": 80,
+      "imigracao": 96,
+      "geopolitica": 74,
+      "soberania": 88,
+      "economia": 68,
+      "controle": 70,
+      "comercio": 84,
+      "religiao": 2,
+      "moral": 4,
+      "ecologia": 54,
+      "tecnociencia": 22
+    },
+    "practiceSummary": {
+      "pt": "Fundador da Guarda de Ferro romena (Legião do Arcanjo Miguel): articulou fascismo clerical ortodoxo místico, antissemitismo violento e comunitarismo camponês antimoderno. Na prática, organizou esquadrões paramilitares responsáveis por assassinatos políticos (como o premiê Ion Duca em 1933 e Mihai Stelescu em 1936) sob obediência absoluta ao líder.",
+      "en": "Founder of Romania's Iron Guard (Legion of the Archangel Michael): fused mystical Orthodox clerical fascism, virulent antisemitism, and anti-modern peasant communalism. In practice he commanded paramilitary squads committing political assassinations (including PM Ion Duca in 1933 and Mihai Stelescu in 1936) under absolute leader obedience."
+    },
+    "evidence": [
+      {
+        "title": "Corneliu Zelea Codreanu & The Iron Guard — Holocaust Encyclopedia",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/"
+      },
+      {
+        "title": "Iron Guard — Fascist Movement in Romania",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/"
+      }
+    ]
+  }
+]

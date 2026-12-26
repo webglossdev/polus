@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "dom-manuel-i",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 8,
+      "poder": 76,
+      "imigracao": 88,
+      "geopolitica": 82,
+      "soberania": 78,
+      "economia": 52,
+      "controle": 86,
+      "comercio": 78,
+      "religiao": 4,
+      "moral": 18,
+      "ecologia": 30,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 16,
+      "poder": 62,
+      "imigracao": 72,
+      "geopolitica": 74,
+      "soberania": 70,
+      "economia": 48,
+      "controle": 76,
+      "comercio": 64,
+      "religiao": 2,
+      "moral": 16,
+      "ecologia": 36,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Rei de Portugal (1495–1521): centralizou o poder régio nas Ordenações Manuelinas, estabeleceu monopólio estatal da rota das especiarias via Casa da Índia, financiou armadas navais no Índico e decretou em 1496–1497 a expulsão e conversão forçada de judeus e muçulmanos.",
+      "en": "King of Portugal (1495–1521): centralized royal authority under the Manueline Ordinances, established a Crown spice-trade monopoly via the Casa da Índia, funded Indian Ocean naval armadas, and decreed the 1496–1497 expulsion and forced conversion of Jews and Muslims."
+    },
+    "evidence": [
+      {
+        "title": "Manuel I — Reign, Maritime Expansion, and 1496 Edict",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1521,
+        "url": "https://www.britannica.com/biography/Manuel-I"
+      },
+      {
+        "title": "Ordenações Manuelinas & Casa da Índia",
+        "institution": "Arquivo Nacional da Torre do Tombo",
+        "year": 1514,
+        "url": "https://antt.dglab.gov.pt/"
+      }
+    ]
+  },
+  {
+    "id": "genghis-khan",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 4,
+      "poder": 90,
+      "imigracao": 26,
+      "geopolitica": 98,
+      "soberania": 82,
+      "economia": 40,
+      "controle": 68,
+      "comercio": 30,
+      "religiao": 56,
+      "moral": 16,
+      "ecologia": 20,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 12,
+      "poder": 78,
+      "imigracao": 32,
+      "geopolitica": 92,
+      "soberania": 76,
+      "economia": 38,
+      "controle": 60,
+      "comercio": 34,
+      "religiao": 60,
+      "moral": 20,
+      "ecologia": 26,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Fundador do Império Mongol (1206–1227): combinou campanhas de conquista devastadoras e disciplina extrema do código Yassa com meritocracia, ampla tolerância religiosa entre credos e proteção estatal às rotas comerciais da Rota da Seda e ao correio imperial Yam.",
+      "en": "Founder of the Mongol Empire (1206–1227): combined devastating wars of conquest and severe Yassa legal discipline with meritocracy, broad religious toleration across faiths, and state protection of Silk Road commerce and the Yam postal network."
+    },
+    "evidence": [
+      {
+        "title": "Genghis Khan — Conquest, Yassa, and Religious Tolerance",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1227,
+        "url": "https://www.britannica.com/biography/Genghis-Khan"
+      },
+      {
+        "title": "The Mongol Empire and the Silk Road",
+        "institution": "World History Encyclopedia",
+        "year": 2019,
+        "url": "https://www.worldhistory.org/Genghis_Khan/"
+      }
+    ]
+  },
+  {
+    "id": "chiang-kai-shek",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 10,
+      "poder": 92,
+      "imigracao": 78,
+      "geopolitica": 82,
+      "soberania": 76,
+      "economia": 46,
+      "controle": 72,
+      "comercio": 68,
+      "religiao": 28,
+      "moral": 12,
+      "ecologia": 28,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 48,
+      "poder": 64,
+      "imigracao": 70,
+      "geopolitica": 76,
+      "soberania": 72,
+      "economia": 48,
+      "controle": 64,
+      "comercio": 58,
+      "religiao": 30,
+      "moral": 18,
+      "ecologia": 34,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Líder do Kuomintang e presidente da República da China (1925–1975): embora invocasse os Três Princípios do Povo e a democracia constitucional, governou sob tutela autoritária, promoveu o massacre de Xangai (1927) e impôs lei marcial no Terror Branco em Taiwan (1949–1987).",
+      "en": "Leader of the Kuomintang and President of the Republic of China (1925–1975): despite invoking Sun Yat-sen's Three Principles and constitutional democracy, he ruled through authoritarian tutelage, oversaw the 1927 Shanghai purge, and imposed White Terror martial law in Taiwan (1949–1987)."
+    },
+    "evidence": [
+      {
+        "title": "Chiang Kai-shek — Northern Expedition, KMT Rule, and Taiwan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1975,
+        "url": "https://www.britannica.com/biography/Chiang-Kai-shek"
+      },
+      {
+        "title": "Taiwan Martial Law and the White Terror Era",
+        "institution": "National Human Rights Museum (Taiwan)",
+        "year": 1949,
+        "url": "https://www.nhrm.gov.tw/"
+      }
+    ]
+  },
+  {
+    "id": "hirohito",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 32,
+      "poder": 74,
+      "imigracao": 72,
+      "geopolitica": 74,
+      "soberania": 72,
+      "economia": 50,
+      "controle": 68,
+      "comercio": 66,
+      "religiao": 28,
+      "moral": 28,
+      "ecologia": 36,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 46,
+      "poder": 62,
+      "imigracao": 64,
+      "geopolitica": 54,
+      "soberania": 64,
+      "economia": 48,
+      "controle": 62,
+      "comercio": 60,
+      "religiao": 26,
+      "moral": 30,
+      "ecologia": 40,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Imperador Shōwa (1926–1989): presidiu o Estado militarista japonês durante a expansão na Ásia e a Segunda Guerra Mundial (com repressão sob a Lei de Preservação da Paz e culto xintoísta estatal) e, após 1945, renunciou à divindade imperial sob a Constituição pacifista.",
+      "en": "Emperor Shōwa (1926–1989): reigned over Japan's militarist expansion and World War II mobilization (backed by the Peace Preservation Law and State Shinto) before renouncing imperial divinity under the postwar pacifist constitution."
+    },
+    "evidence": [
+      {
+        "title": "Hirohito — Prewar Militarism and Postwar Constitutional Role",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1989,
+        "url": "https://www.britannica.com/biography/Hirohito"
+      },
+      {
+        "title": "Imperial Rescript on Renunciation of Divinity (1946)",
+        "institution": "National Diet Library of Japan",
+        "year": 1946,
+        "url": "https://www.ndl.go.jp/constitution/e/etc/c06.html"
+      }
+    ]
+  },
+  {
+    "id": "winston-churchill",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 66,
+      "poder": 68,
+      "imigracao": 72,
+      "geopolitica": 88,
+      "soberania": 60,
+      "economia": 42,
+      "controle": 52,
+      "comercio": 36,
+      "religiao": 52,
+      "moral": 26,
+      "ecologia": 30,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 78,
+      "poder": 52,
+      "imigracao": 62,
+      "geopolitica": 84,
+      "soberania": 42,
+      "economia": 30,
+      "controle": 38,
+      "comercio": 28,
+      "religiao": 52,
+      "moral": 28,
+      "ecologia": 34,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro do Reino Unido (1940–1945; 1951–1955): liderou a resistência democrática contra o nazismo e apoiou P&D militar (radar e energia atômica), mas defendeu o Império Britânico, aplicou economia de guerra dirigista e tomou decisões associadas à fome de Bengala de 1943.",
+      "en": "Prime Minister of the United Kingdom (1940–1945; 1951–1955): led democratic resistance against Nazism and backed radar and atomic R&D, yet fiercely defended British imperialism, directed a wartime command economy, and presided over controversial policies during the 1943 Bengal famine."
+    },
+    "evidence": [
+      {
+        "title": "Winston Churchill — Wartime Premiership and Imperial Record",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1965,
+        "url": "https://www.britannica.com/biography/Winston-Churchill"
+      },
+      {
+        "title": "Prime Minister Winston Churchill — Official Historical Profile",
+        "institution": "UK Government (GOV.UK)",
+        "year": 1955,
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/winston-churchill"
+      }
+    ]
+  },
+  {
+    "id": "franz-ferdinand",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 18,
+      "poder": 74,
+      "imigracao": 52,
+      "geopolitica": 68,
+      "soberania": 68,
+      "economia": 38,
+      "controle": 58,
+      "comercio": 62,
+      "religiao": 8,
+      "moral": 20,
+      "ecologia": 42,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 22,
+      "poder": 68,
+      "imigracao": 48,
+      "geopolitica": 62,
+      "soberania": 64,
+      "economia": 38,
+      "controle": 54,
+      "comercio": 58,
+      "religiao": 8,
+      "moral": 18,
+      "ecologia": 44,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Arquiduque herdeiro da Áustria-Hungria (1863–1914): defendeu reformas federalistas trialistas para conter a hegemonia húngara e modernizou o exército como inspetor-geral, mantendo convicções autocráticas, católicas e tradicionalistas até seu assassinato em Sarajevo em 1914.",
+      "en": "Heir presumptive of Austria-Hungary (1863–1914): advocated trialist federal reforms to curb Hungarian dominance and modernized the armed forces as inspector general, while holding staunchly autocratic, Catholic, and traditionalist views until his 1914 assassination in Sarajevo."
+    },
+    "evidence": [
+      {
+        "title": "Francis Ferdinand, Archduke of Austria-Este",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1914,
+        "url": "https://www.britannica.com/biography/Francis-Ferdinand-archduke-of-Austria-Este"
+      },
+      {
+        "title": "Franz Ferdinand — Reform Plans and Sarajevo Assassination",
+        "institution": "International Encyclopedia of the First World War (1914–1918 Online)",
+        "year": 2014,
+        "url": "https://encyclopedia.1914-1918-online.net/article/franz-ferdinand-archduke-of-austria-este/"
+      }
+    ]
+  },
+  {
+    "id": "woodrow-wilson",
+    "practiceVector": {
+      "estrutura": 32,
+      "representacao": 56,
+      "poder": 78,
+      "imigracao": 72,
+      "geopolitica": 68,
+      "soberania": 44,
+      "economia": 46,
+      "controle": 62,
+      "comercio": 28,
+      "religiao": 34,
+      "moral": 32,
+      "ecologia": 40,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 74,
+      "poder": 38,
+      "imigracao": 54,
+      "geopolitica": 34,
+      "soberania": 24,
+      "economia": 44,
+      "controle": 52,
+      "comercio": 24,
+      "religiao": 36,
+      "moral": 44,
+      "ecologia": 42,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "28º presidente dos EUA (1913–1921): contrastou retórica de autodeterminação, Nova Liberdade e Liga das Nações com a Lei de Espionagem (1917), a Lei de Sedição (1918), os Palmer Raids, a segregação racial do serviço público federal e intervenções militares na América Latina.",
+      "en": "28th US President (1913–1921): contrasted rhetoric of self-determination, the New Freedom, and the League of Nations with the Espionage Act (1917), Sedition Act (1918), Palmer Raids, federal workplace segregation, and military interventions across Latin America."
+    },
+    "evidence": [
+      {
+        "title": "Woodrow Wilson — Domestic Reforms, Wartime Censorship, and Foreign Policy",
+        "institution": "Miller Center (University of Virginia)",
+        "year": 1921,
+        "url": "https://millercenter.org/president/wilson"
+      },
+      {
+        "title": "The Espionage Act of 1917 and Sedition Act of 1918",
+        "institution": "U.S. National Archives",
+        "year": 1918,
+        "url": "https://www.archives.gov/milestone-documents/espionage-act"
+      }
+    ]
+  },
+  {
+    "id": "nicolau-ii",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 14,
+      "poder": 84,
+      "imigracao": 86,
+      "geopolitica": 74,
+      "soberania": 68,
+      "economia": 38,
+      "controle": 54,
+      "comercio": 68,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 40,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 28,
+      "poder": 70,
+      "imigracao": 74,
+      "geopolitica": 52,
+      "soberania": 62,
+      "economia": 34,
+      "controle": 50,
+      "comercio": 62,
+      "religiao": 6,
+      "moral": 10,
+      "ecologia": 42,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Último czar da Rússia (1894–1917): resistiu ao constitucionalismo dissolvendo as duas primeiras Dumas, manteve a polícia secreta Okhrana e políticas de russificação e conivência com pogroms, combinando retórica pacifista (Haia, 1899) à guerra russo-japonesa e à Primeira Guerra.",
+      "en": "Last Tsar of Russia (1894–1917): resisted constitutional limits by dissolving the first two Dumas, relied on the Okhrana secret police, Russification, and pogrom tolerance, and paired Hague peace rhetoric (1899) with the Russo-Japanese War and World War I."
+    },
+    "evidence": [
+      {
+        "title": "Nicholas II — Autocracy, Duma, and World War I",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1918,
+        "url": "https://www.britannica.com/biography/Nicholas-II-tsar-of-Russia"
+      },
+      {
+        "title": "The October Manifesto and Russian Fundamental Laws",
+        "institution": "Library of Congress",
+        "year": 1906,
+        "url": "https://www.loc.gov/exhibits/archives/intn.html"
+      }
+    ]
+  },
+  {
+    "id": "harry-truman",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 70,
+      "poder": 64,
+      "imigracao": 48,
+      "geopolitica": 78,
+      "soberania": 32,
+      "economia": 54,
+      "controle": 58,
+      "comercio": 36,
+      "religiao": 48,
+      "moral": 58,
+      "ecologia": 42,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 78,
+      "poder": 50,
+      "imigracao": 40,
+      "geopolitica": 68,
+      "soberania": 28,
+      "economia": 58,
+      "controle": 60,
+      "comercio": 34,
+      "religiao": 48,
+      "moral": 62,
+      "ecologia": 44,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "33º presidente dos EUA (1945–1953): ordenou os bombardeios atômicos de Hiroshima e Nagasaki, lançou a Doutrina Truman, a OTAN, o Plano Marshall e a Guerra da Coreia, criou a CIA e programas de lealdade, e decretou a dessegregação das Forças Armadas (EO 9981).",
+      "en": "33rd US President (1945–1953): ordered the atomic bombings of Hiroshima and Nagasaki, launched the Truman Doctrine, NATO, the Marshall Plan, and the Korean War, established the CIA and federal loyalty boards, and desegregated the U.S. armed forces (EO 9981)."
+    },
+    "evidence": [
+      {
+        "title": "Harry S. Truman — Cold War Policy and Fair Deal",
+        "institution": "Harry S. Truman Library and Museum",
+        "year": 1953,
+        "url": "https://www.trumanlibrary.gov/"
+      },
+      {
+        "title": "Executive Order 9981: Desegregation of the Armed Forces (1948)",
+        "institution": "U.S. National Archives",
+        "year": 1948,
+        "url": "https://www.archives.gov/milestone-documents/executive-order-9981"
+      }
+    ]
+  },
+  {
+    "id": "dwight-eisenhower",
+    "practiceVector": {
+      "estrutura": 42,
+      "representacao": 68,
+      "poder": 66,
+      "imigracao": 70,
+      "geopolitica": 66,
+      "soberania": 42,
+      "economia": 46,
+      "controle": 44,
+      "comercio": 38,
+      "religiao": 36,
+      "moral": 54,
+      "ecologia": 38,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 74,
+      "poder": 52,
+      "imigracao": 56,
+      "geopolitica": 46,
+      "soberania": 38,
+      "economia": 40,
+      "controle": 36,
+      "comercio": 34,
+      "religiao": 34,
+      "moral": 50,
+      "ecologia": 40,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "34º presidente dos EUA (1953–1961): aliou retórica moderada e alerta contra o complexo militar-industrial a dissuasão nuclear, golpes encobertos da CIA (Irã 1953, Guatemala 1954), deportações na Operação Wetback, envio de tropas a Little Rock e criação da NASA e rodovias interestaduais.",
+      "en": "34th US President (1953–1961): paired moderate rhetoric and warnings on the military-industrial complex with nuclear deterrence, CIA covert coups (Iran 1953, Guatemala 1954), Operation Wetback deportations, Little Rock enforcement, NASA, and the Interstate Highway System."
+    },
+    "evidence": [
+      {
+        "title": "Dwight D. Eisenhower — Foreign Affairs and Domestic Policy",
+        "institution": "Miller Center (University of Virginia)",
+        "year": 1961,
+        "url": "https://millercenter.org/president/eisenhower"
+      },
+      {
+        "title": "Farewell Address (1961) — Military-Industrial Complex",
+        "institution": "U.S. National Archives",
+        "year": 1961,
+        "url": "https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address"
+      }
+    ]
+  },
+  {
+    "id": "napoleao-iii",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 18,
+      "poder": 78,
+      "imigracao": 64,
+      "geopolitica": 76,
+      "soberania": 58,
+      "economia": 44,
+      "controle": 56,
+      "comercio": 24,
+      "religiao": 28,
+      "moral": 36,
+      "ecologia": 32,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 56,
+      "poder": 54,
+      "imigracao": 52,
+      "geopolitica": 42,
+      "soberania": 48,
+      "economia": 46,
+      "controle": 52,
+      "comercio": 26,
+      "religiao": 32,
+      "moral": 44,
+      "ecologia": 34,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Imperador dos Franceses (1852–1870): consolidou o Segundo Império pelo golpe de 1851, censura e plebiscitos controlados, promoveu o tratado de livre-comércio Cobden–Chevalier (1860), a reforma urbana de Haussmann e ferrovias, e travou guerras na Crimeia, Itália e México.",
+      "en": "Emperor of the French (1852–1870): built the Second Empire through the 1851 coup, press censorship, and managed plebiscites, enacted the 1860 Cobden–Chevalier free-trade treaty, oversaw Haussmann's Paris modernization and rail expansion, and waged wars in Crimea, Italy, and Mexico."
+    },
+    "evidence": [
+      {
+        "title": "Napoleon III — Second Empire, Reforms, and Foreign Wars",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1870,
+        "url": "https://www.britannica.com/biography/Napoleon-III-emperor-of-France"
+      },
+      {
+        "title": "Napoléon III et le Second Empire",
+        "institution": "Bibliothèque nationale de France (BnF)",
+        "year": 1870,
+        "url": "https://gallica.bnf.fr/"
+      }
+    ]
+  },
+  {
+    "id": "charles-de-gaulle",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 58,
+      "poder": 72,
+      "imigracao": 68,
+      "geopolitica": 68,
+      "soberania": 76,
+      "economia": 58,
+      "controle": 72,
+      "comercio": 62,
+      "religiao": 40,
+      "moral": 26,
+      "ecologia": 36,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 70,
+      "poder": 58,
+      "imigracao": 60,
+      "geopolitica": 62,
+      "soberania": 78,
+      "economia": 54,
+      "controle": 66,
+      "comercio": 58,
+      "religiao": 42,
+      "moral": 28,
+      "ecologia": 38,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Presidente da França (1959–1969): fundou a Quinta República presidencialista, retirou o país do comando integrado da OTAN e construiu a Force de Frappe nuclear, conduziu o dirigismo econômico, negociou a independência da Argélia e reprimiu duramente a OAS e os protestos de Maio de 1968.",
+      "en": "President of France (1959–1969): established the strong-presidency Fifth Republic, withdrew from NATO's integrated command, built the Force de Frappe nuclear deterrent, practiced economic dirigisme, negotiated Algerian independence, and cracked down on the OAS and May 1968 unrest."
+    },
+    "evidence": [
+      {
+        "title": "Charles de Gaulle — Fifth Republic and Foreign Policy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1969,
+        "url": "https://www.britannica.com/biography/Charles-de-Gaulle-president-of-France"
+      },
+      {
+        "title": "Charles de Gaulle — Archives et Discours",
+        "institution": "Élysée (Présidence de la République française)",
+        "year": 1969,
+        "url": "https://www.elysee.fr/charles-de-gaulle"
+      }
+    ]
+  },
+  {
+    "id": "mannerheim",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 54,
+      "poder": 70,
+      "imigracao": 74,
+      "geopolitica": 74,
+      "soberania": 58,
+      "economia": 38,
+      "controle": 52,
+      "comercio": 54,
+      "religiao": 44,
+      "moral": 34,
+      "ecologia": 42,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 64,
+      "poder": 58,
+      "imigracao": 68,
+      "geopolitica": 64,
+      "soberania": 54,
+      "economia": 38,
+      "controle": 48,
+      "comercio": 52,
+      "religiao": 44,
+      "moral": 34,
+      "ecologia": 44,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Marechal e presidente da Finlândia (1867–1951): comandou os Brancos na Guerra Civil de 1918 e as forças finlandesas na Guerra de Inverno e na Guerra da Continuação contra a URSS, mas preservou o sistema parlamentar democrático e negociou o armistício de Moscou de 1944.",
+      "en": "Marshal and President of Finland (1867–1951): led the Whites in the 1918 Civil War and commanded Finnish forces during the Winter and Continuation Wars against the USSR, while preserving parliamentary democracy and negotiating the 1944 Moscow Armistice."
+    },
+    "evidence": [
+      {
+        "title": "Carl Gustaf Emil Mannerheim — Military and Presidential Career",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1951,
+        "url": "https://www.britannica.com/biography/Carl-Gustaf-Emil-Mannerheim"
+      },
+      {
+        "title": "Mannerheim — National Biography of Finland",
+        "institution": "Suomalaisen Kirjallisuuden Seura (Kansallisbiografia)",
+        "year": 2000,
+        "url": "https://kansallisbiografia.fi/english"
+      }
+    ]
+  },
+  {
+    "id": "joseph-goebbels",
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 2,
+      "poder": 98,
+      "imigracao": 100,
+      "geopolitica": 98,
+      "soberania": 96,
+      "economia": 48,
+      "controle": 94,
+      "comercio": 96,
+      "religiao": 68,
+      "moral": 6,
+      "ecologia": 18,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 6,
+      "representacao": 14,
+      "poder": 86,
+      "imigracao": 96,
+      "geopolitica": 94,
+      "soberania": 92,
+      "economia": 56,
+      "controle": 86,
+      "comercio": 90,
+      "religiao": 60,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Ministro da Propaganda do Terceiro Reich (1933–1945): comandou o aparelho totalitário de censura e Gleichschaltung, articulou a Noite dos Cristais (1938), difundiu propaganda antissemita genocida e mobilizou a 'guerra total' em 1943, encerrando o regime em colapso.",
+      "en": "Nazi Minister of Public Enlightenment and Propaganda (1933–1945): ran totalitarian censorship and Gleichschaltung, helped orchestrate Kristallnacht (1938), directed genocidal antisemitic propaganda, and rallied 'total war' mobilization in 1943."
+    },
+    "evidence": [
+      {
+        "title": "Joseph Goebbels — Nazi Propaganda and Total War",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 1945,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/joseph-goebbels"
+      },
+      {
+        "title": "Joseph Goebbels — Biography",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1945,
+        "url": "https://www.britannica.com/biography/Joseph-Goebbels"
+      }
+    ]
+  },
+  {
+    "id": "marco-aurelio",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 18,
+      "poder": 68,
+      "imigracao": 32,
+      "geopolitica": 70,
+      "soberania": 58,
+      "economia": 50,
+      "controle": 62,
+      "comercio": 38,
+      "religiao": 32,
+      "moral": 28,
+      "ecologia": 46,
+      "tecnociencia": 36
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 34,
+      "poder": 42,
+      "imigracao": 24,
+      "geopolitica": 36,
+      "soberania": 48,
+      "economia": 46,
+      "controle": 54,
+      "comercio": 36,
+      "religiao": 38,
+      "moral": 42,
+      "ecologia": 50,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "Imperador romano (161–180): apesar de pregar autocontrole, dever cívico e cosmopolitismo estoico nas Meditações, conduziu longas Guerras Marcomanas, reprimiu a revolta de Avídio Cássio e tolerou perseguições locais a cristãos, além de assentar tribos germânicas nas fronteiras.",
+      "en": "Roman Emperor (161–180): although his Meditations preached Stoic restraint and cosmopolitan duty, he prosecuted protracted Marcomannic Wars, crushed Avidius Cassius's revolt, tolerated local anti-Christian persecutions, and settled Germanic tribes along imperial frontiers."
+    },
+    "evidence": [
+      {
+        "title": "Marcus Aurelius — Reign, Frontier Wars, and Stoicism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 180,
+        "url": "https://www.britannica.com/biography/Marcus-Aurelius-Roman-emperor"
+      },
+      {
+        "title": "Marcus Aurelius — Stanford Encyclopedia of Philosophy",
+        "institution": "Stanford University",
+        "year": 2020,
+        "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+      }
+    ]
+  },
+  {
+    "id": "pericles",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 76,
+      "poder": 68,
+      "imigracao": 86,
+      "geopolitica": 82,
+      "soberania": 70,
+      "economia": 62,
+      "controle": 72,
+      "comercio": 38,
+      "religiao": 48,
+      "moral": 40,
+      "ecologia": 32,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 90,
+      "poder": 44,
+      "imigracao": 66,
+      "geopolitica": 70,
+      "soberania": 58,
+      "economia": 60,
+      "controle": 62,
+      "comercio": 32,
+      "religiao": 52,
+      "moral": 50,
+      "ecologia": 36,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Líder de Atenas (461–429 a.C.): celebrou na Oração Fúnebre uma democracia aberta, mas restringiu a cidadania pela lei de 451 a.C. (excluindo mulheres, metecos e escravizados) e converteu a Liga de Delos em império tributário que financiou o Partenon e a Guerra do Peloponeso.",
+      "en": "Leader of Athens (461–429 BCE): praised an open, egalitarian democracy in his Funeral Oration, yet restricted citizenship via the 451 BCE law (excluding women, metics, and enslaved people) and turned the Delian League into a tribute empire funding the Parthenon and Peloponnesian War."
+    },
+    "evidence": [
+      {
+        "title": "Pericles — Athenian Democracy and Delian Empire",
+        "institution": "Encyclopaedia Britannica",
+        "year": -429,
+        "url": "https://www.britannica.com/biography/Pericles-Athenian-statesman"
+      },
+      {
+        "title": "Pericles — Biography and Citizenship Law of 451 BCE",
+        "institution": "World History Encyclopedia",
+        "year": 2018,
+        "url": "https://www.worldhistory.org/pericles/"
+      }
+    ]
+  },
+  {
+    "id": "nero",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 66,
+      "geopolitica": 76,
+      "soberania": 72,
+      "economia": 62,
+      "controle": 72,
+      "comercio": 62,
+      "religiao": 34,
+      "moral": 74,
+      "ecologia": 34,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 26,
+      "poder": 68,
+      "imigracao": 56,
+      "geopolitica": 64,
+      "soberania": 64,
+      "economia": 58,
+      "controle": 64,
+      "comercio": 54,
+      "religiao": 40,
+      "moral": 76,
+      "ecologia": 38,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Imperador romano (54–68): após início moderado sob Sêneca, derivou para autocracia tirânica com julgamentos por traição, matricídio, perseguição aos cristãos após o incêndio de Roma (64 d.C.), repressão na Britânia e Judeia, gastos suntuosos (Domus Aurea) e desvalorização monetária.",
+      "en": "Roman Emperor (54–68): after early moderation under Seneca, shifted to tyrannical rule marked by treason trials, matricide, persecution of Christians following the 64 CE fire, suppression of revolts in Britain and Judea, lavish Domus Aurea spending, and currency debasement."
+    },
+    "evidence": [
+      {
+        "title": "Nero — Principate, Persecutions, and Revolts",
+        "institution": "Encyclopaedia Britannica",
+        "year": 68,
+        "url": "https://www.britannica.com/biography/Nero-Roman-emperor"
+      },
+      {
+        "title": "Nero — Historical Assessment",
+        "institution": "World History Encyclopedia",
+        "year": 2018,
+        "url": "https://www.worldhistory.org/Nero/"
+      }
+    ]
+  },
+  {
+    "id": "guilherme-de-orange",
+    "practiceVector": {
+      "estrutura": 80,
+      "representacao": 56,
+      "poder": 48,
+      "imigracao": 30,
+      "geopolitica": 68,
+      "soberania": 52,
+      "economia": 38,
+      "controle": 38,
+      "comercio": 28,
+      "religiao": 56,
+      "moral": 36,
+      "ecologia": 46,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 84,
+      "representacao": 64,
+      "poder": 38,
+      "imigracao": 24,
+      "geopolitica": 52,
+      "soberania": 48,
+      "economia": 36,
+      "controle": 34,
+      "comercio": 26,
+      "religiao": 64,
+      "moral": 40,
+      "ecologia": 48,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Líder da Revolta Holandesa (1533–1584): enfrentou o absolutismo dos Habsburgo na Guerra dos Oitenta Anos, consolidando autonomia confederal provincial (base da União de Utrecht) e defendendo tolerância religiosa pragmática entre católicos e protestantes até ser assassinado.",
+      "en": "Leader of the Dutch Revolt (1533–1584): led resistance against Habsburg absolutism in the Eighty Years' War, fostering confederal provincial autonomy (leading to the Union of Utrecht) and advocating pragmatic religious toleration between Catholics and Protestants."
+    },
+    "evidence": [
+      {
+        "title": "William I, Prince of Orange (William the Silent)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1584,
+        "url": "https://www.britannica.com/biography/William-I-prince-of-Orange"
+      },
+      {
+        "title": "The Revolt of the Netherlands and Religious Peace",
+        "institution": "Rijksmuseum",
+        "year": 1584,
+        "url": "https://www.rijksmuseum.nl/en/rijksstudio/timeline-dutch-history/1568-1648-eighty-years-war"
+      }
+    ]
+  },
+  {
+    "id": "cristovao-colombo",
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 14,
+      "poder": 86,
+      "imigracao": 92,
+      "geopolitica": 84,
+      "soberania": 82,
+      "economia": 32,
+      "controle": 78,
+      "comercio": 76,
+      "religiao": 4,
+      "moral": 8,
+      "ecologia": 18,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 20,
+      "poder": 64,
+      "imigracao": 72,
+      "geopolitica": 68,
+      "soberania": 74,
+      "economia": 30,
+      "controle": 66,
+      "comercio": 66,
+      "religiao": 2,
+      "moral": 10,
+      "ecologia": 26,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Navegador e governador das Índias (c. 1451–1506): contrapôs retórica de evangelização católica e descoberta científica a um governo extrativo e coercitivo em Hispaniola, com cotas forçadas de ouro, mutilações, escravização de povos indígenas e práticas precursoras da encomienda.",
+      "en": "Navigator and Governor of the Indies (c. 1451–1506): contrasted Catholic evangelization and discovery rhetoric with coercive extractive rule in Hispaniola, imposing forced gold quotas, mutilations, indigenous enslavement, and precursors to the encomienda system."
+    },
+    "evidence": [
+      {
+        "title": "Christopher Columbus — Voyages and Governorship of Hispaniola",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1506,
+        "url": "https://www.britannica.com/biography/Christopher-Columbus"
+      },
+      {
+        "title": "Columbus Reports on His First Voyage (1493)",
+        "institution": "Library of Congress",
+        "year": 1493,
+        "url": "https://www.loc.gov/exhibits/1492/columbus.html"
+      }
+    ]
+  },
+  {
+    "id": "belisario",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 18,
+      "poder": 76,
+      "imigracao": 54,
+      "geopolitica": 84,
+      "soberania": 74,
+      "economia": 42,
+      "controle": 66,
+      "comercio": 68,
+      "religiao": 14,
+      "moral": 22,
+      "ecologia": 38,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 26,
+      "poder": 62,
+      "imigracao": 48,
+      "geopolitica": 74,
+      "soberania": 68,
+      "economia": 42,
+      "controle": 60,
+      "comercio": 62,
+      "religiao": 14,
+      "moral": 24,
+      "ecologia": 40,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "General bizantino sob Justiniano I (c. 500–565): executou as reconquistas imperiais no norte da África vândalo e na Itália ostrogótica, reprimiu com massacre a revolta de Nika (532) e serviu ao centralismo unitário e à ortodoxia cristã imperial com rígida disciplina militar.",
+      "en": "Byzantine general under Justinian I (c. 500–565): executed imperial reconquests of Vandal North Africa and Ostrogothic Italy, crushed the Nika riots (532) with heavy bloodshed, and enforced unitary imperial authority and Christian orthodoxy through disciplined warfare."
+    },
+    "evidence": [
+      {
+        "title": "Belisarius — Byzantine General and Reconquests",
+        "institution": "Encyclopaedia Britannica",
+        "year": 565,
+        "url": "https://www.britannica.com/biography/Belisarius"
+      },
+      {
+        "title": "Belisarius — Life and Campaigns",
+        "institution": "World History Encyclopedia",
+        "year": 2018,
+        "url": "https://www.worldhistory.org/Belisarius/"
+      }
+    ]
+  },
+  {
+    "id": "jefferson-davis",
+    "practiceVector": {
+      "estrutura": 86,
+      "representacao": 34,
+      "poder": 76,
+      "imigracao": 90,
+      "geopolitica": 86,
+      "soberania": 58,
+      "economia": 28,
+      "controle": 36,
+      "comercio": 18,
+      "religiao": 18,
+      "moral": 2,
+      "ecologia": 36,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 94,
+      "representacao": 52,
+      "poder": 42,
+      "imigracao": 84,
+      "geopolitica": 72,
+      "soberania": 54,
+      "economia": 22,
+      "controle": 20,
+      "comercio": 14,
+      "religiao": 16,
+      "moral": 4,
+      "ecologia": 38,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Presidente dos Estados Confederados (1861–1865): invocou 'direitos dos estados' e governo limitado para liderar a secessão escravocrata, mas na guerra impôs recrutamento obrigatório, suspensão do habeas corpus e requisições estatais para sustentar a república baseada na escravidão racial.",
+      "en": "President of the Confederate States (1861–1865): invoked 'states' rights' and limited government to lead pro-slavery secession, yet wartime governance instituted conscription, suspended habeas corpus, and imposed impressment to defend a racial chattel-slavery confederation."
+    },
+    "evidence": [
+      {
+        "title": "Jefferson Davis — Confederate Presidency and Wartime Powers",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1865,
+        "url": "https://www.britannica.com/biography/Jefferson-Davis"
+      },
+      {
+        "title": "Confederate States Constitution and Records",
+        "institution": "U.S. National Archives",
+        "year": 1861,
+        "url": "https://www.archives.gov/research/military/civil-war/confederate"
+      }
+    ]
+  },
+  {
+    "id": "balduino-iv",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 14,
+      "poder": 78,
+      "imigracao": 44,
+      "geopolitica": 86,
+      "soberania": 68,
+      "economia": 46,
+      "controle": 70,
+      "comercio": 42,
+      "religiao": 2,
+      "moral": 10,
+      "ecologia": 34,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 18,
+      "poder": 68,
+      "imigracao": 44,
+      "geopolitica": 78,
+      "soberania": 64,
+      "economia": 46,
+      "controle": 64,
+      "comercio": 40,
+      "religiao": 2,
+      "moral": 10,
+      "ecologia": 36,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Rei de Jerusalém (1174–1185): monarca cruzado afetado pela lepra que manteve comando militar eficaz contra Saladino (vitória em Montgisard, 1177), equilibrou facções feudais do reino e alternou confrontos armados com tréguas pragmáticas em defesa do Estado latino.",
+      "en": "King of Jerusalem (1174–1185): despite severe leprosy, the Crusader monarch commanded armies effectively against Saladin (victory at Montgisard, 1177), managed rival feudal barons, and balanced warfare with pragmatic truces to defend the Latin Kingdom."
+    },
+    "evidence": [
+      {
+        "title": "Baldwin IV — King of Jerusalem",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1185,
+        "url": "https://www.britannica.com/biography/Baldwin-IV-king-of-Jerusalem"
+      },
+      {
+        "title": "Baldwin IV of Jerusalem — Reign and Montgisard",
+        "institution": "World History Encyclopedia",
+        "year": 2019,
+        "url": "https://www.worldhistory.org/Baldwin_IV_of_Jerusalem/"
+      }
+    ]
+  },
+  {
+    "id": "mohammad-reza-pahlavi",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 8,
+      "poder": 94,
+      "imigracao": 58,
+      "geopolitica": 78,
+      "soberania": 66,
+      "economia": 54,
+      "controle": 82,
+      "comercio": 58,
+      "religiao": 44,
+      "moral": 54,
+      "ecologia": 24,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 36,
+      "poder": 68,
+      "imigracao": 48,
+      "geopolitica": 70,
+      "soberania": 62,
+      "economia": 48,
+      "controle": 70,
+      "comercio": 52,
+      "religiao": 42,
+      "moral": 64,
+      "ecologia": 30,
+      "tecnociencia": 82
+    },
+    "practiceSummary": {
+      "pt": "Último xá do Irã (1941–1979): combinou modernização acelerada da Revolução Branca (reforma agrária, voto feminino, alfabetização e programa nuclear) com autocracia centralizada, polícia secreta SAVAK, censura, tortura e partido único Rastakhiz (1975).",
+      "en": "Last Shah of Iran (1941–1979): paired rapid White Revolution modernization (land reform, women's suffrage, literacy corps, and nuclear plans) with centralized autocracy, SAVAK secret police repression, censorship, torture, and the 1975 single-party Rastakhiz state."
+    },
+    "evidence": [
+      {
+        "title": "Mohammad Reza Shah Pahlavi — White Revolution and SAVAK",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1979,
+        "url": "https://www.britannica.com/biography/Mohammad-Reza-Shah-Pahlavi"
+      },
+      {
+        "title": "The White Revolution and Authoritarian Modernization",
+        "institution": "Encyclopaedia Iranica",
+        "year": 2012,
+        "url": "https://www.iranicaonline.org/"
+      }
+    ]
+  },
+  {
+    "id": "gamal-abdel-nasser",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 14,
+      "poder": 88,
+      "imigracao": 64,
+      "geopolitica": 76,
+      "soberania": 82,
+      "economia": 88,
+      "controle": 90,
+      "comercio": 82,
+      "religiao": 56,
+      "moral": 42,
+      "ecologia": 22,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 52,
+      "poder": 64,
+      "imigracao": 54,
+      "geopolitica": 68,
+      "soberania": 86,
+      "economia": 86,
+      "controle": 84,
+      "comercio": 78,
+      "religiao": 54,
+      "moral": 50,
+      "ecologia": 28,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Egito (1956–1970): uniu retórica de democracia pan-árabe e anti-imperialismo à criação de regime de partido único (União Socialista Árabe), estatização do Canal de Suez e da indústria, repressão à Irmandade Muçulmana e à imprensa, guerra no Iêmen e Represa de Assuã.",
+      "en": "President of Egypt (1956–1970): combined pan-Arab democratic and anti-imperialist rhetoric with single-party rule (Arab Socialist Union), nationalization of the Suez Canal and major industry, crackdowns on the Muslim Brotherhood and press, the Yemen war, and the Aswan High Dam."
+    },
+    "evidence": [
+      {
+        "title": "Gamal Abdel Nasser — Arab Socialism, Suez, and Authoritarian Rule",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1970,
+        "url": "https://www.britannica.com/biography/Gamal-Abdel-Nasser"
+      },
+      {
+        "title": "The Suez Crisis of 1956",
+        "institution": "U.S. Department of State — Office of the Historian",
+        "year": 1956,
+        "url": "https://history.state.gov/milestones/1953-1960/suez"
+      }
+    ]
+  },
+  {
+    "id": "fernando-iii-de-castela",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 20,
+      "poder": 68,
+      "imigracao": 46,
+      "geopolitica": 82,
+      "soberania": 60,
+      "economia": 48,
+      "controle": 58,
+      "comercio": 36,
+      "religiao": 6,
+      "moral": 12,
+      "ecologia": 44,
+      "tecnociencia": 40
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 24,
+      "poder": 58,
+      "imigracao": 44,
+      "geopolitica": 76,
+      "soberania": 56,
+      "economia": 48,
+      "controle": 54,
+      "comercio": 34,
+      "religiao": 4,
+      "moral": 12,
+      "ecologia": 46,
+      "tecnociencia": 38
+    },
+    "practiceSummary": {
+      "pt": "Rei de Castela e Leão (1217–1252): unificou definitivamente as duas coroas, expandiu a Reconquista sobre Córdoba e Sevilha com uso de forais locais e acordos pragmáticos de rendição, promoveu traduções legais em castelhano e foi canonizado por sua atuação confessional.",
+      "en": "King of Castile and León (1217–1252): permanently united both crowns, expanded the Reconquista into Córdoba and Seville using local fueros and pragmatic surrender pacts, fostered vernacular Castilian legal scholarship, and anchored royal policy in Catholic orthodoxy."
+    },
+    "evidence": [
+      {
+        "title": "Ferdinand III — King of Castile and León",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1252,
+        "url": "https://www.britannica.com/biography/Ferdinand-III-king-of-Castile-and-Leon"
+      },
+      {
+        "title": "Fernando III el Santo",
+        "institution": "Real Academia de la Historia (Diccionario Biográfico Español)",
+        "year": 2018,
+        "url": "https://dbe.rah.es/"
+      }
+    ]
+  },
+  {
+    "id": "muhammad-ali-jinnah",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 60,
+      "poder": 64,
+      "imigracao": 62,
+      "geopolitica": 58,
+      "soberania": 52,
+      "economia": 50,
+      "controle": 50,
+      "comercio": 48,
+      "religiao": 42,
+      "moral": 34,
+      "ecologia": 34,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 74,
+      "poder": 44,
+      "imigracao": 46,
+      "geopolitica": 42,
+      "soberania": 46,
+      "economia": 50,
+      "controle": 46,
+      "comercio": 46,
+      "religiao": 66,
+      "moral": 42,
+      "ecologia": 36,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Fundador e primeiro governador-geral do Paquistão (1876–1948): no discurso de 11 de agosto de 1947 defendeu cidadania laica e igualitária, mas na prática consolidou um Estado fundado na Teoria das Duas Nações, concentrou poderes emergenciais sobre províncias e enfrentou a guerra da Caxemira.",
+      "en": "Founder and Governor-General of Pakistan (1876–1948): his August 11, 1947 speech championed secular equal citizenship, yet in practice he oversaw a state rooted in the Two-Nation Theory, centralized emergency powers over provinces, and presided over the First Kashmir War."
+    },
+    "evidence": [
+      {
+        "title": "Mohammed Ali Jinnah — Partition and Founding of Pakistan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1948,
+        "url": "https://www.britannica.com/biography/Mohammed-Ali-Jinnah"
+      },
+      {
+        "title": "Address to the Constituent Assembly of Pakistan (11 August 1947)",
+        "institution": "National Assembly of Pakistan",
+        "year": 1947,
+        "url": "https://na.gov.pk/en/index.php"
+      }
+    ]
+  },
+  {
+    "id": "saladino",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 18,
+      "poder": 68,
+      "imigracao": 44,
+      "geopolitica": 88,
+      "soberania": 70,
+      "economia": 50,
+      "controle": 54,
+      "comercio": 42,
+      "religiao": 8,
+      "moral": 8,
+      "ecologia": 28,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 24,
+      "poder": 54,
+      "imigracao": 38,
+      "geopolitica": 80,
+      "soberania": 66,
+      "economia": 48,
+      "controle": 50,
+      "comercio": 40,
+      "religiao": 4,
+      "moral": 8,
+      "ecologia": 32,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Sultão do Egito e da Síria (1174–1193): fundador da dinastia aiúbida, unificou territórios muçulmanos sob ortodoxia sunita, derrotou os cruzados em Hattin e retomou Jerusalém em 1187 com termos de rendição e resgate comparativamente contidos para a época.",
+      "en": "Sultan of Egypt and Syria (1174–1193): founder of the Ayyubid dynasty, unified Muslim polities under Sunni orthodoxy, defeated the Crusaders at Hattin, and recaptured Jerusalem in 1187 with comparatively restrained surrender and ransom terms for the medieval era."
+    },
+    "evidence": [
+      {
+        "title": "Saladin — Ayyubid Sultan and Recapture of Jerusalem",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1193,
+        "url": "https://www.britannica.com/biography/Saladin"
+      },
+      {
+        "title": "Saladin — Campaigns and Legacy",
+        "institution": "World History Encyclopedia",
+        "year": 2019,
+        "url": "https://www.worldhistory.org/Saladin/"
+      }
+    ]
+  },
+  {
+    "id": "david-ben-gurion",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 64,
+      "poder": 74,
+      "imigracao": 82,
+      "geopolitica": 84,
+      "soberania": 74,
+      "economia": 76,
+      "controle": 78,
+      "comercio": 62,
+      "religiao": 54,
+      "moral": 48,
+      "ecologia": 28,
+      "tecnociencia": 84
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 78,
+      "poder": 54,
+      "imigracao": 72,
+      "geopolitica": 68,
+      "soberania": 66,
+      "economia": 80,
+      "controle": 74,
+      "comercio": 58,
+      "religiao": 60,
+      "moral": 58,
+      "ecologia": 34,
+      "tecnociencia": 86
+    },
+    "practiceSummary": {
+      "pt": "1º primeiro-ministro de Israel (1948–1953; 1955–1963): consolidou democracia parlamentar e economia estatista mamlakhtiyut, impulsionou a Lei do Retorno e o programa nuclear de Dimona, mas manteve administração militar sobre cidadãos árabes (1948–1966) e participou da Guerra de Suez (1956).",
+      "en": "1st Prime Minister of Israel (1948–1953; 1955–1963): built parliamentary institutions and mamlakhtiyut statism, enacted the Law of Return and the Dimona nuclear program, yet maintained military administration over Arab citizens (1948–1966) and joined the 1956 Suez War."
+    },
+    "evidence": [
+      {
+        "title": "David Ben-Gurion — Premiership and State-Building",
+        "institution": "Encyclopaedia Britannica",
+        "year": 1963,
+        "url": "https://www.britannica.com/biography/David-Ben-Gurion"
+      },
+      {
+        "title": "David Ben-Gurion — Official Knesset Profile",
+        "institution": "Knesset (Parliament of Israel)",
+        "year": 1973,
+        "url": "https://main.knesset.gov.il/en/"
+      }
+    ]
+  }
+]

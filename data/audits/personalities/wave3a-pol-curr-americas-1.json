@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "ron-paul",
+    "practiceVector": {
+      "estrutura": 92,
+      "representacao": 82,
+      "poder": 8,
+      "imigracao": 58,
+      "geopolitica": 12,
+      "soberania": 88,
+      "economia": 6,
+      "controle": 8,
+      "comercio": 14,
+      "religiao": 28,
+      "moral": 28,
+      "ecologia": 38,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 95,
+      "representacao": 84,
+      "poder": 4,
+      "imigracao": 54,
+      "geopolitica": 8,
+      "soberania": 92,
+      "economia": 4,
+      "controle": 5,
+      "comercio": 10,
+      "religiao": 26,
+      "moral": 24,
+      "ecologia": 40,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "No Congresso dos EUA (1976–2013), votou sistematicamente contra guerras (Iraque, Afeganistão), o PATRIOT Act, resgates bancários (TARP) e tratados multilaterais como OMC e ONU, defendendo padrão-ouro, fim do Fed e soberania constitucional estrita; apesar do rótulo libertário, manteve votos socialmente conservadores no aborto e na fronteira.",
+      "en": "In the U.S. House (1976–2013), consistently voted against the Iraq and Afghanistan wars, the PATRIOT Act, TARP bailouts, and multilateral bodies like the WTO and UN, championing sound money and strict constitutional sovereignty while keeping socially conservative votes on abortion and border enforcement."
+    },
+    "evidence": [
+      {
+        "title": "Ron Paul — Congressional Voting Record & Legislative Profile",
+        "institution": "U.S. Congress (Congress.gov)",
+        "year": 2013,
+        "url": "https://www.congress.gov/member/ron-paul/P000583"
+      },
+      {
+        "title": "Ron Paul — Biography & Non-Interventionist Record",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ron-Paul"
+      }
+    ]
+  },
+  {
+    "id": "goldwater",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 78,
+      "poder": 32,
+      "imigracao": 56,
+      "geopolitica": 80,
+      "soberania": 74,
+      "economia": 10,
+      "controle": 14,
+      "comercio": 18,
+      "religiao": 70,
+      "moral": 56,
+      "ecologia": 42,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 82,
+      "representacao": 78,
+      "poder": 22,
+      "imigracao": 56,
+      "geopolitica": 84,
+      "soberania": 76,
+      "economia": 8,
+      "controle": 12,
+      "comercio": 16,
+      "religiao": 68,
+      "moral": 50,
+      "ecologia": 42,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Senador pelo Arizona por cinco mandatos, votou contra o Civil Rights Act de 1964 alegando federalismo constitucional, defendeu confronto firme contra a URSS e cortes no gasto estatal; na fase tardia, rompeu com a direita religiosa e apoiou direitos ao aborto e gays nas Forças Armadas.",
+      "en": "Five-term Arizona senator who voted against the 1964 Civil Rights Act on federalism grounds, backed hawkish Cold War deterrence and limited government, and later broke with the Religious Right by supporting abortion rights and openly gay military service."
+    },
+    "evidence": [
+      {
+        "title": "Barry Goldwater — Senate Biographical Directory",
+        "institution": "U.S. Senate Historical Office",
+        "year": 1998,
+        "url": "https://www.senate.gov/senators/FeaturedBios/Featured_Bio_GoldwaterBarry.htm"
+      },
+      {
+        "title": "Barry Goldwater — Political Record & Legacy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Barry-Goldwater"
+      }
+    ]
+  },
+  {
+    "id": "kissinger",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 32,
+      "poder": 72,
+      "imigracao": 58,
+      "geopolitica": 80,
+      "soberania": 78,
+      "economia": 38,
+      "controle": 40,
+      "comercio": 42,
+      "religiao": 56,
+      "moral": 40,
+      "ecologia": 36,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 52,
+      "poder": 56,
+      "imigracao": 56,
+      "geopolitica": 70,
+      "soberania": 68,
+      "economia": 38,
+      "controle": 38,
+      "comercio": 40,
+      "religiao": 56,
+      "moral": 42,
+      "ecologia": 38,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Como Conselheiro de Segurança Nacional e Secretário de Estado (1969–1977), conduziu a abertura à China e a distensão com a URSS, mas também autorizou bombardeios secretos no Camboja, grampos ilegais contra assessores e jornalistas e apoio a regimes autoritários no Chile e na América Latina em nome da realpolitik.",
+      "en": "As National Security Advisor and Secretary of State (1969–1977), brokered the opening to China and détente with the USSR while directing secret bombings in Cambodia, illegal wiretaps on aides and journalists, and U.S. backing for authoritarian regimes in Chile and Latin America."
+    },
+    "evidence": [
+      {
+        "title": "Henry Kissinger — Office of the Historian Profile",
+        "institution": "U.S. Department of State",
+        "year": 2023,
+        "url": "https://history.state.gov/departmenthistory/people/kissinger-henry-a"
+      },
+      {
+        "title": "Henry Kissinger & the Chile Coup Declassified Documents",
+        "institution": "National Security Archive (GWU)",
+        "year": 2023,
+        "url": "https://nsarchive.gwu.edu/briefing-book/chile/2023-09-08/chile-coup-50-years-later"
+      }
+    ]
+  },
+  {
+    "id": "hugo-chavez",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 24,
+      "poder": 78,
+      "imigracao": 38,
+      "geopolitica": 62,
+      "soberania": 82,
+      "economia": 88,
+      "controle": 92,
+      "comercio": 78,
+      "religiao": 38,
+      "moral": 46,
+      "ecologia": 40,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 68,
+      "poder": 52,
+      "imigracao": 26,
+      "geopolitica": 48,
+      "soberania": 84,
+      "economia": 92,
+      "controle": 90,
+      "comercio": 80,
+      "religiao": 36,
+      "moral": 54,
+      "ecologia": 62,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Venezuela (1999–2013), combinou retórica de democracia participativa e programas sociais financiados pelo petróleo com estatizações em massa, controles rígidos de preços e câmbio, aparelhamento do Judiciário, não renovação da concessão da RCTV e emenda de reeleição indefinida.",
+      "en": "President of Venezuela (1999–2013) who paired participatory-democracy rhetoric and oil-funded welfare missions with sweeping nationalizations, rigid price and currency controls, court-packing, RCTV's broadcast non-renewal, and abolition of presidential term limits."
+    },
+    "evidence": [
+      {
+        "title": "A Decade Under Chávez: Political Intolerance and Lost Opportunities",
+        "institution": "Human Rights Watch",
+        "year": 2008,
+        "url": "https://www.hrw.org/report/2008/09/18/decade-under-chavez/political-intolerance-and-lost-opportunities-advancing-human"
+      },
+      {
+        "title": "Hugo Chávez — Presidency & Boliviarian Record",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Hugo-Chavez"
+      }
+    ]
+  },
+  {
+    "id": "fidel-castro",
+    "practiceVector": {
+      "estrutura": 4,
+      "representacao": 4,
+      "poder": 95,
+      "imigracao": 62,
+      "geopolitica": 76,
+      "soberania": 86,
+      "economia": 96,
+      "controle": 96,
+      "comercio": 84,
+      "religiao": 82,
+      "moral": 28,
+      "ecologia": 36,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 42,
+      "poder": 62,
+      "imigracao": 36,
+      "geopolitica": 68,
+      "soberania": 88,
+      "economia": 95,
+      "controle": 94,
+      "comercio": 80,
+      "religiao": 86,
+      "moral": 42,
+      "ecologia": 48,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Governou Cuba por quase cinco décadas (1959–2008) instaurando regime de partido único, economia centralmente planificada e coletivizada, repressão sistemática a dissidentes (Primavera Negra de 2003), censura estatal e campos de trabalho UMAP nos anos 1960, contrastando com o discurso oficial de democracia popular.",
+      "en": "Ruled Cuba for nearly five decades (1959–2008), establishing a one-party state, centrally planned collectivized economy, pervasive censorship, systematic jailing of dissidents (2003 Black Spring), and 1960s UMAP labor camps, sharply contradicting official rhetoric of popular democracy."
+    },
+    "evidence": [
+      {
+        "title": "Fidel Castro — Human Rights Record & Legacy",
+        "institution": "Human Rights Watch",
+        "year": 2016,
+        "url": "https://www.hrw.org/news/2016/11/26/cuba-fidel-castros-record-repression"
+      },
+      {
+        "title": "Fidel Castro — Revolutionary Government of Cuba",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Fidel-Castro"
+      }
+    ]
+  },
+  {
+    "id": "george-w-bush",
+    "practiceVector": {
+      "estrutura": 54,
+      "representacao": 68,
+      "poder": 76,
+      "imigracao": 48,
+      "geopolitica": 86,
+      "soberania": 72,
+      "economia": 34,
+      "controle": 32,
+      "comercio": 30,
+      "religiao": 20,
+      "moral": 22,
+      "ecologia": 32,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 82,
+      "poder": 42,
+      "imigracao": 44,
+      "geopolitica": 76,
+      "soberania": 64,
+      "economia": 18,
+      "controle": 20,
+      "comercio": 22,
+      "religiao": 18,
+      "moral": 20,
+      "ecologia": 38,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "43º presidente dos EUA (2001–2009), contrastou o discurso de governo limitado e liberdade com forte expansão estatal (Medicare Part D, resgate TARP em 2008), vigilância e detenções sem julgamento (PATRIOT Act, Guantánamo, interrogatórios coercitivos) e as invasões unilaterais do Afeganistão e do Iraque.",
+      "en": "43rd U.S. president (2001–2009) whose limited-government and freedom rhetoric diverged from major federal expansion (Medicare Part D, 2008 TARP bailout), expanded surveillance and detention powers (PATRIOT Act, Guantanamo), and the invasions of Afghanistan and Iraq."
+    },
+    "evidence": [
+      {
+        "title": "George W. Bush: Presidency, Iraq War & Domestic Record",
+        "institution": "Miller Center (University of Virginia)",
+        "year": 2024,
+        "url": "https://millercenter.org/president/gwbush"
+      },
+      {
+        "title": "Uniting and Strengthening America by Providing Appropriate Tools (PATRIOT Act)",
+        "institution": "U.S. Congress (Congress.gov)",
+        "year": 2001,
+        "url": "https://www.congress.gov/bill/107th-congress/house-bill/3162"
+      }
+    ]
+  },
+  {
+    "id": "justin-trudeau",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 76,
+      "poder": 48,
+      "imigracao": 20,
+      "geopolitica": 36,
+      "soberania": 34,
+      "economia": 60,
+      "controle": 58,
+      "comercio": 30,
+      "religiao": 68,
+      "moral": 80,
+      "ecologia": 56,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 82,
+      "poder": 32,
+      "imigracao": 16,
+      "geopolitica": 28,
+      "soberania": 28,
+      "economia": 62,
+      "controle": 58,
+      "comercio": 26,
+      "religiao": 70,
+      "moral": 86,
+      "ecologia": 82,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro do Canadá (2015–2025), elevou metas migratórias e aprovou imposto de carbono e leis progressistas de gênero e eutanásia, mas comprou e expandiu o oleoduto Trans Mountain por US$ 4,5 bi em 2018 e invocou o Emergencies Act em 2022 contra os protestos do Freedom Convoy.",
+      "en": "Prime Minister of Canada (2015–2025) who expanded immigration, federal carbon pricing, and progressive social laws, yet bought and expanded the Trans Mountain oil pipeline for C$4.5 billion in 2018 and invoked the Emergencies Act in 2022 against the Freedom Convoy protests."
+    },
+    "evidence": [
+      {
+        "title": "Justin Trudeau — Prime Minister of Canada Profile",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Justin-Trudeau"
+      },
+      {
+        "title": "Trans Mountain Expansion Project Acquisition",
+        "institution": "Government of Canada (Department of Finance)",
+        "year": 2018,
+        "url": "https://www.canada.ca/en/department-finance/news/2018/05/government-of-canada-announces-agreement-to-purchase-trans-mountain-pipeline-and-expansion-project.html"
+      }
+    ]
+  },
+  {
+    "id": "bill-clinton",
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 74,
+      "poder": 60,
+      "imigracao": 36,
+      "geopolitica": 54,
+      "soberania": 40,
+      "economia": 42,
+      "controle": 36,
+      "comercio": 18,
+      "religiao": 48,
+      "moral": 54,
+      "ecologia": 48,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 78,
+      "poder": 46,
+      "imigracao": 32,
+      "geopolitica": 46,
+      "soberania": 38,
+      "economia": 54,
+      "controle": 48,
+      "comercio": 22,
+      "religiao": 48,
+      "moral": 60,
+      "ecologia": 58,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "42º presidente dos EUA (1993–2001), consolidou a Terceira Via assinando o NAFTA e a entrada da China na OMC, revogando restrições financeiras (Gramm-Leach-Bliley, 1999), cortando assistência social (PRWORA, 1996) e sancionando a lei criminal de 1994 que acelerou o encarceramento em massa.",
+      "en": "42nd U.S. president (1993–2001) who defined the Third Way by enacting NAFTA and China WTO normalization, repealing Glass-Steagall barriers (1999 Gramm-Leach-Bliley), signing the 1996 Welfare Reform Act, and approving the 1994 Crime Bill linked to mass incarceration."
+    },
+    "evidence": [
+      {
+        "title": "Bill Clinton: Domestic Affairs & Third Way Record",
+        "institution": "Miller Center (University of Virginia)",
+        "year": 2024,
+        "url": "https://millercenter.org/president/clinton/domestic-affairs"
+      },
+      {
+        "title": "Personal Responsibility and Work Opportunity Reconciliation Act (1996)",
+        "institution": "U.S. Congress (Congress.gov)",
+        "year": 1996,
+        "url": "https://www.congress.gov/bill/104th-congress/house-bill/3734"
+      }
+    ]
+  },
+  {
+    "id": "zohran-mamdani",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 82,
+      "poder": 38,
+      "imigracao": 18,
+      "geopolitica": 28,
+      "soberania": 40,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 46,
+      "religiao": 64,
+      "moral": 84,
+      "ecologia": 66,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 88,
+      "poder": 20,
+      "imigracao": 12,
+      "geopolitica": 22,
+      "soberania": 38,
+      "economia": 86,
+      "controle": 82,
+      "comercio": 48,
+      "religiao": 64,
+      "moral": 88,
+      "ecologia": 72,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Ex-deputado estadual e prefeito de Nova York desde janeiro de 2026 (socialista democrático), defendeu congelamento de aluguéis, ônibus gratuitos e mercearias municipais; no Executivo, moderou a pauta de policiamento mantendo a chefia da NYPD e aprovou a permanência de áreas externas para restaurantes (Dining Out NYC).",
+      "en": "Former NY state assemblymember and Mayor of New York City since January 2026; a democratic socialist who campaigned on rent freezes, fare-free buses, and city-run groceries, while moderating on policing in office and signing permanent year-round outdoor dining."
+    },
+    "evidence": [
+      {
+        "title": "Zohran Mamdani — Office of the Mayor of New York City",
+        "institution": "City of New York (NYC.gov)",
+        "year": 2026,
+        "url": "https://www.nyc.gov/office-of-the-mayor"
+      },
+      {
+        "title": "Zohran Mamdani — Biography & 2025 Mayoral Election",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2026,
+        "url": "https://www.britannica.com/biography/Zohran-Mamdani"
+      }
+    ]
+  },
+  {
+    "id": "jd-vance",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 52,
+      "poder": 64,
+      "imigracao": 88,
+      "geopolitica": 52,
+      "soberania": 82,
+      "economia": 36,
+      "controle": 44,
+      "comercio": 84,
+      "religiao": 18,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 58,
+      "poder": 56,
+      "imigracao": 90,
+      "geopolitica": 46,
+      "soberania": 86,
+      "economia": 42,
+      "controle": 48,
+      "comercio": 88,
+      "religiao": 16,
+      "moral": 10,
+      "ecologia": 24,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "50º vice-presidente dos EUA (desde 2025) e ex-senador por Ohio, atua como voz central do nacionalismo econômico 'America First', defendendo tarifas protecionistas amplas, deportações em massa, redução da ajuda aberta à Ucrânia e pressão por maior gasto militar dos aliados europeus da OTAN.",
+      "en": "50th U.S. vice president (since 2025) and former Ohio senator who champions 'America First' economic nationalism, backing broad tariffs, mass deportation enforcement, reduced open-ended aid to Ukraine, and steeper European NATO burden-sharing."
+    },
+    "evidence": [
+      {
+        "title": "Vice President JD Vance — Official Biography & Role",
+        "institution": "The White House",
+        "year": 2025,
+        "url": "https://www.whitehouse.gov/administration/jd-vance/"
+      },
+      {
+        "title": "JD Vance — Munich Security Conference Remarks on Europe & Ukraine",
+        "institution": "PBS NewsHour",
+        "year": 2025,
+        "url": "https://www.pbs.org/newshour/world/read-the-full-text-of-vice-president-jd-vances-speech-at-the-munich-security-conference"
+      }
+    ]
+  },
+  {
+    "id": "marco-rubio",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 64,
+      "poder": 68,
+      "imigracao": 78,
+      "geopolitica": 82,
+      "soberania": 80,
+      "economia": 32,
+      "controle": 36,
+      "comercio": 76,
+      "religiao": 18,
+      "moral": 16,
+      "ecologia": 28,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 62,
+      "representacao": 72,
+      "poder": 60,
+      "imigracao": 76,
+      "geopolitica": 80,
+      "soberania": 84,
+      "economia": 34,
+      "controle": 34,
+      "comercio": 78,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 32,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Ex-senador pela Flórida e Secretário de Estado dos EUA desde 2025, liderou a coordenação diplomática da Operação Absolute Resolve (captura de Nicolás Maduro em janeiro de 2026) e o endurecimento de sanções e corte energético contra Cuba, defendendo tarifas e 'capitalismo do bem comum'.",
+      "en": "Former Florida senator and U.S. Secretary of State since 2025 who helped coordinate Operation Absolute Resolve (the January 2026 capture of Nicolás Maduro) and intensified pressure and energy cutoffs on Cuba, while advocating tariffs and 'common-good capitalism.'"
+    },
+    "evidence": [
+      {
+        "title": "Marco Rubio — Secretary of State Statements & Policy",
+        "institution": "U.S. Department of State",
+        "year": 2026,
+        "url": "https://www.state.gov/biographies/marco-rubio/"
+      },
+      {
+        "title": "Rubio Senate Testimony on Post-Maduro Venezuela Strategy",
+        "institution": "AS/COA (Americas Society)",
+        "year": 2026,
+        "url": "https://www.as-coa.org/articles/explainer-what-marco-rubio-said-about-venezuela"
+      }
+    ]
+  },
+  {
+    "id": "nicolas-maduro",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 8,
+      "poder": 92,
+      "imigracao": 46,
+      "geopolitica": 68,
+      "soberania": 82,
+      "economia": 82,
+      "controle": 80,
+      "comercio": 70,
+      "religiao": 44,
+      "moral": 44,
+      "ecologia": 36,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 62,
+      "poder": 56,
+      "imigracao": 32,
+      "geopolitica": 52,
+      "soberania": 88,
+      "economia": 88,
+      "controle": 86,
+      "comercio": 76,
+      "religiao": 40,
+      "moral": 54,
+      "ecologia": 54,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Venezuela (2013–2026), aprofundou o autoritarismo chavista com fraude eleitoral em julho de 2024, inabilitação da oposição, repressão por forças de segurança e colectivos armados e alianças com Rússia, China e Irã, até ser capturado pelos EUA em janeiro de 2026.",
+      "en": "President of Venezuela (2013–2026) who entrenched authoritarian rule through the fraudulent July 2024 election, disqualification of opposition leaders, repression via security forces and armed colectivos, and ties with Russia, China, and Iran until his January 2026 capture by U.S. forces."
+    },
+    "evidence": [
+      {
+        "title": "Venezuela: Brutal Crackdown Following 2024 Presidential Election",
+        "institution": "Human Rights Watch",
+        "year": 2024,
+        "url": "https://www.hrw.org/world-report/2025/country-chapters/venezuela"
+      },
+      {
+        "title": "Venezuela: U.S. Capture of Nicolás Maduro & Transition Overview",
+        "institution": "UK House of Commons Library",
+        "year": 2026,
+        "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10443/"
+      }
+    ]
+  },
+  {
+    "id": "alberto-fujimori",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 16,
+      "poder": 86,
+      "imigracao": 58,
+      "geopolitica": 72,
+      "soberania": 58,
+      "economia": 20,
+      "controle": 22,
+      "comercio": 20,
+      "religiao": 46,
+      "moral": 34,
+      "ecologia": 30,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 52,
+      "poder": 64,
+      "imigracao": 54,
+      "geopolitica": 66,
+      "soberania": 56,
+      "economia": 58,
+      "controle": 60,
+      "comercio": 54,
+      "religiao": 46,
+      "moral": 38,
+      "ecologia": 34,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Peru (1990–2000), abandonou promessas graduais de campanha ao aplicar o 'Fujishock' neoliberal e privatizações massivas; derrotou o Sendero Luminoso, mas fechou o Congresso no autogolpe de 1992 e foi condenado a 25 anos pelos massacres de Barrios Altos e La Cantuta (Grupo Colina).",
+      "en": "President of Peru (1990–2000) who broke gradualist campaign pledges by imposing the neoliberal 'Fujishock' and sweeping privatizations; defeated Shining Path but staged the 1992 self-coup dissolving Congress and was later sentenced to 25 years for Colina Group death-squad massacres."
+    },
+    "evidence": [
+      {
+        "title": "Peru: The Fujimori Verdict — Barrios Altos & La Cantuta",
+        "institution": "Human Rights Watch",
+        "year": 2009,
+        "url": "https://www.hrw.org/news/2009/04/07/peru-fujimori-verdict-landmark-victory"
+      },
+      {
+        "title": "Fujimori Conviction Record & Declassified Files",
+        "institution": "National Security Archive (GWU)",
+        "year": 2009,
+        "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB276/"
+      }
+    ]
+  },
+  {
+    "id": "richard-nixon",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 40,
+      "poder": 76,
+      "imigracao": 60,
+      "geopolitica": 72,
+      "soberania": 74,
+      "economia": 38,
+      "controle": 62,
+      "comercio": 58,
+      "religiao": 38,
+      "moral": 28,
+      "ecologia": 68,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 72,
+      "poder": 64,
+      "imigracao": 62,
+      "geopolitica": 68,
+      "soberania": 72,
+      "economia": 26,
+      "controle": 26,
+      "comercio": 36,
+      "religiao": 36,
+      "moral": 24,
+      "ecologia": 42,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "37º presidente dos EUA (1969–1974), abriu relações com a China, mas contradisse o discurso conservador de livre mercado ao impor congelamento de salários e preços e sobretaxa de 10% sobre importações (1971) e criar a EPA (1970); renunciou após encobrir invasão e obstrução de justiça em Watergate.",
+      "en": "37th U.S. president (1969–1974) who opened relations with China yet contradicted free-market rhetoric by imposing 1971 wage-price controls and a 10% import surcharge and creating the EPA (1970); resigned after Watergate cover-up and obstruction of justice."
+    },
+    "evidence": [
+      {
+        "title": "Richard Nixon: Domestic Affairs, New Economic Policy & Watergate",
+        "institution": "Miller Center (University of Virginia)",
+        "year": 2024,
+        "url": "https://millercenter.org/president/nixon/domestic-affairs"
+      },
+      {
+        "title": "The Origins of EPA — Reorganization Plan No. 3 of 1970",
+        "institution": "U.S. Environmental Protection Agency",
+        "year": 2024,
+        "url": "https://www.epa.gov/history/origins-epa"
+      }
+    ]
+  },
+  {
+    "id": "jose-antonio-kast",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 52,
+      "poder": 80,
+      "imigracao": 84,
+      "geopolitica": 72,
+      "soberania": 66,
+      "economia": 20,
+      "controle": 18,
+      "comercio": 22,
+      "religiao": 14,
+      "moral": 10,
+      "ecologia": 24,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 36,
+      "representacao": 62,
+      "poder": 84,
+      "imigracao": 88,
+      "geopolitica": 74,
+      "soberania": 70,
+      "economia": 16,
+      "controle": 14,
+      "comercio": 20,
+      "religiao": 12,
+      "moral": 6,
+      "ecologia": 22,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Fundador do Partido Republicano e presidente do Chile desde março de 2026, lançou a agenda ACOT contra o crime organizado, reforçou barreiras e deportações na fronteira norte e propôs corte do imposto corporativo de 27% para 23%, negociando sem maioria em um Congresso fragmentado.",
+      "en": "Founder of the Republican Party and President of Chile since March 2026; launched the ACOT anti-crime legislative package, tightened border enforcement and deportations, and proposed cutting corporate taxes from 27% to 23% while negotiating without a congressional majority."
+    },
+    "evidence": [
+      {
+        "title": "Chile's Kast Government Launches Security & Economic Packages",
+        "institution": "Inter-American Dialogue",
+        "year": 2026,
+        "url": "https://www.thedialogue.org/"
+      },
+      {
+        "title": "José Antonio Kast — Presidential Biography & 2025 Election",
+        "institution": "Americas Quarterly",
+        "year": 2026,
+        "url": "https://www.americasquarterly.org/"
+      }
+    ]
+  },
+  {
+    "id": "yamandu-orsi",
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 84,
+      "poder": 42,
+      "imigracao": 30,
+      "geopolitica": 28,
+      "soberania": 34,
+      "economia": 56,
+      "controle": 50,
+      "comercio": 30,
+      "religiao": 74,
+      "moral": 78,
+      "ecologia": 62,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 86,
+      "poder": 38,
+      "imigracao": 26,
+      "geopolitica": 26,
+      "soberania": 32,
+      "economia": 66,
+      "controle": 56,
+      "comercio": 32,
+      "religiao": 74,
+      "moral": 78,
+      "ecologia": 66,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Uruguai pela Frente Ampla desde março de 2025, manteve prudência fiscal e metas de déficit sem reformas tributárias radicais para preservar o grau de investimento, reforçou programas sociais e sancionou em outubro de 2025 a lei que legalizou e regulamentou a eutanásia.",
+      "en": "President of Uruguay representing the Broad Front since March 2025; maintained fiscal prudence and deficit targets without radical tax hikes to protect investment-grade status, expanded social initiatives, and signed the October 2025 euthanasia ('Dignified Death') law."
+    },
+    "evidence": [
+      {
+        "title": "U.S. Relations With Uruguay — Orsi Administration Overview",
+        "institution": "U.S. Department of State",
+        "year": 2025,
+        "url": "https://www.state.gov/u-s-relations-with-uruguay/"
+      },
+      {
+        "title": "Uruguay Enacts Euthanasia Law Under President Yamandú Orsi",
+        "institution": "MercoPress",
+        "year": 2025,
+        "url": "https://en.mercopress.com/"
+      }
+    ]
+  },
+  {
+    "id": "santiago-pena",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 38,
+      "poder": 64,
+      "imigracao": 52,
+      "geopolitica": 58,
+      "soberania": 46,
+      "economia": 34,
+      "controle": 30,
+      "comercio": 24,
+      "religiao": 28,
+      "moral": 16,
+      "ecologia": 30,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 64,
+      "poder": 58,
+      "imigracao": 50,
+      "geopolitica": 56,
+      "soberania": 48,
+      "economia": 30,
+      "controle": 26,
+      "comercio": 20,
+      "religiao": 26,
+      "moral": 14,
+      "ecologia": 34,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Presidente do Paraguai pelo Partido Colorado (2023–2026), manteve impostos baixos e alinhamento diplomático com Taiwan, EUA e Israel, mas caiu em novembro de 2026 após o colapso do Ueno Bank e denúncias de conflito de interesse, sofrendo impeachment no Senado apesar de anunciar renúncia.",
+      "en": "Colorado Party president of Paraguay (2023–2026) who preserved low taxes and diplomatic ties with Taiwan, the U.S., and Israel, but was impeached and removed by the Senate in November 2026 following the Ueno Bank collapse and conflict-of-interest charges."
+    },
+    "evidence": [
+      {
+        "title": "Paraguay's Political Crisis & the Fall of Santiago Peña",
+        "institution": "Americas Quarterly",
+        "year": 2026,
+        "url": "https://www.americasquarterly.org/"
+      },
+      {
+        "title": "Paraguay Ueno Bank Intervention & Impeachment Analysis",
+        "institution": "Center for Strategic and International Studies (CSIS)",
+        "year": 2026,
+        "url": "https://www.csis.org/regions/americas"
+      }
+    ]
+  },
+  {
+    "id": "gavin-newsom",
+    "practiceVector": {
+      "estrutura": 76,
+      "representacao": 78,
+      "poder": 52,
+      "imigracao": 24,
+      "geopolitica": 42,
+      "soberania": 42,
+      "economia": 58,
+      "controle": 56,
+      "comercio": 30,
+      "religiao": 64,
+      "moral": 80,
+      "ecologia": 70,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 18,
+      "geopolitica": 38,
+      "soberania": 38,
+      "economia": 60,
+      "controle": 58,
+      "comercio": 28,
+      "religiao": 66,
+      "moral": 86,
+      "ecologia": 82,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Governador da Califórnia desde 2019, liderou resistência estadual contra políticas federais de imigração e petróleo de Trump e manteve metas climáticas agressivas; na prática, endureceu contra acampamentos de sem-teto e vetou regulação mais rígida de IA (SB 1047) enquanto sancionou leis contra deepfakes.",
+      "en": "Governor of California since 2019 who led state-level resistance to Trump on immigration and offshore drilling and backed strict climate goals, while toughening enforcement on homeless encampments and vetoing broad AI liability bill SB 1047 in favor of targeted deepfake laws."
+    },
+    "evidence": [
+      {
+        "title": "Governor Gavin Newsom — Official State Policy Record",
+        "institution": "Office of the Governor of California",
+        "year": 2025,
+        "url": "https://www.gov.ca.gov/"
+      },
+      {
+        "title": "Newsom Vetoes AI Safety Bill, Signs Deepfake & Climate Measures",
+        "institution": "CalMatters",
+        "year": 2024,
+        "url": "https://calmatters.org/politics/"
+      }
+    ]
+  },
+  {
+    "id": "nestor-kirchner",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 54,
+      "poder": 52,
+      "imigracao": 26,
+      "geopolitica": 32,
+      "soberania": 74,
+      "economia": 74,
+      "controle": 82,
+      "comercio": 72,
+      "religiao": 56,
+      "moral": 66,
+      "ecologia": 42,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 70,
+      "poder": 38,
+      "imigracao": 22,
+      "geopolitica": 28,
+      "soberania": 78,
+      "economia": 78,
+      "controle": 80,
+      "comercio": 74,
+      "religiao": 56,
+      "moral": 68,
+      "ecologia": 48,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Argentina (2003–2007), reestruturou a dívida, quitou débito com o FMI, reabriu julgamentos de crimes da ditadura e ampliou gasto social e retenções agrícolas; em contrapartida, concentrou poder via decretos de necessidade e urgência (DNUs), controles de preços e intervenção no INDEC.",
+      "en": "President of Argentina (2003–2007) who restructured sovereign debt, paid off the IMF, reopened dictatorship human-rights trials, and raised social spending and export taxes, while concentrating power via emergency decrees (DNUs), price controls, and 2007 INDEC statistics intervention."
+    },
+    "evidence": [
+      {
+        "title": "Néstor Kirchner — Presidency of Argentina & Policy Record",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Nestor-Kirchner"
+      },
+      {
+        "title": "Argentina: Kirchner Administration & Human Rights Trials",
+        "institution": "Human Rights Watch",
+        "year": 2008,
+        "url": "https://www.hrw.org/americas/argentina"
+      }
+    ]
+  },
+  {
+    "id": "carlos-menem",
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 46,
+      "poder": 64,
+      "imigracao": 46,
+      "geopolitica": 48,
+      "soberania": 38,
+      "economia": 16,
+      "controle": 18,
+      "comercio": 18,
+      "religiao": 28,
+      "moral": 26,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 60,
+      "poder": 56,
+      "imigracao": 44,
+      "geopolitica": 46,
+      "soberania": 44,
+      "economia": 68,
+      "controle": 65,
+      "comercio": 60,
+      "religiao": 28,
+      "moral": 28,
+      "ecologia": 32,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Eleito em 1989 com discurso peronista estatizante ('salariazo' e 'revolución productiva'), deu guinada radical ao neoliberalismo: privatizou estatais como YPF e ENTel, fixou o peso ao dólar (Conversibilidade), abriu o comércio exterior, ampliou a Suprema Corte e indultou militares da ditadura.",
+      "en": "Elected in 1989 on populist Peronist rhetoric ('salariazo'), pivoted sharply to neoliberalism: privatizing YPF, Aerolíneas, and ENTel, pegging the peso to the dollar under Convertibility, slashing trade barriers, expanding the Supreme Court, and pardoning dictatorship-era military leaders."
+    },
+    "evidence": [
+      {
+        "title": "Carlos Menem — Economic Reforms & Peronist Pivot",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Carlos-Menem"
+      },
+      {
+        "title": "Argentina: Convertibility & Privatization Program Analysis",
+        "institution": "International Monetary Fund (IMF)",
+        "year": 2003,
+        "url": "https://www.imf.org/en/Publications/Occasional-Papers"
+      }
+    ]
+  },
+  {
+    "id": "jimmy-carter",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 84,
+      "poder": 38,
+      "imigracao": 36,
+      "geopolitica": 44,
+      "soberania": 38,
+      "economia": 48,
+      "controle": 38,
+      "comercio": 28,
+      "religiao": 38,
+      "moral": 52,
+      "ecologia": 64,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 64,
+      "representacao": 86,
+      "poder": 34,
+      "imigracao": 34,
+      "geopolitica": 26,
+      "soberania": 34,
+      "economia": 54,
+      "controle": 52,
+      "comercio": 30,
+      "religiao": 36,
+      "moral": 52,
+      "ecologia": 70,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "39º presidente dos EUA (1977–1981), elevou direitos humanos na diplomacia, mediou os Acordos de Camp David e devolveu o Canal do Panamá; porém, desregulou setores de transporte (aviação, ferrovias, caminhões) e, após a invasão soviética do Afeganistão (1979), adotou a Doutrina Carter com alta de gastos militares.",
+      "en": "39th U.S. president (1977–1981) who elevated human rights, brokered the Camp David Accords, and returned the Panama Canal, while deregulating airlines, trucking, and railroads and pivoting to higher defense spending under the 1979 Carter Doctrine after the Soviet invasion of Afghanistan."
+    },
+    "evidence": [
+      {
+        "title": "Jimmy Carter: Domestic & Foreign Affairs Record",
+        "institution": "Miller Center (University of Virginia)",
+        "year": 2024,
+        "url": "https://millercenter.org/president/carter"
+      },
+      {
+        "title": "Airline Deregulation Act of 1978",
+        "institution": "U.S. Congress (Congress.gov)",
+        "year": 1978,
+        "url": "https://www.congress.gov/bill/95th-congress/senate-bill/2493"
+      }
+    ]
+  },
+  {
+    "id": "mark-carney",
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 80,
+      "poder": 46,
+      "imigracao": 40,
+      "geopolitica": 58,
+      "soberania": 52,
+      "economia": 46,
+      "controle": 40,
+      "comercio": 44,
+      "religiao": 60,
+      "moral": 74,
+      "ecologia": 46,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 82,
+      "poder": 42,
+      "imigracao": 36,
+      "geopolitica": 52,
+      "soberania": 44,
+      "economia": 50,
+      "controle": 44,
+      "comercio": 38,
+      "religiao": 60,
+      "moral": 76,
+      "ecologia": 74,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Ex-presidente dos bancos centrais do Canadá e da Inglaterra e primeiro-ministro liberal desde 2025, apesar da trajetória climática na GFANZ eliminou a taxa federal de carbono ao consumidor, abandonou o teto de emissões de petróleo e gás, facilitou oleodutos, elevou gastos de defesa e retaliou tarifas dos EUA.",
+      "en": "Former Bank of Canada and Bank of England governor serving as Liberal Prime Minister since 2025; despite his GFANZ net-zero profile, scrapped the federal consumer carbon tax and oil-and-gas emissions cap, fast-tracked pipeline permits, raised defense spending, and retaliated against U.S. tariffs."
+    },
+    "evidence": [
+      {
+        "title": "Prime Minister of Canada — Mark Carney Official Statements",
+        "institution": "Office of the Prime Minister of Canada",
+        "year": 2025,
+        "url": "https://www.pm.gc.ca/en"
+      },
+      {
+        "title": "Canada's Consumer Carbon Charge Repeal & Industrial Pricing Pivot",
+        "institution": "Government of Canada",
+        "year": 2025,
+        "url": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-action/pricing-carbon-pollution.html"
+      }
+    ]
+  },
+  {
+    "id": "miguel-diaz-canel",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 6,
+      "poder": 92,
+      "imigracao": 48,
+      "geopolitica": 60,
+      "soberania": 84,
+      "economia": 82,
+      "controle": 84,
+      "comercio": 72,
+      "religiao": 74,
+      "moral": 68,
+      "ecologia": 38,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 40,
+      "poder": 60,
+      "imigracao": 32,
+      "geopolitica": 42,
+      "soberania": 86,
+      "economia": 86,
+      "controle": 84,
+      "comercio": 72,
+      "religiao": 78,
+      "moral": 76,
+      "ecologia": 48,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Presidente de Cuba e primeiro-secretário do Partido Comunista, combinou aprovação do Código das Famílias (2022) e abertura limitada a microempresas (MIPYMES) com manutenção do monopólio partidário, apagões econômicos severos e dura repressão aos protestos de 11 de julho de 2021, com mais de 1.400 detidos e sentenças de sedição.",
+      "en": "President of Cuba and Communist Party First Secretary who paired the 2022 Family Code referendum and limited small-business licensing with entrenched one-party rule, severe economic crisis, and brutal repression of the July 11, 2021 protests, involving over 1,400 detentions and harsh sedition sentences."
+    },
+    "evidence": [
+      {
+        "title": "Cuba: Crackdown on July 2021 Protests & Arbitrary Detentions",
+        "institution": "Human Rights Watch",
+        "year": 2022,
+        "url": "https://www.hrw.org/news/2022/07/11/cuba-crackdown-protests-year-later"
+      },
+      {
+        "title": "Cuba: Systematic Repression Since the 11J Demonstrations",
+        "institution": "Amnesty International",
+        "year": 2023,
+        "url": "https://www.amnesty.org/en/location/americas/central-america-and-the-caribbean/cuba/"
+      }
+    ]
+  },
+  {
+    "id": "alvaro-uribe",
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 50,
+      "poder": 82,
+      "imigracao": 60,
+      "geopolitica": 84,
+      "soberania": 52,
+      "economia": 20,
+      "controle": 28,
+      "comercio": 16,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 30,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 68,
+      "poder": 58,
+      "imigracao": 58,
+      "geopolitica": 78,
+      "soberania": 58,
+      "economia": 18,
+      "controle": 26,
+      "comercio": 16,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 36,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Colômbia (2002–2010), enfraqueceu as FARC via política de Segurança Democrática e Plan Colombia enquanto abriu a economia com tratados de livre comércio; porém, seu mandato foi marcado por execuções extrajudiciais ('falsos positivos'), grampos ilegais da inteligência DAS contra juízes e jornalistas e reforma para reeleição.",
+      "en": "President of Colombia (2002–2010) who weakened the FARC under Democratic Security and Plan Colombia while pursuing free-trade deals, yet his tenure was marred by 'false positives' extrajudicial killings, illegal DAS wiretaps of judges and journalists, and a constitutional amendment enabling reelection."
+    },
+    "evidence": [
+      {
+        "title": "On Their Watch: Evidence of Senior Army Officers' Responsibility for False Positives",
+        "institution": "Human Rights Watch",
+        "year": 2015,
+        "url": "https://www.hrw.org/report/2015/06/24/their-watch/evidence-senior-army-officers-responsibility-false-positive-killings"
+      },
+      {
+        "title": "Álvaro Uribe — Presidency & Democratic Security Record",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Alvaro-Uribe-Velez"
+      }
+    ]
+  },
+  {
+    "id": "abelardo-de-la-espriella",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 62,
+      "poder": 82,
+      "imigracao": 78,
+      "geopolitica": 78,
+      "soberania": 72,
+      "economia": 26,
+      "controle": 26,
+      "comercio": 26,
+      "religiao": 18,
+      "moral": 18,
+      "ecologia": 26,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 70,
+      "poder": 86,
+      "imigracao": 82,
+      "geopolitica": 80,
+      "soberania": 76,
+      "economia": 22,
+      "controle": 22,
+      "comercio": 24,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 24,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Eleito presidente da Colômbia em 2026 pelo movimento Defensores de la Patria, encerrou diálogos de paz com grupos armados, iniciou operações policiais de deportação sob o lema 'colombianos primeiro', retomou apoio a hidrocarbonetos e busca consolidar dívida fiscal e relações com Israel.",
+      "en": "Elected President of Colombia in 2026 under Defensores de la Patria; halted peace talks with armed groups, launched joint police deportation sweeps under a 'Colombians first' policy, revived oil and mining support, pursued fiscal consolidation, and moved to restore ties with Israel."
+    },
+    "evidence": [
+      {
+        "title": "Colombia's 2026 Election & Abelardo de la Espriella Policy Pivot",
+        "institution": "Herbert Smith Freehills Kramer",
+        "year": 2026,
+        "url": "https://www.hsfkramer.com/"
+      },
+      {
+        "title": "Abelardo de la Espriella Administration Immigration & Security Moves",
+        "institution": "The Guardian",
+        "year": 2026,
+        "url": "https://www.theguardian.com/world/colombia"
+      }
+    ]
+  },
+  {
+    "id": "juan-manuel-santos",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 78,
+      "poder": 46,
+      "imigracao": 30,
+      "geopolitica": 56,
+      "soberania": 34,
+      "economia": 44,
+      "controle": 44,
+      "comercio": 20,
+      "religiao": 48,
+      "moral": 58,
+      "ecologia": 52,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 86,
+      "poder": 38,
+      "imigracao": 26,
+      "geopolitica": 38,
+      "soberania": 32,
+      "economia": 46,
+      "controle": 48,
+      "comercio": 22,
+      "religiao": 48,
+      "moral": 60,
+      "ecologia": 58,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Colômbia (2010–2018) e Nobel da Paz, combinou negociação do acordo de paz de 2016 com as FARC (após liderar ofensivas militares como ministro da Defesa) com forte abertura comercial (Aliança do Pacífico, TLC com EUA e UE) e reformas para adesão à OCDE.",
+      "en": "President of Colombia (2010–2018) and Nobel Peace Prize laureate who paired the 2016 FARC peace accord (after overseeing military offensives as Defense Minister) with trade liberalization (Pacific Alliance, U.S./EU FTAs) and institutional reforms toward OECD accession."
+    },
+    "evidence": [
+      {
+        "title": "Juan Manuel Santos — Nobel Peace Prize Facts",
+        "institution": "The Nobel Foundation",
+        "year": 2016,
+        "url": "https://www.nobelprize.org/prizes/peace/2016/santos/facts/"
+      },
+      {
+        "title": "OECD Economic Surveys: Colombia Accession Context",
+        "institution": "OECD",
+        "year": 2017,
+        "url": "https://www.oecd.org/en/countries/colombia.html"
+      }
+    ]
+  },
+  {
+    "id": "gary-johnson",
+    "practiceVector": {
+      "estrutura": 74,
+      "representacao": 82,
+      "poder": 18,
+      "imigracao": 28,
+      "geopolitica": 18,
+      "soberania": 72,
+      "economia": 14,
+      "controle": 14,
+      "comercio": 12,
+      "religiao": 72,
+      "moral": 60,
+      "ecologia": 46,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 84,
+      "poder": 12,
+      "imigracao": 24,
+      "geopolitica": 16,
+      "soberania": 74,
+      "economia": 12,
+      "controle": 12,
+      "comercio": 10,
+      "religiao": 72,
+      "moral": 60,
+      "ecologia": 48,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Governador republicano do Novo México (1995–2003) e candidato libertário à presidência em 2012 e 2016, vetou mais de 750 projetos para conter gastos estaduais, defendeu legalização de drogas, livre comércio, imigração aberta e redução de intervenções militares no exterior.",
+      "en": "Republican Governor of New Mexico (1995–2003) and 2012/2016 Libertarian presidential nominee who vetoed over 750 bills to restrain state spending, championed drug legalization, free trade, open legal immigration, and winding down foreign military interventions."
+    },
+    "evidence": [
+      {
+        "title": "Gary Johnson — Biography & Governorship Record",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Gary-Johnson"
+      },
+      {
+        "title": "Gary Johnson Presidential Campaign Archive & Positions",
+        "institution": "Ballotpedia",
+        "year": 2024,
+        "url": "https://ballotpedia.org/Gary_Johnson"
+      }
+    ]
+  },
+  {
+    "id": "chase-oliver",
+    "practiceVector": {
+      "estrutura": 76,
+      "representacao": 86,
+      "poder": 6,
+      "imigracao": 12,
+      "geopolitica": 6,
+      "soberania": 78,
+      "economia": 12,
+      "controle": 12,
+      "comercio": 10,
+      "religiao": 74,
+      "moral": 80,
+      "ecologia": 52,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 88,
+      "poder": 4,
+      "imigracao": 10,
+      "geopolitica": 4,
+      "soberania": 82,
+      "economia": 10,
+      "controle": 10,
+      "comercio": 8,
+      "religiao": 74,
+      "moral": 82,
+      "ecologia": 54,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Candidato presidencial do Partido Libertário em 2024 (sem mandato executivo), defende plataforma 'armado e gay' de mínimas restrições civis, saída da OTAN, fechamento de bases militares no exterior, fim da ajuda militar a Israel e Ucrânia, imigração aberta e livre comércio.",
+      "en": "2024 Libertarian Party presidential nominee (no executive office held) running on an 'armed and gay' civil-liberties platform supporting U.S. withdrawal from NATO, closing overseas bases, ending military aid to Israel and Ukraine, open immigration, and free trade."
+    },
+    "evidence": [
+      {
+        "title": "Chase Oliver — 2024 Presidential Campaign Profile",
+        "institution": "Ballotpedia",
+        "year": 2024,
+        "url": "https://ballotpedia.org/Chase_Oliver"
+      },
+      {
+        "title": "Libertarian Party 2024 Platform & Foreign Policy Stances",
+        "institution": "Associated Press (AP News)",
+        "year": 2024,
+        "url": "https://apnews.com/hub/libertarian-party"
+      }
+    ]
+  },
+  {
+    "id": "johannes-kaiser",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 52,
+      "poder": 68,
+      "imigracao": 90,
+      "geopolitica": 64,
+      "soberania": 82,
+      "economia": 10,
+      "controle": 10,
+      "comercio": 12,
+      "religiao": 24,
+      "moral": 10,
+      "ecologia": 22,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 56,
+      "poder": 70,
+      "imigracao": 92,
+      "geopolitica": 66,
+      "soberania": 86,
+      "economia": 8,
+      "controle": 8,
+      "comercio": 10,
+      "religiao": 22,
+      "moral": 8,
+      "ecologia": 20,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Deputado chileno (2022–2026) e fundador do Partido Nacional Libertário (2024), votou contra aumentos de impostos e reformas estatais, defende privatizações radicais (incluindo Codelco), rejeição de agendas da ONU, deportação em massa de imigrantes irregulares e valores ultraconservadores.",
+      "en": "Chilean deputy (2022–2026) and founder of the National Libertarian Party (2024) who opposed tax hikes and state expansion while advocating sweeping privatizations (including Codelco), rejection of UN agendas, mass deportations, and reactionary social traditionalism."
+    },
+    "evidence": [
+      {
+        "title": "Johannes Kaiser Barents-Von Hohenhagen — Reseña Biográfica",
+        "institution": "Biblioteca del Congreso Nacional de Chile (BCN)",
+        "year": 2025,
+        "url": "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Johannes_Kaiser_Barents-Von_Hohenhagen"
+      },
+      {
+        "title": "Chile's Far-Right National Libertarian Party Platform",
+        "institution": "Associated Press (AP News)",
+        "year": 2025,
+        "url": "https://apnews.com/hub/chile"
+      }
+    ]
+  },
+  {
+    "id": "ted-cruz",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 72,
+      "poder": 52,
+      "imigracao": 74,
+      "geopolitica": 82,
+      "soberania": 78,
+      "economia": 18,
+      "controle": 16,
+      "comercio": 34,
+      "religiao": 14,
+      "moral": 14,
+      "ecologia": 22,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 82,
+      "representacao": 80,
+      "poder": 46,
+      "imigracao": 76,
+      "geopolitica": 84,
+      "soberania": 80,
+      "economia": 16,
+      "controle": 12,
+      "comercio": 26,
+      "religiao": 10,
+      "moral": 12,
+      "ecologia": 22,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Senador republicano pelo Texas desde 2013, apoiou o Tax Cuts and Jobs Act de 2017, desregulação energética, linha dura contra Irã e China e forte apoio a Israel; votou para objetar a certificação eleitoral de 2020 no Arizona e aproximou-se de tarifas seletivas sobre a China.",
+      "en": "Republican Senator from Texas since 2013 who backed the 2017 Tax Cuts and Jobs Act, energy deregulation, hawkish stances on Iran and China, and staunch support for Israel; objected to certifying Arizona's 2020 electoral votes and shifted selectively toward China tariffs."
+    },
+    "evidence": [
+      {
+        "title": "Ted Cruz — Senate Voting Record & Sponsored Legislation",
+        "institution": "U.S. Congress (Congress.gov)",
+        "year": 2025,
+        "url": "https://www.congress.gov/member/ted-cruz/C001098"
+      },
+      {
+        "title": "Ted Cruz — Biography & Senate Career",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2025,
+        "url": "https://www.britannica.com/biography/Ted-Cruz"
+      }
+    ]
+  }
+]

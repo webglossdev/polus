@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "oswald-mosley",
+    "rhetoricVector": {
+      "estrutura": 10,
+      "representacao": 15,
+      "poder": 82,
+      "imigracao": 95,
+      "geopolitica": 42,
+      "soberania": 78,
+      "economia": 60,
+      "controle": 88,
+      "comercio": 92,
+      "religiao": 58,
+      "moral": 20,
+      "ecologia": 22,
+      "tecnociencia": 76
+    },
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 18,
+      "poder": 78,
+      "imigracao": 95,
+      "geopolitica": 52,
+      "soberania": 76,
+      "economia": 58,
+      "controle": 86,
+      "comercio": 90,
+      "religiao": 58,
+      "moral": 22,
+      "ecologia": 22,
+      "tecnociencia": 75
+    },
+    "practiceSummary": {
+      "pt": "Nunca exerceu poder soberano, mas fundou a União Britânica de Fascistas (1932), empregou esquadrões paramilitares (Camisas Negras) em confrontos como Olympia (1934) e Cable Street (1936), promoveu antissemitismo militante, autarquia imperial e campanha de apaziguamento frente à Alemanha nazista antes de ser internado em 1940 sob a Regulation 18B.",
+      "en": "Never held sovereign office, but founded the British Union of Fascists (1932), deployed Blackshirt paramilitary squads at rallies such as Olympia (1934) and Cable Street (1936), promoted militant antisemitism, imperial autarky, and appeasement toward Nazi Germany before being interned in 1940 under Defence Regulation 18B."
+    },
+    "evidence": [
+      {
+        "title": "Oswald Mosley — British Politician and Fascist Leader",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Oswald-Mosley"
+      },
+      {
+        "title": "Oswald Mosley — Historical Biography & BUF Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Oswald_Mosley"
+      }
+    ]
+  },
+  {
+    "id": "gabriele-dannunzio",
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 60,
+      "poder": 28,
+      "imigracao": 48,
+      "geopolitica": 88,
+      "soberania": 80,
+      "economia": 68,
+      "controle": 70,
+      "comercio": 55,
+      "religiao": 70,
+      "moral": 72,
+      "ecologia": 42,
+      "tecnociencia": 72
+    },
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 25,
+      "poder": 72,
+      "imigracao": 78,
+      "geopolitica": 90,
+      "soberania": 82,
+      "economia": 52,
+      "controle": 62,
+      "comercio": 48,
+      "religiao": 68,
+      "moral": 62,
+      "ecologia": 40,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Forte divergência entre a retórica libertária-sindicalista da Carta do Carnaro (1920, com sufrágio feminino e autonomia municipal) e a prática na Regência do Carnaro: ocupação armada de Fiume com paramilitares arditi, governo personalista por decreto, censura, italianização forçada contra eslavos locais e incursões de corso para financiar a cidade.",
+      "en": "Sharp divergence between the libertarian-syndicalist rhetoric of the Charter of Carnaro (1920, promising women's suffrage and municipal autonomy) and actual rule in Fiume: armed seizure with arditi paramilitaries, personalist rule by decree, dissent suppression, forced Italianization of local Slavs, and piratical raids to fund the city."
+    },
+    "evidence": [
+      {
+        "title": "Gabriele D'Annunzio — Italian Author and Nationalist Leader",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Gabriele-DAnnunzio"
+      },
+      {
+        "title": "Italian Regency of Carnaro — Charter and Governance",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Italian_Regency_of_Carnaro"
+      }
+    ]
+  },
+  {
+    "id": "leon-degrell",
+    "rhetoricVector": {
+      "estrutura": 25,
+      "representacao": 20,
+      "poder": 86,
+      "imigracao": 90,
+      "geopolitica": 88,
+      "soberania": 82,
+      "economia": 52,
+      "controle": 78,
+      "comercio": 74,
+      "religiao": 10,
+      "moral": 10,
+      "ecologia": 25,
+      "tecnociencia": 60
+    },
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 10,
+      "poder": 95,
+      "imigracao": 96,
+      "geopolitica": 96,
+      "soberania": 35,
+      "economia": 52,
+      "controle": 80,
+      "comercio": 74,
+      "religiao": 18,
+      "moral": 10,
+      "ecologia": 25,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Partiu do movimento católico antissistema Rex para colaboração ativa com a ocupação nazista da Bélgica, comandando a Legião Valônia na Waffen-SS na Frente Oriental. Embora invocasse nacionalismo belga, subordinou na prática a soberania do país ao Terceiro Reich e, no exílio espanhol, manteve defesa irrestrita de Hitler e negacionismo do Holocausto.",
+      "en": "Moved from the Catholic anti-establishment Rex movement into active collaboration with Nazi-occupied Belgium, commanding the Walloon Legion of the Waffen-SS on the Eastern Front. Despite Belgian nationalist rhetoric, he subordinated national sovereignty to the Third Reich and spent postwar exile in Spain defending Hitler and denying the Holocaust."
+    },
+    "evidence": [
+      {
+        "title": "Léon Degrelle — Belgian Fascist Leader and Collaborator",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Leon-Degrelle"
+      },
+      {
+        "title": "Léon Degrelle — Historical Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/L%C3%A9on_Degrelle"
+      }
+    ]
+  },
+  {
+    "id": "lorenzo-de-medici",
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 52,
+      "poder": 42,
+      "imigracao": 48,
+      "geopolitica": 38,
+      "soberania": 50,
+      "economia": 35,
+      "controle": 44,
+      "comercio": 44,
+      "religiao": 32,
+      "moral": 42,
+      "ecologia": 42,
+      "tecnociencia": 58
+    },
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 18,
+      "poder": 70,
+      "imigracao": 48,
+      "geopolitica": 50,
+      "soberania": 52,
+      "economia": 34,
+      "controle": 48,
+      "comercio": 42,
+      "religiao": 30,
+      "moral": 38,
+      "ecologia": 40,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Sob fachada de cidadão privado e humanista republicano, Lorenzo esvaziou instituições florentinas após a Conspiração dos Pazzi (1478), criou o lealista Conselho dos Setenta (1480), executou opositores e confundiu finanças do Banco Médici com fundos públicos. Manteve equilíbrio diplomático na Itália, mas conduziu o saque brutal de Volterra (1472).",
+      "en": "Behind the facade of a private citizen and civic humanist, Lorenzo hollowed out Florentine republican checks after the Pazzi Conspiracy (1478), created the loyalist Council of Seventy (1480), executed conspirators, and blurred Medici Bank and public finances. He preserved Italian diplomatic balance but oversaw the brutal sack of Volterra (1472)."
+    },
+    "evidence": [
+      {
+        "title": "Lorenzo de' Medici — Ruler of Florence",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Lorenzo-de-Medici"
+      },
+      {
+        "title": "Lorenzo de' Medici — Historical Biography",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_de%27_Medici"
+      }
+    ]
+  },
+  {
+    "id": "giovanni-giolitti",
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 78,
+      "poder": 44,
+      "imigracao": 70,
+      "geopolitica": 38,
+      "soberania": 58,
+      "economia": 58,
+      "controle": 66,
+      "comercio": 62,
+      "religiao": 72,
+      "moral": 24,
+      "ecologia": 30,
+      "tecnociencia": 64
+    },
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 56,
+      "poder": 62,
+      "imigracao": 74,
+      "geopolitica": 66,
+      "soberania": 62,
+      "economia": 56,
+      "controle": 66,
+      "comercio": 64,
+      "religiao": 66,
+      "moral": 20,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Divergência marcante entre retórica liberal-reformista (sufrágio universal masculino de 1912 e arbitragem trabalhista) e prática de trasformismo clientelista: usou prefeitos e coerção eleitoral no Sul, deflagrou a Guerra Ítalo-Turca (1911–1912) pela conquista da Líbia e, em 1921, integrou fascistas ao Bloco Nacional eleitoral antes de romper em 1924.",
+      "en": "Notable gap between liberal-reformist rhetoric (1912 universal male suffrage and labor mediation) and clientelist trasformismo practice: he used prefects and electoral coercion in southern Italy, launched the Italo-Turkish War (1911–1912) to seize Libya, and co-opted Fascists into the 1921 National Bloc before breaking with Mussolini in 1924."
+    },
+    "evidence": [
+      {
+        "title": "Giovanni Giolitti — Prime Minister of Italy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Giovanni-Giolitti"
+      },
+      {
+        "title": "Giovanni Giolitti — Trasformismo and Libyan War",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Giovanni_Giolitti"
+      }
+    ]
+  },
+  {
+    "id": "aldo-moro",
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 88,
+      "poder": 48,
+      "imigracao": 42,
+      "geopolitica": 32,
+      "soberania": 40,
+      "economia": 74,
+      "controle": 78,
+      "comercio": 48,
+      "religiao": 28,
+      "moral": 28,
+      "ecologia": 50,
+      "tecnociencia": 45
+    },
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 80,
+      "poder": 56,
+      "imigracao": 44,
+      "geopolitica": 34,
+      "soberania": 38,
+      "economia": 76,
+      "controle": 78,
+      "comercio": 46,
+      "religiao": 34,
+      "moral": 34,
+      "ecologia": 48,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Alta coerência democrática e multilateralista: liderou coalizões de centro-esquerda, ampliou o setor público (IRI, ENEL) e o Estado de bem-estar, e preservou o vínculo com a OTAN e a Comunidade Europeia. Buscou o Compromisso Histórico com o PCI para estabilizar a República durante os Anos de Chumbo, sendo assassinado pelas Brigadas Vermelhas em 1978.",
+      "en": "High democratic and multilateralist coherence: led center-left coalitions, expanded state holdings (IRI, ENEL) and welfare institutions, and anchored Italy within NATO and the European Community. Pursued the Historic Compromise with the PCI to stabilize the Republic during the Years of Lead until assassinated by the Red Brigades in 1978."
+    },
+    "evidence": [
+      {
+        "title": "Aldo Moro — Prime Minister of Italy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Aldo-Moro"
+      },
+      {
+        "title": "Aldo Moro — Historical Biography",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Aldo_Moro"
+      }
+    ]
+  },
+  {
+    "id": "julio-argentino-roca",
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 52,
+      "poder": 45,
+      "imigracao": 30,
+      "geopolitica": 46,
+      "soberania": 42,
+      "economia": 30,
+      "controle": 30,
+      "comercio": 26,
+      "religiao": 70,
+      "moral": 26,
+      "ecologia": 24,
+      "tecnociencia": 76
+    },
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 28,
+      "poder": 78,
+      "imigracao": 58,
+      "geopolitica": 72,
+      "soberania": 38,
+      "economia": 32,
+      "controle": 34,
+      "comercio": 28,
+      "religiao": 72,
+      "moral": 20,
+      "ecologia": 20,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Forte divergência entre o lema liberal-positivista 'Paz e Administração' (ensino laico Lei 1420 e imigração europeia) e a prática coercitiva: comandou a brutal Campanha do Deserto (1879) contra povos indígenas da Patagônia, consolidou o Unicato oligárquico por fraude eleitoral sistemática e sancionou a Lei de Residência (1902) para deportar operários estrangeiros.",
+      "en": "Sharp gap between liberal-positivist 'Peace and Administration' rhetoric (Law 1420 secular schooling, European immigration) and coercive practice: led the brutal Conquest of the Desert (1879) against Patagonian Indigenous peoples, sustained the PAN oligarchy via systematic electoral fraud, and enacted the 1902 Residence Law to deport foreign-born labor activists."
+    },
+    "evidence": [
+      {
+        "title": "Julio Argentino Roca — President of Argentina",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Julio-Argentino-Roca"
+      },
+      {
+        "title": "Julio Argentino Roca — Conquest of the Desert and Governance",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Julio_Argentino_Roca"
+      }
+    ]
+  },
+  {
+    "id": "kwame-nkrumah",
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 68,
+      "poder": 32,
+      "imigracao": 28,
+      "geopolitica": 42,
+      "soberania": 50,
+      "economia": 84,
+      "controle": 84,
+      "comercio": 72,
+      "religiao": 62,
+      "moral": 46,
+      "ecologia": 28,
+      "tecnociencia": 78
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 14,
+      "poder": 86,
+      "imigracao": 34,
+      "geopolitica": 52,
+      "soberania": 62,
+      "economia": 84,
+      "controle": 86,
+      "comercio": 74,
+      "religiao": 60,
+      "moral": 42,
+      "ecologia": 22,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Divergência acentuada entre retórica de libertação anticolonial e pan-africanismo democrático e a prática autocrática em Gana: promulgou o Preventive Detention Act (1958) para prisões sem julgamento, esmagou autonomias regionais, instituiu o Estado de partido único (CPP) em 1964 e tornou-se presidente vitalício. Executou forte dirigismo estatal e a Represa de Akosombo até o golpe de 1966.",
+      "en": "Marked divergence between anti-colonial liberation and pan-African rhetoric and autocratic practice in Ghana: enacted the Preventive Detention Act (1958) allowing detention without trial, crushed regional autonomy, established a one-party state (CPP) in 1964, and became President-for-Life. Pursued heavy state dirigisme and the Akosombo Dam until deposed in 1966."
+    },
+    "evidence": [
+      {
+        "title": "Kwame Nkrumah — President of Ghana",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Kwame-Nkrumah"
+      },
+      {
+        "title": "Kwame Nkrumah — Preventive Detention Act & One-Party State",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah"
+      }
+    ]
+  },
+  {
+    "id": "boris-iii",
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 42,
+      "poder": 60,
+      "imigracao": 72,
+      "geopolitica": 46,
+      "soberania": 64,
+      "economia": 54,
+      "controle": 68,
+      "comercio": 70,
+      "religiao": 18,
+      "moral": 16,
+      "ecologia": 38,
+      "tecnociencia": 48
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 20,
+      "poder": 78,
+      "imigracao": 82,
+      "geopolitica": 64,
+      "soberania": 58,
+      "economia": 54,
+      "controle": 72,
+      "comercio": 74,
+      "religiao": 20,
+      "moral": 16,
+      "ecologia": 38,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Após o golpe de 1934, instaurou ditadura régia pessoal (1935–1943), banindo partidos políticos. Aderiu ao Pacto Tripartite do Eixo (1941) e anexou territórios iugoslavos e gregos, de onde autoridades búlgaras deportaram mais de 11.300 judeus para Treblinka, embora tenha resistido à deportação dos judeus da antiga Bulgária e evitado enviar tropas contra a URSS.",
+      "en": "Following the 1934 coup, established a personalist royal dictatorship (1935–1943), banning political parties. Joined the Axis Tripartite Pact (1941) and occupied Yugoslav and Greek territories where Bulgarian authorities deported over 11,300 Jews to Treblinka, though he resisted deporting Jews from old Bulgaria proper and refused to send troops against the USSR."
+    },
+    "evidence": [
+      {
+        "title": "Boris III — Tsar of Bulgaria",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Boris-III"
+      },
+      {
+        "title": "Boris III of Bulgaria — Royal Dictatorship and WWII",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Boris_III_of_Bulgaria"
+      }
+    ]
+  },
+  {
+    "id": "jan-iii-sobieski",
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 48,
+      "poder": 62,
+      "imigracao": 58,
+      "geopolitica": 84,
+      "soberania": 74,
+      "economia": 38,
+      "controle": 50,
+      "comercio": 56,
+      "religiao": 6,
+      "moral": 10,
+      "ecologia": 42,
+      "tecnociencia": 45
+    },
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 44,
+      "poder": 58,
+      "imigracao": 58,
+      "geopolitica": 86,
+      "soberania": 62,
+      "economia": 36,
+      "controle": 46,
+      "comercio": 56,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 42,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Rei-guerreiro católico que venceu os otomanos em Khotyn (1673) e comandou o socorro decisivo na Batalha de Viena (1683), integrando a Liga Santa (1684). Embora aspirasse fortalecer a autoridade real, governou uma República das Duas Nações profundamente descentralizada, travada pelo liberum veto dos magnatas e forçada a ceder territórios na Paz Eterna com a Rússia (1686).",
+      "en": "Devout Catholic warrior-king who defeated the Ottomans at Khotyn (1673) and led the decisive relief at the Battle of Vienna (1683), joining the Holy League (1684). Though aspiring to strengthen royal authority, he ruled a deeply decentralized Polish-Lithuanian Commonwealth paralyzed by the noble liberum veto and conceded eastern claims in the 1686 Eternal Peace with Russia."
+    },
+    "evidence": [
+      {
+        "title": "John III Sobieski — King of Poland",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/John-III-Sobieski"
+      },
+      {
+        "title": "John III Sobieski — Historical Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/John_III_Sobieski"
+      }
+    ]
+  },
+  {
+    "id": "jozef-pilsudski",
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 58,
+      "poder": 48,
+      "imigracao": 44,
+      "geopolitica": 80,
+      "soberania": 74,
+      "economia": 58,
+      "controle": 68,
+      "comercio": 66,
+      "religiao": 56,
+      "moral": 32,
+      "ecologia": 32,
+      "tecnociencia": 54
+    },
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 24,
+      "poder": 80,
+      "imigracao": 62,
+      "geopolitica": 84,
+      "soberania": 74,
+      "economia": 56,
+      "controle": 72,
+      "comercio": 66,
+      "religiao": 54,
+      "moral": 30,
+      "ecologia": 32,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Divergência profunda entre a retórica federalista Międzymorze e a regeneração moral Sanacja versus a prática autoritária pós-1926: tomou o poder no sangrento Golpe de Maio (1926), prendeu opositores parlamentares na Fortaleza de Brest (1930), abriu o campo de internamento de Bereza Kartuska (1934), impôs a Constituição autoritária de 1935 e executou 'pacificação' repressiva contra ucranianos na Galícia.",
+      "en": "Deep divergence between federalist Międzymorze and moral-renewal Sanacja rhetoric versus post-1926 authoritarian rule: seized power in the bloody May Coup (1926), jailed parliamentary opponents in Brest Fortress (1930), opened the Bereza Kartuska internment camp (1934), imposed the authoritarian 1935 Constitution, and carried out repressive 'pacification' against Ukrainians in Galicia."
+    },
+    "evidence": [
+      {
+        "title": "Józef Piłsudski — Polish Revolutionary and Statesman",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Jozef-Pilsudski"
+      },
+      {
+        "title": "Józef Piłsudski — May Coup and Sanacja Regime",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/J%C3%B3zef_Pi%C5%82sudski"
+      }
+    ]
+  },
+  {
+    "id": "georges-danton",
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 74,
+      "poder": 40,
+      "imigracao": 40,
+      "geopolitica": 72,
+      "soberania": 72,
+      "economia": 52,
+      "controle": 60,
+      "comercio": 64,
+      "religiao": 72,
+      "moral": 64,
+      "ecologia": 44,
+      "tecnociencia": 68
+    },
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 52,
+      "poder": 70,
+      "imigracao": 46,
+      "geopolitica": 76,
+      "soberania": 72,
+      "economia": 54,
+      "controle": 66,
+      "comercio": 66,
+      "religiao": 70,
+      "moral": 60,
+      "ecologia": 42,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Contraste entre a retórica tardia de clemência dos Indulgentes (1793–1794) e atos concretos na radicalização revolucionária: Danton ajudou a criar o Tribunal Revolucionário (março de 1793), presidiu o primeiro Comitê de Salvação Pública, tolerou os Massacres de Setembro (1792) como ministro da Justiça e enfrentou acusações de enriquecimento antes de ser guilhotinado por Robespierre.",
+      "en": "Contrast between his late Indulgent calls for clemency (1793–1794) and his concrete role in revolutionary coercion: Danton helped establish the Revolutionary Tribunal (March 1793), presided over the first Committee of Public Safety, acquiesced in the September Massacres (1792) as Minister of Justice, and faced corruption allegations before being guillotined by Robespierre."
+    },
+    "evidence": [
+      {
+        "title": "Georges Danton — French Revolutionary Leader",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Georges-Danton"
+      },
+      {
+        "title": "Georges Danton — Revolutionary Tribunal and Reign of Terror",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Georges_Danton"
+      }
+    ]
+  },
+  {
+    "id": "nasser-al-din-shah",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 14,
+      "poder": 72,
+      "imigracao": 70,
+      "geopolitica": 46,
+      "soberania": 58,
+      "economia": 34,
+      "controle": 38,
+      "comercio": 48,
+      "religiao": 12,
+      "moral": 12,
+      "ecologia": 30,
+      "tecnociencia": 60
+    },
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 12,
+      "poder": 80,
+      "imigracao": 68,
+      "geopolitica": 48,
+      "soberania": 30,
+      "economia": 34,
+      "controle": 40,
+      "comercio": 40,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 30,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Autocrata absoluto que esmagou violentamente levantes bábis (1848–1852) e mandou executar o reformista Amir Kabir (1852), apesar de introduzir telégrafo, correios e a escola Dar ul-Funun. Sua prática enfraqueceu severamente a soberania persa por meio de concessões econômicas estrangeiras (como a do tabaco em 1890, alvo da Revolta do Tabaco).",
+      "en": "Absolute autocrat who violently crushed Babi uprisings (1848–1852) and ordered the execution of reformer Amir Kabir (1852), even while introducing telegraphs, postal service, and the Dar ul-Funun school. In practice he compromised Persian sovereignty by selling sweeping foreign concessions, notably the 1890 Tobacco Régie that triggered mass clerical protests."
+    },
+    "evidence": [
+      {
+        "title": "Naser al-Din Shah — Qajar Shah of Iran",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Naser-al-Din-Shah"
+      },
+      {
+        "title": "Naser al-Din Shah Qajar — Reign and Concessions",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Naser_al-Din_Shah_Qajar"
+      }
+    ]
+  },
+  {
+    "id": "conde-de-cavour",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 64,
+      "poder": 50,
+      "imigracao": 62,
+      "geopolitica": 58,
+      "soberania": 56,
+      "economia": 20,
+      "controle": 22,
+      "comercio": 16,
+      "religiao": 72,
+      "moral": 26,
+      "ecologia": 26,
+      "tecnociencia": 78
+    },
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 56,
+      "poder": 62,
+      "imigracao": 66,
+      "geopolitica": 74,
+      "soberania": 54,
+      "economia": 24,
+      "controle": 28,
+      "comercio": 18,
+      "religiao": 70,
+      "moral": 24,
+      "ecologia": 24,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Artífice liberal da unificação italiana que modernizou ferrovias, finanças e livre-comércio no Piemonte e secularizou propriedades eclesiásticas ('Igreja livre em Estado livre'). Na prática, recorreu a realpolitik bélica e secreta: entrou na Guerra da Crimeia (1855), cedeu Saboia e Nice à França no Pacto de Plombières (1858) e impôs centralismo piemontês unitário à nova Itália.",
+      "en": "Liberal architect of Italian unification who modernized Piedmont's railways, finance, and free-trade treaties and secularized Church property ('a free Church in a free State'). In practice he relied on war and secret realpolitik: entering the Crimean War (1855), ceding Savoy and Nice to France via Plombières (1858), and imposing unitary Piedmontization across Italy."
+    },
+    "evidence": [
+      {
+        "title": "Camillo Benso, conte di Cavour — Italian Statesman",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Camillo-Benso-conte-di-Cavour"
+      },
+      {
+        "title": "Camillo Benso, Count of Cavour — Risorgimento Diplomacy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Camillo_Benso,_Count_of_Cavour"
+      }
+    ]
+  },
+  {
+    "id": "leopoldo-i-da-toscana",
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 48,
+      "poder": 28,
+      "imigracao": 28,
+      "geopolitica": 18,
+      "soberania": 24,
+      "economia": 26,
+      "controle": 16,
+      "comercio": 14,
+      "religiao": 64,
+      "moral": 40,
+      "ecologia": 44,
+      "tecnociencia": 58
+    },
+    "practiceVector": {
+      "estrutura": 48,
+      "representacao": 30,
+      "poder": 34,
+      "imigracao": 30,
+      "geopolitica": 18,
+      "soberania": 28,
+      "economia": 26,
+      "controle": 18,
+      "comercio": 16,
+      "religiao": 62,
+      "moral": 38,
+      "ecologia": 42,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Um dos mais coerentes monarcas esclarecidos: pelo Código Leopoldino (1786) tornou a Toscana o primeiro Estado a abolir formalmente a pena de morte e a tortura. Extinguiu guildas, liberalizou o comércio de grãos, dissolveu a Inquisição e desmilitarizou o exército. Contudo, nunca promulgou a constituição representativa que redigiu.",
+      "en": "Among the most coherent enlightened monarchs: through the 1786 Leopoldina Code, Tuscany became the first state to formally abolish the death penalty and torture. He dismantled guilds, liberalized grain trade, suppressed the Inquisition, and scaled back the army, though he never promulgated the representative constitution he drafted."
+    },
+    "evidence": [
+      {
+        "title": "Leopold II — Holy Roman Emperor and Grand Duke of Tuscany",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Leopold-II-Holy-Roman-emperor"
+      },
+      {
+        "title": "Leopold II, Holy Roman Emperor — Reforms in Tuscany",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Leopold_II,_Holy_Roman_Emperor"
+      }
+    ]
+  },
+  {
+    "id": "luis-ii-da-baviera",
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 38,
+      "poder": 52,
+      "imigracao": 72,
+      "geopolitica": 28,
+      "soberania": 70,
+      "economia": 50,
+      "controle": 60,
+      "comercio": 70,
+      "religiao": 12,
+      "moral": 26,
+      "ecologia": 58,
+      "tecnociencia": 28
+    },
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 40,
+      "poder": 52,
+      "imigracao": 68,
+      "geopolitica": 34,
+      "soberania": 36,
+      "economia": 52,
+      "controle": 58,
+      "comercio": 52,
+      "religiao": 16,
+      "moral": 32,
+      "ecologia": 54,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Divergência entre retórica de soberania católica bávara e prática real: embora defendesse o particularismo da Baviera, assinou a Carta Imperial (1870) reconhecendo o Império Alemão em troca de subsídios secretos de Bismarck para financiar castelos como Neuschwanstein. Apesar da estética medievalista, incorporou tecnologia moderna (eletricidade, telefones) e endividou a Coroa até ser deposto em 1886.",
+      "en": "Gap between Bavarian Catholic sovereignty rhetoric and actual practice: although defending Bavarian particularism, he signed the 1870 Imperial Letter endorsing the German Empire in exchange for secret Bismarck subsidies funding castles like Neuschwanstein. Despite medievalist aesthetics, he embraced modern technology (electricity, telephones) while bankrupting the royal treasury until deposed in 1886."
+    },
+    "evidence": [
+      {
+        "title": "Louis II — King of Bavaria",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Louis-II-king-of-Bavaria"
+      },
+      {
+        "title": "Ludwig II of Bavaria — Reign and Imperial Letter",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria"
+      }
+    ]
+  },
+  {
+    "id": "frederico-augusto-i",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 18,
+      "poder": 74,
+      "imigracao": 72,
+      "geopolitica": 38,
+      "soberania": 54,
+      "economia": 54,
+      "controle": 66,
+      "comercio": 70,
+      "religiao": 18,
+      "moral": 16,
+      "ecologia": 34,
+      "tecnociencia": 54
+    },
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 18,
+      "poder": 72,
+      "imigracao": 70,
+      "geopolitica": 50,
+      "soberania": 34,
+      "economia": 52,
+      "controle": 64,
+      "comercio": 68,
+      "religiao": 22,
+      "moral": 16,
+      "ecologia": 34,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Monarca conservador apelidado 'O Justo', manteve fidelidade estrita à aliança com Napoleão na Confederação do Reno (1806) e no Ducado de Varsóvia, o que subordinou a soberania saxônica e resultou na perda de cerca de 40% do reino no Congresso de Viena (1815). Monarca católico sobre maioria luterana, preservou tolerância prática e apoiou mineração e protoindústria.",
+      "en": "Conservative monarch dubbed 'the Just' who remained rigidly loyal to his alliance with Napoleon in the Confederation of the Rhine (1806) and Duchy of Warsaw, subordinating Saxon sovereignty and resulting in the loss of roughly 40% of his kingdom at the Congress of Vienna (1815). A Catholic king over a Lutheran majority, he maintained pragmatic tolerance and fostered mining and early industry."
+    },
+    "evidence": [
+      {
+        "title": "Frederick Augustus I — King of Saxony",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Frederick-Augustus-I"
+      },
+      {
+        "title": "Frederick Augustus I of Saxony — Napoleonic Era",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Frederick_Augustus_I_of_Saxony"
+      }
+    ]
+  },
+  {
+    "id": "ferdinando-i-das-duas-sicilias",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 36,
+      "poder": 68,
+      "imigracao": 74,
+      "geopolitica": 58,
+      "soberania": 68,
+      "economia": 52,
+      "controle": 66,
+      "comercio": 70,
+      "religiao": 10,
+      "moral": 12,
+      "ecologia": 40,
+      "tecnociencia": 44
+    },
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 8,
+      "poder": 86,
+      "imigracao": 74,
+      "geopolitica": 62,
+      "soberania": 44,
+      "economia": 52,
+      "controle": 66,
+      "comercio": 70,
+      "religiao": 10,
+      "moral": 10,
+      "ecologia": 40,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "Divergência clássica por perjúrio constitucional: jurou tanto a Constituição siciliana de 1812 quanto a napolitana de 1820, mas revogou a autonomia da Sicília ao unificar as Duas Sicílias (1816), reprimiu a República Partenopeia (1799) com execuções em massa e convocou tropas austríacas (1821) para esmagar o regime constitucional e restaurar o absolutismo sob tutela de Viena.",
+      "en": "Classic constitutional perjury divergence: swore oaths to both the 1812 Sicilian and 1820 Neapolitan constitutions, yet revoked Sicilian autonomy when unifying the Two Sicilies (1816), crushed the 1799 Parthenopean Republic with mass executions, and invited Austrian troops (1821) to smash constitutional rule and restore absolutism under Viennese tutelage."
+    },
+    "evidence": [
+      {
+        "title": "Ferdinand I — King of the Two Sicilies",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ferdinand-I-king-of-the-Two-Sicilies"
+      },
+      {
+        "title": "Ferdinand I of the Two Sicilies — Constitutional Crises",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ferdinand_I_of_the_Two_Sicilies"
+      }
+    ]
+  },
+  {
+    "id": "vitor-emanuel-iii",
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 48,
+      "poder": 60,
+      "imigracao": 66,
+      "geopolitica": 66,
+      "soberania": 74,
+      "economia": 44,
+      "controle": 60,
+      "comercio": 68,
+      "religiao": 36,
+      "moral": 24,
+      "ecologia": 34,
+      "tecnociencia": 56
+    },
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 12,
+      "poder": 86,
+      "imigracao": 90,
+      "geopolitica": 84,
+      "soberania": 62,
+      "economia": 54,
+      "controle": 78,
+      "comercio": 80,
+      "religiao": 28,
+      "moral": 18,
+      "ecologia": 30,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Divergência histórica grave entre a fachada de monarca constitucional ('Re Soldato') e seus atos concretos: recusou assinar o estado de sítio contra a Marcha sobre Roma e nomeou Mussolini premiê (1922), sancionou o desmonte das liberdades (1925–1926), aceitou coroas da Etiópia e Albânia após guerras coloniais, assinou as Leis Raciais antissemitas (1938) e entrou na Segunda Guerra ao lado do Eixo (1940).",
+      "en": "Grave historical divergence between his constitutional-monarch facade ('Soldier King') and concrete acts: refused to sign the state-of-siege decree against the March on Rome and appointed Mussolini PM (1922), approved the dismantling of democracy (1925–1926), accepted crowns of Ethiopia and Albania after colonial wars, signed the antisemitic Racial Laws (1938), and entered WWII with the Axis (1940)."
+    },
+    "evidence": [
+      {
+        "title": "Victor Emmanuel III — King of Italy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Victor-Emmanuel-III"
+      },
+      {
+        "title": "Victor Emmanuel III of Italy — Fascism and Racial Laws",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Victor_Emmanuel_III_of_Italy"
+      }
+    ]
+  },
+  {
+    "id": "cristiano-iv",
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 26,
+      "poder": 70,
+      "imigracao": 70,
+      "geopolitica": 80,
+      "soberania": 74,
+      "economia": 38,
+      "controle": 70,
+      "comercio": 64,
+      "religiao": 12,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 72
+    },
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 24,
+      "poder": 72,
+      "imigracao": 68,
+      "geopolitica": 84,
+      "soberania": 70,
+      "economia": 42,
+      "controle": 70,
+      "comercio": 62,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Monarca luterano mercantilista que expandiu a marinha, fundou Christiania (Oslo) e a Companhia Dinamarquesa das Índias Orientais (1616) e aplicou rígida ortodoxia moral (decreto de feitiçaria de 1617). Interveio com graves derrotas na Guerra dos Trinta Anos (1625–1629) e na Guerra de Torstenson (1643–1645), arruinando as finanças régias perante o conselho nobre.",
+      "en": "Mercantilist Lutheran monarch who expanded the navy, founded Christiania (Oslo) and the Danish East India Company (1616), and enforced strict moral orthodoxy (1617 witchcraft ordinance). His costly defeats in the Thirty Years' War (1625–1629) and Torstenson War (1643–1645) ruined royal finances and weakened the Crown against the noble council."
+    },
+    "evidence": [
+      {
+        "title": "Christian IV — King of Denmark and Norway",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Christian-IV"
+      },
+      {
+        "title": "Christian IV of Denmark — Mercantilism and Wars",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Christian_IV_of_Denmark"
+      }
+    ]
+  },
+  {
+    "id": "jorge-i-da-gra-bretanha",
+    "rhetoricVector": {
+      "estrutura": 66,
+      "representacao": 58,
+      "poder": 66,
+      "imigracao": 40,
+      "geopolitica": 68,
+      "soberania": 64,
+      "economia": 30,
+      "controle": 40,
+      "comercio": 58,
+      "religiao": 22,
+      "moral": 24,
+      "ecologia": 32,
+      "tecnociencia": 62
+    },
+    "practiceVector": {
+      "estrutura": 60,
+      "representacao": 50,
+      "poder": 70,
+      "imigracao": 44,
+      "geopolitica": 66,
+      "soberania": 62,
+      "economia": 30,
+      "controle": 42,
+      "comercio": 58,
+      "religiao": 26,
+      "moral": 22,
+      "ecologia": 32,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Primeiro rei hanoveriano da Grã-Bretanha, consolidou a sucessão protestante em união pessoal com Hanover e, apoiado pelos Whigs de Robert Walpole, impulsionou a formação do gabinete parlamentar moderno. Reprimiu duramente o levante jacobita (1715), sancionou o Riot Act (1714) e o Septennial Act (1716) e enfrentou a crise financeira da Bolha dos Mares do Sul (1720).",
+      "en": "First Hanoverian king of Great Britain, he consolidated the Protestant succession in personal union with Hanover and, relying on Robert Walpole's Whigs, enabled the rise of the modern parliamentary cabinet. He suppressed the 1715 Jacobite rising, approved the Riot Act (1714) and Septennial Act (1716), and weathered the 1720 South Sea Bubble crisis."
+    },
+    "evidence": [
+      {
+        "title": "George I — King of Great Britain",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/George-I"
+      },
+      {
+        "title": "George I of Great Britain — Reign and Cabinet Government",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/George_I_of_Great_Britain"
+      }
+    ]
+  },
+  {
+    "id": "eleftherios-venizelos",
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 80,
+      "poder": 54,
+      "imigracao": 78,
+      "geopolitica": 62,
+      "soberania": 54,
+      "economia": 48,
+      "controle": 66,
+      "comercio": 30,
+      "religiao": 68,
+      "moral": 48,
+      "ecologia": 36,
+      "tecnociencia": 66
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 62,
+      "poder": 72,
+      "imigracao": 84,
+      "geopolitica": 76,
+      "soberania": 56,
+      "economia": 50,
+      "controle": 68,
+      "comercio": 42,
+      "religiao": 66,
+      "moral": 44,
+      "ecologia": 34,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Modernizador liberal que dobrou o território grego nas Guerras Balcânicas (1912–1913) e promoveu reformas agrárias e judiciais. Contudo, na prática radicalizou o Cisma Nacional (1916), negociou a troca compulsória de populações no Tratado de Lausanne (1923), sancionou a lei anticomunista repressiva Idionymon (1929) e apoiou a fracassada tentativa de golpe venizelista de 1935.",
+      "en": "Liberal modernizer who doubled Greek territory in the Balkan Wars (1912–1913) and enacted agrarian and judicial reforms. In practice, however, he deepened the National Schism (1916), negotiated the compulsory population exchange in the 1923 Treaty of Lausanne, passed the repressive anti-communist Idionymon law (1929), and backed the failed 1935 Venizelist coup."
+    },
+    "evidence": [
+      {
+        "title": "Eleftherios Venizelos — Prime Minister of Greece",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Eleftherios-Venizelos"
+      },
+      {
+        "title": "Eleftherios Venizelos — Lausanne Treaty and Idionymon",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Eleftherios_Venizelos"
+      }
+    ]
+  },
+  {
+    "id": "jawaharlal-nehru",
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 88,
+      "poder": 36,
+      "imigracao": 30,
+      "geopolitica": 26,
+      "soberania": 50,
+      "economia": 80,
+      "controle": 78,
+      "comercio": 80,
+      "religiao": 82,
+      "moral": 72,
+      "ecologia": 42,
+      "tecnociencia": 80
+    },
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 78,
+      "poder": 54,
+      "imigracao": 34,
+      "geopolitica": 50,
+      "soberania": 62,
+      "economia": 76,
+      "controle": 80,
+      "comercio": 82,
+      "religiao": 78,
+      "moral": 66,
+      "ecologia": 32,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Consolidou efetivamente uma democracia parlamentar laica com sufrágio universal, os Hindu Code Bills e intenso investimento em ciência/indústria (IITs, estatais, Planos Quinquenais e License Raj). A divergência aparece na coerção e geopolítica: Primeira Emenda (1951) restringindo expressão, detenção preventiva, demissão do governo comunista de Kerala (1959), guerra da Caxemira (1947–1948), anexação de Goa (1961) e derrota para a China (1962).",
+      "en": "Genuinely consolidated India's secular parliamentary democracy with universal suffrage, the Hindu Code Bills, and major science/industrial investments (IITs, state enterprises, Five-Year Plans, License Raj). Divergences emerged in coercion and geopolitics: First Amendment speech curbs (1951), preventive detention, dismissing Kerala's elected communist government (1959), the Kashmir War (1947–1948), Goa annexation (1961), and the 1962 war with China."
+    },
+    "evidence": [
+      {
+        "title": "Jawaharlal Nehru — First Prime Minister of India",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Jawaharlal-Nehru"
+      },
+      {
+        "title": "Jawaharlal Nehru — Domestic Policy and Conflicts",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru"
+      }
+    ]
+  },
+  {
+    "id": "sardar-vallabhbhai-patel",
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 68,
+      "poder": 72,
+      "imigracao": 68,
+      "geopolitica": 68,
+      "soberania": 64,
+      "economia": 32,
+      "controle": 42,
+      "comercio": 56,
+      "religiao": 42,
+      "moral": 26,
+      "ecologia": 30,
+      "tecnociencia": 64
+    },
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 66,
+      "poder": 76,
+      "imigracao": 70,
+      "geopolitica": 74,
+      "soberania": 64,
+      "economia": 34,
+      "controle": 44,
+      "comercio": 56,
+      "religiao": 46,
+      "moral": 24,
+      "ecologia": 30,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Alta coerência administrativa como ministro do Interior: integrou mais de 560 principados à União Indiana combinando persuasão e força militar, especialmente na Operação Polo em Hyderabad (1948), marcada por violências intercomunitárias. Estruturou o serviço civil centralizado (IAS/IPS), baniu temporariamente a RSS após o assassinato de Gandhi (1948) e defendeu ordem e iniciativa privada.",
+      "en": "High administrative coherence as India's Home Minister: integrated over 560 princely states through diplomacy backed by military force, notably Operation Polo in Hyderabad (1948), which involved severe communal violence. Built the centralized All-India Services (IAS/IPS), temporarily banned the RSS after Gandhi's assassination (1948), and championed order and private enterprise."
+    },
+    "evidence": [
+      {
+        "title": "Vallabhbhai Patel — Indian Statesman and Deputy Prime Minister",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Vallabhbhai-Patel"
+      },
+      {
+        "title": "Vallabhbhai Patel — Integration of Princely States",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel"
+      }
+    ]
+  },
+  {
+    "id": "sukarno",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 52,
+      "poder": 40,
+      "imigracao": 46,
+      "geopolitica": 58,
+      "soberania": 70,
+      "economia": 76,
+      "controle": 76,
+      "comercio": 76,
+      "religiao": 38,
+      "moral": 40,
+      "ecologia": 30,
+      "tecnociencia": 68
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 14,
+      "poder": 80,
+      "imigracao": 52,
+      "geopolitica": 78,
+      "soberania": 86,
+      "economia": 78,
+      "controle": 82,
+      "comercio": 80,
+      "religiao": 38,
+      "moral": 36,
+      "ecologia": 28,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Divergência acentuada entre o discurso pluralista de Pancasila e paz de Bandung (1955) e a prática autoritária da 'Democracia Guiada' (1959): dissolveu o parlamento eleito (1960), declarou-se presidente vitalício (1963), baniu Masyumi e PSI, prendeu críticos, nacionalizou ativos holandeses levando à hiperinflação, travou a Konfrontasi contra a Malásia (1963–1966) e retirou a Indonésia da ONU (1965).",
+      "en": "Pronounced divergence between pluralist Pancasila and Bandung peace rhetoric (1955) and 'Guided Democracy' authoritarianism (1959): dissolved the elected parliament (1960), became President-for-Life (1963), banned Masyumi and PSI, jailed critics, nationalized Dutch assets amid hyperinflation, waged Konfrontasi against Malaysia (1963–1966), and withdrew Indonesia from the UN (1965)."
+    },
+    "evidence": [
+      {
+        "title": "Sukarno — First President of Indonesia",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Sukarno"
+      },
+      {
+        "title": "Guided Democracy in Indonesia (1959–1966)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Guided_Democracy_in_Indonesia"
+      }
+    ]
+  },
+  {
+    "id": "ashoka",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 24,
+      "poder": 30,
+      "imigracao": 24,
+      "geopolitica": 16,
+      "soberania": 48,
+      "economia": 62,
+      "controle": 74,
+      "comercio": 56,
+      "religiao": 32,
+      "moral": 36,
+      "ecologia": 64,
+      "tecnociencia": 36
+    },
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 14,
+      "poder": 68,
+      "imigracao": 28,
+      "geopolitica": 54,
+      "soberania": 52,
+      "economia": 64,
+      "controle": 76,
+      "comercio": 54,
+      "religiao": 38,
+      "moral": 36,
+      "ecologia": 58,
+      "tecnociencia": 36
+    },
+    "practiceSummary": {
+      "pt": "Divergência emblemática entre os Editos do Dhamma (arrependimento, ahimsa, tolerância religiosa e proteção animal) e a estrutura imperial concreta: conquistou Kalinga (261 a.C.) com enorme massacre e deportações; mesmo após converter-se ao budismo, manteve o exército permanente maurya, preservou a pena de morte, advertiu tribos florestais com força e nomeou inspetores morais (dhamma-mahamattas).",
+      "en": "Emblematic divergence between the Dhamma Edicts (repentance, ahimsa, religious tolerance, animal welfare) and concrete imperial rule: conquered Kalinga (261 BCE) with massive slaughter and deportations; even after embracing Buddhism, he retained the standing Maurya army, kept the death penalty, threatened forest tribes with force, and deployed moral inspectors (dhamma-mahamattas)."
+    },
+    "evidence": [
+      {
+        "title": "Ashoka — Emperor of India",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ashoka"
+      },
+      {
+        "title": "Edicts of Ashoka — Dhamma and Kalinga War",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"
+      }
+    ]
+  },
+  {
+    "id": "akbar",
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 18,
+      "poder": 42,
+      "imigracao": 24,
+      "geopolitica": 64,
+      "soberania": 74,
+      "economia": 58,
+      "controle": 76,
+      "comercio": 56,
+      "religiao": 56,
+      "moral": 40,
+      "ecologia": 30,
+      "tecnociencia": 70
+    },
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 10,
+      "poder": 78,
+      "imigracao": 30,
+      "geopolitica": 88,
+      "soberania": 76,
+      "economia": 58,
+      "controle": 76,
+      "comercio": 52,
+      "religiao": 52,
+      "moral": 38,
+      "ecologia": 30,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Contrastou notável tolerância religiosa real (abolição da jizya, política sulh-i-kul, integração da nobreza rajput e fé sincrética Din-i Ilahi) com expansionismo militar implacável e autocracia fiscal centralizada (sistema mansabdari). No Cerco de Chittorgarh (1568), ordenou massacre massivo de defensores e civis rendidos para consolidar o domínio mogol.",
+      "en": "Paired genuinely remarkable religious tolerance (abolishing the jizya tax, sulh-i-kul harmony, integrating Rajput Hindu nobility, and syncretic Din-i Ilahi) with relentless military conquest and centralized fiscal autocracy (mansabdari system). At the Siege of Chittorgarh (1568), he ordered the massacre of surrendered defenders and civilians to cement Mughal rule."
+    },
+    "evidence": [
+      {
+        "title": "Akbar — Mughal Emperor",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Akbar"
+      },
+      {
+        "title": "Akbar — Conquests and Religious Policy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Akbar"
+      }
+    ]
+  },
+  {
+    "id": "philippe-petain",
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 26,
+      "poder": 74,
+      "imigracao": 88,
+      "geopolitica": 40,
+      "soberania": 74,
+      "economia": 58,
+      "controle": 78,
+      "comercio": 90,
+      "religiao": 10,
+      "moral": 6,
+      "ecologia": 46,
+      "tecnociencia": 26
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 6,
+      "poder": 92,
+      "imigracao": 96,
+      "geopolitica": 58,
+      "soberania": 22,
+      "economia": 60,
+      "controle": 82,
+      "comercio": 90,
+      "religiao": 14,
+      "moral": 6,
+      "ecologia": 42,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Uma das maiores divergências do século XX: sob o mito paternalista do 'salvador de Verdun' e da soberania 'La France seule', destruiu a Terceira República em 1940, subordinou a França ao Terceiro Reich no regime colaboracionista de Vichy, decretou autonomamente os antissemitas Statuts des Juifs (1940–1941), cooperou na deportação de ~76.000 judeus (Vel' d'Hiv, 1942) e empregou a Milice e o STO contra os próprios franceses.",
+      "en": "One of the sharpest 20th-century divergences: beneath the paternalistic 'savior of Verdun' myth and 'La France seule' sovereignty rhetoric, he destroyed the Third Republic in 1940, subordinated France to Nazi Germany under Vichy collaboration, autonomously enacted antisemitic Statuts des Juifs (1940–1941), cooperated in deporting ~76,000 Jews (Vel' d'Hiv, 1942), and deployed the Milice and STO forced labor against French citizens."
+    },
+    "evidence": [
+      {
+        "title": "Philippe Pétain — Chief of State of Vichy France",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Philippe-Petain"
+      },
+      {
+        "title": "Vichy France — Collaboration and Statut des Juifs",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Vichy_France"
+      }
+    ]
+  }
+]

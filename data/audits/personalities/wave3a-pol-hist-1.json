@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "lenin",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 4,
+      "poder": 93,
+      "imigracao": 26,
+      "geopolitica": 72,
+      "soberania": 68,
+      "economia": 82,
+      "controle": 84,
+      "comercio": 86,
+      "religiao": 97,
+      "moral": 58,
+      "ecologia": 25,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 16.2,
+      "representacao": 22.5,
+      "poder": 83.8,
+      "imigracao": 20,
+      "geopolitica": 68.9,
+      "soberania": 75.8,
+      "economia": 88.8,
+      "controle": 88.8,
+      "comercio": 78.8,
+      "religiao": 96.2,
+      "moral": 53.8,
+      "ecologia": 32.5,
+      "tecnociencia": 71.2
+    },
+    "practiceSummary": {
+      "pt": "Líder da Revolução de 1917 e chefe do governo soviético (1917–1924): apesar da retórica de democracia dos sovietes, dissolveu a Assembleia Constituinte eleita (jan. 1918), criou a polícia política Tcheka, comandou o Terror Vermelho, baniu facções e partidos opositores (1921) e esmagou a revolta de Kronstadt. Alternou o Comunismo de Guerra com a NEP (1921), mantendo monopólio estatal do comércio exterior, laicismo militante e o plano de eletrificação GOELRO.",
+      "en": "Leader of the 1917 Revolution and head of Soviet Russia/USSR (1917–1924): despite soviet-democracy rhetoric, dissolved the elected Constituent Assembly (Jan 1918), founded the Cheka secret police, directed the Red Terror, banned opposition parties and factions (1921), and crushed the Kronstadt rebellion. Shifted from War Communism to the tactical NEP (1921) while preserving state trade monopoly, militant atheism, and the GOELRO electrification drive."
+    },
+    "evidence": [
+      {
+        "title": "Vladimir Lenin — Biography, Bolshevik Rule & NEP",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Vladimir-Lenin"
+      },
+      {
+        "title": "Russian Civil War, Cheka & Red Terror Overview",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Red-Terror"
+      }
+    ]
+  },
+  {
+    "id": "stalin",
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 0,
+      "poder": 100,
+      "imigracao": 88,
+      "geopolitica": 88,
+      "soberania": 86,
+      "economia": 96,
+      "controle": 100,
+      "comercio": 96,
+      "religiao": 92,
+      "moral": 22,
+      "ecologia": 12,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 0,
+      "representacao": 7.5,
+      "poder": 98.8,
+      "imigracao": 80,
+      "geopolitica": 82,
+      "soberania": 86.2,
+      "economia": 93.8,
+      "controle": 100,
+      "comercio": 93.8,
+      "religiao": 97.5,
+      "moral": 26.2,
+      "ecologia": 19.9,
+      "tecnociencia": 76.2
+    },
+    "practiceSummary": {
+      "pt": "Ditador da União Soviética (1924–1953): sob a Constituição de 1936 ('mais democrática do mundo'), operou um regime totalitário personalista marcado pelo Grande Expurgo (1936–1938), NKVD, Gulag, coletivização forçada, Holodomor (1932–1933) e deportações étnicas em massa. Impôs planificação central total (Gosplan), autarquia comercial, industrialização pesada, recriminalização do aborto (1936) e corrida nuclear pós-Segunda Guerra.",
+      "en": "Dictator of the Soviet Union (1924–1953): behind the 1936 constitution's democratic rhetoric, ran a totalitarian dictatorship defined by the Great Purge (1936–1938), NKVD, Gulag system, forced collectivization, the Holodomor (1932–1933), and mass ethnic deportations. Enforced total Gosplan command planning, trade autarky, heavy industrialization, re-criminalization of abortion (1936), and the post-WWII nuclear weapons program."
+    },
+    "evidence": [
+      {
+        "title": "Joseph Stalin — Totalitarian Rule, Purges & Collectivization",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Joseph-Stalin"
+      },
+      {
+        "title": "Great Purge & Stalinist Repression",
+        "institution": "Library of Congress",
+        "year": 2023,
+        "url": "https://www.loc.gov/exhibits/archives/repression.html"
+      }
+    ]
+  },
+  {
+    "id": "mao-zedong",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 0,
+      "poder": 98,
+      "imigracao": 72,
+      "geopolitica": 80,
+      "soberania": 84,
+      "economia": 94,
+      "controle": 96,
+      "comercio": 92,
+      "religiao": 96,
+      "moral": 38,
+      "ecologia": 10,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 11.3,
+      "representacao": 22.5,
+      "poder": 93.2,
+      "imigracao": 57.5,
+      "geopolitica": 74.4,
+      "soberania": 73.2,
+      "economia": 91.9,
+      "controle": 95.6,
+      "comercio": 86.9,
+      "religiao": 93.8,
+      "moral": 45,
+      "ecologia": 30.8,
+      "tecnociencia": 66.9
+    },
+    "practiceSummary": {
+      "pt": "Líder da República Popular da China (1949–1976): converteu o discurso da 'Nova Democracia' e das 'Cem Flores' em ditadura totalitária de partido único. Conduziu a Campanha Antidireitista, o Grande Salto Adiante (1958–1962, fome catastrófica) e a Revolução Cultural (1966–1976). Destruiu instituições religiosas, devastou o meio ambiente na campanha das Quatro Pragas, isolou o comércio externo e priorizou armamento nuclear em meio à ruptura sino-soviética.",
+      "en": "Leader of the People's Republic of China (1949–1976): turned 'New Democracy' and 'Hundred Flowers' rhetoric into absolute one-party totalitarian rule. Directed the Anti-Rightist Campaign, the Great Leap Forward (1958–1962, catastrophic famine), and the Cultural Revolution (1966–1976). Destroyed religious institutions, devastated ecosystems via the Four Pests Campaign, enforced trade autarky, and pursued nuclear weapons after the Sino-Soviet split."
+    },
+    "evidence": [
+      {
+        "title": "Mao Zedong — Biography, Great Leap Forward & Cultural Revolution",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Mao-Zedong"
+      },
+      {
+        "title": "Cold War in Asia & Sino-Soviet Split Archival Collection",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2023,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/sino-soviet-split"
+      }
+    ]
+  },
+  {
+    "id": "trotsky",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 10,
+      "poder": 88,
+      "imigracao": 22,
+      "geopolitica": 82,
+      "soberania": 32,
+      "economia": 94,
+      "controle": 92,
+      "comercio": 78,
+      "religiao": 95,
+      "moral": 68,
+      "ecologia": 25,
+      "tecnociencia": 86
+    },
+    "rhetoricVector": {
+      "estrutura": 31.2,
+      "representacao": 48.8,
+      "poder": 73.8,
+      "imigracao": 21.2,
+      "geopolitica": 67.8,
+      "soberania": 56.5,
+      "economia": 93.8,
+      "controle": 93.8,
+      "comercio": 70,
+      "religiao": 95,
+      "moral": 73.8,
+      "ecologia": 31.3,
+      "tecnociencia": 86.2
+    },
+    "practiceSummary": {
+      "pt": "Comissário da Guerra (1918–1925) e teórico da Revolução Permanente: embora no exílio tenha criticado a burocracia stalinista em nome da democracia operária, na prática no poder organizou o Exército Vermelho com execuções e tomada de reféns, defendeu a militarização do trabalho (1920), justificou o Terror Vermelho ('Terrorismo e Comunismo') e comandou o esmagamento da revolta de Kronstadt (1921). Defensor radical do internacionalismo, estatização integral e modernização tecnológica.",
+      "en": "Commissar of War (1918–1925) and theorist of Permanent Revolution: although in exile he criticized Stalinist bureaucracy in the name of workers' democracy, in power he built the Red Army with executions and hostage-taking, championed labor militarization (1920), defended the Red Terror in 'Terrorism and Communism', and commanded the crushing of Kronstadt (1921). Remained committed to internationalism, full nationalization, and industrial futurism."
+    },
+    "evidence": [
+      {
+        "title": "Leon Trotsky — Red Army, Kronstadt & Permanent Revolution",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Leon-Trotsky"
+      },
+      {
+        "title": "Kronshtadt Rebellion (1921)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Kronshtadt-Rebellion"
+      }
+    ]
+  },
+  {
+    "id": "kim-il-sung",
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 0,
+      "poder": 100,
+      "imigracao": 96,
+      "geopolitica": 92,
+      "soberania": 94,
+      "economia": 94,
+      "controle": 96,
+      "comercio": 96,
+      "religiao": 94,
+      "moral": 20,
+      "ecologia": 20,
+      "tecnociencia": 55
+    },
+    "rhetoricVector": {
+      "estrutura": 12.5,
+      "representacao": 12.5,
+      "poder": 81.2,
+      "imigracao": 87.5,
+      "geopolitica": 82.1,
+      "soberania": 77.8,
+      "economia": 83.8,
+      "controle": 80,
+      "comercio": 68.8,
+      "religiao": 53.8,
+      "moral": 37.5,
+      "ecologia": 35.1,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Fundador e ditador da Coreia do Norte (1948–1994): sob o lema Juche ('autossuficiência'), instaurou a primeira ditadura comunista hereditária, o sistema de castas políticas songbun e campos de prisioneiros kwanliso. Deflagrou a invasão da Guerra da Coreia (1950), militarizou a sociedade, lançou o programa nuclear norte-coreano, fechou fronteiras e comércio externo e substituiu religiões tradicionais por culto estatal à personalidade.",
+      "en": "Founder and dictator of North Korea (1948–1994): under Juche ('self-reliance') rhetoric, established the first hereditary communist dictatorship, the songbun political caste system, and kwanliso prison camps. Launched the Korean War invasion (1950), heavily militarized society, initiated North Korea's nuclear weapons program, sealed borders and foreign trade, and replaced traditional religion with an absolute personality cult."
+    },
+    "evidence": [
+      {
+        "title": "Kim Il-Sung — North Korean State, Juche & Korean War",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Kim-Il-Sung"
+      },
+      {
+        "title": "North Korea — Origins & Cold War Files",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2023,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/north-korea"
+      }
+    ]
+  },
+  {
+    "id": "pol-pot",
+    "practiceVector": {
+      "estrutura": 0,
+      "representacao": 0,
+      "poder": 100,
+      "imigracao": 98,
+      "geopolitica": 84,
+      "soberania": 92,
+      "economia": 98,
+      "controle": 96,
+      "comercio": 98,
+      "religiao": 98,
+      "moral": 18,
+      "ecologia": 30,
+      "tecnociencia": 4
+    },
+    "rhetoricVector": {
+      "estrutura": 1.3,
+      "representacao": 3.8,
+      "poder": 98.8,
+      "imigracao": 96.3,
+      "geopolitica": 82.5,
+      "soberania": 79.2,
+      "economia": 92.5,
+      "controle": 90,
+      "comercio": 98.8,
+      "religiao": 95,
+      "moral": 28.7,
+      "ecologia": 56.9,
+      "tecnociencia": 10
+    },
+    "practiceSummary": {
+      "pt": "Líder do Khmer Vermelho e ditador do Kampuchea Democrático (1975–1979): sob retórica agrária igualitária, perpetrou o genocídio cambojano (1,5–2 milhões de mortos), esvaziou cidades à força, aboliu moeda, bancos e escolas, operou a prisão S-21 (Tuol Sleng) e os Campos da Morte. Perseguiu minorias cham, vietnamitas e chinesas, exterminou monges budistas, promoveu guerra fronteiriça com o Vietnã e destruiu infraestrutura científica e médica moderna.",
+      "en": "Leader of the Khmer Rouge and dictator of Democratic Kampuchea (1975–1979): under agrarian egalitarian rhetoric, perpetrated the Cambodian genocide (1.5–2 million killed), forcibly evacuated cities, abolished money, banks, and schools, and ran the S-21 (Tuol Sleng) torture center and Killing Fields. Persecuted Cham, Vietnamese, and Chinese minorities, executed Buddhist monks, raided Vietnam, and dismantled modern science and healthcare."
+    },
+    "evidence": [
+      {
+        "title": "Pol Pot — Khmer Rouge & Cambodian Genocide",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Pol-Pot"
+      },
+      {
+        "title": "Cambodia 1975–1979 — Mass Atrocities Documentation",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://www.ushmm.org/genocide-prevention/countries/cambodia"
+      }
+    ]
+  },
+  {
+    "id": "deng-xiaoping",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 4,
+      "poder": 92,
+      "imigracao": 72,
+      "geopolitica": 58,
+      "soberania": 64,
+      "economia": 58,
+      "controle": 56,
+      "comercio": 34,
+      "religiao": 78,
+      "moral": 38,
+      "ecologia": 16,
+      "tecnociencia": 82
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 16.2,
+      "poder": 85,
+      "imigracao": 68.8,
+      "geopolitica": 56.7,
+      "soberania": 51.5,
+      "economia": 53.8,
+      "controle": 61.3,
+      "comercio": 42.5,
+      "religiao": 75,
+      "moral": 42.5,
+      "ecologia": 29.5,
+      "tecnociencia": 71.2
+    },
+    "practiceSummary": {
+      "pt": "Líder supremo da China (1978–1989/1992): promoveu forte divergência pragmática frente ao maoísmo econômico com a Reforma e Abertura (1978), Zonas Econômicas Especiais (Shenzhen), descoletivização agrária, abertura ao comércio e investimento estrangeiro e retomada do vestibular gaokao (Quatro Modernizações). Manteve, porém, monopólio rígido do PCC, reprimiu o Muro da Democracia (1979), instituiu a Política do Filho Único (1979) e ordenou o massacre da Praça da Paz Celestial (1989).",
+      "en": "Paramount leader of China (1978–1989/1992): broke sharply with Maoist economics through Reform and Opening Up (1978), Special Economic Zones (Shenzhen), agricultural decollectivization, foreign trade/FDI opening, and restored gaokao university exams (Four Modernizations). Simultaneously preserved CCP monopoly rule, crushed the Democracy Wall (1979), enacted the coercive One-Child Policy (1979), and ordered the Tiananmen Square massacre (1989)."
+    },
+    "evidence": [
+      {
+        "title": "Deng Xiaoping — Economic Reforms & Tiananmen Crackdown",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Deng-Xiaoping"
+      },
+      {
+        "title": "China's Reform and Opening & 1989 Protests",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2023,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/tiananmen-square-1989"
+      }
+    ]
+  },
+  {
+    "id": "ataturk",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 18,
+      "poder": 82,
+      "imigracao": 90,
+      "geopolitica": 54,
+      "soberania": 68,
+      "economia": 62,
+      "controle": 72,
+      "comercio": 74,
+      "religiao": 94,
+      "moral": 76,
+      "ecologia": 36,
+      "tecnociencia": 72
+    },
+    "rhetoricVector": {
+      "estrutura": 11.3,
+      "representacao": 28.7,
+      "poder": 72.5,
+      "imigracao": 85,
+      "geopolitica": 55.4,
+      "soberania": 61.2,
+      "economia": 61.3,
+      "controle": 72.5,
+      "comercio": 72.5,
+      "religiao": 85,
+      "moral": 74,
+      "ecologia": 44,
+      "tecnociencia": 63.7
+    },
+    "practiceSummary": {
+      "pt": "Fundador e presidente da República da Turquia (1923–1938): aboliu o Califado (1924) e tribunais religiosos, adotou o alfabeto latino (1928) e o Código Civil suíço e concedeu sufrágio feminino pleno (1934). Governou sob regime autoritário de partido único (CHP), com Tribunais da Independência, repressão violenta a rebeliões curdas (Dersim, 1937–1938), troca populacional compulsória com a Grécia (1923) e industrialização estatista nos anos 1930, mantendo diplomacia externa pacífica.",
+      "en": "Founder and President of the Republic of Turkey (1923–1938): abolished the Caliphate (1924) and religious courts, introduced the Latin alphabet (1928) and Swiss Civil Code, and granted women full suffrage (1934). Ruled via an authoritarian single-party system (CHP) using Independence Tribunals, harsh suppression of Kurdish uprisings (Dersim, 1937–1938), the 1923 Greek-Turkish population exchange, and 1930s state-led industrialization (etatism) alongside peaceful foreign policy."
+    },
+    "evidence": [
+      {
+        "title": "Kemal Atatürk — Secular Reforms & Single-Party Republic",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Kemal-Ataturk"
+      },
+      {
+        "title": "Treaty of Lausanne (1923) & Turkish Modernization",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Treaty-of-Lausanne-1923"
+      }
+    ]
+  },
+  {
+    "id": "gregor-strasser",
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 8,
+      "poder": 86,
+      "imigracao": 94,
+      "geopolitica": 84,
+      "soberania": 86,
+      "economia": 70,
+      "controle": 86,
+      "comercio": 88,
+      "religiao": 32,
+      "moral": 10,
+      "ecologia": 28,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 18.7,
+      "representacao": 25.7,
+      "poder": 77.9,
+      "imigracao": 94.4,
+      "geopolitica": 82.9,
+      "soberania": 81.5,
+      "economia": 73.3,
+      "controle": 88.5,
+      "comercio": 88.7,
+      "religiao": 23.6,
+      "moral": 6.5,
+      "ecologia": 31.6,
+      "tecnociencia": 53.6
+    },
+    "practiceSummary": {
+      "pt": "Dirigente organizacional do Partido Nazista (NSDAP) e líder da ala 'socialista' nacionalista (strasserismo) até 1932: nunca exerceu chefia de Estado, tendo sido assassinado na Noite das Facas Longas (1934). Na prática política, estruturou a máquina partidária totalitária nazista, opôs-se à República de Weimar, promoveu antissemitismo virulento e defendeu nacionalização parcial da indústria pesada e dos bancos sob economia corporativa autárquica.",
+      "en": "Organizational leader of the Nazi Party (NSDAP) and figurehead of its anti-capitalist 'Strasserite' wing until 1932: never held executive state office and was murdered during the Night of the Long Knives (1934). In practice, he built the totalitarian Nazi party apparatus, opposed Weimar democracy, promoted virulent antisemitism, and advocated partial nationalization of heavy industry and banks under an autarkic corporatist economy."
+    },
+    "evidence": [
+      {
+        "title": "Gregor Strasser — Nazi Organization Leader & Purge",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Gregor-Strasser"
+      },
+      {
+        "title": "Night of the Long Knives (June 1934)",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/roehm-purge"
+      }
+    ]
+  },
+  {
+    "id": "mussolini",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 2,
+      "poder": 94,
+      "imigracao": 90,
+      "geopolitica": 92,
+      "soberania": 92,
+      "economia": 56,
+      "controle": 86,
+      "comercio": 90,
+      "religiao": 24,
+      "moral": 18,
+      "ecologia": 24,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 8,
+      "representacao": 11.4,
+      "poder": 94.5,
+      "imigracao": 88.8,
+      "geopolitica": 92.6,
+      "soberania": 94.3,
+      "economia": 66.2,
+      "controle": 85,
+      "comercio": 92.3,
+      "religiao": 40.8,
+      "moral": 22.6,
+      "ecologia": 26.5,
+      "tecnociencia": 64.1
+    },
+    "practiceSummary": {
+      "pt": "Ditador fascista da Itália (1922–1943/1945): aboliu partidos de oposição (Leggi Fascistissime), instaurou a polícia política OVRA e o confinamento político. Conciliou-se com o Vaticano pelo Tratado de Latrão (1929), invadiu a Etiópia (1935–1936, usando armas químicas), promulgou Leis Raciais (1938) e aliou-se ao Eixo na Segunda Guerra. Na economia, preservou cartéis privados sob forte dirigismo corporativo e criou a holding estatal IRI (1933) para resgatar bancos e indústrias.",
+      "en": "Fascist dictator of Italy (1922–1943/1945): abolished opposition parties (Leggi Fascistissime), deployed the OVRA secret police, and exiled political opponents. Reconciled with the Vatican via the 1929 Lateran Pacts, invaded Ethiopia (1935–1936, using chemical weapons), enacted the 1938 Racial Laws, and joined the Axis in WWII. Economically preserved private cartels under heavy corporatist direction while establishing the state holding company IRI (1933) to bail out banks and industry."
+    },
+    "evidence": [
+      {
+        "title": "Benito Mussolini — Fascist Dictatorship & WWII",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Benito-Mussolini"
+      },
+      {
+        "title": "Italy — Fascist Era & Racial Laws (1938)",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/italy"
+      }
+    ]
+  },
+  {
+    "id": "hitler",
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 0,
+      "poder": 100,
+      "imigracao": 100,
+      "geopolitica": 100,
+      "soberania": 96,
+      "economia": 44,
+      "controle": 90,
+      "comercio": 95,
+      "religiao": 55,
+      "moral": 6,
+      "ecologia": 14,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 5,
+      "representacao": 7.5,
+      "poder": 91.2,
+      "imigracao": 100,
+      "geopolitica": 96.5,
+      "soberania": 92.5,
+      "economia": 47.5,
+      "controle": 78.8,
+      "comercio": 96.2,
+      "religiao": 38.8,
+      "moral": 11.2,
+      "ecologia": 17.7,
+      "tecnociencia": 76.2
+    },
+    "practiceSummary": {
+      "pt": "Ditador da Alemanha Nazista (1933–1945): aboliu a federação e a democracia (Lei de Concessão de Plenos Poderes, 1933), operou Gestapo/SS e perpetrou o Holocausto e a Segunda Guerra Mundial. Apesar de slogans anticapitalistas iniciais, na prática NÃO implantou socialismo marxista: privatizou bancos e siderúrgicas estatais nos anos 1930, destruiu sindicatos independentes e aliou-se a grandes cartéis (IG Farben, Krupp), mas impôs rigoroso dirigismo de guerra (Plano Quadrienal, preços, racionamento) e autarquia comercial.",
+      "en": "Dictator of Nazi Germany (1933–1945): dismantled German federalism and democracy (1933 Enabling Act), operated the Gestapo/SS terror apparatus, and unleashed the Holocaust and WWII. Despite early anti-capitalist slogans, he did NOT implement Marxist socialism: he privatized state banks and steel firms in the 1930s, crushed free unions, and partnered with industrial cartels (IG Farben, Krupp), while imposing severe wartime command controls (Four-Year Plan, rationing, price freezes) and trade autarky."
+    },
+    "evidence": [
+      {
+        "title": "Adolf Hitler — Rise to Power, WWII & Holocaust",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/adolf-hitler"
+      },
+      {
+        "title": "Against the Mainstream: Nazi Privatization in 1930s Germany (Germà Bel)",
+        "institution": "Economic History Review / University of Barcelona",
+        "year": 2010,
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0289.2009.00473.x"
+      }
+    ]
+  },
+  {
+    "id": "engelbert-dollfuss",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 8,
+      "poder": 88,
+      "imigracao": 72,
+      "geopolitica": 56,
+      "soberania": 66,
+      "economia": 52,
+      "controle": 68,
+      "comercio": 74,
+      "religiao": 8,
+      "moral": 10,
+      "ecologia": 36,
+      "tecnociencia": 38
+    },
+    "rhetoricVector": {
+      "estrutura": 22.3,
+      "representacao": 9,
+      "poder": 92.1,
+      "imigracao": 75.3,
+      "geopolitica": 55.5,
+      "soberania": 60.8,
+      "economia": 55.5,
+      "controle": 64.7,
+      "comercio": 74.4,
+      "religiao": 6.9,
+      "moral": 10.1,
+      "ecologia": 38.8,
+      "tecnociencia": 36.9
+    },
+    "practiceSummary": {
+      "pt": "Chanceler da Áustria (1932–1934) e arquiteto do austrofascismo: dissolveu o Parlamento (1933), baniu partidos comunista, nazista e social-democrata, esmagou o levante operário de fevereiro de 1934 com artilharia e promulgou a Constituição corporativa católica de maio de 1934 (Ständestaat). Manteve Concordata com o Vaticano, protecionismo agrário e defesa da soberania austríaca contra o Anschluss até ser assassinado por nazistas.",
+      "en": "Chancellor of Austria (1932–1934) and architect of Austrofascism: dissolved Parliament (1933), banned Communist, Nazi, and Social Democratic parties, crushed the February 1934 workers' uprising with artillery, and imposed the Catholic corporatist May 1934 Constitution (Ständestaat). Enacted a Concordat with the Vatican, agricultural protectionism, and steadfast Austrian sovereignty against Nazi Germany until his assassination."
+    },
+    "evidence": [
+      {
+        "title": "Engelbert Dollfuss — Austrofascism & Ständestaat",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Engelbert-Dollfuss"
+      },
+      {
+        "title": "Austria — Interwar Crisis & 1934 Uprising",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/austria"
+      }
+    ]
+  },
+  {
+    "id": "jose-antonio-primo-de-rivera",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 10,
+      "poder": 84,
+      "imigracao": 80,
+      "geopolitica": 78,
+      "soberania": 82,
+      "economia": 54,
+      "controle": 76,
+      "comercio": 80,
+      "religiao": 14,
+      "moral": 16,
+      "ecologia": 34,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 16.2,
+      "representacao": 21.2,
+      "poder": 78.8,
+      "imigracao": 81.2,
+      "geopolitica": 79.1,
+      "soberania": 79,
+      "economia": 42.5,
+      "controle": 72.5,
+      "comercio": 81.2,
+      "religiao": 8.8,
+      "moral": 15,
+      "ecologia": 36.2,
+      "tecnociencia": 48.8
+    },
+    "practiceSummary": {
+      "pt": "Fundador da Falange Española (1933) e deputado espanhol: não exerceu poder executivo antes de ser fuzilado pela República (nov. 1936). Sua atuação prática concentrou-se em organizar milícias falangistas em confrontos de rua, rejeitar o parlamentarismo e autonomias catalã/basca em favor de um Estado unitário autoritário, e propor sindicalismo nacional corporativo com preservação essencial da propriedade privada e identidade católica.",
+      "en": "Founder of Falange Española (1933) and Spanish deputy: never held executive office before his execution by Republican authorities (Nov 1936). His actual political practice centered on organizing Falangist street militias, rejecting parliamentary democracy and Catalan/Basque autonomy in favor of a unitary authoritarian state, and promoting Catholic-rooted national syndicalism preserving core private property."
+    },
+    "evidence": [
+      {
+        "title": "José Antonio Primo de Rivera — Falange Española",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Jose-Antonio-Primo-de-Rivera-marques-de-Estella"
+      },
+      {
+        "title": "Falange — Spanish Fascist Movement",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/Falange"
+      }
+    ]
+  },
+  {
+    "id": "lee-kuan-yew",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 22,
+      "poder": 86,
+      "imigracao": 56,
+      "geopolitica": 62,
+      "soberania": 46,
+      "economia": 44,
+      "controle": 52,
+      "comercio": 8,
+      "religiao": 72,
+      "moral": 26,
+      "ecologia": 54,
+      "tecnociencia": 78
+    },
+    "rhetoricVector": {
+      "estrutura": 12.5,
+      "representacao": 20,
+      "poder": 90,
+      "imigracao": 65,
+      "geopolitica": 63.7,
+      "soberania": 43.2,
+      "economia": 32.5,
+      "controle": 52.5,
+      "comercio": 16.2,
+      "religiao": 61.3,
+      "moral": 26.2,
+      "ecologia": 28.5,
+      "tecnociencia": 63.7
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro de Singapura (1959–1990): combinou livre-comércio quase total, combate implacável à corrupção (CPIB), moradia pública universal (HDB) e fundos soberanos (Temasek/CPF) com autoritarismo eleitoral de partido dominante. Aplicou a Lei de Segurança Interna (detenção sem julgamento), censura de imprensa, ações por difamação contra opositores, cotas étnicas habitacionais e serviço militar obrigatório, impulsionando Singapura como polo tecnológico global.",
+      "en": "Prime Minister of Singapore (1959–1990): combined near-total free trade, strict anti-corruption (CPIB), universal public housing (HDB), and state wealth funds (Temasek/CPF) with dominant-party authoritarian governance. Used the Internal Security Act (detention without trial), press controls, defamation suits against opposition, mandatory ethnic housing quotas, and conscription while turning Singapore into a global technology and trade hub."
+    },
+    "evidence": [
+      {
+        "title": "Lee Kuan Yew — Prime Minister of Singapore & Economic Miracle",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Lee-Kuan-Yew"
+      },
+      {
+        "title": "Singapore — History, HDB & Governance",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Singapore/Independent-Singapore"
+      }
+    ]
+  },
+  {
+    "id": "hendrik-verwoerd",
+    "practiceVector": {
+      "estrutura": 20,
+      "representacao": 10,
+      "poder": 94,
+      "imigracao": 98,
+      "geopolitica": 74,
+      "soberania": 86,
+      "economia": 40,
+      "controle": 76,
+      "comercio": 68,
+      "religiao": 10,
+      "moral": 6,
+      "ecologia": 26,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 16.3,
+      "representacao": 21.3,
+      "poder": 89,
+      "imigracao": 92.5,
+      "geopolitica": 72.8,
+      "soberania": 79,
+      "economia": 31.3,
+      "controle": 78,
+      "comercio": 70,
+      "religiao": 5,
+      "moral": 5,
+      "ecologia": 30.3,
+      "tecnociencia": 51.2
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da África do Sul (1958–1966) e principal arquiteto do Apartheid: sob o eufemismo de 'desenvolvimento separado', consolidou segregação racial extrema, Bantustões, Lei de Educação Bantu, remoções forçadas e detenção de 90 dias sem julgamento. Supervisionou o Massacre de Sharpeville (1960), baniu o ANC e o PAC, proclamou a República (1961) e retirou o país da Commonwealth diante de sanções da ONU.",
+      "en": "Prime Minister of South Africa (1958–1966) and principal architect of Apartheid: behind the euphemism of 'separate development', entrenched extreme racial segregation, Bantustans, the Bantu Education Act, forced removals, and 90-day detention without trial. Oversaw the Sharpeville Massacre (1960), banned the ANC and PAC, proclaimed the Republic (1961), and withdrew South Africa from the Commonwealth amid UN condemnation."
+    },
+    "evidence": [
+      {
+        "title": "Hendrik Frensch Verwoerd — Architect of Apartheid",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Hendrik-Frensch-Verwoerd"
+      },
+      {
+        "title": "Apartheid — History & Legislation",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/topic/apartheid"
+      }
+    ]
+  },
+  {
+    "id": "louis-xiv",
+    "practiceVector": {
+      "estrutura": 4,
+      "representacao": 0,
+      "poder": 92,
+      "imigracao": 72,
+      "geopolitica": 86,
+      "soberania": 90,
+      "economia": 48,
+      "controle": 76,
+      "comercio": 84,
+      "religiao": 4,
+      "moral": 12,
+      "ecologia": 24,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 5,
+      "representacao": 3.8,
+      "poder": 88.8,
+      "imigracao": 52.5,
+      "geopolitica": 80.2,
+      "soberania": 84.5,
+      "economia": 50,
+      "controle": 72.5,
+      "comercio": 80,
+      "religiao": 1.2,
+      "moral": 8.8,
+      "ecologia": 26.4,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Rei da França (1643–1715) e símbolo do absolutismo de direito divino: centralizou o poder real via intendentes, submeteu a nobreza em Versalhes, governou sem convocar os Estados Gerais e revogou o Édito de Nantes (1685), perseguindo os huguenotes. Empreendeu guerras quase contínuas na Europa, aplicou o mercantilismo protecionista de Colbert (tarifas altas e manufaturas reais) e fundou a Academia de Ciências (1666).",
+      "en": "King of France (1643–1715) and emblem of divine-right absolutism: centralized royal rule through intendants, subordinated the nobility at Versailles, never convened the Estates-General, and revoked the Edict of Nantes (1685), persecuting Huguenots. Waged near-continuous European wars, enforced Colbertist protectionist mercantilism (high tariffs, royal manufactories), and founded the Académie des Sciences (1666)."
+    },
+    "evidence": [
+      {
+        "title": "Louis XIV — Absolutism, Wars & Colbertism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Louis-XIV-king-of-France"
+      },
+      {
+        "title": "Edict of Fontainebleau (1685)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Edict-of-Fontainebleau"
+      }
+    ]
+  },
+  {
+    "id": "salazar",
+    "practiceVector": {
+      "estrutura": 6,
+      "representacao": 4,
+      "poder": 92,
+      "imigracao": 82,
+      "geopolitica": 72,
+      "soberania": 78,
+      "economia": 44,
+      "controle": 76,
+      "comercio": 82,
+      "religiao": 8,
+      "moral": 6,
+      "ecologia": 38,
+      "tecnociencia": 26
+    },
+    "rhetoricVector": {
+      "estrutura": 7.5,
+      "representacao": 3.8,
+      "poder": 92.5,
+      "imigracao": 87.5,
+      "geopolitica": 71.7,
+      "soberania": 78,
+      "economia": 47.5,
+      "controle": 75,
+      "comercio": 86.3,
+      "religiao": 3.8,
+      "moral": 3.8,
+      "ecologia": 42.3,
+      "tecnociencia": 27.5
+    },
+    "practiceSummary": {
+      "pt": "Ditador do Estado Novo português (1932–1968): sob o lema 'Deus, Pátria e Família', governou via partido único (União Nacional), censura prévia, polícia política PIDE e campo de concentração do Tarrafal. Manteve rigor orçamentário com oligopólios privados sob condicionamento industrial corporativo, Concordata católica (1940), neutralidade na Segunda Guerra e adesão à OTAN (1949), mas travou longas guerras coloniais em Angola, Moçambique e Guiné-Bissau (1961–1974).",
+      "en": "Dictator of Portugal's Estado Novo (1932–1968): under 'God, Fatherland, and Family', ruled via the single National Union party, prior censorship, the PIDE secret police, and the Tarrafal prison camp. Combined fiscal austerity and private oligopolies with corporatist industrial licensing, a Catholic Concordat (1940), WWII neutrality, and NATO founding membership (1949), while waging protracted colonial wars in Angola, Mozambique, and Guinea-Bissau (1961–1974)."
+    },
+    "evidence": [
+      {
+        "title": "António de Oliveira Salazar — Estado Novo Dictatorship",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Antonio-de-Oliveira-Salazar"
+      },
+      {
+        "title": "Portugal — Estado Novo & Colonial Wars",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Portugal/The-Salazar-regime"
+      }
+    ]
+  },
+  {
+    "id": "benjamin-disraeli",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 58,
+      "poder": 56,
+      "imigracao": 54,
+      "geopolitica": 62,
+      "soberania": 64,
+      "economia": 44,
+      "controle": 50,
+      "comercio": 34,
+      "religiao": 28,
+      "moral": 26,
+      "ecologia": 38,
+      "tecnociencia": 52
+    },
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 61.3,
+      "poder": 62.5,
+      "imigracao": 58.8,
+      "geopolitica": 45.6,
+      "soberania": 52.8,
+      "economia": 57.5,
+      "controle": 65,
+      "comercio": 58.8,
+      "religiao": 25,
+      "moral": 20,
+      "ecologia": 40.7,
+      "tecnociencia": 48.8
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro britânico (1868, 1874–1880) e artífice do conservadorismo 'One Nation': aprovou o Reform Act de 1867 (dobrando o eleitorado masculino), o Public Health Act (1875), leis habitacionais e proteções sindicais. No exterior, comprou ações do Canal de Suez (1875), proclamou Vitória Imperatriz da Índia (1876) e atuou pela paz no Congresso de Berlim (1878), mantendo o livre-comércio britânico apesar de sua defesa protecionista nos anos 1840.",
+      "en": "British Prime Minister (1868, 1874–1880) and pioneer of 'One Nation' Conservatism: passed the 1867 Reform Act (doubling the male electorate), the 1875 Public Health Act, housing reforms, and trade union protections. Abroad, acquired Suez Canal shares (1875), declared Victoria Empress of India (1876), and helped avert war at the Congress of Berlin (1878), while maintaining British free trade despite his 1840s protectionist stance."
+    },
+    "evidence": [
+      {
+        "title": "Benjamin Disraeli — Tory Democracy & Imperial Policy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Benjamin-Disraeli"
+      },
+      {
+        "title": "Benjamin Disraeli — Past Prime Ministers",
+        "institution": "GOV.UK",
+        "year": 2024,
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/benjamin-disraeli"
+      }
+    ]
+  },
+  {
+    "id": "frederico-ii-da-prussia",
+    "practiceVector": {
+      "estrutura": 8,
+      "representacao": 4,
+      "poder": 72,
+      "imigracao": 50,
+      "geopolitica": 88,
+      "soberania": 82,
+      "economia": 52,
+      "controle": 76,
+      "comercio": 78,
+      "religiao": 72,
+      "moral": 44,
+      "ecologia": 36,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 7.5,
+      "representacao": 10,
+      "poder": 66.3,
+      "imigracao": 66.3,
+      "geopolitica": 83.6,
+      "soberania": 78.2,
+      "economia": 52.5,
+      "controle": 75,
+      "comercio": 77.5,
+      "religiao": 63.7,
+      "moral": 41.3,
+      "ecologia": 39.7,
+      "tecnociencia": 58.8
+    },
+    "practiceSummary": {
+      "pt": "Rei da Prússia (1740–1786) e expoente do absolutismo esclarecido: chamava-se 'primeiro servidor do Estado', aboliu a tortura judicial (1740), praticou ampla tolerância religiosa e promoveu drenagem de pântanos, batata e ciências. Na prática política externa, manteve poder absoluto, servidão agrária junker, mercantilismo protecionista e militarismo ofensivo — anexando a Silésia, travando a Guerra dos Sete Anos e participando da primeira Partilha da Polônia (1772).",
+      "en": "King of Prussia (1740–1786) and exemplar of enlightened absolutism: styled himself 'first servant of the state', abolished judicial torture (1740), fostered broad religious tolerance, and promoted land reclamation, potato farming, and the Academy of Sciences. Yet ruled as an absolute monarch preserving Junker serfdom, mercantilist protectionism, and aggressive militarism — seizing Silesia, fighting the Seven Years' War, and joining the First Partition of Poland (1772)."
+    },
+    "evidence": [
+      {
+        "title": "Frederick II — Enlightened Absolutism & Silesian Wars",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Frederick-II-king-of-Prussia"
+      },
+      {
+        "title": "First Partition of Poland (1772)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Partitions-of-Poland"
+      }
+    ]
+  },
+  {
+    "id": "roman-dmowski",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 26,
+      "poder": 76,
+      "imigracao": 92,
+      "geopolitica": 68,
+      "soberania": 76,
+      "economia": 44,
+      "controle": 64,
+      "comercio": 84,
+      "religiao": 14,
+      "moral": 12,
+      "ecologia": 32,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 7.5,
+      "representacao": 30,
+      "poder": 78.8,
+      "imigracao": 91.3,
+      "geopolitica": 69.8,
+      "soberania": 71,
+      "economia": 43.8,
+      "controle": 67.5,
+      "comercio": 87.5,
+      "religiao": 8.8,
+      "moral": 10,
+      "ecologia": 31.5,
+      "tecnociencia": 55
+    },
+    "practiceSummary": {
+      "pt": "Líder da Democracia Nacional polonesa (Endecja) e principal representante polonês na Conferência de Paz de Paris (1919): defendeu um Estado-nação unitário assimilacionista contra o federalismo de Piłsudski. Instrumentalizou o catolicismo como identidade étnica nacional, promoveu boicotes econômicos antissemitas e políticas de polonização sobre minorias ucranianas e bielorrussas, inclinando-se ao autoritarismo nacionalista no final dos anos 1920.",
+      "en": "Leader of Polish National Democracy (Endecja) and chief Polish delegate at the 1919 Paris Peace Conference: championed a unitary, assimilationist nation-state against Piłsudski's federalism. Instrumentalized Catholicism as ethnic national identity, promoted antisemitic economic boycotts and Polonization of Ukrainian and Belarusian minorities, and shifted toward authoritarian nationalism in the late 1920s."
+    },
+    "evidence": [
+      {
+        "title": "Roman Dmowski — Polish Nationalism & Treaty of Versailles",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Roman-Dmowski"
+      },
+      {
+        "title": "Second Polish Republic & Endecja",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/place/Poland/The-Second-Republic"
+      }
+    ]
+  },
+  {
+    "id": "konrad-adenauer",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 72,
+      "poder": 60,
+      "imigracao": 66,
+      "geopolitica": 54,
+      "soberania": 22,
+      "economia": 40,
+      "controle": 38,
+      "comercio": 28,
+      "religiao": 28,
+      "moral": 30,
+      "ecologia": 40,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 56.3,
+      "representacao": 72.5,
+      "poder": 67.5,
+      "imigracao": 70,
+      "geopolitica": 55.5,
+      "soberania": 47.9,
+      "economia": 42.5,
+      "controle": 41.3,
+      "comercio": 28,
+      "religiao": 25,
+      "moral": 37.5,
+      "ecologia": 43.4,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Primeiro Chanceler da Alemanha Ocidental (1949–1963): consolidou o federalismo democrático da Lei Fundamental e a Economia Social de Mercado (com Ludwig Erhard), além de ancorar o país na OTAN (1955), na CECA/CEE (Tratado de Roma, 1957) e na reconciliação franco-alemã (Tratado do Eliseu, 1963). Divergiu da retórica liberal plena ao banir o Partido Comunista (KPD, 1956), rearmar a Bundeswehr e protagonizar a crise de imprensa do Caso Spiegel (1962).",
+      "en": "First Chancellor of West Germany (1949–1963): consolidated Basic Law federalism and the Social Market Economy (with Ludwig Erhard), anchored West Germany in NATO (1955), the ECSC/EEC (1957 Treaty of Rome), and Franco-German reconciliation (1963 Élysée Treaty). Tempered democratic openness by banning the Communist Party (KPD, 1956), rearming the Bundeswehr, and presiding over the 1962 Spiegel Affair press crackdown."
+    },
+    "evidence": [
+      {
+        "title": "Konrad Adenauer — West German Reconstruction & European Integration",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Konrad-Adenauer"
+      },
+      {
+        "title": "Konrad Adenauer — Chancellor Biography & Treaties",
+        "institution": "Konrad-Adenauer-Stiftung",
+        "year": 2024,
+        "url": "https://www.kas.de/en/web/geschichte-der-cdu/personen/biogramm-detail/-/content/konrad-adenauer-v1"
+      }
+    ]
+  },
+  {
+    "id": "cicero",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 50,
+      "poder": 64,
+      "imigracao": 68,
+      "geopolitica": 62,
+      "soberania": 68,
+      "economia": 24,
+      "controle": 28,
+      "comercio": 48,
+      "religiao": 34,
+      "moral": 20,
+      "ecologia": 46,
+      "tecnociencia": 34
+    },
+    "rhetoricVector": {
+      "estrutura": 33.8,
+      "representacao": 58.8,
+      "poder": 58.8,
+      "imigracao": 70,
+      "geopolitica": 62.7,
+      "soberania": 64,
+      "economia": 28.7,
+      "controle": 30,
+      "comercio": 55,
+      "religiao": 36.2,
+      "moral": 21.2,
+      "ecologia": 49.3,
+      "tecnociencia": 35
+    },
+    "practiceSummary": {
+      "pt": "Cônsul (63 a.C.), senador e orador romano: defendeu ardentemente a Constituição republicana senatorial contra Júlio César e Marco Antônio (Filípicas) e protegeu a propriedade privada contra reformas agrárias e perdões de dívidas. Contradizendo seu próprio discurso de império da lei, durante a conspiração de Catilina (63 a.C.) executou cinco cidadãos romanos sem julgamento regular, o que motivou seu posterior exílio.",
+      "en": "Roman consul (63 BCE), senator, and orator: staunchly defended the aristocratic Republican constitution against Julius Caesar and Mark Antony (Philippics) and protected private property against land redistribution and debt relief. Yet contradicting his rule-of-law ideals, he executed five Roman citizens without formal trial during the 63 BCE Catilinarian conspiracy, leading to his temporary exile."
+    },
+    "evidence": [
+      {
+        "title": "Marcus Tullius Cicero — Consulship, Catiline & Philippics",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Cicero"
+      },
+      {
+        "title": "Conspiracy of Catiline (63 BCE)",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/event/Conspiracy-of-Catiline"
+      }
+    ]
+  },
+  {
+    "id": "theodore-roosevelt",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 60,
+      "poder": 62,
+      "imigracao": 72,
+      "geopolitica": 80,
+      "soberania": 78,
+      "economia": 46,
+      "controle": 68,
+      "comercio": 68,
+      "religiao": 46,
+      "moral": 38,
+      "ecologia": 84,
+      "tecnociencia": 62
+    },
+    "rhetoricVector": {
+      "estrutura": 21.3,
+      "representacao": 55,
+      "poder": 73.8,
+      "imigracao": 70,
+      "geopolitica": 82.2,
+      "soberania": 80.5,
+      "economia": 61.3,
+      "controle": 70,
+      "comercio": 66.3,
+      "religiao": 33.8,
+      "moral": 40,
+      "ecologia": 41.4,
+      "tecnociencia": 52.5
+    },
+    "practiceSummary": {
+      "pt": "Presidente dos EUA (1901–1909): promoveu o Square Deal com forte regulação antitruste (Northern Securities), Pure Food and Drug Act (1906) e Lei Hepburn, mantendo tarifas protecionistas. Na política externa combinou intervencionismo agressivo ('Big Stick', Canal do Panamá, Corolário Roosevelt) com mediação diplomática premiada (Nobel da Paz, 1906). Deixou legado ecológico extraordinário, protegendo ~230 milhões de acres em parques e florestas nacionais.",
+      "en": "President of the United States (1901–1909): enacted the Square Deal through antitrust enforcement (Northern Securities), the Pure Food and Drug Act (1906), and Hepburn Act while keeping protective tariffs. Paired assertive Big Stick interventionism (Panama Canal, Roosevelt Corollary, Great White Fleet) with Nobel-winning peace mediation (1906). Established an extraordinary conservation legacy, protecting ~230 million acres in national parks and forests."
+    },
+    "evidence": [
+      {
+        "title": "Theodore Roosevelt — Square Deal, Conservation & Foreign Policy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Theodore-Roosevelt"
+      },
+      {
+        "title": "Theodore Roosevelt — Nobel Peace Prize 1906",
+        "institution": "The Nobel Prize",
+        "year": 2024,
+        "url": "https://www.nobelprize.org/prizes/peace/1906/roosevelt/facts/"
+      }
+    ]
+  },
+  {
+    "id": "bismarck",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 28,
+      "poder": 74,
+      "imigracao": 72,
+      "geopolitica": 62,
+      "soberania": 66,
+      "economia": 52,
+      "controle": 64,
+      "comercio": 74,
+      "religiao": 58,
+      "moral": 32,
+      "ecologia": 30,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 21.3,
+      "representacao": 23.8,
+      "poder": 75,
+      "imigracao": 76.3,
+      "geopolitica": 63.3,
+      "soberania": 67,
+      "economia": 55,
+      "controle": 66.3,
+      "comercio": 77.5,
+      "religiao": 26.3,
+      "moral": 38.8,
+      "ecologia": 35.3,
+      "tecnociencia": 62.5
+    },
+    "practiceSummary": {
+      "pt": "Chanceler da Prússia e do Império Alemão (1862–1890): unificou a Alemanha por três guerras (1864–1871) e ergueu federação com sufrágio masculino universal para o Reichstag, mas executivo irresponsável perante o parlamento. Surpreendeu aliados conservadores ao lançar a secularizante Kulturkampf (1871–1878), criar o primeiro Estado de bem-estar social moderno (saúde 1883, acidentes 1884, pensões 1889) e migrar ao protecionismo tarifário (1879), enquanto reprimia socialistas (Leis Antissocialistas) e poloneses.",
+      "en": "Chancellor of Prussia and the German Empire (1862–1890): unified Germany through three wars (1864–1871) and created a federal empire with universal male Reichstag suffrage but an executive unaccountable to parliament. Combined repression (Anti-Socialist Laws, Polish expulsions) with the anti-clerical Kulturkampf (1871–1878), the world's first modern social insurance state (1883–1889), and an 1879 protective tariff shift, pivoting to peace-preserving alliance diplomacy after 1871."
+    },
+    "evidence": [
+      {
+        "title": "Otto von Bismarck — Unification, Kulturkampf & Social Insurance",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Otto-von-Bismarck"
+      },
+      {
+        "title": "Social Security History — Otto von Bismarck",
+        "institution": "U.S. Social Security Administration",
+        "year": 2024,
+        "url": "https://www.ssa.gov/history/ottob.html"
+      }
+    ]
+  },
+  {
+    "id": "tito",
+    "practiceVector": {
+      "estrutura": 76,
+      "representacao": 10,
+      "poder": 84,
+      "imigracao": 34,
+      "geopolitica": 52,
+      "soberania": 52,
+      "economia": 72,
+      "controle": 60,
+      "comercio": 48,
+      "religiao": 80,
+      "moral": 44,
+      "ecologia": 26,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 27.5,
+      "poder": 82.5,
+      "imigracao": 27.5,
+      "geopolitica": 46,
+      "soberania": 42.3,
+      "economia": 78.8,
+      "controle": 68.8,
+      "comercio": 55,
+      "religiao": 82.5,
+      "moral": 47.5,
+      "ecologia": 30.5,
+      "tecnociencia": 72.5
+    },
+    "practiceSummary": {
+      "pt": "Presidente e ditador da Iugoslávia (1945–1980): rompeu com Stálin (1948), cofundou o Movimento dos Não Alinhados (1961) e instituiu federalismo real entre seis repúblicas (Constituição de 1974), autogestão operária com pequenas propriedades rurais privadas e maior abertura comercial/migratória ao Ocidente que o bloco soviético. Manteve, contudo, regime de partido único, polícia política UDBA e a prisão política de Goli Otok.",
+      "en": "President and dictator of Yugoslavia (1945–1980): broke with Stalin (1948), co-founded the Non-Aligned Movement (1961), and institutionalized genuine federalism across six republics (1974 Constitution), workers' self-management with small private farms, and greater Western trade and worker migration than the Soviet bloc. Yet maintained one-party rule, the UDBA secret police, and the Goli Otok political prison camp."
+    },
+    "evidence": [
+      {
+        "title": "Josip Broz Tito — Yugoslavia, Self-Management & Non-Alignment",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Josip-Broz-Tito"
+      },
+      {
+        "title": "Yugoslavia & the Non-Aligned Movement",
+        "institution": "Wilson Center Digital Archive",
+        "year": 2023,
+        "url": "https://digitalarchive.wilsoncenter.org/topics/non-aligned-movement"
+      }
+    ]
+  },
+  {
+    "id": "keir-hardie",
+    "practiceVector": {
+      "estrutura": 58,
+      "representacao": 88,
+      "poder": 30,
+      "imigracao": 36,
+      "geopolitica": 12,
+      "soberania": 38,
+      "economia": 84,
+      "controle": 78,
+      "comercio": 56,
+      "religiao": 38,
+      "moral": 58,
+      "ecologia": 54,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 56.3,
+      "representacao": 86.3,
+      "poder": 35,
+      "imigracao": 33.8,
+      "geopolitica": 16.8,
+      "soberania": 39.5,
+      "economia": 87.5,
+      "controle": 81.3,
+      "comercio": 65,
+      "religiao": 41.3,
+      "moral": 43.8,
+      "ecologia": 53.5,
+      "tecnociencia": 46.3
+    },
+    "practiceSummary": {
+      "pt": "Cofundador do Independent Labour Party (1893) e do Partido Trabalhista britânico (1900): nunca integrou o gabinete, mas sua prática parlamentar destacou-se pela coerência ética — defendeu sufrágio adulto e feminino, autogoverno da Irlanda e Índia, nacionalização de minas/ferrovias e previdência estatal. Foi pacifista intransigente contra a Guerra dos Bôeres (1899–1902) e a Primeira Guerra Mundial (1914).",
+      "en": "Co-founder of the Independent Labour Party (1893) and British Labour Party (1900): never held cabinet office, but his parliamentary record displayed rare ethical consistency — championing universal and women's suffrage, Irish and Indian self-rule, public ownership of mines/railways, and old-age pensions. Maintained uncompromising pacifism against both the Boer War (1899–1902) and World War I (1914)."
+    },
+    "evidence": [
+      {
+        "title": "Keir Hardie — Labour Pioneer & Pacifism",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Keir-Hardie"
+      },
+      {
+        "title": "Keir Hardie — UK Parliament Historical Profile",
+        "institution": "UK Parliament",
+        "year": 2024,
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/keydates/keirhardie/"
+      }
+    ]
+  },
+  {
+    "id": "olof-palme",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 82,
+      "poder": 42,
+      "imigracao": 30,
+      "geopolitica": 28,
+      "soberania": 26,
+      "economia": 68,
+      "controle": 64,
+      "comercio": 28,
+      "religiao": 74,
+      "moral": 82,
+      "ecologia": 58,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 37.5,
+      "representacao": 80,
+      "poder": 36.3,
+      "imigracao": 31.3,
+      "geopolitica": 15.2,
+      "soberania": 26.5,
+      "economia": 73.8,
+      "controle": 73.8,
+      "comercio": 32.5,
+      "religiao": 72.5,
+      "moral": 72.5,
+      "ecologia": 58.4,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da Suécia (1969–1976, 1982–1986): ampliou o Estado de bem-estar universal (licença parental compartilhada de 1974, lei de aborto de 1975, reforma constitucional de 1974), introduziu os polêmicos Fundos dos Assalariados (1983) mantendo grandes empresas privadas e condenou publicamente guerras no Vietnã, Tchecoslováquia e o Apartheid. Na prática, preservou neutralidade armada com indústria bélica forte (Saab/Bofors), energia nuclear e enfrentou o escândalo de espionagem política IB (1973).",
+      "en": "Prime Minister of Sweden (1969–1976, 1982–1986): expanded Sweden's universal welfare state (world-first 1974 gender-neutral parental leave, 1975 Abortion Act, 1974 constitutional reform), introduced the controversial 1983 Wage-Earner Funds while leaving major corporations private, and vocally condemned the Vietnam War, Soviet invasion of Czechoslovakia, and Apartheid. In practice maintained armed neutrality with a strong defense industry (Saab/Bofors), nuclear power expansion, and faced the 1973 IB domestic surveillance affair."
+    },
+    "evidence": [
+      {
+        "title": "Olof Palme — Swedish Social Democracy & Foreign Policy",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Olof-Palme"
+      },
+      {
+        "title": "UN Conference on the Human Environment, Stockholm 1972",
+        "institution": "United Nations",
+        "year": 2024,
+        "url": "https://www.un.org/en/conferences/environment/stockholm1972"
+      }
+    ]
+  },
+  {
+    "id": "otto-von-habsburg",
+    "practiceVector": {
+      "estrutura": 78,
+      "representacao": 76,
+      "poder": 48,
+      "imigracao": 56,
+      "geopolitica": 44,
+      "soberania": 16,
+      "economia": 34,
+      "controle": 36,
+      "comercio": 22,
+      "religiao": 22,
+      "moral": 36,
+      "ecologia": 50,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 70,
+      "representacao": 76,
+      "poder": 48.8,
+      "imigracao": 58.8,
+      "geopolitica": 38.3,
+      "soberania": 30.6,
+      "economia": 33.8,
+      "controle": 37.5,
+      "comercio": 24,
+      "religiao": 22.5,
+      "moral": 38.8,
+      "ecologia": 49.5,
+      "tecnociencia": 46.3
+    },
+    "practiceSummary": {
+      "pt": "Último príncipe herdeiro austro-húngaro, presidente da União Paneuropeia (1973–2004) e eurodeputado pela CSU (1979–1999): opôs-se firmemente ao Anschluss nazista (1938), ajudou judeus a fugir durante a Segunda Guerra, renunciou a pretensões dinásticas e atuou pela democracia parlamentar, subsidiariedade federalista e integração supranacional europeia. Foi articulador decisivo do Piquenique Pan-Europeu (1989), que abriu a Cortina de Ferro entre Áustria e Hungria.",
+      "en": "Last Austro-Hungarian crown prince, President of the Paneuropean Union (1973–2004), and CSU Member of the European Parliament (1979–1999): firmly opposed the 1938 Nazi Anschluss, helped Jews escape WWII Europe, renounced throne claims, and championed parliamentary democracy, federalist subsidiarity, and supranational European integration. Key organizer of the 1989 Pan-European Picnic that opened the Iron Curtain between Austria and Hungary."
+    },
+    "evidence": [
+      {
+        "title": "Otto von Habsburg — MEP Profile & European Parliament",
+        "institution": "European Parliament",
+        "year": 2024,
+        "url": "https://www.europarl.europa.eu/meps/en/1270/OTTO_VON+HABSBURG/history/4"
+      },
+      {
+        "title": "Otto von Habsburg — Paneuropean Union & 1989 Picnic",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Otto-von-Habsburg"
+      }
+    ]
+  }
+]

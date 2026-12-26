@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "edouard-philippe",
+    "practiceVector": {
+      "estrutura": 28.0,
+      "representacao": 79.0,
+      "poder": 64.0,
+      "imigracao": 66.0,
+      "geopolitica": 58.0,
+      "soberania": 38.0,
+      "economia": 36.0,
+      "controle": 38.0,
+      "comercio": 32.0,
+      "religiao": 72.0,
+      "moral": 54.0,
+      "ecologia": 44.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 36.0,
+      "representacao": 84.0,
+      "poder": 68.0,
+      "imigracao": 70.0,
+      "geopolitica": 60.0,
+      "soberania": 42.0,
+      "economia": 30.0,
+      "controle": 32.0,
+      "comercio": 28.0,
+      "religiao": 74.0,
+      "moral": 52.0,
+      "ecologia": 42.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Como primeiro-ministro da França (2017–2020), executou reformas pró-mercado (teto de indenizações trabalhistas, fim do imposto sobre fortunas e tentativa de reforma previdenciária), reprimiu os protestos dos Coletes Amarelos e manteve rigor fiscal e centralismo jacobino. Fundador do Horizons e pré-candidato para 2027, pediu em 2025 a renúncia antecipada de Macron.",
+      "en": "As Prime Minister of France (2017–2020), Philippe implemented pro-market labor and wealth-tax reforms, advanced pension reform, policed the Yellow Vests protests, and governed within Fifth Republic centralism. Founder of Horizons and a declared 2027 presidential contender, he publicly called for Macron's early resignation in late 2025 amid institutional gridlock."
+    },
+    "evidence": [
+      {
+        "title": "Édouard Philippe calls on Macron to resign early amid French political crisis",
+        "institution": "Courthouse News Service",
+        "year": 2025,
+        "url": "https://www.courthousenews.com/"
+      },
+      {
+        "title": "Horizons political party profile and platform",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Horizons_(political_party)"
+      }
+    ]
+  },
+  {
+    "id": "mario-draghi",
+    "practiceVector": {
+      "estrutura": 32.0,
+      "representacao": 76.0,
+      "poder": 50.0,
+      "imigracao": 40.0,
+      "geopolitica": 54.0,
+      "soberania": 18.0,
+      "economia": 44.0,
+      "controle": 44.0,
+      "comercio": 24.0,
+      "religiao": 58.0,
+      "moral": 60.0,
+      "ecologia": 50.0,
+      "tecnociencia": 76.0
+    },
+    "rhetoricVector": {
+      "estrutura": 34.0,
+      "representacao": 82.0,
+      "poder": 44.0,
+      "imigracao": 36.0,
+      "geopolitica": 56.0,
+      "soberania": 16.0,
+      "economia": 38.0,
+      "controle": 38.0,
+      "comercio": 20.0,
+      "religiao": 58.0,
+      "moral": 62.0,
+      "ecologia": 56.0,
+      "tecnociencia": 82.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente do BCE (2011–2019), salvou o euro com o compromisso 'whatever it takes' e expansão quantitativa; premiê da Itália (2021–2022), executou o plano de recuperação NextGenerationEU e alinhou o país à OTAN após a invasão da Ucrânia. Em setembro de 2024 publicou o Relatório de Competitividade da UE e em 2026 lançou o Grupo do Reno para acelerar sua implementação.",
+      "en": "As ECB President (2011–2019), Draghi stabilized the eurozone with 'whatever it takes' and quantitative easing; as Italian PM (2021–2022), he executed NextGenerationEU reforms and backed Ukraine via NATO. His September 2024 EU Competitiveness Report shaped the 2024–2029 Commission agenda, followed in 2026 by the Rhine Group lobbying for implementation."
+    },
+    "evidence": [
+      {
+        "title": "The future of European competitiveness — Draghi Report",
+        "institution": "European Commission",
+        "year": 2024,
+        "url": "https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en"
+      },
+      {
+        "title": "Mario Draghi Competitiveness Report and Rhine Group overview",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Draghi_report"
+      }
+    ]
+  },
+  {
+    "id": "antonio-costa",
+    "practiceVector": {
+      "estrutura": 34.0,
+      "representacao": 84.0,
+      "poder": 44.0,
+      "imigracao": 30.0,
+      "geopolitica": 42.0,
+      "soberania": 20.0,
+      "economia": 56.0,
+      "controle": 52.0,
+      "comercio": 24.0,
+      "religiao": 74.0,
+      "moral": 78.0,
+      "ecologia": 56.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 40.0,
+      "representacao": 88.0,
+      "poder": 38.0,
+      "imigracao": 26.0,
+      "geopolitica": 38.0,
+      "soberania": 18.0,
+      "economia": 64.0,
+      "controle": 58.0,
+      "comercio": 24.0,
+      "religiao": 76.0,
+      "moral": 82.0,
+      "ecologia": 64.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro de Portugal (2015–2024), reverteu cortes de austeridade com a 'geringonça' (BE e PCP), mas manteve estrita disciplina orçamentária até alcançar superávit fiscal, reduzindo a dívida pública. Ampliou direitos civis e migratórios legais. Em dezembro de 2024 assumiu a Presidência do Conselho Europeu, reforçando seu perfil multilateralista e institucional.",
+      "en": "Prime Minister of Portugal (2015–2024), Costa reversed austerity wages cuts through the left 'geringonça' pact while delivering strict fiscal discipline and budget surpluses. He expanded legal migration pathways and civil rights before assuming office as President of the European Council on December 1, 2024."
+    },
+    "evidence": [
+      {
+        "title": "António Costa, President of the European Council",
+        "institution": "European Council / Consilium",
+        "year": 2024,
+        "url": "https://www.consilium.europa.eu/en/european-council/president/"
+      },
+      {
+        "title": "António Costa biography and premiership record",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Costa"
+      }
+    ]
+  },
+  {
+    "id": "andre-ventura",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 66.0,
+      "poder": 80.0,
+      "imigracao": 90.0,
+      "geopolitica": 68.0,
+      "soberania": 74.0,
+      "economia": 30.0,
+      "controle": 36.0,
+      "comercio": 66.0,
+      "religiao": 20.0,
+      "moral": 18.0,
+      "ecologia": 34.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 62.0,
+      "poder": 88.0,
+      "imigracao": 94.0,
+      "geopolitica": 72.0,
+      "soberania": 78.0,
+      "economia": 26.0,
+      "controle": 32.0,
+      "comercio": 70.0,
+      "religiao": 16.0,
+      "moral": 14.0,
+      "ecologia": 30.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "Fundador e presidente do Chega, lidera a oposição nacional-populista na Assembleia da República com votos e projetos contra cotas migratórias, por penas criminais severas (prisão perpétua) e revisão constitucional. Nas eleições presidenciais portuguesas de 2026, avançou ao segundo turno com 23,5% e terminou em segundo lugar com 33,2% frente a António José Seguro.",
+      "en": "Founder and leader of Chega, Ventura has driven Portugal's national-populist opposition through parliamentary bills demanding strict immigration quotas, tougher criminal penalties, and constitutional revision. In Portugal's January–February 2026 presidential election, he reached the runoff with 23.5% and finished second with 33.2% against António José Seguro."
+    },
+    "evidence": [
+      {
+        "title": "2026 Portuguese presidential election results",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/2026_Portuguese_presidential_election"
+      },
+      {
+        "title": "André Ventura and Chega political record",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Ventura"
+      }
+    ]
+  },
+  {
+    "id": "mario-soares",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 88.0,
+      "poder": 36.0,
+      "imigracao": 30.0,
+      "geopolitica": 34.0,
+      "soberania": 34.0,
+      "economia": 58.0,
+      "controle": 58.0,
+      "comercio": 28.0,
+      "religiao": 80.0,
+      "moral": 68.0,
+      "ecologia": 56.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 38.0,
+      "representacao": 92.0,
+      "poder": 30.0,
+      "imigracao": 26.0,
+      "geopolitica": 30.0,
+      "soberania": 32.0,
+      "economia": 66.0,
+      "controle": 64.0,
+      "comercio": 28.0,
+      "religiao": 82.0,
+      "moral": 72.0,
+      "ecologia": 58.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Fundador do Partido Socialista português, consolidou a democracia pluralista ao conter a ala radical pró-soviética no Verão Quente de 1975. Como primeiro-ministro, assinou acordos com o FMI (1977 e 1983) e concluiu o Tratado de Adesão à CEE (1985), afastando a prática governativa da retórica socialista inicial antes de cumprir dois mandatos como presidente (1986–1996).",
+      "en": "Founder of Portugal's Socialist Party, Soares safeguarded pluralist democracy during the 1975 Hot Summer standoff with the Communists. As Prime Minister, he negotiated IMF stabilization agreements (1977, 1983) and signed Portugal's 1985 EEC Accession Treaty, moderating early socialist rhetoric in favor of European integration before serving two presidential terms (1986–1996)."
+    },
+    "evidence": [
+      {
+        "title": "Mário Soares biography and European integration record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/M%C3%A1rio_Soares"
+      },
+      {
+        "title": "Portugal accession to the European Communities (1985–1986)",
+        "institution": "European Union",
+        "year": 2025,
+        "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/portugal_en"
+      }
+    ]
+  },
+  {
+    "id": "alvaro-cunhal",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 22.0,
+      "poder": 76.0,
+      "imigracao": 34.0,
+      "geopolitica": 54.0,
+      "soberania": 66.0,
+      "economia": 95.0,
+      "controle": 92.0,
+      "comercio": 80.0,
+      "religiao": 92.0,
+      "moral": 44.0,
+      "ecologia": 36.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 52.0,
+      "poder": 58.0,
+      "imigracao": 28.0,
+      "geopolitica": 40.0,
+      "soberania": 60.0,
+      "economia": 97.0,
+      "controle": 95.0,
+      "comercio": 78.0,
+      "religiao": 94.0,
+      "moral": 50.0,
+      "ecologia": 40.0,
+      "tecnociencia": 66.0
+    },
+    "practiceSummary": {
+      "pt": "Secretário-geral do PCP (1961–1992) e ministro sem pasta nos governos provisórios do PREC (1974–1975), promoveu nacionalizações bancárias e industriais e reforma agrária coletivista. Fiel ao marxismo-leninismo pró-soviético, declarou em entrevista em 1975 que não haveria democracia parlamentar ocidental em Portugal, contrastando com o discurso posterior de defesa constitucional.",
+      "en": "Secretary-general of the Portuguese Communist Party (1961–1992) and minister during the 1974–1975 PREC, Cunhal backed sweeping bank and industrial nationalizations and collectivized agrarian reform. An orthodox pro-Soviet Marxist-Leninist, he famously rejected Western parliamentary democracy in 1975, creating a sharp gap with the party's later rhetoric of constitutional democracy."
+    },
+    "evidence": [
+      {
+        "title": "Álvaro Cunhal biography and PREC record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/%C3%81lvaro_Cunhal"
+      },
+      {
+        "title": "Carnation Revolution and the 1975 Hot Summer",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Processo_Revolucion%C3%A1rio_em_Curso"
+      }
+    ]
+  },
+  {
+    "id": "david-cameron",
+    "practiceVector": {
+      "estrutura": 44.0,
+      "representacao": 82.0,
+      "poder": 56.0,
+      "imigracao": 54.0,
+      "geopolitica": 66.0,
+      "soberania": 56.0,
+      "economia": 28.0,
+      "controle": 32.0,
+      "comercio": 20.0,
+      "religiao": 54.0,
+      "moral": 62.0,
+      "ecologia": 46.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 48.0,
+      "representacao": 86.0,
+      "poder": 52.0,
+      "imigracao": 64.0,
+      "geopolitica": 64.0,
+      "soberania": 48.0,
+      "economia": 26.0,
+      "controle": 28.0,
+      "comercio": 18.0,
+      "religiao": 50.0,
+      "moral": 64.0,
+      "ecologia": 56.0,
+      "tecnociencia": 60.0
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro do Reino Unido (2010–2016), executou ampla austeridade fiscal em coalizão com os Liberais Democratas, aprovou o casamento igualitário na Inglaterra e País de Gales (2013) e autorizou a intervenção na Líbia (2011). Apesar da retórica de 'Remain', convocou e perdeu o referendo do Brexit em 2016; retornou brevemente como chanceler em 2023–2024.",
+      "en": "UK Prime Minister (2010–2016), Cameron enacted deep fiscal austerity in coalition with the Liberal Democrats, legalized same-sex marriage in England and Wales (2013), and authorized the 2011 Libya intervention. Despite campaigning for Remain, he triggered the 2016 Brexit referendum and resigned upon defeat, later serving briefly as Foreign Secretary (2023–2024)."
+    },
+    "evidence": [
+      {
+        "title": "David Cameron premiership and Foreign Secretary tenure",
+        "institution": "GOV.UK",
+        "year": 2024,
+        "url": "https://www.gov.uk/government/people/david-cameron"
+      },
+      {
+        "title": "Marriage (Same Sex Couples) Act 2013",
+        "institution": "UK Parliament",
+        "year": 2025,
+        "url": "https://www.legislation.gov.uk/ukpga/2013/30/contents"
+      }
+    ]
+  },
+  {
+    "id": "felipe-gonzalez",
+    "practiceVector": {
+      "estrutura": 38.0,
+      "representacao": 82.0,
+      "poder": 58.0,
+      "imigracao": 40.0,
+      "geopolitica": 54.0,
+      "soberania": 32.0,
+      "economia": 50.0,
+      "controle": 48.0,
+      "comercio": 24.0,
+      "religiao": 68.0,
+      "moral": 64.0,
+      "ecologia": 46.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 88.0,
+      "poder": 34.0,
+      "imigracao": 34.0,
+      "geopolitica": 36.0,
+      "soberania": 30.0,
+      "economia": 62.0,
+      "controle": 58.0,
+      "comercio": 26.0,
+      "religiao": 74.0,
+      "moral": 68.0,
+      "ecologia": 50.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente do governo espanhol (1982–1996), abandonou o marxismo e conduziu reconversão industrial, privatizações parciais e entrada na CEE (1986). Embora tenha criticado a OTAN na oposição, promoveu sua permanência no referendo de 1986. Seu legado sofreu forte desgaste pelo escândalo de guerra suja dos GAL contra a ETA, destoando de seu discurso garantista.",
+      "en": "Spanish Prime Minister (1982–1996), González abandoned Marxism, oversaw industrial restructuring and partial privatizations, and brought Spain into the EEC (1986). Reversing his opposition stance, he campaigned to keep Spain in NATO in 1986. His record was heavily marked by the illegal GAL counter-terror scandal against ETA, sharply diverging from his civil-liberties rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Felipe González biography and premiership",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez"
+      },
+      {
+        "title": "Grupos Antiterroristas de Liberación (GAL) historical record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberaci%C3%B3n"
+      }
+    ]
+  },
+  {
+    "id": "jose-maria-aznar",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 78.0,
+      "poder": 64.0,
+      "imigracao": 72.0,
+      "geopolitica": 76.0,
+      "soberania": 48.0,
+      "economia": 20.0,
+      "controle": 28.0,
+      "comercio": 18.0,
+      "religiao": 30.0,
+      "moral": 26.0,
+      "ecologia": 32.0,
+      "tecnociencia": 62.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 82.0,
+      "poder": 66.0,
+      "imigracao": 74.0,
+      "geopolitica": 78.0,
+      "soberania": 54.0,
+      "economia": 18.0,
+      "controle": 24.0,
+      "comercio": 16.0,
+      "religiao": 26.0,
+      "moral": 22.0,
+      "ecologia": 30.0,
+      "tecnociencia": 64.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente do governo espanhol pelo PP (1996–2004), executou amplas privatizações (Telefónica, Repsol, Endesa, Argentaria), cumpriu metas fiscais para entrar na zona do euro e aboliu o serviço militar obrigatório. Endureceu leis antiterroristas contra a ETA e alinhou a Espanha à invasão do Iraque (2003), gerando forte polarização após os atentados de 11 de março em Madri.",
+      "en": "Spanish Prime Minister (1996–2004), Aznar privatized major state firms (Telefónica, Repsol, Endesa), met Maastricht criteria to enter the eurozone, and ended military conscription. He tightened anti-terror laws against ETA and backed the 2003 Iraq invasion alongside the US and UK, polarizing domestic politics before the 2004 Madrid bombings."
+    },
+    "evidence": [
+      {
+        "title": "José María Aznar premiership and economic reforms",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Aznar"
+      },
+      {
+        "title": "Spain and the Iraq War (Azores Summit 2003)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Spain_and_the_Iraq_War"
+      }
+    ]
+  },
+  {
+    "id": "jose-luis-rodriguez-zapatero",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 86.0,
+      "poder": 40.0,
+      "imigracao": 28.0,
+      "geopolitica": 26.0,
+      "soberania": 30.0,
+      "economia": 54.0,
+      "controle": 54.0,
+      "comercio": 28.0,
+      "religiao": 82.0,
+      "moral": 84.0,
+      "ecologia": 60.0,
+      "tecnociencia": 56.0
+    },
+    "rhetoricVector": {
+      "estrutura": 62.0,
+      "representacao": 90.0,
+      "poder": 34.0,
+      "imigracao": 24.0,
+      "geopolitica": 22.0,
+      "soberania": 28.0,
+      "economia": 70.0,
+      "controle": 62.0,
+      "comercio": 30.0,
+      "religiao": 84.0,
+      "moral": 88.0,
+      "ecologia": 66.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente do governo espanhol (2004–2011), retirou tropas do Iraque, legalizou o casamento igualitário (2005), ampliou a lei do aborto e aprovou o novo Estatuto da Catalunha. Apesar da retórica social-democrata expansiva, a crise da dívida europeia o levou a adotar cortes fiscais e emenda constitucional de estabilidade orçamentária (artigo 135) em 2010–2011.",
+      "en": "Spanish Prime Minister (2004–2011), Zapatero withdrew Spanish troops from Iraq, legalized same-sex marriage (2005), expanded abortion rights, and passed the revised Catalan Statute. Despite expansive social-democratic rhetoric, the eurozone debt crisis pushed him to enact austerity cuts and the 2011 Article 135 balanced-budget constitutional amendment."
+    },
+    "evidence": [
+      {
+        "title": "José Luis Rodríguez Zapatero premiership record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Rodr%C3%ADguez_Zapatero"
+      },
+      {
+        "title": "2011 Spanish constitutional amendment (Article 135)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/2011_Spanish_constitutional_reform"
+      }
+    ]
+  },
+  {
+    "id": "mariano-rajoy",
+    "practiceVector": {
+      "estrutura": 20.0,
+      "representacao": 74.0,
+      "poder": 68.0,
+      "imigracao": 52.0,
+      "geopolitica": 46.0,
+      "soberania": 38.0,
+      "economia": 36.0,
+      "controle": 34.0,
+      "comercio": 24.0,
+      "religiao": 46.0,
+      "moral": 34.0,
+      "ecologia": 38.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 18.0,
+      "representacao": 78.0,
+      "poder": 72.0,
+      "imigracao": 56.0,
+      "geopolitica": 48.0,
+      "soberania": 44.0,
+      "economia": 30.0,
+      "controle": 28.0,
+      "comercio": 22.0,
+      "religiao": 40.0,
+      "moral": 28.0,
+      "ecologia": 36.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente do governo espanhol pelo PP (2011–2018), executou reforma trabalhista, aumento de impostos e resgate bancário europeu durante a crise do euro. Aprovou a restritiva Lei de Segurança Cidadã ('Ley Mordaza', 2015) e acionou o artigo 155 para intervir na autonomia catalã após o referendo de 2017. Caiu por moção de censura ligada ao caso Gürtel.",
+      "en": "Spanish Prime Minister (2011–2018), Rajoy enacted labor-market reform, tax hikes, and the EU banking bailout during the eurozone crisis. He passed the restrictive 2015 Citizen Security Law ('Gag Law') and invoked Article 155 to suspend Catalan autonomy after the 2017 referendum, before falling to a 2018 no-confidence motion over Gürtel corruption convictions."
+    },
+    "evidence": [
+      {
+        "title": "Mariano Rajoy premiership and Article 155 intervention",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Mariano_Rajoy"
+      },
+      {
+        "title": "2015 Spanish Citizen Security Law (Ley Mordaza)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Organic_Law_on_the_Protection_of_Public_Security_(2015)"
+      }
+    ]
+  },
+  {
+    "id": "adolfo-suarez",
+    "practiceVector": {
+      "estrutura": 42.0,
+      "representacao": 76.0,
+      "poder": 50.0,
+      "imigracao": 44.0,
+      "geopolitica": 40.0,
+      "soberania": 38.0,
+      "economia": 54.0,
+      "controle": 58.0,
+      "comercio": 36.0,
+      "religiao": 48.0,
+      "moral": 38.0,
+      "ecologia": 38.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 82.0,
+      "poder": 44.0,
+      "imigracao": 42.0,
+      "geopolitica": 38.0,
+      "soberania": 38.0,
+      "economia": 52.0,
+      "controle": 54.0,
+      "comercio": 34.0,
+      "religiao": 42.0,
+      "moral": 34.0,
+      "ecologia": 38.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Ex-ministro do regime franquista nomeado chefe de governo em 1976, desmontou a ditadura por dentro: aprovou a Lei para a Reforma Política, legalizou o Partido Comunista (1977), negociou os Pactos de Moncloa e conduziu a Constituição democrática de 1978, criando o Estado das Autonomias e consolidando a transição pacífica antes de renunciar em 1981.",
+      "en": "A former Francoist minister appointed Prime Minister in 1976, Suárez dismantled the dictatorship from within via the Political Reform Act, legalized the Communist Party (1977), signed the Moncloa economic pacts, and oversaw the 1978 democratic Constitution establishing Spain's State of Autonomies before resigning in 1981."
+    },
+    "evidence": [
+      {
+        "title": "Adolfo Suárez and the Spanish Transition",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Adolfo_Su%C3%A1rez"
+      },
+      {
+        "title": "Spanish Constitution of 1978",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Spanish_Constitution_of_1978"
+      }
+    ]
+  },
+  {
+    "id": "willy-brandt",
+    "practiceVector": {
+      "estrutura": 58.0,
+      "representacao": 90.0,
+      "poder": 52.0,
+      "imigracao": 34.0,
+      "geopolitica": 28.0,
+      "soberania": 34.0,
+      "economia": 64.0,
+      "controle": 58.0,
+      "comercio": 30.0,
+      "religiao": 70.0,
+      "moral": 60.0,
+      "ecologia": 50.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 56.0,
+      "representacao": 94.0,
+      "poder": 34.0,
+      "imigracao": 30.0,
+      "geopolitica": 20.0,
+      "soberania": 32.0,
+      "economia": 70.0,
+      "controle": 64.0,
+      "comercio": 32.0,
+      "religiao": 72.0,
+      "moral": 64.0,
+      "ecologia": 54.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Chanceler da Alemanha Ocidental (1969–1974), implementou a Ostpolitik (Tratados de Moscou, Varsóvia e Básico com a RDA), ampliou o Estado de bem-estar social, educação e direitos trabalhistas. Apesar do lema 'ousar mais democracia', assinou em 1972 o Radikalenerlass (decreto contra radicais no serviço público), elevando seu controle prático frente à retórica libertária.",
+      "en": "West German Chancellor (1969–1974), Brandt executed Ostpolitik détente (Moscow, Warsaw, and Basic Treaties) and expanded welfare, education, and labor codetermination. Despite his 'dare more democracy' slogan, he signed the 1972 Anti-Radical Decree vetting civil servants, making his civil-liberties record stricter than his rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Willy Brandt — Nobel Peace Prize biography",
+        "institution": "Nobel Foundation",
+        "year": 2025,
+        "url": "https://www.nobelprize.org/prizes/peace/1971/brandt/biographical/"
+      },
+      {
+        "title": "Anti-Radical Decree (Radikalenerlass 1972)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Anti-Radical_Decree"
+      }
+    ]
+  },
+  {
+    "id": "nicolas-sarkozy",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 74.0,
+      "poder": 72.0,
+      "imigracao": 76.0,
+      "geopolitica": 72.0,
+      "soberania": 42.0,
+      "economia": 40.0,
+      "controle": 46.0,
+      "comercio": 44.0,
+      "religiao": 60.0,
+      "moral": 38.0,
+      "ecologia": 44.0,
+      "tecnociencia": 58.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 78.0,
+      "poder": 80.0,
+      "imigracao": 82.0,
+      "geopolitica": 74.0,
+      "soberania": 58.0,
+      "economia": 32.0,
+      "controle": 38.0,
+      "comercio": 50.0,
+      "religiao": 56.0,
+      "moral": 32.0,
+      "ecologia": 48.0,
+      "tecnociencia": 60.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente da França (2007–2012), elevou a idade de aposentadoria, reintegrou o país ao comando militar integrado da OTAN (2009), liderou a intervenção na Líbia (2011) e endureceu leis de segurança e imigração. Embora usasse retórica soberanista e liberal, ratificou o Tratado de Lisboa pelo parlamento após o 'não' de 2005 e recorreu a estímulo estatal na crise de 2008.",
+      "en": "French President (2007–2012), Sarkozy raised the retirement age, returned France to NATO's integrated military command (2009), led the 2011 Libya intervention, and tightened immigration and policing laws. Despite sovereignist and free-market rhetoric, he pushed the Lisbon Treaty through parliament and deployed heavy state stimulus during the 2008 crisis."
+    },
+    "evidence": [
+      {
+        "title": "Nicolas Sarkozy presidency record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Nicolas_Sarkozy"
+      },
+      {
+        "title": "France's return to NATO integrated military command (2009)",
+        "institution": "NATO",
+        "year": 2025,
+        "url": "https://www.nato.int/cps/en/natohq/news_52837.htm"
+      }
+    ]
+  },
+  {
+    "id": "christian-lindner",
+    "practiceVector": {
+      "estrutura": 56.0,
+      "representacao": 84.0,
+      "poder": 34.0,
+      "imigracao": 50.0,
+      "geopolitica": 52.0,
+      "soberania": 38.0,
+      "economia": 22.0,
+      "controle": 20.0,
+      "comercio": 20.0,
+      "religiao": 72.0,
+      "moral": 66.0,
+      "ecologia": 38.0,
+      "tecnociencia": 78.0
+    },
+    "rhetoricVector": {
+      "estrutura": 58.0,
+      "representacao": 88.0,
+      "poder": 28.0,
+      "imigracao": 54.0,
+      "geopolitica": 50.0,
+      "soberania": 36.0,
+      "economia": 16.0,
+      "controle": 14.0,
+      "comercio": 16.0,
+      "religiao": 74.0,
+      "moral": 68.0,
+      "ecologia": 34.0,
+      "tecnociencia": 84.0
+    },
+    "practiceSummary": {
+      "pt": "Líder do FDP (2013–2025) e ministro das Finanças da Alemanha (2021–2024), impôs rígida defesa do freio constitucional da dívida (Schuldenbremse), bloqueou novos aumentos tributários e defendeu combustíveis sintéticos e desregulação. Sua recusa em suspender o teto de gastos para o orçamento de 2025 levou à demissão por Olaf Scholz em novembro de 2024 e ao colapso da coalizão.",
+      "en": "FDP leader (2013–2025) and German Finance Minister (2021–2024), Lindner strictly enforced the constitutional debt brake, blocked tax hikes, and pushed deregulation and e-fuels. His refusal to suspend borrowing limits for the 2025 budget prompted Chancellor Olaf Scholz to dismiss him on November 6, 2024, collapsing the coalition ahead of the February 2025 snap election."
+    },
+    "evidence": [
+      {
+        "title": "2024 German government crisis and Lindner dismissal",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/2024_German_government_crisis"
+      },
+      {
+        "title": "Germany coalition collapse after Scholz fires Finance Minister Lindner",
+        "institution": "The Guardian",
+        "year": 2024,
+        "url": "https://www.theguardian.com/world/2024/nov/06/germany-coalition-olaf-scholz-christian-lindner"
+      }
+    ]
+  },
+  {
+    "id": "margaret-thatcher",
+    "practiceVector": {
+      "estrutura": 18.0,
+      "representacao": 78.0,
+      "poder": 72.0,
+      "imigracao": 76.0,
+      "geopolitica": 82.0,
+      "soberania": 64.0,
+      "economia": 16.0,
+      "controle": 18.0,
+      "comercio": 20.0,
+      "religiao": 34.0,
+      "moral": 20.0,
+      "ecologia": 32.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 82.0,
+      "poder": 74.0,
+      "imigracao": 80.0,
+      "geopolitica": 84.0,
+      "soberania": 72.0,
+      "economia": 10.0,
+      "controle": 10.0,
+      "comercio": 16.0,
+      "religiao": 30.0,
+      "moral": 18.0,
+      "ecologia": 28.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Primeira-ministra do Reino Unido (1979–1990), privatizou grandes estatais, desregulou o setor financeiro ('Big Bang'), reduziu o poder sindical e centralizou o governo local ao abolir o Greater London Council. Na prática, manteve forte coerção estatal (greve dos mineiros, Seção 28 em 1988) e conduziu a Guerra das Malvinas (1982). Assinou o Ato Único Europeu apesar do discurso eurocético.",
+      "en": "UK Prime Minister (1979–1990), Thatcher privatized major state industries, deregulated finance ('Big Bang'), curtailed union power, and centralized local government by abolishing the Greater London Council. She combined laissez-faire economics with strong state authority (miners' strike policing, Section 28 in 1988, 1982 Falklands War) while signing the Single European Act."
+    },
+    "evidence": [
+      {
+        "title": "Margaret Thatcher premiership record",
+        "institution": "GOV.UK",
+        "year": 2025,
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher"
+      },
+      {
+        "title": "Section 28 of the Local Government Act 1988",
+        "institution": "UK Parliament",
+        "year": 2025,
+        "url": "https://www.legislation.gov.uk/ukpga/1988/9/section/28/enacted"
+      }
+    ]
+  },
+  {
+    "id": "angela-merkel",
+    "practiceVector": {
+      "estrutura": 66.0,
+      "representacao": 86.0,
+      "poder": 48.0,
+      "imigracao": 34.0,
+      "geopolitica": 34.0,
+      "soberania": 32.0,
+      "economia": 42.0,
+      "controle": 44.0,
+      "comercio": 22.0,
+      "religiao": 46.0,
+      "moral": 54.0,
+      "ecologia": 52.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 64.0,
+      "representacao": 88.0,
+      "poder": 50.0,
+      "imigracao": 46.0,
+      "geopolitica": 38.0,
+      "soberania": 34.0,
+      "economia": 38.0,
+      "controle": 38.0,
+      "comercio": 20.0,
+      "religiao": 40.0,
+      "moral": 44.0,
+      "ecologia": 58.0,
+      "tecnociencia": 58.0
+    },
+    "practiceSummary": {
+      "pt": "Chanceler da Alemanha (2005–2021), equilibrou austeridade fiscal ('schwarze Null') com coalizões pragmáticas e baixa despesa militar (~1,3% do PIB). Decidiu pelo encerramento da energia nuclear após Fukushima (2011) mantendo dependência do gás russo (Nord Stream 2), abriu fronteiras a mais de um milhão de refugiados em 2015 e permitiu o casamento igualitário por voto livre (2017).",
+      "en": "Chancellor of Germany (2005–2021), Merkel paired fiscal austerity ('black zero') with modest defense spending (~1.3% of GDP). She enacted the 2011 nuclear phase-out while advancing Russian gas dependence via Nord Stream 2, kept German borders open to over a million asylum seekers in 2015, and enabled a free parliamentary vote legalizing same-sex marriage (2017)."
+    },
+    "evidence": [
+      {
+        "title": "Angela Merkel chancellorship record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Angela_Merkel"
+      },
+      {
+        "title": "SIPRI Military Expenditure Database — Germany (2005–2021)",
+        "institution": "SIPRI",
+        "year": 2025,
+        "url": "https://milex.sipri.org/sipri"
+      }
+    ]
+  },
+  {
+    "id": "viktor-orban",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 36.0,
+      "poder": 76.0,
+      "imigracao": 90.0,
+      "geopolitica": 46.0,
+      "soberania": 72.0,
+      "economia": 46.0,
+      "controle": 66.0,
+      "comercio": 62.0,
+      "religiao": 18.0,
+      "moral": 12.0,
+      "ecologia": 34.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 58.0,
+      "poder": 78.0,
+      "imigracao": 94.0,
+      "geopolitica": 34.0,
+      "soberania": 82.0,
+      "economia": 38.0,
+      "controle": 52.0,
+      "comercio": 66.0,
+      "religiao": 10.0,
+      "moral": 8.0,
+      "ecologia": 32.0,
+      "tecnociencia": 52.0
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da Hungria (2010–2026), consolidou autocracia eleitoral por meio de reforma constitucional, captura midiática, enfraquecimento judicial e governo por decretos de emergência, além de cercas anti-imigração e bloqueios à ajuda europeia à Ucrânia. Foi derrotado pelo partido Tisza nas eleições parlamentares de abril de 2026, encerrando 16 anos consecutivos no poder.",
+      "en": "Prime Minister of Hungary (2010–2026), Orbán built an electoral autocracy through constitutional overhaul, media capture, judicial erosion, and emergency-decree governance, alongside hardline anti-migration fences and repeated vetoes of EU Ukraine aid. Defeated by the Tisza Party in the April 2026 election, he ended 16 consecutive years in office."
+    },
+    "evidence": [
+      {
+        "title": "2026 Hungarian parliamentary election results",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
+      },
+      {
+        "title": "Freedom in the World — Hungary (Partly Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/hungary/freedom-world/2025"
+      }
+    ]
+  },
+  {
+    "id": "putin",
+    "practiceVector": {
+      "estrutura": 8.0,
+      "representacao": 5.0,
+      "poder": 96.0,
+      "imigracao": 76.0,
+      "geopolitica": 94.0,
+      "soberania": 92.0,
+      "economia": 62.0,
+      "controle": 78.0,
+      "comercio": 84.0,
+      "religiao": 24.0,
+      "moral": 10.0,
+      "ecologia": 22.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 32.0,
+      "poder": 80.0,
+      "imigracao": 68.0,
+      "geopolitica": 64.0,
+      "soberania": 94.0,
+      "economia": 52.0,
+      "controle": 64.0,
+      "comercio": 76.0,
+      "religiao": 18.0,
+      "moral": 8.0,
+      "ecologia": 30.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "À frente da Rússia desde 2000, eliminou a oposição competitiva, submeteu mídia e judiciário, centralizou governadores sob vertical do poder e impôs censura de guerra após a invasão em larga escala da Ucrânia (2022–2026). Rejeitou a jurisdição do TPI, criminalizou o movimento LGBT+ e converteu o orçamento para economia de guerra, contrastando com a retórica de 'democracia soberana'.",
+      "en": "Ruling Russia since 2000, Putin eliminated competitive opposition, captured media and courts, subordinated regional governors, and imposed wartime censorship during the full-scale invasion of Ukraine (2022–2026). He rejected ICC jurisdiction, outlawed the international LGBT movement, and shifted Russia onto a war economy, diverging sharply from his 'sovereign democracy' rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World — Russia (Not Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/russia/freedom-world/2025"
+      },
+      {
+        "title": "V-Dem Democracy Report 2025 — Russia autocratization indicators",
+        "institution": "V-Dem Institute",
+        "year": 2025,
+        "url": "https://v-dem.net/publications/democracy-reports/"
+      }
+    ]
+  },
+  {
+    "id": "dominik-tarczynski",
+    "practiceVector": {
+      "estrutura": 22.0,
+      "representacao": 64.0,
+      "poder": 74.0,
+      "imigracao": 94.0,
+      "geopolitica": 74.0,
+      "soberania": 80.0,
+      "economia": 46.0,
+      "controle": 58.0,
+      "comercio": 70.0,
+      "religiao": 14.0,
+      "moral": 10.0,
+      "ecologia": 30.0,
+      "tecnociencia": 48.0
+    },
+    "rhetoricVector": {
+      "estrutura": 20.0,
+      "representacao": 68.0,
+      "poder": 78.0,
+      "imigracao": 96.0,
+      "geopolitica": 78.0,
+      "soberania": 86.0,
+      "economia": 44.0,
+      "controle": 56.0,
+      "comercio": 74.0,
+      "religiao": 10.0,
+      "moral": 6.0,
+      "ecologia": 26.0,
+      "tecnociencia": 50.0
+    },
+    "practiceSummary": {
+      "pt": "Eurodeputado polonês pelo PiS (grupo ECR), atua no Parlamento Europeu votando sistematicamente contra o Pacto de Migração e Asilo da UE, políticas climáticas do Pacto Verde e federalização europeia. Defende a linha 'Be Like Poland' de tolerância zero à imigração ilegal, valores católicos tradicionais e forte postura atlântica antirrusssa.",
+      "en": "Polish PiS Member of the European Parliament (ECR group), Tarczyński consistently votes against the EU Migration and Asylum Pact, Green Deal climate mandates, and deeper EU integration. He champions the hardline 'Be Like Poland' zero-tolerance stance on illegal migration, traditional Catholic values, and staunch anti-Russian deterrence."
+    },
+    "evidence": [
+      {
+        "title": "Dominik Tarczyński — European Parliament MEP profile",
+        "institution": "European Parliament",
+        "year": 2025,
+        "url": "https://www.europarl.europa.eu/meps/en/204335/DOMINIK_TARCZYNSKI/home"
+      },
+      {
+        "title": "Dominik Tarczyński political positions and voting record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Dominik_Tarczy%C5%84ski"
+      }
+    ]
+  },
+  {
+    "id": "volodymyr-zelensky",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 62.0,
+      "poder": 68.0,
+      "imigracao": 58.0,
+      "geopolitica": 82.0,
+      "soberania": 34.0,
+      "economia": 48.0,
+      "controle": 58.0,
+      "comercio": 38.0,
+      "religiao": 60.0,
+      "moral": 54.0,
+      "ecologia": 42.0,
+      "tecnociencia": 64.0
+    },
+    "rhetoricVector": {
+      "estrutura": 32.0,
+      "representacao": 82.0,
+      "poder": 44.0,
+      "imigracao": 50.0,
+      "geopolitica": 78.0,
+      "soberania": 30.0,
+      "economia": 40.0,
+      "controle": 46.0,
+      "comercio": 34.0,
+      "religiao": 62.0,
+      "moral": 58.0,
+      "ecologia": 46.0,
+      "tecnociencia": 70.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Ucrânia desde 2019, governa sob lei marcial e mobilização geral prorrogadas continuamente durante a guerra contra a Rússia (2022–2026), com eleições suspensas e restrições de saída do país para homens em idade militar. Em julho de 2025 sancionou lei que subordinava NABU e SAPO ao Procurador-Geral, mas recuou e restaurou sua independência após protestos de rua e pressão da UE.",
+      "en": "President of Ukraine since 2019, Zelensky governs under continuously extended martial law and general mobilization amid Russia's invasion (2022–2026), suspending elections and restricting male emigration. In July 2025 he signed Bill No. 12414 subordinating anti-corruption agencies NABU and SAPO, before reversing course via Law No. 13533 after street protests and EU pressure."
+    },
+    "evidence": [
+      {
+        "title": "Ukraine's NABU and SAPO independence crisis (July 2025)",
+        "institution": "Centre for Eastern Studies (OSW)",
+        "year": 2025,
+        "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-08-01/back-square-one-zelensky-restores-independence-anti-corruption-bodies"
+      },
+      {
+        "title": "Volodymyr Zelenskyy — Ukrainian wartime martial law record",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      }
+    ]
+  },
+  {
+    "id": "lukashenko",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 4.0,
+      "poder": 95.0,
+      "imigracao": 78.0,
+      "geopolitica": 74.0,
+      "soberania": 68.0,
+      "economia": 74.0,
+      "controle": 86.0,
+      "comercio": 74.0,
+      "religiao": 38.0,
+      "moral": 14.0,
+      "ecologia": 24.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 16.0,
+      "representacao": 28.0,
+      "poder": 76.0,
+      "imigracao": 72.0,
+      "geopolitica": 54.0,
+      "soberania": 78.0,
+      "economia": 68.0,
+      "controle": 80.0,
+      "comercio": 66.0,
+      "religiao": 34.0,
+      "moral": 12.0,
+      "ecologia": 30.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Bielorrússia desde 1994, mantém ditadura personalista apoiada pela KGB, prisão de opositores após os protestos de 2020 e eleições sem competição real. Preserva amplo controle estatal sobre a indústria e agricultura, instrumentalizou fluxos migratórios na fronteira com a Polônia e cedeu território e suporte logístico à Rússia na guerra contra a Ucrânia.",
+      "en": "President of Belarus since 1994, Lukashenko runs a personalist dictatorship backed by the KGB, mass imprisonment of dissidents since 2020, and non-competitive elections. He maintains heavy state control over industry and pricing, weaponized migration on the Polish border, and hosted Russian troops and nuclear assets during the Ukraine war."
+    },
+    "evidence": [
+      {
+        "title": "Freedom in the World — Belarus (Not Free)",
+        "institution": "Freedom House",
+        "year": 2025,
+        "url": "https://freedomhouse.org/country/belarus/freedom-world/2025"
+      },
+      {
+        "title": "Alexander Lukashenko authoritarian rule overview",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Alexander_Lukashenko"
+      }
+    ]
+  },
+  {
+    "id": "donald-tusk",
+    "practiceVector": {
+      "estrutura": 36.0,
+      "representacao": 82.0,
+      "poder": 62.0,
+      "imigracao": 74.0,
+      "geopolitica": 76.0,
+      "soberania": 34.0,
+      "economia": 44.0,
+      "controle": 38.0,
+      "comercio": 24.0,
+      "religiao": 64.0,
+      "moral": 58.0,
+      "ecologia": 46.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 40.0,
+      "representacao": 88.0,
+      "poder": 48.0,
+      "imigracao": 52.0,
+      "geopolitica": 72.0,
+      "soberania": 28.0,
+      "economia": 40.0,
+      "controle": 32.0,
+      "comercio": 22.0,
+      "religiao": 66.0,
+      "moral": 64.0,
+      "ecologia": 52.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da Polônia (2007–2014 e desde dezembro de 2023) e ex-presidente do Conselho Europeu, restaurou relações com Bruxelas para desbloquear fundos da UE. Na prática, elevou gastos de defesa acima de 4% do PIB e promulgou em março de 2025 lei permitindo a suspensão temporária do direito de asilo na fronteira com a Bielorrússia, superando sua retórica cívica moderada.",
+      "en": "Polish Prime Minister (2007–2014; returned December 2023) and former European Council President, Tusk moved to restore rule-of-law alignment with Brussels to unlock EU funds. In practice, he pushed defense spending past 4% of GDP and enacted a March 2025 law enabling temporary suspension of asylum claims on the Belarus border, hardening beyond his moderate civic rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "Poland signs law suspending asylum rights at Belarus border",
+        "institution": "Notes From Poland",
+        "year": 2025,
+        "url": "https://notesfrompoland.com/2025/03/26/president-duda-signs-law-allowing-suspension-of-asylum-rights-in-poland/"
+      },
+      {
+        "title": "Donald Tusk — Prime Minister of Poland record",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Donald_Tusk"
+      }
+    ]
+  },
+  {
+    "id": "andrzej-duda",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 62.0,
+      "poder": 64.0,
+      "imigracao": 76.0,
+      "geopolitica": 78.0,
+      "soberania": 64.0,
+      "economia": 50.0,
+      "controle": 54.0,
+      "comercio": 56.0,
+      "religiao": 20.0,
+      "moral": 18.0,
+      "ecologia": 38.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 78.0,
+      "poder": 60.0,
+      "imigracao": 78.0,
+      "geopolitica": 80.0,
+      "soberania": 68.0,
+      "economia": 48.0,
+      "controle": 52.0,
+      "comercio": 58.0,
+      "religiao": 16.0,
+      "moral": 14.0,
+      "ecologia": 36.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Polônia (2015–agosto de 2025), ligado ao PiS, sancionou reformas judiciais que motivaram litígios com a UE, embora tenha vetado medidas pontuais; após 2023 usou vetos frequentes contra o governo Tusk. Liderou forte rearmamento pró-OTAN e apoio à Ucrânia, e em março de 2025 sancionou a lei de suspensão temporária de asilo na fronteira oriental.",
+      "en": "President of Poland (2015–August 2025), aligned with PiS, Duda signed major judicial overhauls that triggered EU rule-of-law disputes and later used frequent vetoes against Tusk's cabinet. He championed heavy NATO rearmament and Ukraine aid, and signed the March 2025 bill permitting temporary suspension of asylum claims at the Belarusian border."
+    },
+    "evidence": [
+      {
+        "title": "President Duda signs law allowing suspension of asylum rights in Poland",
+        "institution": "Notes From Poland",
+        "year": 2025,
+        "url": "https://notesfrompoland.com/2025/03/26/president-duda-signs-law-allowing-suspension-of-asylum-rights-in-poland/"
+      },
+      {
+        "title": "Andrzej Duda presidency (2015–2025)",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Andrzej_Duda"
+      }
+    ]
+  },
+  {
+    "id": "peter-magyar",
+    "practiceVector": {
+      "estrutura": 42.0,
+      "representacao": 82.0,
+      "poder": 46.0,
+      "imigracao": 64.0,
+      "geopolitica": 50.0,
+      "soberania": 38.0,
+      "economia": 48.0,
+      "controle": 46.0,
+      "comercio": 34.0,
+      "religiao": 46.0,
+      "moral": 46.0,
+      "ecologia": 50.0,
+      "tecnociencia": 52.0
+    },
+    "rhetoricVector": {
+      "estrutura": 44.0,
+      "representacao": 90.0,
+      "poder": 40.0,
+      "imigracao": 66.0,
+      "geopolitica": 48.0,
+      "soberania": 42.0,
+      "economia": 50.0,
+      "controle": 44.0,
+      "comercio": 36.0,
+      "religiao": 44.0,
+      "moral": 42.0,
+      "ecologia": 54.0,
+      "tecnociencia": 54.0
+    },
+    "practiceSummary": {
+      "pt": "Ex-integrante do círculo do Fidesz que rompeu com Orbán em 2024 após o escândalo de indulto presidencial, transformou o partido Tisza em força majoritária e venceu as eleições de abril de 2026 com supermaioria (141/199 cadeiras). Assumiu como primeiro-ministro da Hungria em maio de 2026 priorizando Estado de direito, combate à corrupção e desbloqueio de fundos europeus.",
+      "en": "A former Fidesz insider who broke with Orbán in 2024 following the presidential pardon scandal, Magyar led the Tisza Party to a landslide two-thirds supermajority (141 of 199 seats) in April 2026. He became Prime Minister of Hungary in May 2026, focusing on restoring rule of law, anti-corruption reforms, and mending ties with the European Union."
+    },
+    "evidence": [
+      {
+        "title": "2026 Hungarian parliamentary election — Tisza landslide",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
+      },
+      {
+        "title": "Péter Magyar biography and prime ministership",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/P%C3%A9ter_Magyar"
+      }
+    ]
+  },
+  {
+    "id": "dmitry-medvedev",
+    "practiceVector": {
+      "estrutura": 10.0,
+      "representacao": 6.0,
+      "poder": 95.0,
+      "imigracao": 78.0,
+      "geopolitica": 96.0,
+      "soberania": 93.0,
+      "economia": 58.0,
+      "controle": 74.0,
+      "comercio": 82.0,
+      "religiao": 22.0,
+      "moral": 10.0,
+      "ecologia": 20.0,
+      "tecnociencia": 68.0
+    },
+    "rhetoricVector": {
+      "estrutura": 22.0,
+      "representacao": 42.0,
+      "poder": 58.0,
+      "imigracao": 66.0,
+      "geopolitica": 98.0,
+      "soberania": 92.0,
+      "economia": 46.0,
+      "controle": 58.0,
+      "comercio": 70.0,
+      "religiao": 28.0,
+      "moral": 28.0,
+      "ecologia": 32.0,
+      "tecnociencia": 78.0
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Rússia (2008–2012) em 'tandem' com Putin, cultivou imagem de modernizador tecnológico e liberal, mas na prática autorizou a guerra contra a Geórgia (2008) e ampliou o mandato presidencial para 6 anos. Como vice-presidente do Conselho de Segurança na guerra da Ucrânia (2022–2026), converteu-se no principal falcão do Kremlin, multiplicando ameaças nucleares.",
+      "en": "Russian President (2008–2012) in tandem with Putin, Medvedev projected a liberal tech-modernizer image, yet oversaw the 2008 Georgia war and extended the presidential term to six years. As Deputy Chair of the Security Council during the Ukraine war (2022–2026), he became one of the Kremlin's fiercest hawks, repeatedly issuing nuclear escalation threats."
+    },
+    "evidence": [
+      {
+        "title": "Dmitry Medvedev — Security Council tenure and wartime rhetoric",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Dmitry_Medvedev"
+      },
+      {
+        "title": "Russo-Georgian War (August 2008) command record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Russo-Georgian_War"
+      }
+    ]
+  },
+  {
+    "id": "andrej-babis",
+    "practiceVector": {
+      "estrutura": 26.0,
+      "representacao": 62.0,
+      "poder": 58.0,
+      "imigracao": 78.0,
+      "geopolitica": 46.0,
+      "soberania": 64.0,
+      "economia": 44.0,
+      "controle": 52.0,
+      "comercio": 58.0,
+      "religiao": 56.0,
+      "moral": 40.0,
+      "ecologia": 28.0,
+      "tecnociencia": 60.0
+    },
+    "rhetoricVector": {
+      "estrutura": 28.0,
+      "representacao": 68.0,
+      "poder": 62.0,
+      "imigracao": 84.0,
+      "geopolitica": 40.0,
+      "soberania": 72.0,
+      "economia": 38.0,
+      "controle": 46.0,
+      "comercio": 62.0,
+      "religiao": 54.0,
+      "moral": 36.0,
+      "ecologia": 22.0,
+      "tecnociencia": 62.0
+    },
+    "practiceSummary": {
+      "pt": "Bilionário fundador do grupo Agrofert e do partido ANO 2011, governou a República Tcheca (2017–2021) em meio a investigações europeias por conflito de interesse em subsídios. Retornou ao cargo de primeiro-ministro em dezembro de 2025 liderando coalizão de 108 cadeiras com a extrema direita SPD e o partido Motoristas, opondo-se ao Pacto de Migração e ao Pacto Verde da UE.",
+      "en": "Billionaire founder of Agrofert and ANO 2011, Babiš first led Czechia (2017–2021) amid EU subsidy conflict-of-interest audits. He returned as Prime Minister in December 2025 at the head of a 108-seat coalition with the far-right SPD and the Motorists party (AUTO), rejecting the EU Migration Pact and Green Deal climate mandates."
+    },
+    "evidence": [
+      {
+        "title": "Third cabinet of Andrej Babiš (sworn in December 2025)",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Third_cabinet_of_Andrej_Babi%C5%A1"
+      },
+      {
+        "title": "2025 Czech parliamentary election results and coalition",
+        "institution": "Radio Prague International",
+        "year": 2025,
+        "url": "https://english.radio.cz/"
+      }
+    ]
+  },
+  {
+    "id": "robert-fico",
+    "practiceVector": {
+      "estrutura": 24.0,
+      "representacao": 52.0,
+      "poder": 66.0,
+      "imigracao": 82.0,
+      "geopolitica": 38.0,
+      "soberania": 70.0,
+      "economia": 62.0,
+      "controle": 68.0,
+      "comercio": 56.0,
+      "religiao": 34.0,
+      "moral": 22.0,
+      "ecologia": 34.0,
+      "tecnociencia": 54.0
+    },
+    "rhetoricVector": {
+      "estrutura": 26.0,
+      "representacao": 64.0,
+      "poder": 62.0,
+      "imigracao": 86.0,
+      "geopolitica": 24.0,
+      "soberania": 78.0,
+      "economia": 68.0,
+      "controle": 72.0,
+      "comercio": 60.0,
+      "religiao": 28.0,
+      "moral": 16.0,
+      "ecologia": 32.0,
+      "tecnociencia": 56.0
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da Eslováquia em terceiro ciclo desde 2023 (líder do Smer-SD), reformou o código penal e a emissora pública, encerrou doações militares estatais à Ucrânia (mantendo vendas comerciais) e visitou Moscou no Dia da Vitória. Em setembro de 2025 aprovou a 23ª emenda constitucional, afirmando primazia nacional sobre normas da UE e gênero exclusivamente binário.",
+      "en": "Slovak Prime Minister back in office since 2023 (Smer-SD), Fico overhauled the penal code and public broadcaster, halted state military donations to Ukraine (while allowing commercial sales), and attended Victory Day in Moscow. In September 2025 he passed the 23rd Constitutional Amendment asserting national legal primacy over EU law and binary gender definitions."
+    },
+    "evidence": [
+      {
+        "title": "Slovakia's 23rd Constitutional Amendment (September 2025)",
+        "institution": "Verfassungsblog",
+        "year": 2025,
+        "url": "https://verfassungsblog.de/"
+      },
+      {
+        "title": "Robert Fico — premiership and foreign policy record",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Robert_Fico"
+      }
+    ]
+  },
+  {
+    "id": "sergei-melikov",
+    "practiceVector": {
+      "estrutura": 12.0,
+      "representacao": 8.0,
+      "poder": 92.0,
+      "imigracao": 76.0,
+      "geopolitica": 86.0,
+      "soberania": 80.0,
+      "economia": 60.0,
+      "controle": 74.0,
+      "comercio": 66.0,
+      "religiao": 30.0,
+      "moral": 16.0,
+      "ecologia": 24.0,
+      "tecnociencia": 60.0
+    },
+    "rhetoricVector": {
+      "estrutura": 24.0,
+      "representacao": 28.0,
+      "poder": 82.0,
+      "imigracao": 70.0,
+      "geopolitica": 78.0,
+      "soberania": 82.0,
+      "economia": 56.0,
+      "controle": 68.0,
+      "comercio": 62.0,
+      "religiao": 26.0,
+      "moral": 14.0,
+      "ecologia": 28.0,
+      "tecnociencia": 62.0
+    },
+    "practiceSummary": {
+      "pt": "General da Guarda Nacional russa nomeado pelo Kremlin, chefiou o Daguestão de 2020 até maio de 2026, quando Putin formalizou sua renúncia após crises de infraestrutura, enchentes graves, atentados em 2024 e o pogrom antissemita no aeroporto de Makhachkala (2023). Aplicou rigorosamente a mobilização militar russa e a segurança centralizada na república.",
+      "en": "A Kremlin-appointed Russian National Guard general, Melikov headed the Republic of Dagestan from 2020 until Putin formally accepted his resignation on May 4, 2026, following infrastructure crises, severe flooding, 2024 terror attacks, and the 2023 Makhachkala airport antisemitic riot. He enforced Moscow's wartime mobilization and centralized security control."
+    },
+    "evidence": [
+      {
+        "title": "Presidential decree accepting Sergei Melikov's resignation (May 4, 2026)",
+        "institution": "Kremlin (Official Site)",
+        "year": 2026,
+        "url": "https://www.kremlin.ru/"
+      },
+      {
+        "title": "Sergei Melikov resignation and Dagestan tenure",
+        "institution": "OC Media",
+        "year": 2026,
+        "url": "https://oc-media.org/"
+      }
+    ]
+  }
+]

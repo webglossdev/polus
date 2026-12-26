@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "michael-collins",
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 84,
+      "poder": 52,
+      "imigracao": 68,
+      "geopolitica": 52,
+      "soberania": 74,
+      "economia": 62,
+      "controle": 64,
+      "comercio": 70,
+      "religiao": 32,
+      "moral": 18,
+      "ecologia": 42,
+      "tecnociencia": 42
+    },
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 68,
+      "poder": 72,
+      "imigracao": 70,
+      "geopolitica": 68,
+      "soberania": 54,
+      "economia": 58,
+      "controle": 66,
+      "comercio": 68,
+      "religiao": 32,
+      "moral": 16,
+      "ecologia": 40,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Chefiou a inteligência do IRA e as finanças clandestinas da República Irlandesa antes de assinar o Tratado Anglo-Irlandês (1921), aceitando o status de domínio e a partição como etapa tática. Como líder do Governo Provisório, comandou o Exército Nacional na Guerra Civil contra os antitratado, centralizando o poder militar e estatal.",
+      "en": "Directed IRA intelligence and underground finances before signing the 1921 Anglo-Irish Treaty, accepting Dominion status and partition as a tactical stepping stone. As Provisional Government chairman, he led the National Army into the Irish Civil War against anti-Treaty forces, centralizing state and military authority."
+    },
+    "evidence": [
+      {
+        "title": "Michael Collins — Irish Revolutionary and Chairman of the Provisional Government",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Michael-Collins-Irish-statesman"
+      },
+      {
+        "title": "Anglo-Irish Treaty (6 December 1921) — Official Archival Collection",
+        "institution": "National Archives of Ireland",
+        "year": 2021,
+        "url": "https://www.nationalarchives.ie/"
+      }
+    ]
+  },
+  {
+    "id": "jose-gervasio-artigas",
+    "rhetoricVector": {
+      "estrutura": 92,
+      "representacao": 84,
+      "poder": 34,
+      "imigracao": 24,
+      "geopolitica": 54,
+      "soberania": 66,
+      "economia": 74,
+      "controle": 68,
+      "comercio": 48,
+      "religiao": 46,
+      "moral": 44,
+      "ecologia": 62,
+      "tecnociencia": 28
+    },
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 72,
+      "poder": 50,
+      "imigracao": 28,
+      "geopolitica": 64,
+      "soberania": 64,
+      "economia": 72,
+      "controle": 68,
+      "comercio": 50,
+      "religiao": 42,
+      "moral": 40,
+      "ecologia": 62,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "Protetor dos Povos Livres (1815–1820), praticou um confederalismo republicano efetivo nas Instruções do Ano XIII e promoveu redistribuição agrária no Regulamento de Terras de 1815 em favor de negros libertos, indígenas e camponeses pobres. Na guerra contra Buenos Aires e Portugal, porém, governou com mando caudilhista concentrado.",
+      "en": "As Protector of the Free Peoples (1815–1820), he implemented republican confederalism via the Instructions of the Year XIII and redistributed land under the 1815 Agrarian Regulation to freed slaves, Indigenous people, and poor peasants. Wartime campaigns against Buenos Aires and Portugal required concentrated caudillo command."
+    },
+    "evidence": [
+      {
+        "title": "José Gervasio Artigas — Uruguayan Independence Leader",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Jose-Gervasio-Artigas"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset",
+        "institution": "Goemans, Gleditsch & Chiozza",
+        "year": 2020,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "giuseppe-garibaldi",
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 82,
+      "poder": 26,
+      "imigracao": 24,
+      "geopolitica": 68,
+      "soberania": 68,
+      "economia": 66,
+      "controle": 60,
+      "comercio": 56,
+      "religiao": 92,
+      "moral": 74,
+      "ecologia": 56,
+      "tecnociencia": 54
+    },
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 60,
+      "poder": 48,
+      "imigracao": 28,
+      "geopolitica": 76,
+      "soberania": 72,
+      "economia": 60,
+      "controle": 60,
+      "comercio": 56,
+      "religiao": 90,
+      "moral": 70,
+      "ecologia": 56,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Comandante republicano e anticlerical dos Camisas Vermelhas, exerceu ditadura provisória na Sicília (1860) com medidas fiscais e mobilização armada. Embora defendesse democracia popular, entregou o Sul conquistado à monarquia unitária dos Saboia para assegurar a unificação italiana.",
+      "en": "Republican, anticlerical commander of the Redshirts who exercised provisional dictatorship in Sicily (1860) with fiscal decrees and armed mobilization. Despite democratic rhetoric, he voluntarily surrendered the conquered South to the unitary Savoyard monarchy to secure Italian unification."
+    },
+    "evidence": [
+      {
+        "title": "Giuseppe Garibaldi — Italian General and Nationalist",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Giuseppe-Garibaldi"
+      },
+      {
+        "title": "V-Dem Institute — Comparative Historical Context",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "andrew-jackson",
+    "rhetoricVector": {
+      "estrutura": 56,
+      "representacao": 74,
+      "poder": 48,
+      "imigracao": 72,
+      "geopolitica": 68,
+      "soberania": 74,
+      "economia": 20,
+      "controle": 14,
+      "comercio": 52,
+      "religiao": 34,
+      "moral": 14,
+      "ecologia": 38,
+      "tecnociencia": 48
+    },
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 56,
+      "poder": 68,
+      "imigracao": 86,
+      "geopolitica": 78,
+      "soberania": 76,
+      "economia": 18,
+      "controle": 18,
+      "comercio": 56,
+      "religiao": 30,
+      "moral": 10,
+      "ecologia": 34,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Ampliou o sufrágio e combateu o Banco dos EUA em nome do homem comum branco, mas sancionou o Indian Removal Act (1830), deflagrando a expulsão forçada e mortal dos povos indígenas (Trilha das Lágrimas). Manteve escravizados em sua propriedade e impôs supremacia federal contra a Carolina do Sul com a Force Bill.",
+      "en": "Expanded white male suffrage and vetoed the Second Bank of the United States in the name of the common man, yet signed the Indian Removal Act (1830), launching the deadly Trail of Tears. He owned enslaved people and enforced federal supremacy against South Carolina via the Force Bill."
+    },
+    "evidence": [
+      {
+        "title": "Andrew Jackson — 7th President of the United States",
+        "institution": "The White House",
+        "year": 2024,
+        "url": "https://www.whitehouse.gov/about-the-white-house/presidents/andrew-jackson/"
+      },
+      {
+        "title": "Indian Removal Act: Primary Documents in American History",
+        "institution": "Library of Congress",
+        "year": 2024,
+        "url": "https://guides.loc.gov/indian-removal-act"
+      }
+    ]
+  },
+  {
+    "id": "ferdinand-marcos",
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 38,
+      "poder": 76,
+      "imigracao": 72,
+      "geopolitica": 68,
+      "soberania": 66,
+      "economia": 48,
+      "controle": 72,
+      "comercio": 54,
+      "religiao": 32,
+      "moral": 20,
+      "ecologia": 22,
+      "tecnociencia": 76
+    },
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 5,
+      "poder": 95,
+      "imigracao": 76,
+      "geopolitica": 74,
+      "soberania": 62,
+      "economia": 42,
+      "controle": 76,
+      "comercio": 56,
+      "religiao": 30,
+      "moral": 15,
+      "ecologia": 18,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Sob o discurso da 'Nova Sociedade' reformista e constitucional, decretou a Lei Marcial (Proclamação 1081, 1972), fechou o Congresso, prendeu e torturou milhares de opositores e consolidou um regime kleptocrático baseado em monopólios entregues a aliados próximos (capitalismo de compadrio).",
+      "en": "Under 'New Society' reformist rhetoric, he imposed Martial Law (Proclamation 1081, 1972), abolished Congress, jailed and tortured thousands of dissidents, and ran a kleptocratic dictatorship built on monopolies awarded to loyalist cronies."
+    },
+    "evidence": [
+      {
+        "title": "Ferdinand Marcos — President of the Philippines",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ferdinand-E-Marcos"
+      },
+      {
+        "title": "V-Dem Institute — Regime & Civil Liberties Data",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "leonid-brezhnev",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 28,
+      "poder": 82,
+      "imigracao": 72,
+      "geopolitica": 66,
+      "soberania": 82,
+      "economia": 92,
+      "controle": 92,
+      "comercio": 74,
+      "religiao": 92,
+      "moral": 20,
+      "ecologia": 20,
+      "tecnociencia": 80
+    },
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 6,
+      "poder": 94,
+      "imigracao": 74,
+      "geopolitica": 86,
+      "soberania": 84,
+      "economia": 92,
+      "controle": 92,
+      "comercio": 76,
+      "religiao": 92,
+      "moral": 16,
+      "ecologia": 15,
+      "tecnociencia": 78
+    },
+    "practiceSummary": {
+      "pt": "Pregou 'socialismo desenvolvido' e coexistência pacífica (détente), mas impôs a Doutrina Brejnev com a invasão da Tchecoslováquia (1968) e a ocupação do Afeganistão (1979). Expandiu a repressão da KGB e a internação psiquiátrica de dissidentes sob rígido planejamento central e corrida armamentista.",
+      "en": "Preached 'developed socialism' and détente, yet enforced the Brezhnev Doctrine by invading Czechoslovakia (1968) and Afghanistan (1979). Expanded KGB repression and psychiatric detention of dissidents while preserving rigid central planning, stagnation, and massive military buildup."
+    },
+    "evidence": [
+      {
+        "title": "Leonid Brezhnev — Soviet Leader",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Leonid-Ilich-Brezhnev"
+      },
+      {
+        "title": "The Soviet Invasion of Afghanistan, 1979",
+        "institution": "Office of the Historian, U.S. Department of State",
+        "year": 2024,
+        "url": "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan"
+      }
+    ]
+  },
+  {
+    "id": "espartaco",
+    "rhetoricVector": {
+      "estrutura": 78,
+      "representacao": 78,
+      "poder": 22,
+      "imigracao": 16,
+      "geopolitica": 52,
+      "soberania": 42,
+      "economia": 72,
+      "controle": 68,
+      "comercio": 66,
+      "religiao": 30,
+      "moral": 68,
+      "ecologia": 70,
+      "tecnociencia": 28
+    },
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 72,
+      "poder": 34,
+      "imigracao": 18,
+      "geopolitica": 62,
+      "soberania": 46,
+      "economia": 72,
+      "controle": 70,
+      "comercio": 64,
+      "religiao": 30,
+      "moral": 64,
+      "ecologia": 68,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Líder da Terceira Guerra Servil (73–71 a.C.), organizou um exército multiétnico de escravizados que derrotou legiões romanas. Na prática, proibiu o acúmulo de ouro e prata no acampamento e repartiu despojos igualitariamente, mas impôs disciplina militar severa em marchas e saques pelo sul da Itália.",
+      "en": "Leader of the Third Servile War (73–71 BCE), he forged a multi-ethnic rebel army of enslaved people that defeated Roman legions. In practice he banned gold and silver in camp and divided spoils equally, yet exercised strict military command during campaigns across southern Italy."
+    },
+    "evidence": [
+      {
+        "title": "Spartacus — Roman Slave Revolt Leader",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Spartacus-Roman-gladiator"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset",
+        "institution": "Goemans, Gleditsch & Chiozza",
+        "year": 2020,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "tiberio-graco",
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 82,
+      "poder": 34,
+      "imigracao": 52,
+      "geopolitica": 66,
+      "soberania": 64,
+      "economia": 70,
+      "controle": 72,
+      "comercio": 56,
+      "religiao": 28,
+      "moral": 30,
+      "ecologia": 58,
+      "tecnociencia": 28
+    },
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 76,
+      "poder": 44,
+      "imigracao": 54,
+      "geopolitica": 70,
+      "soberania": 66,
+      "economia": 70,
+      "controle": 74,
+      "comercio": 58,
+      "religiao": 28,
+      "moral": 28,
+      "ecologia": 58,
+      "tecnociencia": 28
+    },
+    "practiceSummary": {
+      "pt": "Propôs a Lex Sempronia Agraria (133 a.C.) para recuperar terras públicas ocupadas por senadores e assentá-las a cidadãos pobres. Ao enfrentar veto, contornou o Senado, depôs o tribuno Marco Otávio pelo voto popular e usou o tesouro de Pérgamo para financiar a reforma, tensionando a constituição republicana.",
+      "en": "Proposed the Lex Sempronia Agraria (133 BCE) to reclaim public land from wealthy senators for landless citizens. When blocked, he bypassed the Senate, deposed fellow tribune Marcus Octavius by popular vote, and appropriated Pergamum's treasury to fund redistribution, straining Republican norms."
+    },
+    "evidence": [
+      {
+        "title": "Tiberius Sempronius Gracchus — Roman Tribune",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Tiberius-Sempronius-Gracchus"
+      },
+      {
+        "title": "V-Dem Institute — Comparative Institutional Context",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "caio-graco",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 84,
+      "poder": 34,
+      "imigracao": 38,
+      "geopolitica": 66,
+      "soberania": 64,
+      "economia": 74,
+      "controle": 74,
+      "comercio": 56,
+      "religiao": 29,
+      "moral": 32,
+      "ecologia": 58,
+      "tecnociencia": 30
+    },
+    "practiceVector": {
+      "estrutura": 25,
+      "representacao": 78,
+      "poder": 42,
+      "imigracao": 34,
+      "geopolitica": 70,
+      "soberania": 65,
+      "economia": 74,
+      "controle": 76,
+      "comercio": 56,
+      "religiao": 29,
+      "moral": 30,
+      "ecologia": 58,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Ampliou o programa popular do irmão aprovando a Lex Frumentaria (trigo subsidiado), obras rodoviárias, colônias ultramarinas e a reforma judicial em favor da ordem equestre. Também propôs cidadania romana a aliados latinos e itálicos, sendo morto após o Senado aprovar o primeiro Senatus Consultum Ultimum.",
+      "en": "Expanded his brother's reforms by enacting the Lex Frumentaria (subsidized grain), public roadworks, overseas colonies, and equestrian jury courts. He also proposed extending citizenship to Latin and Italian allies before being killed under the Senate's first Senatus Consultum Ultimum."
+    },
+    "evidence": [
+      {
+        "title": "Gaius Sempronius Gracchus — Roman Tribune",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Gaius-Sempronius-Gracchus"
+      },
+      {
+        "title": "V-Dem Institute — Comparative Institutional Context",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "nestor-makhno",
+    "rhetoricVector": {
+      "estrutura": 98,
+      "representacao": 96,
+      "poder": 12,
+      "imigracao": 16,
+      "geopolitica": 40,
+      "soberania": 44,
+      "economia": 78,
+      "controle": 70,
+      "comercio": 72,
+      "religiao": 94,
+      "moral": 76,
+      "ecologia": 72,
+      "tecnociencia": 30
+    },
+    "practiceVector": {
+      "estrutura": 88,
+      "representacao": 74,
+      "poder": 48,
+      "imigracao": 22,
+      "geopolitica": 64,
+      "soberania": 50,
+      "economia": 76,
+      "controle": 70,
+      "comercio": 70,
+      "religiao": 92,
+      "moral": 70,
+      "ecologia": 70,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Defendeu comunas livres, sovietes sem Estado e plena liberdade de expressão no Território Livre da Ucrânia (1918–1921). Na guerra total contra alemães, brancos e bolcheviques, porém, manteve serviço de contrainteligência (Kontrrazvedka) com execuções sumárias, requisições de guerra e recrutamento forçado.",
+      "en": "Advocated stateless communes, free soviets, and full freedom of expression in Ukraine's Free Territory (1918–1921). Under total war against German, White, and Red armies, however, his forces operated a Kontrrazvedka secret police conducting summary executions, requisitions, and de facto conscription."
+    },
+    "evidence": [
+      {
+        "title": "Nestor Makhno — Ukrainian Anarchist Revolutionary",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Nestor-Makhno"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset",
+        "institution": "Goemans, Gleditsch & Chiozza",
+        "year": 2020,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "hayato-ikeda",
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 76,
+      "poder": 62,
+      "imigracao": 74,
+      "geopolitica": 30,
+      "soberania": 50,
+      "economia": 50,
+      "controle": 70,
+      "comercio": 58,
+      "religiao": 60,
+      "moral": 24,
+      "ecologia": 28,
+      "tecnociencia": 68
+    },
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 74,
+      "poder": 66,
+      "imigracao": 76,
+      "geopolitica": 28,
+      "soberania": 48,
+      "economia": 48,
+      "controle": 72,
+      "comercio": 58,
+      "religiao": 60,
+      "moral": 22,
+      "ecologia": 24,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Substituiu o confronto polarizado pelo lema 'tolerância e paciência' e lançou o Plano de Duplicação da Renda (1960–1964). Guiou o Japão ao auge do milagre econômico via crédito direcionado e coordenação estatal-empresarial, preservando baixo gasto militar sob aliança com os EUA e priorizando indústria pesada em detrimento do ambiente.",
+      "en": "Replaced polarization with 'tolerance and patience' and launched the Income Doubling Plan (1960–1964). He steered Japan's economic miracle through directed credit and state-business coordination, keeping defense spending low under the US alliance while prioritizing heavy industry over environmental protection."
+    },
+    "evidence": [
+      {
+        "title": "Hayato Ikeda — Prime Minister of Japan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ikeda-Hayato"
+      },
+      {
+        "title": "Historical Prime Ministers of Japan",
+        "institution": "Prime Minister's Office of Japan",
+        "year": 2024,
+        "url": "https://japan.kantei.go.jp/"
+      }
+    ]
+  },
+  {
+    "id": "shigeru-yoshida",
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 70,
+      "poder": 62,
+      "imigracao": 74,
+      "geopolitica": 30,
+      "soberania": 52,
+      "economia": 38,
+      "controle": 58,
+      "comercio": 52,
+      "religiao": 54,
+      "moral": 24,
+      "ecologia": 30,
+      "tecnociencia": 64
+    },
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 64,
+      "poder": 68,
+      "imigracao": 76,
+      "geopolitica": 36,
+      "soberania": 48,
+      "economia": 36,
+      "controle": 62,
+      "comercio": 54,
+      "religiao": 54,
+      "moral": 22,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Consolidou a Doutrina Yoshida no pós-guerra: aceitou a Constituição pacifista e o Tratado de São Francisco, cedendo bases militares aos EUA para concentrar recursos na reconstrução econômica. Executou o expurgo anticomunista (Red Purge), reprimiu greves e aplicou o ajuste fiscal ortodoxo da Linha Dodge.",
+      "en": "Forged the postwar Yoshida Doctrine: accepted the pacifist Constitution and San Francisco Peace Treaty, granting US bases to focus national effort on economic recovery. Carried out the anti-communist Red Purge, curbed labor strikes, and implemented orthodox Dodge Line austerity."
+    },
+    "evidence": [
+      {
+        "title": "Yoshida Shigeru — Prime Minister of Japan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Yoshida-Shigeru"
+      },
+      {
+        "title": "Occupation and Reconstruction of Japan, 1945–52",
+        "institution": "Office of the Historian, U.S. Department of State",
+        "year": 2024,
+        "url": "https://history.state.gov/milestones/1945-1952/japan-reconstruction"
+      }
+    ]
+  },
+  {
+    "id": "chiang-ching-kuo",
+    "rhetoricVector": {
+      "estrutura": 18,
+      "representacao": 62,
+      "poder": 72,
+      "imigracao": 70,
+      "geopolitica": 68,
+      "soberania": 64,
+      "economia": 58,
+      "controle": 74,
+      "comercio": 60,
+      "religiao": 60,
+      "moral": 22,
+      "ecologia": 26,
+      "tecnociencia": 70
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 42,
+      "poder": 82,
+      "imigracao": 72,
+      "geopolitica": 70,
+      "soberania": 62,
+      "economia": 58,
+      "controle": 74,
+      "comercio": 58,
+      "religiao": 60,
+      "moral": 18,
+      "ecologia": 24,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Ex-chefe da polícia política do Kuomintang no Terror Branco, combinou dirigismo estatal das Dez Grandes Obras com forte controle autoritário e anticomunismo. Pragmático no final da vida, suspendeu a lei marcial de 38 anos em 1987, tolerou o partido opositor DPP e abriu a transição democrática de Taiwan.",
+      "en": "Former head of the Kuomintang secret police during the White Terror, he paired state-led Ten Major Construction Projects with strict authoritarian security. Pragmatic in his final years, he lifted Taiwan's 38-year martial law in 1987, tolerated opposition party formation, and initiated democratic transition."
+    },
+    "evidence": [
+      {
+        "title": "Chiang Ching-kuo — President of Taiwan",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Chiang-Ching-kuo"
+      },
+      {
+        "title": "V-Dem Institute — Taiwan Regime Transition Data",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "john-adams",
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 66,
+      "poder": 44,
+      "imigracao": 62,
+      "geopolitica": 50,
+      "soberania": 56,
+      "economia": 32,
+      "controle": 34,
+      "comercio": 44,
+      "religiao": 24,
+      "moral": 16,
+      "ecologia": 38,
+      "tecnociencia": 52
+    },
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 52,
+      "poder": 74,
+      "imigracao": 78,
+      "geopolitica": 54,
+      "soberania": 52,
+      "economia": 34,
+      "controle": 38,
+      "comercio": 44,
+      "religiao": 24,
+      "moral": 14,
+      "ecologia": 38,
+      "tecnociencia": 52
+    },
+    "practiceSummary": {
+      "pt": "Defensor do governo misto e do Estado de Direito, contradisse sua retórica constitucional ao assinar as Leis de Estrangeiros e Sedição (1798), criminalizando críticas ao Executivo e ao Congresso e ampliando o prazo de naturalização. Ainda assim, resistiu à ala belicista e evitou guerra aberta com a França.",
+      "en": "Champion of mixed constitutional government and the rule of law, he contradicted his own principles by signing the Alien and Sedition Acts (1798), criminalizing criticism of federal officials and extending naturalization rules. Nevertheless, he defied war hawks and kept the US out of full war with France."
+    },
+    "evidence": [
+      {
+        "title": "John Adams — 2nd President of the United States",
+        "institution": "The White House",
+        "year": 2024,
+        "url": "https://www.whitehouse.gov/about-the-white-house/presidents/john-adams/"
+      },
+      {
+        "title": "Alien and Sedition Acts (1798)",
+        "institution": "U.S. National Archives",
+        "year": 2024,
+        "url": "https://www.archives.gov/milestone-documents/alien-and-sedition-acts"
+      }
+    ]
+  },
+  {
+    "id": "james-monroe",
+    "rhetoricVector": {
+      "estrutura": 60,
+      "representacao": 74,
+      "poder": 38,
+      "imigracao": 56,
+      "geopolitica": 54,
+      "soberania": 66,
+      "economia": 24,
+      "controle": 30,
+      "comercio": 56,
+      "religiao": 58,
+      "moral": 16,
+      "ecologia": 38,
+      "tecnociencia": 56
+    },
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 66,
+      "poder": 48,
+      "imigracao": 64,
+      "geopolitica": 64,
+      "soberania": 74,
+      "economia": 24,
+      "controle": 34,
+      "comercio": 62,
+      "religiao": 58,
+      "moral": 12,
+      "ecologia": 38,
+      "tecnociencia": 56
+    },
+    "practiceSummary": {
+      "pt": "Presidiu a 'Era dos Bons Sentimentos', mas proclamou a Doutrina Monroe (1823) afirmando a esfera de influência hemisférica dos EUA. Adquiriu a Flórida após incursão militar de Jackson, manteve tarifas protecionistas e sancionou o Compromisso do Missouri (1820), preservando a expansão da escravidão.",
+      "en": "Presided over the 'Era of Good Feelings' while proclaiming the Monroe Doctrine (1823) to assert a US hemispheric sphere of influence. Acquired Florida following Jackson's military incursion, backed protective tariffs, and signed the Missouri Compromise (1820) preserving slavery's expansion."
+    },
+    "evidence": [
+      {
+        "title": "James Monroe — 5th President of the United States",
+        "institution": "The White House",
+        "year": 2024,
+        "url": "https://www.whitehouse.gov/about-the-white-house/presidents/james-monroe/"
+      },
+      {
+        "title": "Monroe Doctrine (1823)",
+        "institution": "U.S. National Archives",
+        "year": 2024,
+        "url": "https://www.archives.gov/milestone-documents/monroe-doctrine"
+      }
+    ]
+  },
+  {
+    "id": "miguel-primo-de-rivera",
+    "rhetoricVector": {
+      "estrutura": 16,
+      "representacao": 28,
+      "poder": 76,
+      "imigracao": 74,
+      "geopolitica": 70,
+      "soberania": 78,
+      "economia": 58,
+      "controle": 80,
+      "comercio": 86,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 12,
+      "poder": 84,
+      "imigracao": 82,
+      "geopolitica": 74,
+      "soberania": 80,
+      "economia": 60,
+      "controle": 82,
+      "comercio": 88,
+      "religiao": 15,
+      "moral": 12,
+      "ecologia": 26,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Apresentou-se como 'cirurgião de ferro' temporário contra o caciquismo, mas dissolveu as Cortes e suspendeu a Constituição de 1876 com apoio de Afonso XIII. Governou por sete anos com censura, partido único (União Patriótica), monopólios corporativistas, obras públicas e dura repressão à autonomia catalã.",
+      "en": "Cast himself as a temporary 'iron surgeon' curing corrupt caciquismo, yet dissolved the Cortes and suspended the 1876 Constitution with King Alfonso XIII's backing. Ruled seven years with censorship, a single party (Patriotic Union), corporatist monopolies, public works, and repression of Catalan autonomy."
+    },
+    "evidence": [
+      {
+        "title": "Miguel Primo de Rivera — Dictator of Spain",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Miguel-Primo-de-Rivera"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset",
+        "institution": "Goemans, Gleditsch & Chiozza",
+        "year": 2020,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "heinrich-himmler",
+    "rhetoricVector": {
+      "estrutura": 4,
+      "representacao": 2,
+      "poder": 96,
+      "imigracao": 100,
+      "geopolitica": 96,
+      "soberania": 98,
+      "economia": 52,
+      "controle": 90,
+      "comercio": 92,
+      "religiao": 34,
+      "moral": 10,
+      "ecologia": 44,
+      "tecnociencia": 38
+    },
+    "practiceVector": {
+      "estrutura": 2,
+      "representacao": 0,
+      "poder": 100,
+      "imigracao": 100,
+      "geopolitica": 98,
+      "soberania": 98,
+      "economia": 48,
+      "controle": 92,
+      "comercio": 94,
+      "religiao": 35,
+      "moral": 8,
+      "ecologia": 36,
+      "tecnociencia": 40
+    },
+    "practiceSummary": {
+      "pt": "Arquiteto central do Holocausto, comandou a SS, a Gestapo e toda a polícia alemã, operando campos de concentração e extermínio, os Einsatzgruppen e o Generalplan Ost. Conjugou terror policial totalitário absoluto com economia de guerra dirigida e empresas da SS baseadas em trabalho escravo.",
+      "en": "Principal architect of the Holocaust, he commanded the SS, Gestapo, and German police, running concentration and extermination camps, Einsatzgruppen, and Generalplan Ost. Combined absolute totalitarian police terror with directed war economy and SS enterprises built on slave labor."
+    },
+    "evidence": [
+      {
+        "title": "Heinrich Himmler — Reichsführer-SS",
+        "institution": "United States Holocaust Memorial Museum",
+        "year": 2024,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/heinrich-himmler"
+      },
+      {
+        "title": "Heinrich Himmler — Nazi Leader",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Heinrich-Himmler"
+      }
+    ]
+  },
+  {
+    "id": "john-a-macdonald",
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 68,
+      "poder": 58,
+      "imigracao": 72,
+      "geopolitica": 56,
+      "soberania": 68,
+      "economia": 36,
+      "controle": 42,
+      "comercio": 74,
+      "religiao": 34,
+      "moral": 16,
+      "ecologia": 30,
+      "tecnociencia": 64
+    },
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 56,
+      "poder": 74,
+      "imigracao": 84,
+      "geopolitica": 62,
+      "soberania": 70,
+      "economia": 38,
+      "controle": 46,
+      "comercio": 78,
+      "religiao": 32,
+      "moral": 12,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Arquiteto da Confederação canadense (1867), priorizou um governo federal centralizado, a ferrovia transcontinental e tarifas altas da Política Nacional. Na prática, esmagou a Rebelião Métis (enforcando Louis Riel) e institucionalizou o sistema de escolas residenciais indígenas para assimilação cultural forçada.",
+      "en": "Architect of Canadian Confederation (1867), he built a centralized federal government, the transcontinental railway, and high National Policy tariffs. In practice, he crushed the Métis Rebellion (executing Louis Riel) and institutionalized the Indigenous residential school system for forced cultural assimilation."
+    },
+    "evidence": [
+      {
+        "title": "Sir John A. Macdonald — First Prime Minister of Canada",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/John-Alexander-Macdonald"
+      },
+      {
+        "title": "Sir John A. Macdonald — Dictionary of Canadian Biography",
+        "institution": "Dictionary of Canadian Biography",
+        "year": 2024,
+        "url": "https://www.biographi.ca/en/bio/macdonald_john_alexander_12E.html"
+      }
+    ]
+  },
+  {
+    "id": "benito-juarez",
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 82,
+      "poder": 30,
+      "imigracao": 44,
+      "geopolitica": 36,
+      "soberania": 58,
+      "economia": 28,
+      "controle": 26,
+      "comercio": 36,
+      "religiao": 92,
+      "moral": 36,
+      "ecologia": 40,
+      "tecnociencia": 62
+    },
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 56,
+      "poder": 54,
+      "imigracao": 48,
+      "geopolitica": 48,
+      "soberania": 62,
+      "economia": 30,
+      "controle": 30,
+      "comercio": 38,
+      "religiao": 92,
+      "moral": 32,
+      "ecologia": 40,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Liderou a Reforma liberal mexicana separando Igreja e Estado e confiscando bens eclesiásticos (Ley Lerdo), além de resistir à intervenção francesa e ordenar o fuzilamento de Maximiliano. Contudo, recorreu repetidamente a poderes extraordinários, reeleições consecutivas e centralismo de guerra contra opositores.",
+      "en": "Led Mexico's liberal Reforma, separating Church and State and confiscating ecclesiastical property (Ley Lerdo), while defeating French intervention and ordering Emperor Maximilian's execution. Yet he repeatedly relied on extraordinary emergency powers, consecutive re-elections, and wartime centralization."
+    },
+    "evidence": [
+      {
+        "title": "Benito Juárez — President of Mexico",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Benito-Juarez"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset",
+        "institution": "Goemans, Gleditsch & Chiozza",
+        "year": 2020,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "porfirio-diaz",
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 62,
+      "poder": 48,
+      "imigracao": 62,
+      "geopolitica": 50,
+      "soberania": 56,
+      "economia": 18,
+      "controle": 26,
+      "comercio": 32,
+      "religiao": 52,
+      "moral": 16,
+      "ecologia": 20,
+      "tecnociencia": 82
+    },
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 8,
+      "poder": 88,
+      "imigracao": 76,
+      "geopolitica": 62,
+      "soberania": 36,
+      "economia": 16,
+      "controle": 28,
+      "comercio": 30,
+      "religiao": 44,
+      "moral": 12,
+      "ecologia": 16,
+      "tecnociencia": 80
+    },
+    "practiceSummary": {
+      "pt": "Chegou ao poder em 1876 prometendo 'não reeleição', mas governou por cerca de 35 anos (Porfiriato) mediante eleições fraudadas, repressão dos Rurales e política de 'pan o palo'. Atraiu capital estrangeiro, ferrovias e mineração enquanto aprofundava latifúndios, peonagem por dívida e deportações de indígenas yaquis.",
+      "en": "Took power in 1876 promising 'no re-election', yet ruled for roughly 35 years (the Porfiriato) via rigged elections, Rurales police repression, and 'pan o palo' control. Attracted foreign capital, railroads, and mining while entrenching hacienda debt peonage and Yaqui deportations."
+    },
+    "evidence": [
+      {
+        "title": "Porfirio Díaz — President of Mexico",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Porfirio-Diaz"
+      },
+      {
+        "title": "V-Dem Institute — Historical Mexico Regime Data",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "robert-menzies",
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 80,
+      "poder": 62,
+      "imigracao": 78,
+      "geopolitica": 66,
+      "soberania": 64,
+      "economia": 32,
+      "controle": 44,
+      "comercio": 54,
+      "religiao": 28,
+      "moral": 16,
+      "ecologia": 28,
+      "tecnociencia": 64
+    },
+    "practiceVector": {
+      "estrutura": 46,
+      "representacao": 76,
+      "poder": 70,
+      "imigracao": 86,
+      "geopolitica": 72,
+      "soberania": 62,
+      "economia": 36,
+      "controle": 52,
+      "comercio": 60,
+      "religiao": 26,
+      "moral": 12,
+      "ecologia": 26,
+      "tecnociencia": 66
+    },
+    "practiceSummary": {
+      "pt": "Fundador do Partido Liberal australiano, governou por 18 anos combinando crescimento econômico, proteção tarifária e aliança estreita com EUA e Reino Unido. Manteve a política restritiva da Austrália Branca, enviou tropas à Coreia e ao Vietnã e tentou banir o Partido Comunista (barrado pela Suprema Corte e por referendo).",
+      "en": "Founder of Australia's Liberal Party, he governed for 18 years pairing economic expansion and tariff protection with close UK and US alliances. Maintained the exclusionary White Australia policy, committed troops to Korea and Vietnam, and attempted to ban the Communist Party (blocked by the High Court and referendum)."
+    },
+    "evidence": [
+      {
+        "title": "Robert Menzies — Prime Minister of Australia",
+        "institution": "National Museum of Australia",
+        "year": 2024,
+        "url": "https://www.nma.gov.au/explore/features/prime-ministers/robert-menzies"
+      },
+      {
+        "title": "Sir Robert Menzies — Prime Minister of Australia",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Robert-Menzies"
+      }
+    ]
+  },
+  {
+    "id": "klemens-von-metternich",
+    "rhetoricVector": {
+      "estrutura": 24,
+      "representacao": 14,
+      "poder": 78,
+      "imigracao": 30,
+      "geopolitica": 56,
+      "soberania": 56,
+      "economia": 50,
+      "controle": 68,
+      "comercio": 70,
+      "religiao": 26,
+      "moral": 16,
+      "ecologia": 30,
+      "tecnociencia": 56
+    },
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 6,
+      "poder": 88,
+      "imigracao": 32,
+      "geopolitica": 68,
+      "soberania": 52,
+      "economia": 48,
+      "controle": 70,
+      "comercio": 72,
+      "religiao": 24,
+      "moral": 14,
+      "ecologia": 30,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Artífice do Congresso de Viena (1815), promoveu a diplomacia multilateral conservadora do Concerto da Europa para conter revoluções e preservar o equilíbrio de poder dinástico. No plano interno, impôs os Decretos de Carlsbad (1819), instaurando censura prévia, vigilância universitária e polícia secreta até cair em 1848.",
+      "en": "Architect of the Congress of Vienna (1815), he practiced conservative multilateral diplomacy via the Concert of Europe to preserve dynastic balance and contain revolution. Domestically, he imposed the Carlsbad Decrees (1819), enforcing press censorship, university surveillance, and secret policing until 1848."
+    },
+    "evidence": [
+      {
+        "title": "Klemens von Metternich — Austrian Statesman",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Klemens-von-Metternich"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset",
+        "institution": "Goemans, Gleditsch & Chiozza",
+        "year": 2020,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "jean-monnet",
+    "rhetoricVector": {
+      "estrutura": 30,
+      "representacao": 64,
+      "poder": 46,
+      "imigracao": 28,
+      "geopolitica": 28,
+      "soberania": 12,
+      "economia": 58,
+      "controle": 72,
+      "comercio": 24,
+      "religiao": 62,
+      "moral": 34,
+      "ecologia": 32,
+      "tecnociencia": 76
+    },
+    "practiceVector": {
+      "estrutura": 28,
+      "representacao": 56,
+      "poder": 48,
+      "imigracao": 30,
+      "geopolitica": 28,
+      "soberania": 14,
+      "economia": 58,
+      "controle": 74,
+      "comercio": 24,
+      "religiao": 62,
+      "moral": 32,
+      "ecologia": 32,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Burocrata nunca eleito, formulou o Plano Monnet (1946) de planejamento indicativo estatal para modernizar a França. Inspirou a Declaração Schuman (1950) e presidiu a Alta Autoridade supranacional da CECA (1952–1955), transferindo efetivamente soberania nacional de carvão e aço para instituições comuns europeias.",
+      "en": "Unelected technocrat who crafted the Monnet Plan (1946) of indicative state planning for French modernization. Inspired the Schuman Declaration (1950) and chaired the ECSC High Authority (1952–1955), effectively pooling national coal and steel sovereignty inside supranational European institutions."
+    },
+    "evidence": [
+      {
+        "title": "Jean Monnet: The Unifying Force Behind the Birth of the European Union",
+        "institution": "European Union",
+        "year": 2024,
+        "url": "https://european-union.europa.eu/principles-countries-history/history-eu/eu-pioneers/jean-monnet_en"
+      },
+      {
+        "title": "Jean Monnet — French Statesman",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Jean-Monnet"
+      }
+    ]
+  },
+  {
+    "id": "clement-attlee",
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 84,
+      "poder": 46,
+      "imigracao": 48,
+      "geopolitica": 44,
+      "soberania": 56,
+      "economia": 80,
+      "controle": 84,
+      "comercio": 60,
+      "religiao": 58,
+      "moral": 36,
+      "ecologia": 36,
+      "tecnociencia": 68
+    },
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 82,
+      "poder": 56,
+      "imigracao": 54,
+      "geopolitica": 62,
+      "soberania": 58,
+      "economia": 78,
+      "controle": 82,
+      "comercio": 62,
+      "religiao": 58,
+      "moral": 34,
+      "ecologia": 34,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Criou o serviço nacional de saúde gratuito (NHS), nacionalizou carvão, ferrovias, aço e o Banco da Inglaterra e conduziu a independência da Índia. Em contraste com o pacifismo de alas trabalhistas, levou o Reino Unido à fundação da OTAN, manteve serviço militar obrigatório e iniciou o programa nuclear britânico.",
+      "en": "Founded the universal NHS, nationalized coal, railways, steel, and the Bank of England, and oversaw Indian independence. Breaking with Labour's pacifist wing, he led Britain into founding NATO, retained postwar conscription, and launched the independent British nuclear weapons program."
+    },
+    "evidence": [
+      {
+        "title": "Clement Attlee — Prime Minister of the United Kingdom",
+        "institution": "GOV.UK History",
+        "year": 2024,
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/clement-attlee"
+      },
+      {
+        "title": "Clement Attlee — British Prime Minister",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Clement-Attlee"
+      }
+    ]
+  },
+  {
+    "id": "zhou-enlai",
+    "rhetoricVector": {
+      "estrutura": 20,
+      "representacao": 38,
+      "poder": 66,
+      "imigracao": 46,
+      "geopolitica": 48,
+      "soberania": 68,
+      "economia": 92,
+      "controle": 92,
+      "comercio": 74,
+      "religiao": 90,
+      "moral": 44,
+      "ecologia": 30,
+      "tecnociencia": 74
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 10,
+      "poder": 88,
+      "imigracao": 52,
+      "geopolitica": 62,
+      "soberania": 70,
+      "economia": 92,
+      "controle": 92,
+      "comercio": 78,
+      "religiao": 90,
+      "moral": 38,
+      "ecologia": 26,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Cultivou imagem de diplomata moderado (Bandung 1955, abertura a Nixon em 1972 e Quatro Modernizações), mas serviu como principal executor administrativo de Mao no regime de partido único. Foi corresponsável por decisões do Grande Salto Adiante e assinou ordens de expurgo e detenção durante a Revolução Cultural.",
+      "en": "Cultivated a moderate diplomatic image (1955 Bandung Conference, 1972 Nixon opening, Four Modernizations), yet served as Mao's indispensable chief administrator under single-party dictatorship. Co-implemented the Great Leap Forward and signed purge and detention directives during the Cultural Revolution."
+    },
+    "evidence": [
+      {
+        "title": "Zhou Enlai — Premier of China",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Zhou-Enlai"
+      },
+      {
+        "title": "Rapprochement with China, 1972",
+        "institution": "Office of the Historian, U.S. Department of State",
+        "year": 2024,
+        "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+      }
+    ]
+  },
+  {
+    "id": "ernst-thalmann",
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 40,
+      "poder": 60,
+      "imigracao": 22,
+      "geopolitica": 66,
+      "soberania": 46,
+      "economia": 92,
+      "controle": 92,
+      "comercio": 78,
+      "religiao": 94,
+      "moral": 56,
+      "ecologia": 34,
+      "tecnociencia": 74
+    },
+    "practiceVector": {
+      "estrutura": 22,
+      "representacao": 14,
+      "poder": 80,
+      "imigracao": 26,
+      "geopolitica": 72,
+      "soberania": 42,
+      "economia": 92,
+      "controle": 92,
+      "comercio": 78,
+      "religiao": 94,
+      "moral": 52,
+      "ecologia": 34,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Alinhado a Stálin e ao Comintern, dirigiu o Partido Comunista da Alemanha (KPD) aplicando a linha rígida que tachava os social-democratas de 'social-fascistas', inviabilizando uma frente única antinazista antes de 1933. Preso pela Gestapo em 1933, foi executado no campo de Buchenwald em 1944.",
+      "en": "Aligned with Stalin and the Comintern, he led the Communist Party of Germany (KPD) under the 'social fascism' line attacking the SPD, blocking a united anti-Nazi front prior to 1933. Arrested by the Gestapo in 1933, he was executed at Buchenwald in 1944."
+    },
+    "evidence": [
+      {
+        "title": "Ernst Thälmann — German Communist Leader",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Ernst-Thalmann"
+      },
+      {
+        "title": "V-Dem Institute — Weimar Germany Party & Regime Context",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "indira-gandhi",
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 74,
+      "poder": 48,
+      "imigracao": 54,
+      "geopolitica": 56,
+      "soberania": 70,
+      "economia": 78,
+      "controle": 80,
+      "comercio": 76,
+      "religiao": 62,
+      "moral": 50,
+      "ecologia": 38,
+      "tecnociencia": 72
+    },
+    "practiceVector": {
+      "estrutura": 16,
+      "representacao": 32,
+      "poder": 84,
+      "imigracao": 60,
+      "geopolitica": 76,
+      "soberania": 74,
+      "economia": 76,
+      "controle": 82,
+      "comercio": 78,
+      "religiao": 56,
+      "moral": 44,
+      "ecologia": 32,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Sob discurso socialista-democrático ('Garibi Hatao') e não alinhado, nacionalizou bancos e promoveu a Revolução Verde, mas suspendeu a democracia no Estado de Emergência (1975–1977), censurou a imprensa, prendeu opositores e conduziu esterilizações forçadas. Liderou a guerra de 1971, o teste nuclear de 1974 e a Operação Blue Star (1984).",
+      "en": "Behind democratic-socialist ('Garibi Hatao') and non-aligned rhetoric, she nationalized banks and backed the Green Revolution, yet suspended democracy during the 1975–1977 Emergency, censored the press, jailed opponents, and oversaw forced sterilizations. Led the 1971 war, 1974 nuclear test, and 1984 Operation Blue Star."
+    },
+    "evidence": [
+      {
+        "title": "Indira Gandhi — Prime Minister of India",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Indira-Gandhi"
+      },
+      {
+        "title": "V-Dem Institute — India Emergency Period (1975–1977) Data",
+        "institution": "V-Dem Institute",
+        "year": 2024,
+        "url": "https://v-dem.net/data/the-v-dem-dataset/"
+      }
+    ]
+  },
+  {
+    "id": "golda-meir",
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 78,
+      "poder": 60,
+      "imigracao": 72,
+      "geopolitica": 70,
+      "soberania": 70,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 56,
+      "religiao": 54,
+      "moral": 58,
+      "ecologia": 40,
+      "tecnociencia": 68
+    },
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 74,
+      "poder": 70,
+      "imigracao": 78,
+      "geopolitica": 84,
+      "soberania": 74,
+      "economia": 68,
+      "controle": 66,
+      "comercio": 58,
+      "religiao": 52,
+      "moral": 56,
+      "ecologia": 38,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Sionista trabalhista, combinou Estado de bem-estar sindicalizado (Histadrut/kibutz) e democracia parlamentar com política externa intransigente. Comandou o país na Guerra de Desgaste e na Guerra do Yom Kippur (1973), apoiou assentamentos nos territórios ocupados pós-1967 e manteve critério migratório étnico restrito pela Lei do Retorno.",
+      "en": "A Labor Zionist who combined a unionized welfare state (Histadrut/kibbutzim) and parliamentary democracy with hawkish security policy. Led Israel through the War of Attrition and the 1973 Yom Kippur War, oversaw post-1967 settlement expansion, and upheld restrictive ethnic immigration under the Law of Return."
+    },
+    "evidence": [
+      {
+        "title": "Golda Meir — Prime Minister of Israel",
+        "institution": "Encyclopaedia Britannica",
+        "year": 2024,
+        "url": "https://www.britannica.com/biography/Golda-Meir"
+      },
+      {
+        "title": "The 1973 Arab-Israeli War",
+        "institution": "Office of the Historian, U.S. Department of State",
+        "year": 2024,
+        "url": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "ben-sasse",
+    "practiceVector": {
+      "estrutura": 72,
+      "representacao": 82,
+      "poder": 46,
+      "imigracao": 52,
+      "geopolitica": 74,
+      "soberania": 54,
+      "economia": 20,
+      "controle": 18,
+      "comercio": 20,
+      "religiao": 28,
+      "moral": 22,
+      "ecologia": 40,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 76,
+      "representacao": 88,
+      "poder": 38,
+      "imigracao": 44,
+      "geopolitica": 72,
+      "soberania": 48,
+      "economia": 18,
+      "controle": 16,
+      "comercio": 18,
+      "religiao": 30,
+      "moral": 24,
+      "ecologia": 42,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Ex-senador por Nebraska (2015–2023) com histórico de votação altamente conservador: apoiou cerca de 85% das posições de Donald Trump e confirmou os três indicados à Suprema Corte. Divergiu da base republicana ao votar pela condenação no segundo impeachment (2021) e renunciou para assumir a presidência da Universidade da Flórida.",
+      "en": "Former Nebraska Senator (2015–2023) with a solidly conservative voting record: backed roughly 85% of Donald Trump’s positions and confirmed all three Supreme Court nominees. Broke with the GOP majority to vote to convict in the second impeachment trial (2021) before resigning to lead the University of Florida."
+    },
+    "evidence": [
+      {
+        "title": "Ben Sasse — U.S. Senate Voting Record and Biography",
+        "institution": "Wikipedia / U.S. Senate Records",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Ben_Sasse"
+      },
+      {
+        "title": "Nebraska GOP Rebuke After Second Impeachment Conviction Vote",
+        "institution": "PBS NewsHour",
+        "year": 2021,
+        "url": "https://www.pbs.org/newshour/politics/sasse-brushes-off-gop-criticism-of-impeachment-vote"
+      }
+    ]
+  },
+  {
+    "id": "pete-hegseth",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 62,
+      "poder": 72,
+      "imigracao": 88,
+      "geopolitica": 86,
+      "soberania": 80,
+      "economia": 24,
+      "controle": 36,
+      "comercio": 70,
+      "religiao": 10,
+      "moral": 8,
+      "ecologia": 22,
+      "tecnociencia": 76
+    },
+    "rhetoricVector": {
+      "estrutura": 52,
+      "representacao": 68,
+      "poder": 64,
+      "imigracao": 90,
+      "geopolitica": 88,
+      "soberania": 82,
+      "economia": 22,
+      "controle": 28,
+      "comercio": 72,
+      "religiao": 5,
+      "moral": 6,
+      "ecologia": 24,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "À frente do Pentágono desde janeiro de 2025, desmontou programas de DEI, restringiu queixas de igualdade (MEO/EEO), reformulou o ensino militar com cadeiras de combate e criou o Escritório de Assuntos Religiosos. Acelerou IA militar (GenAI.mil e contrato de US$ 9,7 bi com a Dell) e pressionou aliados da OTAN por mais gastos e acesso a bases.",
+      "en": "Leading the Pentagon since January 2025, he dismantled DEI programs, tightened MEO/EEO complaint rules, overhauled military education around combat chairs, and created an Office of Religious Affairs. Accelerated defense AI (GenAI.mil and a $9.7B Dell deal) while pressuring NATO allies over spending and base access."
+    },
+    "evidence": [
+      {
+        "title": "Pete Hegseth — Secretary of Defense Tenure and Directives",
+        "institution": "U.S. Department of Defense",
+        "year": 2026,
+        "url": "https://www.defense.gov/"
+      },
+      {
+        "title": "Pete Hegseth — Pentagon Policy Overhauls and Biography",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Pete_Hegseth"
+      }
+    ]
+  },
+  {
+    "id": "rand-paul",
+    "practiceVector": {
+      "estrutura": 86,
+      "representacao": 86,
+      "poder": 16,
+      "imigracao": 46,
+      "geopolitica": 28,
+      "soberania": 52,
+      "economia": 12,
+      "controle": 8,
+      "comercio": 10,
+      "religiao": 38,
+      "moral": 34,
+      "ecologia": 38,
+      "tecnociencia": 70
+    },
+    "rhetoricVector": {
+      "estrutura": 90,
+      "representacao": 88,
+      "poder": 12,
+      "imigracao": 44,
+      "geopolitica": 24,
+      "soberania": 56,
+      "economia": 8,
+      "controle": 5,
+      "comercio": 8,
+      "religiao": 40,
+      "moral": 36,
+      "ecologia": 40,
+      "tecnociencia": 72
+    },
+    "practiceSummary": {
+      "pt": "Senador libertário-conservador do Kentucky com coerência incomum em gastos e comércio: votou isolado contra pacotes orçamentários republicanos que ampliavam o déficit e rompeu com a Casa Branca em 2025–2026 para bloquear tarifas executivas emergenciais. Propôs o orçamento equilibrado \"Pennies Plan\" e presidiu o comitê HSGAC cobrando cortes legislativos às descobertas do DOGE.",
+      "en": "Libertarian-conservative Kentucky Senator notable for fiscal and trade consistency: cast lone GOP votes against deficit-expanding budget bills and broke with the White House in 2025–2026 to oppose executive emergency tariffs. Pushed the \"Pennies Plan\" balanced budget and chaired HSGAC urging statutory cuts tied to DOGE findings."
+    },
+    "evidence": [
+      {
+        "title": "Office of Senator Rand Paul — Official Legislative Releases (HSGAC & Budgets)",
+        "institution": "U.S. Senate",
+        "year": 2026,
+        "url": "https://www.paul.senate.gov/"
+      },
+      {
+        "title": "Rand Paul Breaks with Party on Tariffs and Federal Spending",
+        "institution": "The Guardian",
+        "year": 2025,
+        "url": "https://www.theguardian.com/us-news/rand-paul"
+      }
+    ]
+  },
+  {
+    "id": "pierre-poilievre",
+    "practiceVector": {
+      "estrutura": 62,
+      "representacao": 84,
+      "poder": 56,
+      "imigracao": 56,
+      "geopolitica": 60,
+      "soberania": 58,
+      "economia": 32,
+      "controle": 30,
+      "comercio": 34,
+      "religiao": 56,
+      "moral": 42,
+      "ecologia": 30,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 68,
+      "representacao": 86,
+      "poder": 62,
+      "imigracao": 60,
+      "geopolitica": 62,
+      "soberania": 64,
+      "economia": 22,
+      "controle": 20,
+      "comercio": 30,
+      "religiao": 58,
+      "moral": 40,
+      "ecologia": 22,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Líder do Partido Conservador do Canadá na eleição federal de abril de 2025 (plataforma \"Canada First\"): defendeu revogar o imposto federal de carbono, cortar 15% do imposto de renda, reduzir burocracia habitacional, endurecer regras de fiança e penas mínimas. Como derrotado pelos Liberais, seu registro prático reflete atuação na oposição e cargos no governo Harper.",
+      "en": "Leader of Canada’s Conservative Party in the April 2025 federal election (\"Canada First\" platform): pledged to repeal federal carbon pricing, cut income taxes by 15%, tie housing funds to permitting speed, and tighten bail and mandatory minimums. Following the Liberal victory, his enacted record rests on opposition work and Harper-era ministerial roles."
+    },
+    "evidence": [
+      {
+        "title": "Canada First — For a Change (2025 Federal Election Platform)",
+        "institution": "Conservative Party of Canada",
+        "year": 2025,
+        "url": "https://www.conservative.ca/"
+      },
+      {
+        "title": "Pierre Poilievre — Parliamentary Career and 2025 Election Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Pierre_Poilievre"
+      }
+    ]
+  },
+  {
+    "id": "andres-manuel-lopez-obrador",
+    "practiceVector": {
+      "estrutura": 18,
+      "representacao": 52,
+      "poder": 74,
+      "imigracao": 56,
+      "geopolitica": 62,
+      "soberania": 68,
+      "economia": 78,
+      "controle": 72,
+      "comercio": 64,
+      "religiao": 44,
+      "moral": 42,
+      "ecologia": 34,
+      "tecnociencia": 28
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 86,
+      "poder": 28,
+      "imigracao": 28,
+      "geopolitica": 22,
+      "soberania": 74,
+      "economia": 82,
+      "controle": 76,
+      "comercio": 66,
+      "religiao": 48,
+      "moral": 50,
+      "ecologia": 54,
+      "tecnociencia": 30
+    },
+    "practiceSummary": {
+      "pt": "Forte divergência entre discurso e prática (2018–2024): prometeu devolver militares aos quartéis e combater corrupção via austeridade, mas aprovou em setembro de 2024 a transferência constitucional da Guarda Nacional ao Exército (SEDENA) e a eleição popular de todos os juízes federais. Expandiu o controle estatal energético (Pemex/CFE) e obras fósseis como a refinaria Dos Bocas.",
+      "en": "Sharp rhetoric-practice gap (2018–2024): promised to return troops to barracks and curb corruption, yet enacted September 2024 constitutional reforms placing the National Guard under SEDENA (military) control and mandating popular election of all federal judges. Expanded state energy dominance (Pemex/CFE) and fossil infrastructure such as Dos Bocas refinery."
+    },
+    "evidence": [
+      {
+        "title": "Mexico’s 2024 Judicial Reform and National Guard Militarization",
+        "institution": "Washington Office on Latin America (WOLA)",
+        "year": 2024,
+        "url": "https://www.wola.org/"
+      },
+      {
+        "title": "2024 Mexican Judicial Reform — Constitutional Changes",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/2024_Mexican_judicial_reform"
+      }
+    ]
+  },
+  {
+    "id": "james-talarico",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 88,
+      "poder": 28,
+      "imigracao": 28,
+      "geopolitica": 38,
+      "soberania": 44,
+      "economia": 70,
+      "controle": 64,
+      "comercio": 44,
+      "religiao": 38,
+      "moral": 76,
+      "ecologia": 64,
+      "tecnociencia": 50
+    },
+    "rhetoricVector": {
+      "estrutura": 42,
+      "representacao": 92,
+      "poder": 24,
+      "imigracao": 24,
+      "geopolitica": 34,
+      "soberania": 42,
+      "economia": 74,
+      "controle": 68,
+      "comercio": 46,
+      "religiao": 34,
+      "moral": 80,
+      "ecologia": 68,
+      "tecnociencia": 50
+    },
+    "practiceSummary": {
+      "pt": "Construiu seu histórico legislativo na Câmara do Texas (Distrito 50), votando contra vouchers escolares privados e a favor de teto de preços de medicamentos, acesso a Narcan em escolas e reformas na justiça juvenil. Em novembro de 2026 venceu a eleição para o Senado dos EUA pelo Texas contra Ken Paxton, unindo agenda progressista a retórica cristã social.",
+      "en": "Built his legislative record in the Texas House (District 50), voting against private school vouchers and supporting prescription drug cost caps, school Narcan access, and juvenile justice reforms. Won the November 2026 U.S. Senate race in Texas against Ken Paxton, pairing progressive economic policies with faith-inflected rhetoric."
+    },
+    "evidence": [
+      {
+        "title": "James Talarico — Texas House Record and 2026 U.S. Senate Election",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/James_Talarico"
+      },
+      {
+        "title": "2026 Texas U.S. Senate Election Results",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas"
+      }
+    ]
+  },
+  {
+    "id": "roy-cooper",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 86,
+      "poder": 42,
+      "imigracao": 34,
+      "geopolitica": 48,
+      "soberania": 46,
+      "economia": 60,
+      "controle": 56,
+      "comercio": 34,
+      "religiao": 56,
+      "moral": 66,
+      "ecologia": 58,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 88,
+      "poder": 36,
+      "imigracao": 30,
+      "geopolitica": 46,
+      "soberania": 44,
+      "economia": 64,
+      "controle": 58,
+      "comercio": 36,
+      "religiao": 56,
+      "moral": 70,
+      "ecologia": 62,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Ex-procurador-geral (2001–2017) e governador da Carolina do Norte (2017–2025), viabilizou a expansão do Medicaid negociando com o Legislativo republicano, defendeu aumento de salários de professores e vetou restrições ao aborto. Em novembro de 2026 foi eleito senador dos EUA com plataforma centro-esquerda pragmática focada em custo de vida.",
+      "en": "Former North Carolina Attorney General (2001–2017) and Governor (2017–2025), he secured Medicaid expansion through compromise with the GOP legislature, backed teacher pay raises, and vetoed abortion restrictions. Won election to the U.S. Senate in November 2026 on a pragmatic center-left cost-of-living platform."
+    },
+    "evidence": [
+      {
+        "title": "Roy Cooper — Governorship, AG Tenure and 2026 Senate Race",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Roy_Cooper"
+      },
+      {
+        "title": "Roy Cooper Wins North Carolina U.S. Senate Seat",
+        "institution": "The Guardian",
+        "year": 2026,
+        "url": "https://www.theguardian.com/us-news/roy-cooper"
+      }
+    ]
+  },
+  {
+    "id": "abdul-el-sayed",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 88,
+      "poder": 30,
+      "imigracao": 18,
+      "geopolitica": 28,
+      "soberania": 44,
+      "economia": 80,
+      "controle": 74,
+      "comercio": 62,
+      "religiao": 52,
+      "moral": 78,
+      "ecologia": 72,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 90,
+      "poder": 26,
+      "imigracao": 14,
+      "geopolitica": 24,
+      "soberania": 46,
+      "economia": 86,
+      "controle": 80,
+      "comercio": 68,
+      "religiao": 54,
+      "moral": 82,
+      "ecologia": 78,
+      "tecnociencia": 46
+    },
+    "practiceSummary": {
+      "pt": "Médico e epidemiologista que reconstruiu o Departamento de Saúde de Detroit e comandou os serviços de saúde de Wayne County (remoção de chumbo em escolas, distribuição de Narcan e alívio de dívidas médicas). Venceu em novembro de 2026 a eleição para o Senado por Michigan defendendo Medicare for All e regulação ambiental rígida.",
+      "en": "Physician and epidemiologist who rebuilt Detroit’s Health Department and led Wayne County Health and Human Services (school lead remediation, Narcan access, and medical debt relief). Elected U.S. Senator from Michigan in November 2026 campaigning on Medicare for All and stringent environmental enforcement."
+    },
+    "evidence": [
+      {
+        "title": "Abdul El-Sayed — Public Health Record and 2026 Senate Election",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed"
+      },
+      {
+        "title": "Abdul El-Sayed Biography — Encyclopædia Britannica",
+        "institution": "Encyclopædia Britannica",
+        "year": 2026,
+        "url": "https://www.britannica.com/biography/Abdul-El-Sayed"
+      }
+    ]
+  },
+  {
+    "id": "arnold-schwarzenegger",
+    "practiceVector": {
+      "estrutura": 68,
+      "representacao": 88,
+      "poder": 46,
+      "imigracao": 46,
+      "geopolitica": 50,
+      "soberania": 44,
+      "economia": 44,
+      "controle": 58,
+      "comercio": 30,
+      "religiao": 68,
+      "moral": 64,
+      "ecologia": 76,
+      "tecnociencia": 64
+    },
+    "rhetoricVector": {
+      "estrutura": 72,
+      "representacao": 90,
+      "poder": 48,
+      "imigracao": 52,
+      "geopolitica": 54,
+      "soberania": 48,
+      "economia": 28,
+      "controle": 36,
+      "comercio": 26,
+      "religiao": 68,
+      "moral": 62,
+      "ecologia": 78,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Forte divergência frente à marca fiscal republicana: como governador da Califórnia (2003–2011), sancionou a pioneira AB 32 (Global Warming Solutions Act de 2006), criando o primeiro programa estadual de teto e comércio de carbono dos EUA, além do padrão de combustível de baixo carbono (LCFS) e da lei SB 375 contra espraiamento urbano.",
+      "en": "Notable divergence from GOP small-government branding: as California Governor (2003–2011), he signed the landmark AB 32 (Global Warming Solutions Act of 2006), launching the first economy-wide U.S. state GHG cap-and-trade framework, alongside the Low Carbon Fuel Standard (LCFS) and SB 375 anti-sprawl law."
+    },
+    "evidence": [
+      {
+        "title": "California Assembly Bill 32 (Global Warming Solutions Act of 2006)",
+        "institution": "Wikipedia / CARB",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Global_Warming_Solutions_Act_of_2006"
+      },
+      {
+        "title": "Schwarzenegger Climate Initiative — AB 32 and Clean Energy Legacy",
+        "institution": "Schwarzenegger Climate Initiative",
+        "year": 2025,
+        "url": "https://www.schwarzeneggerclimateinitiative.com/"
+      }
+    ]
+  },
+  {
+    "id": "mauricio-macri",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 82,
+      "poder": 56,
+      "imigracao": 50,
+      "geopolitica": 44,
+      "soberania": 40,
+      "economia": 36,
+      "controle": 38,
+      "comercio": 34,
+      "religiao": 56,
+      "moral": 46,
+      "ecologia": 36,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 86,
+      "poder": 54,
+      "imigracao": 52,
+      "geopolitica": 44,
+      "soberania": 38,
+      "economia": 22,
+      "controle": 20,
+      "comercio": 20,
+      "religiao": 56,
+      "moral": 44,
+      "ecologia": 38,
+      "tecnociencia": 74
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Argentina (2015–2019): prometeu choque liberal gradual, mas manteve altos gastos sociais e subsídios, recorreu ao FMI em 2018 e acabou reinstituindo controles cambiais (cepo) e retenções às exportações durante a crise de 2018–2019. Reduziu barreiras iniciais ao comércio e buscou reinserção financeira internacional.",
+      "en": "President of Argentina (2015–2019): campaigned on gradualist market liberalization, yet preserved high social outlays and subsidies, turned to the IMF in 2018, and reimposed capital controls (cepo) and export taxes during the 2018–2019 crisis. Initially eased trade barriers and pursued international financial reintegration."
+    },
+    "evidence": [
+      {
+        "title": "Mauricio Macri — Presidency and Economic Policy Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Mauricio_Macri"
+      },
+      {
+        "title": "Argentina Stand-By Arrangement Review (2018–2019)",
+        "institution": "International Monetary Fund",
+        "year": 2019,
+        "url": "https://www.imf.org/en/Countries/ARG"
+      }
+    ]
+  },
+  {
+    "id": "raul-alfonsin",
+    "practiceVector": {
+      "estrutura": 56,
+      "representacao": 88,
+      "poder": 46,
+      "imigracao": 32,
+      "geopolitica": 26,
+      "soberania": 44,
+      "economia": 64,
+      "controle": 76,
+      "comercio": 60,
+      "religiao": 56,
+      "moral": 48,
+      "ecologia": 50,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 58,
+      "representacao": 92,
+      "poder": 30,
+      "imigracao": 30,
+      "geopolitica": 22,
+      "soberania": 42,
+      "economia": 66,
+      "controle": 70,
+      "comercio": 58,
+      "religiao": 56,
+      "moral": 48,
+      "ecologia": 52,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Líder da redemocratização argentina (1983–1989): instituiu a CONADEP e o histórico Juízo das Juntas contra a ditadura, mas cedeu à pressão militar sancionando as leis de Punto Final e Obediencia Debida. Na economia, aplicou o Plano Austral com congelamento de preços e salários para conter a hiperinflação, além da Lei do Divórcio (1987).",
+      "en": "Leader of Argentina’s redemocratization (1983–1989): created CONADEP and staged the historic Trial of the Juntas, yet yielded to military pressure with the Punto Final and Obediencia Debida amnesty laws. Economically deployed the Austral Plan with price and wage freezes, and enacted the 1987 Divorce Law."
+    },
+    "evidence": [
+      {
+        "title": "Raúl Alfonsín — Transition to Democracy and Austral Plan",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn"
+      },
+      {
+        "title": "Trial of the Juntas (1985) — Historical Record",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/Trial_of_the_Juntas"
+      }
+    ]
+  },
+  {
+    "id": "alberto-fernandez",
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 76,
+      "poder": 56,
+      "imigracao": 20,
+      "geopolitica": 34,
+      "soberania": 56,
+      "economia": 76,
+      "controle": 86,
+      "comercio": 72,
+      "religiao": 58,
+      "moral": 78,
+      "ecologia": 48,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 84,
+      "poder": 40,
+      "imigracao": 18,
+      "geopolitica": 30,
+      "soberania": 54,
+      "economia": 72,
+      "controle": 76,
+      "comercio": 64,
+      "religiao": 58,
+      "moral": 80,
+      "ecologia": 52,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Argentina (2019–2023): prometeu moderação institucional, mas governou sob rígidos controles cambiais (cepo), congelamentos de preços (Precios Cuidados), emissão monetária e quarentena prolongada em 2020. Sancionou a legalização do aborto (Lei 27.610, dezembro de 2020) e renegociou a dívida com o FMI.",
+      "en": "President of Argentina (2019–2023): promised institutional moderation, yet governed through tight FX controls (cepo), price freezes (Precios Cuidados), monetary expansion, and a lengthy 2020 lockdown. Signed abortion legalization (Law 27,610, December 2020) and restructured Argentina’s IMF program."
+    },
+    "evidence": [
+      {
+        "title": "Alberto Fernández — Presidency and Economic Controls",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez"
+      },
+      {
+        "title": "Argentina Economic Crisis and IMF Extended Fund Facility",
+        "institution": "International Monetary Fund",
+        "year": 2023,
+        "url": "https://www.imf.org/en/Countries/ARG"
+      }
+    ]
+  },
+  {
+    "id": "jorge-rafael-videla",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 4,
+      "poder": 96,
+      "imigracao": 78,
+      "geopolitica": 86,
+      "soberania": 58,
+      "economia": 34,
+      "controle": 38,
+      "comercio": 26,
+      "religiao": 8,
+      "moral": 6,
+      "ecologia": 20,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 80,
+      "geopolitica": 84,
+      "soberania": 62,
+      "economia": 22,
+      "controle": 24,
+      "comercio": 18,
+      "religiao": 4,
+      "moral": 4,
+      "ecologia": 22,
+      "tecnociencia": 64
+    },
+    "practiceSummary": {
+      "pt": "Ditador argentino (1976–1981) do Processo de Reorganização Nacional: dissolveu o Congresso, suspendeu direitos civis e promoveu terrorismo de Estado com milhares de desaparecimentos forçados. Entregou a economia a José Alfredo Martínez de Hoz, que cortou tarifas, congelou salários e desregulou finanças, gerando desindustrialização e a crise bancária de 1980.",
+      "en": "Argentine dictator (1976–1981) leading the Process of National Reorganization: dissolved Congress, crushed labor unions, and directed state terror with thousands of forced disappearances. Handed economic policy to José Alfredo Martínez de Hoz, who slashed tariffs, froze wages, and deregulated finance, triggering deindustrialization and the 1980 banking crisis."
+    },
+    "evidence": [
+      {
+        "title": "José Alfredo Martínez de Hoz — Economic Policy of the Junta",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Alfredo_Mart%C3%ADnez_de_Hoz"
+      },
+      {
+        "title": "Jorge Rafael Videla — Military Dictatorship and Conviction",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Jorge_Rafael_Videla"
+      }
+    ]
+  },
+  {
+    "id": "pedro-alliana",
+    "practiceVector": {
+      "estrutura": 26,
+      "representacao": 64,
+      "poder": 66,
+      "imigracao": 60,
+      "geopolitica": 52,
+      "soberania": 44,
+      "economia": 30,
+      "controle": 32,
+      "comercio": 30,
+      "religiao": 18,
+      "moral": 16,
+      "ecologia": 30,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 28,
+      "representacao": 68,
+      "poder": 68,
+      "imigracao": 60,
+      "geopolitica": 52,
+      "soberania": 48,
+      "economia": 26,
+      "controle": 28,
+      "comercio": 28,
+      "religiao": 16,
+      "moral": 14,
+      "ecologia": 32,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Articulador do Partido Colorado (ANR) e vice-presidente do Paraguai (2023–novembro de 2026), assumiu a Presidência em 6 de novembro de 2026 após o impeachment de Santiago Peña na crise do Ueno Bank. Manteve o ambiente de baixos impostos e alianças tradicionais (Taiwan e Israel), priorizando gestão doméstica e ressarcimento aos poupadores.",
+      "en": "Colorado Party (ANR) powerbroker and Vice President of Paraguay (2023–November 2026), who assumed the presidency on November 6, 2026 following Santiago Peña’s impeachment amid the Ueno Bank collapse. Preserved low-tax pro-business continuity and traditional alliances (Taiwan, Israel) while pivoting to domestic crisis management and depositor payouts."
+    },
+    "evidence": [
+      {
+        "title": "Pedro Alliana — Vice Presidency and 2026 Presidential Succession",
+        "institution": "Wikipedia",
+        "year": 2026,
+        "url": "https://en.wikipedia.org/wiki/Pedro_Alliana"
+      },
+      {
+        "title": "Paraguay Banking Crisis and Peña Impeachment Coverage",
+        "institution": "IntelliNews",
+        "year": 2026,
+        "url": "https://www.intellinews.com/"
+      }
+    ]
+  },
+  {
+    "id": "alexandria-ocasio-cortez",
+    "practiceVector": {
+      "estrutura": 52,
+      "representacao": 90,
+      "poder": 22,
+      "imigracao": 18,
+      "geopolitica": 24,
+      "soberania": 36,
+      "economia": 78,
+      "controle": 74,
+      "comercio": 54,
+      "religiao": 74,
+      "moral": 92,
+      "ecologia": 82,
+      "tecnociencia": 46
+    },
+    "rhetoricVector": {
+      "estrutura": 54,
+      "representacao": 94,
+      "poder": 16,
+      "imigracao": 14,
+      "geopolitica": 18,
+      "soberania": 34,
+      "economia": 86,
+      "controle": 82,
+      "comercio": 58,
+      "religiao": 76,
+      "moral": 94,
+      "ecologia": 88,
+      "tecnociencia": 44
+    },
+    "practiceSummary": {
+      "pt": "Deputada federal por Nova York (NY-14) desde 2019 e autora da resolução do Green New Deal. Na prática legislativa, vota majoritariamente com a ala progressista do Partido Democrata, mas negociou apoios seletivos com a liderança em pacotes fiscais e de infraestrutura (ex.: Inflation Reduction Act), mantendo foco forte em clima, saúde pública e direitos civis.",
+      "en": "U.S. Representative (NY-14) since 2019 and lead sponsor of the Green New Deal resolution. In floor voting, she anchors the Democratic progressive wing while selectively joining party leadership compromises such as the Inflation Reduction Act, consistently championing climate transition, public healthcare, and civil rights."
+    },
+    "evidence": [
+      {
+        "title": "Alexandria Ocasio-Cortez — Congressional Voting Record",
+        "institution": "Congress.gov",
+        "year": 2025,
+        "url": "https://www.congress.gov/member/alexandria-ocasio-cortez/O000172"
+      },
+      {
+        "title": "Alexandria Ocasio-Cortez — Political Positions and Biography",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+      }
+    ]
+  },
+  {
+    "id": "michelle-bachelet",
+    "practiceVector": {
+      "estrutura": 42,
+      "representacao": 88,
+      "poder": 30,
+      "imigracao": 24,
+      "geopolitica": 28,
+      "soberania": 30,
+      "economia": 64,
+      "controle": 60,
+      "comercio": 30,
+      "religiao": 82,
+      "moral": 84,
+      "ecologia": 62,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 44,
+      "representacao": 90,
+      "poder": 26,
+      "imigracao": 22,
+      "geopolitica": 24,
+      "soberania": 28,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 36,
+      "religiao": 82,
+      "moral": 86,
+      "ecologia": 66,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Duas vezes presidente do Chile (2006–2010; 2014–2018) e ex-Alta Comissária de Direitos Humanos da ONU: aprovou reforma tributária, gratuidade universitária parcial, união civil (2015) e descriminalização do aborto em três casos (2017). Na prática preservou os tratados de livre-comércio chilenos e o núcleo de mercado herdado.",
+      "en": "Two-time President of Chile (2006–2010; 2014–2018) and former UN High Commissioner for Human Rights: passed tax reform, partial free tuition, civil unions (2015), and abortion decriminalization on three grounds (2017). In practice preserved Chile’s extensive free-trade network and core market framework."
+    },
+    "evidence": [
+      {
+        "title": "Michelle Bachelet — Presidencies and Legislative Reforms",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Michelle_Bachelet"
+      },
+      {
+        "title": "Michelle Bachelet — UN Human Rights High Commissioner Archive",
+        "institution": "OHCHR",
+        "year": 2022,
+        "url": "https://www.ohchr.org/en/about-us/high-commissioner/michelle-bachelet"
+      }
+    ]
+  },
+  {
+    "id": "cristina-kirchner",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 60,
+      "poder": 52,
+      "imigracao": 28,
+      "geopolitica": 36,
+      "soberania": 62,
+      "economia": 82,
+      "controle": 86,
+      "comercio": 84,
+      "religiao": 60,
+      "moral": 78,
+      "ecologia": 48,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 40,
+      "representacao": 78,
+      "poder": 38,
+      "imigracao": 26,
+      "geopolitica": 32,
+      "soberania": 66,
+      "economia": 84,
+      "controle": 84,
+      "comercio": 82,
+      "religiao": 60,
+      "moral": 82,
+      "ecologia": 54,
+      "tecnociencia": 58
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Argentina (2007–2015) e vice (2019–2023): estatizou os fundos de pensão (AFJP) e 51% da YPF, impôs o cepo cambial e elevadas barreiras comerciais, além de sancionar o casamento igualitário (2010). Em 10 de junho de 2025, a Suprema Corte confirmou unanimemente sua condenação de 6 anos por corrupção no caso Vialidad e inelegibilidade perpétua.",
+      "en": "President of Argentina (2007–2015) and VP (2019–2023): renationalized private pensions (AFJP) and 51% of YPF, imposed FX controls (cepo) and high trade barriers, and signed equal marriage (2010). On June 10, 2025, Argentina’s Supreme Court unanimously upheld her 6-year Vialidad corruption sentence and lifetime ban from public office."
+    },
+    "evidence": [
+      {
+        "title": "Supreme Court Upholds Cristina Kirchner’s Vialidad Corruption Sentence",
+        "institution": "Buenos Aires Times",
+        "year": 2025,
+        "url": "https://www.batimes.com.ar/"
+      },
+      {
+        "title": "Cristina Fernández de Kirchner — Economic Policy and Legal Rulings",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner"
+      }
+    ]
+  },
+  {
+    "id": "augusto-pinochet",
+    "practiceVector": {
+      "estrutura": 10,
+      "representacao": 5,
+      "poder": 94,
+      "imigracao": 78,
+      "geopolitica": 84,
+      "soberania": 56,
+      "economia": 14,
+      "controle": 24,
+      "comercio": 20,
+      "religiao": 22,
+      "moral": 10,
+      "ecologia": 22,
+      "tecnociencia": 66
+    },
+    "rhetoricVector": {
+      "estrutura": 12,
+      "representacao": 12,
+      "poder": 88,
+      "imigracao": 78,
+      "geopolitica": 82,
+      "soberania": 60,
+      "economia": 10,
+      "controle": 16,
+      "comercio": 16,
+      "religiao": 18,
+      "moral": 10,
+      "ecologia": 22,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Ditador do Chile (1973–1990): suprimiu a democracia e partidos, promoveu repressão letal e exílio via DINA/CNI, mas delegou a economia aos \"Chicago Boys\", privatizando centenas de estatais e previdência (AFPs) e cortando tarifas. Consolidou o \"Estado subsidiário\" na Constituição de 1980, embora a crise bancária de 1982 tenha exigido resgates estatais temporários.",
+      "en": "Dictator of Chile (1973–1990): dismantled democracy and directed lethal repression via DINA/CNI, while delegating economic policy to the Chicago Boys—privatizing hundreds of SOEs and pensions (AFPs) and slashing tariffs. Institutionalized the \"subsidiary state\" in the 1980 Constitution, though the 1982 banking crisis forced temporary state bailouts."
+    },
+    "evidence": [
+      {
+        "title": "Miracle of Chile — Chicago Boys and Neoliberal Shock Therapy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Miracle_of_Chile"
+      },
+      {
+        "title": "Augusto Pinochet — 1980 Constitution and Dictatorship Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Augusto_Pinochet"
+      }
+    ]
+  },
+  {
+    "id": "john-howard",
+    "practiceVector": {
+      "estrutura": 40,
+      "representacao": 78,
+      "poder": 68,
+      "imigracao": 78,
+      "geopolitica": 78,
+      "soberania": 60,
+      "economia": 22,
+      "controle": 22,
+      "comercio": 18,
+      "religiao": 36,
+      "moral": 22,
+      "ecologia": 26,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 46,
+      "representacao": 80,
+      "poder": 64,
+      "imigracao": 76,
+      "geopolitica": 76,
+      "soberania": 62,
+      "economia": 18,
+      "controle": 18,
+      "comercio": 16,
+      "religiao": 34,
+      "moral": 20,
+      "ecologia": 28,
+      "tecnociencia": 70
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da Austrália (1996–2007): implementou o imposto GST, privatizou a Telstra, desregulou relações trabalhistas (WorkChoices) e fechou tratado de livre-comércio com os EUA. Endureceu fronteiras (\"Pacific Solution\"), recusou o Protocolo de Kyoto, enviou tropas ao Iraque (2003) e executou o rígido programa de recompra de armas pós-Port Arthur.",
+      "en": "Prime Minister of Australia (1996–2007): enacted the GST, privatized Telstra, deregulated labor (WorkChoices), and signed the U.S. free-trade agreement. Enforced strict offshore border detention (\"Pacific Solution\"), rejected Kyoto, deployed troops to Iraq (2003), and executed the major Port Arthur gun buyback."
+    },
+    "evidence": [
+      {
+        "title": "John Howard — Prime Ministership and Policy Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/John_Howard"
+      },
+      {
+        "title": "National Archives of Australia — John Howard Government",
+        "institution": "National Archives of Australia",
+        "year": 2024,
+        "url": "https://www.naa.gov.au/"
+      }
+    ]
+  },
+  {
+    "id": "roger-douglas",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 78,
+      "poder": 28,
+      "imigracao": 34,
+      "geopolitica": 28,
+      "soberania": 24,
+      "economia": 16,
+      "controle": 10,
+      "comercio": 6,
+      "religiao": 78,
+      "moral": 60,
+      "ecologia": 42,
+      "tecnociencia": 74
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 80,
+      "poder": 26,
+      "imigracao": 32,
+      "geopolitica": 28,
+      "soberania": 24,
+      "economia": 12,
+      "controle": 8,
+      "comercio": 4,
+      "religiao": 78,
+      "moral": 62,
+      "ecologia": 42,
+      "tecnociencia": 76
+    },
+    "practiceSummary": {
+      "pt": "Ministro das Finanças da Nova Zelândia pelo Partido Trabalhista (1984–1988) e arquiteto da \"Rogernomics\": promoveu uma das mais radicais viradas pró-mercado de um governo de centro-esquerda, privatizando estatais, flutuando o câmbio, eliminando subsídios agrícolas e tarifas, desregulando finanças e criando o imposto GST.",
+      "en": "New Zealand Labour Finance Minister (1984–1988) and architect of \"Rogernomics\": executed one of the sharpest free-market pivots by a center-left government, privatizing SOEs, floating the NZ dollar, abolishing farm subsidies and tariffs, deregulating finance, and introducing the GST."
+    },
+    "evidence": [
+      {
+        "title": "Rogernomics — Economic Reforms of Roger Douglas",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Rogernomics"
+      },
+      {
+        "title": "Roger Douglas — Political Career and Treasury Reforms",
+        "institution": "Te Ara / Encyclopedia of NZ",
+        "year": 2024,
+        "url": "https://teara.govt.nz/"
+      }
+    ]
+  },
+  {
+    "id": "anthony-albanese",
+    "practiceVector": {
+      "estrutura": 36,
+      "representacao": 80,
+      "poder": 56,
+      "imigracao": 44,
+      "geopolitica": 54,
+      "soberania": 46,
+      "economia": 58,
+      "controle": 54,
+      "comercio": 34,
+      "religiao": 64,
+      "moral": 76,
+      "ecologia": 52,
+      "tecnociencia": 68
+    },
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 84,
+      "poder": 46,
+      "imigracao": 30,
+      "geopolitica": 46,
+      "soberania": 44,
+      "economia": 64,
+      "controle": 58,
+      "comercio": 38,
+      "religiao": 64,
+      "moral": 80,
+      "ecologia": 66,
+      "tecnociencia": 68
+    },
+    "practiceSummary": {
+      "pt": "Primeiro-ministro da Austrália desde 2022, conquistou vitória histórica (94 cadeiras) em maio de 2025. Ampliou incentivos ao Medicare, clínicas gratuitas, subsídios de energia e transição renovável (\"Rewiring the Nation\"), mas na prática manteve o pacto militar AUKUS (submarinos nucleares), aprovou projetos fósseis e preservou detenção migratória offshore.",
+      "en": "Prime Minister of Australia since 2022, winning a historic 94-seat House majority in May 2025. Expanded Medicare bulk-billing incentives, Urgent Care Clinics, energy rebates, and renewables (\"Rewiring the Nation\"), while in practice upholding the AUKUS nuclear submarine pact, approving fossil projects, and maintaining offshore border detention."
+    },
+    "evidence": [
+      {
+        "title": "2025 Australian Federal Election — Historic Labor Landslide",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/2025_Australian_federal_election"
+      },
+      {
+        "title": "Second-Term Policy Agenda — Medicare and Energy Relief",
+        "institution": "Anthony Albanese Official Site",
+        "year": 2025,
+        "url": "https://www.anthonyalbanese.com.au/"
+      }
+    ]
+  },
+  {
+    "id": "jacinda-ardern",
+    "practiceVector": {
+      "estrutura": 34,
+      "representacao": 88,
+      "poder": 56,
+      "imigracao": 40,
+      "geopolitica": 26,
+      "soberania": 34,
+      "economia": 64,
+      "controle": 62,
+      "comercio": 36,
+      "religiao": 80,
+      "moral": 88,
+      "ecologia": 64,
+      "tecnociencia": 54
+    },
+    "rhetoricVector": {
+      "estrutura": 34,
+      "representacao": 90,
+      "poder": 38,
+      "imigracao": 24,
+      "geopolitica": 24,
+      "soberania": 32,
+      "economia": 70,
+      "controle": 66,
+      "comercio": 38,
+      "religiao": 80,
+      "moral": 90,
+      "ecologia": 74,
+      "tecnociencia": 54
+    },
+    "practiceSummary": {
+      "pt": "Primeira-ministra da Nova Zelândia (2017–2023): aprovou a Lei Zero Carbono, orçamentos de bem-estar e proibiu armas semiautomáticas após Christchurch (2019). Apesar da retórica inclusiva e progressista, aplicou alguns dos fechamentos de fronteira e lockdowns mais rígidos da OCDE na pandemia (2020–2022) e recuou de criar um imposto sobre ganhos de capital.",
+      "en": "Prime Minister of New Zealand (2017–2023): enacted the Zero Carbon Act, wellbeing budgets, and a swift semi-automatic gun ban after Christchurch (2019). Despite inclusive progressive rhetoric, enforced some of the OECD’s strictest border closures and COVID lockdowns (2020–2022) and dropped a proposed capital gains tax."
+    },
+    "evidence": [
+      {
+        "title": "Jacinda Ardern — Prime Ministership and COVID-19 Response",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Jacinda_Ardern"
+      },
+      {
+        "title": "Climate Change Response (Zero Carbon) Amendment Act 2019",
+        "institution": "New Zealand Legislation",
+        "year": 2019,
+        "url": "https://www.legislation.govt.nz/"
+      }
+    ]
+  },
+  {
+    "id": "nelson-mandela",
+    "practiceVector": {
+      "estrutura": 38,
+      "representacao": 84,
+      "poder": 36,
+      "imigracao": 26,
+      "geopolitica": 24,
+      "soberania": 36,
+      "economia": 56,
+      "controle": 48,
+      "comercio": 36,
+      "religiao": 52,
+      "moral": 70,
+      "ecologia": 54,
+      "tecnociencia": 48
+    },
+    "rhetoricVector": {
+      "estrutura": 38,
+      "representacao": 86,
+      "poder": 32,
+      "imigracao": 22,
+      "geopolitica": 22,
+      "soberania": 36,
+      "economia": 74,
+      "controle": 66,
+      "comercio": 46,
+      "religiao": 52,
+      "moral": 68,
+      "ecologia": 56,
+      "tecnociencia": 48
+    },
+    "practiceSummary": {
+      "pt": "Primeiro presidente negro da África do Sul (1994–1999): liderou a transição democrática e a Comissão da Verdade e Reconciliação sob uma Constituição garantista. Na economia, afastou-se da retórica socialista da Carta da Liberdade ao adotar o programa GEAR (1996), com disciplina fiscal, privatizações parciais e redução de tarifas comerciais.",
+      "en": "First Black President of South Africa (1994–1999): anchored the democratic transition and Truth and Reconciliation Commission under a rights-based Constitution. Economically pivoted away from Freedom Charter socialist rhetoric by adopting GEAR (1996), implementing fiscal discipline, partial privatizations, and trade liberalization."
+    },
+    "evidence": [
+      {
+        "title": "Nelson Mandela — Presidency and GEAR Macroeconomic Policy",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      },
+      {
+        "title": "Archigos Political Leaders Dataset — South Africa",
+        "institution": "Goemans, Gleditsch & Chiozza",
+        "year": 2020,
+        "url": "https://www.rochester.edu/college/faculty/hgoemans/data.htm"
+      }
+    ]
+  },
+  {
+    "id": "julius-nyerere",
+    "practiceVector": {
+      "estrutura": 14,
+      "representacao": 18,
+      "poder": 86,
+      "imigracao": 44,
+      "geopolitica": 44,
+      "soberania": 68,
+      "economia": 92,
+      "controle": 94,
+      "comercio": 82,
+      "religiao": 38,
+      "moral": 22,
+      "ecologia": 48,
+      "tecnociencia": 22
+    },
+    "rhetoricVector": {
+      "estrutura": 22,
+      "representacao": 56,
+      "poder": 46,
+      "imigracao": 34,
+      "geopolitica": 30,
+      "soberania": 66,
+      "economia": 90,
+      "controle": 86,
+      "comercio": 76,
+      "religiao": 38,
+      "moral": 26,
+      "ecologia": 54,
+      "tecnociencia": 26
+    },
+    "practiceSummary": {
+      "pt": "Forte divergência entre retórica humanista (\"Mwalimu\", socialismo comunitário Ujamaa) e prática coercitiva (1964–1985): institucionalizou o partido único em 1965, usou a Lei de Detenção Preventiva (1962) para prender opositores sem julgamento e deslocou à força milhões de camponeses na Operação Vijiji, causando queda severa na produção agrícola.",
+      "en": "Stark divergence between humanitarian rhetoric (\"Mwalimu\", Ujamaa socialism) and coercive practice (1964–1985): institutionalized a one-party state in 1965, used the Preventive Detention Act (1962) for indefinite detention without trial, and forcibly resettled millions of peasants under Operation Vijiji, severely disrupting agricultural output."
+    },
+    "evidence": [
+      {
+        "title": "Julius Nyerere — Ujamaa Villagization and One-Party Rule",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Julius_Nyerere"
+      },
+      {
+        "title": "Ujamaa — Arusha Declaration and Coercive Resettlement",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ujamaa"
+      }
+    ]
+  },
+  {
+    "id": "cyril-ramaphosa",
+    "practiceVector": {
+      "estrutura": 30,
+      "representacao": 84,
+      "poder": 44,
+      "imigracao": 40,
+      "geopolitica": 40,
+      "soberania": 50,
+      "economia": 64,
+      "controle": 60,
+      "comercio": 46,
+      "religiao": 52,
+      "moral": 66,
+      "ecologia": 48,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 32,
+      "representacao": 86,
+      "poder": 40,
+      "imigracao": 34,
+      "geopolitica": 36,
+      "soberania": 48,
+      "economia": 58,
+      "controle": 52,
+      "comercio": 44,
+      "religiao": 52,
+      "moral": 68,
+      "ecologia": 54,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Presidente da África do Sul desde 2018 e líder do Governo de Unidade Nacional (GNU) desde junho de 2024 após o ANC perder maioria. Sancionou o Seguro Nacional de Saúde (NHI) e promulgou a Lei BELA (educação) em dezembro de 2024 apesar das disputas com o DA, equilibrando reformas de transformação estatal com estabilidade pró-investimento.",
+      "en": "President of South Africa since 2018 leading the Government of National Unity (GNU) since June 2024 after the ANC lost its majority. Signed the National Health Insurance (NHI) Act and enacted the BELA education law in December 2024 despite DA coalition disputes, balancing state-led transformation with coalition stability."
+    },
+    "evidence": [
+      {
+        "title": "South Africa GNU — BELA Act Proclamation and NHI Disputes",
+        "institution": "South African Government / gov.za",
+        "year": 2025,
+        "url": "https://www.gov.za/"
+      },
+      {
+        "title": "Cyril Ramaphosa — GNU Coalition and Policy Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa"
+      }
+    ]
+  },
+  {
+    "id": "ibrahim-traore",
+    "practiceVector": {
+      "estrutura": 12,
+      "representacao": 10,
+      "poder": 90,
+      "imigracao": 46,
+      "geopolitica": 86,
+      "soberania": 84,
+      "economia": 86,
+      "controle": 88,
+      "comercio": 88,
+      "religiao": 48,
+      "moral": 26,
+      "ecologia": 28,
+      "tecnociencia": 56
+    },
+    "rhetoricVector": {
+      "estrutura": 14,
+      "representacao": 24,
+      "poder": 82,
+      "imigracao": 42,
+      "geopolitica": 82,
+      "soberania": 88,
+      "economia": 88,
+      "controle": 86,
+      "comercio": 88,
+      "religiao": 48,
+      "moral": 26,
+      "ecologia": 32,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Líder da junta militar de Burkina Faso (desde 2022): adiou eleições e restringiu severamente dissidência e imprensa sob estado de emergência contra o jihadismo. Reescreveu o Código de Mineração (15% de participação estatal gratuita), estatizou minas de ouro (Boungou/Wahgnion via SOPAMIB), inaugurou a refinaria Raffinor-BF e retirou o país da EITI e da CEDEAO.",
+      "en": "Military junta leader of Burkina Faso (since 2022): postponed elections and tightened curbs on dissent and media amid counter-insurgency mobilization. Rewrote the mining code (15% free state equity), nationalized gold mines (Boungou/Wahgnion via SOPAMIB), opened the Raffinor-BF refinery, and exited the EITI and ECOWAS."
+    },
+    "evidence": [
+      {
+        "title": "Ibrahim Traoré — Military Junta and Resource Nationalism",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ibrahim_Traor%C3%A9"
+      },
+      {
+        "title": "Burkina Faso Gold Mine Nationalizations and EITI Withdrawal",
+        "institution": "Business Insider Africa",
+        "year": 2025,
+        "url": "https://africa.businessinsider.com/"
+      }
+    ]
+  },
+  {
+    "id": "george-weah",
+    "practiceVector": {
+      "estrutura": 24,
+      "representacao": 78,
+      "poder": 56,
+      "imigracao": 56,
+      "geopolitica": 34,
+      "soberania": 44,
+      "economia": 52,
+      "controle": 62,
+      "comercio": 44,
+      "religiao": 18,
+      "moral": 24,
+      "ecologia": 34,
+      "tecnociencia": 58
+    },
+    "rhetoricVector": {
+      "estrutura": 26,
+      "representacao": 82,
+      "poder": 50,
+      "imigracao": 54,
+      "geopolitica": 32,
+      "soberania": 44,
+      "economia": 58,
+      "controle": 60,
+      "comercio": 44,
+      "religiao": 16,
+      "moral": 24,
+      "ecologia": 36,
+      "tecnociencia": 60
+    },
+    "practiceSummary": {
+      "pt": "Presidente da Libéria (2018–2024): instituiu gratuidade na graduação de universidades públicas e expandiu obras rodoviárias, mas enfrentou inflação alta e escândalos de corrupção em seu entorno. Consolidou a estabilidade democrática ao reconhecer prontamente a derrota apertada para Joseph Boakai em novembro de 2023 e conduzir transição pacífica em janeiro de 2024.",
+      "en": "President of Liberia (2018–2024): introduced tuition-free undergraduate public university education and road projects, while struggling with inflation and corruption allegations involving aides. Strengthened democratic norms by promptly conceding his narrow November 2023 runoff defeat to Joseph Boakai and overseeing a peaceful January 2024 handover."
+    },
+    "evidence": [
+      {
+        "title": "George Weah — Presidency and 2023 Democratic Transition",
+        "institution": "Wikipedia",
+        "year": 2024,
+        "url": "https://en.wikipedia.org/wiki/George_Weah"
+      },
+      {
+        "title": "UN Commends Peaceful Transfer of Power in Liberia",
+        "institution": "United Nations News",
+        "year": 2024,
+        "url": "https://news.un.org/en/story/2024/01/1145752"
+      }
+    ]
+  },
+  {
+    "id": "ellen-johnson-sirleaf",
+    "practiceVector": {
+      "estrutura": 44,
+      "representacao": 84,
+      "poder": 40,
+      "imigracao": 34,
+      "geopolitica": 28,
+      "soberania": 34,
+      "economia": 48,
+      "controle": 46,
+      "comercio": 34,
+      "religiao": 48,
+      "moral": 66,
+      "ecologia": 50,
+      "tecnociencia": 60
+    },
+    "rhetoricVector": {
+      "estrutura": 48,
+      "representacao": 88,
+      "poder": 34,
+      "imigracao": 30,
+      "geopolitica": 24,
+      "soberania": 32,
+      "economia": 50,
+      "controle": 46,
+      "comercio": 36,
+      "religiao": 48,
+      "moral": 70,
+      "ecologia": 52,
+      "tecnociencia": 62
+    },
+    "practiceSummary": {
+      "pt": "Primeira mulher eleita presidente na África (Libéria, 2006–2018) e Nobel da Paz (2011): estabilizou a macroeconomia pós-guerra civil, obteve perdão substancial da dívida externa, promulgou a Lei de Liberdade de Informação e atraiu investimento estrangeiro. Recebeu críticas por nepotismo e baixa implementação das recomendações da Comissão da Verdade.",
+      "en": "Africa’s first elected female head of state (Liberia, 2006–2018) and 2011 Nobel Peace laureate: stabilized the post-war macroeconomy, secured major external debt relief, signed the Freedom of Information Act, and attracted foreign investment. Faced criticism over nepotism and incomplete follow-through on Truth Commission recommendations."
+    },
+    "evidence": [
+      {
+        "title": "Ellen Johnson Sirleaf — Presidency and Debt Relief Record",
+        "institution": "Wikipedia",
+        "year": 2025,
+        "url": "https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf"
+      },
+      {
+        "title": "Ellen Johnson Sirleaf — Nobel Peace Prize Biography",
+        "institution": "The Nobel Foundation",
+        "year": 2011,
+        "url": "https://www.nobelprize.org/prizes/peace/2011/johnson-sirleaf/biographical/"
+      }
+    ]
+  }
+]
