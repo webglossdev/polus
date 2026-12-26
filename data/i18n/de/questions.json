@@ -1,962 +1,1042 @@
 [
   {
     "id": "estrutura_01",
-    "text": "Regionale und lokale Regierungen sollten ihre eigenen Angelegenheiten ohne Einmischung der nationalen Regierung regeln."
+    "text": "Regionen und Städte sollten befugt sein, eigene lokale Gesetze zu erlassen, ohne auf die Genehmigung der nationalen Regierung zu warten."
   },
   {
     "id": "estrutura_02",
-    "text": "Im ganzen Land sollten dieselben Gesetze gelten, auch wenn seine Regionen etwas anderes vorziehen."
+    "text": "Grundlegende Zivil- und Strafgesetze sollten im gesamten Land identisch sein, selbst wenn eine Region andere Regeln bevorzugt."
   },
   {
     "id": "estrutura_03",
-    "text": "Gesetze zu lokalen Angelegenheiten sollten von den lokalen Regierungen gemacht werden."
+    "text": "Der Großteil der Steuereinnahmen sollte in der Stadt oder Region bleiben, in der sie erhoben werden, statt zunächst in die Hauptstadt zu fließen."
   },
   {
     "id": "estrutura_04",
-    "text": "Ich bevorzuge einen einheitlichen nationalen Lehrplan gegenüber Lehrplänen, die jede Region selbst festlegt."
+    "text": "Alle öffentlichen Schulen im Land sollten einem einzigen, von der Zentralregierung festgelegten Lehrplan folgen."
   },
   {
     "id": "estrutura_05",
-    "text": "Jeder Bundesstaat und jede Provinz sollte frei sein, sich eine eigene Verfassung zu geben, ohne Einmischung der nationalen Regierung."
+    "text": "Bundesländer oder Provinzen sollten das Recht haben, eine eigene regionale Verfassung zu verabschieden, sofern sie grundlegende Menschenrechte achten."
   },
   {
     "id": "estrutura_06",
-    "text": "Ich bevorzuge eine einheitliche nationale Polizei gegenüber mehreren autonomen regionalen Polizeikräften."
+    "text": "Eine einzige, einheitliche nationale Polizei funktioniert besser als getrennte regionale oder kommunale Polizeikräfte."
   },
   {
     "id": "estrutura_07",
-    "text": "Der Großteil der Steuereinnahmen sollte in der Region oder Gemeinde bleiben, in der er erhoben wurde."
+    "text": "Lokale Regierungen sollten selbst entscheiden, wie sie Gesundheits- und Infrastrukturhaushalte verteilen, ohne starre Vorgaben aus der Hauptstadt."
   },
   {
     "id": "estrutura_08",
-    "text": "Das öffentliche Gesundheitswesen sollte einheitlichen nationalen Richtlinien unter einer zentralen Behörde folgen."
+    "text": "Das nationale Parlament sollte befugt sein, regionale Gesetze aufzuheben, wann immer sie der nationalen Politik widersprechen."
   },
   {
     "id": "estrutura_09",
-    "text": "Regionen sollten das Recht haben, sich abzuspalten, wenn eine lokale Mehrheit dafür stimmt."
+    "text": "Städte und Regionen sollten frei über lokale Stadtplanung und Flächennutzungsgenehmigungen entscheiden können, auch wenn sie von nationalen Regeln abweichen."
   },
   {
     "id": "estrutura_10",
-    "text": "Regionale Steuern sollten nationalen Regeln folgen, um Steuerstreitigkeiten zwischen den Regionen zu vermeiden."
+    "text": "Die Zentralregierung sollte nahezu alle öffentlichen Einnahmen bündeln und die Mittel nach Bedarf an die Regionen verteilen."
   },
   {
     "id": "estrutura_11",
-    "text": "Indigene und traditionelle Völker sollten in ihren Gebieten frei nach ihren eigenen Regeln leben dürfen."
+    "text": "Regionale Selbstverwaltung und lokale Identität sollten politisch genauso viel Gewicht haben wie die nationale Einheit."
   },
   {
     "id": "estrutura_12",
-    "text": "Das Arbeitsrecht sollte in jeder Region gleich sein, ohne regionale Abweichungen."
+    "text": "Öffentliche Krankenhäuser und Gesundheitsnetze sollten nach einheitlichen Regeln direkt vom nationalen Gesundheitsministerium verwaltet werden."
   },
   {
     "id": "estrutura_13",
-    "text": "Gemeinden sollten eigene Gesetze erlassen können, auch wenn diese von den nationalen Gesetzen abweichen."
+    "text": "Wenn eine klare Mehrheit in einer Region in einem Referendum friedlich für die Unabhängigkeit stimmt, sollte das Land diese Entscheidung respektieren."
   },
   {
     "id": "estrutura_14",
-    "text": "Wenn sich ein regionaler und ein nationaler Regierungschef nicht einig sind, sollte der nationale Regierungschef das letzte Wort haben."
+    "text": "Eine starke nationale Regierung ist effizienter, als die Befugnisse auf mehrere regionale und lokale Ebenen aufzuteilen."
   },
   {
     "id": "estrutura_15",
-    "text": "Mein Land sollte ein Bund von Regionen mit weitreichender politischer Autonomie sein."
+    "text": "Kleinere oder bevölkerungsärmere Regionen sollten garantierte Sitze in einer zweiten Kammer erhalten, um die Macht größerer Regionen auszugleichen."
   },
   {
     "id": "estrutura_16",
-    "text": "Die nationale Regierung sollte regionale und lokale Gesetze aufheben können, die dem nationalen Interesse schaden."
+    "text": "Steuern auf Konsum, Unternehmen und Einkommen sollten landesweit einheitliche Sätze haben, ohne Steuerwettbewerb zwischen Regionen."
   },
   {
     "id": "estrutura_17",
-    "text": "Regionen mit einer starken kulturellen Identität sollten mehr politische Autonomie haben."
+    "text": "Lokale Vereinbarungen und regionale Gesetze zu internen Angelegenheiten sollten vor Ort mehr Gewicht haben als allgemeine Leitlinien aus der Hauptstadt."
   },
   {
     "id": "estrutura_18",
-    "text": "Eine Region sollte sich nicht abspalten dürfen, auch nicht mit Unterstützung ihrer lokalen Bevölkerung."
+    "text": "Die nationale Regierung sollte die regionale Verwaltung vorübergehend übernehmen können, wenn eine Region finanziell kollabiert oder nationales Recht bricht."
   },
   {
     "id": "estrutura_19",
-    "text": "Das öffentliche Bildungswesen sollte von den lokalen Regierungen statt von der nationalen Regierung verwaltet werden."
+    "text": "Städte und ländliche Gemeinden sollten ihre eigenen lokalen Satzungen und Bürgerentscheide ohne übergeordnete Genehmigung gestalten können."
   },
   {
     "id": "estrutura_20",
-    "text": "Regionale und lokale Regierungschefs sollten die Entscheidungen der Zentralregierung in lokalen Angelegenheiten umsetzen."
+    "text": "Wichtige Verkehrs-, Energie- und Telekommunikationsinfrastrukturen sollten zentral von der nationalen Regierung geplant werden."
   },
   {
     "id": "representacao_01",
-    "text": "Freie Wahlen müssen erhalten bleiben, auch wenn sie schlechte Regierungen hervorbringen."
+    "text": "Jeder, der befugt ist, Steuern und Gesetze festzulegen, sollte durch wettbewerbsorientierte Wahlen mit freier Opposition bestimmt werden."
   },
   {
     "id": "representacao_02",
-    "text": "In schweren Krisen sollte eine starke Führungspersönlichkeit regieren können, ohne vom Parlament abhängig zu sein."
+    "text": "In schweren Krisen sollte der Regierungschef per Dekret regieren dürfen, ohne auf die Zustimmung des Parlaments zu warten."
   },
   {
     "id": "representacao_03",
-    "text": "Die politische Opposition sollte das Recht haben, jede Regierung öffentlich zu kritisieren."
+    "text": "Wichtige Gesetze von nationaler Bedeutung sollten vor ihrem Inkrafttreten einer Volksabstimmung unterzogen werden."
   },
   {
     "id": "representacao_04",
-    "text": "Ich bevorzuge Entscheidungen durch eine kleine Gruppe von Führungspersonen gegenüber einer Macht, die auf mehrere Institutionen verteilt ist."
+    "text": "Ein Rat aus nicht gewählten Fachexperten würde das Land besser regieren als Politiker, die sich Volkswahlen stellen müssen."
   },
   {
     "id": "representacao_05",
-    "text": "Unabhängige Richter sollten Entscheidungen der Regierung aufheben können."
+    "text": "Oppositionsparteien und kritische Medien müssen rechtlich geschützt bleiben, auch wenn sie die Agenda einer gewählten Regierung behindern."
   },
   {
     "id": "representacao_06",
-    "text": "Für eine gute Führungspersönlichkeit sollte es keine Amtszeitbegrenzung geben."
+    "text": "Das Wahlrecht sollte auf Bürger beschränkt sein, die einen einfachen Staatsbürgerkundetest bestehen oder ein bestimmtes Bildungsniveau erreichen."
   },
   {
     "id": "representacao_07",
-    "text": "Das geheime und allgemeine Wahlrecht ist nicht verhandelbar, auch für schlecht informierte Wähler."
+    "text": "Wähler sollten das Recht haben, ein Abwahlverfahren einzuleiten, um einen gewählten Amtsträger vorzeitig abzusetzen, wenn er zentrale Versprechen bricht."
   },
   {
     "id": "representacao_08",
-    "text": "Eine effektive Führungspersönlichkeit sollte an der Macht bleiben können, ohne sich regelmäßigen Wahlen zu stellen."
+    "text": "Um die nationale Kontinuität über Parteienstreitigkeiten hinaus zu schützen, sollte das zeremonielle Staatsoberhaupt auf Lebenszeit oder durch Erbfolge amtieren."
   },
   {
     "id": "representacao_09",
-    "text": "Das Volk sollte Gesetze per Referendum aufheben können, ohne vom Parlament abhängig zu sein."
+    "text": "Strenge Amtszeitbegrenzungen sind notwendig, um zu verhindern, dass nationale Führungspersönlichkeiten unbegrenzt im höchsten Exekutivamt bleiben."
   },
   {
     "id": "representacao_10",
-    "text": "Führungspersonen sollten nach Kompetenz, Tradition oder Erbfolge bestimmt werden statt durch Volkswahl."
+    "text": "Eine langfristige nationale Strategie funktioniert unter einer starken, zentralisierten Führung besser als durch langwierige Verhandlungen zwischen vielen Parteien."
   },
   {
     "id": "representacao_11",
-    "text": "Wähler sollten einen schlechten Politiker vor dem Ende seiner Amtszeit abwählen können."
+    "text": "Unabhängige Gerichte sollten echte Macht haben, Exekutivmaßnahmen und Gesetze aufzuheben, die gegen die Verfassung verstoßen."
   },
   {
     "id": "representacao_12",
-    "text": "Ich würde ein autoritäres Regime der Demokratie vorziehen, wenn es die Entwicklung meines Landes beschleunigen würde."
+    "text": "Ein Land würde unter einer einzigen, geeinten nationalen Bewegung ohne ständigen Wettbewerb rivalisierender Parteien reibungsloser funktionieren."
   },
   {
     "id": "representacao_13",
-    "text": "Ich bevorzuge einen Machtwechsel zwischen Parteien gegenüber einer Gruppe, die jahrzehntelang regiert."
+    "text": "Bürger sollten über offene Versammlungen und öffentliche Abstimmungen direkt an der Festlegung lokaler Haushaltsprioritäten mitwirken."
   },
   {
     "id": "representacao_14",
-    "text": "Nach ihrer Qualifikation ausgewählte Fachleute sollten regieren, ohne vom Volk gewählt zu werden."
+    "text": "Regierungen sollten politische Parteien verbieten dürfen, deren Ideen den nationalen Zusammenhalt bedrohen."
   },
   {
     "id": "representacao_15",
-    "text": "Wer regiert, sollte die Zustimmung und Billigung der Menschen haben, die von seinen Entscheidungen betroffen sind."
+    "text": "Wahlregeln sollten sicherstellen, dass die Parlamentssitze den tatsächlichen Stimmenanteil jeder politischen Bewegung proportional widerspiegeln."
   },
   {
     "id": "representacao_16",
-    "text": "Nicht jeder Erwachsene sollte wählen dürfen; das Wahlrecht sollte eingeschränkt werden."
+    "text": "Der oberste Regierungschef sollte während seiner Amtszeit vor gewöhnlichen strafrechtlichen oder gerichtlichen Ermittlungen geschützt sein, um ungehindert regieren zu können."
   },
   {
     "id": "representacao_17",
-    "text": "Ich würde eine Gesellschaft, die von Volksversammlungen regiert wird, einer Gesellschaft mit politischen Führungspersonen vorziehen."
+    "text": "Unabhängige zivilgesellschaftliche Gruppen, Gewerkschaften und Vereine sollten garantierte Freiheit genießen, die Regierung zu kontrollieren und die öffentliche Debatte mitzugestalten."
   },
   {
     "id": "representacao_18",
-    "text": "Effizient zu regieren ist wichtiger, als der Opposition Raum zu garantieren."
+    "text": "Zerstrittene Demokratien fallen hinter disziplinierte autoritäre Staaten zurück, die entschlossen und geschlossen handeln können."
   },
   {
     "id": "representacao_19",
-    "text": "Selbst eine mit riesiger Mehrheit gewählte Regierung muss alle Rechte der Opposition respektieren."
+    "text": "Vollständige Transparenz öffentlicher Haushalte, Verträge und behördlicher Entscheidungen sollte verpflichtend sein, auch wenn sie die Regierung in Verlegenheit bringt."
   },
   {
     "id": "representacao_20",
-    "text": "Ich bevorzuge ein stabiles autoritäres Regime gegenüber einer instabilen Demokratie."
+    "text": "Regierungsführung funktioniert besser, wenn die eigentliche Auswahl der Führung von einer erfahrenen regierenden Elite statt durch Massenmehrheitsentscheidungen gesteuert wird."
   },
   {
     "id": "poder_01",
-    "text": "Gegen das Verbrechen in Gebieten, die von kriminellen Gruppen kontrolliert werden, sollten aggressive Polizeieinsätze durchgeführt werden."
+    "text": "Sicherheitskräfte sollten auf Straßen und öffentlichen Plätzen Gesichtserkennungskameras einsetzen dürfen, um Kriminalität zu verhindern."
   },
   {
     "id": "poder_02",
-    "text": "Der Cannabiskonsum von Erwachsenen sollte keine Straftat sein."
+    "text": "Digitale Nachrichten und Daten der Bürger sollten durch starke Verschlüsselung ohne eingebaute Hintertüren für die Polizei geschützt sein."
   },
   {
     "id": "poder_03",
-    "text": "Der Staat sollte digitale Unterhaltungen überwachen dürfen, um Verbrechen zu verhindern und zu bekämpfen."
+    "text": "Längere Haftstrafen mit weniger vorzeitigen Entlassungen senken die Kriminalität wirksamer als nachsichtige Rehabilitationsprogramme."
   },
   {
     "id": "poder_04",
-    "text": "Die Meinungsfreiheit sollte auch Meinungen schützen, die als beleidigend gelten."
+    "text": "Bürger sollten frei sein, öffentliche Institutionen, Führungspersonen und Gesetze scharf zu kritisieren, auch in harschen oder unpopulären Worten."
   },
   {
     "id": "poder_05",
-    "text": "Kameras mit Gesichtserkennung auf den Straßen sollten ausgebaut werden, um die Kriminalität zu senken."
+    "text": "Die Polizei sollte in Kriminalitätsschwerpunkten weitergehende Befugnisse zum Anhalten, Durchsuchen und Handeln haben, ohne auf langsame richterliche Anordnungen zu warten."
   },
   {
     "id": "poder_06",
-    "text": "Einvernehmliche Aktivitäten unter Erwachsenen wie Drogenkonsum, Glücksspiel und Sexarbeit sollten nicht kriminalisiert werden."
+    "text": "Polizei und Regierungen sollten niemals Websites oder Social-Media-Konten ohne vollständigen Gerichtsbeschluss und ordnungsgemäßes Verfahren sperren oder löschen."
   },
   {
     "id": "poder_07",
-    "text": "Der Staat sollte politische Parteien auflösen können, die die öffentliche Ordnung bedrohen."
+    "text": "Bei schweren öffentlichen Unruhen oder Gewaltwellen sollten Behörden vorübergehende Ausgangssperren verhängen können."
   },
   {
     "id": "poder_08",
-    "text": "Alle Drogen, einschließlich Kokain, sollten für Erwachsene legalisiert werden."
+    "text": "Der persönliche Besitz geringer Mengen Drogen sollte als Gesundheitsproblem und nicht als mit Haft strafbares Verbrechen behandelt werden."
   },
   {
     "id": "poder_09",
-    "text": "Der Zugang von Zivilpersonen zu Schusswaffen sollte gesetzlich stark eingeschränkt werden."
+    "text": "Der Staat sollte den privaten Waffenbesitz streng regulieren oder einschränken, um gewaltsame Todesfälle zu verringern."
   },
   {
     "id": "poder_10",
-    "text": "Erwachsene sollten zum persönlichen Schutz Schusswaffen zu Hause haben dürfen."
+    "text": "Menschen, die auf ein endgültiges Urteil warten, sollten auf freiem Fuß bleiben, sofern keine konkreten Beweise für Gewalt- oder Fluchtgefahr vorliegen."
   },
   {
     "id": "poder_11",
-    "text": "In ernsten Situationen sollte die Regierung eine Ausgangssperre verhängen dürfen."
+    "text": "Die Polizei sollte Proteste auflösen dürfen, die wichtige öffentliche Straßen blockieren, selbst wenn die Demonstranten gewaltfrei bleiben."
   },
   {
     "id": "poder_12",
-    "text": "Freiwillige Sterbehilfe sollte für Menschen legalisiert werden, die an einer unheilbaren Krankheit im Endstadium leiden."
+    "text": "Regierungen sollten weder Standortdaten von Mobiltelefonen noch Browserverläufe von Bürgern ohne Bezug zu einer Straftat sammeln oder speichern lassen."
   },
   {
     "id": "poder_13",
-    "text": "Impfungen sollten verpflichtend sein, auch gegen den Willen derer, die sie ablehnen."
+    "text": "Die Herabsetzung des Alters, ab dem Jugendliche bei schweren Gewaltverbrechen als Erwachsene angeklagt werden, sorgt für mehr Gerechtigkeit und Sicherheit."
   },
   {
     "id": "poder_14",
-    "text": "Der Staat sollte auf eine Verurteilung verzichten, wenn die Schuld ungewiss ist, auch wenn dadurch einige Schuldige freikommen."
+    "text": "Erwachsene sollten volle Freiheit über ihren privaten Lebensstil genießen, solange sie anderen keinen direkten körperlichen oder finanziellen Schaden zufügen."
   },
   {
     "id": "poder_15",
-    "text": "Die Todesstrafe sollte für Verbrechen wie Vergewaltigung und Mord eingeführt werden."
+    "text": "Polizisten, die gewalttätigen Verdächtigen gegenüberstehen, brauchen stärkeren rechtlichen Schutz, um bei unmittelbarer Konfrontation entschlossen tödliche Gewalt anzuwenden."
   },
   {
     "id": "poder_16",
-    "text": "Privates Verhalten zwischen einvernehmlich handelnden Erwachsenen sollte nicht kriminalisiert werden."
+    "text": "Regierungen sollten daran gehindert werden, Notstandsbefugnisse zu nutzen, um Grundrechte wie Freizügigkeit und private Kommunikation auszusetzen."
   },
   {
     "id": "poder_17",
-    "text": "Die Regierung sollte Konten sperren können, die falsche Informationen verbreiten."
+    "text": "Der Staat sollte ein einheitliches nationales biometrisches Register aller Einwohner führen, um Betrug zu bekämpfen und Ermittlungen zu beschleunigen."
   },
   {
     "id": "poder_18",
-    "text": "Die Regierung sollte Einkäufe über digitale Zahlungssysteme nicht nachverfolgen dürfen."
+    "text": "Beweismittel, die von der Polizei ohne gültigen Durchsuchungsbeschluss erlangt wurden, sollten vor Gericht stets ausgeschlossen werden, selbst wenn sie auf ein schweres Verbrechen hinweisen."
   },
   {
     "id": "poder_19",
-    "text": "Terrorverdächtige sollten ohne Gerichtsverfahren festgehalten werden, bis die Bedrohung vorüber ist."
+    "text": "Verurteilte, die Haftstrafen für schwere Verbrechen verbüßen, sollten während der Haft das Wahlrecht verlieren und arbeiten, um die Haftkosten mitzufinanzieren."
   },
   {
     "id": "poder_20",
-    "text": "Niemand sollte gezwungen werden, sein Handy für die Polizei zu entsperren."
+    "text": "Jeder Bürger sollte frei sein, anonym im Internet zu surfen und sich zu äußern, ohne einen staatlichen Ausweis mit Websites oder sozialen Netzwerken zu verknüpfen."
   },
   {
     "id": "imigracao_01",
-    "text": "Wer in ein Land einwandert, sollte die Sprache lernen und die örtlichen Sitten übernehmen."
+    "text": "Einwanderer, die eine dauerhafte Aufenthaltserlaubnis beantragen, sollten Grundkenntnisse der Landessprache und der lokalen Staatsbürgerkunde nachweisen."
   },
   {
     "id": "imigracao_02",
-    "text": "Eine multikulturelle Gesellschaft sollte im Alltag mehrere Sprachen annehmen."
+    "text": "Eine vielfältige Gesellschaft, in der unterschiedliche Kulturen nebeneinander leben, bereichert das Land mehr als das Streben nach kultureller Einheitlichkeit."
   },
   {
     "id": "imigracao_03",
-    "text": "Ich befürworte, die Grenzen für Einwanderung zu schließen, um die kulturelle Identität des Landes zu bewahren."
+    "text": "Ein Land hat das Recht, strenge jährliche Einwanderungsobergrenzen auf Grundlage der Kapazität seiner öffentlichen Dienste und seines Arbeitsmarktes festzulegen."
   },
   {
     "id": "imigracao_04",
-    "text": "Ein Land sollte Einwanderern erlauben, ihre Sitten zu behalten, auch wenn sie von den örtlichen abweichen."
+    "text": "Staaten sollten schnelle, zugängliche legale Wege schaffen, damit ausländische Arbeitskräfte sich rechtmäßig niederlassen und arbeiten können."
   },
   {
     "id": "imigracao_05",
-    "text": "Ein Land sollte Einwanderern, die die örtlichen Sitten ablehnen, die Einreise verweigern."
+    "text": "Menschen, die ohne rechtliche Genehmigung ins Land einreisen oder sich dort aufhalten, sollten nach einer zügigen rechtlichen Prüfung abgeschoben werden."
   },
   {
     "id": "imigracao_06",
-    "text": "Einwanderer sollten ihre Sitten nicht aufgeben müssen, um gut im Land leben zu können."
+    "text": "Nationale Grenzen sollten Flüchtlinge, die vor Krieg, Verfolgung oder schweren Klimakatastrophen fliehen, großzügig aufnehmen."
   },
   {
     "id": "imigracao_07",
-    "text": "Ich ziehe es vor, nationale Traditionen zu bewahren, statt auf fremde Sitten Rücksicht zu nehmen."
+    "text": "Einwanderer sollten ihre öffentlichen Gewohnheiten an die zivilen Normen und Gesetze des Gastlandes anpassen, statt besondere kulturelle Ausnahmen zu erwarten."
   },
   {
     "id": "imigracao_08",
-    "text": "Das Zusammenleben verschiedener Sprachen und Kulturen sollte in einem Land gefördert werden."
+    "text": "Öffentliche Schulen sollten in den ersten Jahren zweisprachige Unterstützung oder Übergangsklassen in der Herkunftssprache für Einwandererkinder anbieten."
   },
   {
     "id": "imigracao_09",
-    "text": "Das Land sollte Einwanderer aus Kulturen bevorzugen, die der eigenen ähneln."
+    "text": "Steuerfinanzierte Sozialleistungen sollten Staatsbürger und langfristig Ansässige bevorzugen und von Neuankömmlingen eine Wartezeit mit Arbeit oder Beiträgen verlangen."
   },
   {
     "id": "imigracao_10",
-    "text": "Von Einwanderern mitgebrachte Kulturen sollten einen Platz in der nationalen Identität eines Landes haben."
+    "text": "Jedes im Staatsgebiet geborene Kind sollte unabhängig vom Aufenthaltsstatus seiner Eltern automatisch die Staatsbürgerschaft erhalten."
   },
   {
     "id": "imigracao_11",
-    "text": "Menschen, die in ein Land einwandern, sollten verpflichtet werden, sich an die örtlichen Sitten anzupassen."
+    "text": "Ein Land hat das Recht, seine zentrale kulturelle Identität zu bewahren, indem es einen sehr raschen demografischen Wandel durch Einwanderung begrenzt."
   },
   {
     "id": "imigracao_12",
-    "text": "Mein Land sollte weiterhin Einwanderer aus Ländern aufnehmen, die schwere Krisen durchleben."
+    "text": "Regionale Abkommen sollten es Bürgern benachbarter Länder ermöglichen, über gemeinsame Grenzen hinweg frei zu leben, zu studieren und zu arbeiten."
   },
   {
     "id": "imigracao_13",
-    "text": "Die fließende Beherrschung der Hauptsprache des Landes sollte in der Einwanderungspolitik eine Priorität sein."
+    "text": "Der Erwerb der Staatsbürgerschaft sollte viele Jahre stabilen Aufenthalts und ein einwandfreies Führungszeugnis statt einer schnellen Einbürgerung erfordern."
   },
   {
     "id": "imigracao_14",
-    "text": "Einwanderer sollten nicht nach Sitten beurteilt werden, die ihrem Herkunftsland zugeschrieben werden."
+    "text": "Der Staat sollte Diskriminierung gegen Einwanderer aktiv bekämpfen und faire Einstellungen sowie öffentlichen Respekt für unterschiedliche Herkünfte sicherstellen."
   },
   {
     "id": "imigracao_15",
-    "text": "Viertel, deren eingewanderte Bewohner kulturell isoliert bleiben, schaffen Probleme für das Land."
+    "text": "Bevor Unternehmen Arbeitskräfte aus dem Ausland einstellen, sollten sie nachweisen müssen, dass sie die Stelle nicht mit bereits im Land lebenden Arbeitskräften besetzen konnten."
   },
   {
     "id": "imigracao_16",
-    "text": "Kinder von Einwanderern sollten in zweisprachigen Schulen auch in der Sprache ihrer Eltern lernen können."
+    "text": "Rechtmäßig und langfristig ansässige ausländische Bürger, die in einer Stadt leben und Steuern zahlen, sollten bei Kommunalwahlen mitwählen dürfen."
   },
   {
     "id": "imigracao_17",
-    "text": "Die Einwanderung sollte begrenzt werden, um die vorherrschende Kultur des Landes zu bewahren."
+    "text": "Physische und technologische Grenzsicherungen sollten durch strenge Patrouillen verstärkt werden, um alle unerlaubten Grenzübertritte zu unterbinden."
   },
   {
     "id": "imigracao_18",
-    "text": "Die Grenzen sollten für jeden friedlichen Menschen offen sein."
+    "text": "Gesetze zur Familienzusammenführung sollten es rechtmäßig Ansässigen erlauben, Ehepartner, Kinder und unterhaltsberechtigte Eltern ohne lange bürokratische Hürden nachzuholen."
   },
   {
     "id": "imigracao_19",
-    "text": "Einwanderer, die die örtlichen Sitten ablehnen, sollten das Recht verlieren, im Land zu bleiben."
+    "text": "Die Einwanderungspolitik sollte hochqualifizierte Fachkräfte bevorzugen, statt große Zuströme ohne berufliche Auswahl aufzunehmen."
   },
   {
     "id": "imigracao_20",
-    "text": "Ich bevorzuge eine Identität als Weltbürger gegenüber einer nationalen Identität."
+    "text": "Öffentliche Schulen, Museen und Rundfunkanstalten sollten die vielfältigen Geschichten, Akzente und Traditionen aller Gruppen in der Gesellschaft widerspiegeln."
   },
   {
-    "id": "diplomacia_01",
-    "text": "Ein Land sollte starke Streitkräfte unterhalten, um im Ausland Respekt zu genießen."
+    "id": "geopolitica_01",
+    "text": "Moderne, gut finanzierte Streitkräfte zu unterhalten, ist der zuverlässigste Weg, um ausländische Erpressung oder Angriffe abzuschrecken."
   },
   {
-    "id": "diplomacia_02",
-    "text": "Verhandlungen und Diplomatie müssen vor jeder militärischen Aktion ausgeschöpft werden."
+    "id": "geopolitica_02",
+    "text": "Regierungen sollten die Militärhaushalte schrittweise kürzen und diese Mittel in Gesundheit, Bildung und zivile Infrastruktur umschichten."
   },
   {
-    "id": "diplomacia_03",
-    "text": "Mein Land sollte Präventivschläge gegen Feinde führen können, die einen Angriff vorbereiten."
+    "id": "geopolitica_03",
+    "text": "Eine Wehrpflicht oder Verteidigungsausbildung für junge Erwachsene stärkt die nationale Einsatzbereitschaft und die zivile Widerstandsfähigkeit."
   },
   {
-    "id": "diplomacia_04",
-    "text": "Ich ziehe es vor, Krieg zu vermeiden, selbst wenn er meinem Land nützen könnte."
+    "id": "geopolitica_04",
+    "text": "Grenz- und strategische Streitigkeiten zwischen Staaten sollten ausschließlich durch diplomatische Vermittlung und friedliche Schiedsverfahren ohne militärische Drohungen gelöst werden."
   },
   {
-    "id": "diplomacia_05",
-    "text": "Mein Land sollte den Militärausgaben Vorrang geben, auch wenn andere Bereiche Mittel brauchen."
+    "id": "geopolitica_05",
+    "text": "Der Aufbau einer heimischen Verteidigungs- und Cybersicherheitsindustrie ist unerlässlich, um das Land in Krisen vor ausländischen Waffenembargos zu schützen."
   },
   {
-    "id": "diplomacia_06",
-    "text": "Das Land sollte diplomatische Abkommen anstreben, auch wenn es dafür Gegnern Zugeständnisse machen muss."
+    "id": "geopolitica_06",
+    "text": "Alle Staaten sollten überprüfbare Verträge zur nuklearen Abrüstung abschließen, die auf die vollständige Abschaffung von Atomwaffen abzielen."
   },
   {
-    "id": "diplomacia_07",
-    "text": "Mein Land sollte Atomwaffen entwickeln."
+    "id": "geopolitica_07",
+    "text": "Die Sicherung lebenswichtiger Seewege, strategischer Grenzen und eigener Staatsbürger im Ausland rechtfertigt bei Bedarf maritime Präsenz und rasches militärisches Eingreifen."
   },
   {
-    "id": "diplomacia_08",
-    "text": "Das Land sollte seine Militärausgaben senken."
+    "id": "geopolitica_08",
+    "text": "Waffenexporte in aktive Konfliktgebiete oder an autoritäre Regime sollten gesetzlich streng verboten sein."
   },
   {
-    "id": "diplomacia_09",
-    "text": "Der Wehrdienst sollte verpflichtend sein, um das Land auf einen Krieg vorzubereiten."
+    "id": "geopolitica_09",
+    "text": "Angesichts schwerwiegender Bedrohungen durch feindliche Rivalen sind begrenzte Präventivschläge und harte Sanktionen legitime Sicherheitsinstrumente."
   },
   {
-    "id": "diplomacia_10",
-    "text": "Abkommen zur Abrüstung sollten Vorrang vor dem Ausbau militärischer Arsenale haben."
+    "id": "geopolitica_10",
+    "text": "Investitionen in Diplomatie, humanitäre Hilfe und wissenschaftlichen Austausch verhindern Konflikte wirksamer als der Ausbau von Waffenarsenalen."
   },
   {
-    "id": "diplomacia_11",
-    "text": "Das Land sollte für seine Verteidigung der heimischen Waffenproduktion Vorrang geben."
+    "id": "geopolitica_11",
+    "text": "Verteidigungsausgaben, militärische Einsatzbereitschaft sowie Forschung und Entwicklung im Verteidigungsbereich sollten auch bei strenger Haushaltskonsolidierung vor Kürzungen geschützt sein."
   },
   {
-    "id": "diplomacia_12",
-    "text": "Keine politische oder ideologische Sache rechtfertigt es, einen Krieg zu beginnen."
+    "id": "geopolitica_12",
+    "text": "Autonome tödliche Waffensysteme, die militärische Ziele ohne maßgebliche menschliche Kontrolle auswählen und bekämpfen können, sollten durch einen internationalen Vertrag verboten werden."
   },
   {
-    "id": "diplomacia_13",
-    "text": "Der Staat sollte Spionage gegen andere Länder betreiben dürfen."
+    "id": "geopolitica_13",
+    "text": "Gesellschaftlicher Respekt vor den Streitkräften und eine Kultur der strategischen Vorsorge sollten einen prominenten Platz in der nationalen Identität einnehmen."
   },
   {
-    "id": "diplomacia_14",
-    "text": "Mein Land sollte internationale Gerichte für Kriegsverbrechen unterstützen, auch wenn Verbündete vor Gericht stehen."
+    "id": "geopolitica_14",
+    "text": "Bei jeder Militäroperation muss der strikte Schutz von Zivilisten und das humanitäre Völkerrecht Vorrang vor schnellen taktischen Erfolgen haben."
   },
   {
-    "id": "diplomacia_15",
-    "text": "Mein Land sollte tödliche autonome Waffen entwickeln."
+    "id": "geopolitica_15",
+    "text": "Nur die nachgewiesene Fähigkeit, jedem Angreifer verheerende militärische Kosten zuzufügen, sichert in der realen Welt dauerhaften Frieden."
   },
   {
-    "id": "diplomacia_16",
-    "text": "Mein Land sollte selbst mit feindseligen Regimen den Dialog suchen, bevor es mit militärischen Maßnahmen droht."
+    "id": "geopolitica_16",
+    "text": "Langfristiges Ziel der Menschheit sollte es sein, ständige offensive Armeen zugunsten ziviler Verteidigung und Friedensvermittlung schrittweise abzuschaffen."
   },
   {
-    "id": "diplomacia_17",
-    "text": "Mein Land sollte bereit sein, einen Krieg zu beginnen, wenn das seine lebenswichtigen Interessen sichert."
+    "id": "geopolitica_17",
+    "text": "Strategische Aufklärung, Satellitenverteidigung und aktive Cyberfähigkeiten sind entscheidend, um Rivalen abzuschrecken, bevor es zu kinetischen Angriffen kommt."
   },
   {
-    "id": "diplomacia_18",
-    "text": "Mein Land sollte seine Streitkräfte abschaffen."
+    "id": "geopolitica_18",
+    "text": "Krieg sollte als extremes politisches Versagen betrachtet werden: Waffengewalt ist allein zur Abwehr einer direkten Invasion des Staatsgebiets gerechtfertigt."
   },
   {
-    "id": "diplomacia_19",
-    "text": "Das Land sollte mit einer verheerenden militärischen Antwort drohen, um Angriffe abzuschrecken."
+    "id": "geopolitica_19",
+    "text": "Ein Land sollte verhältnismäßige, gut ausgebildete Verteidigungskräfte zur Abschreckung unterhalten und zugleich Wettrüsten sowie Angriffskriege ablehnen."
   },
   {
-    "id": "diplomacia_20",
-    "text": "Die Vereinten Nationen sollten vor jeder militärischen Aktion in Konflikten vermitteln können."
+    "id": "geopolitica_20",
+    "text": "Nationale Sicherheit funktioniert am besten durch aktive Diplomatie und überprüfbare Rüstungskontrollverträge, abgesichert durch eine bescheidene Verteidigungsreserve."
   },
   {
-    "id": "intervencao_01",
-    "text": "Kein Land hat das Recht, zu versuchen, die Regierung eines anderen Landes zu ändern."
+    "id": "soberania_01",
+    "text": "Kein internationaler Vertrag und kein supranationales Urteil sollte Gesetze außer Kraft setzen dürfen, die im Rahmen unserer Verfassung und unseres Parlaments erlassen wurden."
   },
   {
-    "id": "intervencao_02",
-    "text": "Mein Land sollte Druck auf andere Länder ausüben, wenn das nationale Interesse auf dem Spiel steht."
+    "id": "soberania_02",
+    "text": "Globale Herausforderungen wie Klimawandel, Pandemien und Steuerhinterziehung erfordern internationale Institutionen mit echter, verbindlicher Durchsetzungsmacht."
   },
   {
-    "id": "intervencao_03",
-    "text": "Mein Land sollte Militärbündnisse meiden, die es in Konflikte im Ausland hineinziehen könnten."
+    "id": "soberania_03",
+    "text": "Unser Land sollte eine unabhängige Außenpolitik verfolgen und eine automatische Ausrichtung an einem bestimmten Supermachtblock vermeiden."
   },
   {
-    "id": "intervencao_04",
-    "text": "Die Außenpolitik sollte dem Einfluss meines Landes auf seine Nachbarn Vorrang geben."
+    "id": "soberania_04",
+    "text": "Eine tiefe regionale Integration – mit gemeinsamen Märkten, einheitlichen Regulierungsstandards und koordinierter Mobilität – stärkt die Mitgliedstaaten."
   },
   {
-    "id": "intervencao_05",
-    "text": "Mein Land sollte keine Soldaten ins Ausland schicken, nicht einmal für Friedensmissionen."
+    "id": "soberania_05",
+    "text": "Kritische Infrastruktur – etwa Stromnetze, Telekommunikationsnetze, öffentliche Daten und Häfen – darf niemals unter die Kontrolle ausländischer Staaten oder Konzerne geraten."
   },
   {
-    "id": "intervencao_06",
-    "text": "Mein Land sollte diplomatischen Druck ausüben, um seine Interessen im Ausland zu verteidigen."
+    "id": "soberania_06",
+    "text": "Internationale Gerichte wie der Internationale Strafgerichtshof sollten unabhängig von der Staatsangehörigkeit verbindliche Zuständigkeit für schwere Verbrechen haben."
   },
   {
-    "id": "intervencao_07",
-    "text": "Mein Land sollte nicht militärisch eingreifen, nicht einmal, um einen Völkermord in einem Nachbarland zu stoppen."
+    "id": "soberania_07",
+    "text": "Öffentliche Steuereinnahmen sollten sich auf dringende innenpolitische Prioritäten konzentrieren, bevor internationale Organisationen oder Entwicklungshilfe finanziert werden."
   },
   {
-    "id": "intervencao_08",
-    "text": "Mein Land sollte Sanktionen verhängen dürfen, wenn seine Interessen bedroht sind."
+    "id": "soberania_08",
+    "text": "Eine stabile Weltordnung setzt voraus, dass Staaten im Gegenzug für verlässliche Regeln gemeinsame multilaterale Grenzen für einseitiges Handeln akzeptieren."
   },
   {
-    "id": "intervencao_09",
-    "text": "Konflikte zwischen Ländern sollten von internationalen Organisationen gelöst werden, nicht von Großmächten."
+    "id": "soberania_09",
+    "text": "Ein Staat sollte dauerhafte Militärpakte und verbindliche Verträge meiden, die ihn zwingen könnten, sich gegen seinen Willen an Sanktionen oder Einsätzen zu beteiligen."
   },
   {
-    "id": "intervencao_10",
-    "text": "Mein Land sollte in seiner Region die politische Führung übernehmen."
+    "id": "soberania_10",
+    "text": "Wenn ein Regime Massengräuel oder schwere Menschenrechtsverletzungen begeht, hat die internationale Gemeinschaft die Pflicht, koordinierten diplomatischen Druck und Sanktionen anzuwenden."
   },
   {
-    "id": "intervencao_11",
-    "text": "Mein Land sollte Blöcke meiden, die eine automatische Ausrichtung an anderen Mächten verlangen."
+    "id": "soberania_11",
+    "text": "Eine eigenständige nationale Währung und Geldpolitik zu bewahren, ist entscheidend; ein Land sollte sie niemals an eine supranationale Währungsunion abtreten."
   },
   {
-    "id": "intervencao_12",
-    "text": "Mein Land sollte die Regierungen der Nachbarländer beeinflussen, wenn das seine Sicherheit erhöht."
+    "id": "soberania_12",
+    "text": "Globale Gremien wie die Vereinten Nationen sollten reformiert werden, um repräsentativer zu werden und stärkere Befugnisse zur Friedenssicherung zu erhalten."
   },
   {
-    "id": "intervencao_13",
-    "text": "Jede Nation sollte ihre eigenen Probleme ohne Einmischung von außen lösen."
+    "id": "soberania_13",
+    "text": "Aus dem Ausland finanzierte NGOs und Lobbygruppen sollten strengen gesetzlichen Beschränkungen unterliegen, wenn sie sich an Wahlkämpfen oder der nationalen Politikgestaltung beteiligen."
   },
   {
-    "id": "intervencao_14",
-    "text": "Mein Land sollte bereit sein, militärische Gewalt einzusetzen, um seine Interessen in seiner Region zu schützen."
+    "id": "soberania_14",
+    "text": "Staaten sollten dauerhafte multilaterale Sicherheits- und Regulierungsbündnisse aufbauen, um gemeinsame Normen und Stabilität weltweit zu verteidigen."
   },
   {
-    "id": "intervencao_15",
-    "text": "Mein Land sollte keine Sanktionen gegen Länder verhängen, deren Regierungen es missbilligt."
+    "id": "soberania_15",
+    "text": "Letztlich muss eine Nation bereit sein, aus internationalen Verträgen auszutreten und einseitig zu handeln, wann immer lebenswichtige nationale Interessen auf dem Spiel stehen."
   },
   {
-    "id": "intervencao_16",
-    "text": "Kein internationaler Vertrag sollte mehr zählen als das nationale Interesse."
+    "id": "soberania_16",
+    "text": "Langfristig ist eine Entwicklung hin zu stärkerer supranationaler Regierungsführung – einschließlich demokratischer globaler Regeln für gemeinsame Existenzfragen – wünschenswert."
   },
   {
-    "id": "intervencao_17",
-    "text": "Mein Land sollte in Kriegen neutral bleiben, auch unter dem Druck von Verbündeten."
+    "id": "soberania_17",
+    "text": "Nationale Steuer-, Arbeits- und Umweltvorschriften sollten niemals durch Auflagen ausländischer Kreditgeber oder internationaler Blöcke diktiert werden."
   },
   {
-    "id": "intervencao_18",
-    "text": "Die Verteidigung nationaler Interessen sollte das Handeln meines Landes im Ausland leiten."
+    "id": "soberania_18",
+    "text": "Der verbindliche multilaterale Austausch strategischer Gesundheits- und Klimadaten sollte Vorrang vor nationalen Datenhoheitsregeln und Sicherheitsbeschränkungen haben."
   },
   {
-    "id": "intervencao_19",
-    "text": "Mein Land sollte keine Militärstützpunkte in anderen Ländern unterhalten."
+    "id": "soberania_19",
+    "text": "Ein Land sollte bei nützlichen Handels- und Umweltabkommen umfassend kooperieren, dabei aber die endgültige verfassungsrechtliche Prüfungsbefugnis seines Parlaments über externe Regeln bewahren."
   },
   {
-    "id": "intervencao_20",
-    "text": "Mein Land sollte Druck auf Nachbarregierungen ausüben, die seine Bürger bedrohen."
+    "id": "soberania_20",
+    "text": "Multilaterale Regeln sollten bei wirklich grenzüberschreitenden Themen wie Klima, Meeren und Handel streng gelten, während Kultur, Steuern und lokale Gesetze unter nationaler Souveränität bleiben."
   },
   {
     "id": "economia_01",
-    "text": "Ich befürworte eine Revolution, um die in den Händen weniger konzentrierte wirtschaftliche Macht umzuverteilen."
+    "text": "Menschen mit sehr hohen Einkommen und großen Vermögen sollten deutlich höhere Steuersätze zahlen als der Rest der Bevölkerung."
   },
   {
     "id": "economia_02",
-    "text": "Öffentliche Dienstleistungen sollten von privaten Unternehmen erbracht werden, wenn es Wettbewerb gibt."
+    "text": "Dienstleistungen wie Gesundheit, Bildung und Renten funktionieren effizienter, wenn sie von konkurrierenden privaten Anbietern erbracht werden."
   },
   {
     "id": "economia_03",
-    "text": "Als strategisch wichtig geltende Unternehmen sollten unter öffentlicher Kontrolle bleiben."
+    "text": "Der kostenlose Zugang zu öffentlicher Gesundheitsversorgung und Hochschulbildung sollte jedem Bürger über allgemeine Steuern garantiert werden."
   },
   {
     "id": "economia_04",
-    "text": "Die Gesundheitsversorgung sollte hauptsächlich durch private Unternehmen erbracht werden."
+    "text": "Staatsunternehmen in den Bereichen Energie, Banken, Verkehr und Telekommunikation sollten privatisiert werden, um die Effizienz zu steigern und Staatsausgaben zu begrenzen."
   },
   {
     "id": "economia_05",
-    "text": "Große Unternehmen sollten ihren Beschäftigten gehören statt privaten Eigentümern."
+    "text": "Der Staat hat die aktive Pflicht, die Kluft zwischen Arm und Reich durch Steuern und Sozialtransfers zu verringern."
   },
   {
     "id": "economia_06",
-    "text": "Straßen und Gefängnisse sollten von privaten Unternehmen betrieben werden dürfen."
+    "text": "Niedrigere Steuern für Unternehmen und Einzelpersonen schaffen mehr Wachstum und Wohlstand als der Ausbau staatlicher Ausgabenprogramme."
   },
   {
     "id": "economia_07",
-    "text": "Wenn der Markt die Armen ausschließt, sollte der Staat die Leistung direkt übernehmen."
+    "text": "Strategische natürliche Ressourcen und wesentliche Monopole wie Wasserversorgung, Stromnetze und Bodenschätze sollten in öffentlicher Hand bleiben."
   },
   {
     "id": "economia_08",
-    "text": "Das Familienerbe sollte vor einer Politik geschützt werden, die Vermögen umverteilt."
+    "text": "Jeder Arbeitnehmer sollte ein eigenes privates Altersvorsorgekonto aufbauen, statt sich hauptsächlich auf einen einzelnen staatlichen Rentenfonds zu verlassen."
   },
   {
     "id": "economia_09",
-    "text": "Gesundheit, Bildung und Wasser sollten nicht nach der Logik des Profits funktionieren."
+    "text": "Der Staat sollte bezahlbaren Wohnraum durch öffentlichen Wohnungsbau oder Mietschutz in teuren Städten sicherstellen."
   },
   {
     "id": "economia_10",
-    "text": "Steuern sollten freiwillig sein."
+    "text": "Steuern auf Erbschaften und lebenslang angesammeltes Vermögen sollten sehr niedrig gehalten oder ganz abgeschafft werden."
   },
   {
     "id": "economia_11",
-    "text": "Der Staat sollte jedem bedürftigen Bürger ein Mindesteinkommen garantieren."
+    "text": "Arbeitnehmergenossenschaften und gemeinschaftseigene Unternehmen verdienen öffentliche Unterstützung als faire Alternative zu großen Privatkonzernen."
   },
   {
     "id": "economia_12",
-    "text": "Die Unkündbarkeit von Staatsbediensteten sollte eingeschränkt oder abgeschafft werden."
+    "text": "Sozialhilfe sollte sich auf vorübergehende, zielgerichtete Unterstützung zur Rückkehr in bezahlte Arbeit konzentrieren statt auf breite Dauerleistungen."
   },
   {
     "id": "economia_13",
-    "text": "Der Staat sollte die Macht großer privater Unternehmen begrenzen."
+    "text": "Der öffentliche Sektor sollte groß genug sein, um kräftig in Grundlagenforschung, bezahlbaren öffentlichen Nahverkehr und umfassende soziale Absicherung zu investieren."
   },
   {
     "id": "economia_14",
-    "text": "Programme mit Geldleistungen sollten eine Höchstdauer haben."
+    "text": "Starke private Eigentumsrechte und individuelles freies Unternehmertum sind gerechtere und wirksamere Motoren des Wohlstands als kollektives Staatseigentum."
   },
   {
     "id": "economia_15",
-    "text": "Mein Land sollte große Landgüter durch eine Landreform umverteilen."
+    "text": "Öffentliche Entwicklungsbanken werden benötigt, um langfristige Infrastruktur und kleine Unternehmen zu finanzieren, die private Geschäftsbanken vernachlässigen."
   },
   {
     "id": "economia_16",
-    "text": "Arbeitnehmer sollten ihre Löhne direkt mit den Arbeitgebern aushandeln, ohne Gewerkschaften."
+    "text": "Regierungen sollten öffentliche Haushalte durch Ausgabenkürzungen ausgleichen, statt Steuern zur Deckung von Defiziten zu erhöhen."
   },
   {
     "id": "economia_17",
-    "text": "Öffentliche Banken sollten weiterhin die Entwicklung des Landes finanzieren."
+    "text": "Außerordentliche Zufallsgewinne aus Monopolen oder Energiekrisen sollten zusätzlich besteuert werden, um die Allgemeinheit zu unterstützen."
   },
   {
     "id": "economia_18",
-    "text": "Privateigentum muss respektiert werden, auch wenn es große Ungleichheit erzeugt."
+    "text": "Für öffentlich finanzierte Schulen und Gesundheitsversorgung sollten Bürger Gutscheine erhalten, mit denen sie frei unter privaten Anbietern wählen können."
   },
   {
     "id": "economia_19",
-    "text": "Ich ziehe es vor, Staatsunternehmen in öffentlicher Hand zu behalten, auch wenn sie zum Marktwert verkauft werden könnten."
+    "text": "Wesentliche netzgebundene Grundversorgungsleistungen – wie sauberes Wasser, Abwasserentsorgung und städtische U-Bahnen – sollten nicht gewinnorientiert privat betrieben werden."
   },
   {
     "id": "economia_20",
-    "text": "Private Unternehmen sollten bei der Verwaltung öffentlicher Dienstleistungen Vorrang haben."
+    "text": "Wirtschaftliche Ungleichheit ist akzeptabel, solange alle die gleichen gesetzlichen Rechte und faire Chancen zum Arbeiten und Gründen haben."
   },
   {
     "id": "controle_01",
-    "text": "Die Regierung sollte strategische Sektoren wie Energie, Wohnungsbau und Industrie planen."
+    "text": "Während akuter Versorgungs- oder Energiekrisen sollte die Regierung Preise für lebenswichtige Güter wie Grundnahrungsmittel, Wasser und Kraftstoff deckeln können."
   },
   {
     "id": "controle_02",
-    "text": "Preise und Löhne sollten vom Markt ohne staatliche Eingriffe festgelegt werden."
+    "text": "Preise, Löhne und Mieten werden durch freie Marktverhandlungen fairer ausgeglichen als durch staatliche Vorschriften oder Preislisten."
   },
   {
     "id": "controle_03",
-    "text": "Die Zentralbank sollte der gewählten Regierung gehorchen und nicht völlig unabhängig handeln."
+    "text": "Arbeitsgesetze sollten strenge Arbeitszeitgrenzen, einen starken Mindestlohn und verlässlichen Kündigungsschutz durchsetzen."
   },
   {
     "id": "controle_04",
-    "text": "Unternehmen sollten die Beschäftigungsbedingungen mit möglichst wenig staatlicher Einmischung festlegen."
+    "text": "Um Innovation und Unternehmensgründungen zu fördern, sollte der Staat Lizenzhürden und bürokratische Auflagen deutlich abbauen."
   },
   {
     "id": "controle_05",
-    "text": "Die Reichsten sollten mehr Steuern zahlen, um öffentliche Programme zu finanzieren."
+    "text": "Die Regierung sollte eine strategische Industriepolitik verfolgen, die Kredite und Anreize in vorrangige Zukunftsbranchen lenkt."
   },
   {
     "id": "controle_06",
-    "text": "Steuern sollten gesenkt werden, um das Wirtschaftswachstum anzukurbeln."
+    "text": "Die Zentralbank sollte die Zinssätze in voller technischer Unabhängigkeit festlegen, frei von politischem Druck gewählter Amtsträger."
   },
   {
     "id": "controle_07",
-    "text": "Der Staat sollte strategisch wichtige heimische Industrien subventionieren."
+    "text": "Fusionen großer Unternehmen, Banken und digitaler Plattformen müssen einer strengen staatlichen Prüfung unterzogen werden, um schädliche Monopole zu verhindern."
   },
   {
     "id": "controle_08",
-    "text": "Der Erhalt von Arbeitsplätzen sollte Vorrang vor Erhöhungen des Mindestlohns haben."
+    "text": "Unternehmen sollten Arbeitskräfte flexibel in Stunden-, Saison- oder Projektverträgen mit geringeren Lohnnebenkosten einstellen können, um mehr Arbeitsplätze zu schaffen."
   },
   {
     "id": "controle_09",
-    "text": "In schweren Krisen sollte die Regierung die Mieten einfrieren können."
+    "text": "Kurzfristiger spekulativer Finanzhandel sollte streng staatlich reguliert werden, um Blasen und Bankenkrisen zu verhindern."
   },
   {
     "id": "controle_10",
-    "text": "Die Regierung sollte keine Preise einfrieren, auch nicht in Zeiten hoher Inflation."
+    "text": "Löhne sollten direkt zwischen Arbeitgebern und lokalen Arbeitnehmern oder Gewerkschaften ausgehandelt werden, statt durch einheitliche gesetzliche Mindestlöhne festgelegt zu werden."
   },
   {
     "id": "controle_11",
-    "text": "Die Regierung sollte führende heimische Unternehmen in strategischen Sektoren auswählen und unterstützen."
+    "text": "Digitale Liefer-, Fahrdienst- und Marktplatzplattformen sollten strengen öffentlichen Regeln zu Gebühren, Arbeitsalgorithmen und Datenrechten unterliegen."
   },
   {
     "id": "controle_12",
-    "text": "Kryptowährungen wie Bitcoin sollten frei mit staatlichem Geld konkurrieren können."
+    "text": "Regierungen sollten vermeiden, große Privatunternehmen am Rande der Insolvenz mit öffentlichen Subventionen zu retten."
   },
   {
     "id": "controle_13",
-    "text": "Ich bevorzuge eine staatlich geplante Wirtschaft gegenüber einer freien Marktwirtschaft."
+    "text": "Der Staat sollte öffentliche Getreidereserven und landwirtschaftliche Planung unterhalten, um Grundnahrungsmittelversorgung und -preise zu stabilisieren."
   },
   {
     "id": "controle_14",
-    "text": "Der Staat sollte neue Regulierungen der Wirtschaftstätigkeit vermeiden."
+    "text": "Fahrdienste, Geschäfte und Dienstleister sollten ihre Preise, Öffnungszeiten und ihren Marktzugang frei festlegen können, ohne staatliche Lizenzquoten oder Tarifbehörden."
   },
   {
     "id": "controle_15",
-    "text": "In einer Rezession sollte die Regierung mehr ausgeben, um die Wirtschaft anzukurbeln, auch wenn die Schulden steigen."
+    "text": "Ein koordinierter mehrjähriger nationaler Wirtschaftsplan steuert die Entwicklung besser als unkoordinierte private Unternehmensentscheidungen allein."
   },
   {
     "id": "controle_16",
-    "text": "Die Zentralbank sollte die Zinsen festlegen, ohne die Zustimmung der Regierung zu benötigen."
+    "text": "Zinssätze für Kreditkarten und Darlehen sollten das tatsächliche Marktrisiko widerspiegeln, statt gesetzlichen Zinsobergrenzen zu unterliegen."
   },
   {
     "id": "controle_17",
-    "text": "Die Regierung sollte den Wechselkurs kontrollieren können, um die nationale Wirtschaft zu schützen."
+    "text": "Verbraucherschutzgesetze sollten strenge Produktstandards, verpflichtende Garantien und klare Kennzeichnungen durchsetzen, auch wenn sie die Endkundenpreise erhöhen."
   },
   {
     "id": "controle_18",
-    "text": "Die Zentralbank sollte abgeschafft werden, sodass Geld und Zinsen dem Markt überlassen bleiben."
+    "text": "Selbstregulierende Märkte, angetrieben von Wettbewerb und privaten Standards, korrigieren Probleme besser als staatliche Aufsichtsbehörden."
   },
   {
     "id": "controle_19",
-    "text": "Ich bevorzuge einen gesetzlichen Mindestlohn gegenüber freien Lohnverhandlungen."
+    "text": "Starke Gewerkschaften mit garantierten branchenweiten Tarifverhandlungsrechten sind unerlässlich, um die Löhne gesamtwirtschaftlich im Gleichgewicht zu halten."
   },
   {
     "id": "controle_20",
-    "text": "Menschen sollten ihr Geld ins Ausland überweisen können, ohne die Regierung um Erlaubnis zu fragen."
+    "text": "Freie Marktwirtschaften schaffen materiellen Fortschritt und persönliche Freiheit schneller als staatlich geplante Wirtschaften."
   },
   {
     "id": "comercio_01",
-    "text": "Heimische Industrien sollten, wann immer nötig, durch Zölle geschützt werden."
+    "text": "Das Land sollte höhere Einfuhrzölle auf ausländische Waren erheben, um heimische Fabriken und Arbeitsplätze zu schützen."
   },
   {
     "id": "comercio_02",
-    "text": "Zölle sollten auf fast null gesenkt werden, auch wenn einige heimische Industrien scheitern."
+    "text": "Umfassende Freihandelsabkommen, die Zölle auf null senken, kommen den meisten Bürgern durch niedrigere Preise und offene Exportmärkte zugute."
   },
   {
     "id": "comercio_03",
-    "text": "Ich ziehe es vor, Importe zu begrenzen, um Industriearbeitsplätze zu schützen, auch wenn die Preise steigen."
+    "text": "Kritische Güter – wie Grundnahrungsmittel, lebenswichtige Medikamente und Halbleiter – sollten im Inland hergestellt werden, selbst wenn dies teurer ist."
   },
   {
     "id": "comercio_04",
-    "text": "Mein Land sollte Freihandelsabkommen mit anderen Ländern anstreben."
+    "text": "Ausländische Unternehmen sollten unter exakt denselben Regeln wie heimische Firmen frei investieren, Fabriken bauen und inländische Unternehmen übernehmen dürfen."
   },
   {
     "id": "comercio_05",
-    "text": "Mein Land sollte alles, was es verbraucht, im Inland produzieren, auch wenn es dafür viel mehr bezahlen muss."
+    "text": "Öffentliche Aufträge und staatlich finanzierte Infrastruktur sollten im Inland hergestellte Waren verbindlich bevorzugen."
   },
   {
     "id": "comercio_06",
-    "text": "Ausländische Produkte sollten bei der Einfuhr ins Land auf wenige wirtschaftliche Beschränkungen stoßen."
+    "text": "Eine tiefe globale wirtschaftliche Integration ist der sicherste Weg zu gemeinsamem Wohlstand und verringert die Kriegsgefahr zwischen Nationen."
   },
   {
     "id": "comercio_07",
-    "text": "Die Regierung sollte Importe begrenzen, die die heimische Industrie und Arbeitsplätze bedrohen."
+    "text": "Heimische Unternehmen, die lokale Werke schließen, um Arbeitsplätze auf der Suche nach billigen Arbeitskräften ins Ausland zu verlagern, sollten mit zusätzlichen Steuerstrafen belegt werden."
   },
   {
     "id": "comercio_08",
-    "text": "Ich befürworte einen einzigen globalen Markt ohne wirtschaftliche Grenzen."
+    "text": "Kapital und Ersparnisse sollten ohne staatliche Kapitalverkehrskontrollen in Fremdwährungen frei über Grenzen hinweg fließen können."
   },
   {
     "id": "comercio_09",
-    "text": "Ausländischen Unternehmen sollte verboten werden, strategisch wichtige Unternehmen meines Landes zu kaufen."
+    "text": "Waren aus Ländern mit schwachen Umwelt- oder Arbeitsstandards sollten an der Grenze mit Abgaben belegt werden, statt zollfrei heimische Betriebe zu unterbieten."
   },
   {
     "id": "comercio_10",
-    "text": "Mein Land sollte die Handelsbeziehungen zu anderen Ländern vertiefen."
+    "text": "Staaten sollten mehr Handelsregeln und technische Produktstandards an gemeinsame internationale Gremien übertragen, um den Welthandel zu erleichtern."
   },
   {
     "id": "comercio_11",
-    "text": "Die heimische Lebensmittelproduktion sollte Vorrang vor billigen Importen haben."
+    "text": "Aufstrebende Industrien können im Inland ohne vorübergehenden Zollschutz gegen etablierte ausländische Großkonzerne nicht reifen."
   },
   {
     "id": "comercio_12",
-    "text": "Ich befürworte, es ausländischen Investoren leichter zu machen, in meinem Land zu investieren."
+    "text": "Verbraucher sollten Waren aus aller Welt frei online bestellen können, ohne zusätzliche Strafzölle zum Schutz inländischer Einzelhändler."
   },
   {
     "id": "comercio_13",
-    "text": "Bei Beschaffungen von Regierungen und Staatsunternehmen sollten heimische Unternehmen Vorrang haben."
+    "text": "Strategisches Ackerland und heimische Süßwasserrechte sollten nicht an ausländische Konzerne oder ausländische Staatsfonds verkauft werden."
   },
   {
     "id": "comercio_14",
-    "text": "Der Handel mit anderen Ländern sollte ausgeweitet werden, auch wenn das die wirtschaftliche Abhängigkeit erhöht."
+    "text": "Globale Lieferketten – bei denen jede Komponente dort gefertigt wird, wo Fachwissen und Effizienz am größten sind – liefern bessere und bezahlbarere Güter für alle."
   },
   {
     "id": "comercio_15",
-    "text": "Auf billige importierte Elektroautos sollten Zölle erhoben werden, um die heimischen Fabriken zu schützen."
+    "text": "Öffentliche Subventionen sollten heimische Landwirte und Hersteller unterstützen, damit das Land bei Grundgütern niemals allein von Importen abhängt."
   },
   {
     "id": "comercio_16",
-    "text": "Einfuhrzölle sollten gesenkt werden, auch wenn das die Staatseinnahmen verringert."
+    "text": "Nationale Sprache und Kultur bleiben in einer globalisierten Welt lebendig, ohne dass verbindliche Quoten ausländische Filme oder Musik einschränken müssen."
   },
   {
     "id": "comercio_17",
-    "text": "Strategische Lieferketten wie Medikamente und Chips sollten vor ausländischer Konkurrenz geschützt werden."
+    "text": "Der Schutz heimischer Produzenten durch Zölle gegen subventionierte ausländische Waren („Dumping“) verteidigt den fairen Wettbewerb."
   },
   {
     "id": "comercio_18",
-    "text": "Multinationale Konzerne sollten in meinem Land frei tätig sein dürfen, auch wenn sie heimische Firmen verdrängen."
+    "text": "In der Handelspolitik schneidet offene globale Wirtschaftskooperation durchweg besser ab als eine Politik nationaler wirtschaftlicher Selbstversorgung."
   },
   {
     "id": "comercio_19",
-    "text": "Ich bevorzuge wirtschaftliche Souveränität gegenüber niedrigen Supermarktpreisen."
+    "text": "Strategische Bürger-, Telekommunikations- und Finanzdaten sollten unter nationaler Gerichtsbarkeit gespeichert werden statt von nicht rechenschaftspflichtigen ausländischen Tech-Konzernen kontrolliert zu werden."
   },
   {
     "id": "comercio_20",
-    "text": "Die globale wirtschaftliche Integration sollte durch mehr Handel vertieft werden."
+    "text": "Einfuhrzölle auf ausländische Maschinen, Ersatzteile und industrielle Vorprodukte zu senken, ist der schnellste Weg, heimische Unternehmen weltweit wettbewerbsfähig zu machen."
   },
   {
     "id": "religiao_01",
-    "text": "Religion ist eine persönliche Angelegenheit und sollte die staatliche Politik nicht beeinflussen."
+    "text": "Der Staat sollte strikt säkular bleiben: Gesetze und Regierungspolitik dürfen sich ausschließlich auf zivile Gründe stützen, niemals auf religiöse Lehren."
   },
   {
     "id": "religiao_02",
-    "text": "Der Glaube sollte der Leitfaden für meine moralischen und politischen Entscheidungen sein."
+    "text": "Öffentliche Schulen sollten auf Wunsch der Familien freiwilligen Religionsunterricht oder spirituelle Unterweisung anbieten dürfen."
   },
   {
     "id": "religiao_03",
-    "text": "Gesetze sollten neutral sein und nicht den Werten irgendeiner Religion folgen."
+    "text": "Religiöse Institutionen sollten auf Immobilien und kommerzielle Einnahmen dieselben Steuern zahlen wie gewöhnliche zivile oder nicht-religiöse Einrichtungen."
   },
   {
     "id": "religiao_04",
-    "text": "Die Gesetze des Landes sollten die Werte der Mehrheitsreligion widerspiegeln."
+    "text": "Öffentliche Gesetze und das bürgerliche Leben sind stärker, wenn sie das religiöse Erbe und die traditionellen Moralprinzipien der Gesellschaft offen würdigen."
   },
   {
     "id": "religiao_05",
-    "text": "Kirchen und Tempel sollten Steuern zahlen wie jede andere Organisation."
+    "text": "Dauerhafte religiöse Symbole – wie Kreuze, heilige Schriften oder Ikonen – sollten aus Gerichtssälen, Parlamenten und öffentlichen Ämtern entfernt werden."
   },
   {
     "id": "religiao_06",
-    "text": "Religiöse Praxis sollte im Gemeinschaftsleben gefördert werden."
+    "text": "Religiöse Wohlfahrtsverbände, die Krankenhäuser, Schulen und Obdachlosenunterkünfte betreiben, sollten zu gleichen Bedingungen wie säkulare Organisationen Anspruch auf öffentliche Mittel haben."
   },
   {
     "id": "religiao_07",
-    "text": "Öffentliche Gebäude wie Schulen und Gerichte sollten keine religiösen Symbole zeigen."
+    "text": "Öffentliche Gesundheitsversorgung, wissenschaftliche Forschung und Gesundheitsaufklärung müssen ohne religiöse Vetos dem wissenschaftlichen Konsens folgen."
   },
   {
     "id": "religiao_08",
-    "text": "Mein Land sollte offiziell eine religiöse Identität annehmen."
+    "text": "Ärzte, Staatsbedienstete und konfessionell geführte Einrichtungen sollten umfassende Rechte auf Gewissensverweigerung haben, wenn staatliche Vorgaben mit ihren religiösen Überzeugungen kollidieren."
   },
   {
     "id": "religiao_09",
-    "text": "Politische Entscheidungen sollten nicht auf religiösen Überzeugungen beruhen."
+    "text": "Öffentlich finanzierte Schulen dürfen im Naturwissenschaftsunterricht niemals Kreationismus oder religiöse Dogmen als gleichwertig mit gesicherter Wissenschaft lehren."
   },
   {
     "id": "religiao_10",
-    "text": "Religiöse Traditionen sollten an künftige Generationen weitergegeben werden."
+    "text": "Religiöse Führer und Glaubensgemeinschaften spielen eine legitime öffentliche Rolle bei der Orientierung von Debatten über Gesetze, Sozialethik und nationale Prioritäten."
   },
   {
     "id": "religiao_11",
-    "text": "Ich bevorzuge eine Gesellschaft ohne Religion gegenüber einer religiösen."
+    "text": "Der Staat sollte keine Steuergelder verwenden, um Gehälter von Geistlichen in Parlamenten, Militärstützpunkten oder öffentlichen Behörden zu finanzieren."
   },
   {
     "id": "religiao_12",
-    "text": "Die Gesellschaft sollte dem religiösen Glauben mehr Raum geben."
+    "text": "Eine übermäßig säkularisierte Gesellschaft verliert ihr gemeinsames Gefühl für moralische Pflicht, familiäre Solidarität und Ehrfurcht vor dem Leben."
   },
   {
     "id": "religiao_13",
-    "text": "Religiöse Feiertage sollten keine gesetzlichen Feiertage sein."
+    "text": "Offizielle gesetzliche Feiertage sollten gemeinsame zivile und historische Meilensteine betonen und alle religiösen Kalender gleich behandeln."
   },
   {
     "id": "religiao_14",
-    "text": "Die Ehe sollte als religiöse Institution anerkannt werden."
+    "text": "Öffentliche Zeremonien und Rundfunkanstalten sollten respektvolle religiöse Ausdrucksformen offen willkommen heißen, statt Glauben aus dem öffentlichen Leben zu tilgen."
   },
   {
     "id": "religiao_15",
-    "text": "Das Wort „Gott“ sollte nicht in der Verfassung stehen."
+    "text": "Kritik oder Spott an religiösen Überzeugungen und heiligen Symbolen sollten niemals als besondere „Blasphemie“-Straftaten verfolgt werden."
   },
   {
     "id": "religiao_16",
-    "text": "Ich ziehe es vor, den Sinn meines Lebens im religiösen Glauben zu suchen."
+    "text": "Die staatsbürgerliche Identität und die zentralen Institutionen einer Nation dürfen sich legitimerweise von ihren prägenden religiösen Traditionen inspirieren lassen."
   },
   {
     "id": "religiao_17",
-    "text": "Religion sollte kein Teil der Erziehung kleiner Kinder sein."
+    "text": "Kein Richter, Gesetzgeber oder Amtsträger sollte sich jemals auf religiöse Gebote berufen dürfen, um verfassungsrechtlich garantierte Bürgerrechte zu verweigern."
   },
   {
     "id": "religiao_18",
-    "text": "Wenn ein Gesetz meinem religiösen Glauben widerspricht, sollte ich meinem Glauben folgen."
+    "text": "Anerkannte konfessionelle Schulen sollten Anspruch auf gleiche öffentliche Pro-Kopf-Finanzierung haben, solange sie die zentralen Unterrichtsfächer lehren."
   },
   {
     "id": "religiao_19",
-    "text": "Die öffentliche Moral sollte auf Prinzipien beruhen, die nicht vom Glauben an Gott abhängen."
+    "text": "Wachsende wissenschaftliche Bildung und bürgerliche Eigenständigkeit markieren einen positiven Rückgang des politischen Einflusses organisierter Religion."
   },
   {
     "id": "religiao_20",
-    "text": "Der Staat sollte den religiösen Glauben als Teil der nationalen Identität schützen."
+    "text": "In schwierigen Fragen der Bioethik, der Familie und der Menschenwürde sollte das öffentliche Recht beständige spirituelle Prinzipien und religiöse Traditionen respektieren."
   },
   {
     "id": "moral_01",
-    "text": "Gleichgeschlechtliche Paare sollten das gleiche Recht haben, Kinder zu adoptieren, wie andere Paare."
+    "text": "Gleichgeschlechtliche Paare sollten exakt die gleichen gesetzlichen Rechte auf standesamtliche Ehe und Adoption von Kindern haben wie gegengeschlechtliche Paare."
   },
   {
     "id": "moral_02",
-    "text": "Die traditionelle Familie sollte der Gesellschaft als Vorbild dienen."
+    "text": "Der Erhalt der traditionellen Familie und einer verantwortungsvollen elterlichen Autorität bleibt die sicherste Grundlage, um gefestigte Kinder großzuziehen."
   },
   {
     "id": "moral_03",
-    "text": "Die von jeder Person angegebene Geschlechtsidentität muss respektiert werden."
+    "text": "Frauen sollten rechtliche körperliche Selbstbestimmung besitzen, einschließlich eines sicheren legalen Zugangs zum Schwangerschaftsabbruch in der frühen Schwangerschaft."
   },
   {
     "id": "moral_04",
-    "text": "Ich bevorzuge einen schrittweisen kulturellen Wandel gegenüber einem schnellen."
+    "text": "Schneller sozialer Wandel, der langjährige Bräuche verwirft, verursacht oft mehr Orientierungslosigkeit und Entwurzelung als echten Fortschritt."
   },
   {
     "id": "moral_05",
-    "text": "Ich befürworte ethnische Quoten bei der Hochschulzulassung."
+    "text": "Die Regierung sollte aktiv die Gleichstellung von Frauen und Männern in Führungspositionen, bei der Bezahlung und in der gemeinsamen Familienarbeit fördern."
   },
   {
     "id": "moral_06",
-    "text": "Die Ehe sollte nur zwischen einem Mann und einer Frau anerkannt werden."
+    "text": "Öffentliche Schulen sollten sich strikt auf akademische Kernfächer und staatsbürgerliche Grundlagen konzentrieren und Sexualität sowie Moralwerte den Eltern überlassen."
   },
   {
     "id": "moral_07",
-    "text": "LGBT-Paare sollten in der Öffentlichkeit Zuneigung zeigen können wie jedes andere Paar."
+    "text": "Positive Fördermaßnahmen und gezielte Antidiskriminierungspolitik sind notwendig, um historische Benachteiligungen marginalisierter Gruppen auszugleichen."
   },
   {
     "id": "moral_08",
-    "text": "Ich lehne ethnische Quoten für Stellen im öffentlichen Dienst ab."
+    "text": "Die Gesellschaft gedeiht, wenn Bürger gemeinsame nationale Traditionen, historisches Erbe und bürgerliche Pflichten über extremen Individualismus stellen."
   },
   {
     "id": "moral_09",
-    "text": "Ich halte eine Abtreibung in der Frühphase der Schwangerschaft für moralisch vertretbar."
+    "text": "Urteilsfähige Erwachsene mit einer unheilbaren, unumkehrbaren Krankheit sollten das gesetzliche Recht haben, sich für schmerzfreie ärztlich assistierte Sterbehilfe zu entscheiden."
   },
   {
     "id": "moral_10",
-    "text": "Ich halte Abtreibung für moralisch falsch."
+    "text": "Klare traditionelle Normen zu öffentlichem Anstand sowie getrennte Räume und Kategorien für biologische Männer und Frauen haben einen realen Wert."
   },
   {
     "id": "moral_11",
-    "text": "Jugendliche sollten Unterricht über Geschlechtsidentität erhalten."
+    "text": "Reguliertes legales Cannabis für Erwachsene verkleinert den Schwarzmarkt und respektiert die persönliche Entscheidung, ohne anderen zu schaden."
   },
   {
     "id": "moral_12",
-    "text": "Die Sexualerziehung von Kindern sollte den Werten der Familie folgen, nicht denen der Schule."
+    "text": "Regierungen sollten stabile Ehen und höhere Geburtenraten aktiv fördern, um der alternden Bevölkerung entgegenzuwirken."
   },
   {
     "id": "moral_13",
-    "text": "Sexarbeit sollte als legitime Arbeit anerkannt werden."
+    "text": "Menschen, die ihre gesamte Haftstrafe verbüßt haben, verdienen einen echten Neuanfang ohne dauerhafte gesellschaftliche Stigmatisierung."
   },
   {
     "id": "moral_14",
-    "text": "Geschlechtsneutrale Sprache sollte von der Gesellschaft nicht übernommen werden."
+    "text": "Kunst, Filme und Schulmaterialien, die mit Steuergeldern finanziert werden, sollten grundlegende gesellschaftliche Anstandsnormen achten."
   },
   {
     "id": "moral_15",
-    "text": "Wir sollten aus Respekt vor Tieren den Fleischkonsum reduzieren."
+    "text": "Freiwillige Sexarbeit Erwachsener sollte entkriminalisiert werden, damit die Beteiligten Rechtssicherheit, Zugang zu Gesundheitsversorgung und polizeilichen Schutz vor Gewalt erhalten."
   },
   {
     "id": "moral_16",
-    "text": "Ich halte den Konsum von Pornografie für moralisch falsch."
+    "text": "Menschliches Leben verdient schon früh in der Schwangerschaft rechtlichen Schutz, außer wenn deren Fortsetzung das Leben der Mutter gefährdet."
   },
   {
     "id": "moral_17",
-    "text": "Offene Beziehungen und Polyamorie sollten ebenso respektiert werden wie die Ehe."
+    "text": "Erwachsene sollten ihren amtlichen Namen und ihren Geschlechtseintrag in Ausweisdokumenten einfach und ohne verpflichtende medizinische Operation ändern können."
   },
   {
     "id": "moral_18",
-    "text": "Die Sorge um die Familie sollte die wichtigste Priorität im Leben einer Frau sein."
+    "text": "Die moderne Kultur konzentriert sich zu sehr auf individuelle Rechte, ohne Disziplin, Respekt vor Älteren und persönliche Pflicht gleich stark zu gewichten."
   },
   {
     "id": "moral_19",
-    "text": "Nacktheit in Filmen, in der Kunst und an Stränden sollte nicht als anstößig gelten."
+    "text": "Veraltete Bräuche zu modernisieren und überlieferte soziale Barrieren abzubauen, macht die Gesellschaft für jede nachwachsende Generation gerechter und freier."
   },
   {
     "id": "moral_20",
-    "text": "Eltern sollten bei der moralischen Erziehung ihrer Kinder die letzte Instanz sein."
+    "text": "Das Gemeinwohl leidet, wenn moderner Konsumismus und moralischer Relativismus gefestigte Familien- und Nachbarschaftstraditionen verdrängen."
   },
   {
-    "id": "tecnologia_01",
-    "text": "Die Gesellschaft sollte technologischer Innovation und Industrialisierung Vorrang geben."
+    "id": "ecologia_01",
+    "text": "Naturnahe Wälder, wilde Flüsse und Biodiversitätsgebiete sollten gesetzlich streng vor Bergbau und schweren Bauprojekten geschützt werden, selbst wenn sich das kurzfristige Wachstum verlangsamt."
   },
   {
-    "id": "tecnologia_02",
-    "text": "Ich bevorzuge eine einfache, naturnahe Lebensweise gegenüber einem Leben voller Technologie."
+    "id": "ecologia_02",
+    "text": "Die Sicherung reichlicher, bezahlbarer Energie, industrieller Arbeitsplätze und rascher Armutsbekämpfung sollte Vorrang vor strengen Emissionsvorgaben haben."
   },
   {
-    "id": "tecnologia_03",
-    "text": "Wir sollten den Einsatz von KI und Automatisierung ausweiten, auch wenn dadurch viele Berufe verschwinden."
+    "id": "ecologia_03",
+    "text": "Industrielle Verschmutzung, CO₂-Emissionen und Umweltschäden sollten hoch besteuert werden, um den Übergang zu einer sauberen Wirtschaft zu beschleunigen."
   },
   {
-    "id": "tecnologia_04",
-    "text": "Technologien, die den menschlichen Körper, den Geist oder die Fortpflanzung verändern, sollten eingeschränkt werden."
+    "id": "ecologia_04",
+    "text": "Umweltgenehmigungsverfahren für Wohnungsbau, Stromnetze und Infrastruktur sollten gestrafft werden, um mehrjährige Projektverzögerungen zu beenden."
   },
   {
-    "id": "tecnologia_05",
-    "text": "Gentechnisch veränderte Nutzpflanzen sollten weiterhin entwickelt werden."
+    "id": "ecologia_05",
+    "text": "Wirtschaften sollten rasch aus fossilen Brennstoffen aussteigen und den weiteren Ausbau von Kohle und Öl stoppen, selbst wenn die Übergangskosten hoch sind."
   },
   {
-    "id": "tecnologia_06",
-    "text": "Der Einsatz von Pestiziden sollte verringert werden, auch wenn das die landwirtschaftliche Produktivität senkt."
+    "id": "ecologia_06",
+    "text": "Natürliche Ressourcen dienen in erster Linie der menschlichen Entwicklung: Minerale, Böden und Flüsse produktiv zu nutzen, ist völlig legitim."
   },
   {
-    "id": "tecnologia_07",
-    "text": "Bergbau sollte in geschützten Wäldern erlaubt sein, auch mit gewissen Umweltauswirkungen."
+    "id": "ecologia_07",
+    "text": "Tierschutz und Wildtierschutz sollten der Massentierhaltung und intensiven Landrodung strenge gesetzliche Grenzen setzen."
   },
   {
-    "id": "tecnologia_08",
-    "text": "Ich bevorzuge eine erhaltene Natur gegenüber beschleunigtem industriellem Wachstum."
+    "id": "ecologia_08",
+    "text": "Schwellen- und Entwicklungsländer sollten ihre Industrialisierung nicht strengen Klimaobergrenzen opfern, während sie noch grundlegende Infrastruktur aufbauen und Einkommen steigern."
   },
   {
-    "id": "tecnologia_09",
-    "text": "Die Genomeditierung beim Menschen sollte erlaubt sein, um Krankheiten vorzubeugen."
+    "id": "ecologia_09",
+    "text": "Eine Kreislaufwirtschaft – mit strikten Verboten geplanter Obsoleszenz, verpflichtendem Recycling und Einschränkungen für Einwegprodukte – sollte die Wegwerfproduktion ersetzen."
   },
   {
-    "id": "tecnologia_10",
-    "text": "Den Verbrauch natürlicher Ressourcen zu senken sollte im Kampf gegen die Erderwärmung Vorrang haben."
+    "id": "ecologia_10",
+    "text": "Kontinuierliche Wirtschaftsleistung und industrielles Wachstum – nicht Konsumbeschränkungen – schaffen den Wohlstand, der nötig ist, um sich langfristig eine sauberere Umwelt leisten zu können."
   },
   {
-    "id": "tecnologia_11",
-    "text": "Die Menschheit sollte in die Erforschung anderer Planeten investieren."
+    "id": "ecologia_11",
+    "text": "Städte sollten Flächen von privaten Autospuren zurückgewinnen, um Baumbestand, sauberen öffentlichen Nahverkehr und Grünflächen auszubauen."
   },
   {
-    "id": "tecnologia_12",
-    "text": "Bergbau in geschützten Wäldern sollte verboten werden, auch mit Technologie mit geringen Umweltauswirkungen."
+    "id": "ecologia_12",
+    "text": "Großflächige kommerzielle Landwirtschaft und ertragreiche Betriebsmittel sind entscheidend, um Nahrungsmittel für wachsende Städte reichlich und bezahlbar zu halten."
   },
   {
-    "id": "tecnologia_13",
-    "text": "Ich bevorzuge das Leben in Großstädten gegenüber dem Leben auf dem Land."
+    "id": "ecologia_13",
+    "text": "Die Gesellschaft muss wirtschaftliche Genügsamkeit annehmen – den gesamten Materialverbrauch bewusst verringern –, da eine begrenzte Biosphäre kein endloses Wachstum tragen kann."
   },
   {
-    "id": "tecnologia_14",
-    "text": "Die Genomeditierung von Embryonen zur Steigerung der Intelligenz sollte verboten werden."
+    "id": "ecologia_14",
+    "text": "Umweltpolitik sollte lebenswichtige Industrien niemals einschränken; Unternehmen sollten nur für nachgewiesene direkte Eigentumsschäden haften und nicht unter pauschalen Klimavorschriften stehen."
   },
   {
-    "id": "tecnologia_15",
-    "text": "Hirnimplantate zur Steigerung der geistigen Fähigkeiten gesunder Menschen sollten erlaubt sein."
+    "id": "ecologia_15",
+    "text": "Große Flüsse, Wälder und Ökosysteme sollten eigene gesetzliche Schutzrechte besitzen, die Projekte untersagen, welche ihre natürliche Regeneration zerstören."
   },
   {
-    "id": "tecnologia_16",
-    "text": "Ausgaben für die Weltraumforschung sollten weniger Vorrang haben als der Umweltschutz auf der Erde."
+    "id": "ecologia_16",
+    "text": "Der Abbau strategischer Mineralien – wie Kupfer, Lithium, Eisen und seltene Erden – sollte trotz lokaler Umweltbeeinträchtigungen nachdrücklich gefördert werden."
   },
   {
-    "id": "tecnologia_17",
-    "text": "Im Labor gezüchtetes Fleisch sollte einen Teil der Viehzucht ersetzen."
+    "id": "ecologia_17",
+    "text": "Öffentliche Subventionen für fossile Brennstoffe und stark entwaldende Aktivitäten sollten beendet und in die ökologische Wiederherstellung umgeleitet werden."
   },
   {
-    "id": "tecnologia_18",
-    "text": "Ich bevorzuge ein einfaches Leben auf dem Land gegenüber dem Leben in Großstädten."
+    "id": "ecologia_18",
+    "text": "Große Wasserkraftwerke, Erdgas und moderne steuerbare Wärmekraftwerke sind gerechtfertigt, wann immer sie für eine bezahlbare, unterbrechungsfreie Stromversorgung der Wirtschaft nötig sind."
   },
   {
-    "id": "tecnologia_19",
-    "text": "Im Kampf gegen die Erderwärmung ziehe ich technologische Lösungen einer Verringerung des Konsums vor."
+    "id": "ecologia_19",
+    "text": "Wirtschaftliche Entwicklung und Umweltschutz sollten durch verlässliche, verbindliche Stufenziele gemeinsam vorankommen, die Ökosysteme und stabile Lebensgrundlagen schützen."
   },
   {
-    "id": "tecnologia_20",
-    "text": "Ich lehne künstliche Implantate zur Steigerung der körperlichen Fähigkeiten gesunder Menschen ab."
+    "id": "ecologia_20",
+    "text": "Wir sollten produktives Wachstum mit saubererer Effizienz und verhältnismäßigen Umweltschutzmaßnahmen verbinden und abrupte Einschränkungen vermeiden, die die täglichen Lebenshaltungskosten stark erhöhen."
+  },
+  {
+    "id": "tecnociencia_01",
+    "text": "Regierungen sollten Investitionen und zügige Genehmigungen für künstliche Intelligenz und Robotik beschleunigen, um die menschliche Produktivität zu vervielfachen."
+  },
+  {
+    "id": "tecnociencia_02",
+    "text": "Leistungsstarke KI-Modelle sollten verpflichtende öffentliche Sicherheitsprüfungen und vorsorgliche Leitplanken durchlaufen, bevor sie auf den Markt gelangen."
+  },
+  {
+    "id": "tecnociencia_03",
+    "text": "Der Ausbau moderner Kernreaktoren mit hoher Energiedichte ist unverzichtbar, um im großen Maßstab reichlich und zuverlässig sauberen Strom bereitzustellen."
+  },
+  {
+    "id": "tecnociencia_04",
+    "text": "Die menschliche Bioethik und das Vorsorgeprinzip sollten technologische Eingriffe verbieten, die vererbbare menschliche DNA verändern."
+  },
+  {
+    "id": "tecnociencia_05",
+    "text": "Gentechnisch veränderte und mit CRISPR editierte Nutzpflanzen sind sichere, unverzichtbare Werkzeuge, um auf weniger Ackerfläche mehr Nahrungsmittel zu erzeugen."
+  },
+  {
+    "id": "tecnociencia_06",
+    "text": "Die rasche Verdrängung menschlicher Arbeitskräfte durch Automatisierung und Algorithmen sollte verlangsamt oder besteuert werden, um Arbeitsplätze und sozialen Zusammenhalt zu schützen."
+  },
+  {
+    "id": "tecnociencia_07",
+    "text": "Gentherapien, biogedruckte Organe und medizinische Spitzenforschung gegen Alterung und Erbkrankheiten sollten mutig gefördert werden."
+  },
+  {
+    "id": "tecnociencia_08",
+    "text": "Große digitale Plattformen, Empfehlungsalgorithmen und generative KI erfordern strenge öffentliche Leitplanken zum Schutz von Jugend, Privatsphäre und psychischer Gesundheit."
+  },
+  {
+    "id": "tecnociencia_09",
+    "text": "Große Energie- und Rohstoffengpässe werden vor allem durch technische Durchbrüche – wie Kernfusion, CO₂-Abscheidung und neuartige Materialien – wirksamer überwunden als durch regulatorische Produktionsbegrenzungen."
+  },
+  {
+    "id": "tecnociencia_10",
+    "text": "Hochriskante Spitzenexperimente – wie künstliche allgemeine Intelligenz oder die Verstärkung gefährlicher Krankheitserreger – sollten bis zum Nachweis ihrer Sicherheit strengen Moratorien unterliegen."
+  },
+  {
+    "id": "tecnociencia_11",
+    "text": "Raumfahrt und Grundlagenforschung verdienen eine stabile, substanzielle öffentliche Finanzierung, auch wenn alltägliche irdische Bedürfnisse weiterhin dringend sind."
+  },
+  {
+    "id": "tecnociencia_12",
+    "text": "Kritische Dienste – wie Krankenhäuser, Stromnetze, Verkehr und Banken – sollten niemals vollständig auf automatisierter Software ohne robuste manuelle menschliche Rückfalllösungen beruhen."
+  },
+  {
+    "id": "tecnociencia_13",
+    "text": "Einheitliche digitale Gesundheitsakten und klinische KI-Diagnostik sollten rasch ausgebaut werden, um Krankheiten früher zu erkennen und neue Heilmittel zu entdecken."
+  },
+  {
+    "id": "tecnociencia_14",
+    "text": "Technologie sollte ein externes Werkzeug im menschlichen Maßstab bleiben; nicht-therapeutische neuronale Implantate zur Leistungssteigerung und künstlicher Ersatz für menschliche Beziehungen überschreiten wesentliche ethische Grenzen."
+  },
+  {
+    "id": "tecnociencia_15",
+    "text": "Natürliche biologische Grenzen schrittweise durch sichere Technik zu überwinden – von neuronalen Prothesen bis zur kognitiven Wiederherstellung – ist ein legitimes menschliches Ziel."
+  },
+  {
+    "id": "tecnociencia_16",
+    "text": "Neue Industriechemikalien und Nanomaterialien sollten erst auf den Markt kommen, nachdem Hersteller ihre langfristige Sicherheit vorab nachgewiesen haben – niemals erst Jahrzehnte später nach ersten Schäden."
+  },
+  {
+    "id": "tecnociencia_17",
+    "text": "Wissenschaftliche Open-Source-Software und offene Spitzenmodelle sollten stark unterstützt werden, um Innovation breit zugänglich zu machen, statt Technologie hinter teuren Lizenzen zu verschließen."
+  },
+  {
+    "id": "tecnociencia_18",
+    "text": "Automatisierte KI-Entscheidungen bei Einstellungen, Kreditwürdigkeitsprüfungen und medizinischer Triage sollten vor breiter Einführung verpflichtenden ethischen Vorabprüfungen unterzogen werden und einer menschlichen Überprüfung unterliegen."
+  },
+  {
+    "id": "tecnociencia_19",
+    "text": "Wir sollten stark in medizinische Durchbrüche, fortschrittliche saubere Energie und nützliche Automatisierung investieren und zugleich agile Schutzmaßnahmen auf nachgewiesene schwere Schäden konzentrieren."
+  },
+  {
+    "id": "tecnociencia_20",
+    "text": "Technologie sollte stetig, aber überlegt voranschreiten und reale Auswirkungen auf Arbeitsplätze, Privatsphäre und Gesundheit abwägen, bevor sie unumkehrbar in großem Maßstab eingeführt wird."
   }
 ]

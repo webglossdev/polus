@@ -4,8 +4,9 @@ import { pickLocale } from '../../i18n/pickLocale';
 import {
   acceptConsent,
   CONSENT_CHANGED_EVENT,
-  declineConsentAndExit,
+  declineTelemetryLocalOnly,
   hasConsent,
+  isLocalOnlyMode,
   isPrivacyRoute,
   isTermsRoute
 } from '../../utils/consent';
@@ -17,101 +18,73 @@ interface ConsentModalProps {
 
 const CONSENT_COPY = {
   pt: {
-    declinedTag: 'ACESSO ENCERRADO',
-    declinedTitle: 'Você optou por não aceitar os termos de privacidade',
-    declinedBody: 'Nenhum dado pessoal, resultado ou telemetria foi gravado. Se quiser mudar de ideia e acessar o Polus, recarregue a página para responder ao aviso novamente.',
-    declinedBtn: 'Voltar ao site e decidir novamente',
     modalTitle: 'Polus · Privacidade & LGPD',
     code: 'LEI Nº 13.709/2018 · ART. 5º & 11º',
-    body: 'Opiniões políticas são dados sensíveis. Nada é coletado antes do seu aceite. Ao aceitar, salvamos resultados estatísticos anônimos do quiz, formato, tempo, dispositivo e região aproximada (sem nome, e-mail, CPF ou GPS).',
+    body: 'Opiniões políticas são dados sensíveis. Nada é coletado antes do seu aceite. Ao aceitar, salvamos estatísticas anônimas do quiz, formato, tempo, dispositivo e região aproximada (sem nome, e-mail, CPF ou GPS). Ao recusar, você usa o quiz localmente, sem telemetria ou armazenamento.',
     privacy: 'Política de Privacidade →',
     terms: 'Termos de Uso →',
-    decline: 'Recusar e sair',
+    decline: 'Continuar sem telemetria',
     accept: 'Aceitar e continuar'
   },
   en: {
-    declinedTag: 'ACCESS DECLINED',
-    declinedTitle: 'You declined privacy & telemetry consent',
-    declinedBody: 'No personal data, quiz result, or telemetry was saved. If you change your mind and wish to access Polus, reload this page to review the consent notice again.',
-    declinedBtn: 'Return & decide again',
     modalTitle: 'Polus · Privacy & LGPD',
     code: 'LGPD ART. 5, II · ART. 11, I',
-    body: 'Political opinions are sensitive data. Nothing is collected before your consent. By accepting, we save anonymous quiz statistics, format, time, device info, and approximate region (no name, email, or GPS).',
+    body: 'Political opinions are sensitive data. Nothing is collected before your consent. By accepting, we save anonymous quiz statistics, format, time, device info, and approximate region (no name, email, or GPS). Declining lets you use the quiz locally without telemetry or storage.',
     privacy: 'Privacy Policy →',
     terms: 'Terms of Use →',
-    decline: 'Decline & leave',
+    decline: 'Continue without telemetry',
     accept: 'Accept & continue'
   },
   es: {
-    declinedTag: 'ACCESO CERRADO',
-    declinedTitle: 'Decidiste no aceptar el aviso de privacidad',
-    declinedBody: 'No se guardaron datos personales, resultados ni telemetría. Si cambias de opinión y quieres acceder a Polus, recarga la página para responder de nuevo.',
-    declinedBtn: 'Volver al sitio y decidir de nuevo',
     modalTitle: 'Polus · Privacidad y LGPD',
     code: 'LGPD ART. 5, II · ART. 11, I',
-    body: 'Las opiniones políticas son datos sensibles. No se recopila nada antes de tu consentimiento. Al aceptar, guardamos estadísticas anónimas del test, formato, duración, dispositivo y región aproximada (sin nombre, correo ni GPS).',
+    body: 'Las opiniones políticas son datos sensibles. No se recopila nada antes de tu consentimiento. Al aceptar, guardamos estadísticas anónimas del test, formato, duración, dispositivo y región aproximada (sin nombre, correo ni GPS). Si rechazas, usas el test localmente, sin telemetría ni almacenamiento.',
     privacy: 'Política de Privacidad →',
     terms: 'Términos de Uso →',
-    decline: 'Rechazar y salir',
+    decline: 'Continuar sin telemetría',
     accept: 'Aceptar y continuar'
   },
   de: {
-    declinedTag: 'ZUGRIFF BEENDET',
-    declinedTitle: 'Du hast die Datenschutz- und Telemetrie-Einwilligung abgelehnt',
-    declinedBody: 'Es wurden keine personenbezogenen Daten, Testergebnisse oder Telemetrie gespeichert. Wenn du dich anders entscheidest, lade die Seite einfach neu.',
-    declinedBtn: 'Zurück zur Seite & neu entscheiden',
     modalTitle: 'Polus · Datenschutz & LGPD',
     code: 'LGPD ART. 5, II · ART. 11, I',
-    body: 'Politische Meinungen sind sensible Daten. Vor deiner Einwilligung wird nichts erfasst. Mit Zustimmung speichern wir anonyme Quiz-Statistiken, Format, Dauer, Gerät und ungefähre Region (ohne Name, E-Mail oder GPS).',
+    body: 'Politische Meinungen sind sensible Daten. Vor deiner Einwilligung wird nichts erfasst. Mit Zustimmung speichern wir anonyme Quiz-Statistiken, Format, Dauer, Gerät und ungefähre Region (ohne Name, E-Mail oder GPS). Wenn du ablehnst, nutzt du das Quiz lokal ohne Telemetrie oder Speicherung.',
     privacy: 'Datenschutzrichtlinie →',
     terms: 'Nutzungsbedingungen →',
-    decline: 'Ablehnen & verlassen',
+    decline: 'Ohne Telemetrie fortfahren',
     accept: 'Akzeptieren & fortfahren'
   },
   it: {
-    declinedTag: 'ACCESSO CHIUSO',
-    declinedTitle: 'Hai rifiutato il consenso su privacy e telemetria',
-    declinedBody: 'Nessun dato personale, risultato o telemetria è stato salvato. Se cambi idea e vuoi accedere a Polus, ricarica la pagina per rivedere l’informativa.',
-    declinedBtn: 'Torna al sito e decidi di nuovo',
     modalTitle: 'Polus · Privacy & LGPD',
     code: 'LGPD ART. 5, II · ART. 11, I',
-    body: 'Le opinioni politiche sono dati sensibili. Nulla viene raccolto prima del tuo consenso. Accettando, salviamo statistiche anonime del test, formato, durata, dispositivo e regione approssimativa (senza nome, e-mail o GPS).',
+    body: 'Le opinioni politiche sono dati sensibili. Nulla viene raccolto prima del tuo consenso. Accettando, salviamo statistiche anonime del test, formato, durata, dispositivo e regione approssimativa (senza nome, e-mail o GPS). Rifiutando, usi il test in locale, senza telemetria né archiviazione.',
     privacy: 'Informativa sulla Privacy →',
     terms: 'Termini d’Uso →',
-    decline: 'Rifiuta ed esci',
+    decline: 'Continua senza telemetria',
     accept: 'Accetta e continua'
   },
   ru: {
-    declinedTag: 'ДОСТУП ЗАКРЫТ',
-    declinedTitle: 'Вы отклонили согласие на приватность и телеметрию',
-    declinedBody: 'Никакие личные данные, результаты или телеметрия не сохранялись. Чтобы пересмотреть решение и открыть Polus, просто перезагрузите страницу.',
-    declinedBtn: 'Вернуться и выбрать снова',
     modalTitle: 'Polus · Приватность и LGPD',
     code: 'LGPD СТ. 5, II · СТ. 11, I',
-    body: 'Политические взгляды относятся к чувствительным данным. До вашего согласия ничего не собирается. При согласии сохраняется анонимная статистика теста, формат, время, устройство и примерный регион (без имени, почты и GPS).',
+    body: 'Политические взгляды относятся к чувствительным данным. До вашего согласия ничего не собирается. При согласии сохраняется анонимная статистика теста, формат, время, устройство и примерный регион (без имени, почты и GPS). При отказе вы можете пройти тест локально, без телеметрии и сохранения данных.',
     privacy: 'Политика конфиденциальности →',
     terms: 'Условия использования →',
-    decline: 'Отклонить и выйти',
+    decline: 'Продолжить без телеметрии',
     accept: 'Принять и продолжить'
   },
   fr: {
-    declinedTag: 'ACCÈS FERMÉ',
-    declinedTitle: 'Vous avez refusé le consentement de confidentialité',
-    declinedBody: 'Aucune donnée personnelle, aucun résultat ni télémétrie n’a été enregistré. Si vous changez d’avis pour accéder à Polus, rechargez simplement la page.',
-    declinedBtn: 'Revenir et décider à nouveau',
     modalTitle: 'Polus · Confidentialité & LGPD',
     code: 'LGPD ART. 5, II · ART. 11, I',
-    body: 'Les opinions politiques sont des données sensibles. Rien n’est collecté avant votre accord. En acceptant, nous enregistrons des statistiques anonymes du test, le format, la durée, l’appareil et la région approximative (sans nom, e-mail ni GPS).',
+    body: 'Les opinions politiques sont des données sensibles. Rien n’est collecté avant votre accord. En acceptant, nous enregistrons des statistiques anonymes du test, le format, la durée, l’appareil et la région approximative (sans nom, e-mail ni GPS). En refusant, vous utilisez le test localement, sans télémétrie ni stockage.',
     privacy: 'Politique de confidentialité →',
     terms: 'Conditions d’utilisation →',
-    decline: 'Refuser et quitter',
+    decline: 'Continuer sans télémétrie',
     accept: 'Accepter et continuer'
   }
 } as const;
 
 export function ConsentModal({ onOpenPrivacy }: ConsentModalProps) {
   const [consented, setConsented] = useState<boolean>(() => hasConsent());
-  const [exitedScreen, setExitedScreen] = useState(false);
+  const [localOnly, setLocalOnly] = useState<boolean>(() => isLocalOnlyMode());
   const [pathname, setPathname] = useState<string>(() =>
     typeof window !== 'undefined' ? window.location.pathname : '/'
   );
@@ -125,8 +98,8 @@ export function ConsentModal({ onOpenPrivacy }: ConsentModalProps) {
     const sync = () => {
       const ok = hasConsent();
       setConsented(ok);
+      setLocalOnly(isLocalOnlyMode());
       if (ok) {
-        setExitedScreen(false);
         trackConsentedSessionStart();
       }
     };
@@ -156,40 +129,19 @@ export function ConsentModal({ onOpenPrivacy }: ConsentModalProps) {
     };
   }, []);
 
-  if (exitedScreen) {
-    return (
-      <div className="e-consent-exited" role="status" aria-live="polite">
-        <div className="e-consent-card">
-          <p className="e-consent-tag">{c.declinedTag}</p>
-          <h2>{c.declinedTitle}</h2>
-          <p className="e-consent-desc">{c.declinedBody}</p>
-          <div className="e-consent-actions">
-            <button
-              type="button"
-              className="e-btn e-btn-primary"
-              onClick={() => window.location.reload()}
-            >
-              {c.declinedBtn}
-            </button>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
-  if (consented || onLegal) return null;
+  if (consented || localOnly || onLegal) return null;
 
   const handleAccept = () => {
     acceptConsent();
     setConsented(true);
-    setExitedScreen(false);
+    setLocalOnly(false);
     sendTelemetryEvent('consent_accepted');
     trackConsentedSessionStart();
   };
 
   const handleDecline = () => {
-    declineConsentAndExit();
-    setExitedScreen(true);
+    declineTelemetryLocalOnly();
+    setLocalOnly(true);
   };
 
   return (

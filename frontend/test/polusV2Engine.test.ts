@@ -5,10 +5,16 @@ import { AXIS_IDS, compatibility } from '../scripts/profile-match.mjs';
 import { ApiError } from '../src/services/apiError';
 import { getAxes, getLocalQuizPayload, localFetchCompare, localFetchCompareProfiles, localFetchPremiumReport, localFetchSharedResult, localSubmitResults, passesReligion, preloadLocaleData } from '../src/services/localEngine';
 import { fetchCompare, fetchCompareProfiles } from '../src/services/quizApi';
-import type { AnswerValue, SubmittedAnswer } from '../src/types/quiz';
+import type { AnswerValue, AxisResult, SubmittedAnswer } from '../src/types/quiz';
 import { initAdaptiveQuizPayload, selectNextAdaptiveQuestion } from '../src/utils/adaptiveSelector';
-import { computeAxisPosteriors } from '../src/utils/irtEngine';
+import {
+  computeAxisPosteriors,
+  expectedGradedFisherInfo,
+  gradedFisherInfo,
+  IRT_PARAM_MAP
+} from '../src/utils/irtEngine';
 import { midpoint } from '../src/utils/peopleCompare';
+import { computePsychologicalProfiles } from '../src/utils/psychometricsProfile';
 import { buildAnswerReview } from '../src/utils/answerReview';
 import {
   scoreVectorsPolusV2,
@@ -176,12 +182,16 @@ describe('Polus Engine v2.0 — Invariantes Científicas & Adaptativas', () => {
     expect(passesReligion(['islam', 'only'], 'catholic,protestant')).toBe(false);
   });
 
-  it('suporta idiomas secundários (es/ru) no motor local com corpus EN auditado e metadados traduzidos', async () => {
+  it('suporta idiomas secundários (es/ru) no motor local com corpus nativo de 260 questões e metadados traduzidos', async () => {
     await Promise.all([preloadLocaleData('es'), preloadLocaleData('ru')]);
 
     const esPayload = getLocalQuizPayload('short', 'es');
     const enPayload = getLocalQuizPayload('short', 'en');
-    expect(esPayload.questions[0].text).toBe(enPayload.questions[0].text);
+    const ruPayload = getLocalQuizPayload('short', 'ru');
+    expect(esPayload.questions).toHaveLength(260);
+    expect(esPayload.questions[0].text).not.toBe(enPayload.questions[0].text);
+    expect(ruPayload.questions).toHaveLength(260);
+    expect(/[\u0400-\u04FF]/.test(ruPayload.questions[0].text)).toBe(true);
     expect(esPayload.axes[0].label).toBe('Estructura');
     expect(getAxes('es')[0].label).toBe('Estructura');
     expect(getAxes('ru')[0].label).toBe('Структура');
@@ -251,5 +261,97 @@ describe('Polus Engine v2.0 — Invariantes Científicas & Adaptativas', () => {
     const item1 = review.items.find((it) => it.questionId === ecoQs[1].id);
     expect(item0?.impactPercent).toBe(50);
     expect(item1?.impactPercent).toBe(0);
+  });
+
+  it('gradedFisherInfo em item unfolding retorna valor estritamente positivo em theta === b (50)', () => {
+    const unfoldingParam = Array.from(IRT_PARAM_MAP.values()).find((p) => p.type === 'unfolding' && p.b === 50);
+    expect(unfoldingParam).toBeDefined();
+    if (!unfoldingParam) return;
+    const infoAtCenter = gradedFisherInfo(50, unfoldingParam, 0);
+    expect(Number.isFinite(infoAtCenter)).toBe(true);
+    expect(infoAtCenter).toBeGreaterThan(0);
+  });
+
+  it('expectedGradedFisherInfo retorna valores finitos e estritamente positivos', () => {
+    const unfoldingParam = Array.from(IRT_PARAM_MAP.values()).find((p) => p.type === 'unfolding');
+    const dominanceParam = Array.from(IRT_PARAM_MAP.values()).find((p) => p.type === 'dominance');
+    expect(unfoldingParam).toBeDefined();
+    expect(dominanceParam).toBeDefined();
+    if (!unfoldingParam || !dominanceParam) return;
+
+    const efiUnf = expectedGradedFisherInfo(50, 12, unfoldingParam, 0);
+    const efiDom = expectedGradedFisherInfo(65, 10, dominanceParam, 0.1);
+    expect(Number.isFinite(efiUnf)).toBe(true);
+    expect(efiUnf).toBeGreaterThan(0);
+    expect(Number.isFinite(efiDom)).toBe(true);
+    expect(efiDom).toBeGreaterThan(0);
+  });
+
+  it('atualização Bradley-Terry monotônica em trade-off não puxa extremista (~92%+) de volta para 78%', () => {
+    const ecoQs = getLocalQuizPayload('extreme', 'pt').questions.filter((q) => q.axisId === 'economia');
+    const answers: SubmittedAnswer[] = ecoQs.map((q) => ({
+      questionId: q.id,
+      answer: (q.agreePole === 'LEFT' ? 'STRONGLY_AGREE' : 'STRONGLY_DISAGREE') as AnswerValue
+    }));
+
+    const withoutTradeOff = computeAxisPosteriors(answers, [], ['economia']).posteriors.economia;
+    const withPositiveTradeOff = computeAxisPosteriors(
+      answers,
+      [{ dilemmaId: 'tradeoff_fiscal_welfare', optionId: 'A' }], // effects.economia = +10
+      ['economia']
+    ).posteriors.economia;
+
+    expect(withoutTradeOff.mean).toBeGreaterThanOrEqual(90);
+    expect(withPositiveTradeOff.mean).toBeGreaterThanOrEqual(withoutTradeOff.mean);
+  });
+
+  it('gate de veto suave é contínuo ao redor de oppProduct = -144', () => {
+    // uv = 98 (uv-50=48 >= 34), oppProduct = -144 ocorre exatamente em tv = 47.0 (gap = 51 > 42).
+    const u = Object.fromEntries(AXIS_IDS.map((id) => [id, id === 'economia' ? 98 : 50]));
+    const scores = [47.05, 47.0, 46.95].map((tv) =>
+      scoreVectorsPolusV2(u, { ...u, economia: tv }, AXIS_IDS)
+    );
+    expect(Math.abs(scores[0] - scores[1])).toBeLessThan(0.3);
+    expect(Math.abs(scores[1] - scores[2])).toBeLessThan(0.3);
+    expect(scores[0]).toBeGreaterThanOrEqual(scores[1]);
+    expect(scores[1]).toBeGreaterThanOrEqual(scores[2]);
+  });
+
+  it('computePsychologicalProfiles funciona com e sem answers (blend por item com >= 10 respostas)', () => {
+    const axisResults: AxisResult[] = AXIS_IDS.map((axisId) => ({
+      axisId,
+      label: axisId,
+      leftPole: 'L',
+      rightPole: 'R',
+      leftPercent: 50,
+      rightPercent: 50
+    }));
+
+    const withoutAnswers = computePsychologicalProfiles(axisResults, 'pt');
+    expect(withoutAnswers.moralFoundations.foundations).toHaveLength(6);
+    expect(withoutAnswers.dualProcess.rwaScore).toBeGreaterThanOrEqual(5);
+    expect(withoutAnswers.dualProcess.sdoScore).toBeGreaterThanOrEqual(5);
+
+    const payload = getLocalQuizPayload('short', 'pt');
+    const shortAnswers: SubmittedAnswer[] = payload.questions.slice(0, 8).map((q) => ({
+      questionId: q.id,
+      answer: 'STRONGLY_AGREE'
+    }));
+    const underThreshold = computePsychologicalProfiles(axisResults, 'pt', shortAnswers);
+    expect(underThreshold).toEqual(withoutAnswers);
+
+    const richAnswers: SubmittedAnswer[] = payload.questions.slice(0, 20).map((q) => ({
+      questionId: q.id,
+      answer: 'STRONGLY_AGREE'
+    }));
+    const withAnswers = computePsychologicalProfiles(axisResults, 'pt', richAnswers);
+    expect(withAnswers.moralFoundations.foundations).toHaveLength(6);
+    expect(Number.isFinite(withAnswers.dualProcess.rwaScore)).toBe(true);
+    expect(Number.isFinite(withAnswers.dualProcess.sdoScore)).toBe(true);
+    const anyDiff = withAnswers.moralFoundations.foundations.some(
+      (f, idx) => f.score !== withoutAnswers.moralFoundations.foundations[idx].score
+    ) || withAnswers.dualProcess.rwaScore !== withoutAnswers.dualProcess.rwaScore
+      || withAnswers.dualProcess.sdoScore !== withoutAnswers.dualProcess.sdoScore;
+    expect(anyDiff).toBe(true);
   });
 });

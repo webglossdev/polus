@@ -120,17 +120,14 @@ export function likertCategoryProb(
   return Math.max(1e-7, pGe(k) - pGe(k + 1));
 }
 
-/**
- * Informação de Fisher politômica exata de Samejima I_i(theta) para roteamento CAT.
- */
-export function gradedFisherInfo(theta: number, param: IrtItemParam, arsHat = 0): number {
+function pointFisherInfo(theta: number, param: IrtItemParam, arsHat = 0): number {
   let eta: number;
   let dEtaDTheta: number;
   if (param.type === 'unfolding') {
     const diff = theta - param.b;
-    const sign = diff === 0 ? 0 : diff > 0 ? 1 : -1;
+    const smoothSign = diff / Math.sqrt(diff * diff + 16);
     eta = -param.a * (Math.abs(diff) / GRM_SCALE) + UNFOLDING_PEAK + arsHat;
-    dEtaDTheta = -sign * (param.a / GRM_SCALE);
+    dEtaDTheta = -smoothSign * (param.a / GRM_SCALE);
   } else {
     const dir = param.agreePole === 'LEFT' ? theta - param.b : param.b - theta;
     const sign = param.agreePole === 'LEFT' ? 1 : -1;
@@ -152,6 +149,42 @@ export function gradedFisherInfo(theta: number, param: IrtItemParam, arsHat = 0)
     info += (dk * dk) / pk;
   }
   return info;
+}
+
+/**
+ * Informação de Fisher politômica exata de Samejima I_i(theta) para roteamento CAT.
+ */
+export function gradedFisherInfo(theta: number, param: IrtItemParam, arsHat = 0): number {
+  if (param.type === 'unfolding' && Math.abs(theta - param.b) < 1e-6) {
+    return 0.5 * (
+      pointFisherInfo(theta - 4, param, arsHat) +
+      pointFisherInfo(theta + 4, param, arsHat)
+    );
+  }
+  return pointFisherInfo(theta, param, arsHat);
+}
+
+const EFI_Z_POINTS = [-1.5, -0.75, 0, 0.75, 1.5] as const;
+const EFI_RAW_WEIGHTS = EFI_Z_POINTS.map((z) => Math.exp(-0.5 * z * z));
+const EFI_WEIGHT_SUM = EFI_RAW_WEIGHTS.reduce((a, b) => a + b, 0);
+const EFI_WEIGHTS = EFI_RAW_WEIGHTS.map((w) => w / EFI_WEIGHT_SUM);
+
+/**
+ * Informação de Fisher esperada ponderada pela distribuição posterior (quadratura de 5 pontos).
+ */
+export function expectedGradedFisherInfo(
+  mean: number,
+  sd: number,
+  param: IrtItemParam,
+  arsHat = 0
+): number {
+  const safeSd = Number.isFinite(sd) ? Math.max(0, sd) : 0;
+  let total = 0;
+  for (let i = 0; i < EFI_Z_POINTS.length; i++) {
+    const theta = clamp(mean + EFI_Z_POINTS[i] * safeSd, 0, 100);
+    total += EFI_WEIGHTS[i] * gradedFisherInfo(theta, param, arsHat);
+  }
+  return total;
 }
 
 /**
@@ -256,11 +289,16 @@ export function computeAxisPosteriors(
           lp[g] -= 0.14 * Math.pow((THETA_GRID[g] - 50) / 18, 2);
         }
       } else {
-        // Escolha direcional empurra log-verossimilhança monotonicamente para o polo escolhido
-        const target = delta > 0 ? 78 : 22;
+        // Escolha direcional Bradley–Terry monotônica: nunca puxa extremos de volta para 78/22
         const weight = Math.min(1, Math.abs(delta) / 10) * 0.45;
-        for (let g = 0; g < THETA_GRID.length; g++) {
-          lp[g] -= weight * Math.pow((THETA_GRID[g] - target) / 28, 2);
+        if (delta > 0) {
+          for (let g = 0; g < THETA_GRID.length; g++) {
+            lp[g] += weight * Math.log(sigmoid((THETA_GRID[g] - 50) / 18));
+          }
+        } else {
+          for (let g = 0; g < THETA_GRID.length; g++) {
+            lp[g] += weight * Math.log(sigmoid((50 - THETA_GRID[g]) / 18));
+          }
         }
       }
     }

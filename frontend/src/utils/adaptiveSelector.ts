@@ -6,7 +6,7 @@
  */
 
 import type { Question, QuizPayload, QuizVariant, SubmittedAnswer } from '../types/quiz';
-import { computeAxisPosteriors, gradedFisherInfo, IRT_PARAM_MAP } from './irtEngine';
+import { computeAxisPosteriors, expectedGradedFisherInfo, IRT_PARAM_MAP } from './irtEngine';
 
 export function getTargetCountForVariant(variant: QuizVariant, axisCount = 13, poolLength = 260): number {
   if (variant === 'extreme') return poolLength;
@@ -139,7 +139,7 @@ export function selectNextAdaptiveQuestion(params: {
   let bestInfo = -1;
   for (const q of candidates) {
     const p = IRT_PARAM_MAP.get(q.id);
-    const info = p ? gradedFisherInfo(post.mean, p, style.arsHat) : 0.1;
+    const info = p ? expectedGradedFisherInfo(post.mean, post.sd, p, style.arsHat) : 0.1;
     if (info > bestInfo) {
       bestInfo = info;
       bestQ = q;

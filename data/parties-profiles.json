@@ -204,15 +204,15 @@
       "representacao": 78,
       "poder": 46,
       "imigracao": 24,
-      "geopolitica": 35.4,
-      "soberania": 46,
+      "geopolitica": 32,
+      "soberania": 64,
       "economia": 63,
       "controle": 62,
       "comercio": 58,
       "religiao": 56,
       "moral": 66,
-      "ecologia": 53.7,
-      "tecnociencia": 52
+      "ecologia": 54,
+      "tecnociencia": 62
     }
   },
   {
@@ -258,15 +258,15 @@
       "representacao": 54,
       "poder": 68,
       "imigracao": 74,
-      "geopolitica": 67,
-      "soberania": 61.4,
+      "geopolitica": 64,
+      "soberania": 74,
       "economia": 44,
       "controle": 46,
       "comercio": 56,
       "religiao": 12,
       "moral": 10,
-      "ecologia": 27.6,
-      "tecnociencia": 66
+      "ecologia": 22,
+      "tecnociencia": 60
     }
   },
   {
@@ -294,15 +294,15 @@
       "representacao": 84,
       "poder": 30,
       "imigracao": 10,
-      "geopolitica": 26.6,
-      "soberania": 49.8,
+      "geopolitica": 22,
+      "soberania": 56,
       "economia": 78,
       "controle": 76,
       "comercio": 72,
       "religiao": 86,
       "moral": 90,
-      "ecologia": 73.9,
-      "tecnociencia": 32
+      "ecologia": 82,
+      "tecnociencia": 46
     }
   },
   {
@@ -330,14 +330,14 @@
       "representacao": 80,
       "poder": 58,
       "imigracao": 56,
-      "geopolitica": 44.7,
-      "soberania": 36.4,
+      "geopolitica": 36,
+      "soberania": 38,
       "economia": 16,
       "controle": 15,
       "comercio": 22,
       "religiao": 28,
       "moral": 22,
-      "ecologia": 27.1,
+      "ecologia": 40,
       "tecnociencia": 76
     }
   },
@@ -924,15 +924,15 @@
       "representacao": 89.4,
       "poder": 31.8,
       "imigracao": 20,
-      "geopolitica": 35.6,
-      "soberania": 43,
+      "geopolitica": 44,
+      "soberania": 18,
       "economia": 65.1,
       "controle": 65.2,
       "comercio": 35.3,
       "religiao": 78.6,
       "moral": 84.8,
-      "ecologia": 68.9,
-      "tecnociencia": 38.1
+      "ecologia": 89,
+      "tecnociencia": 36
     }
   },
   {

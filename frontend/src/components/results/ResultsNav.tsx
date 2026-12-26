@@ -3,8 +3,11 @@ import { t, type Lang } from '../../i18n';
 import { pickLocale } from '../../i18n/pickLocale';
 import { LockIcon } from './LockIcon';
 
+export type ResultsTab = 'overview' | 'psychometrics' | 'dossier';
+
 interface NavSectionDef {
   id: string;
+  tab?: ResultsTab;
   labels: Record<Lang, string>;
 }
 
@@ -14,30 +17,26 @@ const SECTIONS: NavSectionDef[] = [
     labels: { pt: 'Resumo', en: 'Summary', es: 'Resumen', de: 'Überblick', it: 'Sintesi', ru: 'Сводка', fr: 'Synthèse' }
   },
   {
-    id: 'eixos-resultado',
-    labels: { pt: 'Matriz 13D', en: '13D Matrix', es: 'Matriz 13D', de: '13D-Matrix', it: 'Matrice 13D', ru: 'Матрица 13D', fr: 'Matrice 13D' }
+    id: 'paises',
+    tab: 'overview',
+    labels: { pt: 'Afinidades', en: 'Matches', es: 'Afinidades', de: 'Treffer', it: 'Affinità', ru: 'Совпадения', fr: 'Affinités' }
   },
   {
     id: 'perfil-psicometrico',
+    tab: 'psychometrics',
     labels: { pt: 'Psicometria', en: 'Psychometrics', es: 'Psicometría', de: 'Psychometrie', it: 'Psicometria', ru: 'Психометрия', fr: 'Psychométrie' }
-  },
-  {
-    id: 'autopercepcao',
-    labels: { pt: 'Autopercepção', en: 'Self-Perception', es: 'Autopercepción', de: 'Selbstbild', it: 'Autopercezione', ru: 'Самооценка', fr: 'Autoperception' }
-  },
-  {
-    id: 'paises',
-    labels: { pt: 'Catálogos', en: 'Catalogs', es: 'Catálogos', de: 'Kataloge', it: 'Cataloghi', ru: 'Каталоги', fr: 'Catalogues' }
   }
 ];
 
 const REPORT_SECTION: NavSectionDef = {
   id: 'premium-eixos',
-  labels: { pt: 'Relatório', en: 'Report', es: 'Informe', de: 'Bericht', it: 'Report', ru: 'Отчёт', fr: 'Rapport' }
+  tab: 'dossier',
+  labels: { pt: 'Dossiê', en: 'Dossier', es: 'Dosier', de: 'Dossier', it: 'Dossier', ru: 'Досье', fr: 'Dossier' }
 };
 
 const ANSWERS_SECTION: NavSectionDef = {
   id: 'suas-respostas',
+  tab: 'dossier',
   labels: { pt: 'Respostas', en: 'Answers', es: 'Respuestas', de: 'Antworten', it: 'Risposte', ru: 'Ответы', fr: 'Réponses' }
 };
 
@@ -50,6 +49,8 @@ interface ResultsNavProps {
   premium?: boolean;
   /** Sem acesso: id do convite ao relatório. null o esconde. */
   premiumTarget?: string | null;
+  activeTab?: ResultsTab;
+  onSelectTab?: (tab: ResultsTab, targetId?: string) => void;
 }
 
 export function ResultsNav({
@@ -58,12 +59,14 @@ export function ResultsNav({
   hasParties: _hasParties = true,
   hasValues: _hasValues = true,
   premium = false,
-  premiumTarget = null
+  premiumTarget = null,
+  activeTab,
+  onSelectTab
 }: ResultsNavProps) {
   const reportEntry: NavSectionDef[] = premium
     ? [REPORT_SECTION]
     : premiumTarget !== null
-      ? [{ id: premiumTarget, labels: REPORT_SECTION.labels }]
+      ? [{ id: premiumTarget, tab: 'dossier', labels: REPORT_SECTION.labels }]
       : [];
   const sections: NavSectionDef[] = [...SECTIONS, ...reportEntry, ANSWERS_SECTION];
 
@@ -82,7 +85,7 @@ export function ResultsNav({
       let lastPresent = list[0];
       for (const id of list) {
         const element = document.getElementById(id);
-        if (!element) continue;
+        if (!element || element.closest('[hidden]')) continue;
         lastPresent = id;
         if (element.getBoundingClientRect().top <= line) current = id;
       }
@@ -104,7 +107,7 @@ export function ResultsNav({
       window.clearTimeout(late);
       if (frame) cancelAnimationFrame(frame);
     };
-  }, [idsKey]);
+  }, [idsKey, activeTab]);
 
   // Mantém a pílula ativa visível no trilho horizontal em telas estreitas sem rolar a página verticalmente.
   useEffect(() => {
@@ -117,16 +120,24 @@ export function ResultsNav({
     }
   }, [active]);
 
+  const handleClick = (event: React.MouseEvent<HTMLAnchorElement>, id: string, tab?: ResultsTab) => {
+    if (!onSelectTab || !tab) return;
+    event.preventDefault();
+    setActive(id);
+    onSelectTab(tab, id);
+  };
+
   return (
     <nav ref={navRef} className="e-res-subnav" aria-label={t.navOnThisPage}>
       <div ref={trackRef} className="e-wrap e-res-subnav-inner">
-        {sections.map(({ id, labels }, index) => {
+        {sections.map(({ id, tab, labels }, index) => {
           const isLocked = !premium && id === premiumTarget;
           const isActive = active === id;
           return (
             <a
               key={id}
               href={`#${id}`}
+              onClick={(event) => handleClick(event, id, tab)}
               className={[
                 'e-res-subnav-pill',
                 isActive ? 'e-on' : '',

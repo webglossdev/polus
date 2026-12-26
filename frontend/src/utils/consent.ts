@@ -37,6 +37,12 @@ const NON_ESSENTIAL_SESSION_KEYS = [
 
 const COOKIE_MAX_AGE_SECONDS = 180 * 24 * 60 * 60; // 180 dias
 
+let localOnlySession = false;
+
+export function isLocalOnlyMode(): boolean {
+  return localOnlySession;
+}
+
 function readCookie(name: string): string | null {
   if (typeof document === 'undefined' || !document.cookie) return null;
   const prefix = `${name}=`;
@@ -99,6 +105,7 @@ function emitConsentChange(): void {
 }
 
 export function acceptConsent(): ConsentRecord {
+  localOnlySession = false;
   const record: ConsentRecord = {
     status: 'accepted',
     version: CONSENT_VERSION,
@@ -157,6 +164,16 @@ export function clearNonEssentialStorage(): void {
 }
 
 export function revokeConsent(): void {
+  clearNonEssentialStorage();
+}
+
+/**
+ * Recusa telemetria mantendo a sessão atual em modo local-only (em memória).
+ * Limpa armazenamento/cookies não essenciais, não grava nenhuma marca de recusa
+ * e emite CONSENT_CHANGED_EVENT para dispensar a barra de consentimento.
+ */
+export function declineTelemetryLocalOnly(): void {
+  localOnlySession = true;
   clearNonEssentialStorage();
 }
 

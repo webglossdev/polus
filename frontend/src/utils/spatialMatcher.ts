@@ -22,31 +22,40 @@ const VETO_GAP_TOLERANCE = 42;
 const clamp = (v: number, min: number, max: number): number => Math.min(max, Math.max(min, v));
 const round1 = (v: number): number => Math.round(v * 10) / 10;
 
-// Calcula empiricamente a matriz de correlação encolhida de Ledoit–Wolf sobre todos os 1.587 vetores
+// Calcula empiricamente a matriz de correlação encolhida de Ledoit–Wolf com peso igual por catálogo (0.25 cada)
 function computeUniquenessWeights(): Map<string, number> {
-  const allVectors: Array<Record<string, number>> = [
-    ...(ideologyProfiles as Array<{ vector: Record<string, number> }>).map((x) => x.vector),
-    ...(partyProfiles as Array<{ vector: Record<string, number> }>).map((x) => x.vector),
-    ...(personalityProfiles as Array<{ vector: Record<string, number> }>).map((x) => x.vector),
-    ...(countryProfiles as Array<{ vector: Record<string, number> }>).map((x) => x.vector)
+  const groups: Array<Array<Record<string, number>>> = [
+    (ideologyProfiles as Array<{ vector: Record<string, number> }>).map((x) => x.vector),
+    (partyProfiles as Array<{ vector: Record<string, number> }>).map((x) => x.vector),
+    (personalityProfiles as Array<{ vector: Record<string, number> }>).map((x) => x.vector),
+    (countryProfiles as Array<{ vector: Record<string, number> }>).map((x) => x.vector)
   ];
 
+  const nonEmptyGroups = groups.filter((g) => g.length > 0);
+  const groupWeight = nonEmptyGroups.length > 0 ? 1 / nonEmptyGroups.length : 1;
+  const weightedEntries: Array<{ vector: Record<string, number>; w: number }> = [];
+  for (const group of nonEmptyGroups) {
+    const perItemW = groupWeight / group.length;
+    for (const vector of group) {
+      weightedEntries.push({ vector, w: perItemW });
+    }
+  }
+
   const d = AXIS_IDS_V2.length;
-  const n = Math.max(1, allVectors.length);
   const means = new Array<number>(d).fill(0);
-  for (const v of allVectors) {
-    for (let i = 0; i < d; i++) means[i] += (v[AXIS_IDS_V2[i]] ?? CENTER) / n;
+  for (const { vector, w } of weightedEntries) {
+    for (let i = 0; i < d; i++) means[i] += w * (vector[AXIS_IDS_V2[i]] ?? CENTER);
   }
 
   const vars = new Array<number>(d).fill(0);
   const cov = Array.from({ length: d }, () => new Array<number>(d).fill(0));
-  for (const v of allVectors) {
+  for (const { vector, w } of weightedEntries) {
     for (let i = 0; i < d; i++) {
-      const di = (v[AXIS_IDS_V2[i]] ?? CENTER) - means[i];
-      vars[i] += di * di;
+      const di = (vector[AXIS_IDS_V2[i]] ?? CENTER) - means[i];
+      vars[i] += w * di * di;
       for (let j = i; j < d; j++) {
-        const dj = (v[AXIS_IDS_V2[j]] ?? CENTER) - means[j];
-        cov[i][j] += di * dj;
+        const dj = (vector[AXIS_IDS_V2[j]] ?? CENTER) - means[j];
+        cov[i][j] += w * di * dj;
       }
     }
   }
@@ -151,10 +160,11 @@ export function scoreVectorsPolusV2(
     if (isExplicitVeto || userExtreme) {
       const oppProduct = (uv - CENTER) * (tv - CENTER);
       const gap = Math.abs(uv - tv);
-      if (oppProduct < VETO_OPPOSITE_THRESHOLD && gap > VETO_GAP_TOLERANCE) {
+      if (oppProduct < 0 && gap > VETO_GAP_TOLERANCE) {
+        const oppGate = clamp(-oppProduct / Math.abs(VETO_OPPOSITE_THRESHOLD), 0, 1);
         const kappa = isExplicitVeto ? 1.80 : 1.15;
         const excess = (gap - VETO_GAP_TOLERANCE) / 38;
-        vetoMultiplier *= Math.exp(-kappa * excess * excess);
+        vetoMultiplier *= Math.exp(-kappa * oppGate * excess * excess);
       }
     }
   }

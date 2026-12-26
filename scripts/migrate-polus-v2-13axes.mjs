@@ -151,18 +151,22 @@ const OVERRIDES = {
   ideology: {
     'ecologia-profunda': { ecologia: 97, tecnociencia: 14, soberania: 35 },
     'anarquismo-verde': { ecologia: 96, tecnociencia: 12, geopolitica: 4, soberania: 40 },
-    'socialismo-ecologico': { ecologia: 92, tecnociencia: 42 },
+    'ecossocialismo': { ecologia: 92, tecnociencia: 40 },
+    'anarcoprimitivismo': { ecologia: 96, tecnociencia: 4 },
+    'ecoautoritarismo': { ecologia: 84, tecnociencia: 26 },
+    'ecocapitalismo': { ecologia: 78, tecnociencia: 72 },
+    'ecoconservadorismo': { ecologia: 76, tecnociencia: 38, soberania: 62 },
+    'econacionalismo': { ecologia: 78, tecnociencia: 30, soberania: 76 },
+    'ecofascismo': { ecologia: 86, tecnociencia: 14, geopolitica: 76, soberania: 88 },
+    'centrismo-ambientalista': { ecologia: 74, tecnociencia: 50 },
+    'ambientalismo-malthusiano': { ecologia: 82, tecnociencia: 22 },
     'ambientalismo': { ecologia: 88, tecnociencia: 48, soberania: 28 },
     'liberalismo-verde': { ecologia: 82, tecnociencia: 66, soberania: 26 },
-    'conservadorismo-verde': { ecologia: 76, tecnociencia: 38, soberania: 62 },
     'bioconservadorismo': { ecologia: 62, tecnociencia: 10 },
-    'ludismo': { ecologia: 78, tecnociencia: 6 },
     'tecnocracia': { ecologia: 58, tecnociencia: 84, soberania: 32 },
     'tecnocracia-de-esquerda': { ecologia: 66, tecnociencia: 82 },
     'tecnocracia-de-direita': { ecologia: 34, tecnociencia: 88 },
     'aceleracionismo-de-direita': { ecologia: 22, tecnociencia: 96 },
-    'transumanismo': { ecologia: 52, tecnociencia: 98 },
-    'anarcotransumanismo': { ecologia: 58, tecnociencia: 96, soberania: 25 },
     'neoliberalismo': { ecologia: 38, tecnociencia: 76, soberania: 28 },
     'libertarianismo': { ecologia: 36, tecnociencia: 80, geopolitica: 18, soberania: 66 },
     'social-democracia': { ecologia: 76, tecnociencia: 62, soberania: 26 },
@@ -175,15 +179,14 @@ const OVERRIDES = {
   personality: {
     'ciro-gomes': { ecologia: 44, tecnociencia: 74, geopolitica: 55, soberania: 76 },
     'marina-silva': { moral: 45, ecologia: 92, tecnociencia: 34, geopolitica: 22, soberania: 34 },
-    'greta-thunberg': { ecologia: 97, tecnociencia: 32, geopolitica: 14, soberania: 16 },
-    'murray-bookchin': { ecologia: 94, tecnociencia: 56, geopolitica: 12, soberania: 35 },
+    'bookchin': { ecologia: 94, tecnociencia: 56, geopolitica: 12, soberania: 35 },
     'arne-naess': { ecologia: 98, tecnociencia: 16, geopolitica: 8, soberania: 26 },
     'elon-musk': { ecologia: 46, tecnociencia: 97, geopolitica: 52, soberania: 62 },
-    'emmanuel-macron': { ecologia: 68, tecnociencia: 78, geopolitica: 58, soberania: 18 },
+    'macron': { ecologia: 68, tecnociencia: 78, geopolitica: 58, soberania: 18 },
     'getulio-vargas': { ecologia: 28, tecnociencia: 66, geopolitica: 62, soberania: 84 },
     'milton-friedman': { ecologia: 32, tecnociencia: 74, geopolitica: 28, soberania: 32 },
-    'ludwig-von-mises': { ecologia: 30, tecnociencia: 76, geopolitica: 18, soberania: 48 },
-    'john-maynard-keynes': { ecologia: 46, tecnociencia: 64, geopolitica: 42, soberania: 26 }
+    'mises': { ecologia: 30, tecnociencia: 76, geopolitica: 18, soberania: 48 },
+    'keynes': { ecologia: 46, tecnociencia: 64, geopolitica: 42, soberania: 26 }
   },
   country: {
     brasil: { ecologia: 58, tecnociencia: 54, geopolitica: 29, soberania: 58 },
@@ -199,13 +202,11 @@ const OVERRIDES = {
     singapura: { ecologia: 62, tecnociencia: 94, geopolitica: 60, soberania: 54 }
   },
   party: {
-    pv: { ecologia: 84, tecnociencia: 52, geopolitica: 26, soberania: 32 },
-    rede: { ecologia: 90, tecnociencia: 48, geopolitica: 24, soberania: 30 },
-    psol: { ecologia: 82, tecnociencia: 46, geopolitica: 22, soberania: 56 },
-    novo: { ecologia: 40, tecnociencia: 76, geopolitica: 36, soberania: 38 },
-    pt: { ecologia: 54, tecnociencia: 62, geopolitica: 32, soberania: 64 },
-    pl: { ecologia: 22, tecnociencia: 60, geopolitica: 64, soberania: 74 },
-    'alianca-90-os-verdes': { ecologia: 89, tecnociencia: 36, geopolitica: 44, soberania: 18 },
+    'partido-socialismo-e-liberdade': { ecologia: 82, tecnociencia: 46, geopolitica: 22, soberania: 56 },
+    'partido-novo': { ecologia: 40, tecnociencia: 76, geopolitica: 36, soberania: 38 },
+    'partido-dos-trabalhadores': { ecologia: 54, tecnociencia: 62, geopolitica: 32, soberania: 64 },
+    'partido-liberal-brasil': { ecologia: 22, tecnociencia: 60, geopolitica: 64, soberania: 74 },
+    'verdes-alemanha': { ecologia: 89, tecnociencia: 36, geopolitica: 44, soberania: 18 },
     'partido-verde-reino-unido': { ecologia: 91, tecnociencia: 34, geopolitica: 18, soberania: 22 }
   }
 };
@@ -260,6 +261,13 @@ function convertVec12To13(v, kind, id) {
 function migrateProfilesAndEvidence(profileFile, evidenceFile, idKey, kind) {
   const profs = readJson(profileFile);
   const evs = readJson(evidenceFile);
+  const validIds = new Set(profs.map((p) => p[idKey]));
+  const unknownOverrideKeys = Object.keys(OVERRIDES[kind] ?? {}).filter((key) => !validIds.has(key));
+  if (unknownOverrideKeys.length > 0) {
+    throw new Error(
+      `Unknown OVERRIDES.${kind} key(s) not found in ${profileFile}: ${unknownOverrideKeys.join(', ')}`
+    );
+  }
   const newProfs = profs.map((p) => ({
     ...p,
     vector: convertVec12To13(p.vector, kind, p[idKey])

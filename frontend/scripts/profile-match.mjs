@@ -40,27 +40,35 @@ const round1 = (x) => Math.round(x * 10) / 10;
 const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
 
 function computeUniquenessWeights() {
-  const allVectors = [
-    ...readData('ideology-profiles.json').map((x) => x.vector),
-    ...readData('parties-profiles.json').map((x) => x.vector),
-    ...readData('personality-profiles.json').map((x) => x.vector),
-    ...readData('countries-profiles.json').map((x) => x.vector)
+  const groups = [
+    readData('ideology-profiles.json').map((x) => x.vector),
+    readData('parties-profiles.json').map((x) => x.vector),
+    readData('personality-profiles.json').map((x) => x.vector),
+    readData('countries-profiles.json').map((x) => x.vector)
   ];
+  const nonEmptyGroups = groups.filter((g) => g.length > 0);
+  const groupWeight = nonEmptyGroups.length > 0 ? 1 / nonEmptyGroups.length : 1;
+  const weightedEntries = [];
+  for (const group of nonEmptyGroups) {
+    const perItemW = groupWeight / group.length;
+    for (const vector of group) {
+      weightedEntries.push({ vector, w: perItemW });
+    }
+  }
   const d = AXIS_IDS.length;
-  const n = Math.max(1, allVectors.length);
   const means = new Array(d).fill(0);
-  for (const v of allVectors) {
-    for (let i = 0; i < d; i++) means[i] += (v?.[AXIS_IDS[i]] ?? CENTER) / n;
+  for (const { vector, w } of weightedEntries) {
+    for (let i = 0; i < d; i++) means[i] += w * (vector?.[AXIS_IDS[i]] ?? CENTER);
   }
   const vars = new Array(d).fill(0);
   const cov = Array.from({ length: d }, () => new Array(d).fill(0));
-  for (const v of allVectors) {
+  for (const { vector, w } of weightedEntries) {
     for (let i = 0; i < d; i++) {
-      const di = (v?.[AXIS_IDS[i]] ?? CENTER) - means[i];
-      vars[i] += di * di;
+      const di = (vector?.[AXIS_IDS[i]] ?? CENTER) - means[i];
+      vars[i] += w * di * di;
       for (let j = i; j < d; j++) {
-        const dj = (v?.[AXIS_IDS[j]] ?? CENTER) - means[j];
-        cov[i][j] += di * dj;
+        const dj = (vector?.[AXIS_IDS[j]] ?? CENTER) - means[j];
+        cov[i][j] += w * di * dj;
       }
     }
   }
@@ -119,9 +127,10 @@ export function compatibility(user, target, axisIds = AXIS_IDS) {
     if (Math.abs(uv - CENTER) >= 34) {
       const oppProduct = (uv - CENTER) * (tv - CENTER);
       const gap = Math.abs(uv - tv);
-      if (oppProduct < VETO_OPPOSITE_THRESHOLD && gap > VETO_GAP_TOLERANCE) {
+      if (oppProduct < 0 && gap > VETO_GAP_TOLERANCE) {
+        const oppGate = clamp(-oppProduct / Math.abs(VETO_OPPOSITE_THRESHOLD), 0, 1);
         const excess = (gap - VETO_GAP_TOLERANCE) / 38;
-        vetoMultiplier *= Math.exp(-1.15 * excess * excess);
+        vetoMultiplier *= Math.exp(-1.15 * oppGate * excess * excess);
       }
     }
   }

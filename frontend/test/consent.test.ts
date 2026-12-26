@@ -3,10 +3,13 @@ import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   acceptConsent,
+  CONSENT_CHANGED_EVENT,
   CONSENT_COOKIE,
   CONSENT_KEY,
   declineConsentAndExit,
+  declineTelemetryLocalOnly,
   hasConsent,
+  isLocalOnlyMode,
   isPrivacyRoute,
   isTermsRoute,
   revokeConsent
@@ -132,6 +135,37 @@ describe('LGPD consent manager', () => {
 
     saveNationalCountry('brasil');
     expect(env.ssMap.get(NATIONAL_SCOPE_SESSION_KEY)).toBeUndefined();
+  });
+
+  it('supports non-blocking local-only mode without writing cookies or storage', () => {
+    const env = installMockBrowser();
+    const events: string[] = [];
+    vi.stubGlobal('window', {
+      ...globalThis.window,
+      dispatchEvent: (e: Event) => {
+        events.push(e.type);
+        return true;
+      }
+    });
+
+    acceptConsent();
+    env.lsMap.set('12axes-progress', '{}');
+    env.lsMap.set('12axes:self-prediction', '{}');
+    env.ssMap.set('12axes:telemetry-session', 'abc');
+    events.length = 0;
+
+    declineTelemetryLocalOnly();
+    expect(hasConsent()).toBe(false);
+    expect(isLocalOnlyMode()).toBe(true);
+    expect(env.lsMap.size).toBe(0);
+    expect(env.ssMap.size).toBe(0);
+    expect(env.getCookieJar()).toBe('');
+    expect(events).toContain(CONSENT_CHANGED_EVENT);
+    expect(env.getReplacedWith()).toBeNull();
+
+    acceptConsent();
+    expect(isLocalOnlyMode()).toBe(false);
+    expect(hasConsent()).toBe(true);
   });
 });
 

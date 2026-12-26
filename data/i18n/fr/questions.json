@@ -1,962 +1,1042 @@
 [
   {
     "id": "estrutura_01",
-    "text": "Les gouvernements régionaux et locaux devraient décider de leurs propres affaires sans ingérence nationale."
+    "text": "Les régions et les villes devraient avoir le pouvoir d’adopter leurs propres lois locales sans attendre l’approbation du gouvernement national."
   },
   {
     "id": "estrutura_02",
-    "text": "Tout le pays devrait suivre les mêmes lois, même lorsque ses régions préfèrent le contraire."
+    "text": "Les principales lois civiles et pénales devraient être identiques dans tout le pays, même si une région préfère des règles différentes."
   },
   {
     "id": "estrutura_03",
-    "text": "Les lois sur les questions locales devraient être faites par les gouvernements locaux."
+    "text": "La majorité des recettes fiscales devrait rester dans la ville ou la région où elles sont collectées plutôt que de transiter d’abord par la capitale nationale."
   },
   {
     "id": "estrutura_04",
-    "text": "Je préfère un programme scolaire national unique à des programmes fixés par chaque région."
+    "text": "Toutes les écoles publiques du pays devraient suivre un programme unique fixé par le gouvernement central."
   },
   {
     "id": "estrutura_05",
-    "text": "Chaque État ou province devrait être libre de rédiger sa propre constitution, sans ingérence nationale."
+    "text": "Les États ou provinces devraient avoir le droit d’adopter leur propre constitution régionale, à condition de respecter les droits humains fondamentaux."
   },
   {
     "id": "estrutura_06",
-    "text": "Je préfère une police nationale unique à plusieurs forces régionales autonomes."
+    "text": "Une police nationale unique et unifiée fonctionne mieux que des forces de police régionales ou municipales séparées."
   },
   {
     "id": "estrutura_07",
-    "text": "La plus grande partie des recettes fiscales devrait rester dans la région ou la commune où elles ont été perçues."
+    "text": "Les gouvernements locaux devraient décider de l’allocation des budgets de santé et d’infrastructure sans règles rigides imposées par la capitale."
   },
   {
     "id": "estrutura_08",
-    "text": "La santé publique devrait suivre des directives nationales uniformes, sous une autorité centrale."
+    "text": "Le parlement national devrait pouvoir annuler des lois régionales lorsqu’elles entrent en conflit avec la politique nationale."
   },
   {
     "id": "estrutura_09",
-    "text": "Les régions devraient avoir le droit de faire sécession si une majorité locale le vote."
+    "text": "Les villes et les régions devraient être libres de fixer leurs règles d’urbanisme et permis de construire même si elles divergent des normes nationales."
   },
   {
     "id": "estrutura_10",
-    "text": "Les impôts régionaux devraient suivre des règles nationales pour éviter les conflits fiscaux entre régions."
+    "text": "Le gouvernement central devrait mutualiser la quasi-totalité des recettes publiques et répartir les budgets entre les régions selon les besoins."
   },
   {
     "id": "estrutura_11",
-    "text": "Les peuples autochtones et traditionnels devraient être libres de vivre selon leurs propres règles sur leurs terres."
+    "text": "L’autonomie régionale et l’identité locale devraient peser tout autant politiquement que l’unité nationale."
   },
   {
     "id": "estrutura_12",
-    "text": "Le droit du travail devrait être le même dans toutes les régions, sans variations régionales."
+    "text": "Les hôpitaux publics et les réseaux de santé devraient être gérés selon des règles unifiées directement par le ministère national de la santé."
   },
   {
     "id": "estrutura_13",
-    "text": "Les communes devraient pouvoir adopter leurs propres lois, même si elles diffèrent des lois nationales."
+    "text": "Si une majorité claire dans une région vote pacifiquement par référendum pour son indépendance, le pays devrait respecter ce choix."
   },
   {
     "id": "estrutura_14",
-    "text": "Quand un dirigeant régional et un dirigeant national sont en désaccord, le dirigeant national devrait avoir le dernier mot."
+    "text": "Disposer d’un gouvernement national fort est plus efficace que de diviser l’autorité entre plusieurs échelons régionaux et locaux."
   },
   {
     "id": "estrutura_15",
-    "text": "Mon pays devrait être une union de régions dotées d’une large autonomie politique."
+    "text": "Les régions plus petites ou moins peuplées devraient disposer de sièges garantis dans une chambre haute pour équilibrer le poids des grandes régions."
   },
   {
     "id": "estrutura_16",
-    "text": "Le gouvernement national devrait pouvoir annuler les lois régionales et locales qui nuisent à l’intérêt national."
+    "text": "Les impôts sur la consommation, les entreprises et les revenus devraient appliquer des taux nationaux uniformes sans concurrence fiscale entre régions."
   },
   {
     "id": "estrutura_17",
-    "text": "Les régions à forte identité culturelle devraient avoir davantage d’autonomie politique."
+    "text": "Les accords locaux et les lois régionales sur les affaires internes devraient primer localement sur les directives générales venues de la capitale."
   },
   {
     "id": "estrutura_18",
-    "text": "Une région ne devrait pas pouvoir faire sécession, même avec le soutien de sa population locale."
+    "text": "Le gouvernement national devrait pouvoir prendre temporairement le relais d’une administration régionale en cas de faillite financière ou de violation de la loi nationale."
   },
   {
     "id": "estrutura_19",
-    "text": "L’éducation publique devrait être gérée par les gouvernements locaux plutôt que par le gouvernement national."
+    "text": "Les villes et communes rurales devraient pouvoir rédiger librement leurs chartes locales et organiser des référendums sans autorisation supérieure."
   },
   {
     "id": "estrutura_20",
-    "text": "Les dirigeants régionaux et locaux devraient appliquer les décisions du gouvernement central sur les questions locales."
+    "text": "Les grandes infrastructures de transport, d’énergie et de télécommunications devraient être planifiées de façon centralisée par le gouvernement national."
   },
   {
     "id": "representacao_01",
-    "text": "Les élections libres doivent être maintenues même lorsqu’elles portent au pouvoir de mauvais gouvernements."
+    "text": "Toute personne détenant le pouvoir de fixer les impôts et les lois devrait être choisie par des élections compétitives avec une opposition libre."
   },
   {
     "id": "representacao_02",
-    "text": "Dans les crises graves, un chef fort devrait pouvoir gouverner sans dépendre du pouvoir législatif."
+    "text": "En période de crise grave, le chef du gouvernement devrait pouvoir gouverner par décret sans attendre l’approbation du parlement."
   },
   {
     "id": "representacao_03",
-    "text": "L’opposition politique devrait avoir le droit de critiquer publiquement n’importe quel gouvernement."
+    "text": "Les grandes lois d’importance nationale devraient être soumises à un référendum populaire avant d’entrer en vigueur."
   },
   {
     "id": "representacao_04",
-    "text": "Je préfère les décisions prises par un petit groupe de dirigeants à un pouvoir réparti entre plusieurs institutions."
+    "text": "Un conseil d’experts techniques non élus gouvernerait mieux le pays que des responsables politiques soumis au suffrage populaire."
   },
   {
     "id": "representacao_05",
-    "text": "Des juges indépendants devraient pouvoir annuler les décisions du gouvernement."
+    "text": "Les partis d’opposition et les médias critiques doivent rester légalement protégés même lorsqu’ils entravent le programme d’un gouvernement élu."
   },
   {
     "id": "representacao_06",
-    "text": "Il ne devrait pas y avoir de limite de mandats pour un bon dirigeant."
+    "text": "Le droit de vote devrait être réservé aux citoyens ayant réussi un test civique de base ou atteint un certain niveau d’études."
   },
   {
     "id": "representacao_07",
-    "text": "Le suffrage secret et universel n’est pas négociable, même pour des électeurs mal informés."
+    "text": "Les électeurs devraient pouvoir déclencher un vote de révocation pour démettre un élu en cours de mandat s’il rompt ses engagements essentiels."
   },
   {
     "id": "representacao_08",
-    "text": "Un dirigeant efficace devrait pouvoir rester au pouvoir sans affronter d’élections régulières."
+    "text": "Pour préserver la continuité nationale au-dessus des querelles partisanes, le chef d’État protocolaire devrait siéger à vie ou par succession héréditaire."
   },
   {
     "id": "representacao_09",
-    "text": "Le peuple devrait pouvoir abroger des lois par référendum, sans dépendre du pouvoir législatif."
+    "text": "Des limites strictes du nombre de mandats sont nécessaires pour empêcher les dirigeants nationaux de se maintenir indéfiniment à la tête de l’exécutif."
   },
   {
     "id": "representacao_10",
-    "text": "Les dirigeants devraient être choisis pour leur compétence, par tradition ou par succession plutôt qu’au suffrage populaire."
+    "text": "Une stratégie nationale de long terme fonctionne mieux avec un leadership fort et centralisé qu’avec de lents compromis entre de nombreux partis."
   },
   {
     "id": "representacao_11",
-    "text": "Les électeurs devraient pouvoir révoquer un mauvais élu avant la fin de son mandat."
+    "text": "Des tribunaux indépendants devraient avoir le pouvoir réel d’annuler des décisions exécutives et des lois contraires à la Constitution."
   },
   {
     "id": "representacao_12",
-    "text": "Je préférerais un régime autoritaire à la démocratie s’il accélérait le développement de mon pays."
+    "text": "Un pays fonctionnerait plus sereinement sous un mouvement national unique et unifié sans la rivalité permanente de partis concurrents."
   },
   {
     "id": "representacao_13",
-    "text": "Je préfère l’alternance du pouvoir entre partis à un groupe qui gouverne pendant des décennies."
+    "text": "Les citoyens devraient participer directement aux choix des priorités budgétaires locales par le biais d’assemblées ouvertes et de votes publics."
   },
   {
     "id": "representacao_14",
-    "text": "Des experts choisis pour leurs qualifications devraient gouverner sans être élus par le public."
+    "text": "Les gouvernements devraient pouvoir interdire les partis politiques dont les idées menacent la cohésion nationale."
   },
   {
     "id": "representacao_15",
-    "text": "Ceux qui gouvernent devraient avoir le consentement et l’approbation des personnes concernées par leurs décisions."
+    "text": "Les règles électorales devraient garantir que les sièges au parlement reflètent proportionnellement la part réelle des voix de chaque courant politique."
   },
   {
     "id": "representacao_16",
-    "text": "Tous les adultes ne devraient pas avoir le droit de vote ; le vote devrait être restreint."
+    "text": "Le plus haut dirigeant exécutif devrait être protégé des enquêtes pénales ou judiciaires ordinaires pendant son mandat afin de gouverner sans entrave."
   },
   {
     "id": "representacao_17",
-    "text": "Je préférerais une société gouvernée par des assemblées populaires plutôt que par des dirigeants politiques."
+    "text": "Les groupes civiques indépendants, syndicats et associations locales devraient bénéficier d’une liberté garantie pour contrôler l’État et animer le débat public."
   },
   {
     "id": "representacao_18",
-    "text": "Gouverner efficacement compte plus que garantir une place à l’opposition."
+    "text": "Les démocraties divisées prennent du retard face aux États autoritaires disciplinés capables d’agir de manière décisive et unie."
   },
   {
     "id": "representacao_19",
-    "text": "Même un gouvernement élu par une écrasante majorité doit respecter tous les droits de l’opposition."
+    "text": "La transparence totale des budgets publics, des contrats et des décisions officielles devrait être obligatoire même lorsqu’elle embarrasse le gouvernement."
   },
   {
     "id": "representacao_20",
-    "text": "Je préfère un régime autoritaire stable à une démocratie instable."
+    "text": "La gouvernance fonctionne mieux lorsque la sélection réelle des dirigeants reste guidée par une élite expérimentée plutôt que par le vote majoritaire de masse."
   },
   {
     "id": "poder_01",
-    "text": "Des opérations policières offensives devraient être menées contre la criminalité dans les zones contrôlées par des groupes criminels."
+    "text": "Les forces de sécurité devraient être autorisées à déployer des caméras de reconnaissance faciale dans les rues et places publiques pour prévenir la criminalité."
   },
   {
     "id": "poder_02",
-    "text": "La consommation de cannabis par les adultes ne devrait pas être une infraction pénale."
+    "text": "Les messages et données numériques des citoyens devraient être protégés par un chiffrement fort sans portes dérobées intégrées pour la police."
   },
   {
     "id": "poder_03",
-    "text": "L’État devrait pouvoir surveiller les conversations numériques pour prévenir et combattre la criminalité."
+    "text": "Des peines de prison plus longues avec moins de libérations anticipées réduisent mieux la criminalité que des programmes souples de réinsertion."
   },
   {
     "id": "poder_04",
-    "text": "La liberté d’expression devrait protéger même les opinions jugées offensantes."
+    "text": "Les citoyens devraient être libres de critiquer vivement les institutions publiques, les dirigeants et les lois, même en termes durs ou impopulaires."
   },
   {
     "id": "poder_05",
-    "text": "Les caméras de reconnaissance faciale dans les rues devraient être multipliées pour réduire la criminalité."
+    "text": "La police devrait avoir des pouvoirs élargis pour contrôler, fouiller et intervenir dans les zones à forte criminalité sans attendre de longs mandats judiciaires."
   },
   {
     "id": "poder_06",
-    "text": "Les activités consenties entre adultes, comme la consommation de drogues, les jeux d’argent et le travail du sexe, ne devraient pas être criminalisées."
+    "text": "La police et les gouvernements ne devraient jamais bloquer ni supprimer des sites web ou comptes sur les réseaux sociaux sans décision de justice complète et procédure régulière."
   },
   {
     "id": "poder_07",
-    "text": "L’État devrait pouvoir dissoudre les partis politiques qui menacent l’ordre public."
+    "text": "Lors de graves troubles à l’ordre public ou de vagues de violence, les autorités devraient pouvoir instaurer des couvre-feux temporaires."
   },
   {
     "id": "poder_08",
-    "text": "Toutes les drogues, y compris la cocaïne, devraient être légalisées pour les adultes."
+    "text": "La détention personnelle de petites quantités de drogues devrait être traitée comme une question de santé publique plutôt que comme un délit passible de prison."
   },
   {
     "id": "poder_09",
-    "text": "L’accès des civils aux armes à feu devrait être strictement limité par la loi."
+    "text": "L’État devrait réglementer ou restreindre strictement la possession d’armes à feu par les civils afin de réduire les morts violentes."
   },
   {
     "id": "poder_10",
-    "text": "Les adultes devraient pouvoir garder des armes à feu chez eux pour se protéger."
+    "text": "Les personnes en attente de jugement définitif devraient rester libres, sauf preuve concrète d’un risque de violence ou de fuite."
   },
   {
     "id": "poder_11",
-    "text": "Dans les situations graves, le gouvernement devrait pouvoir imposer un couvre-feu."
+    "text": "La police devrait pouvoir évacuer les manifestations qui bloquent les grands axes routiers même si les manifestants restent non violents."
   },
   {
     "id": "poder_12",
-    "text": "L’euthanasie volontaire devrait être légalisée pour les personnes atteintes d’une maladie en phase terminale."
+    "text": "Les gouvernements ne devraient pas collecter ni imposer le stockage des données de géolocalisation téléphonique ou d’historique de navigation des citoyens sans lien avec un crime."
   },
   {
     "id": "poder_13",
-    "text": "La vaccination devrait être obligatoire, même contre la volonté de ceux qui la refusent."
+    "text": "Abaisser l’âge auquel les adolescents sont jugés comme des adultes pour des crimes violents graves apporte davantage de justice et de sécurité."
   },
   {
     "id": "poder_14",
-    "text": "L’État devrait éviter de condamner lorsque la culpabilité est incertaine, même si certains coupables sont libérés."
+    "text": "Les adultes devraient jouir d’une pleine liberté dans leurs choix de vie privés tant qu’ils ne causent aucun préjudice physique ou financier direct à autrui."
   },
   {
     "id": "poder_15",
-    "text": "La peine de mort devrait être adoptée pour des crimes tels que le viol et le meurtre."
+    "text": "Les policiers confrontés à des suspects violents ont besoin d’une protection juridique renforcée pour recourir de façon décisive à la force létale en cas de danger imminent."
   },
   {
     "id": "poder_16",
-    "text": "La conduite privée entre adultes consentants ne devrait pas être criminalisée."
+    "text": "Il devrait être interdit aux gouvernements d’utiliser des pouvoirs d’urgence pour suspendre des droits fondamentaux comme la liberté de circulation et le secret des communications."
   },
   {
     "id": "poder_17",
-    "text": "Le gouvernement devrait pouvoir supprimer les comptes qui diffusent de fausses informations."
+    "text": "L’État devrait tenir un registre biométrique national unifié de tous les résidents afin de lutter contre la fraude et d’accélérer les enquêtes."
   },
   {
     "id": "poder_18",
-    "text": "Le gouvernement ne devrait pas pouvoir suivre les achats effectués par des systèmes de paiement numériques."
+    "text": "Les preuves obtenues par la police sans mandat valide devraient toujours être écartées par le tribunal, même si elles concernent un crime grave."
   },
   {
     "id": "poder_19",
-    "text": "Les suspects de terrorisme devraient être détenus sans procès jusqu’à ce que la menace soit écartée."
+    "text": "Les condamnés purgeant une peine pour crime grave devraient perdre leur droit de vote en prison et travailler pour contribuer à couvrir les frais pénitentiaires."
   },
   {
     "id": "poder_20",
-    "text": "Personne ne devrait être obligé de déverrouiller son téléphone pour la police."
+    "text": "Chaque citoyen devrait pouvoir naviguer et s’exprimer en ligne de façon anonyme sans lier sa pièce d’identité officielle aux sites web ou réseaux sociaux."
   },
   {
     "id": "imigracao_01",
-    "text": "Ceux qui immigrent dans un pays devraient apprendre la langue et adopter les coutumes locales."
+    "text": "Les immigrés demandant la résidence permanente devraient démontrer une maîtrise de base de la langue nationale et des lois civiques locales."
   },
   {
     "id": "imigracao_02",
-    "text": "Une société multiculturelle devrait accueillir plusieurs langues dans la vie quotidienne."
+    "text": "Une société diverse où coexistent différentes cultures enrichit davantage le pays que la recherche d’une uniformité culturelle."
   },
   {
     "id": "imigracao_03",
-    "text": "Je soutiens la fermeture des frontières à l’immigration pour préserver l’identité culturelle du pays."
+    "text": "Un pays a le droit de fixer des quotas annuels stricts d’immigration en fonction de la capacité de ses services publics et de son marché du travail."
   },
   {
     "id": "imigracao_04",
-    "text": "Un pays devrait laisser les immigrés garder leurs coutumes, même lorsqu’elles diffèrent des coutumes locales."
+    "text": "Les pays devraient proposer des voies légales rapides et accessibles permettant aux travailleurs étrangers de s’installer et de travailler régulièrement."
   },
   {
     "id": "imigracao_05",
-    "text": "Un pays devrait refuser l’entrée aux immigrés qui rejettent les coutumes locales."
+    "text": "Les personnes entrant ou séjournant dans le pays sans autorisation légale devraient faire l’objet d’une expulsion après un examen juridique rapide."
   },
   {
     "id": "imigracao_06",
-    "text": "Les immigrés ne devraient pas avoir à abandonner leurs coutumes pour bien vivre dans le pays."
+    "text": "Les frontières nationales devraient accueillir généreusement les réfugiés fuyant la guerre, les persécutions ou de graves catastrophes climatiques."
   },
   {
     "id": "imigracao_07",
-    "text": "Je préfère préserver les traditions nationales plutôt que m’adapter aux coutumes étrangères."
+    "text": "Les immigrés devraient adapter leurs habitudes publiques aux normes civiques et aux lois du pays d’accueil plutôt que d’attendre des dérogations culturelles particulières."
   },
   {
     "id": "imigracao_08",
-    "text": "La coexistence de langues et de cultures différentes devrait être encouragée dans un pays."
+    "text": "Les écoles publiques devraient offrir un accompagnement bilingue ou des classes de transition dans la langue maternelle pour les enfants immigrés durant leurs premières années."
   },
   {
     "id": "imigracao_09",
-    "text": "Le pays devrait donner la préférence aux immigrés issus de cultures proches de la sienne."
+    "text": "Les prestations sociales financées par l’impôt devraient privilégier les citoyens et résidents de longue date, en exigeant un délai de travail ou de cotisation aux nouveaux arrivants."
   },
   {
     "id": "imigracao_10",
-    "text": "Les cultures apportées par les immigrés devraient avoir leur place dans l’identité nationale d’un pays."
+    "text": "Tout enfant né sur le territoire national devrait recevoir automatiquement la citoyenneté, quel que soit le statut migratoire de ses parents."
   },
   {
     "id": "imigracao_11",
-    "text": "Les personnes qui immigrent dans un pays devraient être tenues de s’adapter aux coutumes locales."
+    "text": "Un pays a le droit de préserver son identité culturelle fondamentale en limitant un changement démographique très rapide lié à l’immigration."
   },
   {
     "id": "imigracao_12",
-    "text": "Mon pays devrait continuer d’accueillir des immigrés venant de pays confrontés à de graves crises."
+    "text": "Des accords régionaux devraient permettre aux citoyens des pays voisins de vivre, étudier et travailler librement de part et d’autre des frontières communes."
   },
   {
     "id": "imigracao_13",
-    "text": "La maîtrise de la langue principale du pays devrait être une priorité de la politique d’immigration."
+    "text": "L’acquisition de la citoyenneté devrait exiger de nombreuses années de résidence stable et un casier vierge plutôt qu’une naturalisation rapide."
   },
   {
     "id": "imigracao_14",
-    "text": "Les immigrés ne devraient pas être jugés d’après des coutumes attribuées à leur pays d’origine."
+    "text": "L’État devrait lutter activement contre les discriminations envers les immigrés en garantissant une embauche équitable et le respect public des différents héritages."
   },
   {
     "id": "imigracao_15",
-    "text": "Les quartiers dont les habitants immigrés restent isolés culturellement posent des problèmes au pays."
+    "text": "Avant de recruter à l’étranger, les entreprises devraient prouver qu’elles n’ont pas pu pourvoir le poste avec des travailleurs déjà présents dans le pays."
   },
   {
     "id": "imigracao_16",
-    "text": "Les enfants d’immigrés devraient aussi pouvoir étudier dans la langue de leurs parents dans des écoles bilingues."
+    "text": "Les résidents étrangers légaux de longue date qui vivent et paient des impôts dans une ville devraient pouvoir voter aux élections municipales locales."
   },
   {
     "id": "imigracao_17",
-    "text": "L’immigration devrait être limitée pour préserver la culture dominante du pays."
+    "text": "La sécurité physique et technologique des frontières devrait être renforcée par des patrouilles strictes afin de bloquer tout franchissement non autorisé."
   },
   {
     "id": "imigracao_18",
-    "text": "Les frontières devraient être ouvertes à toute personne pacifique."
+    "text": "Les lois sur le regroupement familial devraient permettre aux résidents légaux de faire venir leur conjoint, leurs enfants et leurs parents à charge sans longues lourdeurs administratives."
   },
   {
     "id": "imigracao_19",
-    "text": "Les immigrés qui rejettent les coutumes locales devraient perdre le droit de rester dans le pays."
+    "text": "La politique migratoire devrait privilégier les professionnels hautement qualifiés plutôt que d’admettre d’importants flux sans sélection professionnelle."
   },
   {
     "id": "imigracao_20",
-    "text": "Je préfère une identité de citoyen du monde à une identité nationale."
+    "text": "Les écoles publiques, musées et médias audiovisuels devraient refléter la diversité des histoires, accents et héritages de tous les groupes de la société."
   },
   {
-    "id": "diplomacia_01",
-    "text": "Un pays devrait maintenir de fortes forces armées pour se faire respecter à l’étranger."
+    "id": "geopolitica_01",
+    "text": "Maintenir des forces armées modernes et bien financées est le moyen le plus fiable de dissuader toute coercition ou attaque étrangère."
   },
   {
-    "id": "diplomacia_02",
-    "text": "La négociation et la diplomatie doivent être épuisées avant toute action militaire."
+    "id": "geopolitica_02",
+    "text": "Les gouvernements devraient réduire progressivement les budgets militaires et transférer ces fonds vers la santé, l’éducation et les infrastructures civiles."
   },
   {
-    "id": "diplomacia_03",
-    "text": "Mon pays devrait pouvoir lancer des frappes préventives contre des ennemis qui préparent une attaque."
+    "id": "geopolitica_03",
+    "text": "Un service militaire obligatoire ou une formation à la défense pour les jeunes adultes renforce la préparation nationale et la résilience civique."
   },
   {
-    "id": "diplomacia_04",
-    "text": "Je préfère éviter la guerre, même lorsqu’elle pourrait profiter à mon pays."
+    "id": "geopolitica_04",
+    "text": "Les différends frontaliers et stratégiques entre nations devraient être réglés exclusivement par la médiation diplomatique et l’arbitrage pacifique, sans menaces militaires."
   },
   {
-    "id": "diplomacia_05",
-    "text": "Mon pays devrait donner la priorité aux dépenses militaires, même lorsque d’autres domaines manquent de ressources."
+    "id": "geopolitica_05",
+    "text": "Développer une industrie nationale de défense et de cybersécurité est essentiel pour protéger le pays des embargos étrangers sur les armes en période de crise."
   },
   {
-    "id": "diplomacia_06",
-    "text": "Le pays devrait rechercher des accords diplomatiques, même s’il doit faire des concessions à ses adversaires."
+    "id": "geopolitica_06",
+    "text": "Toutes les nations devraient conclure des traités vérifiables de désarmement nucléaire visant à l’élimination totale des armes nucléaires."
   },
   {
-    "id": "diplomacia_07",
-    "text": "Mon pays devrait se doter d’armes nucléaires."
+    "id": "geopolitica_07",
+    "text": "Sécuriser les voies maritimes vitales, les frontières stratégiques et les ressortissants à l’étranger justifie une projection navale et une intervention militaire rapide si nécessaire."
   },
   {
-    "id": "diplomacia_08",
-    "text": "Le pays devrait réduire ses dépenses militaires."
+    "id": "geopolitica_08",
+    "text": "Les exportations d’armes vers les zones de conflit actif ou les régimes autoritaires devraient être strictement interdites par la loi."
   },
   {
-    "id": "diplomacia_09",
-    "text": "Le service militaire devrait être obligatoire pour préparer le pays à la guerre."
+    "id": "geopolitica_09",
+    "text": "Face à des menaces graves provenant de rivaux hostiles, des frappes préventives limitées et des sanctions sévères sont des outils de sécurité légitimes."
   },
   {
-    "id": "diplomacia_10",
-    "text": "Les accords de désarmement devraient primer sur l’extension des arsenaux militaires."
+    "id": "geopolitica_10",
+    "text": "Investir dans la diplomatie, l’aide humanitaire et les échanges scientifiques prévient les conflits plus efficacement que l’accroissement des stocks d’armes."
   },
   {
-    "id": "diplomacia_11",
-    "text": "Le pays devrait privilégier la fabrication nationale d’armes pour sa défense."
+    "id": "geopolitica_11",
+    "text": "Le budget de la défense, la préparation militaire et la R&D de défense devraient être préservés des coupes même lors d’ajustements budgétaires stricts."
   },
   {
-    "id": "diplomacia_12",
-    "text": "Aucune cause politique ou idéologique ne justifie de déclencher une guerre."
+    "id": "geopolitica_12",
+    "text": "Les systèmes d’armes létaux autonomes capables de sélectionner et d’engager des cibles militaires sans commandement humain significatif devraient être interdits par traité international."
   },
   {
-    "id": "diplomacia_13",
-    "text": "L’État devrait pouvoir mener des opérations d’espionnage contre d’autres pays."
+    "id": "geopolitica_13",
+    "text": "Le respect civique envers les forces armées et une culture de préparation stratégique devraient occuper une place importante dans l’identité nationale."
   },
   {
-    "id": "diplomacia_14",
-    "text": "Mon pays devrait soutenir les juridictions internationales pour crimes de guerre, même lorsque des alliés sont jugés."
+    "id": "geopolitica_14",
+    "text": "Dans toute opération militaire, la protection stricte des civils et le droit humanitaire doivent primer sur les gains tactiques rapides."
   },
   {
-    "id": "diplomacia_15",
-    "text": "Mon pays devrait développer des armes létales autonomes."
+    "id": "geopolitica_15",
+    "text": "Seule la capacité démontrée d’infliger un coût militaire dévastateur à tout agresseur garantit une paix durable dans le monde réel."
   },
   {
-    "id": "diplomacia_16",
-    "text": "Mon pays devrait dialoguer même avec des régimes hostiles avant de menacer d’une action militaire."
+    "id": "geopolitica_16",
+    "text": "L’objectif à long terme de l’humanité devrait être de supprimer progressivement les armées offensives permanentes au profit de la défense civile et de la médiation de paix."
   },
   {
-    "id": "diplomacia_17",
-    "text": "Mon pays devrait être prêt à déclencher une guerre si cela garantit ses intérêts vitaux."
+    "id": "geopolitica_17",
+    "text": "Le renseignement stratégique, la défense satellitaire et des capacités cyber actives sont essentiels pour dissuader des rivaux avant toute attaque conventionnelle."
   },
   {
-    "id": "diplomacia_18",
-    "text": "Mon pays devrait abolir ses forces armées."
+    "id": "geopolitica_18",
+    "text": "La guerre doit être considérée comme un échec politique extrême : la force armée n’est justifiée que pour repousser une invasion directe du territoire national."
   },
   {
-    "id": "diplomacia_19",
-    "text": "Le pays devrait menacer d’une riposte militaire dévastatrice pour dissuader les attaques."
+    "id": "geopolitica_19",
+    "text": "Un pays devrait conserver des forces défensives proportionnées et bien entraînées pour la dissuasion tout en rejetant les courses aux armements et les guerres offensives."
   },
   {
-    "id": "diplomacia_20",
-    "text": "Les Nations unies devraient pouvoir médier les conflits avant toute action militaire."
+    "id": "geopolitica_20",
+    "text": "La sécurité nationale repose avant tout sur une diplomatie active et des traités vérifiables de maîtrise des armements appuyés par une réserve défensive modeste."
   },
   {
-    "id": "intervencao_01",
-    "text": "Aucun pays n’a le droit de chercher à changer le gouvernement d’un autre pays."
+    "id": "soberania_01",
+    "text": "Aucun traité international ni aucune décision supranationale ne devrait l’emporter sur les lois adoptées en vertu de notre Constitution et de notre Parlement."
   },
   {
-    "id": "intervencao_02",
-    "text": "Mon pays devrait faire pression sur d’autres pays lorsque l’intérêt national est en jeu."
+    "id": "soberania_02",
+    "text": "Les défis mondiaux tels que le changement climatique, les pandémies et l’évasion fiscale exigent des institutions internationales dotées d’un réel pouvoir contraignant."
   },
   {
-    "id": "intervencao_03",
-    "text": "Mon pays devrait éviter les alliances militaires susceptibles de l’entraîner dans des conflits à l’étranger."
+    "id": "soberania_03",
+    "text": "Notre pays devrait mener une politique étrangère indépendante, en évitant tout alignement automatique sur un bloc de superpuissances."
   },
   {
-    "id": "intervencao_04",
-    "text": "La politique étrangère devrait donner la priorité à l’influence de mon pays sur ses voisins."
+    "id": "soberania_04",
+    "text": "Une intégration régionale approfondie — avec marchés communs, normes réglementaires partagées et mobilité coordonnée — renforce les nations membres."
   },
   {
-    "id": "intervencao_05",
-    "text": "Mon pays ne devrait pas envoyer de soldats à l’étranger, pas même pour des missions de maintien de la paix."
+    "id": "soberania_05",
+    "text": "Les infrastructures critiques — réseaux électriques, télécoms, données publiques et ports — ne doivent jamais passer sous contrôle d’États ou de groupes étrangers."
   },
   {
-    "id": "intervencao_06",
-    "text": "Mon pays devrait exercer une pression diplomatique pour défendre ses intérêts à l’étranger."
+    "id": "soberania_06",
+    "text": "Les juridictions internationales telles que la Cour pénale internationale devraient avoir compétence contraignante pour les abus graves, quelle que soit la nationalité."
   },
   {
-    "id": "intervencao_07",
-    "text": "Mon pays ne devrait pas intervenir militairement, même pour arrêter un génocide dans un pays voisin."
+    "id": "soberania_07",
+    "text": "Les recettes fiscales devraient d’abord répondre aux priorités intérieures urgentes avant de financer des agences internationales ou des programmes d’aide extérieure."
   },
   {
-    "id": "intervencao_08",
-    "text": "Mon pays devrait pouvoir imposer des sanctions lorsque ses intérêts sont menacés."
+    "id": "soberania_08",
+    "text": "Un ordre mondial stable suppose que les nations acceptent des limites multilatérales partagées aux actions unilatérales en échange de règles prévisibles."
   },
   {
-    "id": "intervencao_09",
-    "text": "Les conflits entre pays devraient être réglés par des organisations internationales, et non par les grandes puissances."
+    "id": "soberania_09",
+    "text": "Une nation devrait éviter les pactes militaires permanents et les traités contraignants susceptibles de l’obliger à rejoindre des sanctions ou actions contre sa volonté."
   },
   {
-    "id": "intervencao_10",
-    "text": "Mon pays devrait exercer un leadership politique sur sa région."
+    "id": "soberania_10",
+    "text": "Lorsqu’un régime commet des atrocités de masse ou de graves violations des droits humains, la communauté internationale a le devoir d’exercer une pression diplomatique et des sanctions coordonnées."
   },
   {
-    "id": "intervencao_11",
-    "text": "Mon pays devrait éviter les blocs qui exigent un alignement automatique sur d’autres puissances."
+    "id": "soberania_11",
+    "text": "Conserver une monnaie nationale indépendante et une politique monétaire propre est vital : un pays ne devrait jamais les céder à une union monétaire supranationale."
   },
   {
-    "id": "intervencao_12",
-    "text": "Mon pays devrait influencer les gouvernements voisins lorsque cela renforce sa sécurité."
+    "id": "soberania_12",
+    "text": "Les instances mondiales comme l’ONU devraient être réformées pour devenir plus représentatives et disposer d’une autorité de maintien de la paix renforcée."
   },
   {
-    "id": "intervencao_13",
-    "text": "Chaque nation devrait résoudre ses propres problèmes sans ingérence extérieure."
+    "id": "soberania_13",
+    "text": "Les ONG et groupes de pression financés par l’étranger devraient être soumis à des limites légales strictes quant à leur participation aux campagnes électorales et aux politiques nationales."
   },
   {
-    "id": "intervencao_14",
-    "text": "Mon pays devrait être prêt à recourir à la force militaire pour protéger ses intérêts dans sa région."
+    "id": "soberania_14",
+    "text": "Les pays devraient bâtir des alliances multilatérales durables en matière de sécurité et de régulation pour défendre des normes communes et la stabilité mondiale."
   },
   {
-    "id": "intervencao_15",
-    "text": "Mon pays ne devrait pas imposer de sanctions aux pays dont il désapprouve les gouvernements."
+    "id": "soberania_15",
+    "text": "En dernier ressort, une nation doit être prête à se retirer de traités internationaux et à agir unilatéralement dès que ses intérêts vitaux sont en jeu."
   },
   {
-    "id": "intervencao_16",
-    "text": "Aucun traité international ne devrait peser plus que l’intérêt national."
+    "id": "soberania_16",
+    "text": "À long terme, il est souhaitable d’évoluer vers une gouvernance supranationale plus forte, y compris des règles mondiales démocratiques sur les enjeux existentiels communs."
   },
   {
-    "id": "intervencao_17",
-    "text": "Mon pays devrait rester neutre dans les guerres, même sous la pression de ses alliés."
+    "id": "soberania_17",
+    "text": "Les règles fiscales, sociales et environnementales nationales ne devraient jamais être dictées par les conditions de créanciers étrangers ou de blocs internationaux."
   },
   {
-    "id": "intervencao_18",
-    "text": "La défense des intérêts nationaux devrait guider l’action de mon pays à l’étranger."
+    "id": "soberania_18",
+    "text": "Le partage multilatéral contraignant des données stratégiques de santé publique et de climat devrait primer sur les règles nationales de souveraineté des données et les restrictions de sécurité."
   },
   {
-    "id": "intervencao_19",
-    "text": "Mon pays ne devrait pas maintenir de bases militaires dans d’autres pays."
+    "id": "soberania_19",
+    "text": "Un pays devrait coopérer largement dans des pactes commerciaux et environnementaux utiles tout en préservant le contrôle constitutionnel final de son Parlement sur les règles externes."
   },
   {
-    "id": "intervencao_20",
-    "text": "Mon pays devrait faire pression sur les gouvernements voisins qui menacent ses ressortissants."
+    "id": "soberania_20",
+    "text": "Des règles multilatérales fortes devraient s’appliquer aux enjeux réellement transfrontaliers — climat, océans et commerce — tout en laissant la culture, les impôts et les lois locales sous souveraineté nationale."
   },
   {
     "id": "economia_01",
-    "text": "Je soutiens une révolution pour redistribuer le pouvoir économique concentré entre les mains de quelques-uns."
+    "text": "Les personnes disposant de très hauts revenus et de grandes fortunes devraient payer des taux d’imposition nettement plus élevés que le reste de la population."
   },
   {
     "id": "economia_02",
-    "text": "Les services publics devraient être assurés par des entreprises privées lorsqu’il y a concurrence."
+    "text": "Des services tels que la santé, l’école et les retraites fonctionnent plus efficacement lorsqu’ils sont assurés par des prestataires privés en concurrence."
   },
   {
     "id": "economia_03",
-    "text": "Les entreprises jugées stratégiques devraient rester sous contrôle public."
+    "text": "La gratuité d’accès aux soins publics et à l’enseignement supérieur devrait être garantie à chaque citoyen par l’impôt général."
   },
   {
     "id": "economia_04",
-    "text": "La santé devrait être assurée principalement par l’initiative privée."
+    "text": "Les entreprises publiques de l’énergie, de la banque, des transports et des télécoms devraient être privatisées pour gagner en efficacité et maîtriser la dépense publique."
   },
   {
     "id": "economia_05",
-    "text": "Les grandes entreprises devraient appartenir à leurs travailleurs plutôt qu’à des propriétaires privés."
+    "text": "L’État a le devoir actif de réduire l’écart entre les riches et les pauvres par la fiscalité et les transferts sociaux."
   },
   {
     "id": "economia_06",
-    "text": "Les routes et les prisons devraient pouvoir être gérées par des entreprises privées."
+    "text": "Des impôts plus bas pour les entreprises et les particuliers génèrent davantage de croissance et de prospérité que l’expansion des dépenses publiques."
   },
   {
     "id": "economia_07",
-    "text": "Quand le marché exclut les pauvres, l’État devrait reprendre directement le service."
+    "text": "Les ressources naturelles stratégiques et monopoles essentiels comme l’eau, les réseaux électriques et les richesses minières devraient rester sous propriété publique."
   },
   {
     "id": "economia_08",
-    "text": "L’héritage familial devrait être protégé des politiques qui redistribuent la richesse."
+    "text": "Chaque travailleur devrait constituer son propre compte privé d’épargne retraite plutôt que de dépendre principalement d’un fonds de pension public unique."
   },
   {
     "id": "economia_09",
-    "text": "La santé, l’éducation et l’eau ne devraient pas fonctionner selon la logique du profit."
+    "text": "L’État devrait garantir un logement abordable par la construction de logements sociaux ou l’encadrement des loyers dans les villes chères."
   },
   {
     "id": "economia_10",
-    "text": "Les impôts devraient être volontaires."
+    "text": "Les impôts sur les successions et sur le patrimoine accumulé au cours d’une vie devraient être très bas ou supprimés."
   },
   {
     "id": "economia_11",
-    "text": "L’État devrait garantir un revenu minimum à chaque citoyen dans le besoin."
+    "text": "Les coopératives de travailleurs et entreprises communautaires méritent un soutien public comme alternative équitable aux grandes sociétés privées."
   },
   {
     "id": "economia_12",
-    "text": "La garantie de l’emploi à vie des agents publics devrait être limitée ou supprimée."
+    "text": "L’aide sociale devrait privilégier un accompagnement temporaire et ciblé visant le retour à l’emploi plutôt que des allocations permanentes étendues."
   },
   {
     "id": "economia_13",
-    "text": "L’État devrait limiter le pouvoir des grandes entreprises privées."
+    "text": "Le secteur public devrait être suffisamment vaste pour investir massivement dans la recherche fondamentale, les transports publics abordables et une protection sociale complète."
   },
   {
     "id": "economia_14",
-    "text": "Les programmes d’aide financière devraient avoir une durée maximale."
+    "text": "Des droits de propriété privée solides et la libre entreprise individuelle sont des moteurs de prospérité plus justes et efficaces que la propriété collective de l’État."
   },
   {
     "id": "economia_15",
-    "text": "Mon pays devrait redistribuer les grands domaines ruraux par une réforme agraire."
+    "text": "Des banques publiques de développement sont nécessaires pour financer les infrastructures de long terme et les petites entreprises délaissées par les banques commerciales."
   },
   {
     "id": "economia_16",
-    "text": "Les travailleurs devraient négocier leurs salaires directement avec les employeurs, sans syndicats."
+    "text": "Les gouvernements devraient équilibrer les budgets publics en réduisant les dépenses de l’État plutôt qu’en augmentant les impôts pour combler les déficits."
   },
   {
     "id": "economia_17",
-    "text": "Les banques publiques devraient continuer à financer le développement du pays."
+    "text": "Les superprofits exceptionnels réalisés en situation de monopole ou de crise énergétique devraient subir une taxation supplémentaire au profit du public."
   },
   {
     "id": "economia_18",
-    "text": "La propriété privée doit être respectée même lorsqu’elle engendre de fortes inégalités."
+    "text": "Pour l’école et la santé financées par l’État, les citoyens devraient recevoir des chèques-services leur permettant de choisir librement parmi des prestataires privés."
   },
   {
     "id": "economia_19",
-    "text": "Je préfère que les entreprises publiques restent publiques, même si elles pouvaient être vendues à leur valeur de marché."
+    "text": "Les services en réseau essentiels — eau potable, assainissement et métros urbains — ne devraient pas être exploités dans un but de profit privé."
   },
   {
     "id": "economia_20",
-    "text": "Les entreprises privées devraient avoir la priorité dans la gestion des services publics."
+    "text": "Les inégalités économiques sont acceptables tant que chacun dispose des mêmes droits légaux et d’opportunités équitables de travailler et d’entreprendre."
   },
   {
     "id": "controle_01",
-    "text": "Le gouvernement devrait planifier les secteurs stratégiques tels que l’énergie, le logement et l’industrie."
+    "text": "En cas de crise aiguë d’approvisionnement ou d’énergie, le gouvernement devrait pouvoir plafonner les prix des biens essentiels comme l’alimentation de base, l’eau et le carburant."
   },
   {
     "id": "controle_02",
-    "text": "Les prix et les salaires devraient être fixés par le marché, sans intervention du gouvernement."
+    "text": "Les prix, salaires et loyers s’équilibrent plus justement par la libre négociation du marché que par des règles ou barèmes gouvernementaux."
   },
   {
     "id": "controle_03",
-    "text": "La banque centrale devrait obéir au gouvernement élu, et non agir en toute indépendance."
+    "text": "Le droit du travail devrait imposer des limites strictes au temps de travail, un salaire minimum solide et de fortes protections contre le licenciement abusif."
   },
   {
     "id": "controle_04",
-    "text": "Les entreprises devraient fixer les conditions d’emploi avec un minimum d’ingérence du gouvernement."
+    "text": "Pour stimuler l’innovation et la création d’entreprises, l’État devrait réduire fortement les obligations de licences et les lourdeurs réglementaires."
   },
   {
     "id": "controle_05",
-    "text": "Les plus riches devraient payer plus d’impôts pour financer les programmes publics."
+    "text": "Le gouvernement devrait mener un plan industriel stratégique orientant crédits et incitations vers les industries prioritaires de demain."
   },
   {
     "id": "controle_06",
-    "text": "Les impôts devraient être réduits pour encourager la croissance économique."
+    "text": "La banque centrale devrait fixer les taux d’intérêt en toute indépendance technique, à l’abri des pressions politiques des élus."
   },
   {
     "id": "controle_07",
-    "text": "L’État devrait subventionner les industries nationales d’importance stratégique."
+    "text": "Les fusions de grandes entreprises, banques et plateformes numériques doivent être soumises à un contrôle strict de l’État pour prévenir les monopoles nuisibles."
   },
   {
     "id": "controle_08",
-    "text": "La préservation des emplois devrait primer sur les hausses du salaire minimum."
+    "text": "Les entreprises devraient pouvoir embaucher sur des contrats horaires, saisonniers ou de mission flexibles avec des charges réduites pour créer davantage d’emplois."
   },
   {
     "id": "controle_09",
-    "text": "Dans les crises graves, le gouvernement devrait pouvoir geler les loyers."
+    "text": "Les opérations financières spéculatives à court terme devraient faire l’objet d’une régulation stricte pour prévenir les bulles et les crises bancaires."
   },
   {
     "id": "controle_10",
-    "text": "Le gouvernement ne devrait pas bloquer les prix, même en période de forte inflation."
+    "text": "Les salaires devraient être négociés directement entre employeurs et travailleurs locaux ou syndicats plutôt que fixés par un salaire minimum légal national uniforme."
   },
   {
     "id": "controle_11",
-    "text": "Le gouvernement devrait choisir et soutenir les grandes entreprises nationales dans les secteurs stratégiques."
+    "text": "Les plateformes numériques de livraison, de VTC et de commerce devraient respecter des règles publiques strictes sur leurs commissions, algorithmes et droits aux données."
   },
   {
     "id": "controle_12",
-    "text": "Les cryptomonnaies comme le bitcoin devraient pouvoir concurrencer librement la monnaie de l’État."
+    "text": "Les gouvernements devraient éviter d’utiliser des subventions publiques pour renflouer de grandes entreprises privées au bord de la faillite."
   },
   {
     "id": "controle_13",
-    "text": "Je préfère une économie planifiée par l’État à une économie de libre marché."
+    "text": "L’État devrait entretenir des réserves publiques de céréales et une planification agricole pour stabiliser l’approvisionnement et les prix alimentaires de base."
   },
   {
     "id": "controle_14",
-    "text": "L’État devrait éviter de nouvelles réglementations de l’activité économique."
+    "text": "Les services de transport, commerces et prestataires devraient fixer librement leurs prix, horaires et conditions d’accès sans quotas de licences ni tarifs administrés."
   },
   {
     "id": "controle_15",
-    "text": "En cas de récession, le gouvernement devrait dépenser davantage pour relancer l’économie, même si la dette augmente."
+    "text": "Un plan économique national pluriannuel coordonné oriente mieux le développement que les seules décisions privées non coordonnées."
   },
   {
     "id": "controle_16",
-    "text": "La banque centrale devrait fixer les taux d’intérêt sans avoir besoin de l’accord du gouvernement."
+    "text": "Les taux d’intérêt sur les cartes de crédit et les prêts devraient refléter le risque réel du marché plutôt que d’être soumis à des plafonds légaux."
   },
   {
     "id": "controle_17",
-    "text": "Le gouvernement devrait pouvoir contrôler le taux de change pour protéger l’économie nationale."
+    "text": "Les lois de protection des consommateurs devraient imposer des normes de produits strictes, des garanties obligatoires et un étiquetage clair, même si cela renchérit les prix."
   },
   {
     "id": "controle_18",
-    "text": "La banque centrale devrait être supprimée, la monnaie et les taux d’intérêt étant laissés au marché."
+    "text": "Des marchés autorégulés portés par la concurrence et des normes privées corrigent mieux les problèmes que les agences de régulation publiques."
   },
   {
     "id": "controle_19",
-    "text": "Je préfère un salaire minimum légal à la libre négociation des salaires."
+    "text": "Des syndicats forts dotés de droits garantis de négociation collective de branche sont essentiels pour maintenir l’équilibre salarial dans toute l’économie."
   },
   {
     "id": "controle_20",
-    "text": "Les gens devraient pouvoir envoyer leur argent à l’étranger sans demander l’autorisation du gouvernement."
+    "text": "Les économies de libre marché génèrent le progrès matériel et la liberté personnelle plus rapidement que les économies planifiées par l’État."
   },
   {
     "id": "comercio_01",
-    "text": "Les industries nationales devraient être protégées par des droits de douane chaque fois que c’est nécessaire."
+    "text": "Le pays devrait augmenter les droits de douane sur les produits étrangers pour protéger ses usines et ses emplois."
   },
   {
     "id": "comercio_02",
-    "text": "Les droits de douane devraient être ramenés presque à zéro, même si certaines industries nationales échouent."
+    "text": "Les vastes accords de libre-échange supprimant les droits de douane profitent à la majorité des citoyens en abaissant les prix et en ouvrant des débouchés à l’export."
   },
   {
     "id": "comercio_03",
-    "text": "Je préfère limiter les importations pour protéger les emplois industriels, même si les prix augmentent."
+    "text": "Les biens critiques — denrées de base, médicaments essentiels et semi-conducteurs — devraient être produits sur le territoire national même si cela coûte plus cher."
   },
   {
     "id": "comercio_04",
-    "text": "Mon pays devrait rechercher des accords de libre-échange avec d’autres pays."
+    "text": "Les entreprises étrangères devraient pouvoir investir, bâtir des usines et racheter des sociétés locales exactement selon les mêmes règles que les entreprises nationales."
   },
   {
     "id": "comercio_05",
-    "text": "Mon pays devrait produire sur son sol tout ce qu’il consomme, même en payant beaucoup plus cher."
+    "text": "Les marchés publics et infrastructures financées par l’État devraient accorder une préférence obligatoire aux biens fabriqués localement."
   },
   {
     "id": "comercio_06",
-    "text": "Les produits étrangers devraient faire face à peu de restrictions économiques à leur entrée dans le pays."
+    "text": "Une intégration économique mondiale poussée est le chemin le plus sûr vers une prospérité partagée et réduit le risque de guerre entre nations."
   },
   {
     "id": "comercio_07",
-    "text": "Le gouvernement devrait limiter les importations qui menacent l’industrie et les emplois locaux."
+    "text": "Les entreprises nationales qui ferment des usines locales pour délocaliser des emplois vers des pays à bas salaires devraient subir des pénalités fiscales."
   },
   {
     "id": "comercio_08",
-    "text": "Je soutiens un marché mondial unique, sans frontières économiques."
+    "text": "Les capitaux et l’épargne devraient circuler librement à travers les frontières en devises étrangères sans contrôle public des capitaux."
   },
   {
     "id": "comercio_09",
-    "text": "Il devrait être interdit aux entreprises étrangères de racheter les entreprises stratégiques de mon pays."
+    "text": "Les produits fabriqués dans des pays aux normes environnementales ou sociales faibles devraient être taxés aux frontières plutôt que d’entrer sans droits et de concurrencer déloyalement les firmes locales."
   },
   {
     "id": "comercio_10",
-    "text": "Mon pays devrait approfondir ses liens commerciaux avec d’autres pays."
+    "text": "Les pays devraient déléguer davantage de règles commerciales et de normes techniques à des organismes internationaux communs pour faciliter les échanges mondiaux."
   },
   {
     "id": "comercio_11",
-    "text": "La production alimentaire nationale devrait primer sur les importations bon marché."
+    "text": "Les industries naissantes ne peuvent pas mûrir localement sans une protection tarifaire temporaire face aux géants étrangers déjà établis."
   },
   {
     "id": "comercio_12",
-    "text": "Je soutiens des mesures qui facilitent l’investissement des investisseurs étrangers dans mon pays."
+    "text": "Les consommateurs devraient pouvoir commander librement en ligne partout dans le monde sans droits de douane punitifs destinés à protéger les détaillants locaux."
   },
   {
     "id": "comercio_13",
-    "text": "Les achats des gouvernements et des entreprises publiques devraient donner la priorité aux entreprises nationales."
+    "text": "Les terres agricoles stratégiques et les droits nationaux sur l’eau douce ne devraient pas être vendus à des entreprises ou fonds souverains étrangers."
   },
   {
     "id": "comercio_14",
-    "text": "Le commerce avec d’autres pays devrait se développer même s’il accroît la dépendance économique."
+    "text": "Les chaînes d’approvisionnement mondiales — produire chaque composant là où l’expertise et l’efficacité sont maximales — offrent des biens meilleurs et plus abordables pour tous."
   },
   {
     "id": "comercio_15",
-    "text": "Les voitures électriques importées à bas prix devraient payer des droits de douane pour protéger les usines locales."
+    "text": "Des subventions publiques devraient soutenir les agriculteurs et industriels nationaux afin que le pays ne dépende jamais uniquement des importations pour les biens essentiels."
   },
   {
     "id": "comercio_16",
-    "text": "Les droits de douane à l’importation devraient être réduits, même si cela diminue les recettes de l’État."
+    "text": "La langue et la culture nationales restent vivantes dans un monde globalisé sans nécessiter de quotas obligatoires limitant les films ou musiques étrangères."
   },
   {
     "id": "comercio_17",
-    "text": "Les chaînes d’approvisionnement stratégiques, comme celles des médicaments et des puces, devraient être protégées de la concurrence étrangère."
+    "text": "Protéger les producteurs nationaux par des droits de douane contre les biens étrangers subventionnés (« dumping ») défend une concurrence équitable."
   },
   {
     "id": "comercio_18",
-    "text": "Les multinationales devraient être libres d’opérer dans mon pays, même si elles évincent les entreprises locales."
+    "text": "En matière commerciale, une coopération économique mondiale ouverte surpasse régulièrement les politiques d’autosuffisance nationale."
   },
   {
     "id": "comercio_19",
-    "text": "Je préfère la souveraineté économique à des prix bas au supermarché."
+    "text": "Les données stratégiques des citoyens, des télécoms et de la finance devraient être hébergées sous juridiction nationale plutôt que contrôlées par des géants technologiques étrangers peu redevables."
   },
   {
     "id": "comercio_20",
-    "text": "L’intégration économique mondiale devrait être approfondie par davantage d’échanges commerciaux."
+    "text": "Réduire les droits de douane sur les machines, pièces et intrants industriels étrangers est le moyen le plus rapide de rendre les entreprises nationales compétitives à l’international."
   },
   {
     "id": "religiao_01",
-    "text": "La religion est une affaire personnelle et ne devrait pas influencer les politiques publiques."
+    "text": "L’État devrait rester strictement laïque : les lois et politiques publiques doivent reposer uniquement sur des raisons civiques, jamais sur une doctrine religieuse."
   },
   {
     "id": "religiao_02",
-    "text": "La foi devrait guider mes choix moraux et politiques."
+    "text": "Les écoles publiques devraient pouvoir proposer un enseignement religieux ou spirituel facultatif lorsque les familles le demandent."
   },
   {
     "id": "religiao_03",
-    "text": "Les lois devraient être neutres et ne pas suivre les valeurs d’une religion."
+    "text": "Les institutions religieuses devraient payer les mêmes impôts sur leurs biens et revenus commerciaux que les organismes civiques ou non religieux ordinaires."
   },
   {
     "id": "religiao_04",
-    "text": "Les lois du pays devraient refléter les valeurs de la religion majoritaire."
+    "text": "Les lois et la vie civique sont plus solides lorsqu’elles honorent ouvertement l’héritage religieux de la société et les principes moraux traditionnels."
   },
   {
     "id": "religiao_05",
-    "text": "Les églises et les temples devraient payer des impôts comme n’importe quelle autre organisation."
+    "text": "Les symboles religieux permanents — croix, textes sacrés ou icônes — devraient être retirés des tribunaux, parlements et bâtiments publics."
   },
   {
     "id": "religiao_06",
-    "text": "La pratique religieuse devrait être encouragée dans la vie de la communauté."
+    "text": "Les associations caritatives religieuses qui gèrent des hôpitaux, écoles ou refuges devraient être éligibles aux fonds publics au même titre que les associations laïques."
   },
   {
     "id": "religiao_07",
-    "text": "Les bâtiments publics, comme les écoles et les tribunaux, ne devraient pas exposer de symboles religieux."
+    "text": "La santé publique, la recherche scientifique et l’éducation sanitaire doivent suivre le consensus scientifique sans droit de veto religieux."
   },
   {
     "id": "religiao_08",
-    "text": "Mon pays devrait adopter officiellement une identité religieuse."
+    "text": "Les médecins, fonctionnaires et institutions confessionnelles devraient disposer d’un large droit à l’objection de conscience lorsque des obligations publiques heurtent leurs convictions religieuses."
   },
   {
     "id": "religiao_09",
-    "text": "Les décisions politiques ne devraient pas reposer sur des convictions religieuses."
+    "text": "Les écoles financées par des fonds publics ne doivent jamais enseigner le créationnisme ou un dogme religieux comme l’équivalent d’une science éprouvée en cours de sciences."
   },
   {
     "id": "religiao_10",
-    "text": "Les traditions religieuses devraient être transmises aux générations futures."
+    "text": "Les responsables religieux et communautés de foi jouent un rôle public légitime dans les débats sur les lois, l’éthique sociale et les priorités nationales."
   },
   {
     "id": "religiao_11",
-    "text": "Je préfère une société sans religion à une société religieuse."
+    "text": "L’État ne devrait pas utiliser l’argent des contribuables pour rémunérer des aumôniers religieux dans les parlements, bases militaires ou organismes publics."
   },
   {
     "id": "religiao_12",
-    "text": "La société devrait faire plus de place à la foi religieuse."
+    "text": "Une société excessivement sécularisée perd son sens partagé du devoir moral, de la solidarité familiale et du respect de la vie."
   },
   {
     "id": "religiao_13",
-    "text": "Les fêtes religieuses ne devraient pas être des jours fériés nationaux."
+    "text": "Les jours fériés officiels devraient mettre en avant les repères civiques et historiques communs, en traitant chaque calendrier religieux sur un pied d’égalité."
   },
   {
     "id": "religiao_14",
-    "text": "Le mariage devrait être reconnu comme une institution religieuse."
+    "text": "Les cérémonies publiques et diffuseurs devraient accueillir ouvertement une expression religieuse respectueuse plutôt que d’effacer la foi de la vie civique."
   },
   {
     "id": "religiao_15",
-    "text": "Le mot « Dieu » ne devrait pas figurer dans la constitution."
+    "text": "La critique ou la moquerie envers des croyances religieuses ou symboles sacrés ne devrait jamais être poursuivie au titre d’infractions spéciales de « blasphème »."
   },
   {
     "id": "religiao_16",
-    "text": "Je préfère chercher le sens de ma vie dans la foi religieuse."
+    "text": "L’identité civique d’une nation et ses institutions fondamentales peuvent légitimement s’inspirer de ses traditions religieuses fondatrices."
   },
   {
     "id": "religiao_17",
-    "text": "La religion ne devrait pas faire partie de l’éducation des jeunes enfants."
+    "text": "Aucun juge, législateur ou agent public ne devrait invoquer des commandements religieux pour refuser des droits civils garantis par la Constitution."
   },
   {
     "id": "religiao_18",
-    "text": "Quand une loi entre en conflit avec ma foi religieuse, je devrais suivre ma foi."
+    "text": "Les écoles confessionnelles agréées devraient bénéficier d’un financement public par élève équivalent tant qu’elles enseignent les matières académiques de base."
   },
   {
     "id": "religiao_19",
-    "text": "La morale publique devrait reposer sur des principes qui ne dépendent pas de la croyance en Dieu."
+    "text": "La progression de l’éducation scientifique et de l’indépendance civique marque un recul positif de l’influence politique de la religion organisée."
   },
   {
     "id": "religiao_20",
-    "text": "L’État devrait protéger la foi religieuse comme élément de l’identité nationale."
+    "text": "Sur les questions délicates de bioéthique, de famille et de dignité humaine, la loi devrait respecter des principes spirituels durables et les traditions religieuses."
   },
   {
     "id": "moral_01",
-    "text": "Les couples de même sexe devraient avoir le même droit d’adopter des enfants que les autres couples."
+    "text": "Les couples de même sexe devraient jouir exactement des mêmes droits légaux au mariage civil et à l’adoption d’enfants que les couples hétérosexuels."
   },
   {
     "id": "moral_02",
-    "text": "La famille traditionnelle devrait servir de modèle à la société."
+    "text": "Préserver la famille traditionnelle et une autorité parentale responsable demeure le fondement le plus sûr pour élever des enfants équilibrés."
   },
   {
     "id": "moral_03",
-    "text": "L’identité de genre déclarée par chacun doit être respectée."
+    "text": "Les femmes devraient disposer d’une autonomie corporelle légale, incluant un accès sûr et légal à l’interruption volontaire de grossesse en début de gestation."
   },
   {
     "id": "moral_04",
-    "text": "Je préfère un changement culturel progressif à un changement culturel rapide."
+    "text": "Les évolutions sociales rapides qui abandonnent d’anciennes coutumes créent souvent plus de confusion et de déracinement que de réel progrès."
   },
   {
     "id": "moral_05",
-    "text": "Je soutiens les quotas raciaux dans l’admission à l’université."
+    "text": "Le gouvernement devrait promouvoir activement l’égalité entre les femmes et les hommes dans les postes de direction, les salaires et le partage des tâches familiales."
   },
   {
     "id": "moral_06",
-    "text": "Le mariage ne devrait être reconnu qu’entre un homme et une femme."
+    "text": "Les écoles publiques devraient se concentrer strictement sur les matières fondamentales et bases civiques, en laissant la sexualité et les valeurs morales aux parents."
   },
   {
     "id": "moral_07",
-    "text": "Les couples LGBT devraient pouvoir manifester leur affection en public comme n’importe quel autre couple."
+    "text": "Des mesures de discrimination positive et politiques ciblées antidiscrimination sont nécessaires pour réparer les désavantages historiques subis par les groupes marginalisés."
   },
   {
     "id": "moral_08",
-    "text": "Je suis opposé(e) aux quotas raciaux pour les emplois de la fonction publique."
+    "text": "La société s’épanouit lorsque les citoyens placent les traditions nationales communes, le patrimoine historique et les devoirs civiques avant un individualisme extrême."
   },
   {
     "id": "moral_09",
-    "text": "Je considère l’avortement en début de grossesse comme moralement acceptable."
+    "text": "Les adultes lucides atteints d’une maladie incurable en phase terminale devraient avoir le droit légal de choisir une aide médicale à mourir sans douleur."
   },
   {
     "id": "moral_10",
-    "text": "Je considère l’avortement comme moralement condamnable."
+    "text": "Des normes traditionnelles claires de décence publique et le maintien d’espaces et de catégories distincts pour les hommes et femmes biologiques ont une valeur réelle."
   },
   {
     "id": "moral_11",
-    "text": "Les adolescents devraient recevoir une éducation sur l’identité de genre."
+    "text": "La légalisation encadrée du cannabis pour les adultes réduit le marché noir et respecte la liberté individuelle sans nuire à autrui."
   },
   {
     "id": "moral_12",
-    "text": "L’éducation sexuelle des enfants devrait suivre les valeurs de la famille, et non celles de l’école."
+    "text": "Les gouvernements devraient encourager activement la stabilité du mariage et une natalité plus élevée pour contrer le vieillissement démographique."
   },
   {
     "id": "moral_13",
-    "text": "Le travail du sexe devrait être reconnu comme un travail légitime."
+    "text": "Les personnes ayant entièrement purgé leur peine méritent un véritable nouveau départ sans stigmatisation sociale permanente."
   },
   {
     "id": "moral_14",
-    "text": "La société ne devrait pas adopter un langage non genré."
+    "text": "Les œuvres d’art, films et supports scolaires financés par l’impôt devraient respecter des normes élémentaires de décence collective."
   },
   {
     "id": "moral_15",
-    "text": "Nous devrions réduire notre consommation de viande par respect pour les animaux."
+    "text": "Le travail du sexe volontaire entre adultes devrait être décriminalisé afin que les personnes concernées bénéficient de sécurité juridique, d’accès aux soins et de protection policière contre les violences."
   },
   {
     "id": "moral_16",
-    "text": "Je considère l’usage de la pornographie comme moralement condamnable."
+    "text": "La vie humaine mérite une protection juridique dès le début de la grossesse, sauf lorsque sa poursuite met en danger la vie de la mère."
   },
   {
     "id": "moral_17",
-    "text": "Les relations libres et le polyamour devraient être aussi respectés que le mariage."
+    "text": "Les adultes devraient pouvoir modifier facilement leur prénom et leur mention de genre à l’état civil sans intervention chirurgicale obligatoire."
   },
   {
     "id": "moral_18",
-    "text": "S’occuper de la famille devrait être la première priorité dans la vie d’une femme."
+    "text": "La culture moderne insiste trop sur les droits individuels sans accorder un poids égal à la discipline, au respect des aînés et au devoir personnel."
   },
   {
     "id": "moral_19",
-    "text": "La nudité au cinéma, dans l’art et sur les plages ne devrait pas être jugée choquante."
+    "text": "Moderniser des coutumes dépassées et lever des barrières sociales héritées rend la société plus juste et plus libre pour chaque nouvelle génération."
   },
   {
     "id": "moral_20",
-    "text": "Les parents devraient avoir le dernier mot sur l’éducation morale de leurs enfants."
+    "text": "Le bien-être collectif souffre lorsque le consumérisme moderne et le relativisme moral remplacent des traditions familiales et de voisinage solides."
   },
   {
-    "id": "tecnologia_01",
-    "text": "La société devrait donner la priorité à l’innovation technologique et à l’industrialisation."
+    "id": "ecologia_01",
+    "text": "Les forêts primaires, rivières sauvages et zones de biodiversité devraient bénéficier d’une protection juridique stricte contre l’exploitation minière et les grands chantiers, même si la croissance immédiate ralentit."
   },
   {
-    "id": "tecnologia_02",
-    "text": "Je préfère un mode de vie simple et naturel à une vie pleine de technologie."
+    "id": "ecologia_02",
+    "text": "Garantir une énergie abondante et abordable, des emplois industriels et une réduction rapide de la pauvreté devrait primer sur des objectifs stricts de baisse des émissions."
   },
   {
-    "id": "tecnologia_03",
-    "text": "Nous devrions étendre l’usage de l’IA et de l’automatisation, même si elles font disparaître de nombreux métiers."
+    "id": "ecologia_03",
+    "text": "La pollution industrielle, les émissions carbone et les atteintes à l’environnement devraient être lourdement taxées pour accélérer la transition vers une économie propre."
   },
   {
-    "id": "tecnologia_04",
-    "text": "Les technologies qui modifient le corps humain, l’esprit ou la reproduction devraient être restreintes."
+    "id": "ecologia_04",
+    "text": "Les autorisations environnementales pour le logement, les réseaux électriques et les infrastructures devraient être simplifiées afin de mettre fin à des années de retard."
   },
   {
-    "id": "tecnologia_05",
-    "text": "Les cultures génétiquement modifiées devraient continuer à être développées."
+    "id": "ecologia_05",
+    "text": "Les économies devraient sortir rapidement des énergies fossiles et stopper tout nouveau projet de charbon ou de pétrole, même si le coût de la transition est élevé."
   },
   {
-    "id": "tecnologia_06",
-    "text": "L’usage des pesticides devrait être réduit, même si cela diminue la productivité agricole."
+    "id": "ecologia_06",
+    "text": "Les ressources naturelles existent principalement pour soutenir le développement humain : exploiter de façon productive les minéraux, les sols et les rivières est pleinement légitime."
   },
   {
-    "id": "tecnologia_07",
-    "text": "L’exploitation minière devrait être autorisée dans les forêts protégées, même avec un certain impact environnemental."
+    "id": "ecologia_07",
+    "text": "Le bien-être animal et la protection de la faune devraient imposer des limites légales strictes à l’élevage industriel et au défrichement intensif."
   },
   {
-    "id": "tecnologia_08",
-    "text": "Je préfère une nature préservée à une croissance industrielle accélérée."
+    "id": "ecologia_08",
+    "text": "Les économies en développement ne devraient pas sacrifier leur industrialisation à des plafonds climatiques stricts tant qu’elles bâtissent leurs infrastructures de base et relèvent les revenus."
   },
   {
-    "id": "tecnologia_09",
-    "text": "L’édition génétique chez l’humain devrait être autorisée pour prévenir les maladies."
+    "id": "ecologia_09",
+    "text": "Une économie circulaire — interdisant l’obsolescence programmée, imposant le recyclage et limitant le jetable — devrait remplacer le modèle de production linéaire."
   },
   {
-    "id": "tecnologia_10",
-    "text": "La réduction de l’usage des ressources naturelles devrait être la priorité dans la lutte contre le réchauffement climatique."
+    "id": "ecologia_10",
+    "text": "Une croissance économique et industrielle continue, plutôt que des limites à la consommation, crée la richesse nécessaire pour financer à terme un environnement plus propre."
   },
   {
-    "id": "tecnologia_11",
-    "text": "L’humanité devrait investir dans l’exploration d’autres planètes."
+    "id": "ecologia_11",
+    "text": "Les villes devraient reprendre de l’espace aux voies automobiles privées pour étendre la canopée urbaine, les transports propres et les parcs verts."
   },
   {
-    "id": "tecnologia_12",
-    "text": "L’exploitation minière dans les forêts protégées devrait être interdite, même avec une technologie à faible impact."
+    "id": "ecologia_12",
+    "text": "L’agriculture commerciale à grande échelle et les intrants à haut rendement sont essentiels pour maintenir une alimentation abondante et abordable pour les villes en croissance."
   },
   {
-    "id": "tecnologia_13",
-    "text": "Je préfère la vie dans les grandes villes à la vie à la campagne."
+    "id": "ecologia_13",
+    "text": "La société doit adopter la sobriété économique — réduire délibérément les flux matériels globaux — car une biosphère finie ne peut soutenir une expansion sans fin."
   },
   {
-    "id": "tecnologia_14",
-    "text": "L’édition génétique d’embryons pour accroître l’intelligence devrait être interdite."
+    "id": "ecologia_14",
+    "text": "Les politiques environnementales ne devraient jamais entraver les industries vitales : les entreprises ne devraient répondre que des dommages directs prouvés aux biens plutôt que de vastes règles climatiques."
   },
   {
-    "id": "tecnologia_15",
-    "text": "Les implants cérébraux destinés à améliorer les capacités mentales de personnes en bonne santé devraient être autorisés."
+    "id": "ecologia_15",
+    "text": "Les grands fleuves, forêts et écosystèmes devraient disposer de protections juridiques propres interdisant les projets qui rompent leur régénération naturelle."
   },
   {
-    "id": "tecnologia_16",
-    "text": "Les dépenses d’exploration spatiale devraient passer après la protection de l’environnement sur Terre."
+    "id": "ecologia_16",
+    "text": "L’extraction de minéraux stratégiques — cuivre, lithium, fer et terres rares — devrait être fortement encouragée malgré des perturbations environnementales localisées."
   },
   {
-    "id": "tecnologia_17",
-    "text": "La viande cultivée en laboratoire devrait remplacer une partie de l’élevage."
+    "id": "ecologia_17",
+    "text": "Les subventions publiques aux énergies fossiles et aux activités à forte déforestation devraient être supprimées et réorientées vers la restauration écologique."
   },
   {
-    "id": "tecnologia_18",
-    "text": "Je préfère une vie simple à la campagne à la vie dans les grandes villes."
+    "id": "ecologia_18",
+    "text": "Les grands barrages hydroélectriques, le gaz naturel et les centrales thermiques pilotables modernes sont justifiés dès qu’il faut garantir une électricité abordable et continue pour l’économie."
   },
   {
-    "id": "tecnologia_19",
-    "text": "Face au réchauffement climatique, je préfère donner la priorité aux solutions technologiques plutôt qu’à la réduction de la consommation."
+    "id": "ecologia_19",
+    "text": "Le développement économique et la protection de l’environnement devraient progresser ensemble grâce à des objectifs contraignants et progressifs préservant écosystèmes et revenus stables."
   },
   {
-    "id": "tecnologia_20",
-    "text": "Je suis opposé(e) aux implants artificiels destinés à améliorer les capacités physiques de personnes en bonne santé."
+    "id": "ecologia_20",
+    "text": "Nous devrions associer croissance productive, efficacité propre et garanties environnementales proportionnées en évitant les restrictions brutales qui font flamber le coût de la vie."
+  },
+  {
+    "id": "tecnociencia_01",
+    "text": "Les gouvernements devraient accélérer les investissements et autorisations agiles pour l’intelligence artificielle et la robotique afin de multiplier la productivité humaine."
+  },
+  {
+    "id": "tecnociencia_02",
+    "text": "Les modèles d’IA puissants devraient passer des audits publics de sécurité obligatoires et respecter des garde-fous de précaution avant leur mise sur le marché."
+  },
+  {
+    "id": "tecnociencia_03",
+    "text": "Développer des réacteurs nucléaires modernes à forte densité est indispensable pour fournir à grande échelle une électricité propre, abondante et stable."
+  },
+  {
+    "id": "tecnociencia_04",
+    "text": "La bioéthique humaine et le principe de précaution devraient interdire les interventions technologiques modifiant l’ADN humain transmissible."
+  },
+  {
+    "id": "tecnociencia_05",
+    "text": "Les cultures génétiquement modifiées et éditées par CRISPR sont des outils sûrs et essentiels pour produire davantage de nourriture sur moins de terres."
+  },
+  {
+    "id": "tecnociencia_06",
+    "text": "Le remplacement rapide des travailleurs humains par l’automatisation et les algorithmes devrait être ralenti ou taxé pour protéger l’emploi et la cohésion sociale."
+  },
+  {
+    "id": "tecnociencia_07",
+    "text": "Les thérapies géniques, organes bio-imprimés et recherches médicales de pointe contre le vieillissement et les maladies héréditaires devraient être encouragés avec audace."
+  },
+  {
+    "id": "tecnociencia_08",
+    "text": "Les grandes plateformes numériques, algorithmes de recommandation et IA génératives exigent des garde-fous publics stricts pour protéger les jeunes, la vie privée et la santé mentale."
+  },
+  {
+    "id": "tecnociencia_09",
+    "text": "Les grands goulets d’étranglement énergétiques et matériels seront surmontés avant tout par des percées d’ingénierie — fusion nucléaire, capture du carbone, nouveaux matériaux — plutôt que par des plafonds réglementaires sur la production."
+  },
+  {
+    "id": "tecnociencia_10",
+    "text": "Les expériences de pointe à haut risque — comme l’intelligence artificielle générale ou le renforcement d’agents pathogènes dangereux — devraient faire l’objet de moratoires stricts jusqu’à preuve de leur innocuité."
+  },
+  {
+    "id": "tecnociencia_11",
+    "text": "L’exploration spatiale et la recherche fondamentale de pointe méritent un financement public stable et important même lorsque les besoins terrestres quotidiens restent urgents."
+  },
+  {
+    "id": "tecnociencia_12",
+    "text": "Les services critiques — hôpitaux, réseaux électriques, transports et banques — ne devraient jamais dépendre entièrement de logiciels automatisés sans solides procédures humaines de secours."
+  },
+  {
+    "id": "tecnociencia_13",
+    "text": "Les dossiers médicaux numériques unifiés et le diagnostic clinique par IA devraient s’étendre rapidement pour détecter les maladies plus tôt et découvrir de nouveaux traitements."
+  },
+  {
+    "id": "tecnociencia_14",
+    "text": "La technologie devrait rester un outil externe à échelle humaine : les implants neuronaux d’amélioration non thérapeutiques et les substituts artificiels aux relations humaines franchissent des limites éthiques essentielles."
+  },
+  {
+    "id": "tecnociencia_15",
+    "text": "Dépasser progressivement les limites biologiques naturelles grâce à une ingénierie sûre — des prothèses neuronales à la restauration cognitive — est un objectif humain légitime."
+  },
+  {
+    "id": "tecnociencia_16",
+    "text": "Les nouveaux produits chimiques industriels et nanomatériaux ne devraient arriver sur le marché qu’après démonstration préalable de leur innocuité à long terme, sans attendre des décennies pour constater les dégâts."
+  },
+  {
+    "id": "tecnociencia_17",
+    "text": "Les logiciels scientifiques open source et modèles de pointe ouverts devraient être fortement soutenus afin de diffuser largement l’innovation au lieu de la verrouiller par des licences lourdes."
+  },
+  {
+    "id": "tecnociencia_18",
+    "text": "Les décisions automatisées par IA dans le recrutement, l’évaluation de crédit et le tri médical devraient subir des audits éthiques préalables obligatoires et conserver une vérification humaine avant tout déploiement massif."
+  },
+  {
+    "id": "tecnociencia_19",
+    "text": "Nous devrions investir massivement dans les percées médicales, les énergies propres avancées et l’automatisation utile tout en maintenant des garde-fous agiles centrés sur les risques graves avérés."
+  },
+  {
+    "id": "tecnociencia_20",
+    "text": "La technologie devrait progresser de manière soutenue mais réfléchie, en évaluant les impacts réels sur l’emploi, la vie privée et la santé avant tout déploiement massif irréversible."
   }
 ]

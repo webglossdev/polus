@@ -148,13 +148,15 @@ interface LocaleOverlayPack {
   axisAnalysis: Record<string, string>;
   tradeOffDilemmas: TradeOffDilemma[] | null;
   populationFindings: Record<string, string>;
+  questions: Map<string, string>;
+  glossary: Array<{ term: string; definition: string; match: string[] }> | null;
 }
 
 const extraLocaleCache = new Map<string, LocaleOverlayPack>();
 const extraLocalePromises = new Map<string, Promise<void>>();
 
 const I18N_EXTRA_GLOB = import.meta.glob<unknown>(
-  '../../../data/i18n/{es,de,it,ru,fr}/{axes,axis-analysis,countries,ideologies,parties,personalities,political-values,tradeoff-dilemmas,population-stats}.json'
+  '../../../data/i18n/{es,de,it,ru,fr}/{axes,axis-analysis,countries,glossary,ideologies,parties,personalities,political-values,questions,tradeoff-dilemmas,population-stats}.json'
 );
 
 export async function preloadLocaleData(lang: string): Promise<void> {
@@ -171,7 +173,7 @@ export async function preloadLocaleData(lang: string): Promise<void> {
       return (mod && typeof mod === 'object' && 'default' in mod ? (mod as { default: T }).default : mod) as T;
     };
 
-    const [axesArr, ideoArr, ctyArr, partyArr, persArr, pvArr, aaObj, tdArr, popObj] = await Promise.all([
+    const [axesArr, ideoArr, ctyArr, partyArr, persArr, pvArr, aaObj, tdArr, popObj, qArr, glossArr] = await Promise.all([
       loadFile<Array<Partial<Axis> & { id: string }>>('axes.json'),
       loadFile<Array<Record<string, unknown> & { id: string }>>('ideologies.json'),
       loadFile<Array<Record<string, unknown> & { id: string }>>('countries.json'),
@@ -180,7 +182,9 @@ export async function preloadLocaleData(lang: string): Promise<void> {
       loadFile<Array<{ id: string; label?: string; name?: string; description?: string }>>('political-values.json'),
       loadFile<Record<string, string>>('axis-analysis.json'),
       loadFile<TradeOffDilemma[]>('tradeoff-dilemmas.json'),
-      loadFile<{ findings?: Record<string, string> }>('population-stats.json')
+      loadFile<{ findings?: Record<string, string> }>('population-stats.json'),
+      loadFile<Array<{ id: string; text: string }>>('questions.json'),
+      loadFile<Array<{ term: string; definition: string; match: string[] }>>('glossary.json')
     ]);
 
     extraLocaleCache.set(loc, {
@@ -192,7 +196,9 @@ export async function preloadLocaleData(lang: string): Promise<void> {
       politicalValues: new Map((pvArr ?? []).map((x) => [x.id, x])),
       axisAnalysis: aaObj ?? {},
       tradeOffDilemmas: Array.isArray(tdArr) && tdArr.length > 0 ? tdArr : null,
-      populationFindings: popObj?.findings ?? {}
+      populationFindings: popObj?.findings ?? {},
+      questions: new Map((qArr ?? []).map((x) => [x.id, x.text])),
+      glossary: Array.isArray(glossArr) && glossArr.length > 0 ? glossArr : null
     });
   })().finally(() => {
     extraLocalePromises.delete(loc);
@@ -424,8 +430,14 @@ function findWordBoundMatch(text: string, needle: string): number {
   return m ? m.index : -1;
 }
 
-export function resolveTerms(text: string, lang: 'pt' | 'en'): QuestionTerm[] {
-  const entries = (lang === 'en' ? glossaryEn : glossaryPt) as Array<{ term: string; definition: string; match: string[] }>;
+export function resolveTerms(text: string, lang: string): QuestionTerm[] {
+  const loc = resolveLocale(lang);
+  const nativeGlossary = loc !== 'pt' && loc !== 'en' ? extraLocaleCache.get(loc)?.glossary : null;
+  const entries = (nativeGlossary ?? (loc === 'pt' ? glossaryPt : glossaryEn)) as Array<{
+    term: string;
+    definition: string;
+    match: string[];
+  }>;
   const terms: QuestionTerm[] = [];
   for (const entry of entries) {
     for (const m of entry.match ?? []) {
@@ -445,6 +457,8 @@ export function resolveTerms(text: string, lang: 'pt' | 'en'): QuestionTerm[] {
 
 export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPayload {
   const l = normLang(lang);
+  const loc = resolveLocale(lang);
+  const extra = extraLocaleCache.get(loc);
   const axes = getAxes(lang);
   const perAxis = variant === 'extreme' ? 0 : variant === 'extended' ? 4 : 3;
 
@@ -453,7 +467,8 @@ export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPay
   const hEnMap = new Map((questionHelpEn as Array<{ id: string } & QuestionHelp>).map((h) => [h.id, h]));
 
   const allQuestions: Question[] = (questionsPt as Array<{ id: string; axisId: string; text: string; agreePole: Pole; weight: number }>).map((q) => {
-    const text = l === 'en' ? (qEnMap.get(q.id) ?? q.text) : q.text;
+    const text =
+      loc === 'pt' ? q.text : (extra?.questions.get(q.id) ?? qEnMap.get(q.id) ?? q.text);
     const help = l === 'en' ? (hEnMap.get(q.id) ?? hPtMap.get(q.id) ?? null) : (hPtMap.get(q.id) ?? null);
     return {
       id: q.id,
@@ -461,7 +476,7 @@ export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPay
       text,
       agreePole: q.agreePole,
       weight: q.weight ?? 1,
-      terms: resolveTerms(text, l),
+      terms: resolveTerms(text, lang),
       help
     };
   });
@@ -477,8 +492,6 @@ export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPay
     }
   }
   const targetCount = variant === 'extreme' ? orderedPool.length : perAxis * axes.length;
-
-  const loc = resolveLocale(lang);
   const answerLabels = pickLocale(
     {
       pt: ['Concordo totalmente', 'Concordo', 'Neutro', 'Discordo', 'Discordo totalmente', 'Não tenho opinião formada'],
@@ -517,7 +530,6 @@ export function getLocalQuizPayload(variant: QuizVariant, lang: string): QuizPay
     }))
   }));
 
-  const extra = extraLocaleCache.get(loc);
   const tradeOffDilemmas = (extra?.tradeOffDilemmas ?? (l === 'en' ? tradeOffDilemmasEn : tradeOffDilemmasPt)) as TradeOffDilemma[];
 
   const payloadDesc = pickLocale(
@@ -1647,7 +1659,7 @@ export function localSubmitResults(
     axisResults,
     lang
   });
-  const { moralFoundations, dualProcess } = computePsychologicalProfiles(axisResults, lang);
+  const { moralFoundations, dualProcess } = computePsychologicalProfiles(axisResults, lang, answers);
   const skippedCount = answers.filter((a) => a.answer === 'NO_OPINION').length;
 
   return {
@@ -1819,7 +1831,10 @@ export function localFetchPremiumReport(
         const w = q.weight ?? 1;
         return {
           questionId: q.id,
-          question: l === 'en' ? (qEnMap.get(q.id) ?? q.text) : q.text,
+          question:
+            loc === 'pt'
+              ? q.text
+              : (extraLocaleCache.get(loc)?.questions.get(q.id) ?? qEnMap.get(q.id) ?? q.text),
           answer: ans.answer,
           impact: axisTotalWeight > 0 ? round1(((w * directed) / axisTotalWeight) * 100) : 0
         };

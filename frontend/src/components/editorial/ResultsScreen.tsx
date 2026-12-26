@@ -20,7 +20,7 @@ import { PartiesSection } from '../results/PartiesSection';
 import { PersonalitiesSection } from '../results/PersonalitiesSection';
 import { PoliticalCompassSection } from '../results/PoliticalCompassSection';
 import { PhraseSection } from '../results/PhraseSection';
-import { ResultsNav } from '../results/ResultsNav';
+import { ResultsNav, type ResultsTab } from '../results/ResultsNav';
 import { applyGovernmentSwaps, loadGovernmentPicks, loadGovernmentSwaps, saveGovernmentPicks, saveGovernmentSwaps, type GovernmentPicks, type GovernmentSwaps } from '../../utils/governmentSwaps';
 import { SharePreviewSection } from '../results/SharePreviewSection';
 import { SignatureSection } from '../results/SignatureSection';
@@ -85,6 +85,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   const hasPremium = true;
   const premiumToken: string | null = null;
   const [scope, setScope] = useState<ResultScope>('global');
+  const [activeTab, setActiveTab] = useState<ResultsTab>('overview');
   const [nationalCountry, setNationalCountry] = useState<NationalCountryId>(() => loadSavedNationalCountry() ?? detectDefaultNationalCountry(LANG));
   const [scopeInfoOpen, setScopeInfoOpen] = useState(false);
   const activeLocalCountry = scope === 'national' ? nationalCountry : null;
@@ -218,7 +219,25 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     };
   }, [printingPdf]);
 
-  // Compartilhar, baixar o PDF e exportar a planilha: logo depois do cartão do resultado e, com acesso, de novo no fim.
+  const scrollToSection = useCallback((targetId?: string) => {
+    if (!targetId) return;
+    requestAnimationFrame(() => {
+      window.setTimeout(() => {
+        const el = document.getElementById(targetId);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 24);
+    });
+  }, []);
+
+  const handleSelectTab = useCallback(
+    (tab: ResultsTab, targetId?: string) => {
+      setActiveTab(tab);
+      scrollToSection(targetId);
+    },
+    [scrollToSection]
+  );
+
+  // Compartilhar, baixar o PDF e exportar a planilha: no arquivo completo do dossiê.
   const actions = (
     <div className="e-actions">
       <button className="e-btn e-btn-primary" type="button" onClick={onShare} disabled={isSharing}>
@@ -296,7 +315,12 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       anchorsAria: 'Âncoras de compatibilidade',
       exportAria: 'Exportar e compartilhar resultado',
       exportShare: 'EXPORTAR & COMPARTILHAR',
-      dossierArchive: 'ARQUIVO DO DOSSIÊ · EXPORTAÇÃO'
+      dossierArchive: 'ARQUIVO DO DOSSIÊ · EXPORTAÇÃO',
+      allExports: 'Todas as exportações →',
+      tabsAria: 'Seções do resultado',
+      tabOverview: 'Visão geral e afinidades',
+      tabPsychometrics: 'Psicometria e contexto',
+      tabDossier: 'Dossiê e respostas'
     },
     en: {
       country1: 'Country #1',
@@ -313,7 +337,12 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       anchorsAria: 'Compatibility anchors',
       exportAria: 'Export and share result',
       exportShare: 'EXPORT & SHARE',
-      dossierArchive: 'DOSSIER ARCHIVE · EXPORT'
+      dossierArchive: 'DOSSIER ARCHIVE · EXPORT',
+      allExports: 'All exports →',
+      tabsAria: 'Result sections',
+      tabOverview: 'Overview & Matches',
+      tabPsychometrics: 'Psychometrics & Context',
+      tabDossier: 'Dossier & Answers'
     },
     es: {
       country1: 'País #1',
@@ -330,7 +359,12 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       anchorsAria: 'Anclas de compatibilidad',
       exportAria: 'Exportar y compartir resultado',
       exportShare: 'EXPORTAR Y COMPARTIR',
-      dossierArchive: 'ARCHIVO DEL DOSIER · EXPORTAR'
+      dossierArchive: 'ARCHIVO DEL DOSIER · EXPORTAR',
+      allExports: 'Todas las exportaciones →',
+      tabsAria: 'Secciones del resultado',
+      tabOverview: 'Resumen y afinidades',
+      tabPsychometrics: 'Psicometría y contexto',
+      tabDossier: 'Dosier y respuestas'
     },
     de: {
       country1: 'Land #1',
@@ -347,7 +381,12 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       anchorsAria: 'Kompatibilitätsanker',
       exportAria: 'Ergebnis exportieren und teilen',
       exportShare: 'EXPORTIEREN & TEILEN',
-      dossierArchive: 'DOSSIER-ARCHIV · EXPORT'
+      dossierArchive: 'DOSSIER-ARCHIV · EXPORT',
+      allExports: 'Alle Exporte →',
+      tabsAria: 'Ergebnisbereiche',
+      tabOverview: 'Überblick & Treffer',
+      tabPsychometrics: 'Psychometrie & Kontext',
+      tabDossier: 'Dossier & Antworten'
     },
     it: {
       country1: 'Paese #1',
@@ -364,7 +403,12 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       anchorsAria: 'Ancore di compatibilità',
       exportAria: 'Esporta e condividi risultato',
       exportShare: 'ESPORTA & CONDIVIDI',
-      dossierArchive: 'ARCHIVIO DOSSIER · EXPORT'
+      dossierArchive: 'ARCHIVIO DOSSIER · EXPORT',
+      allExports: 'Tutte le esportazioni →',
+      tabsAria: 'Sezioni del risultato',
+      tabOverview: 'Panoramica e affinità',
+      tabPsychometrics: 'Psicometria e contesto',
+      tabDossier: 'Dossier e risposte'
     },
     ru: {
       country1: 'Страна #1',
@@ -381,7 +425,12 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       anchorsAria: 'Ключевые ориентиры совместимости',
       exportAria: 'Экспортировать и поделиться',
       exportShare: 'ЭКСПОРТ И ШЕРИНГ',
-      dossierArchive: 'АРХИВ ДОСЬЕ · ЭКСПОРТ'
+      dossierArchive: 'АРХИВ ДОСЬЕ · ЭКСПОРТ',
+      allExports: 'Все форматы экспорта →',
+      tabsAria: 'Разделы результата',
+      tabOverview: 'Обзор и совпадения',
+      tabPsychometrics: 'Психометрия и контекст',
+      tabDossier: 'Досье и ответы'
     },
     fr: {
       country1: 'Pays #1',
@@ -398,7 +447,12 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       anchorsAria: 'Ancres de compatibilité',
       exportAria: 'Exporter et partager le résultat',
       exportShare: 'EXPORTER & PARTAGER',
-      dossierArchive: 'ARCHIVE DU DOSSIER · EXPORT'
+      dossierArchive: 'ARCHIVE DU DOSSIER · EXPORT',
+      allExports: 'Tous les exports →',
+      tabsAria: 'Sections du résultat',
+      tabOverview: 'Aperçu & affinités',
+      tabPsychometrics: 'Psychométrie & contexte',
+      tabDossier: 'Dossier & réponses'
     }
   });
   const anchorItems = [
@@ -478,6 +532,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         hasCompass={compass !== null}
         hasParties={showParties}
         hasValues={politicalValues.length > 0}
+        activeTab={activeTab}
+        onSelectTab={handleSelectTab}
       />
       <div className="e-wrap e-res-grid">
         <div className="e-res-main">
@@ -616,156 +672,240 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             </div>
           </article>
 
+          <div className="e-res-tabs" role="tablist" aria-label={ui.tabsAria}>
+            {([
+              { id: 'overview', num: '01', label: ui.tabOverview },
+              { id: 'psychometrics', num: '02', label: ui.tabPsychometrics },
+              { id: 'dossier', num: '03', label: ui.tabDossier }
+            ] as const).map((tab, index, list) => {
+              const selected = activeTab === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  id={`res-tab-${tab.id}`}
+                  type="button"
+                  role="tab"
+                  aria-selected={selected}
+                  aria-controls={`res-panel-${tab.id}`}
+                  tabIndex={selected ? 0 : -1}
+                  className={selected ? 'e-res-tab is-active' : 'e-res-tab'}
+                  onClick={() => setActiveTab(tab.id)}
+                  onKeyDown={(event) => {
+                    if (event.key === 'ArrowRight') {
+                      event.preventDefault();
+                      const next = list[(index + 1) % list.length].id;
+                      setActiveTab(next);
+                      document.getElementById(`res-tab-${next}`)?.focus();
+                    } else if (event.key === 'ArrowLeft') {
+                      event.preventDefault();
+                      const prev = list[(index - 1 + list.length) % list.length].id;
+                      setActiveTab(prev);
+                      document.getElementById(`res-tab-${prev}`)?.focus();
+                    } else if (event.key === 'Home') {
+                      event.preventDefault();
+                      setActiveTab(list[0].id);
+                      document.getElementById(`res-tab-${list[0].id}`)?.focus();
+                    } else if (event.key === 'End') {
+                      event.preventDefault();
+                      const last = list[list.length - 1].id;
+                      setActiveTab(last);
+                      document.getElementById(`res-tab-${last}`)?.focus();
+                    }
+                  }}
+                >
+                  <span className="e-res-tab-num">{tab.num}</span>
+                  <span>{tab.label}</span>
+                </button>
+              );
+            })}
+          </div>
+
           <div
-            className="e-export-bar is-top"
+            className="e-export-bar is-compact"
             role="region"
             aria-label={ui.exportAria}
           >
-            <div className="e-export-bar-head">
+            <div className="e-export-bar-compact-row">
               <span className="e-export-bar-kicker">{ui.exportShare}</span>
-              <span className="e-export-bar-meta">
-                PNG · PDF · HTML · JSON{shownReport ? ' · XLSX' : ''}
-              </span>
+              <div className="e-actions">
+                <button className="e-btn e-btn-primary" type="button" onClick={onShare} disabled={isSharing}>
+                  {isSharing ? t.generatingPng : t.saveOrShare} <ShareImageIcon />
+                </button>
+                <button className="e-btn e-btn-ghost e-btn-wrap" type="button" onClick={handlePdf} disabled={printingPdf || !shownReport}>
+                  {printingPdf ? t.generatingPdf : 'PDF'} <DownloadIcon />
+                </button>
+                <button
+                  className="e-export-all-link"
+                  type="button"
+                  onClick={() => handleSelectTab('dossier', 'arquivo-dossie')}
+                >
+                  {ui.allExports}
+                </button>
+              </div>
             </div>
-            {actions}
             {error && <p className="inline-error" role="alert">{error}</p>}
           </div>
 
-          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
-
-          <PsychometricsSection
-            pragmatism={result.pragmatismProfile}
-            moralFoundations={result.moralFoundations}
-            dualProcess={result.dualProcess}
-            v2Meta={result.v2Meta}
-          />
-
-          <SelfPerceptionComparisonSection
-            result={result}
-            axes={axes}
-            prediction={selfPrediction}
-            onUpdatePrediction={onUpdateSelfPrediction}
-          />
-
-          <SymbolicComparisonSection comparison={result.symbolicComparison} />
-
-          <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
-
-          <PopulationStatsSection comparison={result.populationComparison} />
-
-          <CountriesSection
-            current={scopedResult.topCountryMatch}
-            historical={scopedResult.topHistoricalCountryMatch}
-            dimensions={scopedResult.countryDimensionMatches}
-            distant={scopedResult.bottomCountryMatches}
-            axes={axes}
-            results={axisResults}
-            footer={shareButton('countries')}
-          />
-
-          <PersonalitiesSection
-            footer={shareButton('personalities')}
-            top={scopedResult.topPersonalityMatch}
-            dimensions={scopedResult.dimensionMatches}
-            distant={scopedResult.bottomPersonalityMatches}
-            axes={axes}
-            results={axisResults}
-          />
-
-          <AreasSection
-            generalMatches={scopedResult.personalityMatches}
-            areaMatches={shownReport?.personalitiesByArea ?? []}
-            axes={axes}
-            results={axisResults}
-            areaLocked={false}
-          />
-
-          <BooksSection books={scopedResult.bookRecommendations} />
-
-          {/* Cartão do resultado (Polus Export Studio): logo depois dos livros. */}
-          <SharePreviewSection result={scopedResult} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
-          {error && <p className="inline-error" role="alert">{error}</p>}
-
-          {showParties && (
-            <PartiesSection
-              footer={shareButton('parties')}
-              current={scopedResult.topPartyMatch}
-              historical={scopedResult.topHistoricalPartyMatch}
-              top={scopedResult.topPartyMatches ?? []}
-              dimensions={scopedResult.partyDimensionMatches ?? []}
-              distant={scopedResult.bottomPartyMatches ?? []}
-              axes={axes}
-              results={axisResults}
-            />
-          )}
-
-          <PoliticalValuesSection values={politicalValues} category={top.category} religion={religion} footer={shareButton('compass')} />
-
-          <IdeologiesSection others={scopedResult.matches.slice(1, 4)} distant={scopedResult.bottomIdeologyMatch} />
-
-          {compass && (
-            <PoliticalCompassSection
-              position={compass}
-              category={top.category}
-              moralAxis={axes.find((axis) => axis.id === 'moral')}
-              footer={shareButton('compass')}
-            />
-          )}
-
-          <Suspense fallback={null}>
-            <PremiumReportSection
-              vector={premiumVector}
-              answers={premiumAnswers ?? null}
-              token={premiumToken}
-              religion={religion ?? null}
-              localCountryId={activeLocalCountry}
-              axes={axes}
-              results={axisResults}
-              devOpen={false}
-              onReport={(report) => {
-                setPremiumReport(report);
-                if (report) track('premium_report_view');
-              }}
-              onDenied={() => {}}
-              shareButton={shareButton}
-              governmentSwaps={governmentSwaps}
-              governmentPicks={governmentPicks}
-              onGovernmentSwap={swapGovernmentSeat}
-            />
-          </Suspense>
-
-          <AnswersReviewSection
-            savedAnswers={premiumAnswers ?? null}
-            axes={axes}
-            axisResults={axisResults}
-            religion={religion}
-            onEditAnswers={onEditAnswers}
-          />
-
           <div
-            className="e-export-bar is-bottom"
-            role="region"
-            aria-label={ui.exportAria}
+            id="res-panel-overview"
+            className="e-res-tab-panel"
+            role="tabpanel"
+            aria-labelledby="res-tab-overview"
+            hidden={activeTab !== 'overview'}
           >
-            <div className="e-export-bar-head">
-              <span className="e-export-bar-kicker">{ui.dossierArchive}</span>
-              <span className="e-export-bar-meta">
-                PNG · PDF · HTML · JSON{shownReport ? ' · XLSX' : ''}
-              </span>
-            </div>
-            {actions}
+            <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
+
+            <CountriesSection
+              current={scopedResult.topCountryMatch}
+              historical={scopedResult.topHistoricalCountryMatch}
+              dimensions={scopedResult.countryDimensionMatches}
+              distant={scopedResult.bottomCountryMatches}
+              axes={axes}
+              results={axisResults}
+              footer={shareButton('countries')}
+            />
+
+            <PersonalitiesSection
+              footer={shareButton('personalities')}
+              top={scopedResult.topPersonalityMatch}
+              dimensions={scopedResult.dimensionMatches}
+              distant={scopedResult.bottomPersonalityMatches}
+              axes={axes}
+              results={axisResults}
+            />
+
+            {showParties && (
+              <PartiesSection
+                footer={shareButton('parties')}
+                current={scopedResult.topPartyMatch}
+                historical={scopedResult.topHistoricalPartyMatch}
+                top={scopedResult.topPartyMatches ?? []}
+                dimensions={scopedResult.partyDimensionMatches ?? []}
+                distant={scopedResult.bottomPartyMatches ?? []}
+                axes={axes}
+                results={axisResults}
+              />
+            )}
+
+            <IdeologiesSection others={scopedResult.matches.slice(1, 4)} distant={scopedResult.bottomIdeologyMatch} />
+
+            {/* Cartão do resultado (Polus Export Studio): logo depois dos livros. */}
+            <SharePreviewSection result={scopedResult} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
+            {error && <p className="inline-error" role="alert">{error}</p>}
+
+            <BooksSection books={scopedResult.bookRecommendations} />
+
+            {compass && (
+              <PoliticalCompassSection
+                position={compass}
+                category={top.category}
+                moralAxis={axes.find((axis) => axis.id === 'moral')}
+                footer={shareButton('compass')}
+              />
+            )}
           </div>
 
-          <ComparePersonSection axes={axes} results={axisResults} religion={religion} />
+          <div
+            id="res-panel-psychometrics"
+            className="e-res-tab-panel"
+            role="tabpanel"
+            aria-labelledby="res-tab-psychometrics"
+            hidden={activeTab !== 'psychometrics'}
+          >
+            <PsychometricsSection
+              pragmatism={result.pragmatismProfile}
+              moralFoundations={result.moralFoundations}
+              dualProcess={result.dualProcess}
+              v2Meta={result.v2Meta}
+            />
 
-          <CompareSection
-            axes={axes}
-            results={axisResults}
-            religion={religion}
-            userCategory={top.category}
-            closest={scopedResult.topPersonalityMatch}
-            farthest={scopedResult.bottomPersonalityMatches?.[0] ?? null}
-          />
+            <SelfPerceptionComparisonSection
+              result={result}
+              axes={axes}
+              prediction={selfPrediction}
+              onUpdatePrediction={onUpdateSelfPrediction}
+            />
+
+            <SymbolicComparisonSection comparison={result.symbolicComparison} />
+
+            <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
+
+            <PopulationStatsSection comparison={result.populationComparison} />
+
+            <PoliticalValuesSection values={politicalValues} category={top.category} religion={religion} footer={shareButton('compass')} />
+
+            <AreasSection
+              generalMatches={scopedResult.personalityMatches}
+              areaMatches={shownReport?.personalitiesByArea ?? []}
+              axes={axes}
+              results={axisResults}
+              areaLocked={false}
+            />
+          </div>
+
+          <div
+            id="res-panel-dossier"
+            className="e-res-tab-panel"
+            role="tabpanel"
+            aria-labelledby="res-tab-dossier"
+            hidden={activeTab !== 'dossier'}
+          >
+            <Suspense fallback={null}>
+              <PremiumReportSection
+                vector={premiumVector}
+                answers={premiumAnswers ?? null}
+                token={premiumToken}
+                religion={religion ?? null}
+                localCountryId={activeLocalCountry}
+                axes={axes}
+                results={axisResults}
+                devOpen={false}
+                onReport={(report) => {
+                  setPremiumReport(report);
+                  if (report) track('premium_report_view');
+                }}
+                onDenied={() => {}}
+                shareButton={shareButton}
+                governmentSwaps={governmentSwaps}
+                governmentPicks={governmentPicks}
+                onGovernmentSwap={swapGovernmentSeat}
+              />
+            </Suspense>
+
+            <AnswersReviewSection
+              savedAnswers={premiumAnswers ?? null}
+              axes={axes}
+              axisResults={axisResults}
+              religion={religion}
+              onEditAnswers={onEditAnswers}
+            />
+
+            <ComparePersonSection axes={axes} results={axisResults} religion={religion} />
+
+            <CompareSection
+              axes={axes}
+              results={axisResults}
+              religion={religion}
+              userCategory={top.category}
+              closest={scopedResult.topPersonalityMatch}
+              farthest={scopedResult.bottomPersonalityMatches?.[0] ?? null}
+            />
+
+            <div
+              id="arquivo-dossie"
+              className="e-export-bar is-bottom"
+              role="region"
+              aria-label={ui.exportAria}
+            >
+              <div className="e-export-bar-head">
+                <span className="e-export-bar-kicker">{ui.dossierArchive}</span>
+                <span className="e-export-bar-meta">
+                  PNG · PDF · HTML · JSON{shownReport ? ' · XLSX' : ''}
+                </span>
+              </div>
+              {actions}
+            </div>
+          </div>
         </div>
       </div>
       {scopeInfoOpen && (

@@ -163,19 +163,74 @@ export function computePragmatismProfile(params: {
  */
 export function computePsychologicalProfiles(
   axisResults: AxisResult[],
-  lang: string
+  lang: string,
+  answers?: SubmittedAnswer[]
 ): { moralFoundations: MoralFoundationsProfile; dualProcess: DualProcessProfile } {
   const vec = Object.fromEntries(axisResults.map((a) => [a.axisId, a.leftPercent]));
   const g = (id: string): number => (vec[id] ?? 50) / 100; // [0, 1] onde 1 = polo LEFT, 0 = polo RIGHT
   const inv = (id: string): number => 1 - g(id);
   const toPct = (v: number): number => round1(clamp(v * 100, 5, 95));
 
-  const care = toPct(0.32 * g('economia') + 0.28 * g('ecologia') + 0.22 * inv('geopolitica') + 0.18 * g('representacao'));
-  const equality = toPct(0.38 * g('economia') + 0.24 * g('moral') + 0.20 * g('representacao') + 0.18 * g('controle'));
-  const proportionality = toPct(0.42 * inv('economia') + 0.34 * inv('controle') + 0.14 * g('tecnociencia') + 0.10 * inv('comercio'));
-  const loyalty = toPct(0.34 * g('soberania') + 0.26 * g('imigracao') + 0.22 * g('geopolitica') + 0.18 * g('comercio'));
-  const authority = toPct(0.32 * g('poder') + 0.26 * inv('representacao') + 0.22 * inv('moral') + 0.20 * inv('religiao'));
-  const purity = toPct(0.40 * inv('religiao') + 0.35 * inv('moral') + 0.15 * inv('tecnociencia') + 0.10 * g('ecologia'));
+  const axisCare = toPct(0.32 * g('economia') + 0.28 * g('ecologia') + 0.22 * inv('geopolitica') + 0.18 * g('representacao'));
+  const axisEquality = toPct(0.38 * g('economia') + 0.24 * g('moral') + 0.20 * g('representacao') + 0.18 * g('controle'));
+  const axisProportionality = toPct(0.42 * inv('economia') + 0.34 * inv('controle') + 0.14 * g('tecnociencia') + 0.10 * inv('comercio'));
+  const axisLoyalty = toPct(0.34 * g('soberania') + 0.26 * g('imigracao') + 0.22 * g('geopolitica') + 0.18 * g('comercio'));
+  const axisAuthority = toPct(0.32 * g('poder') + 0.26 * inv('representacao') + 0.22 * inv('moral') + 0.20 * inv('religiao'));
+  const axisPurity = toPct(0.40 * inv('religiao') + 0.35 * inv('moral') + 0.15 * inv('tecnociencia') + 0.10 * g('ecologia'));
+
+  // Modelo Dual-Process (Duckitt, 2001): RWA (coesão normativa/segurança) & SDO (competição/hierarquia)
+  const axisRwaScore = toPct(0.30 * g('poder') + 0.25 * inv('moral') + 0.25 * inv('religiao') + 0.20 * g('imigracao'));
+  const axisSdoScore = toPct(0.34 * inv('economia') + 0.26 * inv('controle') + 0.22 * inv('representacao') + 0.18 * g('geopolitica'));
+
+  let care = axisCare;
+  let equality = axisEquality;
+  let proportionality = axisProportionality;
+  let loyalty = axisLoyalty;
+  let authority = axisAuthority;
+  let purity = axisPurity;
+  let rwaScore = axisRwaScore;
+  let sdoScore = axisSdoScore;
+
+  if (answers && answers.length >= 10) {
+    const validItems: Array<{ signed: number; mfq2: Record<string, number>; dualProcess: Record<string, number> }> = [];
+    for (const ans of answers) {
+      const k = answerToLikertIndex(ans.answer);
+      if (k === null) continue;
+      const param = IRT_PARAM_MAP.get(ans.questionId);
+      if (!param) continue;
+      validItems.push({
+        signed: (k - 2) / 2,
+        mfq2: param.mfq2,
+        dualProcess: param.dualProcess
+      });
+    }
+
+    if (validItems.length >= 10) {
+      const itemFactorScore = (readLoading: (it: (typeof validItems)[number]) => number): number | null => {
+        let weightedSum = 0;
+        let absSum = 0;
+        for (const it of validItems) {
+          const loading = readLoading(it);
+          if (!Number.isFinite(loading) || loading === 0) continue;
+          weightedSum += it.signed * loading;
+          absSum += Math.abs(loading);
+        }
+        if (absSum <= 1e-9) return null;
+        return toPct(0.5 + 0.5 * (weightedSum / absSum));
+      };
+      const blend = (axisVal: number, itemVal: number | null): number =>
+        itemVal === null ? axisVal : round1(clamp(0.65 * axisVal + 0.35 * itemVal, 5, 95));
+
+      care = blend(axisCare, itemFactorScore((it) => it.mfq2.care));
+      equality = blend(axisEquality, itemFactorScore((it) => it.mfq2.equality));
+      proportionality = blend(axisProportionality, itemFactorScore((it) => it.mfq2.proportionality));
+      loyalty = blend(axisLoyalty, itemFactorScore((it) => it.mfq2.loyalty));
+      authority = blend(axisAuthority, itemFactorScore((it) => it.mfq2.authority));
+      purity = blend(axisPurity, itemFactorScore((it) => it.mfq2.purity));
+      rwaScore = blend(axisRwaScore, itemFactorScore((it) => it.dualProcess.rwa));
+      sdoScore = blend(axisSdoScore, itemFactorScore((it) => it.dualProcess.sdo));
+    }
+  }
 
   const mfqCopy = pickLocale(
     {
@@ -275,10 +330,6 @@ export function computePsychologicalProfiles(
     { id: 'authority', label: mfqCopy.authority[0], score: authority, description: mfqCopy.authority[1] },
     { id: 'purity', label: mfqCopy.purity[0], score: purity, description: mfqCopy.purity[1] }
   ];
-
-  // Modelo Dual-Process (Duckitt, 2001): RWA (coesão normativa/segurança) & SDO (competição/hierarquia)
-  const rwaScore = toPct(0.30 * g('poder') + 0.25 * inv('moral') + 0.25 * inv('religiao') + 0.20 * g('imigracao'));
-  const sdoScore = toPct(0.34 * inv('economia') + 0.26 * inv('controle') + 0.22 * inv('representacao') + 0.18 * g('geopolitica'));
 
   const dualSummary =
     rwaScore >= 60 && sdoScore >= 60
